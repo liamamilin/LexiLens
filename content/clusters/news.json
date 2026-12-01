@@ -89,6 +89,12 @@
     "prompt_en": "Switch the media channel to see how the exact same story shifts from plain 'news' to rumor, leak, scoop, or headline.",
     "base_intent_zh": "核心对象：一条新消息的传播形态",
     "base_intent_en": "Core Subject: How a piece of news travels",
+    "meters": {
+      "a_zh": "公开度 Visibility",
+      "a_en": "Visibility",
+      "b_zh": "核实度 Verification",
+      "b_en": "Verification"
+    },
     "channels": [
       {
         "id": "neutral",

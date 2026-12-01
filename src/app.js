@@ -552,10 +552,24 @@ function syncFromHash() {
   }
 }
 
+function updateChromeLanguage() {
+  const isEn = state.langMode === 'en';
+  const tPlay = document.getElementById('tab-playground');
+  const tMap = document.getElementById('tab-map');
+  const tClusters = document.getElementById('tab-clusters');
+  const search = document.getElementById('search-input');
+  if (tPlay) tPlay.textContent = isEn ? 'Playground' : '交互玩具';
+  if (tMap) tMap.textContent = isEn ? '5×25 RU Map' : '5×25 RU 地图';
+  if (tClusters) tClusters.textContent = isEn ? 'All Clusters' : '全部词簇';
+  if (search) search.placeholder = isEn ? 'Search words or RUs…' : '搜大词、小词或 RU…';
+  updateTopStats();
+}
+
 function render() {
   const root = document.getElementById('app-root');
   if (!root || !state.taxonomy) return;
 
+  updateChromeLanguage();
   document.querySelectorAll('.nav-tab').forEach((tab) => {
     tab.classList.toggle('active', tab.dataset.view === state.view);
   });

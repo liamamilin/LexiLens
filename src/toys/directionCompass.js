@@ -62,6 +62,12 @@ export function renderDirectionCompass(container, cluster, langMode) {
     renderReadout();
   }
 
+  const axisLabel = (raw) => {
+    if (!isEnOnly) return raw;
+    const parts = String(raw || '').split('·');
+    return parts.length > 1 ? parts[parts.length - 1].trim() : raw;
+  };
+
   container.innerHTML = `
     <div class="toy-panel-head">
       <h3 class="toy-panel-title">${isEnOnly ? '2D Semantic Compass' : '语义方向罗盘 · 2D 平面找词'}</h3>
@@ -71,10 +77,10 @@ export function renderDirectionCompass(container, cluster, langMode) {
 
     <div class="compass-layout">
       <div class="compass-pad-wrap">
-        <span class="compass-axis-label axis-top">${toy.axes.y_high_zh}</span>
-        <span class="compass-axis-label axis-bottom">${toy.axes.y_low_zh}</span>
-        <span class="compass-axis-label axis-left">${toy.axes.x_low_zh}</span>
-        <span class="compass-axis-label axis-right">${toy.axes.x_high_zh}</span>
+        <span class="compass-axis-label axis-top">${axisLabel(toy.axes.y_high_zh)}</span>
+        <span class="compass-axis-label axis-bottom">${axisLabel(toy.axes.y_low_zh)}</span>
+        <span class="compass-axis-label axis-left">${axisLabel(toy.axes.x_low_zh)}</span>
+        <span class="compass-axis-label axis-right">${axisLabel(toy.axes.x_high_zh)}</span>
         <div class="compass-pad" id="compass-pad">
           <div class="compass-puck" id="compass-puck"></div>
           ${points

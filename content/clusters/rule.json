@@ -89,6 +89,12 @@
     "prompt_en": "Switch enforcement channels to feel how a plain 'rule' scales from soft guideline to binding statute.",
     "base_intent_zh": "核心对象：一条需要遵守的规范",
     "base_intent_en": "Core Subject: A standard of conduct",
+    "meters": {
+      "a_zh": "弹性 Flexibility",
+      "a_en": "Flexibility",
+      "b_zh": "强制力 Enforcement",
+      "b_en": "Enforcement"
+    },
     "channels": [
       {
         "id": "guideline",

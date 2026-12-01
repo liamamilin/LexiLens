@@ -9,7 +9,6 @@ export function renderLogicSwitch(container, cluster, langMode) {
   function render() {
     const sc = scenarios[scenarioIdx];
     const sw = sc.switches[switchIdx] || sc.switches[0];
-    // Map tilt (-100..100) to rotation degrees (-16..16)
     const angle = Math.max(-16, Math.min(16, (sw.tilt / 100) * 18));
 
     container.innerHTML = `
@@ -24,7 +23,7 @@ export function renderLogicSwitch(container, cluster, langMode) {
           .map(
             (s, idx) => `
           <button class="scenario-tab ${idx === scenarioIdx ? 'active' : ''}" data-sc="${idx}">
-            ${s.ru_zh}
+            ${isEnOnly ? s.ru : s.ru_zh}
           </button>
         `
           )
@@ -62,7 +61,7 @@ export function renderLogicSwitch(container, cluster, langMode) {
               (item, idx) => `
             <button class="switch-btn ${idx === switchIdx ? 'active' : ''}" data-sw="${idx}">
               ${item.word}
-              <span style="font-size:11px; opacity:0.78; margin-left:4px;">${item.tier === 'macro' ? '大词' : '小词'}</span>
+              <span style="font-size:11px; opacity:0.78; margin-left:4px;">${item.tier === 'macro' ? (isEnOnly ? 'Macro' : '大词') : (isEnOnly ? 'Micro' : '小词')}</span>
             </button>
           `
             )

@@ -1,0 +1,144 @@
+{
+  "id": "hand",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["health", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "hand",
+    "phonetic": "/hænd/",
+    "zh": "手（大词 · 身体锚点）",
+    "en_gloss": "The entire end part of the arm — the natural default for gestures, grip, and help.",
+    "zh_gloss": "身体领域最高频的兜底大词：牵手、举手、帮忙（give a hand），日常几乎总先用 hand。",
+    "example": {
+      "en": "She raised her hand to ask a follow-up question.",
+      "zh": "她举起手提了一个追问。"
+    }
+  },
+  "micros": [
+    {
+      "word": "palm",
+      "phonetic": "/pɑːm/",
+      "level": 2,
+      "zh": "手掌心",
+      "tag": "手内侧 · 摊开承托",
+      "en_gloss": "The soft inner surface of the hand between the wrist and fingers.",
+      "zh_gloss": "专门指摊开时朝上的那一面掌心，常用来描写汗湿的掌心、托举小物或手掌朝上示好。",
+      "when_to_use": "描写手心出汗、摊开手掌、把硬币放在掌心里。",
+      "when_awkward": "指握紧拳头或指关节受伤。",
+      "example": {
+        "en": "He balanced the warm ceramic cup in the palm of his hand.",
+        "zh": "他把温热的陶瓷杯稳稳托在掌心里。"
+      }
+    },
+    {
+      "word": "knuckle",
+      "phonetic": "/ˈnʌkəl/",
+      "level": 2,
+      "zh": "指关节",
+      "tag": "骨节处 · 敲门/握紧发白",
+      "en_gloss": "Any of the bony joints of the fingers, especially where they meet the hand.",
+      "zh_gloss": "手指弯曲处的骨节：敲门（rap with knuckles）、攥紧到指节发白（white-knuckle 惊险刺激）。",
+      "when_to_use": "敲门、描写紧张攥紧方向盘、看医生指明关节痛。",
+      "when_awkward": "泛指“洗洗手”。",
+      "example": {
+        "en": "She tapped the glass gently with her knuckles.",
+        "zh": "她用指关节轻轻敲了敲玻璃。"
+      }
+    },
+    {
+      "word": "fist",
+      "phonetic": "/fɪst/",
+      "level": 2,
+      "zh": "拳头（攥紧的手）",
+      "tag": "力量 / 激动 / 决心",
+      "en_gloss": "A hand with the fingers tightly curled inward into the palm.",
+      "zh_gloss": "不只是打架的拳头，也常用于碰拳打招呼（fist bump）或激动挥拳庆祝（pump one's fist）。",
+      "when_to_use": "碰拳、握拳蓄力、愤怒或激动时攥紧拳头。",
+      "when_awkward": "摊开手递东西给别人。",
+      "example": {
+        "en": "He pumped his fist in the air when the build turned green.",
+        "zh": "构建变绿通过时，他朝空中挥了挥拳头。"
+      }
+    }
+  ],
+  "links": {
+    "SD": ["walk"],
+    "RU": ["pain", "tool"],
+    "FW": ["but"],
+    "notes_zh": "补齐 body 领域的 RU 锚点：从整条手臂（arm）→ 手（hand）→ 手掌/拳头（palm/fist）→ 具体指节（knuckle）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，从整条「手臂」拉近到「手」，再精准锁定「掌心」与「指关节」。",
+    "prompt_en": "Zoom from the whole 'arm' to 'hand', then pinpoint 'palm' and 'knuckle'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "arm",
+        "zh": "手臂（上位广角）",
+        "zoom": "0.5× 上肢广角",
+        "naturalness": "broad",
+        "scene_zh": "泛指整条胳膊的动作或酸痛",
+        "scene_en": "The entire upper limb",
+        "sentence_en": "She carried a stack of books under her arm.",
+        "sentence_zh": "她胳膊底下夹着一摞书。",
+        "insight_zh": "视野覆盖肩到手腕，适合描述大动作。",
+        "insight_en": "Covers the full limb for broad gestures."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "hand",
+        "zh": "手（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常抓握、举手、握手与帮忙",
+        "scene_en": "Everyday grip, waving, and lending a hand",
+        "sentence_en": "Could you give me a hand with this heavy box?",
+        "sentence_zh": "能搭把手帮我搬一下这个重箱子吗？",
+        "insight_zh": "最自然的日常锚点，兼顾实指与习语。",
+        "insight_en": "Natural everyday anchor for literal and idiomatic use."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "palm",
+        "zh": "掌心（精准部位小词）",
+        "zoom": "3× 掌心特写",
+        "naturalness": "sharp",
+        "scene_zh": "描写手心出汗、摊开手掌、托起小物",
+        "scene_en": "Describing the open inner surface of the hand",
+        "sentence_en": "His palms grew sweaty right before stepping onstage.",
+        "sentence_zh": "上台前那一刻，他的手心直冒汗。",
+        "insight_zh": "画面感瞬间拉近：比“手出汗”更有小说般的真实触感。",
+        "insight_en": "Adds vivid physical immediacy."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "knuckle",
+        "zh": "指关节（精细解剖小词）",
+        "zoom": "10× 骨节特写",
+        "naturalness": "sharp",
+        "scene_zh": "敲门、看医生指明关节位置、紧张握紧",
+        "scene_en": "Knocking, joint pain, or tense grip",
+        "sentence_en": "My knuckles feel stiff in freezing winter wind.",
+        "sentence_zh": "在刺骨的冬风里，我的指关节冻得发僵。",
+        "insight_zh": "精确锁定骨节部位，在看病和细腻动作描写中无可替代。",
+        "insight_en": "Pinpoints the exact joint for medical or tactile precision."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想细腻地描写“上台演讲前，我紧张得手心直冒汗”。",
+        "scenario_en": "Scenario 1: You want to describe getting sweaty hands right before a speech.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！sweaty palms 是英语里最地道、最有画面感的表达。",
+        "feedback_ok_en": "Spot on! 'Sweaty palms' is the vivid native phrase.",
+        "feedback_miss_zh": "再调调焦距：找专门指“手掌心”的那个小词。"
+      }
+    ]
+  }
+}

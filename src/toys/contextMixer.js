@@ -4,6 +4,12 @@ export function renderContextMixer(container, cluster, langMode) {
   let activeIdx = 0;
 
   const isEnOnly = langMode === 'en';
+  const meters = toy.meters || {
+    a_zh: '语气温度 Warmth',
+    a_en: 'Warmth',
+    b_zh: '正式程度 Formality',
+    b_en: 'Formality',
+  };
 
   function highlightReply(reply, word) {
     const clean = word.replace(/[!?.,]+$/, '');
@@ -38,7 +44,7 @@ export function renderContextMixer(container, cluster, langMode) {
         <div class="meter-row">
           <div>
             <div class="meter-label">
-              <span>${isEnOnly ? 'Warmth' : '语气温度 Warmth'}</span>
+              <span>${isEnOnly ? meters.a_en : meters.a_zh}</span>
               <span>${ch.warmth}%</span>
             </div>
             <div class="meter-track">
@@ -47,7 +53,7 @@ export function renderContextMixer(container, cluster, langMode) {
           </div>
           <div>
             <div class="meter-label">
-              <span>${isEnOnly ? 'Formality' : '正式程度 Formality'}</span>
+              <span>${isEnOnly ? meters.b_en : meters.b_zh}</span>
               <span>${ch.formality}%</span>
             </div>
             <div class="meter-track">

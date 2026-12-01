@@ -1,0 +1,142 @@
+{
+  "id": "word",
+  "category": "RU",
+  "ru": "language",
+  "related_rus": ["media", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "word",
+    "phonetic": "/wɜːrd/",
+    "zh": "词 / 话（大词 · 语言锚点）",
+    "en_gloss": "The basic unit of language — covers everyday vocabulary, spoken remarks, and promises.",
+    "zh_gloss": "语言领域最基础的兜底大词：查单词、捎句话、守信用（keep your word）全靠它兜住。",
+    "example": {
+      "en": "Sometimes one exact word does the work of a whole paragraph.",
+      "zh": "有时候一个精准的词，顶得上一整段解释。"
+    }
+  },
+  "micros": [
+    {
+      "word": "slang",
+      "phonetic": "/slæŋ/",
+      "level": 2,
+      "zh": "俚语 / 街头流行词",
+      "tag": "极口语 · 年轻圈层与网络高频",
+      "en_gloss": "Very informal, playful expressions popular within a social group or generation.",
+      "zh_gloss": "鲜活、接地气、更新极快的口语流行词（如 ghost 玩消失、low-key 低调）。",
+      "when_to_use": "跟朋友聊天、看美剧播客、体会鲜活口语。",
+      "when_awkward": "写给客户或导师的正式报告。",
+      "example": {
+        "en": "Internet slang evolves so fast that last year's phrases already feel dated.",
+        "zh": "网络俚语迭代太快，去年的热词今年听着就过时了。"
+      }
+    },
+    {
+      "word": "jargon",
+      "phonetic": "/ˈdʒɑːrɡən/",
+      "level": 2,
+      "zh": "行话 / 专业黑话",
+      "tag": "圈内高效 · 圈外听不懂",
+      "en_gloss": "Specialized terminology used inside a profession that often confuses outsiders.",
+      "zh_gloss": "同行之间省时高效的专业术语，但在外行听来像天书（tech jargon / legal jargon），常带微贬。",
+      "when_to_use": "提醒团队面向用户写文案时“少用内部黑话（cut the jargon）”。",
+      "when_awkward": "指日常小学生都会的基础词。",
+      "example": {
+        "en": "Good documentation explains ideas clearly without burying readers in jargon.",
+        "zh": "好文档会把道理讲透，而不是用一堆行话把读者埋起来。"
+      }
+    },
+    {
+      "word": "euphemism",
+      "phonetic": "/ˈjuːfəmɪzəm/",
+      "level": 3,
+      "zh": "委婉语 / 包装说法",
+      "tag": "替刺耳事实套上温柔外壳",
+      "en_gloss": "A mild, polite phrase substituted for something blunt, harsh, or uncomfortable.",
+      "zh_gloss": "把扎心直白的话包装得柔和好听（比如用 let go / downsize 委婉指代“裁员”）。",
+      "when_to_use": "拆解公关辞令、职场委婉表达、礼貌避讳。",
+      "when_awkward": "直截了当陈述中性客观事实（如“今天 20 度”）。",
+      "example": {
+        "en": "\"Right-sizing the team\" is a classic corporate euphemism for layoffs.",
+        "zh": "“优化团队规模”是典型的企业裁员委婉语。"
+      }
+    }
+  ],
+  "links": {
+    "Others": ["yes", "well"],
+    "RU": ["news", "thought"],
+    "FW": ["but"],
+    "notes_zh": "补齐 language 领域的 RU 锚点：同样是“词”，按「圈层门槛」和「直白程度」就能立刻分清 slang、jargon 与 euphemism。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同语言场合，看同一个普通「词（word）」如何变身为街头俚语、行业黑话或公关委婉语。",
+    "prompt_en": "Switch language registers to see how a plain 'word' turns into slang, jargon, or a euphemism.",
+    "base_intent_zh": "核心对象：不同语境下的词汇形态",
+    "base_intent_en": "Core Subject: How word choice shifts by audience",
+    "meters": {
+      "a_zh": "直白度 Directness",
+      "a_en": "Directness",
+      "b_zh": "圈层门槛 Insider Barrier",
+      "b_en": "Insider Barrier"
+    },
+    "channels": [
+      {
+        "id": "word",
+        "label_zh": "基准 · 通用大白话",
+        "label_en": "Plain Word",
+        "word": "word",
+        "tier": "macro",
+        "warmth": 85,
+        "formality": 15,
+        "prompt_q_en": "Audience: Everyone",
+        "reply_en": "Choose a clear everyday word so anyone can follow immediately.",
+        "reply_zh": "选一个清晰的日常词，让任何人都能立刻听懂。",
+        "tip_zh": "零门槛、最直白：面向大众写作的黄金准则。",
+        "tip_en": "Zero insider barrier — maximum clarity."
+      },
+      {
+        "id": "slang",
+        "label_zh": "街头 · 鲜活俚语",
+        "label_en": "Street Slang",
+        "word": "slang",
+        "tier": "micro",
+        "warmth": 90,
+        "formality": 58,
+        "prompt_q_en": "Audience: Close friends & online chat",
+        "reply_en": "Fresh slang gives casual chat energy, though it ages quickly.",
+        "reply_zh": "鲜活俚语让闲聊更有活力，不过过时也很快。",
+        "tip_zh": "直白又好玩，但对圈外人或长辈有一定理解门槛。",
+        "tip_en": "Vivid and playful, yet tied to a specific generation or circle."
+      },
+      {
+        "id": "jargon",
+        "label_zh": "圈内 · 专业行话",
+        "label_en": "Insider Jargon",
+        "word": "jargon",
+        "tier": "micro",
+        "warmth": 60,
+        "formality": 92,
+        "prompt_q_en": "Audience: Specialists in one field",
+        "reply_en": "Too much technical jargon locks beginners out of the conversation.",
+        "reply_zh": "太多技术行话会把新手直接挡在门外。",
+        "tip_zh": "同行沟通极压缩，但圈层门槛最高。",
+        "tip_en": "Fast among experts, opaque to outsiders."
+      },
+      {
+        "id": "euphemism",
+        "label_zh": "公关 · 委婉包装",
+        "label_en": "Soft Euphemism",
+        "word": "euphemism",
+        "tier": "micro",
+        "warmth": 18,
+        "formality": 74,
+        "prompt_q_en": "Audience: Sensitive HR or PR memo",
+        "reply_en": "A polite euphemism softens bad news without stating it bluntly.",
+        "reply_zh": "礼貌的委婉语能缓和坏消息，但往往藏起了直白的真相。",
+        "tip_zh": "直白度最低：专门用来给刺耳的现实裹一层糖衣。",
+        "tip_en": "Lowest directness — wraps uncomfortable truths in soft language."
+      }
+    ]
+  }
+}

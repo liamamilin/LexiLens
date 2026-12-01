@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 29,
+  "total_clusters": 31,
   "total_rus": 25,
   "clusters": [
     {
@@ -65,6 +65,15 @@
       "status": "evergreen",
       "macro": "group",
       "toy": "direction-compass"
+    },
+    {
+      "id": "hand",
+      "file": "hand.json",
+      "category": "RU",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "hand",
+      "toy": "zoom-lens"
     },
     {
       "id": "job",
@@ -200,6 +209,15 @@
       "status": "evergreen",
       "macro": "waste",
       "toy": "direction-compass"
+    },
+    {
+      "id": "word",
+      "file": "word.json",
+      "category": "RU",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "word",
+      "toy": "context-mixer"
     },
     {
       "id": "increase",

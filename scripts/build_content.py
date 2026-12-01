@@ -1,11 +1,18 @@
 #!/usr/bin/env python3
 """
-Validate all vocabulary clusters against taxonomy.json and generate content/manifest.json.
+Deep-validate all vocabulary clusters against taxonomy.json and generate content/manifest.json.
+Checks:
+  1. Required top-level schema fields & matching filename/id
+  2. Valid category, RU slug, related_rus, and growth status
+  3. Toy internal payload integrity (zoom-lens, direction-compass, logic-switch, context-mixer)
+  4. Cross-cluster links (no broken target IDs)
+  5. No accidental Chinese characters inside English fields
 Usage: python3 scripts/build_content.py
 """
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -19,6 +26,54 @@ VALID_STATUSES = {"seed", "sprout", "evergreen"}
 VALID_TOYS = {"zoom-lens", "direction-compass", "logic-switch", "context-mixer"}
 STAGE_ORDER = {"evergreen": 0, "sprout": 1, "seed": 2}
 CAT_ORDER = {"RU": 0, "SD": 1, "FW": 2, "Others": 3}
+ZH_RE = re.compile(r"[\u4e00-\u9fff]")
+
+
+def scan_english_fields(obj, path: str, fname: str, errors: list[str]) -> None:
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if isinstance(v, str) and (k.endswith("_en") or k in {"en", "en_gloss"}):
+                if ZH_RE.search(v):
+                    errors.append(f"{fname}: Chinese char found in English field {path}.{k}")
+            else:
+                scan_english_fields(v, f"{path}.{k}", fname, errors)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            scan_english_fields(v, f"{path}[{i}]", fname, errors)
+
+
+def validate_toy(toy: dict, fname: str, errors: list[str]) -> None:
+    t = toy.get("type")
+    if t not in VALID_TOYS:
+        errors.append(f"{fname}: unknown toy.type {t!r}")
+        return
+    if t == "zoom-lens":
+        steps = toy.get("steps")
+        if not isinstance(steps, list) or len(steps) < 2:
+            errors.append(f"{fname}: zoom-lens requires >= 2 steps")
+            return
+        levels = {s.get("level") for s in steps}
+        for i, ch in enumerate(toy.get("challenges", [])):
+            if ch.get("target_level") not in levels:
+                errors.append(f"{fname}: zoom-lens challenge[{i}] target_level not in steps")
+    elif t == "direction-compass":
+        if "{verb}" not in toy.get("template_en", "") or "{zh_verb}" not in toy.get("template_zh", ""):
+            errors.append(f"{fname}: direction-compass missing {{verb}} or {{zh_verb}} template placeholder")
+        points = toy.get("points")
+        if not isinstance(points, list) or len(points) < 2:
+            errors.append(f"{fname}: direction-compass requires >= 2 points")
+    elif t == "logic-switch":
+        scenarios = toy.get("scenarios")
+        if not isinstance(scenarios, list) or not scenarios:
+            errors.append(f"{fname}: logic-switch requires >= 1 scenario")
+        else:
+            for i, sc in enumerate(scenarios):
+                if not sc.get("switches"):
+                    errors.append(f"{fname}: logic-switch scenario[{i}] has no switches")
+    elif t == "context-mixer":
+        channels = toy.get("channels")
+        if not isinstance(channels, list) or len(channels) < 2:
+            errors.append(f"{fname}: context-mixer requires >= 2 channels")
 
 
 def main() -> int:
@@ -38,6 +93,7 @@ def main() -> int:
         return 1
 
     errors: list[str] = []
+    parsed: dict[str, tuple[Path, dict]] = {}
     entries: list[dict] = []
 
     for path in cluster_files:
@@ -77,11 +133,13 @@ def main() -> int:
 
         toy = data.get("toy")
         if toy is not None:
-            toy_type = toy.get("type")
-            if toy_type not in VALID_TOYS:
-                errors.append(f"{path.name}: unknown toy.type {toy_type!r}")
+            validate_toy(toy, path.name, errors)
         elif status in {"sprout", "evergreen"}:
             errors.append(f"{path.name}: status={status!r} requires a 'toy' configuration")
+
+        scan_english_fields(data, "", path.name, errors)
+        if cid:
+            parsed[cid] = (path, data)
 
         entries.append(
             {
@@ -94,6 +152,14 @@ def main() -> int:
                 "toy": toy.get("type") if isinstance(toy, dict) else None,
             }
         )
+
+    # Cross-link integrity check
+    for cid, (path, data) in parsed.items():
+        links = data.get("links") or {}
+        for cat in ("RU", "SD", "FW", "Others"):
+            for target in links.get(cat, []):
+                if target not in parsed:
+                    errors.append(f"{path.name}: broken link {cat} -> {target!r}")
 
     if errors:
         print("Content validation FAILED:", file=sys.stderr)
@@ -110,7 +176,7 @@ def main() -> int:
         "clusters": entries,
     }
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"OK: Validated {len(entries)} clusters across {len(valid_rus) - 1} RUs -> {MANIFEST_PATH}")
+    print(f"OK: Deep-validated {len(entries)} clusters across {len(valid_rus) - 1} RUs -> {MANIFEST_PATH}")
     return 0
 
 
