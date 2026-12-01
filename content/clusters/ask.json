@@ -1,0 +1,172 @@
+{
+  "id": "ask",
+  "category": "SD",
+  "ru": "language",
+  "related_rus": ["relationships", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "ask",
+    "phonetic": "/æsk/",
+    "zh": "问 / 请求（大词 · 提问动作原点）",
+    "en_gloss": "Put a question to someone or make a request — the universal everyday anchor.",
+    "zh_gloss": "提问与请教最通用的大词：问路（ask for directions）、提个问题（ask a question），日常永远先用 ask。",
+    "example": {
+      "en": "Never hesitate to ask if a rule feels unclear.",
+      "zh": "如果哪条规则觉得不清楚，随时尽管开口问。"
+    }
+  },
+  "micros": [
+    {
+      "word": "inquire",
+      "phonetic": "/ɪnˈkwaɪər/",
+      "level": 2,
+      "zh": "礼貌询问 / 正式打听",
+      "tag": "书面礼貌 · 订房/求职/客服咨询",
+      "en_gloss": "Ask politely and formally for information — common in emails, travel, and customer care.",
+      "zh_gloss": "比 ask 更客气正式，适合发邮件问职位空缺、酒店有没有房间、博物馆开放时间（I'm writing to inquire about...）。",
+      "when_to_use": "商务咨询邮件、酒店前台询问、官方调研。",
+      "when_awkward": "问室友“晚饭想吃啥”。",
+      "example": {
+        "en": "I'm writing to inquire about weekend hours at the botanical garden.",
+        "zh": "我写信是想礼貌咨询一下植物园周末的开放时间。"
+      }
+    },
+    {
+      "word": "probe",
+      "phonetic": "/proʊb/",
+      "level": 2,
+      "zh": "深入探询 / 追根究底",
+      "tag": "像探针一样往深处挖 · 访谈与调研高频",
+      "en_gloss": "Ask careful, targeted follow-up questions to uncover hidden details or root causes.",
+      "zh_gloss": "不是随口一问，而是像医生或深度记者一样层层追问到核心真相（probe deeper 深入挖掘）。",
+      "when_to_use": "用户深度访谈、排查根因、记者追问关键细节。",
+      "when_awkward": "问路去最近的地铁站。",
+      "example": {
+        "en": "User researchers probe gently past surface answers to find real habits.",
+        "zh": "用户研究员会温和地顺着表面回答往深处探询，找出真实习惯。"
+      }
+    },
+    {
+      "word": "grill",
+      "phonetic": "/ɡrɪl/",
+      "level": 2,
+      "zh": "连珠炮般拷问 / 尖锐盘问",
+      "tag": "像在烤架上炙烤 · 压迫感极强",
+      "en_gloss": "Question someone relentlessly and sharply, like putting them over a hot grill.",
+      "zh_gloss": "画面感绝了！原意是“烧烤”，引申为记者、家长或投资人连珠炮式地把人架在火上烤着追问（grill someone about...）。",
+      "when_to_use": "新闻发布会尖锐拷问、晚归被父母盘问、严苛答辩。",
+      "when_awkward": "友好温和的咖啡馆破冰聊天。",
+      "example": {
+        "en": "Reporters grilled the spokesperson over the delayed safety report.",
+        "zh": "记者们就延迟发布的安全报告对发言人展开了尖锐拷问。"
+      }
+    },
+    {
+      "word": "interrogate",
+      "phonetic": "/ɪnˈterəɡeɪt/",
+      "level": 3,
+      "zh": "审讯式盘查",
+      "tag": "最高压迫 · 警局或强权力不对等",
+      "en_gloss": "Question someone aggressively and formally, typically in custody or investigation.",
+      "zh_gloss": "警匪剧里关在审讯室打着强光盘问嫌疑人的词；日常用来幽默吐槽朋友“别审讯我了（Stop interrogating me!）”。",
+      "when_to_use": "侦探小说、严肃调查、幽默吐槽对方盘问太细。",
+      "when_awkward": "正经邀请导师或同事喝咖啡请教。",
+      "example": {
+        "en": "Wait — are we having a casual chat, or are you trying to interrogate me?",
+        "zh": "等等——咱们是在闲聊，还是你在审讯我啊？"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["tone", "word"],
+    "SD": ["explain", "argue"],
+    "FW": ["say-tell", "rel-who"],
+    "Others": ["got-it", "excuse-me"],
+    "notes_zh": "提问的压迫感逐级攀升：礼貌发邮件问（inquire）→ 日常开口问（ask）→ 深度追挖（probe）→ 架在火上拷问（grill）→ 审讯式盘查（interrogate）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种“问问题”的火候档位，感受从客气咨询（inquire）一路升温到审讯盘查（interrogate）的压迫感。",
+    "prompt_en": "Flip through 5 questioning intensities — from polite 'inquire' to intense 'interrogate'.",
+    "base_intent_zh": "核心意图：向对方提出问题以获取信息或真相",
+    "base_intent_en": "Core Intent: Asking questions to uncover information",
+    "meters": {
+      "a_zh": "礼貌缓冲度 Politeness",
+      "a_en": "Politeness",
+      "b_zh": "追问压迫度 Pressure",
+      "b_en": "Pressure"
+    },
+    "channels": [
+      {
+        "id": "inquire",
+        "label_zh": "客气 · 正式书面咨询",
+        "label_en": "Polite Inquiry",
+        "word": "inquire",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 15,
+        "prompt_q_en": "Context: Emailing a museum or hotel",
+        "reply_en": "I'm writing to inquire whether Saturday workshop seats are still open.",
+        "reply_zh": "写信礼貌咨询一下，周六的工作坊是否还有空位。",
+        "tip_zh": "礼貌度最高、压迫感最低，商务和官方咨询首选。",
+        "tip_en": "Maximum courtesy, zero pressure."
+      },
+      {
+        "id": "ask",
+        "label_zh": "基准 · 日常随口问",
+        "label_en": "Everyday Ask",
+        "word": "ask",
+        "tier": "macro",
+        "warmth": 75,
+        "formality": 30,
+        "prompt_q_en": "Context: Asking a coworker across the desk",
+        "reply_en": "Can I ask how you handled the mobile layout on that card?",
+        "reply_zh": "能问一下那张卡片的移动端布局你是怎么处理的吗？",
+        "tip_zh": "万能自然大词，日常沟通最舒服。",
+        "tip_en": "Warm, direct everyday default."
+      },
+      {
+        "id": "probe",
+        "label_zh": "深入 · 探询底层原因",
+        "label_en": "Careful Probing",
+        "word": "probe",
+        "tier": "micro",
+        "warmth": 60,
+        "formality": 62,
+        "prompt_q_en": "Context: User research interview",
+        "reply_en": "Let's probe a bit deeper into why people abandon the form on step two.",
+        "reply_zh": "我们往深处探询一下，看看大家为什么总在第二步放弃填写。",
+        "tip_zh": "理性且有穿透力，带着研究精神一层层往下问。",
+        "tip_en": "Thoughtful, diagnostic follow-up questioning."
+      },
+      {
+        "id": "grill",
+        "label_zh": "尖锐 · 架在火上拷问",
+        "label_en": "Sharp Grilling",
+        "word": "grill",
+        "tier": "micro",
+        "warmth": 22,
+        "formality": 88,
+        "prompt_q_en": "Context: Live press conference or tough defense",
+        "reply_en": "Panelists began to grill the founder over missing safety tests.",
+        "reply_zh": "评审团开始就缺失的安全测试对创始人展开连珠炮拷问。",
+        "tip_zh": "火药味和紧迫感骤升，像在烧烤架上被轮番追问。",
+        "tip_en": "Relentless, rapid-fire questioning under heat."
+      },
+      {
+        "id": "interrogate",
+        "label_zh": "高压 · 审讯式盘查",
+        "label_en": "Full Interrogation",
+        "word": "interrogate",
+        "tier": "micro",
+        "warmth": 8,
+        "formality": 98,
+        "prompt_q_en": "Context: Police custody (or teasing a nosy friend)",
+        "reply_en": "Relax — I'm just curious, not trying to interrogate you!",
+        "reply_zh": "放轻松——我只是好奇问问，可不是在审讯你！",
+        "tip_zh": "压迫感满格：除非在侦探剧或开玩笑，否则别用来形容普通交流。",
+        "tip_en": "Maximum pressure — reserved for investigations or teasing."
+      }
+    ]
+  }
+}

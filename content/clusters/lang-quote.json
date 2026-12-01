@@ -1,0 +1,160 @@
+{
+  "id": "lang-quote",
+  "category": "FW",
+  "ru": "language",
+  "related_rus": ["media", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "according to / in other words / namely",
+    "phonetic": "/əˈkɔːrdɪŋ tuː · ɪn ˈʌðər wɜːrdz · ˈneɪmli/",
+    "zh": "引述与改述三剑客（据……/换句话说/即）",
+    "en_gloss": "Three discourse hinges that cite sources cleanly, rephrase tough ideas, and name specifics.",
+    "zh_gloss": "让演讲和写作瞬间显专业的三个连接骨架：引用外部来源用 **according to**（绝不说 according to me ❌），换大白话再讲一遍用 **in other words**，精确点名列举用 **namely**。",
+    "example": {
+      "en": "According to linguists, nuance matters — in other words, two words, namely 'say' and 'tell', follow strict slots.",
+      "zh": "据语言学家研究，微差至关重要——换句话说，也就是 say 和 tell 这两个词各有严格坑位。"
+    }
+  },
+  "micros": [
+    {
+      "word": "according to",
+      "phonetic": "/əˈkɔːrdɪŋ tuː/",
+      "level": 2,
+      "zh": "according to · 根据外部来源（绝不接 me！）",
+      "tag": "引用数据/报告/他人观点",
+      "en_gloss": "Attributes a fact or claim to an external source — never say 'according to me' ❌.",
+      "zh_gloss": "超级高频错区：according to 只能引述**别人或外部报告**（according to the survey），说自己的观点要用 **in my opinion**！",
+      "when_to_use": "引用新闻、研究报告、同事说法、天气预报。",
+      "when_awkward": "说 according to me / according to my opinion ❌。",
+      "example": {
+        "en": "According to the validator, all 100 clusters passed without errors.",
+        "zh": "根据校验脚本结果，全部 100 个词簇均零错误通过。"
+      }
+    },
+    {
+      "word": "in other words",
+      "phonetic": "/ɪn ˈʌðər wɜːrdz/",
+      "level": 2,
+      "zh": "in other words · 换句话说（降维翻译）",
+      "tag": "把术语翻成大白话 · 帮听众秒懂",
+      "en_gloss": "Restates a complex or formal point in simpler, clearer everyday words.",
+      "zh_gloss": "刚刚抛完一个专业概念，怕听众没跟上，用一句 In other words 接一段大白话解释，沟通体验瞬间翻倍。",
+      "when_to_use": "解释技术原理、总结对方隐晦表达的真正意思。",
+      "when_awkward": "直接引入一个完全不相关的全新话题。",
+      "example": {
+        "en": "The engine decouples data from UI — in other words, adding words needs zero code.",
+        "zh": "这套引擎把数据和界面解耦了——换句话说，加新词完全不用写代码。"
+      }
+    },
+    {
+      "word": "namely",
+      "phonetic": "/ˈneɪmli/",
+      "level": 2,
+      "zh": "namely · 具体来说就是 / 即",
+      "tag": "精准点名 · 不留模糊余地",
+      "en_gloss": "Identifies the exact item, person, or reason you just mentioned in general.",
+      "zh_gloss": "和 for example（只举其中一两个例子）不同，namely 是把前面说的“全部具体成员”精确点名亮出来。",
+      "when_to_use": "点名刚才提到的“两个原因”分别是哪两个。",
+      "when_awkward": "只是随便挑众多例子里的一个（随便举例用 such as / for example）。",
+      "example": {
+        "en": "One rule fixes both slips — namely, check whether a person follows the verb.",
+        "zh": "一条规则就能同时修好两个口误——具体来说，就是看动词后面跟不跟人。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["word", "story", "tone"],
+    "SD": ["explain", "praise"],
+    "FW": ["say-tell", "why-mind"],
+    "notes_zh": "记住写作防错金律：1) 引用别说 according to me，用 in my view；2) 大白话重述用 in other words；3) 全部点名用 namely（别用成 such as）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动引述与解释开关，体会「引用外源（according to）」「换白话重述（in other words）」与「精准点名（namely）」的分工。",
+    "prompt_en": "Flip between 'according to' (cite source), 'in other words' (rephrase simply), and 'namely' (pinpoint exact items).",
+    "scenarios": [
+      {
+        "ru": "language",
+        "ru_zh": "清晰表达 · 引述/重述/点名",
+        "clause_a_en": "Pick the discourse hinge that matches your rhetorical move:",
+        "clause_a_zh": "根据你想做的表达动作，选出最精准的逻辑连接：",
+        "switches": [
+          {
+            "word": "according to",
+            "tier": "macro",
+            "clause_b_en": "According to recent studies, spaced play beats cramming by a wide margin.",
+            "clause_b_zh": "根据近期研究，间隔把玩的学习效果大幅胜过考前突击（引用外部证据）。",
+            "tilt": -45,
+            "relation_zh": "引用外部来源（绝不接 me）",
+            "relation_en": "Cite External Source",
+            "nuance_zh": "把权威性借自外部报告或他人；说自己看法请用 in my opinion。",
+            "nuance_en": "Cites outside evidence — never say 'according to me'."
+          },
+          {
+            "word": "in other words",
+            "tier": "micro",
+            "clause_b_en": "In other words, drag the slider once and the whole grammar rule clicks.",
+            "clause_b_zh": "换句话说，拖动一次滑块，整条语法规则就通了（大白话重述）。",
+            "tilt": 0,
+            "relation_zh": "换白话解释（in other words）",
+            "relation_en": "Plain-English Rephrase",
+            "nuance_zh": "把抽象术语翻译成谁都听得懂的人话，最体贴读者的连接词。",
+            "nuance_en": "Translates jargon into instant everyday clarity."
+          },
+          {
+            "word": "namely",
+            "tier": "micro",
+            "clause_b_en": "Two features drive retention — namely, instant feedback and real context.",
+            "clause_b_zh": "有两个特性决定留存——具体就是即时反馈与真实语境（精确点名）。",
+            "tilt": 46,
+            "relation_zh": "精确点名全列出（namely）",
+            "relation_en": "Pinpoint Exact Items",
+            "nuance_zh": "前面说“两个特性”，namely 后面不多不少刚好点出那两个。",
+            "nuance_en": "Names the exact set promised — unlike open-ended 'such as'."
+          }
+        ]
+      },
+      {
+        "ru": "media",
+        "ru_zh": "新闻与分析 · 精准归因",
+        "clause_a_en": "Watch how journalists use the exact same three hinges:",
+        "clause_a_zh": "看新闻和分析报道里如何用这三个词把逻辑立住：",
+        "switches": [
+          {
+            "word": "according to",
+            "tier": "macro",
+            "clause_b_en": "According to port officials, ferry service will resume after the gale.",
+            "clause_b_zh": "据港口官员表示，狂风过后渡轮服务将恢复。",
+            "tilt": -42,
+            "relation_zh": "新闻信源归因",
+            "relation_en": "Source Attribution",
+            "nuance_zh": "新闻报道标配：明确交代消息是谁说的，守住客观边界。",
+            "nuance_en": "Standard journalistic attribution."
+          },
+          {
+            "word": "in other words",
+            "tier": "micro",
+            "clause_b_en": "In other words, ticket prices will stay flat despite higher fuel costs.",
+            "clause_b_zh": "换句话说，尽管燃料成本上升，票价仍将保持不变。",
+            "tilt": 0,
+            "relation_zh": "替读者划出结论",
+            "relation_en": "Bottom-Line Translation",
+            "nuance_zh": "帮读者从复杂政策声明里提炼出一句人话结论。",
+            "nuance_en": "Extracts the practical takeaway for readers."
+          },
+          {
+            "word": "namely",
+            "tier": "micro",
+            "clause_b_en": "Only one route faces delays — namely, the outer island crossing.",
+            "clause_b_zh": "只有一条航线面临延误——即外岛渡口线。",
+            "tilt": 44,
+            "relation_zh": "精确锁定唯一对象",
+            "relation_en": "Exact Identification",
+            "nuance_zh": "不留悬念，直接锁定是哪一条线。",
+            "nuance_en": "Eliminates ambiguity by naming the sole item."
+          }
+        ]
+      }
+    ]
+  }
+}

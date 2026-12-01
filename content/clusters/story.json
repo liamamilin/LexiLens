@@ -1,0 +1,144 @@
+{
+  "id": "story",
+  "category": "RU",
+  "ru": "language",
+  "related_rus": ["media", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "story",
+    "phonetic": "/ˈstɔːri/",
+    "zh": "故事（大词 · 叙事锚点）",
+    "en_gloss": "Any connected account of real or imagined events — also a news report or personal experience.",
+    "zh_gloss": "叙事与沟通里最通用的大词：讲故事（tell a story）、背后原委（the whole story），新闻报道也叫 news story。",
+    "example": {
+      "en": "A concrete story makes an abstract rule stick in memory immediately.",
+      "zh": "一个具体的故事能让抽象规则立刻印在记忆里。"
+    }
+  },
+  "micros": [
+    {
+      "word": "anecdote",
+      "phonetic": "/ˈænɪkdoʊt/",
+      "level": 2,
+      "zh": "小趣闻 / 亲身小故事",
+      "tag": "真实简短 · 演讲破冰神技",
+      "en_gloss": "A brief, engaging true story about a real person or incident used to illustrate a point.",
+      "zh_gloss": "演讲或写文章开头最爱用的“两分钟真实小插曲”：不宏大、有烟火气，立刻把干巴巴的道理讲活。",
+      "when_to_use": "演讲开场、面试举真实小例子、聊天讲趣事。",
+      "when_awkward": "严谨的统计学大样本实验报告（“个案趣闻不能当大样本证据”常说 anecdotal evidence）。",
+      "example": {
+        "en": "She opened her talk with a funny anecdote about ordering sea bass abroad.",
+        "zh": "她用一段在国外点海鲈鱼的有趣小插曲开启了演讲。"
+      }
+    },
+    {
+      "word": "metaphor",
+      "phonetic": "/ˈmetəfɔːr/",
+      "level": 2,
+      "zh": "隐喻 / 比喻",
+      "tag": "不用 like/as · 直接把 A 当作 B",
+      "en_gloss": "Describing one idea directly in terms of another (e.g., 'burnout', 'tunnel vision').",
+      "zh_gloss": "语言最迷人的引擎：不说“就像相机镜头一样”，而直接说“语义缩放镜（Zoom Lens）”——把抽象概念瞬间变成看得见的画面！",
+      "when_to_use": "解释复杂概念、分析诗歌与产品命名。",
+      "when_awkward": "把带 like/as 的明喻（simile，如 as quiet as a mouse）混为一谈。",
+      "example": {
+        "en": "A 'living garden' is a clear metaphor for a website that grows cluster by cluster.",
+        "zh": "“生长的花园”是一个再清晰不过的隐喻，形容按词簇持续生长的网站。"
+      }
+    },
+    {
+      "word": "cliché",
+      "phonetic": "/kliːˈʃeɪ/",
+      "level": 3,
+      "zh": "陈词滥调 / 俗套老梗",
+      "tag": "法语借词 · 用烂了失去感染力",
+      "en_gloss": "A phrase or plot line so overused that it has lost its original punch and freshness.",
+      "zh_gloss": "曾经很妙但被所有人抄烂了的套话（如“think outside the box”或电影最后必剪红蓝线拆炸弹），写作大忌。",
+      "when_to_use": "提醒删掉空洞套话、吐槽老套剧情。",
+      "when_awkward": "夸赞一段极有新意、让人耳目一新的文字。",
+      "example": {
+        "en": "Cut empty clichés like 'think outside the box' and show a real example instead.",
+        "zh": "删掉“跳出框框思考”这种空洞陈词滥调，直接举一个真实例子。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["word", "tone", "news"],
+    "SD": ["explain", "praise"],
+    "FW": ["lang-quote", "say-tell"],
+    "notes_zh": "打磨表达质感必备四件套：一句陈述（statement）→ 完整叙事（story）→ 真实小插曲（anecdote）→ 画面隐喻（metaphor），同时坚决避开陈词滥调（cliché）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动叙事焦距，从平铺直叙的「陈述（statement）」拉近到「故事（story）」，再特写到演讲王牌「真实小插曲」与「画面隐喻」。",
+    "prompt_en": "Zoom the narrative lens from a flat 'statement' to a 'story', a crisp 'anecdote', and a vivid 'metaphor'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "statement",
+        "zh": "平铺陈述（干货结论）",
+        "zoom": "0.5× 抽象结论",
+        "naturalness": "broad",
+        "scene_zh": "只有干巴巴的论点或公告，还没有画面",
+        "scene_en": "Plain assertion without narrative",
+        "sentence_en": "A plain statement tells people a rule, but rarely makes them feel it.",
+        "sentence_zh": "平铺直叙的陈述能告诉人一条规则，却很难让人真切感受到它。",
+        "insight_zh": "信息清晰但缺少体温，容易左耳进右耳出。",
+        "insight_en": "Clear data, low emotional stickiness."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "story",
+        "zh": "故事（大词锚点）",
+        "zoom": "1× 标准叙事",
+        "naturalness": "natural",
+        "scene_zh": "有起因、经过、转折的完整叙事",
+        "scene_en": "Connected events with arc and meaning",
+        "sentence_en": "Every memorable brand or lesson starts with a human story.",
+        "sentence_zh": "每一个令人难忘的品牌或课程，都始于一个人的故事。",
+        "insight_zh": "最强大的叙事锚点，天然带起承转合。",
+        "insight_en": "Universal anchor carrying arc and emotion."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "anecdote",
+        "zh": "真实小插曲（两分钟破冰）",
+        "zoom": "3× 演讲特写",
+        "naturalness": "sharp",
+        "scene_zh": "用一两分钟真实小趣事立刻证明一个大观点",
+        "scene_en": "Brief, true illustrative story",
+        "sentence_en": "One vivid anecdote from real life beats ten abstract slides.",
+        "sentence_zh": "一个来自真实生活的鲜活小故事，胜过十页抽象 PPT。",
+        "insight_zh": "演讲与写作救星：短小精悍、真实可信。",
+        "insight_en": "Compact, true-life proof that hooks listeners fast."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "metaphor",
+        "zh": "隐喻（高浓缩画面）",
+        "zoom": "10× 意象凝练",
+        "naturalness": "sharp",
+        "scene_zh": "用一句话把抽象原理借具象事物直接点破",
+        "scene_en": "Compressed visual bridge between ideas",
+        "sentence_en": "Calling vocabulary a growing garden is a metaphor people grasp instantly.",
+        "sentence_zh": "把词汇比作生长的花园，是一个让人一听就懂的隐喻。",
+        "insight_zh": "语言浓缩度最高：用一个熟悉画面瞬间照亮陌生概念。",
+        "insight_en": "Maximum compression — illuminates the abstract in one image."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想在文章开头放一个“两分钟真实发生过的趣味小插曲”，用来引出后面的道理，这叫什么？",
+        "scenario_en": "Scenario 1: You want to open your talk with a brief, true little incident to illustrate your main point.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准命中！短小精悍的真实小故事就叫 anecdote。",
+        "feedback_ok_en": "Spot on! A brief, real illustrative story is an 'anecdote'.",
+        "feedback_miss_zh": "再调调焦距：比完整宏大 story 更短小真实，专用于举例破冰。"
+      }
+    ]
+  }
+}

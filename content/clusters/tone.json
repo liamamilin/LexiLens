@@ -1,0 +1,145 @@
+{
+  "id": "tone",
+  "category": "RU",
+  "ru": "language",
+  "related_rus": ["psychology", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "tone",
+    "phonetic": "/toʊn/",
+    "zh": "语气 / 口吻（大词 · 话语情绪锚点）",
+    "en_gloss": "The emotional attitude carried by your voice or writing — often louder than the words themselves.",
+    "zh_gloss": "语言表达里决定听感的最核心大词：同样一句话，语气不对（wrong tone）就会显得生硬，定调子（set the tone）全靠它。",
+    "example": {
+      "en": "Watch your tone in text messages — without voice, short replies sound cold.",
+      "zh": "发文字消息时留意一下语气——没有声音衬托，太短的回复听着会冷冰冰的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "nuance",
+      "phonetic": "/ˈnuːɑːns/",
+      "level": 2,
+      "zh": "微妙差别 / 弦外之音",
+      "tag": "高阶语感 · 一毫之差味道全变",
+      "en_gloss": "A subtle shade of meaning, feeling, or expression that makes communication precise.",
+      "zh_gloss": "LexiLens 整个项目打磨的核心就是 nuance：两个词字典意思差不多，但这一丝丝温度、正式度或边界的微妙差别就是灵魂。",
+      "when_to_use": "讨论近义词微差、夸赞分析细腻有层次。",
+      "when_awkward": "把明显截然相反的错误（如“黑 vs 白”）叫 nuance。",
+      "example": {
+        "en": "Interactive toys let you feel every tiny nuance between macro and micro words.",
+        "zh": "交互玩具能让你亲手摸到大小词之间每一丝微妙差别。"
+      }
+    },
+    {
+      "word": "sarcasm",
+      "phonetic": "/ˈsɑːrkæzəm/",
+      "level": 2,
+      "zh": "反讽 / 阴阳怪气",
+      "tag": "正话反说 · 带刺的讽刺",
+      "en_gloss": "Saying the opposite of what you mean in a sharp, mocking way to sting or tease.",
+      "zh_gloss": "嘴上说“Great job!”，语气拉长其实在吐槽“搞砸了吧”。和善意的幽默（humor）不同，sarcasm 往往带刺，跨文化极易翻车！",
+      "when_to_use": "识破英剧美剧里的正话反说、提醒邮件里少用反讽。",
+      "when_awkward": "夸人真诚幽默风趣时用 sarcasm（那叫 wit / humor）。",
+      "example": {
+        "en": "Sarcasm rarely translates well over Slack — write what you actually mean.",
+        "zh": "反讽在工作聊天软件里极容易翻车——直接把真实意思写清楚更好。"
+      }
+    },
+    {
+      "word": "subtext",
+      "phonetic": "/ˈsʌbtekst/",
+      "level": 3,
+      "zh": "潜台词（字里行间的真正意图）",
+      "tag": "嘴上没明说 · 听众都听懂的弦外之意",
+      "en_gloss": "The unspoken underlying message hidden beneath the literal surface words.",
+      "zh_gloss": "字面（text）下面藏着的那层真实意思（sub-text）：比如嘴上说“你确定现在要改吗？”，潜台词是“我觉得这很冒险”。",
+      "when_to_use": "分析电影对白、读懂职场邮件弦外之音。",
+      "when_awkward": "看数学公式或说明书（说明书没有潜台词）。",
+      "example": {
+        "en": "The surface reply sounded polite, yet the subtext was a clear refusal.",
+        "zh": "表面回复听起来很礼貌，但潜台词是明确的拒绝。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["word", "story"],
+    "SD": ["explain", "praise", "ask"],
+    "FW": ["say-tell", "lang-quote"],
+    "Others": ["yes", "well"],
+    "notes_zh": "听懂英语不只看字面：从表层声音（voice）聚焦到语气（tone），再拆出微差（nuance）和字面底下的潜台词（subtext）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动语言显微镜，从最表层的「嗓音（voice）」拉近到「语气（tone）」，再看穿「微妙差别」与字面底下的「潜台词」。",
+    "prompt_en": "Zoom the linguistic lens from surface 'voice' to 'tone', fine 'nuance', and hidden 'subtext'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "voice",
+        "zh": "声音 / 腔调（物理广角）",
+        "zoom": "0.5× 声学表层",
+        "naturalness": "broad",
+        "scene_zh": "音量大小、音色好听、也指表达立场（find one's voice）",
+        "scene_en": "Physical sound or personal style of expression",
+        "sentence_en": "Keep your voice steady even when answering tough questions.",
+        "sentence_zh": "哪怕回答尖锐问题时，也要让自己的声音保持平稳。",
+        "insight_zh": "最外层的物理声音载体，还没进入文字背后的态度层面。",
+        "insight_en": "The physical sound and personal medium before attitude."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "tone",
+        "zh": "语气 / 口吻（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "把控邮件礼貌度、说话别太冲、文章整体基调",
+        "scene_en": "Overall attitude in speech or writing",
+        "sentence_en": "Warm opening lines set a collaborative tone for the whole email.",
+        "sentence_zh": "温暖的开场白能为整封邮件定下协作共赢的基调。",
+        "insight_zh": "最实用的沟通锚点：决定对方读完你是觉得舒服还是被冒犯。",
+        "insight_en": "Universal anchor for emotional color in communication."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "nuance",
+        "zh": "微妙差别（高精微调）",
+        "zoom": "3× 微差特写",
+        "naturalness": "sharp",
+        "scene_zh": "分辨近义词在温度、分寸或轻重上的细微差异",
+        "scene_en": "Fine shade of meaning or tone",
+        "sentence_en": "Catching one tiny nuance turns textbook English into living English.",
+        "sentence_zh": "抓住哪怕一丝微妙差别，就能把课本英语变成活生生的英语。",
+        "insight_zh": "高阶表达的秘密武器：精准就在这 5% 的微差里。",
+        "insight_en": "Precision lives in that subtle 5% difference."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "subtext",
+        "zh": "潜台词（字面以下深层）",
+        "zoom": "10× X光透视",
+        "naturalness": "sharp",
+        "scene_zh": "读懂对方嘴上没明说、但真正想表达的隐含意图",
+        "scene_en": "Unspoken meaning beneath the surface words",
+        "sentence_en": "Good actors play the subtext rather than shouting the literal words.",
+        "sentence_zh": "好演员演的是字面底下的潜台词，而不是光大声念台词。",
+        "insight_zh": "穿透文字表面的 X 光：看懂真正发生了什么。",
+        "insight_en": "X-ray vision for what is meant without being said."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：同事表面回了一句“有意思的想法”，但你听出了他其实觉得这方案不靠谱——那种没明说的弦外之意叫什么？",
+        "scenario_en": "Scenario 1: A colleague replies 'Interesting idea' politely, yet clearly means 'I doubt this works.'",
+        "target_level": 3,
+        "feedback_ok_zh": "太准了！藏在字面（text）底下的真实意图就是 subtext。",
+        "feedback_ok_en": "Spot on! The unspoken message beneath the words is 'subtext'.",
+        "feedback_miss_zh": "往最深层那一档拉：找字面以下那层没说出口的意思。"
+      }
+    ]
+  }
+}

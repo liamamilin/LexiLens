@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 108,
+  "total_clusters": 115,
   "total_rus": 25,
   "clusters": [
     {
@@ -364,6 +364,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "story",
+      "file": "story.json",
+      "category": "RU",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "story",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "stress",
       "file": "stress.json",
       "category": "RU",
@@ -388,6 +397,15 @@
       "ru": "mind",
       "status": "evergreen",
       "macro": "thought",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "tone",
+      "file": "tone.json",
+      "category": "RU",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "tone",
       "toy": "zoom-lens"
     },
     {
@@ -443,6 +461,15 @@
       "status": "evergreen",
       "macro": "argue",
       "toy": "direction-compass"
+    },
+    {
+      "id": "ask",
+      "file": "ask.json",
+      "category": "SD",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "ask",
+      "toy": "context-mixer"
     },
     {
       "id": "breathe",
@@ -514,6 +541,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "exercise",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "explain",
+      "file": "explain.json",
+      "category": "SD",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "explain",
       "toy": "direction-compass"
     },
     {
@@ -622,6 +658,15 @@
       "ru": "learning",
       "status": "evergreen",
       "macro": "practice",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "praise",
+      "file": "praise.json",
+      "category": "SD",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "praise",
       "toy": "direction-compass"
     },
     {
@@ -805,6 +850,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "lang-quote",
+      "file": "lang-quote.json",
+      "category": "FW",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "according to / in other words / namely",
+      "toy": "logic-switch"
+    },
+    {
       "id": "learn-prep",
       "file": "learn-prep.json",
       "category": "FW",
@@ -838,6 +892,15 @@
       "ru": "relationships",
       "status": "evergreen",
       "macro": "who / whose / whom",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "say-tell",
+      "file": "say-tell.json",
+      "category": "FW",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "say / tell / speak / talk",
       "toy": "logic-switch"
     },
     {

@@ -1,0 +1,106 @@
+{
+  "id": "praise",
+  "category": "SD",
+  "ru": "language",
+  "related_rus": ["relationships", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "praise",
+    "phonetic": "/preɪz/",
+    "zh": "赞扬 / 夸奖（大词 · 肯定表达原点）",
+    "en_gloss": "Express warm approval or admiration for someone's work or character.",
+    "zh_gloss": "表达认可与称赞最通用的大词：高度赞扬（praise highly）、值得夸奖，日常与书面都稳妥。",
+    "example": {
+      "en": "Teachers who praise effort rather than talent build braver learners.",
+      "zh": "夸奖努力而非天赋的老师，能培养出更勇敢的学习者。"
+    }
+  },
+  "micros": [
+    {
+      "word": "compliment",
+      "phonetic": "/ˈkɒmplɪmənt/",
+      "level": 2,
+      "zh": "嘴甜礼貌地夸赞（细节/穿着/作品）",
+      "tag": "日常社交 · 真诚夸一个小细节",
+      "en_gloss": "Say something nice and genuine about someone's outfit, skill, or thoughtful detail.",
+      "zh_gloss": "日常拉近距离最自然的小赞美：夸朋友衬衫好看、夸这顿鲈鱼煎得太嫩（注意拼写中间是 -i-，补充互补才是 complement！）。",
+      "when_to_use": "见面夸穿搭、吃完饭夸主厨手艺、同事汇报干脆。",
+      "when_awkward": "把阿谀奉承或宏大历史功绩叫 compliment。",
+      "example": {
+        "en": "She complimented his clean typography before offering one small tweak.",
+        "zh": "在提一个小修改建议前，她先真诚夸赞了他清爽的排版。"
+      }
+    },
+    {
+      "word": "flatter",
+      "phonetic": "/ˈflætər/",
+      "level": 2,
+      "zh": "奉承 / 刻意捧人（略带讨好或过誉）",
+      "tag": "小心过度 · 听着爽但未必全信",
+      "en_gloss": "Praise someone excessively or insincerely to win favor — or make someone look good.",
+      "zh_gloss": "带着讨好目的的过度吹捧；不过口语里被夸得不好意思时，反过来说 **I'm flattered!**（你过奖了 / 真是太抬举我了！）超级地道！",
+      "when_to_use": "指出有人拍马屁、或谦虚回应过誉赞美（I'm flattered）。",
+      "when_awkward": "真心夸父母或好友时说 I want to flatter you ❌（冒犯！）。",
+      "example": {
+        "en": "Don't flatter him too much, though I'll admit the demo really flew.",
+        "zh": "别太吹捧他了，不过我得承认这个演示确实跑得飞快。"
+      }
+    },
+    {
+      "word": "acknowledge",
+      "phonetic": "/əkˈnɒlɪdʒ/",
+      "level": 2,
+      "zh": "正式认可 / 公开致谢功劳",
+      "tag": "职场格局 · 看见幕后贡献",
+      "en_gloss": "Formally recognize someone's contribution, effort, or a difficult truth.",
+      "zh_gloss": "不是泛泛吹彩虹屁，而是庄重地“看见并点名认可”对方的真实付出（acknowledge her behind-the-scenes work），极显格局。",
+      "when_to_use": "项目上线致谢幕后队友、承认客观困难。",
+      "when_awkward": "随口夸朋友新剪的刘海。",
+      "example": {
+        "en": "Great leaders always acknowledge quiet behind-the-scenes effort.",
+        "zh": "好领导总能看见并公开认可那些默默付出的幕后努力。"
+      }
+    },
+    {
+      "word": "applaud",
+      "phonetic": "/əˈplɔːd/",
+      "level": 2,
+      "zh": "鼓掌喝彩 / 由衷力挺",
+      "tag": "公开热烈 · 对勇气与突破喝彩",
+      "en_gloss": "Clap hands or express strong public admiration for a bold, admirable move.",
+      "zh_gloss": "不仅指剧场里的真鼓掌，更常用于公共评论里“为某人的勇气或改革鼓掌喝彩（I applaud your honesty）”。",
+      "when_to_use": "演出谢幕、赞赏他人敢于公开认错或做难而正确的事。",
+      "when_awkward": "私下偷偷拍马屁。",
+      "example": {
+        "en": "We applaud anyone brave enough to simplify a bloated system.",
+        "zh": "我们为任何有勇气把臃肿系统做减法的人鼓掌喝彩。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["tone", "story"],
+    "SD": ["explain", "support"],
+    "Others": ["yes", "no-worries"],
+    "notes_zh": "夸人也分四层分寸：日常真诚夸细节用 compliment，刻意捧高用 flatter，职场点名认功劳用 acknowledge，为勇气喝彩用 applaud。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「分量与正式度（轻快日常↔庄重公开）」与「真诚度/目的性（讨好奉承↔由衷认可）」，分清五种夸法。",
+    "prompt_en": "Drag across Scale/Formality (Casual to Public) and Sincerity (Insincere/Self-Serving to Genuine) to pick the right praise verb.",
+    "axes": {
+      "x_low_zh": "轻快 / 私下日常 · Casual",
+      "x_high_zh": "正式 / 公开场合 · Public",
+      "y_low_zh": "真诚 / 务实认可 · Genuine",
+      "y_high_zh": "刻意讨好 / 强烈喝彩 · High Drama"
+    },
+    "template_en": "At the end of the talk, the host stepped up to {verb} the team.",
+    "template_zh": "分享结束后，主持人走上前{zh_verb}这个团队。",
+    "points": [
+      { "word": "compliment", "past": "compliment", "zh_verb": "真诚而轻快地夸赞了细节", "x": 18, "y": 22, "tier": "micro", "note_zh": "日常社交最顺口、真诚夸具体小亮点。", "note_en": "Warm, genuine praise for a specific detail." },
+      { "word": "flatter", "past": "flatter", "zh_verb": "过度吹捧奉承了一番", "x": 24, "y": 82, "tier": "micro", "note_zh": "带着讨好意图的过誉吹捧，听着悬乎。", "note_en": "Over-sweetened praise aimed at winning favor." },
+      { "word": "praise", "past": "praise", "zh_verb": "称赞肯定了（通用）", "x": 50, "y": 50, "tier": "macro", "note_zh": "原点大词：日常与正式场合都稳妥自然。", "note_en": "Neutral macro anchor for expressing approval." },
+      { "word": "acknowledge", "past": "acknowledge", "zh_verb": "郑重公开认可了幕后贡献", "x": 78, "y": 22, "tier": "micro", "note_zh": "务实、不浮夸，精准看见并点名付出。", "note_en": "Grounded, respectful recognition of real effort." },
+      { "word": "applaud", "past": "applaud", "zh_verb": "热烈鼓掌喝彩", "x": 90, "y": 84, "tier": "micro", "note_zh": "公开、高能量，为勇气或精彩成果喝彩。", "note_en": "Strong public admiration and applause." }
+    ]
+  }
+}

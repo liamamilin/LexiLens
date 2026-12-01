@@ -1,0 +1,106 @@
+{
+  "id": "explain",
+  "category": "SD",
+  "ru": "language",
+  "related_rus": ["learning", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "explain",
+    "phonetic": "/ɪkˈspleɪn/",
+    "zh": "解释 / 说明白（大词 · 阐述动作原点）",
+    "en_gloss": "Make an idea clear and easy to understand — the universal anchor for teaching and reporting.",
+    "zh_gloss": "把事情讲明白最通用的大词：注意语法铁律是 **explain something to someone**（绝不能说 explain me ❌！）。",
+    "example": {
+      "en": "Could you explain that grammar rule to me with one concrete example?",
+      "zh": "能用一个具体例子给我解释一下这条语法规则吗？"
+    }
+  },
+  "micros": [
+    {
+      "word": "summarize",
+      "phonetic": "/ˈsʌməraɪz/",
+      "level": 2,
+      "zh": "总结概括（浓缩成几句要点）",
+      "tag": "做减法 · 砍掉枝节留主干",
+      "en_gloss": "Condense a long discussion or article down to its core points.",
+      "zh_gloss": "把一小时的会议或十页报告压缩成三句核心结论，重点在“去繁就简”。",
+      "when_to_use": "会议收尾总结、长文写 TL;DR 摘要。",
+      "when_awkward": "把一个细节一步步展开讲透（那是 elaborate）。",
+      "example": {
+        "en": "Can you summarize the whole proposal in three short bullet points?",
+        "zh": "你能用三条简短要点把整个方案总结一下吗？"
+      }
+    },
+    {
+      "word": "clarify",
+      "phonetic": "/ˈklærəfaɪ/",
+      "level": 2,
+      "zh": "澄清 / 把模糊处讲透",
+      "tag": "消除歧义 · 让误会一扫而空",
+      "en_gloss": "Remove confusion or ambiguity so everyone shares the exact same understanding.",
+      "zh_gloss": "不是从头讲一遍，而是专门针对大家听岔了、有歧义的地方划清界限（Let me clarify one point 我澄清一点）。",
+      "when_to_use": "消除邮件误解、界定需求边界、回复追问。",
+      "when_awkward": "从零开始讲一个大家都没听说过的新故事。",
+      "example": {
+        "en": "Let me clarify: 'hardly' means almost never, not 'very hard'.",
+        "zh": "我澄清一下：hardly 的意思是“几乎不”，不是“很努力”。"
+      }
+    },
+    {
+      "word": "elaborate",
+      "phonetic": "/ɪˈlæbəreɪt/",
+      "level": 2,
+      "zh": "展开细说 / 补充细节",
+      "tag": "做加法 · 给出背景、案例与细节",
+      "en_gloss": "Add richer detail, context, or examples to expand on a brief point.",
+      "zh_gloss": "别人说完一句结论，你想听更多细节，最地道的追问就是 Could you elaborate on that?（能展开细说说吗？）。",
+      "when_to_use": "面试追问项目细节、把一句话扩写成完整段落。",
+      "when_awkward": "只有三十秒电梯演讲需要高度浓缩时。",
+      "example": {
+        "en": "That's a promising angle — could you elaborate on how it scales?",
+        "zh": "这个切入点很有前景——能展开说说它怎么扩展吗？"
+      }
+    },
+    {
+      "word": "persuade",
+      "phonetic": "/pərˈsweɪd/",
+      "level": 2,
+      "zh": "说服（打动对方改变看法或行动）",
+      "tag": "带目标 · 不止讲懂，还要让人点头行动",
+      "en_gloss": "Convince someone through clear reasoning or empathy to agree or take action.",
+      "zh_gloss": "不只是客观解释，而是有明确说服目的：靠道理和共情让原本犹豫的人点头同意（persuade someone to do）。",
+      "when_to_use": "方案立项说服老板、劝朋友一起去旅行。",
+      "when_awkward": "客观中立地念天气预报。",
+      "example": {
+        "en": "A live 2-minute demo will persuade skeptics faster than a long slide deck.",
+        "zh": "一个两分钟现场演示，比一份长长的 PPT 更快说服怀疑者。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["tone", "story", "word"],
+    "SD": ["understand", "argue"],
+    "FW": ["say-tell", "lang-quote"],
+    "notes_zh": "沟通表达四象限：做减法浓缩是 summarize，消歧义划重点是 clarify，展开给细节是 elaborate，推着对方点头行动是 persuade。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「信息篇幅（极简浓缩↔充分展开）」与「沟通意图（客观说明↔消歧义/说服推动）」，分清五种阐述方式。",
+    "prompt_en": "Drag across Length (Compressed to Expanded) and Goal (Neutral Info to Clarify/Persuade) to pick the right explaining verb.",
+    "axes": {
+      "x_low_zh": "极简浓缩 · Shorten",
+      "x_high_zh": "展开铺陈 · Expand",
+      "y_low_zh": "客观陈述 · Inform",
+      "y_high_zh": "消歧义 / 说服推动 · Steer"
+    },
+    "template_en": "In the second half of the call, she helped {verb} the core idea.",
+    "template_zh": "通话后半段，她帮忙把核心想法{zh_verb}。",
+    "points": [
+      { "word": "summarize", "past": "summarize", "zh_verb": "高度浓缩总结成了几条要点", "x": 16, "y": 20, "tier": "micro", "note_zh": "删繁就简，只留最核心的骨架结论。", "note_en": "Compresses long input down to essentials." },
+      { "word": "clarify", "past": "clarify", "zh_verb": "把模糊易错的地方彻底澄清了", "x": 28, "y": 82, "tier": "micro", "note_zh": "精准扫除歧义和误解，让边界瞬间清晰。", "note_en": "Removes ambiguity so everyone aligns." },
+      { "word": "explain", "past": "explain", "zh_verb": "清楚地解释了一遍（通用）", "x": 52, "y": 48, "tier": "macro", "note_zh": "原点大词：记住搭配 explain sth to sb。", "note_en": "Neutral macro anchor ('explain something to someone')." },
+      { "word": "elaborate", "past": "elaborate on", "zh_verb": "补充案例和背景展开细说了", "x": 86, "y": 24, "tier": "micro", "note_zh": "往外铺陈细节、场景与具体示例。", "note_en": "Expands a brief point with rich detail." },
+      { "word": "persuade", "past": "persuade everyone on", "zh_verb": "用有理有据的演示说服了大家", "x": 84, "y": 86, "tier": "micro", "note_zh": "带着明确目标让人信服并愿意行动。", "note_en": "Wins agreement and motivates action." }
+    ]
+  }
+}

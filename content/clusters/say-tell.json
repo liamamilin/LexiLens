@@ -1,0 +1,171 @@
+{
+  "id": "say-tell",
+  "category": "FW",
+  "ru": "language",
+  "related_rus": ["relationships", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "say / tell / speak / talk",
+    "phonetic": "/seɪ · tel · spiːk · tɔːk/",
+    "zh": "四大“说”动词语法骨架（最易错）",
+    "en_gloss": "Four everyday verbs that mean 'express in words' — each obeying a strict grammar slot.",
+    "zh_gloss": "中国学习者开口最常卡壳的四个“说”：**say** 后面直接跟“话”（say hello），**tell** 后面必须先跟“人”（tell **me**），**speak** 接语言或正式发言（speak English），**talk** 侧重双方来回聊（talk with / about）。",
+    "example": {
+      "en": "Say what you mean, tell me the plan, speak clearly, and let's talk over coffee.",
+      "zh": "直说你的意思（say），告诉我计划（tell me），吐字清晰（speak），咱们喝杯咖啡聊聊（talk）。"
+    }
+  },
+  "micros": [
+    {
+      "word": "say (something to someone)",
+      "phonetic": "/seɪ/",
+      "level": 2,
+      "zh": "say · 聚焦“说了什么内容”",
+      "tag": "say + 内容 · 绝不直接 say me ❌",
+      "en_gloss": "Spotlights the exact words spoken (never 'say me' ❌ — always 'say to me' or 'say that...').",
+      "zh_gloss": "重点在“说出来的那句话”，人不能直接放在 say 后面当宾语！要加人必须用 say something **to** me。",
+      "when_to_use": "引用原话（She said, \"Let's go.\"）、说你好/再见/谢谢。",
+      "when_awkward": "写成 He said me the truth ❌（必须改用 told me ✅）。",
+      "example": {
+        "en": "She said that clear examples beat abstract grammar tables.",
+        "zh": "她说清晰的例子胜过抽象的语法表。"
+      }
+    },
+    {
+      "word": "tell (someone something)",
+      "phonetic": "/tel/",
+      "level": 2,
+      "zh": "tell · 聚焦“告诉某人某事”",
+      "tag": "tell + 人 + 事 · 讲故事/说实话",
+      "en_gloss": "Directs information straight to a listener ('tell me', 'tell a story', 'tell the truth').",
+      "zh_gloss": "只要你后面想直接跟“我/他/老板”，立刻切换 tell：**tell me**、tell a story、tell a joke、tell the truth！",
+      "when_to_use": "告诉我时间、讲故事、说实话/撒谎、叮嘱某人做某事。",
+      "when_awkward": "说出一种语言名称（不说 tell English ❌，必须用 speak English ✅）。",
+      "example": {
+        "en": "Tell me honestly which toy made the boundary click fastest.",
+        "zh": "老实告诉我，哪一个玩具让你最快悟懂了词义边界。"
+      }
+    },
+    {
+      "word": "speak / talk (language vs chat)",
+      "phonetic": "/spiːk · tɔːk/",
+      "level": 2,
+      "zh": "speak · 说某种语言/发言 vs talk · 双方对聊",
+      "tag": "speak English · talk about / with",
+      "en_gloss": "'Speak' pairs with languages and formal speeches; 'talk' pairs with two-way conversation ('talk about / with').",
+      "zh_gloss": "极简区分：**能力/语言**用 speak（speak fluent English）；**双向聊天**用 talk（talk with friends / talk about music）。",
+      "when_to_use": "会说几门语言（speak）、找朋友闲聊（talk with）。",
+      "when_awkward": "说 talk English ❌ 或 speak me ❌。",
+      "example": {
+        "en": "He speaks three languages and loves talking about etymology over lunch.",
+        "zh": "他会说三门语言，特别喜欢在午饭时聊词源学。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["word", "tone", "story"],
+    "SD": ["explain", "speak", "ask"],
+    "FW": ["lang-quote", "rel-prep"],
+    "notes_zh": "2 秒防错铁律：跟“内容”用 say，跟“人”用 tell，跟“语言/发言”用 speak，跟“双向聊天”用 talk！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动四大“说”动词开关，看后面紧跟的宾语是「说话内容（say）」「听众本人（tell）」「语种（speak）」还是「聊天话题（talk）」。",
+    "prompt_en": "Flip between 'say', 'tell', 'speak', and 'talk' to lock in what each verb expects right after it.",
+    "scenarios": [
+      {
+        "ru": "language",
+        "ru_zh": "日常防错 · 四个“说”的分工",
+        "clause_a_en": "Match the verb to what comes right after it:",
+        "clause_a_zh": "看动词后面紧跟的对象，一秒选对不踩坑：",
+        "switches": [
+          {
+            "word": "say",
+            "tier": "macro",
+            "clause_b_en": "Always say something specific rather than leaving people guessing.",
+            "clause_b_zh": "要说出具体的意思（say + 内容），别让听众去猜。",
+            "tilt": -45,
+            "relation_zh": "后接“话/内容”（say + 话）",
+            "relation_en": "Focus on Words Spoken",
+            "nuance_zh": "say 后面紧跟说出来的字句或 that 从句；记住永远不接 say me ❌！",
+            "nuance_en": "Takes the spoken words directly — never 'say me'."
+          },
+          {
+            "word": "tell",
+            "tier": "micro",
+            "clause_b_en": "Tell me whenever a sentence sounds even slightly unnatural.",
+            "clause_b_zh": "只要有哪句话听着稍微有点别扭，随时告诉我（tell + 人）。",
+            "tilt": 0,
+            "relation_zh": "后接“听众某人”（tell + 人）",
+            "relation_en": "Focus on Listener (tell sb)",
+            "nuance_zh": "后面必须先接人（tell me / tell him），或者固定搭配 tell a story / the truth。",
+            "nuance_en": "Must name who you're telling (or tell a story / truth)."
+          },
+          {
+            "word": "speak",
+            "tier": "micro",
+            "clause_b_en": "Practicing short scenes out loud helps you speak English smoothly.",
+            "clause_b_zh": "大声朗读短场景，能帮你更流畅地讲英文（speak + 语言）。",
+            "tilt": 35,
+            "relation_zh": "后接“语言/正式发言”（speak）",
+            "relation_en": "Languages & Formal Speech",
+            "nuance_zh": "只要跟语种名称（English / Japanese）或台上演讲，一律用 speak。",
+            "nuance_en": "Standard verb for languages and public speaking."
+          },
+          {
+            "word": "talk",
+            "tier": "micro",
+            "clause_b_en": "Let's talk about how words shift across social contexts.",
+            "clause_b_zh": "咱们聊聊词汇在不同社交场合是怎么换挡的（talk about）。",
+            "tilt": 58,
+            "relation_zh": "双向来回聊（talk with / about）",
+            "relation_en": "Two-Way Conversation",
+            "nuance_zh": "强调你来我往的对话过程，极常配 about / with / to。",
+            "nuance_en": "Highlights interactive back-and-forth chat."
+          }
+        ]
+      },
+      {
+        "ru": "relationships",
+        "ru_zh": "人际对话 · 报错对比",
+        "clause_a_en": "Notice how each verb frames the same conversation:",
+        "clause_a_zh": "在真实人际沟通里对比四个词的细微画面：",
+        "switches": [
+          {
+            "word": "tell",
+            "tier": "micro",
+            "clause_b_en": "Good friends tell you the honest truth kindly.",
+            "clause_b_zh": "好朋友会温柔而坦诚地告诉你实话（tell + 人 + 真话）。",
+            "tilt": -35,
+            "relation_zh": "坦诚相告（tell sb the truth）",
+            "relation_en": "Honest Disclosure",
+            "nuance_zh": "固定金句搭配：tell someone the truth。",
+            "nuance_en": "Classic fixed phrase: tell someone the truth."
+          },
+          {
+            "word": "talk",
+            "tier": "micro",
+            "clause_b_en": "When tension builds, sit down and talk things through.",
+            "clause_b_zh": "有矛盾紧张时，坐下来把事情好好聊透（talk things through）。",
+            "tilt": 35,
+            "relation_zh": "把事聊透（talk through）",
+            "relation_en": "Talk Things Through",
+            "nuance_zh": "两人面对面把问题一点点捋顺，必须用 talk。",
+            "nuance_en": "Interactive problem-solving dialogue."
+          },
+          {
+            "word": "say",
+            "tier": "macro",
+            "clause_b_en": "Sometimes the kindest thing to say is simply 'I hear you.'",
+            "clause_b_zh": "有时候最温暖的一句回答，仅仅是说一句“我懂你”。",
+            "tilt": 0,
+            "relation_zh": "直接引出原话（say）",
+            "relation_en": "Quoting Exact Words",
+            "nuance_zh": "引出具体金句原话时，say 最干净利落。",
+            "nuance_en": "Cleanest verb for quoting an exact line."
+          }
+        ]
+      }
+    ]
+  }
+}

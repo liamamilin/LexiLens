@@ -78,9 +78,9 @@
     }
   ],
   "links": {
-    "RU": ["thought", "fish"],
-    "SD": ["walk"],
-    "FW": ["but"],
+    "RU": ["word", "tone"],
+    "SD": ["praise", "ask", "explain"],
+    "FW": ["say-tell", "lang-quote"],
     "notes_zh": "话语回应词（Others）的精髓不在字典意思，而在「社交距离」和「热情温度」。"
   },
   "toy": {
