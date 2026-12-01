@@ -78,9 +78,10 @@
     }
   ],
   "links": {
-    "RU": ["group", "money"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["right", "court", "group"],
+    "SD": ["ban", "pass-law", "enforce"],
+    "FW": ["gov-modal", "gov-prep"],
+    "Others": ["by-the-book"],
     "notes_zh": "听懂英文职场与公共新闻的关键：分清一条规矩到底是柔性建议（guideline）、硬性强制令（mandate）还是正式法律（statute）。"
   },
   "toy": {

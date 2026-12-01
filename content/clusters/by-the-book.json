@@ -1,0 +1,172 @@
+{
+  "id": "by-the-book",
+  "category": "Others",
+  "ru": "governance-law",
+  "related_rus": ["work", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "follow the rules",
+    "phonetic": "/ˈfɑːloʊ ðə ruːlz/",
+    "zh": "按规矩办事（大词 · 合规态度锚点）",
+    "en_gloss": "The plain everyday phrase for obeying regulations — clear, though missing nuance about rigor or bureaucracy.",
+    "zh_gloss": "职场和公共生活里聊“规矩、繁文缛节、灰色地带、光明正大”时，干说 follow the rules 太单薄；下面四个习惯用语极高频。",
+    "example": {
+      "en": "Everyone is expected to follow the rules during the audit.",
+      "zh": "审计期间每个人都必须按规矩办事。"
+    }
+  },
+  "micros": [
+    {
+      "word": "by the book",
+      "phonetic": "/baɪ ðə bʊk/",
+      "level": 2,
+      "zh": "严格按章办事 / 一板一眼",
+      "tag": "零变通 · 完全照规矩走",
+      "en_gloss": "Strictly following every single official rule and procedure with zero shortcuts.",
+      "zh_gloss": "字面是“照着书本条文走”，既可夸调查员严谨（do everything by the book），也可微吐槽某人太死板、一点通融都没有。",
+      "when_to_use": "审计、飞行安检、医疗流程强调“一步不差严格按规章来”。",
+      "when_awkward": "赞美一位艺术家打破常规、充满创意的作品。",
+      "example": {
+        "en": "The new safety inspector does everything strictly by the book.",
+        "zh": "新来的安全检查员做什么事都严格照章办事。"
+      }
+    },
+    {
+      "word": "red tape",
+      "phonetic": "/red teɪp/",
+      "level": 2,
+      "zh": "繁文缛节 / 官僚审批流程",
+      "tag": "层层盖章 · 拖慢效率",
+      "en_gloss": "Excessive paperwork and rigid official procedures that slow simple things down.",
+      "zh_gloss": "源自旧时英国政府捆绑公文用的红绳，现在专指让人抓狂的多余表格、重复审批和官僚拖延（cut through red tape 精简繁琐审批）。",
+      "when_to_use": "吐槽办个简单执照要跑八个窗口、公司立项审批层层卡壳。",
+      "when_awkward": "夸奖一套清晰高效、两分钟搞定的线上极简流程。",
+      "example": {
+        "en": "Cutting unnecessary red tape helped small clinics open months earlier.",
+        "zh": "砍掉不必要的繁文缛节，让小诊所得以提前几个月开业。"
+      }
+    },
+    {
+      "word": "gray area",
+      "phonetic": "/ɡreɪ ˈeriə/",
+      "level": 2,
+      "zh": "灰色地带（法规未明确界定）",
+      "tag": "非黑非白 · 存在模糊空间",
+      "en_gloss": "An unclear situation where existing rules do not clearly say what is legal or forbidden.",
+      "zh_gloss": "法条写得不够细、新事物跑在规则前面时出现的“模糊地带”——既不算明确违法，也没拿到明文许可。",
+      "when_to_use": "讨论 AI 版权归属、新兴商业模式在监管上的模糊地带。",
+      "when_awkward": "形容红灯停绿灯行这种白纸黑字写死的基本交通规则。",
+      "example": {
+        "en": "AI training rights still sit in a legal gray area in many jurisdictions.",
+        "zh": "人工智能训练数据的版权归属在许多司法辖区仍处于法律灰色地带。"
+      }
+    },
+    {
+      "word": "above board",
+      "phonetic": "/əˈbʌv bɔːrd/",
+      "level": 3,
+      "zh": "光明正大 / 公开合规",
+      "tag": "桌面之上 · 无暗箱操作",
+      "en_gloss": "Completely honest, open, and legal — with nothing hidden under the table.",
+      "zh_gloss": "源自牌桌礼仪（把手放在牌桌上面，不藏牌作弊）：形容交易、招投标或财务账目完全透明合法，经得起查。",
+      "when_to_use": "强调一笔交易、竞标或募捐完全合法透明、没有私下猫腻。",
+      "when_awkward": "形容偷偷摸摸在桌子底下塞回扣的行为（那是 under the table）。",
+      "example": {
+        "en": "The city published every bid online to keep the contract above board.",
+        "zh": "市政府把每份标书都公布在网上，确保这份合同光明正大、公开透明。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rule", "right", "court"],
+    "SD": ["ban", "pass-law", "enforce"],
+    "FW": ["gov-modal", "gov-prep"],
+    "Others": ["out-of-office", "yes"],
+    "notes_zh": "合规与治理的四大高频习惯语：照章办事叫 by the book，繁琐审批叫 red tape，模糊地带叫 gray area，公开透明叫 above board。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同合规与治理场景，把平淡的 follow the rules 换成精准的制度习惯语。",
+    "prompt_en": "Switch compliance scenarios to pick the sharpest governance idiom: 'by the book', 'red tape', 'gray area', or 'above board'.",
+    "base_intent_zh": "核心意图：评价规则执行或透明程度",
+    "base_intent_en": "Core Intent: Describing rule rigor, friction, or transparency",
+    "meters": {
+      "a_zh": "规则清晰度 Clarity",
+      "a_en": "Clarity",
+      "b_zh": "制度摩擦/严格度 Friction & Rigor",
+      "b_en": "Friction & Rigor"
+    },
+    "channels": [
+      {
+        "id": "follow",
+        "label_zh": "基准 · 按规矩办",
+        "label_en": "Follow Rules",
+        "word": "follow the rules",
+        "tier": "macro",
+        "warmth": 75,
+        "formality": 45,
+        "prompt_q_en": "Context: General reminder",
+        "reply_en": "As long as everyone agrees to follow the rules, the tournament stays fair.",
+        "reply_zh": "只要大家都同意按规矩办，比赛就能保持公平。",
+        "tip_zh": "通用大词：清晰平和，适合日常提醒。",
+        "tip_en": "Clear baseline for general compliance."
+      },
+      {
+        "id": "gray-area",
+        "label_zh": "模糊 · 灰色地带",
+        "label_en": "Gray Area",
+        "word": "gray area",
+        "tier": "micro",
+        "warmth": 20,
+        "formality": 55,
+        "prompt_q_en": "Context: New tech outpaces old law",
+        "reply_en": "Sidewalk delivery robots currently operate in a regulatory gray area.",
+        "reply_zh": "人行道配送机器人目前正处于监管的灰色地带。",
+        "tip_zh": "规则清晰度最低：现有条文没覆盖到，各方看法不一。",
+        "tip_en": "Lowest clarity — rules haven't caught up yet."
+      },
+      {
+        "id": "red-tape",
+        "label_zh": "卡壳 · 繁文缛节",
+        "label_en": "Red Tape",
+        "word": "red tape",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 95,
+        "prompt_q_en": "Context: Slow permit approvals",
+        "reply_en": "Months of red tape delayed the opening of the community bakery.",
+        "reply_zh": "长达数月的繁文缛节拖延了社区面包店的开业。",
+        "tip_zh": "制度摩擦最高：表格和盖章把效率拖垮。",
+        "tip_en": "Highest bureaucratic friction — endless forms and delays."
+      },
+      {
+        "id": "by-the-book",
+        "label_zh": "严谨 · 一板一眼",
+        "label_en": "By the Book",
+        "word": "by the book",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 86,
+        "prompt_q_en": "Context: Aviation or financial audit",
+        "reply_en": "Flight crews run every pre-takeoff check strictly by the book.",
+        "reply_zh": "机组人员起飞前的每一项检查都严格照章执行。",
+        "tip_zh": "严格度与清晰度双高：零捷径、零侥幸。",
+        "tip_en": "Zero shortcuts — strict adherence to every step."
+      },
+      {
+        "id": "above-board",
+        "label_zh": "透明 · 光明正大",
+        "label_en": "Above Board",
+        "word": "above board",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 65,
+        "prompt_q_en": "Context: Public procurement",
+        "reply_en": "Open bidding kept the entire transit contract completely above board.",
+        "reply_zh": "公开招标让整份交通合同完全光明正大、公开透明。",
+        "tip_zh": "信任度最高：放到台面上让所有人检验。",
+        "tip_en": "Maximum transparency — honest and open to inspection."
+      }
+    ]
+  }
+}

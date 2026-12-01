@@ -1,0 +1,131 @@
+{
+  "id": "gov-prep",
+  "category": "FW",
+  "ru": "governance-law",
+  "related_rus": ["language", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "under / against / by / in",
+    "phonetic": "/ˈʌndər · əˈɡenst · baɪ · ɪn/",
+    "zh": "法律与治理四大介词骨架",
+    "en_gloss": "Four essential prepositions in legal and policy English: under a law, against the rules, governed by, in compliance.",
+    "zh_gloss": "写合规邮件或看法律新闻必遇的四个介词：**under** the law（依法/在某法律管辖下）、**against** the rules（违规）、**by** law（依法强制）、**in** court（在法庭上）。",
+    "example": {
+      "en": "Parking here is against the rules, and under city code you can be towed by order of the inspector.",
+      "zh": "在此停车违反规定；根据市政法典，检查员有权下令拖车。"
+    }
+  },
+  "micros": [
+    {
+      "word": "under",
+      "phonetic": "/ˈʌndər/",
+      "level": 2,
+      "zh": "under · 依据/在（某法律或协议）管辖下",
+      "tag": "under the law · under contract",
+      "en_gloss": "Shows which law, policy, or contract governs a situation ('under federal law', 'under our terms').",
+      "zh_gloss": "中文常想说 according to，但在法律语境里老外更常用 **under**：under the new law（在新法之下）、under the agreement（根据协议）。",
+      "when_to_use": "引用法规条款、说明某人在合同约束期内（under contract）。",
+      "when_awkward": "表达“违反法律”（违反用 against，不用 under）。",
+      "example": {
+        "en": "Under the new consumer law, refunds must arrive within seven days.",
+        "zh": "根据新的消费者保护法，退款必须在七天内到账。"
+      }
+    },
+    {
+      "word": "against",
+      "phonetic": "/əˈɡenst/",
+      "level": 2,
+      "zh": "against · 违反/逆着（规定或法律）",
+      "tag": "against the law / against policy",
+      "en_gloss": "Directly opposing or violating a rule, policy, or law ('against the rules', 'file a claim against').",
+      "zh_gloss": "比 break the law 更地道的表语搭配：**It's against the rules**（这是违规的）、**against company policy**（违反公司政策）。",
+      "when_to_use": "提醒别人某行为违规、提起针对某方的诉讼（a case against）。",
+      "when_awkward": "表达“依照规则执行”。",
+      "example": {
+        "en": "Accepting expensive gifts from vendors is strictly against company policy.",
+        "zh": "收受供应商的贵重礼物严重违反公司政策。"
+      }
+    },
+    {
+      "word": "by",
+      "phonetic": "/baɪ/",
+      "level": 2,
+      "zh": "by · 由法律规定 / 凭借……方式",
+      "tag": "by law · required by",
+      "en_gloss": "Marks legal mandate ('required by law') or official authority ('signed by the judge').",
+      "zh_gloss": "高频固定块 **by law**（依法、按法律规定，例如 required by law 法律强制要求、banned by law 依法禁止）。",
+      "when_to_use": "说明某项安全配置是“法律明文要求的”（required by law）。",
+      "when_awkward": "把“依据某部具体法案”说成 by the 2024 Act（具体法案用 under ✅）。",
+      "example": {
+        "en": "All commercial kitchens are required by law to post hygiene grades.",
+        "zh": "所有商用厨房依法都必须张贴卫生等级牌。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rule", "right", "court"],
+    "SD": ["ban", "pass-law", "enforce"],
+    "FW": ["gov-modal"],
+    "Others": ["by-the-book"],
+    "notes_zh": "法律介词不踩坑：依据某法管辖用 under，违反规定用 against，依法强制（required by law）用 by，出庭或合规状态用 in。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动法律介词开关，一秒分清「依法管辖（under）」「违规违约（against）」「法律规定（by）」和「庭审/合规状态（in）」。",
+    "prompt_en": "Flip between 'under', 'against', 'by', and 'in' to lock in legal and policy prepositions.",
+    "scenarios": [
+      {
+        "ru": "governance-law",
+        "ru_zh": "法规搭配 · 四大介词块",
+        "clause_a_en": "Choose the preposition that fits the legal relationship:",
+        "clause_a_zh": "看清条款与人之间的法律关系，选对介词：",
+        "switches": [
+          {
+            "word": "under",
+            "tier": "macro",
+            "clause_b_en": "Under the updated privacy act, users can delete their data with one click.",
+            "clause_b_zh": "依据更新后的隐私法案，用户可以一键删除个人数据。",
+            "tilt": -40,
+            "relation_zh": "依据某法律管辖（under + 法案）",
+            "relation_en": "Governed By Law",
+            "nuance_zh": "把具体某部法律或协议当成“头顶的保护伞/框架”，用 under。",
+            "nuance_en": "Frames a specific statute or contract as the governing umbrella."
+          },
+          {
+            "word": "against",
+            "tier": "micro",
+            "clause_b_en": "Sharing client passwords is flatly against our security policy.",
+            "clause_b_zh": "共享客户密码明明白白违反了我们的安全政策。",
+            "tilt": -10,
+            "relation_zh": "违反规定（against the rules）",
+            "relation_en": "Violating a Rule",
+            "nuance_zh": "口语和书面都超顺嘴：against the law / against policy。",
+            "nuance_en": "Crisp everyday way to flag a violation."
+          },
+          {
+            "word": "by",
+            "tier": "micro",
+            "clause_b_en": "Seatbelts are required by law for every passenger in the car.",
+            "clause_b_zh": "法律规定车上每位乘客都必须系安全带。",
+            "tilt": 25,
+            "relation_zh": "法律明文要求（by law）",
+            "relation_en": "Mandated by Law",
+            "nuance_zh": "不特指某一部法案名称，泛指“依法强制”用 by law。",
+            "nuance_en": "Fixed phrase 'by law' for general legal mandate."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "The building finally passed inspection and is now in full compliance.",
+            "clause_b_zh": "这栋楼终于通过了验收，现已完全合规。",
+            "tilt": 55,
+            "relation_zh": "处于法庭/合规状态（in）",
+            "relation_en": "In Court / In Compliance",
+            "nuance_zh": "固定状态块：in court（在法庭）、in compliance（处于合规状态）。",
+            "nuance_en": "State expressions: in court, in compliance, in custody."
+          }
+        ]
+      }
+    ]
+  }
+}

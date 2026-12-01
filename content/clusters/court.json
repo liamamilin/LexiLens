@@ -1,0 +1,138 @@
+{
+  "id": "court",
+  "category": "RU",
+  "ru": "governance-law",
+  "related_rus": ["society", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "court",
+    "phonetic": "/kɔːrt/",
+    "zh": "法院 / 法庭（大词 · 司法场所锚点）",
+    "en_gloss": "The institution and room where legal disputes are decided — go to court, in court.",
+    "zh_gloss": "司法程序最通用的大词：起诉叫 take someone to court，出庭叫 appear in court，但真正看懂新闻里的流程要靠下面三个阶段词。",
+    "example": {
+      "en": "Both companies hoped to settle the contract dispute out of court.",
+      "zh": "两家公司都希望在庭外和解这场合同纠纷。"
+    }
+  },
+  "micros": [
+    {
+      "word": "hearing",
+      "phonetic": "/ˈhɪrɪŋ/",
+      "level": 2,
+      "zh": "听证会 / 预审庭",
+      "tag": "前期审查 · 听取双方陈述",
+      "en_gloss": "A formal session where a judge or committee listens to arguments before a full trial or decision.",
+      "zh_gloss": "往往发生在正式大审判之前（或国会/市政厅听取民意时）：法官先听双方简短陈词，决定保释或是否正式开庭。",
+      "when_to_use": "保释听证会（bail hearing）、国会/市政公开听证会（public hearing）。",
+      "when_awkward": "把持续三周、有陪审团最终定罪的大审判只叫 hearing。",
+      "example": {
+        "en": "The judge scheduled a preliminary hearing for next Tuesday morning.",
+        "zh": "法官把预审听证会定在了下周二上午。"
+      }
+    },
+    {
+      "word": "trial",
+      "phonetic": "/ˈtraɪəl/",
+      "level": 2,
+      "zh": "正式审判 / 庭审",
+      "tag": "举证质证 · 决定胜负与有罪无罪",
+      "en_gloss": "The formal court proceeding where evidence and witnesses are examined to reach a decision.",
+      "zh_gloss": "律师盘问证人、展示证据、陪审团或法官逐项审理的“正式大开庭”（stand trial 受审、jury trial 陪审团审判）。",
+      "when_to_use": "刑事或重大民事案件进入正式法庭审理。",
+      "when_awkward": "公司内部开一个半小时的合规培训会。",
+      "example": {
+        "en": "The patent trial lasted three weeks before closing arguments began.",
+        "zh": "这场专利庭审持续了三周才进入结案陈词阶段。"
+      }
+    },
+    {
+      "word": "verdict",
+      "phonetic": "/ˈvɜːrdɪkt/",
+      "level": 2,
+      "zh": "裁决 / 陪审团定论",
+      "tag": "最终拍板 · 有罪或无罪",
+      "en_gloss": "The formal decision reached by a jury or judge at the end of a trial.",
+      "zh_gloss": "整场庭审最屏息以待的那一刻：陪审团或法官最终宣读的“有罪/无罪”或“胜诉/败诉”裁决（reach a verdict）。",
+      "when_to_use": "庭审落幕宣读最终结果、比喻公众对某部电影或产品的最终评判。",
+      "when_awkward": "案件还没开庭、刚提交起诉书的第一天。",
+      "example": {
+        "en": "After six hours of deliberation, the jury returned a unanimous verdict.",
+        "zh": "经过六小时合议，陪审团作出了全体一致的裁决。"
+      }
+    },
+    {
+      "word": "appeal",
+      "phonetic": "/əˈpiːl/",
+      "level": 2,
+      "zh": "上诉 / 申诉",
+      "tag": "不服裁决 · 向上一级法院申请重审",
+      "en_gloss": "A formal request asking a higher court to review and overturn a lower court's ruling.",
+      "zh_gloss": "一审输了不服气？依法向上一级法院递交“上诉”（file an appeal），也常用于对平台封号或学校处分提出申诉。",
+      "when_to_use": "败诉方不服判决提出上诉、账号被误封提交申诉。",
+      "when_awkward": "双方欢天喜地达成庭外和解握手离开。",
+      "example": {
+        "en": "Her legal team filed an appeal within forty-eight hours of the ruling.",
+        "zh": "她的律师团队在裁决作出四十八小时内就递交了上诉。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rule", "right"],
+    "SD": ["enforce", "pass-law", "ban"],
+    "FW": ["gov-modal", "gov-prep"],
+    "Others": ["by-the-book"],
+    "notes_zh": "一宗案件在英文新闻里的完整时间线：预备听证（hearing）→ 正式开庭（trial）→ 最终裁决（verdict）→ 不服上诉（appeal）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，按时间轴走完一宗案件从「法庭（court）」到「听证（hearing）」「庭审（trial）」「裁决（verdict）」再到「上诉（appeal）」的全流程。",
+    "prompt_en": "Slide through the justice timeline: 'court', 'hearing', 'trial', 'verdict', and 'appeal'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "macro",
+        "word": "court",
+        "zh": "法庭 / 司法体系（总称）",
+        "zoom": "0.5× 场域入口",
+        "sentence_en": "Most neighborhood noise disputes are resolved long before anyone goes to court.",
+        "sentence_zh": "大多数邻里噪音纠纷在任何人闹上法庭之前就解决了。",
+        "zoom_note_zh": "总览入口：泛指诉诸司法系统解决争议。",
+        "zoom_note_en": "Broad umbrella for entering the legal system."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "hearing",
+        "zh": "听证会（前期审查）",
+        "zoom": "1× 前置程序",
+        "sentence_en": "Monday's hearing will decide whether the key emails can be shown as evidence.",
+        "sentence_zh": "周一的听证会将决定那些关键邮件能否作为证据呈堂。",
+        "zoom_note_zh": "正式大审前的程序关口：只听要点、定规则。",
+        "zoom_note_en": "Preliminary step before a full trial."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "trial",
+        "zh": "正式庭审（举证交锋）",
+        "zoom": "3× 核心交锋",
+        "sentence_en": "Twelve jurors listened closely throughout the four-day trial.",
+        "sentence_zh": "十二名陪审员在为期四天的庭审中全程专注旁听。",
+        "zoom_note_zh": "高光主战场：双方律师逐一盘问证人与证据。",
+        "zoom_note_en": "Full examination of evidence and witnesses."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "verdict",
+        "zh": "最终裁决（一锤定音）",
+        "zoom": "10× 落槌结果",
+        "sentence_en": "Reporters waited on the courthouse steps for the final verdict.",
+        "sentence_zh": "记者们在法院台阶上守候最终裁决。",
+        "zoom_note_zh": "结果揭晓（如果不服，下一步就是上诉 appeal）。",
+        "zoom_note_en": "The binding final decision — or the trigger for an appeal."
+      }
+    ]
+  }
+}

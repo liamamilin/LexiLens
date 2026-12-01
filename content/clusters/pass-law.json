@@ -1,0 +1,138 @@
+{
+  "id": "pass-law",
+  "category": "SD",
+  "ru": "governance-law",
+  "related_rus": ["society", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "pass",
+    "phonetic": "/pæs/",
+    "zh": "通过（法案/提案）（大词 · 立法锚点）",
+    "en_gloss": "The everyday verb for approving a bill or policy by vote ('pass a law').",
+    "zh_gloss": "新闻里最常见的一句话：**pass a law / pass a bill**（通过一项法律/法案）；但从起草、修改到否决或正式生效，各有专词。",
+    "example": {
+      "en": "Parliament passed a clean-air bill after months of debate.",
+      "zh": "议会经过数月辩论后通过了一项清洁空气法案。"
+    }
+  },
+  "micros": [
+    {
+      "word": "draft",
+      "phonetic": "/dræft/",
+      "level": 2,
+      "zh": "起草（法案/合同初稿）",
+      "tag": "从零落笔 · 反复推敲",
+      "en_gloss": "To write the initial version of a law, contract, or policy before debate and revision.",
+      "zh_gloss": "法案还没表决、合同还没签字前，法务或幕僚一字一句“起草初稿”（名词 draft 指草案/草稿）。",
+      "when_to_use": "起草合同（draft a contract）、起草新规草案。",
+      "when_awkward": "把已经签字生效十年的宪法说成刚 draft。",
+      "example": {
+        "en": "A bipartisan committee drafted the data-protection bill over the summer.",
+        "zh": "一个两党委员会在夏天起草了这项数据保护法案。"
+      }
+    },
+    {
+      "word": "amend",
+      "phonetic": "/əˈmend/",
+      "level": 2,
+      "zh": "修订 / 增改条款",
+      "tag": "打补丁 · 保留主体改细节",
+      "en_gloss": "To formally modify, add to, or improve an existing bill, contract, or constitution.",
+      "zh_gloss": "不是整本推翻重来，而是在原法案或合同上增删几条修正案（名词 amendment 修正案，如美国宪法修正案）。",
+      "when_to_use": "议会表决前修改法案条款、补充合同附件。",
+      "when_awkward": "彻底把整部法律废除（废除用 repeal）。",
+      "example": {
+        "en": "Lawmakers voted to amend the housing bill to cover rural renters.",
+        "zh": "立法者投票修订了住房法案，将乡村租客纳入覆盖范围。"
+      }
+    },
+    {
+      "word": "veto",
+      "phonetic": "/ˈviːtoʊ/",
+      "level": 2,
+      "zh": "一票否决",
+      "tag": "关键拦阻 · 强力驳回",
+      "en_gloss": "To officially reject a bill or decision using formal executive or board authority.",
+      "zh_gloss": "源自拉丁语“我禁止”：即便议会已经表决通过，总统、州长或拥有一票否决权的董事也能直接拍板否决。",
+      "when_to_use": "新闻报道总统否决法案、投资人行使董事会一票否决权。",
+      "when_awkward": "在餐厅里大家商量吃火锅你弱弱地说“我不太想去”。",
+      "example": {
+        "en": "The governor vetoed the spending bill, citing an unbalanced budget.",
+        "zh": "州长以预算失衡为由否决了这项支出法案。"
+      }
+    },
+    {
+      "word": "enact",
+      "phonetic": "/ɪˈnækt/",
+      "level": 3,
+      "zh": "正式颁布施行",
+      "tag": "走完程序 · 化为铁律",
+      "en_gloss": "To make a bill officially become binding law — the final step after approval.",
+      "zh_gloss": "比 pass 更书面、更有分量：表示法案不但投了赞成票，而且签字落印、正式成为具有强制力的法律。",
+      "when_to_use": "历史回顾某部里程碑法案何时颁布实施。",
+      "when_awkward": "团队在群里投票决定周五下午吃披萨。",
+      "example": {
+        "en": "Once enacted, the safety code cut workplace injuries by a third.",
+        "zh": "该安全法典一经颁布施行，工伤事故便减少了三分之一。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rule", "right", "court"],
+    "SD": ["ban", "enforce"],
+    "FW": ["gov-modal", "gov-prep"],
+    "Others": ["by-the-book"],
+    "notes_zh": "一部法律诞生的四步镜头：落笔起草（draft）→ 逐条修订（amend）→ 投票通过或遭否决（pass / veto）→ 正式颁布生效（enact）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头，走完一条政策从「起草初稿（draft）」「修订条款（amend）」「表决通过（pass）」到「正式施行（enact）」的生命周期。",
+    "prompt_en": "Slide through the legislative lifecycle: 'draft', 'amend', 'pass', and 'enact'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "draft",
+        "zh": "起草初稿（未定案）",
+        "zoom": "0.5× 纸上初稿",
+        "sentence_en": "Policy aides spent six months helping draft the clean-water proposal.",
+        "sentence_zh": "政策幕僚花了六个月帮忙起草清洁水源提案。",
+        "zoom_note_zh": "一切的起点：还在文档里打磨字句，随时可能大改。",
+        "zoom_note_en": "First written version — still open for debate."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "amend",
+        "zh": "修订条款（打补丁）",
+        "zoom": "1× 逐条打磨",
+        "sentence_en": "Committees can amend vague clauses before the floor vote begins.",
+        "sentence_zh": "委员会可以在全体表决前修订含糊的条款。",
+        "zoom_note_zh": "博弈与妥协阶段：删掉漏洞、补上例外。",
+        "zoom_note_en": "Refines wording and adds safeguards."
+      },
+      {
+        "level": 2,
+        "tier": "macro",
+        "word": "pass",
+        "zh": "表决通过（通用大词）",
+        "zoom": "3× 投票过关",
+        "sentence_en": "The city council voted to pass the bike-lane funding measure.",
+        "sentence_zh": "市议会投票通过了自行车道拨款法案。",
+        "zoom_note_zh": "最常用的新闻锚点：赞成票过半，成功过关。",
+        "zoom_note_en": "Standard term for winning majority approval."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "enact",
+        "zh": "正式颁布施行（生效）",
+        "zoom": "10× 化为铁律",
+        "sentence_en": "Once leaders enact the new privacy statute, fines take effect immediately.",
+        "sentence_zh": "一旦领导层正式颁布施行这部新隐私法，罚则将立即生效。",
+        "zoom_note_zh": "终点落地：不再是纸面提案，而是拥有强制约束力的法律。",
+        "zoom_note_en": "Final milestone — transforms a bill into binding law."
+      }
+    ]
+  }
+}

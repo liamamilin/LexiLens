@@ -1,0 +1,172 @@
+{
+  "id": "ban",
+  "category": "SD",
+  "ru": "governance-law",
+  "related_rus": ["society", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "ban",
+    "phonetic": "/bæn/",
+    "zh": "禁止 / 封禁（大词 · 禁令动作锚点）",
+    "en_gloss": "The punchy, everyday verb for officially forbidding something — crisp in headlines and daily speech.",
+    "zh_gloss": "新闻标题和日常口语最常用的“禁止”大词（ban single-use plastics 禁用一次性塑料）；但限制、暂停、严禁和合法化各对应不同力度。",
+    "example": {
+      "en": "The city voted to ban loud construction work after ten at night.",
+      "zh": "市政府投票禁止晚上十点后进行高噪音施工。"
+    }
+  },
+  "micros": [
+    {
+      "word": "restrict",
+      "phonetic": "/rɪˈstrɪkt/",
+      "level": 2,
+      "zh": "限制 / 设上限（没完全禁绝）",
+      "tag": "留有口子 · 控制数量或时段",
+      "en_gloss": "To limit the amount, time, or people allowed — rather than banning something outright.",
+      "zh_gloss": "不是一刀切封死，而是“限流、限行、设门槛”：比如限速、限制未成年人夜间游玩时段。",
+      "when_to_use": "公园限制每天入园人数、交通限行、限购两件。",
+      "when_awkward": "把彻底归零、一条都不准卖说成 restrict（彻底禁绝用 ban / prohibit）。",
+      "example": {
+        "en": "The park restricts drone flights to protect nesting birds in spring.",
+        "zh": "公园在春季限制无人机飞行，以保护筑巢的鸟类。"
+      }
+    },
+    {
+      "word": "suspend",
+      "phonetic": "/səˈspend/",
+      "level": 2,
+      "zh": "暂停 / 暂扣资格",
+      "tag": "临时叫停 · 日后可恢复",
+      "en_gloss": "To stop a rule, service, or license temporarily while keeping the door open to resume.",
+      "zh_gloss": "不是永久封杀，而是先按暂停键（suspend a license 暂扣驾照、suspend service 暂停运营），等调查或风波过去再恢复。",
+      "when_to_use": "暴雪天暂停公交线路、违章暂扣执照、平台暂时冻结账号。",
+      "when_awkward": "宣布永久废除某项百年旧法（永久废除用 repeal）。",
+      "example": {
+        "en": "Ferry service was suspended until the harbor fog cleared.",
+        "zh": "轮渡服务暂时停航，直到海港大雾散去。"
+      }
+    },
+    {
+      "word": "prohibit",
+      "phonetic": "/prəˈhɪbɪt/",
+      "level": 2,
+      "zh": "明令禁止（正式法规体）",
+      "tag": "白纸黑字 · 法律与告示牌",
+      "en_gloss": "A formal, authoritative verb for banning something by law, contract, or official policy.",
+      "zh_gloss": "把口语的 ban 翻译成法律条文或机场告示牌就是 prohibit（Smoking is strictly prohibited 严禁吸烟）。",
+      "when_to_use": "写公司合规手册、合同条款、公共场所正式禁止告示。",
+      "when_awkward": "妈妈对小孩说“我 prohibit 你晚饭前吃糖” ❌（口语太端着）。",
+      "example": {
+        "en": "Federal law prohibits employers from retaliating against whistleblowers.",
+        "zh": "联邦法律明令禁止雇主对吹哨人进行报复。"
+      }
+    },
+    {
+      "word": "legalize",
+      "phonetic": "/ˈliːɡəlaɪz/",
+      "level": 2,
+      "zh": "使合法化（反向解禁）",
+      "tag": "开绿灯 · 从非法变合法",
+      "en_gloss": "To change the law so that something previously forbidden becomes officially permitted.",
+      "zh_gloss": "ban 的彻底反面操作：通过立法把原本违法的行为纳入合法监管范围。",
+      "when_to_use": "讨论街边摆摊合法化、新兴技术试点合法化。",
+      "when_awkward": "把本来就合法的日常行为（如喝水）说成 legalize。",
+      "example": {
+        "en": "Several cities moved to legalize backyard accessory cottages to ease housing shortages.",
+        "zh": "几座城市开始立法允许合法加建后院附属小屋，以缓解住房短缺。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rule", "right", "court"],
+    "SD": ["pass-law", "enforce"],
+    "FW": ["gov-modal", "gov-prep"],
+    "Others": ["by-the-book"],
+    "notes_zh": "管制力度的五档推子：开绿灯合法化叫 legalize，设限留余地叫 restrict，临时叫停叫 suspend，口语封禁叫 ban，正式法条严禁叫 prohibit。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换监管尺度推子，感受政策是如何从「开绿灯（legalize）」「设限（restrict）」「暂停（suspend）」一路收紧到「封禁（ban / prohibit）」的。",
+    "prompt_en": "Slide across policy channels to feel the exact difference between 'legalize', 'restrict', 'suspend', 'ban', and 'prohibit'.",
+    "base_intent_zh": "核心对象：对某项行为的监管态度",
+    "base_intent_en": "Core Subject: Regulatory stance on an activity",
+    "meters": {
+      "a_zh": "允许空间 Permissiveness",
+      "a_en": "Permissiveness",
+      "b_zh": "正式/法律力度 Legal Force",
+      "b_en": "Legal Force"
+    },
+    "channels": [
+      {
+        "id": "legalize",
+        "label_zh": "放开 · 立法合法化",
+        "label_en": "Legalize",
+        "word": "legalize",
+        "tier": "micro",
+        "warmth": 95,
+        "formality": 82,
+        "prompt_q_en": "Stance: Bring into legal framework",
+        "reply_en": "The council voted to legalize licensed street food carts downtown.",
+        "reply_zh": "市议会投票通过，让市中心持证街头餐车合法化。",
+        "tip_zh": "最大允许空间：从灰产或非法正式转为受保护的合法行为。",
+        "tip_en": "Opens the door formally under clear licensing rules."
+      },
+      {
+        "id": "restrict",
+        "label_zh": "限流 · 设门槛控制",
+        "label_en": "Restrict",
+        "word": "restrict",
+        "tier": "micro",
+        "warmth": 60,
+        "formality": 68,
+        "prompt_q_en": "Stance: Allow with limits",
+        "reply_en": "New rules restrict heavy trucks to overnight hours on the bridge.",
+        "reply_zh": "新规限制重型卡车只能在夜间时段通过这座大桥。",
+        "tip_zh": "不是不准过，而是用时间、数量或资格画框框。",
+        "tip_en": "Permitted within strict limits (hours, quotas, or zones)."
+      },
+      {
+        "id": "suspend",
+        "label_zh": "暂扣 · 临时叫停",
+        "label_en": "Suspend",
+        "word": "suspend",
+        "tier": "micro",
+        "warmth": 35,
+        "formality": 74,
+        "prompt_q_en": "Stance: Pause pending review",
+        "reply_en": "Inspectors chose to suspend the permit until safety repairs finish.",
+        "reply_zh": "检查员决定暂停该许可证，直到安全维修完成。",
+        "tip_zh": "按暂停键：留有整改后恢复的余地。",
+        "tip_en": "Temporary halt — reversible once conditions are met."
+      },
+      {
+        "id": "ban",
+        "label_zh": "封禁 · 全面禁止",
+        "label_en": "Ban",
+        "word": "ban",
+        "tier": "macro",
+        "warmth": 12,
+        "formality": 58,
+        "prompt_q_en": "Stance: Flatly forbid (everyday)",
+        "reply_en": "More schools are moving to ban smartphones during class hours.",
+        "reply_zh": "越来越多学校开始全面禁止上课时使用智能手机。",
+        "tip_zh": "新闻和口语最直接有力的“禁用”大词。",
+        "tip_en": "Crisp, punchy everyday word for a complete prohibition."
+      },
+      {
+        "id": "prohibit",
+        "label_zh": "法条 · 书面明令禁止",
+        "label_en": "Prohibit",
+        "word": "prohibit",
+        "tier": "micro",
+        "warmth": 8,
+        "formality": 96,
+        "prompt_q_en": "Stance: Statutory ban (formal)",
+        "reply_en": "City ordinance strictly prohibits blocking emergency hydrants.",
+        "reply_zh": "市政条例明令禁止遮挡应急消防栓。",
+        "tip_zh": "最高书面正式度：合同、法律与告示牌首选。",
+        "tip_en": "Highest legal register for statutes and official notices."
+      }
+    ]
+  }
+}

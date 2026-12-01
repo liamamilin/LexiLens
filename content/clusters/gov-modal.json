@@ -1,0 +1,142 @@
+{
+  "id": "gov-modal",
+  "category": "FW",
+  "ru": "governance-law",
+  "related_rus": ["language", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "must / may / shall / must not",
+    "phonetic": "/mʌst · meɪ · ʃæl/",
+    "zh": "制度与合同四大情态动词骨架",
+    "en_gloss": "Four modal verbs that define legal permission, hard duty, contract obligation, and strict prohibition.",
+    "zh_gloss": "英文合同、法律和公司制度里最怕看错的情态动词：**may** 不是“也许”，而是“依法获准可以”；**shall** 不是“将要”，而是“必须/应当”；**must not** 则是“严禁”（千万别和 don't have to 不必混为一谈！）。",
+    "example": {
+      "en": "Guests may enter at 9 AM, must wear badges, and must not film inside the lab.",
+      "zh": "访客获准九点入场，必须佩戴工牌，且严禁在实验室内拍摄。"
+    }
+  },
+  "micros": [
+    {
+      "word": "may (permission)",
+      "phonetic": "/meɪ/",
+      "level": 2,
+      "zh": "may · 依法获准可以",
+      "tag": "法律授权 · 非“猜测也许”",
+      "en_gloss": "In rules and contracts, 'may' grants official permission or discretion ('A user may cancel anytime').",
+      "zh_gloss": "日常聊天说 It may rain 是“也许会下雨”；但在条款里写 The tenant may keep one pet，意思是**“允许/有权”**！",
+      "when_to_use": "用户协议、隐私条款、公司章程里写明“用户可以做什么”。",
+      "when_awkward": "把合同里的 may 翻译成“房客也许养了一只猫” ❌。",
+      "example": {
+        "en": "Applicants may submit their portfolios in either English or Spanish.",
+        "zh": "申请人可以选择用英文或西班牙文提交作品集。"
+      }
+    },
+    {
+      "word": "shall (binding duty)",
+      "phonetic": "/ʃæl/",
+      "level": 3,
+      "zh": "shall · 合同/法条强制义务",
+      "tag": "法律神词 · 铁定必须",
+      "en_gloss": "In legal and policy drafting, 'shall' imposes a strict mandatory duty — far stronger than 'will'.",
+      "zh_gloss": "口语里几乎绝迹，但在英文合同和法规里满屏都是：**The seller shall deliver...**（卖方**必须**交付），没有任何商量余地。",
+      "when_to_use": "阅读或起草商业合同、租赁协议、宪法或国际条约。",
+      "when_awkward": "跟同事发微信说 I shall grab lunch now ❌（像 19 世纪绅士）。",
+      "example": {
+        "en": "The landlord shall return the security deposit within fourteen days.",
+        "zh": "房东必须在十四天内退还押金。"
+      }
+    },
+    {
+      "word": "must not vs. don't have to",
+      "phonetic": "/mʌst nɑːt/",
+      "level": 2,
+      "zh": "must not（严禁）vs don't have to（不必）",
+      "tag": "头号反义陷阱 · 一字之差",
+      "en_gloss": "'Must not' means strictly forbidden; 'don't have to' means optional (not required).",
+      "zh_gloss": "最经典的英文思维陷阱：must 的否定不是 mustn't（严禁！），而是 **don't have to / needn't**（不必，爱做不做）！",
+      "when_to_use": "写安全红线用 must not，写选修/免做事项用 don't have to。",
+      "when_awkward": "想礼貌告诉客人“您不必脱鞋”，却写成 You mustn't take off your shoes ❌（成了“严禁脱鞋”！）。",
+      "example": {
+        "en": "You don't have to print the ticket, but you must not share your QR code.",
+        "zh": "你不必打印门票，但严禁把二维码分享给他人。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rule", "right", "court"],
+    "SD": ["ban", "pass-law", "enforce"],
+    "FW": ["gov-prep"],
+    "Others": ["by-the-book"],
+    "notes_zh": "读懂合同与条款的四把钥匙：may=有权可以，must=必须做到，shall=法条铁定强制，must not=绝对禁止（别与 don't have to 不必混淆）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动制度情态开关，一眼看清同一条规定在「授权（may）」「必须（must/shall）」「严禁（must not）」与「可选（don't have to）」之间如何切换法律含义。",
+    "prompt_en": "Flip between 'may', 'must', 'shall', 'must not', and 'don't have to' to master policy modals.",
+    "scenarios": [
+      {
+        "ru": "governance-law",
+        "ru_zh": "条款与制度 · 情态边界",
+        "clause_a_en": "Notice how one modal verb flips the legal obligation:",
+        "clause_a_zh": "只换一个情态动词，整条规定的法律约束力完全改变：",
+        "switches": [
+          {
+            "word": "may",
+            "tier": "micro",
+            "clause_b_en": "Members may bring one guest to the reading room on weekends.",
+            "clause_b_zh": "会员周末获准携带一名访客进入阅览室（官方授权）。",
+            "tilt": -45,
+            "relation_zh": "条款授权（有权可以）",
+            "relation_en": "Granted Permission",
+            "nuance_zh": "在规则文本里不表示“猜测”，而是明确赋予权限。",
+            "nuance_en": "Grants explicit permission in rules and contracts."
+          },
+          {
+            "word": "don't have to",
+            "tier": "micro",
+            "clause_b_en": "You don't have to reserve a desk in advance before noon.",
+            "clause_b_zh": "中午前你不必提前预约工位（可选，不强制）。",
+            "tilt": -15,
+            "relation_zh": "非强制可选（不必）",
+            "relation_en": "Optional (No Duty)",
+            "nuance_zh": "must 的真正语义反面是 don't have to（不必），不是 must not！",
+            "nuance_en": "Means 'not required' — the true opposite of 'must'."
+          },
+          {
+            "word": "must",
+            "tier": "macro",
+            "clause_b_en": "Every visitor must sign the safety log at the front desk.",
+            "clause_b_zh": "每位访客都必须在前台签署安全登记表。",
+            "tilt": 15,
+            "relation_zh": "硬性义务（必须做到）",
+            "relation_en": "Hard Requirement",
+            "nuance_zh": "日常制度与通知里最清晰直接的“必须”。",
+            "nuance_en": "Clear, direct mandatory duty."
+          },
+          {
+            "word": "shall",
+            "tier": "micro",
+            "clause_b_en": "The contractor shall deliver audited reports on the first of each month.",
+            "clause_b_zh": "承包方应当于每月一日交付经审计的报告（合同铁律）。",
+            "tilt": 40,
+            "relation_zh": "法条/合同强制（shall）",
+            "relation_en": "Contractual Mandate",
+            "nuance_zh": "法律文书专宠：比 must 更具条文约束仪式感。",
+            "nuance_en": "Classic legal drafting verb for binding obligations."
+          },
+          {
+            "word": "must not",
+            "tier": "micro",
+            "clause_b_en": "Visitors must not prop open the fire doors under any circumstance.",
+            "clause_b_zh": "在任何情况下，访客都严禁撑开防火门（绝对红线）。",
+            "tilt": 60,
+            "relation_zh": "绝对红线（严禁）",
+            "relation_en": "Strict Prohibition",
+            "nuance_zh": "零容忍禁令：绝不能翻译成“不必”。",
+            "nuance_en": "Zero-tolerance prohibition — never means 'optional'."
+          }
+        ]
+      }
+    ]
+  }
+}

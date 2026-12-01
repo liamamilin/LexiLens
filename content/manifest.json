@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 155,
+  "total_clusters": 163,
   "total_rus": 25,
   "clusters": [
     {
@@ -82,6 +82,15 @@
       "ru": "relationships",
       "status": "evergreen",
       "macro": "conflict",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "court",
+      "file": "court.json",
+      "category": "RU",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "court",
       "toy": "zoom-lens"
     },
     {
@@ -400,6 +409,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "right",
+      "file": "right.json",
+      "category": "RU",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "right",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "road",
       "file": "road.json",
       "category": "RU",
@@ -562,6 +580,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "ban",
+      "file": "ban.json",
+      "category": "SD",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "ban",
+      "toy": "context-mixer"
+    },
+    {
       "id": "breathe",
       "file": "breathe.json",
       "category": "SD",
@@ -659,6 +686,15 @@
       "status": "evergreen",
       "macro": "edit",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "enforce",
+      "file": "enforce.json",
+      "category": "SD",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "enforce",
+      "toy": "direction-compass"
     },
     {
       "id": "exercise",
@@ -803,6 +839,15 @@
       "status": "evergreen",
       "macro": "meet",
       "toy": "direction-compass"
+    },
+    {
+      "id": "pass-law",
+      "file": "pass-law.json",
+      "category": "SD",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "pass",
+      "toy": "zoom-lens"
     },
     {
       "id": "play",
@@ -1084,6 +1129,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "gov-modal",
+      "file": "gov-modal.json",
+      "category": "FW",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "must / may / shall / must not",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "gov-prep",
+      "file": "gov-prep.json",
+      "category": "FW",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "under / against / by / in",
+      "toy": "logic-switch"
+    },
+    {
       "id": "health-prep",
       "file": "health-prep.json",
       "category": "FW",
@@ -1253,6 +1316,15 @@
       "status": "evergreen",
       "macro": "full-time",
       "toy": "logic-switch"
+    },
+    {
+      "id": "by-the-book",
+      "file": "by-the-book.json",
+      "category": "Others",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "follow the rules",
+      "toy": "context-mixer"
     },
     {
       "id": "encore",

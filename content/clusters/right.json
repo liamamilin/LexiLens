@@ -1,0 +1,123 @@
+{
+  "id": "right",
+  "category": "RU",
+  "ru": "governance-law",
+  "related_rus": ["society", "values"],
+  "status": "evergreen",
+  "macro": {
+    "word": "right",
+    "phonetic": "/raɪt/",
+    "zh": "权利（大词 · 公民边界锚点）",
+    "en_gloss": "A fundamental moral or legal entitlement that belongs to every person by law or humanity.",
+    "zh_gloss": "法律与公共讨论的核心大词：言论自由、隐私权、受教育权（human rights / privacy rights）都用 right（复数 rights）。",
+    "example": {
+      "en": "Every tenant has the right to a safe, heated apartment.",
+      "zh": "每位租客都有权住进安全且有暖气的公寓。"
+    }
+  },
+  "micros": [
+    {
+      "word": "privilege",
+      "phonetic": "/ˈprɪvəlɪdʒ/",
+      "level": 2,
+      "zh": "特权 / 获准享有的资格",
+      "tag": "非天生固有 · 可被收回",
+      "en_gloss": "A special advantage or conditional permission granted to you — and one that can be taken away.",
+      "zh_gloss": "英语国家最经典的对比：**Driving is a privilege, not a right**（开车是获批资格，不是天生权利——违规就能吊销驾照！）。",
+      "when_to_use": "区分天生不可剥夺的权利（right）与有条件的资格/特权（privilege）。",
+      "when_awkward": "把基本人权或生命安全说成是一种 privilege ❌。",
+      "example": {
+        "en": "Driving on public roads is a licensed privilege, not an unconditional right.",
+        "zh": "在公共道路上开车是一项持证资格，而非无条件的权利。"
+      }
+    },
+    {
+      "word": "freedom",
+      "phonetic": "/ˈfriːdəm/",
+      "level": 2,
+      "zh": "自由（免于干涉的空间）",
+      "tag": "宏观免受束缚 · speech / movement",
+      "en_gloss": "The power or condition of acting, speaking, or living without unjust restriction.",
+      "zh_gloss": "侧重“不被管、不被拦”的自由空间（freedom of speech 言论自由、freedom of movement 迁徙自由）。",
+      "when_to_use": "讨论新闻自由、迁徙自由、个人选择空间。",
+      "when_awkward": "指公司发票报销制度里的具体某一项福利额度。",
+      "example": {
+        "en": "Press freedom lets journalists ask tough questions without fear.",
+        "zh": "新闻自由让记者能够毫无畏惧地提出尖锐问题。"
+      }
+    },
+    {
+      "word": "entitlement",
+      "phonetic": "/ɪnˈtaɪtlmənt/",
+      "level": 3,
+      "zh": "法定权益 / 既得福利",
+      "tag": "制度保障 · 或贬义“理所当然感”",
+      "en_gloss": "A legally guaranteed benefit such as a pension — or an attitude of expecting special treatment.",
+      "zh_gloss": "在财政与法律里指按制度应得的养老金、医保等“法定权益”；在日常心理评价里则带贬义，指“觉得全世界都欠我的娇气心态（sense of entitlement）”。",
+      "when_to_use": "公共财政讨论养老医保权益，或批评某人盲目的理所当然感。",
+      "when_awkward": "单纯夸朋友很有礼貌、很懂事。",
+      "example": {
+        "en": "Social Security is an earned entitlement workers pay into for decades.",
+        "zh": "社会保障是劳动者缴费数十年后依法享有的既得权益。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rule", "court"],
+    "SD": ["ban", "pass-law", "enforce"],
+    "FW": ["gov-modal", "gov-prep"],
+    "Others": ["by-the-book"],
+    "notes_zh": "一字之差定边界：天生受法律保护用 right，有条件可收回的资格用 privilege，免于干涉的空间用 freedom，按制度应得或“理所当然心态”用 entitlement。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头，分清“有条件资格（privilege）”“法定权益（entitlement）”“基本权利（right）”和“宏观自由（freedom）”。",
+    "prompt_en": "Slide the lens to separate conditional 'privilege', statutory 'entitlement', core 'right', and broad 'freedom'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "privilege",
+        "zh": "有条件资格 / 特权（可收回）",
+        "zoom": "0.5× 附条件资格",
+        "sentence_en": "Parking in the staff garage is a perk and a privilege, not a contract guarantee.",
+        "sentence_zh": "在员工车库停车是一项福利资格，而不是合同保证。",
+        "zoom_note_zh": "重点在于“可被收回”：表现不好或违规就能取消。",
+        "zoom_note_en": "Conditional — can be granted or revoked."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "entitlement",
+        "zh": "法定给付权益（按章应得）",
+        "zoom": "1× 制度福利",
+        "sentence_en": "Paid parental leave became a statutory entitlement under the new labor code.",
+        "sentence_zh": "新劳动法典实施后，带薪育儿假成了法定权益。",
+        "zoom_note_zh": "落在白纸黑字的财政或劳工给付条款上。",
+        "zoom_note_en": "Tied to specific legal benefits or payouts."
+      },
+      {
+        "level": 2,
+        "tier": "macro",
+        "word": "right",
+        "zh": "基本权利（不可随意剥夺）",
+        "zoom": "3× 法定底线",
+        "sentence_en": "Every accused person has the right to a fair and public hearing.",
+        "sentence_zh": "每位被指控者都有权获得公正且公开的听证。",
+        "zoom_note_zh": "法律与伦理底线：不能因为个人好恶而剥夺。",
+        "zoom_note_en": "Protected legal baseline belonging to everyone."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "freedom",
+        "zh": "宏观自由（免于不当干涉）",
+        "zoom": "10× 广阔空间",
+        "sentence_en": "Academic freedom allows researchers to follow evidence wherever it leads.",
+        "sentence_zh": "学术自由让研究者能够循着证据走，不受外界阻挠。",
+        "zoom_note_zh": "最宏阔的边界词：强调不受不当限制的自主空间。",
+        "zoom_note_en": "Broadest shield against unjust interference."
+      }
+    ]
+  }
+}
