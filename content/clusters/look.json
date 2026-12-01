@@ -1,0 +1,122 @@
+{
+  "id": "look",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["mind", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "look",
+    "phonetic": "/lʊk/",
+    "zh": "看（大词 · 视觉动作原点）",
+    "en_gloss": "Direct your eyes toward something — neutral in duration, effort, and emotion.",
+    "zh_gloss": "视觉动作最中性的原点大词：不管瞟一眼、眯眼细看还是怒视，先用 look 都能兜住。",
+    "example": {
+      "en": "Look at the chart on the right before we decide.",
+      "zh": "做决定前先看看右边的图表。"
+    }
+  },
+  "micros": [
+    {
+      "word": "glance",
+      "phonetic": "/ɡlæns/",
+      "level": 2,
+      "zh": "瞥一眼 / 快速扫一眼",
+      "tag": "极短 + 轻松随意",
+      "en_gloss": "Take a brief, quick look and move your eyes right away.",
+      "zh_gloss": "不到一秒的迅速一瞥，比如抬手看一眼表（glance at one's watch）或扫一眼消息。",
+      "when_to_use": "看时间、快速扫一眼标题、礼貌地一瞥。",
+      "when_awkward": "形容科学家在显微镜前聚精会神研究了半小时。",
+      "example": {
+        "en": "She glanced at her watch and realized the train was leaving.",
+        "zh": "她瞥了一眼手表，发现火车马上要开了。"
+      }
+    },
+    {
+      "word": "squint",
+      "phonetic": "/skwɪnt/",
+      "level": 2,
+      "zh": "眯着眼睛看",
+      "tag": "半闭眼 · 逆光或字太小",
+      "en_gloss": "Look with eyes partly closed to block bright glare or read tiny print.",
+      "zh_gloss": "因为太阳太刺眼、没戴眼镜或字体太小，下意识把眼睛眯成一条缝去看。",
+      "when_to_use": "阳光刺眼、看清远处模糊路牌、看小号字体。",
+      "when_awkward": "睁大眼睛直勾勾盯着别人。",
+      "example": {
+        "en": "He squinted at the tiny street sign in the bright afternoon sun.",
+        "zh": "在刺眼的午后阳光下，他眯着眼辨认那个小小的路牌。"
+      }
+    },
+    {
+      "word": "peer",
+      "phonetic": "/pɪr/",
+      "level": 2,
+      "zh": "凑近费力细看 / 探头打量",
+      "tag": "专注 + 隔着障碍/暗处辨认",
+      "en_gloss": "Look closely and carefully at something hard to see clearly.",
+      "zh_gloss": "身体微微前倾、凑近玻璃/浓雾/屏幕仔细辨认，自带好奇或吃力感。",
+      "when_to_use": "透过雾蒙蒙的窗户往外看、凑近检查精密零件。",
+      "when_awkward": "扫一眼大字标题。",
+      "example": {
+        "en": "They peered through the foggy window to spot the harbor lights.",
+        "zh": "他们凑在起雾的窗前仔细辨认港口的灯光。"
+      }
+    },
+    {
+      "word": "stare",
+      "phonetic": "/ster/",
+      "level": 2,
+      "zh": "直勾勾盯着看",
+      "tag": "很久 + 目不转睛",
+      "en_gloss": "Look steadily with wide-open eyes for a long time — in awe, shock, or blankness.",
+      "zh_gloss": "眼神定住一动不动地看很久：可能是发呆盯天花板、看呆了，或者不礼貌地盯着陌生人。",
+      "when_to_use": "发呆盯着空白文档、惊呆地直视、提醒小孩别盯着人看。",
+      "when_awkward": "快速确认一下手机通知。",
+      "example": {
+        "en": "I stared at the blank page for ten minutes before writing the first line.",
+        "zh": "我盯着空白页面发了十分钟呆，才写下第一行字。"
+      }
+    },
+    {
+      "word": "glare",
+      "phonetic": "/ɡler/",
+      "level": 2,
+      "zh": "怒目而视 / 狠狠瞪一眼",
+      "tag": "强情绪 + 充满火药味",
+      "en_gloss": "Stare fiercely and angrily at someone.",
+      "zh_gloss": "目光像刀子一样射过去，自带强烈不满和敌意（名词还指刺眼强光，和 light 词簇呼应！）。",
+      "when_to_use": "电影院里有人大声打电话，周围人齐刷刷瞪过去。",
+      "when_awkward": "温柔深情地注视爱人（那叫 gaze）。",
+      "example": {
+        "en": "Several readers glared at him when his phone rang in the quiet library.",
+        "zh": "他的手机在安静的图书馆里响起来时，好几位读者狠狠瞪了他一眼。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["face", "light"],
+    "SD": ["walk", "touch"],
+    "FW": ["but"],
+    "notes_zh": "只要抓住「看的时间长短」和「眼神有没有压力/情绪」两个轴，glance / peer / squint / stare / glare 瞬间全分清。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在 2D 视线罗盘拖动圆点：横向调「停留时间（一瞥↔久盯）」，纵向调「眼神压力与情绪（轻松↔锐利/吃力）」。",
+    "prompt_en": "Drag across Duration (Brief to Sustained) and Intensity (Relaxed to Sharp/Fierce) to pick the exact way of looking.",
+    "axes": {
+      "x_low_zh": "瞬间一瞥 · Brief",
+      "x_high_zh": "长时间盯着 · Sustained",
+      "y_low_zh": "轻松中性 · Relaxed",
+      "y_high_zh": "吃力 / 锐利 · Intense"
+    },
+    "template_en": "She {verb} across the quiet room.",
+    "template_zh": "她{zh_verb}望向安静的房间另一头。",
+    "points": [
+      { "word": "glance", "past": "glanced", "zh_verb": "飞快地瞥了一眼", "x": 16, "y": 22, "tier": "micro", "note_zh": "不到一秒的轻松一瞥，毫无压迫感。", "note_en": "Split-second, effortless look." },
+      { "word": "squint", "past": "squinted", "zh_verb": "眯着眼费力地", "x": 28, "y": 76, "tier": "micro", "note_zh": "半眯眼睛对抗强光或模糊远景。", "note_en": "Narrowed eyes against bright glare or tiny detail." },
+      { "word": "look", "past": "looked", "zh_verb": "平常地看", "x": 48, "y": 46, "tier": "macro", "note_zh": "原点大词：中性通用，不带时长和情绪色彩。", "note_en": "Neutral macro origin for directing your eyes." },
+      { "word": "peer", "past": "peered", "zh_verb": "凑近探头仔细辨认着", "x": 62, "y": 72, "tier": "micro", "note_zh": "身体前倾、专注费力地看清暗处或细节。", "note_en": "Leaning in closely to make out something faint." },
+      { "word": "stare", "past": "stared", "zh_verb": "目不转睛地直盯着", "x": 86, "y": 42, "tier": "micro", "note_zh": "长时间定住不动，可能是发呆、出神或惊呆。", "note_en": "Long, unbroken gaze — blank, amazed, or blunt." },
+      { "word": "glare", "past": "glared", "zh_verb": "怒目而视地狠狠瞪着", "x": 88, "y": 88, "tier": "micro", "note_zh": "持续且带着明显怒火与警告的眼神。", "note_en": "Fierce, angry stare loaded with hostility." }
+    ]
+  }
+}

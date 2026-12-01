@@ -1,0 +1,122 @@
+{
+  "id": "touch",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["daily-life", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "touch",
+    "phonetic": "/tʌtʃ/",
+    "zh": "碰 / 触碰（大词 · 触觉动作原点）",
+    "en_gloss": "Make physical contact with your hand or body — neutral in force and intention.",
+    "zh_gloss": "手部与身体接触最通用的原点大词：轻触屏幕、别碰展品（Do not touch），先用 touch 永远清晰。",
+    "example": {
+      "en": "Don't touch the cast-iron pan — it just came out of the oven.",
+      "zh": "别碰那口铸铁锅——它刚从烤箱拿出来。"
+    }
+  },
+  "micros": [
+    {
+      "word": "tap",
+      "phonetic": "/tæp/",
+      "level": 2,
+      "zh": "轻敲 / 轻点一下",
+      "tag": "极轻 + 短促清脆",
+      "en_gloss": "Strike lightly and briefly with a fingertip or small object.",
+      "zh_gloss": "用指尖轻轻点一下屏幕、拍拍别人肩膀提醒（tap on the shoulder），短促不重。",
+      "when_to_use": "点手机屏幕、轻敲桌面打拍子、拍肩膀叫人。",
+      "when_awkward": "用力死死抓住栏杆。",
+      "example": {
+        "en": "She tapped the screen twice to zoom into the map.",
+        "zh": "她在屏幕上轻点两下放大了地图。"
+      }
+    },
+    {
+      "word": "stroke",
+      "phonetic": "/stroʊk/",
+      "level": 2,
+      "zh": "轻柔抚摸",
+      "tag": "轻 + 缓慢滑动安抚",
+      "en_gloss": "Move your hand gently and smoothly over a surface, like petting a cat.",
+      "zh_gloss": "手掌顺着方向慢慢滑过，充满温柔与安抚（撸猫 stroke a cat、摸胡子）。",
+      "when_to_use": "抚摸宠物、轻抚织物质感、安抚孩子。",
+      "when_awkward": "在公交车急刹车时死死抓扶手。",
+      "example": {
+        "en": "The cat purred loudly as he stroked its back.",
+        "zh": "他轻轻抚摸猫咪的后背时，猫大声打起了呼噜。"
+      }
+    },
+    {
+      "word": "pat",
+      "phonetic": "/pæt/",
+      "level": 2,
+      "zh": "轻拍（鼓励或安抚）",
+      "tag": "轻柔 + 掌心拍两下",
+      "en_gloss": "Touch gently and repeatedly with the flat palm to comfort or praise.",
+      "zh_gloss": "摊开掌心轻轻拍两下：安慰朋友拍拍背、鼓励同事拍拍肩（pat on the back）。",
+      "when_to_use": "夸奖鼓励、安慰受挫的朋友、拍干水分（pat dry）。",
+      "when_awkward": "用力推门或拍桌子发火（那是 slam / bang）。",
+      "example": {
+        "en": "She patted him on the shoulder and told him not to worry.",
+        "zh": "她轻轻拍了拍他的肩膀，叫他别担心。"
+      }
+    },
+    {
+      "word": "grip",
+      "phonetic": "/ɡrɪp/",
+      "level": 2,
+      "zh": "牢牢握紧",
+      "tag": "用力 + 稳固掌控",
+      "en_gloss": "Hold something firmly and securely so it won't slip.",
+      "zh_gloss": "五指收紧稳稳拿住：攀岩抓岩点、握紧球拍、轮胎抓地力，也引申为“扣人心弦（gripping）”。",
+      "when_to_use": "握紧方向盘、防滑抓握、引申指牢牢抓住注意力。",
+      "when_awkward": "轻轻点一下按钮。",
+      "example": {
+        "en": "He gripped the handrail tightly on the icy steps.",
+        "zh": "在结冰的台阶上，他牢牢抓紧了扶手。"
+      }
+    },
+    {
+      "word": "clutch",
+      "phonetic": "/klʌtʃ/",
+      "level": 2,
+      "zh": "死死攥住（紧张或生怕失去）",
+      "tag": "极用力 + 带着慌张/珍视",
+      "en_gloss": "Hold onto something tightly out of fear, urgency, or desperation.",
+      "zh_gloss": "比 grip 多一层强烈情绪：像快掉下去时死死抓住绳子，或在人群里紧紧攥着护照和包包。",
+      "when_to_use": "紧张攥紧背包、捂住剧痛部位、危急时刻一把抓住。",
+      "when_awkward": "放松地拿着一杯温茶聊天。",
+      "example": {
+        "en": "She clutched her passport tightly as she sprinted for the gate.",
+        "zh": "她冲向登机口时手里死死攥着护照。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["hand", "face"],
+    "SD": ["walk", "look"],
+    "Others": ["ouch"],
+    "notes_zh": "和 hand 直接联动：用「手劲大小」×「短暂点触还是持续抓握」两个轴，2 分钟彻底分清 tap / pat / stroke / grip / clutch。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「手劲力度（轻柔↔死攥）」与「接触时长（一点即收↔持续抓握）」，感受五个触碰动词的手感差异。",
+    "prompt_en": "Drag across Force (Gentle to Tight) and Duration (Brief Tap to Sustained Hold) to feel each touch verb.",
+    "axes": {
+      "x_low_zh": "轻柔 · Gentle",
+      "x_high_zh": "用力 / 紧抓 · Firm",
+      "y_low_zh": "短促一点 · Brief",
+      "y_high_zh": "持续握住 / 抚摸 · Sustained"
+    },
+    "template_en": "He {verb} the wooden railing without saying a word.",
+    "template_zh": "他一言不发地{zh_verb}木头栏杆。",
+    "points": [
+      { "word": "tap", "past": "tapped", "zh_verb": "用指尖轻敲了两下", "x": 18, "y": 16, "tier": "micro", "note_zh": "极轻、短促、点到为止，常用于屏幕或轻敲提醒。", "note_en": "Light, crisp, fingertip contact." },
+      { "word": "pat", "past": "patted", "zh_verb": "用手掌轻轻拍了拍", "x": 32, "y": 32, "tier": "micro", "note_zh": "掌心轻拍两下，充满安抚或肯定意味。", "note_en": "Warm, reassuring light slap with the palm." },
+      { "word": "stroke", "past": "stroked", "zh_verb": "沿着纹理轻柔抚摸着", "x": 20, "y": 82, "tier": "micro", "note_zh": "力道极轻但动作绵长顺滑，自带温柔触感。", "note_en": "Gentle, smooth, unhurried motion." },
+      { "word": "touch", "past": "touched", "zh_verb": "碰了一下", "x": 48, "y": 48, "tier": "macro", "note_zh": "原点大词：只说明发生了接触，不透露力道和心情。", "note_en": "Neutral macro anchor for physical contact." },
+      { "word": "grip", "past": "gripped", "zh_verb": "稳稳抓牢了", "x": 80, "y": 76, "tier": "micro", "note_zh": "有力、稳固、防止打滑的掌控感。", "note_en": "Firm, steady hold for control and stability." },
+      { "word": "clutch", "past": "clutched", "zh_verb": "紧张地死死攥住了", "x": 92, "y": 90, "tier": "micro", "note_zh": "力道拉满且带着紧张、恐惧或生怕弄丢的情绪。", "note_en": "Tight, urgent grasp driven by fear or tension." }
+    ]
+  }
+}

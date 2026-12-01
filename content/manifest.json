@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 31,
+  "total_clusters": 36,
   "total_rus": 25,
   "clusters": [
     {
@@ -19,6 +19,15 @@
       "ru": "life",
       "status": "evergreen",
       "macro": "bird",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "face",
+      "file": "face.json",
+      "category": "RU",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "face",
       "toy": "zoom-lens"
     },
     {
@@ -220,12 +229,39 @@
       "toy": "context-mixer"
     },
     {
+      "id": "breathe",
+      "file": "breathe.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "breathe",
+      "toy": "direction-compass"
+    },
+    {
       "id": "increase",
       "file": "increase.json",
       "category": "SD",
       "ru": "cross-ru",
       "status": "evergreen",
       "macro": "increase",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "look",
+      "file": "look.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "look",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "touch",
+      "file": "touch.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "touch",
       "toy": "direction-compass"
     },
     {
@@ -254,6 +290,15 @@
       "status": "evergreen",
       "macro": "if",
       "toy": "logic-switch"
+    },
+    {
+      "id": "ouch",
+      "file": "ouch.json",
+      "category": "Others",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "ouch",
+      "toy": "context-mixer"
     },
     {
       "id": "well",

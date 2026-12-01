@@ -1,0 +1,144 @@
+{
+  "id": "face",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["psychology", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "face",
+    "phonetic": "/feɪs/",
+    "zh": "脸 / 面部（大词 · 身体与神情锚点）",
+    "en_gloss": "The front of the head — the universal anchor for appearance, identity, and expression.",
+    "zh_gloss": "身体与表情里最通用的兜底大词：洗脸、看脸色、面对问题（face a challenge），日常永远先用 face。",
+    "example": {
+      "en": "You could read the relief on her face immediately.",
+      "zh": "你一眼就能从她脸上读出如释重负的神情。"
+    }
+  },
+  "micros": [
+    {
+      "word": "brow",
+      "phonetic": "/braʊ/",
+      "level": 2,
+      "zh": "额头 / 眉宇",
+      "tag": "思考、疑惑或紧张的信号灯",
+      "en_gloss": "The forehead or eyebrow ridge — where focus, worry, and doubt show up first.",
+      "zh_gloss": "比 forehead 更有文学和画面感，专攻表情动作：皱眉（furrow one's brow）、擦汗（wipe one's brow）、挑眉（raise a brow）。",
+      "when_to_use": "描写皱眉思索、挑眉质疑、擦去额头冷汗。",
+      "when_awkward": "理发时说刘海盖住了额头（日常说 forehead 更自然）。",
+      "example": {
+        "en": "He furrowed his brow while scanning the error log.",
+        "zh": "他扫着错误日志，眉头紧锁。"
+      }
+    },
+    {
+      "word": "jaw",
+      "phonetic": "/dʒɔː/",
+      "level": 2,
+      "zh": "下巴骨 / 下颌",
+      "tag": "咬紧隐忍 或 惊掉下巴",
+      "en_gloss": "The lower bone of the mouth — clenched in tension or dropped in sheer shock.",
+      "zh_gloss": "英文情绪描写的王牌部位：咬紧牙关忍耐（clench one's jaw）、惊呆了（one's jaw dropped）。",
+      "when_to_use": "表现极度震惊、克制怒气、描写棱角分明的下颌线（jawline）。",
+      "when_awkward": "单纯指下巴尖那一点（下巴尖是 chin）。",
+      "example": {
+        "en": "Her jaw dropped when the prototype ran in under a second.",
+        "zh": "原型不到一秒就跑通时，她惊得下巴都掉了。"
+      }
+    },
+    {
+      "word": "cheekbone",
+      "phonetic": "/ˈtʃiːkboʊn/",
+      "level": 3,
+      "zh": "颧骨",
+      "tag": "面部轮廓特写 · 肖像与审美高频",
+      "en_gloss": "The prominent bone just below the eye that shapes the side of the face.",
+      "zh_gloss": "从整张脸精确缩放到面部骨骼结构，常用于人物肖像、光影描写或妆容。",
+      "when_to_use": "描写侧脸光影、高颧骨、人物外貌特写。",
+      "when_awkward": "日常说“亲一下脸颊”或“脸红了”（用 cheek 就够了）。",
+      "example": {
+        "en": "Late afternoon sunlight caught the edge of her cheekbones.",
+        "zh": "午后的斜阳掠过她的颧骨边缘。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["hand", "pain"],
+    "SD": ["look", "breathe"],
+    "Others": ["ouch"],
+    "notes_zh": "描写人物神态别只会说 “looked surprised / looked angry”——聚焦到 brow（眉宇）和 jaw（下颌），画面立刻活起来。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头焦距，从整个「头部」拉近到「面部」，再精准特写到传递微表情的「眉宇」与「下颌」。",
+    "prompt_en": "Zoom the portrait lens from 'head' to 'face', then lock onto 'brow' and 'jaw' for vivid micro-expressions.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "head",
+        "zh": "头（整体广角）",
+        "zoom": "0.5× 整体姿态",
+        "naturalness": "broad",
+        "scene_zh": "点头、摇头、转头等大动作",
+        "scene_en": "Nodding, shaking, turning",
+        "sentence_en": "She tilted her head slightly to hear better.",
+        "sentence_zh": "她微微歪了歪头，想听得更清楚些。",
+        "insight_zh": "捕捉整体肢体姿态，但还看不到具体微表情。",
+        "insight_en": "Captures posture without showing facial detail."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "face",
+        "zh": "脸（大词锚点）",
+        "zoom": "1× 标准人像",
+        "naturalness": "natural",
+        "scene_zh": "日常描述脸色、神情或认出某人",
+        "scene_en": "General expression and recognition",
+        "sentence_en": "A wide smile spread across his face.",
+        "sentence_zh": "灿烂的笑容在他脸上漾开。",
+        "insight_zh": "最自然的生活大词，日常沟通 90% 的场景用它就足够清晰。",
+        "insight_en": "Natural everyday anchor for overall expression."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "brow",
+        "zh": "眉宇（思考/疑惑特写）",
+        "zoom": "3× 表情特写",
+        "naturalness": "sharp",
+        "scene_zh": "表现困惑、专注、质疑或松一口气",
+        "scene_en": "Showing doubt, focus, or tension",
+        "sentence_en": "She raised a skeptical brow at the bold forecast.",
+        "sentence_zh": "听到这个大胆预测，她怀疑地挑了挑眉。",
+        "insight_zh": "不用直接说 “she doubted it”，一个 raised brow 胜过十个形容词。",
+        "insight_en": "Shows skepticism visually instead of stating it flatly."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "jaw",
+        "zh": "下颌（紧绷/震惊特写）",
+        "zoom": "10× 情绪张力",
+        "naturalness": "sharp",
+        "scene_zh": "刻画强忍怒气（咬紧）或彻底震惊（掉下巴）",
+        "scene_en": "Conveying suppressed anger or pure awe",
+        "sentence_en": "He clenched his jaw and kept typing without a word.",
+        "sentence_zh": "他咬紧下颌，一言不发地继续敲键盘。",
+        "insight_zh": "极高张力的电影级特写：瞬间把“克制与隐忍”演出来。",
+        "insight_en": "Cinematic tension — conveys restraint in three words."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想用极具画面感的方式写“他强忍着火气，咬紧牙关没吭声”。",
+        "scenario_en": "Scenario 1: You want to vividly show someone holding back anger without speaking.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！clench one's jaw 是英文里刻画克制与紧绷感的王牌特写。",
+        "feedback_ok_en": "Spot on! 'Clenched his jaw' nails silent tension.",
+        "feedback_miss_zh": "再拉近一点：想想人在强忍怒气时，脸上哪块骨头会死死咬紧？"
+      }
+    ]
+  }
+}

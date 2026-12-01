@@ -1,0 +1,171 @@
+{
+  "id": "ouch",
+  "category": "Others",
+  "ru": "body",
+  "related_rus": ["health", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "ouch",
+    "phonetic": "/aʊtʃ/",
+    "zh": "哎哟（大词 · 本能感官反应词）",
+    "en_gloss": "The instant reflex exclamation when something hurts physically — or stings emotionally.",
+    "zh_gloss": "英语里最本能的喊痛大词：撞到桌角、被烫到，或者被朋友一句扎心吐槽戳中，脱口而出 Ouch! 最地道。",
+    "example": {
+      "en": "Ouch! I just stubbed my toe on the chair leg.",
+      "zh": "哎哟！我刚把脚趾踢到椅子腿上了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "phew",
+      "phonetic": "/fjuː/",
+      "level": 2,
+      "zh": "呼——好险 / 终于松了口气",
+      "tag": "紧绷瞬间解除 · 身体放松",
+      "en_gloss": "Exhaled sound of relief after narrowly dodging trouble or finishing something tough.",
+      "zh_gloss": "像模拟长呼一口气的声音：差点把咖啡打翻在键盘上但稳稳接住了，脱口而出 Phew!",
+      "when_to_use": "有惊无险、赶上最后一班车、酷暑进空调房。",
+      "when_awkward": "正被针扎到喊痛的时候。",
+      "example": {
+        "en": "Phew, I caught the mug before it hit the floor!",
+        "zh": "呼，好险！杯子砸到地上前我一把接住了！"
+      }
+    },
+    {
+      "word": "whoa",
+      "phonetic": "/woʊ/",
+      "level": 2,
+      "zh": "哇哦 / 慢点慢点（惊叹或叫停）",
+      "tag": "感官冲击 · 惊喜或紧急刹车",
+      "en_gloss": "Spontaneous reaction to something startling, impressive, or moving too fast.",
+      "zh_gloss": "既可以是看到绝美风景/黑科技时的惊叹，也可以是身体失衡或别人说太快时的“慢点！”。",
+      "when_to_use": "脚下一滑稳住身体、看到震撼画面、让朋友放慢语速。",
+      "when_awkward": "表达厌恶或反胃。",
+      "example": {
+        "en": "Whoa, watch your step — that tile is slippery!",
+        "zh": "哇小心脚下——那块地砖很滑！"
+      }
+    },
+    {
+      "word": "ugh",
+      "phonetic": "/ʌɡ/",
+      "level": 2,
+      "zh": "呃 / 烦死了 / 真恶心",
+      "tag": "生理不适 · 厌烦或嫌弃",
+      "en_gloss": "Guttural sound of mild disgust, frustration, or physical exhaustion.",
+      "zh_gloss": "喉咙里发出的嫌弃或崩溃感叹：闻到怪味、踩到积水、或者早上闹钟响了不想起床。",
+      "when_to_use": "鞋袜湿透、闻到变质牛奶、代码突然崩了。",
+      "when_awkward": "赞美美食或表达惊喜。",
+      "example": {
+        "en": "Ugh, my socks are completely soaked from that puddle.",
+        "zh": "呃，刚才踩进水坑，我袜子全湿透了。"
+      }
+    },
+    {
+      "word": "yikes",
+      "phonetic": "/jaɪks/",
+      "level": 2,
+      "zh": "天哪 / 嘶——看着都疼",
+      "tag": "替人捏把汗 · 尴尬或惊险",
+      "en_gloss": "Playful, startled reaction to an awkward mistake, close call, or scary sight.",
+      "zh_gloss": "看到别人摔了个大跟头、或者群发消息发错人时，忍不住替对方倒吸一口凉气的“嘶——惨了”。",
+      "when_to_use": "看到别人尴尬翻车、看到天价账单、惊险瞬间。",
+      "when_awkward": "极其严肃沉重的悲痛场合（它带一点轻快口语感）。",
+      "example": {
+        "en": "Yikes, that sunburn looks painful — put some aloe on it.",
+        "zh": "嘶，晒伤成这样看着都疼——赶紧涂点芦荟胶。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["hand", "face", "pain"],
+    "SD": ["touch", "breathe"],
+    "Others": ["yes", "well"],
+    "notes_zh": "美剧和日常口语最地道的“身体本能拟声词”：痛喊 ouch、好险喊 phew、惊呼喊 whoa、嫌弃喊 ugh、替人捏汗喊 yikes。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种身体感官突发瞬间，感受英语母语者脱口而出的本能反应词有什么区别。",
+    "prompt_en": "Flip through 5 split-second physical moments to hear which instinctive reaction pops out naturally.",
+    "base_intent_zh": "核心场景：身体感官突发刺激时的第一声反应",
+    "base_intent_en": "Core Trigger: Split-second physical & sensory reflex",
+    "meters": {
+      "a_zh": "紧绷/痛感 Tension",
+      "a_en": "Tension",
+      "b_zh": "意外突发度 Surprise",
+      "b_en": "Surprise"
+    },
+    "channels": [
+      {
+        "id": "ouch",
+        "label_zh": "撞痛 · 瞬间喊疼",
+        "label_en": "Sudden Pain",
+        "word": "Ouch!",
+        "tier": "macro",
+        "warmth": 88,
+        "formality": 82,
+        "prompt_q_en": "Trigger: Stubbing your toe on a table leg",
+        "reply_en": "Ouch! That corner gets me every single time.",
+        "reply_zh": "哎哟！每次都撞到这个桌角。",
+        "tip_zh": "最直接的喊痛反应，物理疼痛和扎心吐槽都能用。",
+        "tip_en": "The default reflex for sudden physical or verbal stings."
+      },
+      {
+        "id": "phew",
+        "label_zh": "好险 · 瞬间松气",
+        "label_en": "Close Call Relief",
+        "word": "Phew!",
+        "tier": "micro",
+        "warmth": 18,
+        "formality": 65,
+        "prompt_q_en": "Trigger: Catching a falling coffee mug mid-air",
+        "reply_en": "Phew! That was inches away from my laptop.",
+        "reply_zh": "呼，好险！差几厘米就泼到笔记本上了。",
+        "tip_zh": "紧张度瞬间归零：专门配给“有惊无险”的长呼气。",
+        "tip_en": "Tension drops to zero — pure physical relief."
+      },
+      {
+        "id": "whoa",
+        "label_zh": "惊叹 · 稳住刹车",
+        "label_en": "Startled / Amazed",
+        "word": "Whoa!",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 94,
+        "prompt_q_en": "Trigger: Stepping onto an unexpectedly icy sidewalk",
+        "reply_en": "Whoa, hold on — this whole stretch is pure ice!",
+        "reply_zh": "哇慢点——这一整段全是冰！",
+        "tip_zh": "意外度拉满：既能叫停失衡，也能表达震撼惊叹。",
+        "tip_en": "Peak surprise — great for sudden motion or awe."
+      },
+      {
+        "id": "ugh",
+        "label_zh": "不适 · 嫌弃崩溃",
+        "label_en": "Disgust / Dread",
+        "word": "Ugh,",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 25,
+        "prompt_q_en": "Trigger: Stepping in a cold puddle with canvas shoes",
+        "reply_en": "Ugh, my shoes are soaked all the way through.",
+        "reply_zh": "呃，我鞋子从里到外全湿透了。",
+        "tip_zh": "不一定意外，但浑身不舒服、烦躁嫌弃时最传神。",
+        "tip_en": "Low surprise, high annoyance or physical discomfort."
+      },
+      {
+        "id": "yikes",
+        "label_zh": "捏汗 · 看着都疼",
+        "label_en": "Wincing Empathy",
+        "word": "Yikes!",
+        "tier": "micro",
+        "warmth": 68,
+        "formality": 86,
+        "prompt_q_en": "Trigger: Seeing a friend's bright red sunburn",
+        "reply_en": "Yikes! How long were you out without sunscreen?",
+        "reply_zh": "嘶，天哪！你没涂防晒在外面待了多久？",
+        "tip_zh": "替别人倒吸一口凉气的共情反应，口语里超级好用。",
+        "tip_en": "Startled empathy when witnessing a painful or awkward moment."
+      }
+    ]
+  }
+}
