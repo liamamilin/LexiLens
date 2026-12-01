@@ -1,0 +1,106 @@
+{
+  "id": "cry",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["psychology", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cry",
+    "phonetic": "/kraɪ/",
+    "zh": "哭（大词 · 流泪动作原点）",
+    "en_gloss": "Shed tears from grief, pain, or joy — the universal everyday anchor.",
+    "zh_gloss": "流泪表达最通用的大词：不管默默落泪还是放声大哭，日常先用 cry 永远准确。",
+    "example": {
+      "en": "The final scene of the film made half the theater cry.",
+      "zh": "电影最后一幕让半个影厅的人都哭了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "tear up",
+      "phonetic": "/tɪr ʌp/",
+      "level": 2,
+      "zh": "眼眶湿润 / 强忍着泛泪",
+      "tag": "极轻 · 泪花在眼眶里打转",
+      "en_gloss": "Have your eyes fill with tears without fully breaking down.",
+      "zh_gloss": "还没真正掉下来，只是鼻子一酸、眼眶瞬间红了湿了（最适合形容被感动或强忍情绪）。",
+      "when_to_use": "婚礼致辞感动、毕业告别、看温情广告眼眶发红。",
+      "when_awkward": "嚎啕大哭停不下来。",
+      "example": {
+        "en": "I almost teared up reading the handwritten thank-you card.",
+        "zh": "读到手写感谢卡时，我眼眶差点就湿润了。"
+      }
+    },
+    {
+      "word": "sniffle",
+      "phonetic": "/ˈsnɪfəl/",
+      "level": 2,
+      "zh": "抽鼻子 / 小声吸鼻子",
+      "tag": "轻声 · 感冒或刚哭完收尾",
+      "en_gloss": "Draw air audibly through a runny nose from mild crying or a cold.",
+      "zh_gloss": "轻轻吸鼻子的声音：既用于感冒流鼻涕，也精准描写电影院里悄悄擦眼泪吸鼻子的细小动静。",
+      "when_to_use": "看感人电影悄悄吸鼻子、冬天受凉抽鼻子。",
+      "when_awkward": "悲痛欲绝地失声痛哭。",
+      "example": {
+        "en": "You could hear quiet sniffles across the cinema as the credits rolled.",
+        "zh": "片尾字幕升起时，影院里能听见此起彼伏轻声抽鼻子的声音。"
+      }
+    },
+    {
+      "word": "weep",
+      "phonetic": "/wiːp/",
+      "level": 2,
+      "zh": "默默垂泪 / 悲伤流泪",
+      "tag": "安静 + 深沉悲伤或极大感动（偏书面）",
+      "en_gloss": "Shed steady, quiet tears of deep sorrow or overwhelming emotion.",
+      "zh_gloss": "比 cry 更有文学和肃穆感：没有歇斯底里的吵闹，而是止不住地默默流泪（weep with joy 喜极而泣）。",
+      "when_to_use": "深沉悼念、文学描写、喜极而泣。",
+      "when_awkward": "小孩摔了一跤放声大嚎。",
+      "example": {
+        "en": "She sat by the window and wept quietly for a long time.",
+        "zh": "她坐在窗边，安安静静地流了很久的眼泪。"
+      }
+    },
+    {
+      "word": "sob",
+      "phonetic": "/sɒb/",
+      "level": 2,
+      "zh": "抽泣 / 失声痛哭（上气不接下气）",
+      "tag": "极强 + 肩膀耸动喘不过气",
+      "en_gloss": "Cry noisily in sharp, gasping breaths with shaking shoulders.",
+      "zh_gloss": "哭到肩膀一抖一抖、连话都说不完整的剧烈抽泣（sob uncontrollably 哭得停不下来）。",
+      "when_to_use": "情绪彻底决堤、极度委屈或崩溃痛哭。",
+      "when_awkward": "仅仅是被一句台词戳中微微泛泪。",
+      "example": {
+        "en": "He buried his face in his hands and sobbed uncontrollably.",
+        "zh": "他把脸埋进双手里，失声痛哭起来。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["face", "fear"],
+    "SD": ["laugh", "breathe"],
+    "Others": ["ouch"],
+    "notes_zh": "和 laugh 形成镜像：按「情绪崩溃强度」×「声音是否克制」就能 2 分钟分清 tear up / sniffle / weep / sob。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「情绪强度（微湿强忍↔彻底决堤）」与「声音外放度（静默无声↔抽泣出声）」，感受四种流泪的微差。",
+    "prompt_en": "Drag across Emotional Depth (Mild to Overwhelming) and Sound (Quiet to Gasping) to distinguish crying verbs.",
+    "axes": {
+      "x_low_zh": "轻微 / 强忍 · Mild",
+      "x_high_zh": "深沉 / 崩溃 · Intense",
+      "y_low_zh": "静默 / 无声 · Quiet",
+      "y_high_zh": "出声 / 抽泣 · Audible"
+    },
+    "template_en": "At the airport gate, she {verb}.",
+    "template_zh": "在机场登机口，她{zh_verb}。",
+    "points": [
+      { "word": "tear up", "past": "teared up", "zh_verb": "瞬间眼眶泛红湿润了", "x": 16, "y": 16, "tier": "micro", "note_zh": "泪花在眼眶里打转，克制而动人。", "note_en": "Eyes glistening with tears, holding it together." },
+      { "word": "sniffle", "past": "sniffled quietly", "zh_verb": "悄悄抽了抽鼻子", "x": 30, "y": 64, "tier": "micro", "note_zh": "有轻微吸鼻子的声响，情绪克制但藏不住。", "note_en": "Small audible sniffs while trying to stay composed." },
+      { "word": "cry", "past": "cried", "zh_verb": "哭了出来（通用）", "x": 54, "y": 54, "tier": "macro", "note_zh": "原点大词：日常最自然，涵盖所有流泪状态。", "note_en": "Neutral macro anchor for shedding tears." },
+      { "word": "weep", "past": "wept silently", "zh_verb": "安静而深沉地默默垂泪", "x": 86, "y": 20, "tier": "micro", "note_zh": "极深的悲伤或感动，但声音克制、泪流不止。", "note_en": "Deep, steady, quiet sorrow or joy." },
+      { "word": "sob", "past": "sobbed hard", "zh_verb": "肩膀颤抖着失声抽泣", "x": 92, "y": 90, "tier": "micro", "note_zh": "情绪彻底决堤，上气不接下气地剧烈抽泣。", "note_en": "Loud, gasping, uncontrollable crying." }
+    ]
+  }
+}

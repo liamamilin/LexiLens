@@ -267,7 +267,7 @@ function renderRuMap(root) {
     btn.addEventListener('click', () => {
       state.filterRu = btn.dataset.openRu;
       state.filterCategory = 'ALL';
-      navigate('clusters');
+      navigate('clusters', btn.dataset.openRu);
     });
   });
 }
@@ -276,52 +276,102 @@ function renderClustersList(root) {
   const isEn = state.langMode === 'en';
   const filtered = getFilteredClusters();
   const activeRuInfo = state.filterRu !== 'ALL' ? state.ruMap.get(state.filterRu) : null;
+  const useGuidedSections = Boolean(activeRuInfo && state.filterCategory === 'ALL' && !state.search.trim());
 
-  root.innerHTML = `
+  const catOrder = ['RU', 'SD', 'FW', 'Others'];
+  const catMetaMap = new Map(state.taxonomy.categories.map((c) => [c.id, c]));
+  const grouped = new Map(catOrder.map((id) => [id, []]));
+  filtered.forEach((c) => {
+    if (grouped.has(c.category)) grouped.get(c.category).push(c);
+  });
+
+  const domainHeroHtml = activeRuInfo
+    ? `
+    <section class="domain-hero">
+      <div class="domain-hero-top">
+        <button class="back-btn" id="back-to-map-btn">← ${isEn ? 'Back to 5×25 RU Map' : '返回 5×25 RU 地图'}</button>
+        <span class="badge badge-stage">${isEn ? `Ring ${activeRuInfo.domain.ring} · ${activeRuInfo.domain.en}` : `圈层 ${activeRuInfo.domain.ring} · ${activeRuInfo.domain.zh}`}</span>
+      </div>
+      <h2>${isEn ? `${activeRuInfo.en} (${activeRuInfo.slug})` : `${activeRuInfo.zh} · ${activeRuInfo.en}`}</h2>
+      <p class="domain-hero-desc">${isEn ? `Seed anchor: ${activeRuInfo.hint}` : `${activeRuInfo.desc_zh} · 示范线索：${activeRuInfo.hint}`}</p>
+      <div class="domain-jump-row">
+        ${catOrder
+          .map((catId) => {
+            const list = grouped.get(catId) || [];
+            const meta = catMetaMap.get(catId);
+            return `
+              <button class="domain-jump-pill" data-cat="${catId}">
+                <span class="badge badge-${catId}">${catId}</span>
+                <span>${isEn ? meta.en : meta.zh} (${list.length})</span>
+              </button>
+            `;
+          })
+          .join('')}
+      </div>
+    </section>
+  `
+    : `
     <div class="section-head" style="margin-top:0;">
-      <h2>
-        ${
-          activeRuInfo
-            ? isEn
-              ? `RU: ${activeRuInfo.en}`
-              : `RU 锚点：${activeRuInfo.zh}（${activeRuInfo.slug}）`
-            : isEn
-            ? 'All Growing Clusters'
-            : '全部词簇目录'
-        }
-      </h2>
+      <h2>${isEn ? 'All Growing Clusters' : '全部词簇目录'}</h2>
       <span class="section-sub">${filtered.length} ${isEn ? 'clusters matched' : '个匹配词簇'}</span>
     </div>
+  `;
 
+  let contentHtml = '';
+  if (filtered.length === 0) {
+    contentHtml = `
+      <div class="hero" style="text-align:center;">
+        <h3 style="margin-top:0;">${isEn ? 'No matching clusters' : '未找到匹配的词簇'}</h3>
+        <p style="margin:0 auto 14px;">试试换个关键词，或者清空筛选条件查看全部已有词簇。</p>
+        <button class="btn-primary" id="reset-filters-btn">${isEn ? 'Show all clusters' : '查看全部已有词簇'}</button>
+      </div>
+    `;
+  } else if (useGuidedSections) {
+    contentHtml = catOrder
+      .map((catId, idx) => {
+        const list = grouped.get(catId) || [];
+        if (list.length === 0) return '';
+        const meta = catMetaMap.get(catId);
+        return `
+          <section class="domain-group-section">
+            <div class="domain-group-head">
+              <h3 class="domain-group-title">
+                <span class="badge badge-${catId}">${idx + 1}. ${catId}</span>
+                <span>${isEn ? meta.en : meta.zh}</span>
+              </h3>
+              <span class="section-sub">${list.length} ${isEn ? 'clusters' : '个词簇'} · ${isEn ? meta.desc_en : meta.desc_zh}</span>
+            </div>
+            <div class="cluster-grid">${list.map(renderClusterCard).join('')}</div>
+          </section>
+        `;
+      })
+      .join('');
+  } else {
+    contentHtml = `<div class="cluster-grid">${filtered.map(renderClusterCard).join('')}</div>`;
+  }
+
+  root.innerHTML = `
+    ${domainHeroHtml}
     <div class="filter-bar">
       ${['ALL', 'RU', 'SD', 'FW', 'Others']
         .map(
           (cat) => `
         <button class="filter-chip ${state.filterCategory === cat ? 'active' : ''}" data-cat="${cat}">
-          ${cat === 'ALL' ? (isEn ? 'All Categories' : '全部四类') : cat}
+          ${cat === 'ALL' ? (isEn ? 'All Categories (Guided)' : '全部四类（分区导览）') : cat}
         </button>
       `
         )
         .join('')}
       ${
         state.filterRu !== 'ALL'
-          ? `<button class="filter-chip" id="clear-ru-filter">✕ ${isEn ? 'Clear RU filter' : `清除 RU 筛选 (${activeRuInfo?.zh || state.filterRu})`}</button>`
+          ? `<button class="filter-chip" id="clear-ru-filter">✕ ${isEn ? 'Show all RUs' : `查看全站词簇`}</button>`
           : ''
       }
     </div>
-
-    ${
-      filtered.length > 0
-        ? `<div class="cluster-grid">${filtered.map(renderClusterCard).join('')}</div>`
-        : `
-      <div class="hero" style="text-align:center;">
-        <h3 style="margin-top:0;">${isEn ? 'No matching clusters' : '未找到匹配的词簇'}</h3>
-        <p style="margin:0 auto 14px;">试试换个关键词，或者清空筛选条件查看全部已有词簇。</p>
-        <button class="btn-primary" id="reset-filters-btn">${isEn ? 'Show all clusters' : '查看全部已有词簇'}</button>
-      </div>
-    `
-    }
+    ${contentHtml}
   `;
+
+  root.querySelector('#back-to-map-btn')?.addEventListener('click', () => navigate('map'));
 
   root.querySelectorAll('[data-cat]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -334,7 +384,7 @@ function renderClustersList(root) {
   if (clearRuBtn) {
     clearRuBtn.addEventListener('click', () => {
       state.filterRu = 'ALL';
-      render();
+      navigate('clusters');
     });
   }
 
@@ -345,7 +395,7 @@ function renderClustersList(root) {
       state.filterCategory = 'ALL';
       state.search = '';
       document.getElementById('search-input').value = '';
-      render();
+      navigate('clusters');
     });
   }
 
@@ -517,15 +567,22 @@ function bindClusterOpeners(root) {
   });
 }
 
-function navigate(view, clusterId = null) {
+function navigate(view, param = null) {
   state.view = view;
-  if (view === 'cluster' && clusterId) {
-    state.activeClusterId = clusterId;
-    window.location.hash = `#/cluster/${clusterId}`;
+  if (view === 'cluster' && param) {
+    state.activeClusterId = param;
+    window.location.hash = `#/cluster/${param}`;
   } else if (view === 'map') {
     window.location.hash = '#/map';
   } else if (view === 'clusters') {
-    window.location.hash = '#/clusters';
+    if (param && state.ruMap.has(param)) {
+      state.filterRu = param;
+      window.location.hash = `#/ru/${param}`;
+    } else if (state.filterRu !== 'ALL' && state.ruMap.has(state.filterRu)) {
+      window.location.hash = `#/ru/${state.filterRu}`;
+    } else {
+      window.location.hash = '#/clusters';
+    }
   } else {
     window.location.hash = '#/';
   }
@@ -543,10 +600,20 @@ function syncFromHash() {
       return;
     }
   }
+  if (hash.startsWith('#/ru/')) {
+    const ruSlug = hash.replace('#/ru/', '').trim();
+    if (state.ruMap.has(ruSlug)) {
+      state.view = 'clusters';
+      state.filterRu = ruSlug;
+      state.filterCategory = 'ALL';
+      return;
+    }
+  }
   if (hash === '#/map') {
     state.view = 'map';
   } else if (hash === '#/clusters') {
     state.view = 'clusters';
+    state.filterRu = 'ALL';
   } else {
     state.view = 'playground';
   }

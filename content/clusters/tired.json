@@ -1,0 +1,106 @@
+{
+  "id": "tired",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["health", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "tired",
+    "phonetic": "/ˈtaɪərd/",
+    "zh": "累的（大词 · 疲劳状态原点）",
+    "en_gloss": "Needing rest or sleep — the universal everyday fallback for low energy.",
+    "zh_gloss": "描述身体与精力状态最通用的大词：犯困、加班累、运动累，日常永远可以先用 tired。",
+    "example": {
+      "en": "I'm a little tired after standing all afternoon.",
+      "zh": "站了一整个下午，我有点累了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "drowsy",
+      "phonetic": "/ˈdraʊzi/",
+      "level": 2,
+      "zh": "昏昏欲睡 / 眼皮打架",
+      "tag": "困意为主 · 午饭后/感冒药高频",
+      "en_gloss": "Heavy-eyed and half-asleep, ready to drift off at any moment.",
+      "zh_gloss": "不是肌肉酸痛，而是眼皮发沉、直打哈欠的强烈困意（感冒药盒常见警告 may cause drowsiness）。",
+      "when_to_use": "午饭后犯困、吃了抗过敏药发困、温暖房间里眼皮打架。",
+      "when_awkward": "刚跑完十公里腿发软但大脑还很清醒。",
+      "example": {
+        "en": "The warm afternoon sun in the train made everyone drowsy.",
+        "zh": "火车上暖洋洋的午后阳光让每个人都昏昏欲睡。"
+      }
+    },
+    {
+      "word": "drained",
+      "phonetic": "/dreɪnd/",
+      "level": 2,
+      "zh": "被掏空 / 电量归零",
+      "tag": "精神与情绪耗竭 · 像电池被抽干",
+      "en_gloss": "Emptied of mental or emotional energy, like a battery run down to zero.",
+      "zh_gloss": "原意是“水被排干”，精准形容连开五场会或应付完高消耗社交后“人还在，魂被抽干”的感觉。",
+      "when_to_use": "高强度社交后、连续开会/吵架后心力交瘁。",
+      "when_awkward": "单纯熬夜有点犯困。",
+      "example": {
+        "en": "Four back-to-back client calls left me completely drained.",
+        "zh": "连着四场客户电话打下来，我整个人彻底被掏空了。"
+      }
+    },
+    {
+      "word": "weary",
+      "phonetic": "/ˈwɪri/",
+      "level": 2,
+      "zh": "疲惫倦怠（长途跋涉或厌倦）",
+      "tag": "日积月累的沉重疲惫 · 带文学感",
+      "en_gloss": "Deeply tired after long endurance — often mixed with quiet impatience.",
+      "zh_gloss": "不是一小时累出来的，而是长途旅行、长期拉锯战后骨子里的疲倦与厌倦。",
+      "when_to_use": "长途转机落地、长期重复工作带来的倦怠感。",
+      "when_awkward": "刚下班有点轻微发困。",
+      "example": {
+        "en": "Weary travelers lined up quietly at the midnight baggage claim.",
+        "zh": "舟车劳顿的旅客们在午夜行李转盘前安静地排着队。"
+      }
+    },
+    {
+      "word": "exhausted",
+      "phonetic": "/ɪɡˈzɔːstɪd/",
+      "level": 2,
+      "zh": "精疲力竭 / 累瘫了",
+      "tag": "极度透支 · 身心双见底",
+      "en_gloss": "Utterly worn out with zero physical or mental stamina left.",
+      "zh_gloss": "疲劳程度拉满：爬完雪山、连轴转赶完发布日，动一根手指都费劲（注意不要说 very exhausted，本身已是极值）。",
+      "when_to_use": "极限运动后、通宵赶项目后彻底累垮。",
+      "when_awkward": "只是周末逛了两小时公园有点小累。",
+      "example": {
+        "en": "By the time we finished moving boxes upstairs, everyone was exhausted.",
+        "zh": "等我们把箱子全搬上楼，所有人都精疲力竭了。"
+      }
+    }
+  ],
+  "links": {
+    "SD": ["sleep", "breathe", "walk"],
+    "RU": ["muscle", "pain"],
+    "Others": ["ouch"],
+    "notes_zh": "告别只会说 very tired：犯困用 drowsy，被社交/会议掏空用 drained，长期劳顿用 weary，彻底累瘫用 exhausted。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「疲劳程度（轻度↔彻底透支）」与「消耗类型（生理犯困↔精神/长途耗竭）」，精准说出你有多累。",
+    "prompt_en": "Drag across Intensity (Mild to Total) and Type (Sleepy/Physical to Mental/Long-Haul) to name your exact fatigue.",
+    "axes": {
+      "x_low_zh": "轻度 · Mild",
+      "x_high_zh": "彻底透支 · Total",
+      "y_low_zh": "犯困 / 生理 · Sleepy",
+      "y_high_zh": "心累 / 耗竭 · Mental"
+    },
+    "template_en": "By nine o'clock, she felt {verb}.",
+    "template_zh": "到了九点钟，她觉得自己{zh_verb}。",
+    "points": [
+      { "word": "drowsy", "past": "pleasantly drowsy", "zh_verb": "眼皮打架、昏昏欲睡", "x": 20, "y": 16, "tier": "micro", "note_zh": "困意主导，想立刻闭眼打个盹。", "note_en": "Sleepy, heavy-eyed, ready to nod off." },
+      { "word": "tired", "past": "a bit tired", "zh_verb": "有点累（通用）", "x": 46, "y": 46, "tier": "macro", "note_zh": "原点大词：日常百搭，不细分困还是心累。", "note_en": "Neutral everyday anchor for needing rest." },
+      { "word": "weary", "past": "travel-weary", "zh_verb": "长途劳顿、满身倦意", "x": 66, "y": 64, "tier": "micro", "note_zh": "长期奔波或反复拉锯积累出的深层疲倦。", "note_en": "Worn down by long endurance or repetition." },
+      { "word": "drained", "past": "emotionally drained", "zh_verb": "像电池归零般被彻底掏空", "x": 82, "y": 88, "tier": "micro", "note_zh": "偏重精神与情绪耗竭，连话都不想多说。", "note_en": "Mentally and emotionally emptied out." },
+      { "word": "exhausted", "past": "completely exhausted", "zh_verb": "精疲力竭、彻底累瘫了", "x": 92, "y": 38, "tier": "micro", "note_zh": "身心体力双双见底，疲劳最高级。", "note_en": "Total physical and mental burnout." }
+    ]
+  }
+}

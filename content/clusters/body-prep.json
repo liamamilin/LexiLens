@@ -1,0 +1,160 @@
+{
+  "id": "body-prep",
+  "category": "FW",
+  "ru": "body",
+  "related_rus": ["language", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "on / in / by",
+    "phonetic": "/ɒn · ɪn · baɪ/",
+    "zh": "身体部位介词三剑客（骨架痛点）",
+    "en_gloss": "English uses 'verb + person + prep + the + body part' — and the preposition depends on surface, depth, or grip.",
+    "zh_gloss": "中文常说“拍他的肩 / 拉她的手”，英文则用「动词 + 人 + 介词 + the + 部位」；选 on、in 还是 by 全看物理接触方式！",
+    "example": {
+      "en": "She patted him on the shoulder and took him by the hand.",
+      "zh": "她轻轻拍了拍他的肩膀，牵起了他的手。"
+    }
+  },
+  "micros": [
+    {
+      "word": "on (the shoulder / back / head)",
+      "phonetic": "/ɒn/",
+      "level": 2,
+      "zh": "on · 接触较硬或外侧表面",
+      "tag": "拍肩 / 吻额头 / 敲头",
+      "en_gloss": "Used when contact lands on an outer, firmer surface (shoulder, back, head, cheek).",
+      "zh_gloss": "触碰落在身体外侧、较硬或平展的表面：拍拍背（pat on the back）、拍拍肩（tap on the shoulder）、吻额头（kiss on the forehead）。",
+      "when_to_use": "肩、背、头、额头、膝盖等外侧表面部位。",
+      "when_awkward": "盯着眼睛看（必须用 in the eye）或拉着手往前走（必须用 by the hand）。",
+      "example": {
+        "en": "He tapped me lightly on the shoulder to get my attention.",
+        "zh": "他轻轻拍了拍我的肩膀叫我注意。"
+      }
+    },
+    {
+      "word": "in (the eye / face / stomach)",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "in · 直击凹陷、软组织或视线深处",
+      "tag": "直视眼睛 / 迎面撞脸 / 击中腹部",
+      "en_gloss": "Used for soft, hollow, or focal areas (eye, face, stomach, ribs).",
+      "zh_gloss": "触碰或视线“落进去”的感觉：直视双眼（look him in the eye）、冷风扑面（hit her in the face）、肚子挨了一拳（punch in the stomach）。",
+      "when_to_use": "眼睛、正面脸部、腹部、胸口等偏软或视觉直入部位。",
+      "when_awkward": "牵着某人的手腕或拉着衣袖（必须用 by）。",
+      "example": {
+        "en": "She looked him straight in the eye and told the truth.",
+        "zh": "她直视着他的眼睛，说出了真相。"
+      }
+    },
+    {
+      "word": "by (the hand / arm / wrist)",
+      "phonetic": "/baɪ/",
+      "level": 2,
+      "zh": "by · 抓住部位作为“把手”牵引",
+      "tag": "牵手 / 拉胳膊 / 攥手腕",
+      "en_gloss": "Used when you grab, hold, or lead someone using a limb as a handle.",
+      "zh_gloss": "核心画面是“把它当成把手抓住并带动整个人”：牵手（take her by the hand）、一把拉住胳膊（grab him by the arm）。",
+      "when_to_use": "搭配 hold / take / grab / lead / pull + hand / arm / wrist / collar。",
+      "when_awkward": "只是轻轻拍一下肩膀（拍打没有“抓住牵引”，要用 on）。",
+      "example": {
+        "en": "He grabbed his friend by the arm before she stepped into traffic.",
+        "zh": "在她迈进车流前，他一把拉住了朋友的胳膊。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["hand", "face"],
+    "SD": ["touch", "look"],
+    "FW": ["through", "but"],
+    "notes_zh": "记住一句话永不写错身体介词：摸表面用 on，进软处/眼神用 in，抓把手带动人用 by；而且部位前一律用 the（不用 his/her）！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换不同身体互动场景，拨动介词开关——2 分钟彻底记住 on（表面）、in（直入/软处）、by（抓取牵引）的物理直觉。",
+    "prompt_en": "Pick a physical interaction, then flip between 'on', 'in', and 'by' to lock in the exact body-part preposition rule.",
+    "scenarios": [
+      {
+        "ru": "body",
+        "ru_zh": "手部互动 · 拍 vs 抓",
+        "clause_a_en": "Notice how the preposition changes the physical contact:",
+        "clause_a_zh": "换一个介词，物理动作完全不同：",
+        "switches": [
+          {
+            "word": "on",
+            "tier": "macro",
+            "clause_b_en": "She tapped him on the shoulder.",
+            "clause_b_zh": "她轻轻拍了拍他的肩膀（触碰外侧表面）。",
+            "tilt": -35,
+            "relation_zh": "表面轻触（on + 表面）",
+            "relation_en": "Outer Surface Contact",
+            "nuance_zh": "肩膀、后背、头顶都是较硬的外侧表面，一律配 on。",
+            "nuance_en": "Firm outer surfaces (shoulder, back, head) always take 'on'."
+          },
+          {
+            "word": "by",
+            "tier": "micro",
+            "clause_b_en": "She took him by the hand.",
+            "clause_b_zh": "她拉起了他的手（抓住部位牵引）。",
+            "tilt": 45,
+            "relation_zh": "抓取牵引（by + 把手部位）",
+            "relation_en": "Grip & Lead",
+            "nuance_zh": "只要动作是 hold / take / grab / pull，把手臂或手腕当把手带动整个人，一律配 by！",
+            "nuance_en": "Holding or pulling someone using a limb as a handle always takes 'by'."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "She looked him straight in the eye.",
+            "clause_b_zh": "她直视着他的眼睛（视线直入）。",
+            "tilt": 0,
+            "relation_zh": "视线直入 / 软处（in + 眼/脸/腹）",
+            "relation_en": "Direct / Soft Focus",
+            "nuance_zh": "眼睛、正脸、腹部偏软或有“落入内部”的感觉，一律配 in。",
+            "nuance_en": "Eyes, face, and stomach take 'in' for direct depth."
+          }
+        ]
+      },
+      {
+        "ru": "relationships",
+        "ru_zh": "日常表达 · 避坑对比",
+        "clause_a_en": "Remember to use 'the' (not 'his/her') before the body part:",
+        "clause_a_zh": "注意：身体部位前习惯用 the 而不是 his/her：",
+        "switches": [
+          {
+            "word": "on",
+            "tier": "macro",
+            "clause_b_en": "Give yourself a pat on the back.",
+            "clause_b_zh": "拍拍自己的背夸夸自己（地道习语）。",
+            "tilt": -30,
+            "relation_zh": "地道习语 · 表面轻拍",
+            "relation_en": "Idiom: Pat on the Back",
+            "nuance_zh": "超高频职场鼓励表达：pat on the back（夸奖肯定）。",
+            "nuance_en": "Classic idiom for praising good work."
+          },
+          {
+            "word": "by",
+            "tier": "micro",
+            "clause_b_en": "He caught the runaway pup by the collar.",
+            "clause_b_zh": "他一把拽住项圈拦下了乱跑的小狗。",
+            "tilt": 48,
+            "relation_zh": "抓住拉住 · 同样适用衣领/袖子",
+            "relation_en": "Grabbing by Collar / Sleeve",
+            "nuance_zh": "by 的逻辑还能直接迁移到衣领（by the collar）和袖子（by the sleeve）！",
+            "nuance_en": "The same 'handle' logic extends naturally to sleeves and collars."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "Cold wind slapped us right in the face.",
+            "clause_b_zh": "寒风迎面狠狠抽在我们脸上。",
+            "tilt": 0,
+            "relation_zh": "迎面直击 · in the face",
+            "relation_en": "Right in the Face",
+            "nuance_zh": "迎面吹来、正中面部，英语母语者条件反射说 in the face。",
+            "nuance_en": "Direct frontal impact uses 'in the face'."
+          }
+        ]
+      }
+    ]
+  }
+}

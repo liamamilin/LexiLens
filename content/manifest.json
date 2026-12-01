@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 47,
+  "total_clusters": 51,
   "total_rus": 25,
   "clusters": [
     {
@@ -283,6 +283,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "cry",
+      "file": "cry.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "cry",
+      "toy": "direction-compass"
+    },
+    {
       "id": "eat",
       "file": "eat.json",
       "category": "SD",
@@ -307,6 +316,15 @@
       "ru": "cross-ru",
       "status": "evergreen",
       "macro": "increase",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "laugh",
+      "file": "laugh.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "laugh",
       "toy": "direction-compass"
     },
     {
@@ -346,6 +364,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "tired",
+      "file": "tired.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "tired",
+      "toy": "direction-compass"
+    },
+    {
       "id": "touch",
       "file": "touch.json",
       "category": "SD",
@@ -362,6 +389,15 @@
       "status": "evergreen",
       "macro": "walk",
       "toy": "direction-compass"
+    },
+    {
+      "id": "body-prep",
+      "file": "body-prep.json",
+      "category": "FW",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "on / in / by",
+      "toy": "logic-switch"
     },
     {
       "id": "but",
