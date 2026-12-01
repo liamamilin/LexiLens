@@ -2,7 +2,10 @@
   "id": "post",
   "category": "RU",
   "ru": "media",
-  "related_rus": ["language", "technology"],
+  "related_rus": [
+    "language",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "post",
@@ -63,10 +66,23 @@
     }
   ],
   "links": {
-    "RU": ["news", "ad", "story"],
-    "SD": ["share", "edit", "report"],
-    "FW": ["media-prep", "media-source"],
-    "Others": ["spoiler-alert"],
+    "RU": [
+      "news",
+      "ad",
+      "story"
+    ],
+    "SD": [
+      "share",
+      "edit",
+      "report"
+    ],
+    "FW": [
+      "media-prep",
+      "media-source"
+    ],
+    "Others": [
+      "spoiler-alert"
+    ],
     "notes_zh": "从万能的 post 出发：给图配字叫 caption，连发拆解叫 thread，直达邮箱的定期深度写作叫 newsletter。"
   },
   "toy": {
@@ -75,7 +91,7 @@
     "prompt_en": "Slide the zoom lens to see a generic 'post' sharpen into a caption, a thread, or a newsletter.",
     "steps": [
       {
-        "level": 1,
+        "level": 0,
         "tier": "macro",
         "word": "post",
         "zh": "帖子 / 动态（泛指）",
@@ -86,7 +102,7 @@
         "zoom_note_en": "Generic online update — reveals nothing about format or depth."
       },
       {
-        "level": 2,
+        "level": 1,
         "tier": "micro",
         "word": "caption",
         "zh": "配文 / 图注",
@@ -97,7 +113,7 @@
         "zoom_note_en": "Zooms onto the short line anchored to a visual frame."
       },
       {
-        "level": 3,
+        "level": 2,
         "tier": "micro",
         "word": "thread",
         "zh": "串推 / 连续拆解",
@@ -108,7 +124,7 @@
         "zoom_note_en": "Expands into a linked chain of posts walking through one idea."
       },
       {
-        "level": 4,
+        "level": 3,
         "tier": "micro",
         "word": "newsletter",
         "zh": "订阅通讯",

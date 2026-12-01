@@ -2,7 +2,10 @@
   "id": "foot",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["health", "daily-life"],
+  "related_rus": [
+    "health",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "foot",
@@ -40,7 +43,7 @@
       "en_gloss": "The flexible joint connecting the lower leg to the foot.",
       "zh_gloss": "打球、踩空台阶最容易崴到的关节（twist / sprain one's ankle），也是短袜（ankle socks）的长度标尺。",
       "when_to_use": "崴脚扭伤、描述水深没过脚踝（ankle-deep）。",
-      "when_awkward": "指脚底或脚趾。",
+      "when_awkward": "把脚底板发麻或脚趾踢到桌角说成 ankle 疼，部位完全错位。",
       "example": {
         "en": "He rolled his ankle stepping off the uneven curb.",
         "zh": "他在不平的路沿踩空，把脚踝崴了一下。"
@@ -55,7 +58,7 @@
       "en_gloss": "The flat underside of the foot or the bottom gripping layer of a shoe.",
       "zh_gloss": "脚掌着地的那一面（也是跑鞋的鞋底 rubber sole）；注意同音词 soul 是“灵魂”，别拼混！",
       "when_to_use": "买徒步鞋看防滑鞋底、赤脚踩沙滩感受脚底温热。",
-      "when_awkward": "指脚背或脚踝。",
+      "when_awkward": "指脚背晒伤或脚踝扭伤时用 sole，母语者会误以为是鞋底或脚底板。",
       "example": {
         "en": "Thick rubber soles kept our feet dry on the rainy trail.",
         "zh": "厚实的橡胶鞋底让我们在雨天步道上双脚保持干爽。"
@@ -78,9 +81,19 @@
     }
   ],
   "links": {
-    "RU": ["hand", "bone", "muscle", "skin"],
-    "SD": ["walk", "tired"],
-    "Others": ["ouch"],
+    "RU": [
+      "hand",
+      "bone",
+      "muscle",
+      "skin"
+    ],
+    "SD": [
+      "walk",
+      "tired"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "和 hand 完美对称：从整条腿（leg）→ 脚（foot）→ 脚踝/脚跟/鞋底（ankle/heel/sole）→ 跑鞋选款核心足弓（arch）。"
   },
   "toy": {

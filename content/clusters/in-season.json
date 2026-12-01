@@ -2,17 +2,20 @@
   "id": "in-season",
   "category": "Others",
   "ru": "agriculture",
-  "related_rus": ["daily-life", "economy"],
+  "related_rus": [
+    "daily-life",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
-    "word": "fresh",
-    "phonetic": "/freʃ/",
-    "zh": "很新鲜（大词 · 买菜选品锚点）",
-    "en_gloss": "The basic compliment for good produce — works everywhere, though farmers' markets have richer idioms.",
-    "zh_gloss": "逛农夫市集或看餐厅黑板菜单时，比干说 fresh 更懂行的四个表达：应季、农场直供、本地种植、过了最佳赏味期。",
+    "word": "seasonal",
+    "phonetic": "/ˈsiːzənəl/",
+    "zh": "应季的 / 时令（大词 · 买菜选品锚点）",
+    "en_gloss": "Available at its natural peak during a particular time of year — the everyday anchor for produce menus.",
+    "zh_gloss": "逛农夫市集或看餐厅黑板菜单时，比泛泛说 seasonal 更地道的四个表达：正当季、本地种植、农场直供、过了最佳赏味期。",
     "example": {
-      "en": "The strawberries look really fresh today.",
-      "zh": "今天的草莓看着真新鲜。"
+      "en": "The café updates its seasonal menu every few weeks as new fruit arrives.",
+      "zh": "这家咖啡馆每隔几周就会随着新水果上市更新时令菜单。"
     }
   },
   "micros": [
@@ -78,10 +81,24 @@
     }
   ],
   "links": {
-    "RU": ["farm", "plant", "soil"],
-    "SD": ["harvest", "grow-crop", "cook"],
-    "FW": ["agri-prep", "agri-when"],
-    "Others": ["help-yourself", "on-the-house"],
+    "RU": [
+      "farm",
+      "plant",
+      "soil"
+    ],
+    "SD": [
+      "harvest",
+      "grow-crop",
+      "cook"
+    ],
+    "FW": [
+      "agri-prep",
+      "agri-when"
+    ],
+    "Others": [
+      "help-yourself",
+      "on-the-house"
+    ],
     "notes_zh": "农夫市集与餐厅菜单四大懂行话术：正应季叫 in season，本地种叫 locally grown，直达餐桌叫 farm-to-table，过峰发蔫叫 past its prime。"
   },
   "toy": {
@@ -101,13 +118,13 @@
         "id": "fresh",
         "label_zh": "基准 · 普通新鲜",
         "label_en": "Plain Fresh",
-        "word": "fresh",
+        "word": "seasonal",
         "tier": "macro",
         "warmth": 70,
         "formality": 20,
         "prompt_q_en": "Moment: Everyday grocery check",
-        "reply_en": "Grab a bunch of fresh cilantro for the tacos tonight.",
-        "reply_zh": "拿一把新鲜香菜，今晚做塔可用。",
+        "reply_en": "We try to cook with seasonal produce whenever we visit the market.",
+        "reply_zh": "我们每次逛市场都尽量买应季农产品来做饭。",
         "tip_zh": "日常兜底大词：好懂直接，但缺少时令和产地细节。",
         "tip_en": "Reliable everyday word, light on origin story."
       },

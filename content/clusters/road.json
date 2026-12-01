@@ -2,7 +2,9 @@
   "id": "road",
   "category": "RU",
   "ru": "city",
-  "related_rus": ["matter-space"],
+  "related_rus": [
+    "matter-space"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "road",
@@ -40,7 +42,7 @@
       "en_gloss": "A wide urban street, often lined with trees or grand storefronts.",
       "zh_gloss": "比普通 street 更宽、更有城市气派的主街（如纽约第五大道 Fifth Avenue），也可引申为“途径/出路”。",
       "when_to_use": "市中心宽阔商业街、引申表达“探索新途径（explore new avenues）”。",
-      "when_awkward": "乡间泥土小径。",
+      "when_awkward": "形容乡间泥土小径、荒野窄路或小区里的窄过道，用 avenue 显得太宽太气派。",
       "example": {
         "en": "Autumn leaves covered the wide avenue outside the museum.",
         "zh": "秋叶铺满了博物馆外宽阔的大道。"
@@ -63,10 +65,23 @@
     }
   ],
   "links": {
-    "RU": ["building", "neighborhood", "wind"],
-    "SD": ["commute", "build", "move-in"],
-    "FW": ["city-prep", "city-there"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "building",
+      "neighborhood",
+      "wind"
+    ],
+    "SD": [
+      "commute",
+      "build",
+      "move-in"
+    ],
+    "FW": [
+      "city-prep",
+      "city-there"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "城市街道尺度一目了然：alley（窄巷）→ road（通用路）→ avenue（宽街）→ boulevard（景观林荫大道）。"
   },
   "toy": {

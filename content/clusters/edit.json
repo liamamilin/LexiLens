@@ -2,7 +2,10 @@
   "id": "edit",
   "category": "SD",
   "ru": "media",
-  "related_rus": ["language", "governance-law"],
+  "related_rus": [
+    "language",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "edit",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["post", "news", "ad"],
-    "SD": ["report", "share", "explain"],
-    "FW": ["media-source"],
-    "Others": ["yes"],
+    "RU": [
+      "post",
+      "news",
+      "ad"
+    ],
+    "SD": [
+      "report",
+      "share",
+      "explain"
+    ],
+    "FW": [
+      "media-source"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "同样是“动手改稿”：精简篇幅叫 trim，扫除错别字叫 proofread，出于敏感或控制强行删掉叫 censor。"
   },
   "toy": {
@@ -75,7 +90,7 @@
     "prompt_en": "Slide the lens to see what kind of change 'edit' really means — from fixing typos to trimming fat or censoring facts.",
     "steps": [
       {
-        "level": 1,
+        "level": 0,
         "tier": "macro",
         "word": "edit",
         "zh": "编辑修改（泛指）",
@@ -86,7 +101,7 @@
         "zoom_note_en": "Broad umbrella — could mean polishing, cutting, or suppressing."
       },
       {
-        "level": 2,
+        "level": 1,
         "tier": "micro",
         "word": "proofread",
         "zh": "校对扫雷",
@@ -97,7 +112,7 @@
         "zoom_note_en": "Surface pass — catches typos and punctuation without altering meaning."
       },
       {
-        "level": 3,
+        "level": 2,
         "tier": "micro",
         "word": "trim",
         "zh": "修剪精简",
@@ -108,7 +123,7 @@
         "zoom_note_en": "Intentional tightening — cuts excess to sharpen impact."
       },
       {
-        "level": 4,
+        "level": 3,
         "tier": "micro",
         "word": "censor",
         "zh": "审查删改",

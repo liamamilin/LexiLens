@@ -2,7 +2,9 @@
   "id": "bone",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["health"],
+  "related_rus": [
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "bone",
@@ -40,7 +42,7 @@
       "en_gloss": "One of the curved bones arching around the chest to shield the heart and lungs.",
       "zh_gloss": "围成胸腔护住心肺的弧形骨头（rib cage 胸廓）；在餐厅菜单上复数 ribs 就是“烤肋排”！",
       "when_to_use": "跑步岔气/胸侧撞痛、餐厅点烤排骨。",
-      "when_awkward": "指头骨或腿骨。",
+      "when_awkward": "混淆胸腔肋骨与四肢长骨或头骨，如把小腿骨折说成 broken rib。",
       "example": {
         "en": "He bruised a rib after sliding on the wet basketball court.",
         "zh": "他在湿滑的篮球场上滑倒后撞伤了一根肋骨。"
@@ -63,9 +65,17 @@
     }
   ],
   "links": {
-    "RU": ["muscle", "posture", "pain"],
-    "FW": ["through"],
-    "Others": ["ouch"],
+    "RU": [
+      "muscle",
+      "posture",
+      "pain"
+    ],
+    "FW": [
+      "through"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "从整副骨架（skeleton）一路缩放到骨头（bone）、脊柱（spine）和单节椎骨（vertebra），体态、健身和看医生一下精准到位。"
   },
   "toy": {

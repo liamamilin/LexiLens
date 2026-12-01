@@ -2,7 +2,10 @@
   "id": "recycle",
   "category": "SD",
   "ru": "environment",
-  "related_rus": ["daily-life", "city"],
+  "related_rus": [
+    "daily-life",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "recycle",
@@ -27,8 +30,8 @@
       "when_to_use": "减少一次性塑料使用、精简包装（reduce packaging）。",
       "when_awkward": "把一个旧玻璃罐拿去当笔筒（那是 reuse）。",
       "example": {
-        "en": "Refillable soap bottles cut single-use plastic waste far more than recycling alone.",
-        "zh": "可补充装的洗手液瓶比单纯回收更能从源头减少一次性塑料垃圾。"
+        "en": "Refillable soap bottles reduce single-use plastic waste far more than recycling alone.",
+        "zh": "可重复灌装的洗手液瓶在减少一次性塑料垃圾方面，比单纯回收有效得多。"
       }
     },
     {
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["waste", "habitat", "pollution"],
-    "SD": ["protect-env", "pollute"],
-    "FW": ["env-prep", "env-scale"],
-    "Others": ["go-green"],
+    "RU": [
+      "waste",
+      "habitat",
+      "pollution"
+    ],
+    "SD": [
+      "protect-env",
+      "pollute"
+    ],
+    "FW": [
+      "env-prep",
+      "env-scale"
+    ],
+    "Others": [
+      "go-green"
+    ],
     "notes_zh": "绿色循环四级阶梯（越靠前越省能源）：源头不买叫 reduce，原样再用叫 reuse，厨余归土叫 compost，回炉重造叫 recycle。"
   },
   "toy": {

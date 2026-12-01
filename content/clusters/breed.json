@@ -2,7 +2,10 @@
   "id": "breed",
   "category": "SD",
   "ru": "life",
-  "related_rus": ["agriculture", "history"],
+  "related_rus": [
+    "agriculture",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "reproduce",
@@ -40,7 +43,7 @@
       "en_gloss": "To build a sheltered nest and settle there to lay eggs and raise young.",
       "zh_gloss": "做动词超地道！春天鸟儿衔树枝苔藓在屋檐或高枝上筑巢孵蛋（海龟上沙滩产卵也叫 nest）。",
       "when_to_use": "春分前后看到鸟儿衔草搭窝、保护海龟产卵沙滩。",
-      "when_awkward": "形容花朵开放。",
+      "when_awkward": "形容花朵开放、庄稼抽穗等植物生长过程，nest 专指鸟类或动物筑巢产卵。",
       "example": {
         "en": "Ospreys return to the exact same riverside platform to nest every April.",
         "zh": "每年四月，鹗都会回到河边同一座平台上筑巢。"
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["bird", "animal", "tree"],
-    "SD": ["adapt", "hunt"],
-    "FW": ["life-prep", "life-where"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "bird",
+      "animal",
+      "tree"
+    ],
+    "SD": [
+      "adapt",
+      "hunt"
+    ],
+    "FW": [
+      "life-prep",
+      "life-where"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "生命延续的四个诗意瞬间：繁花盛放叫 bloom，蜂蝶传粉叫 pollinate，衔枝筑巢叫 nest，破壳而出叫 hatch。"
   },
   "toy": {

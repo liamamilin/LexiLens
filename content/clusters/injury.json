@@ -2,7 +2,9 @@
   "id": "injury",
   "category": "RU",
   "ru": "health",
-  "related_rus": ["body"],
+  "related_rus": [
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "injury",
@@ -70,7 +72,7 @@
       "en_gloss": "A temporary brain injury caused by a hard blow or jolt to the head.",
       "zh_gloss": "撞到头后哪怕没流血，如果出现头晕、犯恶心或记不清刚才发生的事，医生第一反应就是排查 concussion。",
       "when_to_use": "头部撞击急救评估、橄榄球/滑雪安全防护。",
-      "when_awkward": "普通熬夜头疼。",
+      "when_awkward": "只是熬夜睡眠不足引起的普通偏头痛，千万别用 concussion 吓坏医生。",
       "example": {
         "en": "Helmets cut the risk of a serious concussion if you fall.",
         "zh": "摔倒时，头盔能大幅降低严重脑震荡的风险。"
@@ -78,10 +80,21 @@
     }
   ],
   "links": {
-    "RU": ["pain", "bone", "muscle", "foot"],
-    "SD": ["heal"],
-    "FW": ["health-prep"],
-    "Others": ["ouch"],
+    "RU": [
+      "pain",
+      "bone",
+      "muscle",
+      "foot"
+    ],
+    "SD": [
+      "heal"
+    ],
+    "FW": [
+      "health-prep"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "和 body 里的 bone/muscle 完美接轨：皮外蹭破用 scrape，关节韧带崴了用 sprain，骨头裂了用 fracture，撞到头用 concussion。"
   },
   "toy": {

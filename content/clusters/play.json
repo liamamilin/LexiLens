@@ -2,7 +2,10 @@
   "id": "play",
   "category": "SD",
   "ru": "culture-arts",
-  "related_rus": ["body", "learning"],
+  "related_rus": [
+    "body",
+    "learning"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "play",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["music", "movie", "art"],
-    "SD": ["create", "review"],
-    "FW": ["culture-prep", "genre-style"],
-    "Others": ["encore"],
+    "RU": [
+      "music",
+      "movie",
+      "art"
+    ],
+    "SD": [
+      "create",
+      "review"
+    ],
+    "FW": [
+      "culture-prep",
+      "genre-style"
+    ],
+    "Others": [
+      "encore"
+    ],
     "notes_zh": "从泛泛的 play 往前推：台下合练叫 rehearse，面对观众正式上台叫 perform，扛大梁演一号主角叫 star in。"
   },
   "toy": {
@@ -75,7 +90,7 @@
     "prompt_en": "Slide the lens from general 'play' to backstage 'rehearse', live 'perform', and leading 'star in'.",
     "steps": [
       {
-        "level": 1,
+        "level": 0,
         "tier": "macro",
         "word": "play",
         "zh": "演奏 / 出演（泛指）",
@@ -86,7 +101,7 @@
         "zoom_note_en": "Universal anchor for instruments, roles, and tracks."
       },
       {
-        "level": 2,
+        "level": 1,
         "tier": "micro",
         "word": "rehearse",
         "zh": "台下排练",
@@ -97,7 +112,7 @@
         "zoom_note_en": "Zooms backstage before the curtain rises."
       },
       {
-        "level": 3,
+        "level": 2,
         "tier": "micro",
         "word": "perform",
         "zh": "登台献艺",
@@ -108,7 +123,7 @@
         "zoom_note_en": "Steps onto the lit stage in front of a live crowd."
       },
       {
-        "level": 4,
+        "level": 3,
         "tier": "micro",
         "word": "star in",
         "zh": "领衔主演",

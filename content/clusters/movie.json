@@ -2,7 +2,10 @@
   "id": "movie",
   "category": "RU",
   "ru": "culture-arts",
-  "related_rus": ["media", "language"],
+  "related_rus": [
+    "media",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "movie",
@@ -78,10 +81,24 @@
     }
   ],
   "links": {
-    "RU": ["music", "art", "story"],
-    "SD": ["review", "play", "create"],
-    "FW": ["genre-style", "culture-prep"],
-    "Others": ["encore", "spoiler-alert"],
+    "RU": [
+      "music",
+      "art",
+      "story"
+    ],
+    "SD": [
+      "review",
+      "play",
+      "create"
+    ],
+    "FW": [
+      "genre-style",
+      "culture-prep"
+    ],
+    "Others": [
+      "encore",
+      "spoiler-alert"
+    ],
     "notes_zh": "聊电影别只会说 good movie：单段名场面叫 scene，故事骨架叫 plot，第二部叫 sequel，上升到银幕美学叫 cinema。"
   },
   "toy": {
@@ -90,7 +107,7 @@
     "prompt_en": "Slide the zoom lens from an everyday 'movie' to a single 'scene', the 'plot', or 'cinema' as art.",
     "steps": [
       {
-        "level": 1,
+        "level": 0,
         "tier": "macro",
         "word": "movie",
         "zh": "电影（日常大词）",
@@ -101,7 +118,7 @@
         "zoom_note_en": "Casual everyday anchor for any film."
       },
       {
-        "level": 2,
+        "level": 1,
         "tier": "micro",
         "word": "scene",
         "zh": "单场戏 / 名场面",
@@ -112,7 +129,7 @@
         "zoom_note_en": "Zooms onto one specific dramatic moment."
       },
       {
-        "level": 3,
+        "level": 2,
         "tier": "micro",
         "word": "plot",
         "zh": "剧情骨架",
@@ -123,7 +140,7 @@
         "zoom_note_en": "Focuses on the story's causal engine."
       },
       {
-        "level": 4,
+        "level": 3,
         "tier": "micro",
         "word": "cinema",
         "zh": "电影艺术",
