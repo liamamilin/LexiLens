@@ -1,0 +1,144 @@
+{
+  "id": "skill",
+  "category": "RU",
+  "ru": "learning",
+  "related_rus": ["work", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "skill",
+    "phonetic": "/skɪl/",
+    "zh": "技能（大词 · 学习锚点）",
+    "en_gloss": "The learned ability to do something well — universal across hobbies and careers.",
+    "zh_gloss": "学习与成长领域最百搭的大词：只要是通过练习获得的能力，都可以先叫 skill。",
+    "example": {
+      "en": "Clear writing is a skill anyone can improve with practice.",
+      "zh": "清晰写作是任何人都可以通过练习提升的技能。"
+    }
+  },
+  "micros": [
+    {
+      "word": "knack",
+      "phonetic": "/næk/",
+      "level": 2,
+      "zh": "窍门 / 天生拿手的小本事",
+      "tag": "轻巧 + 仿佛自带手感",
+      "en_gloss": "An easy, natural talent or clever trick for doing something effortlessly.",
+      "zh_gloss": "不用苦大仇深、似乎天生就很有手感的巧妙本事（常说 have a knack for）。",
+      "when_to_use": "夸别人特别会挑礼物、特别会化解冷场、一学就会。",
+      "when_awkward": "形容经过十年苦练的神经外科手术技艺。",
+      "example": {
+        "en": "She has a knack for explaining complex ideas in two minutes.",
+        "zh": "她特别擅长用两分钟讲明白复杂概念。"
+      }
+    },
+    {
+      "word": "craft",
+      "phonetic": "/kræft/",
+      "level": 2,
+      "zh": "手艺 / 匠艺",
+      "tag": "长期打磨 + 注重细节与品位",
+      "en_gloss": "A skill developed with deep care, patience, and pride in detail.",
+      "zh_gloss": "不仅指木工陶艺，更指写作、编程、设计中需要反复打磨的“手艺活”。",
+      "when_to_use": "强调对细节的敬畏、长期打磨的专业作品。",
+      "when_awkward": "形容用快捷键复制粘贴这种零门槛操作。",
+      "example": {
+        "en": "He spent a decade perfecting the craft of documentary editing.",
+        "zh": "他花了十年打磨纪录片剪辑这门手艺。"
+      }
+    },
+    {
+      "word": "mastery",
+      "phonetic": "/ˈmæstəri/",
+      "level": 3,
+      "zh": "炉火纯青 / 精通掌控",
+      "tag": "登峰造极 · 游刃有余",
+      "en_gloss": "Complete command and effortless control over a subject or discipline.",
+      "zh_gloss": "远超“会用”，达到收放自如、随心所欲的宗师级掌控力。",
+      "when_to_use": "评价大师级演奏、母语级语言掌控、高阶学习目标。",
+      "when_awkward": "刚上完两节入门课就说自己有了 mastery。",
+      "example": {
+        "en": "True mastery shows up when you can make hard things look simple.",
+        "zh": "真正的精通，体现在能把难事做得举重若轻。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "从入门到登顶，学习能力的英文层级非常分明：ability → skill → craft → mastery。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距滑块，看「能力」如何从泛泛而谈一步步聚焦到「窍门」「手艺」与「宗师级精通」。",
+    "prompt_en": "Zoom from broad 'ability' to 'skill', 'craft', and full 'mastery'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "ability",
+        "zh": "能力（超上位泛指）",
+        "zoom": "0.5× 广角",
+        "naturalness": "broad",
+        "scene_zh": "泛指天生或后天的任何本领",
+        "scene_en": "Any capacity, innate or learned",
+        "sentence_en": "Everyone has the ability to learn a new language.",
+        "sentence_zh": "每个人都有学习一门新语言的能力。",
+        "insight_zh": "最宽泛的起点：不区分有没有练过，只说明“能做到”。",
+        "insight_en": "Widest framing: says nothing about training or depth."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "skill",
+        "zh": "技能（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "简历、课程、日常聊某项可练习的本领",
+        "scene_en": "Resumes, courses, and practical training",
+        "sentence_en": "Public speaking is a skill you build by doing it.",
+        "sentence_zh": "公开演讲是靠多练就能建立起来的技能。",
+        "insight_zh": "最通用的锚点：明确指向“后天可训练”的实用能力。",
+        "insight_en": "Practical, trainable, and safe in every professional context."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "craft",
+        "zh": "手艺 / 匠艺（打磨级小词）",
+        "zoom": "3× 特写",
+        "naturalness": "sharp",
+        "scene_zh": "强调审美、细节与长期投入的创作型能力",
+        "scene_en": "Honoring patience, taste, and detail",
+        "sentence_en": "Treat coding as a craft, not just a checklist of tickets.",
+        "sentence_zh": "把写代码当成一门手艺去打磨，而不只是清任务清单。",
+        "insight_zh": "瞬间赋予温度和敬意：把普通技能升格为值得骄傲的作品感。",
+        "insight_en": "Adds pride, texture, and artistic dedication."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "mastery",
+        "zh": "炉火纯青（巅峰小词）",
+        "zoom": "10× 巅峰",
+        "naturalness": "overkill",
+        "scene_zh": "形容彻底融会贯通、游刃有余的最高境界",
+        "scene_en": "Describing complete command at the highest level",
+        "sentence_en": "Her mastery of nuance makes every sentence effortless to read.",
+        "sentence_zh": "她对微差炉火纯青的掌控，让每个句子读起来都毫不费力。",
+        "insight_zh": "分量极重：别轻易用来夸刚入门的水平，留给真正的顶级表现。",
+        "insight_en": "Heavy praise — keep it for genuinely commanding skill."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想鼓励团队把产品交互细节打磨出“匠人作品感”，而不只是做完功能。",
+        "scenario_en": "Scenario 1: You want to inspire your team to care deeply about polish and detail in their work.",
+        "target_level": 2,
+        "feedback_ok_zh": "选得太准了！craft 自带“精心打磨、尊重细节”的灵魂。",
+        "feedback_ok_en": "Perfect! 'Craft' carries care, patience, and pride in detail.",
+        "feedback_miss_zh": "再调调焦距：ability 和 skill 略平淡，mastery 又太高不可攀了。"
+      }
+    ]
+  }
+}

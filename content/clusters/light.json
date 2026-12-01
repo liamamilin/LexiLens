@@ -1,0 +1,106 @@
+{
+  "id": "light",
+  "category": "RU",
+  "ru": "matter-space",
+  "related_rus": ["climate", "culture-arts"],
+  "status": "evergreen",
+  "macro": {
+    "word": "light",
+    "phonetic": "/laɪt/",
+    "zh": "光 / 光线（大词 · 物理感官锚点）",
+    "en_gloss": "Visible illumination from any source — sun, lamp, screen, or flame.",
+    "zh_gloss": "物质与空间感官里最通用的大词：阳光、灯光、屏幕光都能先用 light 兜底。",
+    "example": {
+      "en": "Morning light poured through the studio skylights.",
+      "zh": "晨光透过工作室的天窗倾泻进来。"
+    }
+  },
+  "micros": [
+    {
+      "word": "glow",
+      "phonetic": "/ɡloʊ/",
+      "level": 2,
+      "zh": "柔和微光 / 暖光",
+      "tag": "柔和 + 稳定 + 治愈氛围",
+      "en_gloss": "A steady, soft, warm light radiating gently without harshness.",
+      "zh_gloss": "像晚霞、炭火、夜灯那样不刺眼、让人心里暖洋洋的柔和光线。",
+      "when_to_use": "日落余晖、烛光、屏幕在暗室里的微光。",
+      "when_awkward": "正午刺得睁不开眼的汽车远光灯。",
+      "example": {
+        "en": "The fireplace cast a warm orange glow across the wooden floor.",
+        "zh": "壁炉在木地板上投下一片温暖的橘色微光。"
+      }
+    },
+    {
+      "word": "flicker",
+      "phonetic": "/ˈflɪkər/",
+      "level": 2,
+      "zh": "摇曳闪烁的微光",
+      "tag": "微弱 + 忽明忽暗不稳定",
+      "en_gloss": "An unsteady, trembling light that wavers as if about to go out.",
+      "zh_gloss": "像风中烛火或接触不良的日光灯那样一闪一闪、随时可能熄灭的光；也可比喻“一丝希望（a flicker of hope）”。",
+      "when_to_use": "烛光摇曳、老灯泡闪烁、微弱萌动的希望。",
+      "when_awkward": "稳定均匀的舞台聚光灯。",
+      "example": {
+        "en": "A candle flickered in the draft before going out.",
+        "zh": "蜡烛在穿堂风里摇曳闪烁了几下就熄灭了。"
+      }
+    },
+    {
+      "word": "beam",
+      "phonetic": "/biːm/",
+      "level": 2,
+      "zh": "光束（笔直聚焦）",
+      "tag": "强 + 方向明确成一束",
+      "en_gloss": "A focused, straight ray of light cutting through space.",
+      "zh_gloss": "像手电筒、灯塔或穿透云层的阳光那样笔直、有清晰边界的一道光柱。",
+      "when_to_use": "手电筒光束、灯塔、激光、穿过树林的一缕阳光。",
+      "when_awkward": "均匀弥漫整个房间的柔和漫射光。",
+      "example": {
+        "en": "The lighthouse beam swept steadily across the dark bay.",
+        "zh": "灯塔的光束稳稳扫过漆黑的海湾。"
+      }
+    },
+    {
+      "word": "glare",
+      "phonetic": "/ɡler/",
+      "level": 2,
+      "zh": "刺眼强光 / 反光眩光",
+      "tag": "极强 + 让人眯眼不适",
+      "en_gloss": "Harsh, blinding, uncomfortable brightness — often reflected off snow, water, or screens.",
+      "zh_gloss": "让人下意识抬手遮挡的刺眼强光（anti-glare 防眩光屏幕）；作动词也指“怒目而视”。",
+      "when_to_use": "迎面远光灯、烈日下雪地反光、手机屏幕反光。",
+      "when_awkward": "营造浪漫温馨氛围的台灯。",
+      "example": {
+        "en": "Polarized sunglasses cut the harsh glare off the wet highway.",
+        "zh": "偏光墨镜挡住了湿滑公路上刺眼的反光。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "road"],
+    "SD": ["walk"],
+    "FW": ["but"],
+    "notes_zh": "光线的英文小词全靠两个物理直觉分清：「亮度舒不舒服」×「稳定还是跳动」。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「亮度/刺激度（柔和↔刺眼）」与「形态（弥漫/摇曳↔笔直聚焦）」，瞬间分清四种光线。",
+    "prompt_en": "Drag across Soft vs. Harsh (X) and Unsteady/Diffuse vs. Focused/Sharp (Y) to feel each light word.",
+    "axes": {
+      "x_low_zh": "柔和微弱 · Soft",
+      "x_high_zh": "强烈刺眼 · Harsh",
+      "y_low_zh": "摇曳 / 弥漫 · Wavering",
+      "y_high_zh": "笔直 / 聚焦 · Focused"
+    },
+    "template_en": "A {verb} lit up the quiet courtyard.",
+    "template_zh": "一道{zh_verb}照亮了安静的庭院。",
+    "points": [
+      { "word": "flicker", "past": "faint flicker", "zh_verb": "忽明忽暗的摇曳微光", "x": 18, "y": 18, "tier": "micro", "note_zh": "微弱、颤动、不稳定，像风中烛火。", "note_en": "Weak and wavering, like a candle in a draft." },
+      { "word": "glow", "past": "warm glow", "zh_verb": "温柔稳定的暖色微光", "x": 24, "y": 54, "tier": "micro", "note_zh": "柔和、持久、让人放松的漫射暖光。", "note_en": "Soft, steady, comforting radiance." },
+      { "word": "light", "past": "clear light", "zh_verb": "平常的光线", "x": 50, "y": 50, "tier": "macro", "note_zh": "兜底大词：不强调刺眼或温柔，中性通用。", "note_en": "Neutral macro term for illumination." },
+      { "word": "beam", "past": "sharp beam", "zh_verb": "笔直划破夜空的光束", "x": 76, "y": 84, "tier": "micro", "note_zh": "方向极其明确的一道光柱（手电筒、灯塔）。", "note_en": "Tight, directional shaft of light." },
+      { "word": "glare", "past": "blinding glare", "zh_verb": "刺得人睁不开眼的强光", "x": 90, "y": 32, "tier": "micro", "note_zh": "过亮、刺眼、让人不适（如远光灯或水面强反光）。", "note_en": "Harsh, uncomfortable, blinding brightness." }
+    ]
+  }
+}

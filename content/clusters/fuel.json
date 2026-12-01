@@ -1,0 +1,143 @@
+{
+  "id": "fuel",
+  "category": "RU",
+  "ru": "resources",
+  "related_rus": ["economy", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "fuel",
+    "phonetic": "/fjuːəl/",
+    "zh": "燃料 / 能源动力（大词 · 资源锚点）",
+    "en_gloss": "Any substance burned or consumed to produce power, heat, or momentum.",
+    "zh_gloss": "资源与能源里最通用的大词：汽油、航空煤油、柴火，甚至引申为“助推增长的动力（fuel growth）”。",
+    "example": {
+      "en": "Fuel prices jumped after the cold snap hit shipping routes.",
+      "zh": "寒潮冲击航运路线后，燃料价格应声上涨。"
+    }
+  },
+  "micros": [
+    {
+      "word": "crude",
+      "phonetic": "/kruːd/",
+      "level": 2,
+      "zh": "原油（未精炼石油）",
+      "tag": "大宗商品 · 刚开采出来",
+      "en_gloss": "Unrefined petroleum straight from the ground, priced globally per barrel.",
+      "zh_gloss": "财经新闻里的常客（Brent crude 布伦特原油），指还没进炼油厂加工的原始黑金。",
+      "when_to_use": "聊国际油价、能源供应链与炼油上游。",
+      "when_awkward": "开车去加油站加满油（那叫 gas / petrol）。",
+      "example": {
+        "en": "Global crude prices dipped below seventy dollars a barrel.",
+        "zh": "国际原油价格跌破每桶七十美元。"
+      }
+    },
+    {
+      "word": "biofuel",
+      "phonetic": "/ˈbaɪoʊfjuːəl/",
+      "level": 2,
+      "zh": "生物燃料",
+      "tag": "植物/废油提炼 · 可再生替代",
+      "en_gloss": "Liquid or gas fuel produced from crops, algae, or organic waste.",
+      "zh_gloss": "用玉米、甘蔗或废弃食用油加工出的替代燃料，主打降低化石能源依赖。",
+      "when_to_use": "讨论绿色航空燃料、农业与能源交叉议题。",
+      "when_awkward": "指地下开采的煤炭或天然气。",
+      "example": {
+        "en": "Airlines are testing sustainable biofuel blends on long-haul routes.",
+        "zh": "航空公司正在长途航线上测试可持续生物燃料混合油。"
+      }
+    },
+    {
+      "word": "reserve",
+      "phonetic": "/rɪˈzɜːrv/",
+      "level": 3,
+      "zh": "储量 / 战略储备",
+      "tag": "尚未动用 · 国家/地底库存",
+      "en_gloss": "A supply of oil, minerals, or capital held back for future use or emergencies.",
+      "zh_gloss": "还没烧掉、留在地下或国家储备库里的战略底牌（oil reserves / foreign reserves）。",
+      "when_to_use": "评估矿产储量、国家战略石油储备、外汇储备。",
+      "when_awkward": "汽车油箱里剩下的半箱油。",
+      "example": {
+        "en": "The country tapped its strategic fuel reserves to stabilize supply.",
+        "zh": "该国动用了战略燃料储备以稳定供应。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["money", "waste"],
+    "FW": ["but"],
+    "notes_zh": "能源词汇按「供应链位置」缩放：energy（总能源）→ fuel（燃料）→ crude（原油）→ reserve（战略储量）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "滑动焦距，从最宏大的「能源（energy）」一步步拉近到「燃料」「原油」与「生物替代燃料」。",
+    "prompt_en": "Zoom from broad 'energy' to 'fuel', upstream 'crude', and renewable 'biofuel'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "energy",
+        "zh": "能源（超上位总称）",
+        "zoom": "0.5× 宏观总览",
+        "naturalness": "broad",
+        "scene_zh": "涵盖电力、风能、太阳能与一切燃料",
+        "scene_en": "Electricity, renewables, and fuels combined",
+        "sentence_en": "Clean energy now supplies over a third of the grid.",
+        "sentence_zh": "清洁能源目前为电网提供了超过三分之一的电力。",
+        "insight_zh": "覆盖面最广：不靠燃烧的太阳能和风电也算 energy，但不算 fuel。",
+        "insight_en": "Covers solar and wind too — broader than burnable fuel."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "fuel",
+        "zh": "燃料（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "交通耗油、供暖燃料与日常能源成本",
+        "scene_en": "Everyday transport and heating power",
+        "sentence_en": "Hybrid cars use far less fuel in city traffic.",
+        "sentence_zh": "混动汽车在城市拥堵路况下耗油少得多。",
+        "insight_zh": "最实用的资源锚点，专指可消耗产热的物质。",
+        "insight_en": "Practical anchor for any consumable power source."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "crude",
+        "zh": "原油（上游大宗商品）",
+        "zoom": "3× 市场上游",
+        "naturalness": "sharp",
+        "scene_zh": "国际油价、地缘政治与炼油产业链",
+        "scene_en": "Commodity markets and oil extraction",
+        "sentence_en": "Refineries turn raw crude into jet fuel and diesel.",
+        "sentence_zh": "炼油厂把未经提炼的原油加工成航空燃油和柴油。",
+        "insight_zh": "切入大宗商品上游：加油站不卖 crude，交易所才报 crude 价格。",
+        "insight_en": "Upstream commodity — traded by the barrel, never pumped at a gas station."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "biofuel",
+        "zh": "生物燃料（绿色细分技术）",
+        "zoom": "10× 低碳细分",
+        "naturalness": "sharp",
+        "scene_zh": "可持续航空、农作物转化能源",
+        "scene_en": "Renewable biological fuel alternatives",
+        "sentence_en": "Next-generation biofuel can be refined from agricultural waste.",
+        "sentence_zh": "新一代生物燃料可以从农业废弃物中提炼。",
+        "insight_zh": "高度聚焦于生物质低碳路线，自带绿色转型语境。",
+        "insight_en": "Specific to renewable, plant- or waste-derived fuel."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：财经新闻在播报“国际油价今天跌到每桶 68 美元”，这里指的是还没进炼油厂的什么？",
+        "scenario_en": "Scenario 1: Financial news reports oil trading at $68 a barrel before refining.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！按桶交易、尚未精炼的石油就是 crude。",
+        "feedback_ok_en": "Spot on! Unrefined oil traded per barrel is 'crude'.",
+        "feedback_miss_zh": "再调调焦距：这里指的是炼油厂上游的大宗商品原油。"
+      }
+    ]
+  }
+}

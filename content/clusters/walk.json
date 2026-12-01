@@ -1,0 +1,138 @@
+{
+  "id": "walk",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["daily-life", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "walk",
+    "phonetic": "/wɔːk/",
+    "zh": "走（大词 · 通用移动方向）",
+    "en_gloss": "Move on foot at a regular pace — neutral in speed, mood, and intent.",
+    "zh_gloss": "完全中性的基础移动词：不带情绪、不强调快慢，是所有步行类小词的坐标原点。",
+    "example": {
+      "en": "I usually walk to the subway station.",
+      "zh": "我通常走路去地铁站。"
+    }
+  },
+  "micros": [
+    {
+      "word": "stroll",
+      "phonetic": "/stroʊl/",
+      "level": 2,
+      "zh": "悠闲散步",
+      "tag": "慢 + 放松无压力",
+      "en_gloss": "Walk in a leisurely, unhurried way.",
+      "zh_gloss": "慢悠悠、享受当下地走，自带周末公园或海边滤镜。",
+      "when_to_use": "饭后散步、逛老街、不赶时间。",
+      "when_awkward": "快迟到了还说 stroll 会显得你在摆烂。",
+      "example": {
+        "en": "We strolled along the river after dinner.",
+        "zh": "晚饭后我们沿着河边悠闲地散步。"
+      }
+    },
+    {
+      "word": "march",
+      "phonetic": "/mɑːrtʃ/",
+      "level": 2,
+      "zh": "大步流星 / 气势汹汹地走",
+      "tag": "快 + 极强目的性",
+      "en_gloss": "Walk quickly with determination, rhythm, or anger.",
+      "zh_gloss": "步伐坚定、带着明确目标甚至火气往前冲。",
+      "when_to_use": "抗议游行、下定决心去找老板谈话。",
+      "when_awkward": "形容情侣牵手逛街会像在军训。",
+      "example": {
+        "en": "She marched straight into his office to demand an answer.",
+        "zh": "她大步冲进他办公室要个说法。"
+      }
+    },
+    {
+      "word": "stagger",
+      "phonetic": "/ˈstæɡər/",
+      "level": 2,
+      "zh": "踉踉跄跄地走",
+      "tag": "慢 + 失去平衡/失控",
+      "en_gloss": "Walk unsteadily as if about to fall.",
+      "zh_gloss": "步履蹒跚、摇摇晃晃，常因醉酒、精疲力竭或扛重物。",
+      "when_to_use": "跑完马拉松、搬重箱子、喝醉酒。",
+      "when_awkward": "正常散步时完全不适用。",
+      "example": {
+        "en": "He staggered back to camp with a heavy backpack.",
+        "zh": "他背着沉重的背包踉踉跄跄地回到营地。"
+      }
+    },
+    {
+      "word": "stride",
+      "phonetic": "/straɪd/",
+      "level": 2,
+      "zh": "迈大步自信地走",
+      "tag": "快 + 自信从容",
+      "en_gloss": "Walk with long, decisive, confident steps.",
+      "zh_gloss": "步幅大、姿态舒展自信，比 march 少一分怒气、多一分气场。",
+      "when_to_use": "登台演讲、自信走进会议室。",
+      "when_awkward": "在拥挤的早高峰地铁里很难 stride。",
+      "example": {
+        "en": "The speaker strode onto the stage smiling.",
+        "zh": "演讲者面带微笑、迈着大步走上舞台。"
+      }
+    },
+    {
+      "word": "tiptoe",
+      "phonetic": "/ˈtɪptoʊ/",
+      "level": 2,
+      "zh": "踮着脚悄悄走",
+      "tag": "慢 + 高度克制/隐秘",
+      "en_gloss": "Walk quietly on your toes to avoid making noise.",
+      "zh_gloss": "生怕发出声音，刻意放轻放慢每一步。",
+      "when_to_use": "深夜回家怕吵醒家人、悄悄溜出房间。",
+      "when_awkward": "大白天在马路上正常赶路。",
+      "example": {
+        "en": "I tiptoed past the baby's room.",
+        "zh": "我踮着脚悄悄走过婴儿房。"
+      }
+    },
+    {
+      "word": "dash",
+      "phonetic": "/dæʃ/",
+      "level": 2,
+      "zh": "猛冲 / 急奔",
+      "tag": "极快 + 紧急赶时间",
+      "en_gloss": "Run or move somewhere suddenly and very quickly.",
+      "zh_gloss": "突然加速冲过去，常因赶车、躲雨或突发状况。",
+      "when_to_use": "快错过最后一班地铁、下暴雨往屋檐下冲。",
+      "when_awkward": "表达从容的日常通勤。",
+      "example": {
+        "en": "We dashed across the street before the light turned red.",
+        "zh": "红灯亮起前我们一口气冲过了马路。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "所有小词都以 walk 为中心，只要调整「速度」和「刻意/控制感」两个维度，就能直觉定位。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在 2D 语义罗盘上拖动圆点：横向调「速度」，纵向调「目的性与控制感」，看句子里的动词如何瞬间变身。",
+    "prompt_en": "Drag the puck across the 2D semantic compass — Speed (X) vs. Control & Intent (Y) — and watch the verb transform live.",
+    "axes": {
+      "x_low_zh": "慢 · Slow",
+      "x_high_zh": "快 · Fast",
+      "y_low_zh": "随意 / 失控 · Loose",
+      "y_high_zh": "刻意 / 强势 · Deliberate"
+    },
+    "template_en": "She {verb} down the quiet hallway.",
+    "template_zh": "她{zh_verb}穿过安静的走廊。",
+    "points": [
+      { "word": "stagger", "past": "staggered", "zh_verb": "踉踉跄跄地", "x": 18, "y": 15, "tier": "micro", "note_zh": "极慢且失去平衡，像精疲力竭或扛着重物。", "note_en": "Slow and unsteady, barely keeping balance." },
+      { "word": "stroll", "past": "strolled", "zh_verb": "慢悠悠地散步", "x": 24, "y": 38, "tier": "micro", "note_zh": "放松、不赶时间，享受当下的节奏。", "note_en": "Unhurried, relaxed, soaking in the moment." },
+      { "word": "tiptoe", "past": "tiptoed", "zh_verb": "踮着脚悄悄地", "x": 22, "y": 82, "tier": "micro", "note_zh": "速度很慢，但每一步都高度刻意、生怕出声。", "note_en": "Very slow, yet hyper-controlled and quiet." },
+      { "word": "walk", "past": "walked", "zh_verb": "平常地走", "x": 50, "y": 50, "tier": "macro", "note_zh": "原点大词：中性、无额外色彩，兜底首选。", "note_en": "The neutral macro origin — zero extra spin." },
+      { "word": "stride", "past": "strode", "zh_verb": "迈着大步自信地", "x": 76, "y": 72, "tier": "micro", "note_zh": "步幅大、节奏快、气场舒展自信。", "note_en": "Long, brisk, confident steps." },
+      { "word": "march", "past": "marched", "zh_verb": "大步流星、气势十足地", "x": 82, "y": 88, "tier": "micro", "note_zh": "最快且最具压迫感或决心，常带情绪。", "note_en": "Fast, rigid, and loaded with determination or anger." },
+      { "word": "dash", "past": "dashed", "zh_verb": "急匆匆猛冲着", "x": 90, "y": 32, "tier": "micro", "note_zh": "极快但有点仓促慌张，像在赶时间或躲雨。", "note_en": "Sudden burst of speed, slightly frantic." }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "title": {
+    "zh": "Vocab Garden · 英语词汇生长花园",
+    "en": "Vocab Garden · Living English Lexicon"
+  },
+  "categories": [
+    {
+      "id": "RU",
+      "zh": "可讨论对象",
+      "en": "Referable Unit",
+      "short": "RU",
+      "color": "#2563eb",
+      "bg": "#eff6ff",
+      "desc_zh": "世界里的实体、现象与抽象概念——整个体系的主锚点。",
+      "desc_en": "Entities, phenomena, and concepts we talk about — the anchor of the lexicon."
+    },
+    {
+      "id": "SD",
+      "zh": "语义方向",
+      "en": "Semantic Direction",
+      "short": "SD",
+      "color": "#059669",
+      "bg": "#ecfdf5",
+      "desc_zh": "围绕对象展开的动作、变化趋势、程度与状态偏向。",
+      "desc_en": "Actions, trends, intensities, and trajectories around an object."
+    },
+    {
+      "id": "FW",
+      "zh": "功能词",
+      "en": "Function Word",
+      "short": "FW",
+      "color": "#7c3aed",
+      "bg": "#f5f3ff",
+      "desc_zh": "连接对象与观点的逻辑骨架、条件与时空视角。",
+      "desc_en": "Grammatical glue that steers logic, contrast, condition, and perspective."
+    },
+    {
+      "id": "Others",
+      "zh": "其他语用",
+      "en": "Others",
+      "short": "Others",
+      "color": "#d97706",
+      "bg": "#fffbeb",
+      "desc_zh": "话语标记、语气缓冲、社交应答与地道固定表达。",
+      "desc_en": "Discourse markers, hedges, social responses, and pragmatic expressions."
+    }
+  ],
+  "domains": [
+    {
+      "id": "self",
+      "ring": 1,
+      "zh": "人与自身",
+      "en": "Self & Body",
+      "desc_zh": "从身体感官、心智情绪到每日吃穿用度。",
+      "desc_en": "From body, mind, and emotion to everyday food and objects.",
+      "accent": "#2563eb",
+      "rus": [
+        { "slug": "body", "zh": "身体", "en": "Body", "hint": "hand → palm / knuckle / fist", "desc_zh": "解剖部位、感官、姿态与肢体动作" },
+        { "slug": "health", "zh": "健康", "en": "Health", "hint": "pain → ache / cramp / sting", "desc_zh": "疾病、症状、医疗、营养与体能恢复" },
+        { "slug": "mind", "zh": "心智", "en": "Mind", "hint": "thought → hunch / insight / fallacy", "desc_zh": "认知加工、思维、记忆、注意力与判断" },
+        { "slug": "psychology", "zh": "心理", "en": "Psychology", "hint": "fear → dread / panic / apprehension", "desc_zh": "情绪、内在动机、安全感、压力与创伤" },
+        { "slug": "learning", "zh": "学习", "en": "Learning", "hint": "skill → craft / knack / mastery", "desc_zh": "知识习得、训练、教育、方法与熟练度" },
+        { "slug": "daily-life", "zh": "饮食与日常起居", "en": "Food & Daily Life", "hint": "fish → bass / salmon / cod", "desc_zh": "食物饮品、衣着、居家器物与生活琐事" }
+      ]
+    },
+    {
+      "id": "connection",
+      "ring": 2,
+      "zh": "连接与表达",
+      "en": "Connection & Expression",
+      "desc_zh": "人与人如何建立关系、交换语言、共享文化。",
+      "desc_en": "How people relate, speak, broadcast, and share culture.",
+      "accent": "#7c3aed",
+      "rus": [
+        { "slug": "relationships", "zh": "关系", "en": "Relationships", "hint": "friend → acquaintance / confidant / ally", "desc_zh": "亲情、友情、亲密关系、社交边界与冲突" },
+        { "slug": "language", "zh": "语言", "en": "Language", "hint": "word → jargon / slang / euphemism", "desc_zh": "口语、书面表达、修辞、语调与沟通行为" },
+        { "slug": "media", "zh": "媒体", "en": "Media", "hint": "news → headline / scoop / rumor", "desc_zh": "新闻、传播渠道、叙事、舆论与信息流" },
+        { "slug": "culture-arts", "zh": "艺术、文化与娱乐", "en": "Arts & Culture", "hint": "music → melody / rhythm / symphony", "desc_zh": "音乐、影视、文学、运动、游戏与审美体验" }
+      ]
+    },
+    {
+      "id": "society",
+      "ring": 3,
+      "zh": "社会与生产",
+      "en": "Work & Society",
+      "desc_zh": "协作、交易、治理、城野空间与历史演变。",
+      "desc_en": "Work, markets, law, cities, farming, and history.",
+      "accent": "#d97706",
+      "rus": [
+        { "slug": "work", "zh": "工作", "en": "Work", "hint": "job → gig / vocation / tenure", "desc_zh": "职业、协作、项目管理、效率与职场角色" },
+        { "slug": "economy", "zh": "经济与商业", "en": "Economy", "hint": "money → budget / revenue / subsidy", "desc_zh": "金钱、价格、交易、市场、企业与消费" },
+        { "slug": "society", "zh": "社会", "en": "Society", "hint": "group → clique / faction / demographic", "desc_zh": "社群结构、阶层、风俗、公共议题与人口" },
+        { "slug": "governance-law", "zh": "政治与法律", "en": "Governance & Law", "hint": "rule → statute / mandate / precedent", "desc_zh": "规则、制度、权利、政策、司法与公共治理" },
+        { "slug": "city", "zh": "城市", "en": "City", "hint": "road → avenue / alley / boulevard", "desc_zh": "城市空间、社区、基础设施、规划与都市生活" },
+        { "slug": "agriculture", "zh": "农业", "en": "Agriculture", "hint": "plant → crop / seedling / weed", "desc_zh": "耕作、作物、畜牧、土地利用与粮食生产" },
+        { "slug": "history", "zh": "历史", "en": "History", "hint": "period → era / epoch / dynasty", "desc_zh": "时代演变、事件记忆、遗产、兴衰与史观" }
+      ]
+    },
+    {
+      "id": "nature",
+      "ring": 4,
+      "zh": "自然与物质",
+      "en": "Nature & Matter",
+      "desc_zh": "生命演化、生态气候、能源资源与物理时空。",
+      "desc_en": "Living organisms, ecosystems, weather, resources, and physics.",
+      "accent": "#059669",
+      "rus": [
+        { "slug": "life", "zh": "生命", "en": "Life", "hint": "bird → sparrow / hawk / heron", "desc_zh": "生物体、物种演化、栖息、繁殖与生命周期" },
+        { "slug": "environment", "zh": "环境", "en": "Environment", "hint": "waste → litter / sewage / emissions", "desc_zh": "生态系统、人类活动影响、污染与保护" },
+        { "slug": "climate", "zh": "气候", "en": "Climate", "hint": "wind → breeze / gust / gale", "desc_zh": "天气现象、季节、气象变化与长期气候趋势" },
+        { "slug": "resources", "zh": "资源", "en": "Resources", "hint": "fuel → crude / coal / biofuel", "desc_zh": "能源、矿产、水源、原材料与稀缺供给" },
+        { "slug": "matter-space", "zh": "物质、空间与时间", "en": "Matter & Space", "hint": "light → glow / glare / flicker", "desc_zh": "材料、物理力、光声热、地理地貌与时间尺度" }
+      ]
+    },
+    {
+      "id": "exploration",
+      "ring": 5,
+      "zh": "探索与意义",
+      "en": "Science, Tech & Values",
+      "desc_zh": "人类如何追问规律、制造工具并定义价值。",
+      "desc_en": "How humanity tests truth, builds tools, and defines value.",
+      "accent": "#db2777",
+      "rus": [
+        { "slug": "science", "zh": "科学", "en": "Science", "hint": "test → trial / assay / benchmark", "desc_zh": "实验、假设、模型、测量、证据与自然规律" },
+        { "slug": "technology", "zh": "技术", "en": "Technology", "hint": "tool → gadget / apparatus / rig", "desc_zh": "工具、工程、计算、网络、AI 与人造系统" },
+        { "slug": "values", "zh": "价值", "en": "Values", "hint": "belief → creed / dogma / conviction", "desc_zh": "伦理、信仰、意义、美学标准与判断准则" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "if",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": ["technology", "health", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "if",
+    "phonetic": "/ɪf/",
+    "zh": "如果（大词 · 万能条件骨架）",
+    "en_gloss": "The universal condition switch — introduces any requirement or hypothetical.",
+    "zh_gloss": "所有条件句的兜底大词：表达前提、假设、预防，先用 if 永远说得通。",
+    "example": {
+      "en": "If the script passes validation, GitHub Pages deploys automatically.",
+      "zh": "如果脚本通过校验，GitHub Pages 就会自动发布。"
+    }
+  },
+  "micros": [
+    {
+      "word": "unless",
+      "phonetic": "/ənˈles/",
+      "level": 2,
+      "zh": "除非（反向门槛开关）",
+      "tag": "等价于 if ... not · 设为默认触发",
+      "en_gloss": "Sets a default outcome that happens automatically except when one condition stops it.",
+      "zh_gloss": "把默认状态直接亮出来，只留一个“除非触发否则照旧”的唯一例外口。",
+      "when_to_use": "提醒风险、设定默认规则（如“除非你取消，否则自动续费”）。",
+      "when_awkward": "连用双重否定（如 unless you don't...）会让人绕晕。",
+      "example": {
+        "en": "The build will fail unless every JSON file matches the schema.",
+        "zh": "除非每个 JSON 文件都符合规范，否则构建就会失败。"
+      }
+    },
+    {
+      "word": "provided that",
+      "phonetic": "/prəˈvaɪdɪd ðæt/",
+      "level": 2,
+      "zh": "只要 / 在满足……的前提下",
+      "tag": "严格前置条件 · 合同与专业沟通高频",
+      "en_gloss": "Grants permission or promises a result strictly on one explicit condition.",
+      "zh_gloss": "比 if 更有契约感：“我可以答应，但必须先满足这个硬条件”。",
+      "when_to_use": "谈协议、给授权、设定清晰的上线前提。",
+      "when_awkward": "日常闲聊“如果明天下雨我就宅家”。",
+      "example": {
+        "en": "You can reuse the template freely, provided that you keep the attribution.",
+        "zh": "只要保留署名，你可以自由复用这份模板。"
+      }
+    },
+    {
+      "word": "in case",
+      "phonetic": "/ɪn keɪs/",
+      "level": 2,
+      "zh": "以防万一（提前预防）",
+      "tag": "现在先做准备 · 防备未来可能发生",
+      "en_gloss": "Prepares in advance for a possible future event, rather than waiting for it to happen.",
+      "zh_gloss": "和 if 最大的区别：if 是“发生了再做”，in case 是“还没发生，现在就先备好”（如带伞以防下雨）。",
+      "when_to_use": "备份数据、带备用电池、留出缓冲预算。",
+      "when_awkward": "表示“如果着火了就打 119”（打 119 是发生后才做，必须用 if，不能提前打！）。",
+      "example": {
+        "en": "Save a local backup in case the Wi-Fi drops mid-upload.",
+        "zh": "存一份本地备份，以防上传到一半断网。"
+      }
+    }
+  ],
+  "links": {
+    "FW": ["but"],
+    "RU": ["tool", "money", "pain"],
+    "Others": ["yes"],
+    "notes_zh": "条件功能词的三大微差：if（常规前提）、unless（唯一例外）、provided that（严格契约条件）、in case（提前防备）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换不同 RU 场景，拨动条件开关——体会 if、unless、provided that、in case 如何改变“先做还是后做”的逻辑流向。",
+    "prompt_en": "Pick an RU scenario and flip the conditional hinge to see how timing and strictness change.",
+    "scenarios": [
+      {
+        "ru": "technology",
+        "ru_zh": "技术 · technology",
+        "clause_a_en": "The site deploys automatically",
+        "clause_a_zh": "网站会自动部署上线",
+        "switches": [
+          {
+            "word": "if",
+            "tier": "macro",
+            "clause_b_en": "all cluster files pass validation.",
+            "clause_b_zh": "如果所有词簇文件都通过校验。",
+            "tilt": 0,
+            "relation_zh": "标准条件（兜底）",
+            "relation_en": "Standard Condition",
+            "nuance_zh": "中性清晰：满足条件就触发，逻辑最直白。",
+            "nuance_en": "Clean, neutral cause-and-effect trigger."
+          },
+          {
+            "word": "provided that",
+            "tier": "micro",
+            "clause_b_en": "every JSON file follows the schema.",
+            "clause_b_zh": "前提是每个 JSON 文件都严格符合规范。",
+            "tilt": -42,
+            "relation_zh": "严格前提契约",
+            "relation_en": "Strict Prerequisite",
+            "nuance_zh": "把右侧的条件变成一道硬门槛，语气更正式严谨。",
+            "nuance_en": "Elevates the condition into a strict gatekeeper."
+          },
+          {
+            "word": "unless",
+            "tier": "micro",
+            "clause_b_en": "the validator catches a schema error.",
+            "clause_b_zh": "除非校验脚本抓出了格式错误。",
+            "tilt": 58,
+            "relation_zh": "默认执行 + 反向拦截",
+            "relation_en": "Default + Exception",
+            "nuance_zh": "重心翻转！默认就会部署，只有出错时才会被拦下来。",
+            "nuance_en": "Flips the default: deployment happens automatically except on error."
+          }
+        ]
+      },
+      {
+        "ru": "health",
+        "ru_zh": "健康 · health",
+        "clause_a_en": "Pack an extra inhaler",
+        "clause_a_zh": "多带一支备用吸入器",
+        "switches": [
+          {
+            "word": "in case",
+            "tier": "micro",
+            "clause_b_en": "the mountain air triggers asthma.",
+            "clause_b_zh": "以防山里空气诱发哮喘。",
+            "tilt": -55,
+            "relation_zh": "提前防备（最佳匹配）",
+            "relation_en": "Proactive Precaution",
+            "nuance_zh": "现在就先装进包里！in case 专治“防患于未然”。",
+            "nuance_en": "Act now to prepare before anything happens."
+          },
+          {
+            "word": "if",
+            "tier": "macro",
+            "clause_b_en": "you're hiking above 2,000 meters.",
+            "clause_b_zh": "如果你要徒步到海拔两千米以上。",
+            "tilt": 0,
+            "relation_zh": "情境触发条件",
+            "relation_en": "Conditional Trigger",
+            "nuance_zh": "如果去高海拔就带，不去就不必带。",
+            "nuance_en": "Simple conditional instruction."
+          }
+        ]
+      },
+      {
+        "ru": "economy",
+        "ru_zh": "经济 · economy",
+        "clause_a_en": "We will approve the budget",
+        "clause_a_zh": "我们会批准这笔预算",
+        "switches": [
+          {
+            "word": "provided that",
+            "tier": "micro",
+            "clause_b_en": "Q3 revenue stays above target.",
+            "clause_b_zh": "前提是三季度营收保持在目标线以上。",
+            "tilt": -45,
+            "relation_zh": "商业硬门槛",
+            "relation_en": "Binding Condition",
+            "nuance_zh": "职场谈判与审批邮件里的王牌表达，边界清晰。",
+            "nuance_en": "Crisp executive phrasing for conditional sign-off."
+          },
+          {
+            "word": "unless",
+            "tier": "micro",
+            "clause_b_en": "shipping costs spike unexpectedly.",
+            "clause_b_zh": "除非物流成本突然暴涨。",
+            "tilt": 55,
+            "relation_zh": "默认通过 + 风险保留",
+            "relation_en": "Default Approval",
+            "nuance_zh": "给对方吃定心丸：大概率批了，只保留极端情况的撤回权。",
+            "nuance_en": "Reassuring default yes with one clear safety exit."
+          }
+        ]
+      }
+    ]
+  }
+}

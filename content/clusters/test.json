@@ -1,0 +1,144 @@
+{
+  "id": "test",
+  "category": "RU",
+  "ru": "science",
+  "related_rus": ["technology", "health"],
+  "status": "evergreen",
+  "macro": {
+    "word": "test",
+    "phonetic": "/test/",
+    "zh": "测试 / 检验（大词 · 科学验证锚点）",
+    "en_gloss": "Any check to see whether something works, holds true, or passes a standard.",
+    "zh_gloss": "科学、工程与学习里最通用的兜底大词：考试、体检、代码单测、实验验证都能先叫 test。",
+    "example": {
+      "en": "Let's run a quick test before deploying the update.",
+      "zh": "上线更新前我们先跑个快速测试。"
+    }
+  },
+  "micros": [
+    {
+      "word": "trial",
+      "phonetic": "/ˈtraɪəl/",
+      "level": 2,
+      "zh": "临床试验 / 试点试用",
+      "tag": "真实人群或现场 · 阶段性验证",
+      "en_gloss": "A structured test under real-world conditions, especially clinical trials or product pilots.",
+      "zh_gloss": "不是纸上谈兵，而是拉到真实病人或真实用户面前跑一轮正式试验（clinical trial / free trial）。",
+      "when_to_use": "新药三期临床试验、产品 14 天试用、城市交通试点。",
+      "when_awkward": "学校里的数学随堂小测验（那是 quiz）。",
+      "example": {
+        "en": "The vaccine entered phase-three clinical trials across six hospitals.",
+        "zh": "该疫苗在六家医院进入了三期临床试验。"
+      }
+    },
+    {
+      "word": "benchmark",
+      "phonetic": "/ˈbentʃmɑːrk/",
+      "level": 2,
+      "zh": "基准评测 / 行业标尺",
+      "tag": "统一标准 · 横向打分对比",
+      "en_gloss": "A standardized reference test used to compare performance across models or systems.",
+      "zh_gloss": "不只看“能不能跑通”，而是用同一把标尺给多个模型、芯片或产品打分排座次。",
+      "when_to_use": "AI 大模型跑分、芯片性能对比、行业平均标准。",
+      "when_awkward": "临时点一下按钮看看网页有没有报错。",
+      "example": {
+        "en": "The new open model topped every reasoning benchmark.",
+        "zh": "这款新开源模型在所有推理基准评测中名列前茅。"
+      }
+    },
+    {
+      "word": "assay",
+      "phonetic": "/ˈæseɪ/",
+      "level": 3,
+      "zh": "化验 / 成分定量测定",
+      "tag": "实验室级 · 测精确浓度或活性",
+      "en_gloss": "A precise laboratory procedure that measures the purity or biological activity of a sample.",
+      "zh_gloss": "生物化学和采矿实验室专用词：精确测定样本里某种成分的含量或活性。",
+      "when_to_use": "生物制药论文、化学成分纯度测定。",
+      "when_awkward": "日常买电脑做性能测试或学校英语考试。",
+      "example": {
+        "en": "The lab ran a rapid blood assay to measure antibody levels.",
+        "zh": "实验室进行了快速血液化验，以测定抗体浓度。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "pain"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "科学验证层级非常清晰：check（随便看看）→ test（通用测试）→ trial / benchmark（正式试验/基准跑分）→ assay（实验室定量测定）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "滑动焦距，看日常的「测一下（test）」如何在科研与工程里升级为「临床试验」「基准跑分」与「实验室化验」。",
+    "prompt_en": "Zoom from casual 'check' and 'test' to 'benchmark', 'trial', and lab-grade 'assay'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "check",
+        "zh": "检查一下（轻量广角）",
+        "zoom": "0.5× 随手确认",
+        "naturalness": "broad",
+        "scene_zh": "快速瞄一眼有没有明显问题",
+        "scene_en": "Quick sanity check",
+        "sentence_en": "Do a quick check to make sure all links open.",
+        "sentence_zh": "快速检查一下，确保所有链接都能打开。",
+        "insight_zh": "最轻快、零仪式感，适合日常核对。",
+        "insight_en": "Fast, informal, zero ceremony."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "test",
+        "zh": "测试（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "考试、代码测试、验证假设",
+        "scene_en": "General verification across school, code, and science",
+        "sentence_en": "We designed a simple test to validate the hypothesis.",
+        "sentence_zh": "我们设计了一个简单测试来验证假设。",
+        "insight_zh": "最通用的验证锚点，覆盖生活、工程与科研。",
+        "insight_en": "Universal anchor for proving whether something works."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "benchmark",
+        "zh": "基准评测（横向标尺小词）",
+        "zoom": "3× 标尺对比",
+        "naturalness": "sharp",
+        "scene_zh": "用统一数据集/标准横向比较多个方案强弱",
+        "scene_en": "Standardized head-to-head performance comparison",
+        "sentence_en": "Latency dropped 40% on our standard benchmark.",
+        "sentence_zh": "在我们的标准基准评测中，延迟下降了 40%。",
+        "insight_zh": "核心在于“可横向比较的统一标尺”，工程与 AI 界最高频。",
+        "insight_en": "Highlights standardized, repeatable comparison."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "assay",
+        "zh": "定量化验（实验室显微级）",
+        "zoom": "10× 实验室级",
+        "naturalness": "overkill",
+        "scene_zh": "生化实验室测定样本浓度或活性",
+        "scene_en": "Precision biochemical measurement",
+        "sentence_en": "The enzyme assay confirmed high purity in the sample.",
+        "sentence_zh": "酶活性测定证实了样本的高纯度。",
+        "insight_zh": "高度专业化：离开生化/冶金实验室就别乱用。",
+        "insight_en": "Specialized lab term — overkill outside chemistry or biology."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想用同一套标准题库对比三个 AI 模型的推理速度与准确率，该用哪个词？",
+        "scenario_en": "Scenario 1: You want to compare three AI models head-to-head on a standardized test suite.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准命中！统一标尺的横向评测就叫 benchmark。",
+        "feedback_ok_en": "Spot on! Standardized head-to-head evaluation is a 'benchmark'.",
+        "feedback_miss_zh": "再调调焦距：找专门强调“统一标准横向打分”的小词。"
+      }
+    ]
+  }
+}

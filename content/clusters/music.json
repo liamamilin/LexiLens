@@ -1,0 +1,144 @@
+{
+  "id": "music",
+  "category": "RU",
+  "ru": "culture-arts",
+  "related_rus": ["language", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "music",
+    "phonetic": "/ˈmjuːzɪk/",
+    "zh": "音乐（大词 · 审美锚点）",
+    "en_gloss": "Organized sound across any genre, instrument, or scale — universal everyday word.",
+    "zh_gloss": "艺术娱乐中最通用的大词：不管听爵士、流行还是交响乐，先用 music 绝不会错。",
+    "example": {
+      "en": "I always put on quiet music while reading.",
+      "zh": "我看书时总会放点轻柔的音乐。"
+    }
+  },
+  "micros": [
+    {
+      "word": "melody",
+      "phonetic": "/ˈmelədi/",
+      "level": 2,
+      "zh": "旋律 / 主调",
+      "tag": "能哼出来的那条线",
+      "en_gloss": "The recognizable sequence of notes you hum or sing.",
+      "zh_gloss": "一首歌里让你听完脑海里一直循环、忍不住哼出来的那条音高线条。",
+      "when_to_use": "夸一首歌很好听、很抓耳（catchy melody）。",
+      "when_awkward": "夸鼓手打鼓很稳（鼓点是 rhythm / groove，不是 melody）。",
+      "example": {
+        "en": "That simple piano melody stayed in my head all week.",
+        "zh": "那段简单的钢琴旋律在我脑海里盘旋了一整周。"
+      }
+    },
+    {
+      "word": "groove",
+      "phonetic": "/ɡruːv/",
+      "level": 2,
+      "zh": "律动感 / 摇摆节奏",
+      "tag": "让人忍不住点头的节奏魔力",
+      "en_gloss": "A deeply infectious rhythmic feel that makes your body want to move.",
+      "zh_gloss": "不只是节拍器式的节奏（rhythm），而是贝斯和鼓咬合出的那种让人脚跟着打拍子的丝滑律动。",
+      "when_to_use": "聊爵士、放克、R&B 或现场乐队的化学反应。",
+      "when_awkward": "形容没有节拍的自由散板清唱。",
+      "example": {
+        "en": "Once the bass kicked in, the whole room locked into the groove.",
+        "zh": "贝斯一进来，整个房间都跟着律动摇摆起来。"
+      }
+    },
+    {
+      "word": "symphony",
+      "phonetic": "/ˈsɪmfəni/",
+      "level": 3,
+      "zh": "交响曲",
+      "tag": "大型管弦乐 · 多乐章宏大结构",
+      "en_gloss": "An extended, multi-movement composition written for a full orchestra.",
+      "zh_gloss": "完整交响乐团演奏的大型作品，也常用来比喻“多种元素和谐交织的盛宴”。",
+      "when_to_use": "古典音乐会，或比喻味道/色彩的层次交响。",
+      "when_awkward": "把一把木吉他弹唱的 3 分钟民谣叫 symphony。",
+      "example": {
+        "en": "Beethoven's Ninth Symphony still gives audiences chills.",
+        "zh": "贝多芬第九交响曲至今仍让听众起鸡皮疙瘩。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "fear"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "聊艺术时别只会说 good music——聚焦到 melody（旋律）、groove（律动）或 symphony（交响结构），表达立刻有品位。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，从最宽泛的「声音」拉近到「音乐」，再精准锁定「旋律」与「大型交响曲」。",
+    "prompt_en": "Zoom from raw 'sound' to 'music', then sharpen onto 'melody' and 'symphony'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "sound",
+        "zh": "声音（超上位）",
+        "zoom": "0.5× 广角",
+        "naturalness": "broad",
+        "scene_zh": "泛指一切听觉信号（雨声、车声、乐声）",
+        "scene_en": "Any audible vibration, musical or not",
+        "sentence_en": "I love the sound of rain against the window.",
+        "sentence_zh": "我喜欢雨点敲打窗户的声音。",
+        "insight_zh": "覆盖一切听觉体验，还没有进入“艺术编排”的范畴。",
+        "insight_en": "Covers all audio — rain, traffic, voices, and music alike."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "music",
+        "zh": "音乐（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常聊听歌习惯、背景氛围",
+        "scene_en": "Everyday listening and playlists",
+        "sentence_en": "What kind of music do you listen to while working?",
+        "sentence_zh": "你工作时一般听什么类型的音乐？",
+        "insight_zh": "最自然的日常锚点，涵盖一切流派与乐器。",
+        "insight_en": "Effortless everyday anchor across every genre."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "melody",
+        "zh": "旋律（精准组件小词）",
+        "zoom": "3× 聚焦元素",
+        "naturalness": "sharp",
+        "scene_zh": "具体夸一首歌哪里好听（主调抓耳）",
+        "scene_en": "Praising the tune you can actually hum",
+        "sentence_en": "The chorus has an unforgettable melody.",
+        "sentence_zh": "副歌有一段过耳不忘的旋律。",
+        "insight_zh": "把笼统的“好听”拆解到具体维度，让对方立刻明白你喜欢什么。",
+        "insight_en": "Pinpoints why a song sticks in your head."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "symphony",
+        "zh": "交响曲（体裁特化小词）",
+        "zoom": "10× 宏大体裁",
+        "naturalness": "overkill",
+        "scene_zh": "古典乐厅或比喻宏大丰富的层次感",
+        "scene_en": "Full orchestral works or grand metaphors",
+        "sentence_en": "The orchestra performed Mahler's Fifth Symphony.",
+        "sentence_zh": "乐团演奏了马勒第五交响曲。",
+        "insight_zh": "指向非常特定的大型古典体裁，不要泛用来指普通流行单曲。",
+        "insight_en": "Specific orchestral form — don't use it for a 3-minute pop track."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你刚听完一首新歌，想精准地夸它的“副歌调子特别抓耳、让人忍不住哼出来”。",
+        "scenario_en": "Scenario 1: You want to praise a song's catchy tune that you keep humming.",
+        "target_level": 2,
+        "feedback_ok_zh": "漂亮！用 melody 准确命中了“可哼唱的主调”。",
+        "feedback_ok_en": "Spot on! 'Melody' names the exact hummable line.",
+        "feedback_miss_zh": "再调调焦距：music 太笼统，symphony 又变成大型管弦乐了。"
+      }
+    ]
+  }
+}

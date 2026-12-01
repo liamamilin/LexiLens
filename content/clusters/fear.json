@@ -1,0 +1,106 @@
+{
+  "id": "fear",
+  "category": "RU",
+  "ru": "psychology",
+  "related_rus": ["mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "fear",
+    "phonetic": "/fɪr/",
+    "zh": "害怕 / 恐惧（大词 · 情绪锚点）",
+    "en_gloss": "The broad emotion triggered by perceived threat — covers mild worry to sheer terror.",
+    "zh_gloss": "心理情绪里的通用兜底大词：只要涉及担心、畏惧或害怕，都能先用 fear 表达。",
+    "example": {
+      "en": "Fear of failure often stops people from starting.",
+      "zh": "对失败的恐惧常常让人迟迟不敢开始。"
+    }
+  },
+  "micros": [
+    {
+      "word": "apprehension",
+      "phonetic": "/ˌæprɪˈhenʃən/",
+      "level": 2,
+      "zh": "隐忧 / 忐忑不安",
+      "tag": "轻度 + 面向未知未来",
+      "en_gloss": "Quiet anxiety that something unpleasant might happen soon.",
+      "zh_gloss": "还没到惊慌失措，只是心里打鼓、对即将发生的事隐隐不安。",
+      "when_to_use": "面试前夜、等体检报告、进新团队第一天。",
+      "when_awkward": "遇到地震或火灾时说 apprehension 太轻描淡写了。",
+      "example": {
+        "en": "She waited for the exam results with quiet apprehension.",
+        "zh": "她怀着隐隐的忐忑等待考试结果。"
+      }
+    },
+    {
+      "word": "dread",
+      "phonetic": "/dred/",
+      "level": 2,
+      "zh": "沉重畏惧 / 发怵",
+      "tag": "深沉 + 想到就心里发沉",
+      "en_gloss": "Heavy, sinking fear of something unavoidable coming up.",
+      "zh_gloss": "一想到即将面对那件事，胃就往下一沉的深重抗拒与恐惧。",
+      "when_to_use": "周日晚上想到周一早会、不得不去拔牙或公开道歉。",
+      "when_awkward": "突然被背后拍一下吓一跳（那是 startle / scare）。",
+      "example": {
+        "en": "A wave of dread hit him when he saw the missed calls.",
+        "zh": "看到一连串未接来电时，一阵沉重的不安涌上心头。"
+      }
+    },
+    {
+      "word": "panic",
+      "phonetic": "/ˈpænɪk/",
+      "level": 2,
+      "zh": "恐慌 / 瞬间失控",
+      "tag": "极强 + 突发失去理性",
+      "en_gloss": "Sudden, overwhelming fear that hijacks rational thought.",
+      "zh_gloss": "肾上腺素瞬间飙升、大脑一片空白的急迫恐慌。",
+      "when_to_use": "发现护照不见了、股市暴跌、火灾现场。",
+      "when_awkward": "提前一周温和地担心天气不好。",
+      "example": {
+        "en": "Don't panic — let's retrace our steps calmly.",
+        "zh": "别慌——我们冷静地往回找一遍。"
+      }
+    },
+    {
+      "word": "phobia",
+      "phonetic": "/ˈfoʊbiə/",
+      "level": 3,
+      "zh": "恐惧症（特定非理性恐惧）",
+      "tag": "长期固定 + 针对特定事物",
+      "en_gloss": "An intense, persistent, irrational fear of a specific object or situation.",
+      "zh_gloss": "长期锁定在某一具体对象（如高处、蜘蛛、密闭空间）上的强烈恐惧。",
+      "when_to_use": "恐高症、幽闭恐惧症、社交恐惧症。",
+      "when_awkward": "对真正危险的事（比如迎面开来的卡车）感到害怕不是 phobia。",
+      "example": {
+        "en": "His phobia of heights made crossing the glass bridge impossible.",
+        "zh": "他的恐高症让他根本没法走过玻璃桥。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "pain"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "区分情绪小词的关键是「强度」与「紧迫感」：远处的隐忧叫 apprehension，眼前失控叫 panic。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「强度（轻↔重）」与「紧迫感（慢炖预感↔瞬间爆发）」，直觉分清不同层次的害怕。",
+    "prompt_en": "Drag across Intensity (X) and Urgency (Y) to separate quiet worry from sudden panic.",
+    "axes": {
+      "x_low_zh": "轻微 · Mild",
+      "x_high_zh": "剧烈 · Intense",
+      "y_low_zh": "酝酿 / 长期 · Looming",
+      "y_high_zh": "瞬间爆发 · Instant"
+    },
+    "template_en": "He felt a sudden rush of {verb} before stepping in.",
+    "template_zh": "迈进去之前，他心里涌起一阵{zh_verb}。",
+    "points": [
+      { "word": "apprehension", "past": "apprehension", "zh_verb": "隐隐的忐忑不安", "x": 22, "y": 28, "tier": "micro", "note_zh": "轻度、克制、面向未知结果的心理打鼓。", "note_en": "Mild, uneasy anticipation of what might go wrong." },
+      { "word": "fear", "past": "fear", "zh_verb": "害怕（通用）", "x": 50, "y": 50, "tier": "macro", "note_zh": "兜底大词：不细究程度和时长时最直接。", "note_en": "Broad, neutral macro word for fear." },
+      { "word": "dread", "past": "dread", "zh_verb": "心里发沉的畏惧", "x": 76, "y": 24, "tier": "micro", "note_zh": "还没发生就让人倍感沉重、极度不想面对。", "note_en": "Heavy, looming fear of something inevitable." },
+      { "word": "phobia", "past": "phobia", "zh_verb": "针对特定事物的强烈恐惧症", "x": 82, "y": 54, "tier": "micro", "note_zh": "长期固定指向某类对象（高处、昆虫、密闭空间）。", "note_en": "Persistent, specific irrational fear." },
+      { "word": "panic", "past": "panic", "zh_verb": "瞬间失控的恐慌", "x": 90, "y": 88, "tier": "micro", "note_zh": "突发、心跳狂飙、理性暂时掉线。", "note_en": "Sudden, overwhelming alarm that hijacks calm thinking." }
+    ]
+  }
+}

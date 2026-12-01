@@ -1,0 +1,89 @@
+{
+  "id": "waste",
+  "category": "RU",
+  "ru": "environment",
+  "related_rus": ["city", "climate"],
+  "status": "evergreen",
+  "macro": {
+    "word": "waste",
+    "phonetic": "/weɪst/",
+    "zh": "废弃物 / 浪费（大词 · 环境锚点）",
+    "en_gloss": "Unwanted material left over from human activity — from food scraps to industrial byproducts.",
+    "zh_gloss": "环境与可持续发展里最通用的大词：生活垃圾、工业废料、资源浪费都能先用 waste 统称。",
+    "example": {
+      "en": "Cutting food waste is one of the fastest ways to lower carbon footprints.",
+      "zh": "减少食物浪费是降低碳足迹最快的方法之一。"
+    }
+  },
+  "micros": [
+    {
+      "word": "litter",
+      "phonetic": "/ˈlɪtər/",
+      "level": 2,
+      "zh": "随手乱扔的散落垃圾",
+      "tag": "街头/公园 · 破坏市容",
+      "en_gloss": "Small pieces of trash carelessly dropped in public spaces.",
+      "zh_gloss": "专门指被随手丢在地上、公园草坪或海滩上的烟头、包装纸和饮料瓶（No littering 禁止乱扔垃圾）。",
+      "when_to_use": "公园警示牌、海滩净滩行动、抱怨街道脏乱。",
+      "when_awkward": "装在厨房垃圾桶里准备分类倒掉的垃圾（那是 trash / garbage）。",
+      "example": {
+        "en": "Volunteers picked up twenty bags of plastic litter along the beach.",
+        "zh": "志愿者沿着海滩捡了二十袋塑料垃圾。"
+      }
+    },
+    {
+      "word": "sewage",
+      "phonetic": "/ˈsuːɪdʒ/",
+      "level": 2,
+      "zh": "污水 / 下水道废水",
+      "tag": "液态 · 城市排水与水体污染",
+      "en_gloss": "Wastewater and human waste carried away through underground pipes.",
+      "zh_gloss": "城市排水管网里的生活与市政污水，环保新闻里高频出现（sewage treatment 污水处理）。",
+      "when_to_use": "谈论水污染、城市基建与污水处理厂。",
+      "when_awkward": "桌上的废纸团或坏掉的旧电器。",
+      "example": {
+        "en": "Upgrading the sewage plant dramatically improved river water quality.",
+        "zh": "升级污水处理厂大幅改善了河流水质。"
+      }
+    },
+    {
+      "word": "emissions",
+      "phonetic": "/ɪˈmɪʃənz/",
+      "level": 2,
+      "zh": "气体排放物（尾气/碳排）",
+      "tag": "气态 · 气候与能源核心词",
+      "en_gloss": "Gases and particles released into the air by engines, factories, or power plants.",
+      "zh_gloss": "几乎总是用复数：指排入大气的二氧化碳、汽车尾气和工业废气（zero emissions 零排放）。",
+      "when_to_use": "新能源车、碳中和、工业空气污染。",
+      "when_awkward": "固态塑料瓶或厨余垃圾。",
+      "example": {
+        "en": "Electric buses cut urban tailpipe emissions sharply.",
+        "zh": "电动公交车大幅削减了城市尾气排放。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "road"],
+    "FW": ["but"],
+    "notes_zh": "环保英文里按「物理形态（固/液/气）」和「来源尺度（个人↔工业）」一拆，litter、sewage、emissions 立刻清晰。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「物理形态（固态↔气态）」与「污染尺度（个人随手↔城市/工业级）」，直觉分清环境废弃物小词。",
+    "prompt_en": "Drag across Physical State (Solid to Gas) and Scale (Personal to Industrial) to map environmental waste words.",
+    "axes": {
+      "x_low_zh": "固态 · Solid",
+      "x_high_zh": "液态 / 气态 · Fluid / Gas",
+      "y_low_zh": "个人日常 · Personal",
+      "y_high_zh": "城市 / 工业 · Industrial"
+    },
+    "template_en": "The city launched a new plan to cut {verb} by half.",
+    "template_zh": "市政府推出了一项将{zh_verb}减半的新计划。",
+    "points": [
+      { "word": "litter", "past": "street litter", "zh_verb": "街头乱扔的散落垃圾", "x": 16, "y": 20, "tier": "micro", "note_zh": "固态、个人随手丢弃在公共空间的包装与瓶罐。", "note_en": "Solid personal trash dropped carelessly in public." },
+      { "word": "waste", "past": "overall waste", "zh_verb": "各类废弃物（泛指）", "x": 46, "y": 48, "tier": "macro", "note_zh": "兜底大词：涵盖固液气与生活工业全部废弃物。", "note_en": "Broad macro anchor covering all forms of waste." },
+      { "word": "sewage", "past": "untreated sewage", "zh_verb": "未经处理的城市污水", "x": 66, "y": 78, "tier": "micro", "note_zh": "液态、市政管网级废水，直接影响河流海洋。", "note_en": "Liquid municipal wastewater affecting waterways." },
+      { "word": "emissions", "past": "carbon emissions", "zh_verb": "碳排放与废气", "x": 90, "y": 86, "tier": "micro", "note_zh": "气态、交通与工业级排放，气候议题核心词。", "note_en": "Airborne gases from vehicles, power, and industry." }
+    ]
+  }
+}

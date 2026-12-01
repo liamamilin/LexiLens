@@ -1,0 +1,95 @@
+export function renderLogicSwitch(container, cluster, langMode) {
+  const toy = cluster.toy;
+  const scenarios = toy.scenarios || [];
+  let scenarioIdx = 0;
+  let switchIdx = 0;
+
+  const isEnOnly = langMode === 'en';
+
+  function render() {
+    const sc = scenarios[scenarioIdx];
+    const sw = sc.switches[switchIdx] || sc.switches[0];
+    // Map tilt (-100..100) to rotation degrees (-16..16)
+    const angle = Math.max(-16, Math.min(16, (sw.tilt / 100) * 18));
+
+    container.innerHTML = `
+      <div class="toy-panel-head">
+        <h3 class="toy-panel-title">${isEnOnly ? 'Logic Switch · Function Word Balance' : '句子骨架开关 · 拨动功能词看逻辑倾斜'}</h3>
+        <span class="badge badge-FW">${isEnOnly ? 'Cross-RU projection' : '跨 RU 场景投影'}</span>
+      </div>
+      <p class="toy-prompt">${isEnOnly ? toy.prompt_en : toy.prompt_zh}</p>
+
+      <div class="scenario-tabs">
+        ${scenarios
+          .map(
+            (s, idx) => `
+          <button class="scenario-tab ${idx === scenarioIdx ? 'active' : ''}" data-sc="${idx}">
+            ${s.ru_zh}
+          </button>
+        `
+          )
+          .join('')}
+      </div>
+
+      <div class="scale-stage">
+        <p class="scale-sentence">
+          <span>${sc.clause_a_en},</span>
+          <span class="scale-hinge">${sw.word}</span>
+          <span>${sw.clause_b_en}</span>
+        </p>
+        ${isEnOnly ? '' : `<p class="scale-zh">${sc.clause_a_zh}，${sw.clause_b_zh}</p>`}
+
+        <div class="scale-svg-wrap">
+          <svg viewBox="0 0 360 110" width="320" height="98" aria-label="逻辑重心天平">
+            <polygon points="180,58 164,96 196,96" fill="#e5e7eb" />
+            <circle cx="180" cy="54" r="7" fill="#7c3aed" />
+            <g transform="rotate(${angle} 180 54)" style="transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);">
+              <line x1="48" y1="54" x2="312" y2="54" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" />
+              <circle cx="58" cy="40" r="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+              <text x="58" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">A</text>
+              <circle cx="302" cy="40" r="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" />
+              <text x="302" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">B</text>
+            </g>
+            <text x="180" y="106" text-anchor="middle" font-size="11" fill="#6b7280">
+              ${isEnOnly ? sw.relation_en : `${sw.relation_zh} · ${sw.relation_en}`}
+            </text>
+          </svg>
+        </div>
+
+        <div class="switch-buttons">
+          ${sc.switches
+            .map(
+              (item, idx) => `
+            <button class="switch-btn ${idx === switchIdx ? 'active' : ''}" data-sw="${idx}">
+              ${item.word}
+              <span style="font-size:11px; opacity:0.78; margin-left:4px;">${item.tier === 'macro' ? '大词' : '小词'}</span>
+            </button>
+          `
+            )
+            .join('')}
+        </div>
+
+        <div class="zoom-insight" style="border-left-color: var(--fw); margin-top: 16px;">
+          ${isEnOnly ? sw.nuance_en : sw.nuance_zh}
+        </div>
+      </div>
+    `;
+
+    container.querySelectorAll('.scenario-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        scenarioIdx = Number(btn.dataset.sc);
+        switchIdx = 0;
+        render();
+      });
+    });
+
+    container.querySelectorAll('.switch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        switchIdx = Number(btn.dataset.sw);
+        render();
+      });
+    });
+  }
+
+  render();
+}

@@ -1,0 +1,151 @@
+{
+  "id": "rule",
+  "category": "RU",
+  "ru": "governance-law",
+  "related_rus": ["society", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "rule",
+    "phonetic": "/ruːl/",
+    "zh": "规则（大词 · 治理锚点）",
+    "en_gloss": "Any principle or instruction governing conduct — from board games to classrooms.",
+    "zh_gloss": "治理与秩序里最通用的大词：从桌游玩法、家规到公司制度，都可以先叫 rule。",
+    "example": {
+      "en": "The first rule of the workshop is to leave tools cleaner than you found them.",
+      "zh": "工坊的第一条规则是：用完工具要擦得比拿来时更干净。"
+    }
+  },
+  "micros": [
+    {
+      "word": "guideline",
+      "phonetic": "/ˈɡaɪdlaɪn/",
+      "level": 2,
+      "zh": "指南 / 建议规范",
+      "tag": "柔性引导 · 允许灵活变通",
+      "en_gloss": "Recommended best practice that steers judgment without rigid punishment.",
+      "zh_gloss": "温柔的“建议这么做”，留出弹性空间，不带强制罚则（如设计规范 design guidelines）。",
+      "when_to_use": "团队写作风格指南、健康饮食建议、设计规范。",
+      "when_awkward": "形容严禁酒驾的刑法条文（那不是“建议”）。",
+      "example": {
+        "en": "Treat these brand guidelines as a compass, not a cage.",
+        "zh": "把这份品牌指南当成罗盘，而不是牢笼。"
+      }
+    },
+    {
+      "word": "mandate",
+      "phonetic": "/ˈmændeɪt/",
+      "level": 2,
+      "zh": "强制令 / 正式授权指令",
+      "tag": "强硬必执行 · 自上而下",
+      "en_gloss": "An official order or binding requirement you cannot opt out of.",
+      "zh_gloss": "没有商量余地的硬性要求（如安全合规强制令、重返办公室强制令 return-to-office mandate）。",
+      "when_to_use": "政府防疫/环保强制令、公司一刀切的新政。",
+      "when_awkward": "朋友之间商量周末聚餐穿什么颜色的衣服。",
+      "example": {
+        "en": "The new safety mandate requires helmets on every construction site.",
+        "zh": "新安全强制令要求所有工地必须佩戴安全帽。"
+      }
+    },
+    {
+      "word": "statute",
+      "phonetic": "/ˈstætʃuːt/",
+      "level": 3,
+      "zh": "成文法 / 正式法案条文",
+      "tag": "立法机构白纸黑字通过",
+      "en_gloss": "A written law formally enacted by a legislative body.",
+      "zh_gloss": "由议会/立法机关正式颁布的书面法律条文，法律专业度极高（如诉讼时效 statute of limitations）。",
+      "when_to_use": "法律文书、新闻报道立法条文、法学讨论。",
+      "when_awkward": "公司前台贴的“请勿自带外食”告示。",
+      "example": {
+        "en": "Under federal statute, the agency must publish its data annually.",
+        "zh": "根据联邦成文法，该机构必须每年公开数据。"
+      }
+    },
+    {
+      "word": "precedent",
+      "phonetic": "/ˈpresɪdənt/",
+      "level": 3,
+      "zh": "先例 / 判例",
+      "tag": "过去做过的决定 · 影响未来标准",
+      "en_gloss": "An earlier decision or ruling that serves as a binding or persuasive guide later.",
+      "zh_gloss": "英美法系的核心词，也常用于职场：今天破了一次例，明天大家都会拿它当标准（set a precedent）。",
+      "when_to_use": "法庭判例、提醒团队“开了这个口子以后就不好管了”。",
+      "when_awkward": "全新出台、史无前例的新规（那叫 unprecedented）。",
+      "example": {
+        "en": "Approving that exception would set a risky precedent.",
+        "zh": "批准那个例外会开一个危险的先例。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "money"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "听懂英文职场与公共新闻的关键：分清一条规矩到底是柔性建议（guideline）、硬性强制令（mandate）还是正式法律（statute）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同约束力通道，看“要求大家遵守规范”如何从柔性的 guideline 一步步升级为硬性的 statute。",
+    "prompt_en": "Switch enforcement channels to feel how a plain 'rule' scales from soft guideline to binding statute.",
+    "base_intent_zh": "核心对象：一条需要遵守的规范",
+    "base_intent_en": "Core Subject: A standard of conduct",
+    "channels": [
+      {
+        "id": "guideline",
+        "label_zh": "柔性 · 最佳实践",
+        "label_en": "Soft Guideline",
+        "word": "guideline",
+        "tier": "micro",
+        "warmth": 80,
+        "formality": 40,
+        "prompt_q_en": "Context: Design team handbook",
+        "reply_en": "Follow this typography guideline, and adapt it when needed.",
+        "reply_zh": "参考这份排版指南，需要时可以灵活调整。",
+        "tip_zh": "弹性最高：鼓励遵守，但尊重现场判断。",
+        "tip_en": "Flexible best practice — encourages judgment over blind obedience."
+      },
+      {
+        "id": "rule",
+        "label_zh": "基准 · 日常规则",
+        "label_en": "Plain Rule",
+        "word": "rule",
+        "tier": "macro",
+        "warmth": 55,
+        "formality": 50,
+        "prompt_q_en": "Context: Shared office kitchen",
+        "reply_en": "Our simple rule is: wash your mug before leaving.",
+        "reply_zh": "我们定一条简单规矩：走之前把自己的杯子洗了。",
+        "tip_zh": "万能大词：清晰直接，适合日常所有大小规矩。",
+        "tip_en": "Clear everyday anchor for any household or team norm."
+      },
+      {
+        "id": "mandate",
+        "label_zh": "强硬 · 强制执行令",
+        "label_en": "Strict Mandate",
+        "word": "mandate",
+        "tier": "micro",
+        "warmth": 20,
+        "formality": 82,
+        "prompt_q_en": "Context: Corporate compliance memo",
+        "reply_en": "The security mandate takes effect Monday with no exceptions.",
+        "reply_zh": "这项安全强制令周一生效，没有任何例外。",
+        "tip_zh": "自上而下、零弹性：强调“必须执行”。",
+        "tip_en": "Top-down, non-negotiable requirement."
+      },
+      {
+        "id": "statute",
+        "label_zh": "法律 · 正式成文法",
+        "label_en": "Written Statute",
+        "word": "statute",
+        "tier": "micro",
+        "warmth": 10,
+        "formality": 98,
+        "prompt_q_en": "Context: Legal briefing",
+        "reply_en": "The privacy statute explicitly prohibits selling minors' data.",
+        "reply_zh": "该隐私成文法明确禁止出售未成年人数据。",
+        "tip_zh": "最高正式度与法律效力：由立法机关正式颁布。",
+        "tip_en": "Highest legal authority — enacted by legislation."
+      }
+    ]
+  }
+}

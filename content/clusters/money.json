@@ -1,0 +1,144 @@
+{
+  "id": "money",
+  "category": "RU",
+  "ru": "economy",
+  "related_rus": ["work", "resources"],
+  "status": "evergreen",
+  "macro": {
+    "word": "money",
+    "phonetic": "/ˈmʌni/",
+    "zh": "钱（大词 · 经济锚点）",
+    "en_gloss": "Currency or funds in any form — the universal fallback in everyday speech.",
+    "zh_gloss": "经济与消费里最通用的大词：日常买东西、攒钱、花钱，先用 money 最自然。",
+    "example": {
+      "en": "We saved enough money to upgrade the studio equipment.",
+      "zh": "我们攒够了升级工作室设备的钱。"
+    }
+  },
+  "micros": [
+    {
+      "word": "budget",
+      "phonetic": "/ˈbʌdʒɪt/",
+      "level": 2,
+      "zh": "预算",
+      "tag": "提前划好的花钱上限",
+      "en_gloss": "A planned limit of money allocated for a specific project or timeframe.",
+      "zh_gloss": "不是兜里所有的钱，而是专门拨给某件事、不能超支的计划额度。",
+      "when_to_use": "旅行规划、项目立项、家庭月度开销控制。",
+      "when_awkward": "问别人“你口袋里带了多少现金”。",
+      "example": {
+        "en": "The team delivered the prototype well under budget.",
+        "zh": "团队在远低于预算的情况下交付了原型。"
+      }
+    },
+    {
+      "word": "revenue",
+      "phonetic": "/ˈrevənuː/",
+      "level": 2,
+      "zh": "营收 / 总收入",
+      "tag": "扣成本前的进账总额",
+      "en_gloss": "Total incoming money a business or government earns before subtracting costs.",
+      "zh_gloss": "公司卖货或政府收税拿进来的总流水，还没扣掉房租、工资和成本（扣完才叫 profit）。",
+      "when_to_use": "看财报、聊商业模式、对比公司规模。",
+      "when_awkward": "把个人月薪叫做 revenue（个人工资是 salary / income）。",
+      "example": {
+        "en": "Annual revenue grew by 40%, though profit margins stayed thin.",
+        "zh": "年营收增长了 40%，不过利润率依然很薄。"
+      }
+    },
+    {
+      "word": "subsidy",
+      "phonetic": "/ˈsʌbsədi/",
+      "level": 3,
+      "zh": "财政补贴",
+      "tag": "政府/机构定向扶植资金",
+      "en_gloss": "Financial support granted by a government to lower prices or encourage an industry.",
+      "zh_gloss": "政府为了压低民生价格或扶持新能源、农业而定向发放的补贴资金。",
+      "when_to_use": "新能源车补贴、农业补贴、公共交通票价补贴。",
+      "when_awkward": "朋友请你喝咖啡或公司发的年终奖（那是 bonus）。",
+      "example": {
+        "en": "Solar adoption accelerated after the clean-energy subsidy passed.",
+        "zh": "清洁能源补贴通过后，太阳能普及速度大幅加快。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "商业新闻里几乎不用笼统的 money，而是精确区分 budget（预算）、revenue（营收）、profit（利润）和 subsidy（补贴）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "滑动焦距，看日常的「钱（money）」在真实经济场景里如何分化成「预算」「营收」和「政府补贴」。",
+    "prompt_en": "Zoom from everyday 'money' into 'budget', 'revenue', and policy 'subsidy'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "funds",
+        "zh": "资金（泛指可调动款项）",
+        "zoom": "0.5× 广角",
+        "naturalness": "broad",
+        "scene_zh": "项目、基金或组织层面的泛指款项",
+        "scene_en": "Available financial resources in general",
+        "sentence_en": "The foundation raised funds for rural libraries.",
+        "sentence_zh": "基金会为乡村图书馆筹集了资金。",
+        "insight_zh": "比 money 略正式，常用于募资、拨款等泛指场景。",
+        "insight_en": "Slightly more formal catch-all for pooled money."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "money",
+        "zh": "钱（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常消费、储蓄与口语交流",
+        "scene_en": "Everyday spending and saving",
+        "sentence_en": "That repair cost more money than I expected.",
+        "sentence_zh": "这次维修花的钱比我预想的多。",
+        "insight_zh": "最自然的生活大词，口语永远首选。",
+        "insight_en": "Effortless everyday fallback."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "revenue",
+        "zh": "营收（企业进账小词）",
+        "zoom": "3× 商业特写",
+        "naturalness": "sharp",
+        "scene_zh": "分析公司财报、订阅流水、商业规模",
+        "scene_en": "Company top-line income before costs",
+        "sentence_en": "Subscription revenue now accounts for 70% of the business.",
+        "sentence_zh": "订阅营收如今占了公司业务的 70%。",
+        "insight_zh": "立刻切入专业商业语境：明确指向“扣成本前的总进账”。",
+        "insight_en": "Pinpoints gross top-line business inflow."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "subsidy",
+        "zh": "政策补贴（公共财政小词）",
+        "zoom": "10× 政策级",
+        "naturalness": "sharp",
+        "scene_zh": "讨论政府对农业、新能源或民生的定向扶植",
+        "scene_en": "Targeted government financial backing",
+        "sentence_en": "Without the transit subsidy, ticket prices would double.",
+        "sentence_zh": "如果没有公交补贴，票价会翻倍。",
+        "insight_zh": "高度特化：专指政府/公共机构为了政策目标而给的定向补助。",
+        "insight_en": "Specific to public policy support — never use for personal pay."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在读一份科技公司季报，想说明“它的总进账涨了，但还没扣掉研发成本”。",
+        "scenario_en": "Scenario 1: Reading a quarterly report, you want to name the company's total incoming sales before expenses.",
+        "target_level": 2,
+        "feedback_ok_zh": "准确！revenue 专指扣成本前的总营收。",
+        "feedback_ok_en": "Nailed it! 'Revenue' is top-line income before expenses.",
+        "feedback_miss_zh": "再调调焦距：商业语境下不用笼统的 money，也不是政府补贴。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vocab Garden · 英语词汇生长花园</title>
+  <meta name="description" content="以 RU 为主锚点、四大类×大小词组织、2 分钟可交互网页玩具驱动的英语词汇生长花园。" />
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#/" class="brand" id="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Vocab Garden</span>
+        <span class="brand-stats" id="garden-stats">Loading…</span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="主导航">
+        <button class="nav-tab active" data-view="playground" id="tab-playground">交互玩具</button>
+        <button class="nav-tab" data-view="map" id="tab-map">5×25 RU 地图</button>
+        <button class="nav-tab" data-view="clusters" id="tab-clusters">全部词簇</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="搜大词、小词或 RU…"
+          aria-label="搜索词汇"
+        />
+        <button class="lang-toggle" id="lang-toggle" title="切换中英双语 / 纯英文模式">中 / EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content" id="app-root">
+    <div class="loading-state">正在加载词汇花园…</div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Vocab Garden · 内容持续生长 · 开源静态部署于 GitHub Pages</span>
+      <span class="footer-hint">新增词簇只需在 <code>content/clusters/</code> 添加一个 JSON 文件</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

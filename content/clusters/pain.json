@@ -1,0 +1,106 @@
+{
+  "id": "pain",
+  "category": "RU",
+  "ru": "health",
+  "related_rus": ["body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "pain",
+    "phonetic": "/peɪn/",
+    "zh": "疼 / 痛（大词 · 医疗兜底锚点）",
+    "en_gloss": "Any physical discomfort or suffering — the safe fallback when telling a doctor something hurts.",
+    "zh_gloss": "健康与看病时最通用的兜底大词：不管怎么疼，先说 pain 医生都能立刻明白。",
+    "example": {
+      "en": "I've had a mild pain in my shoulder since Tuesday.",
+      "zh": "从周二起我肩膀一直有点隐隐作痛。"
+    }
+  },
+  "micros": [
+    {
+      "word": "ache",
+      "phonetic": "/eɪk/",
+      "level": 2,
+      "zh": "隐痛 / 酸痛",
+      "tag": "持续 + 钝痛",
+      "en_gloss": "A continuous, dull, lingering pain rather than a sharp stab.",
+      "zh_gloss": "不尖锐但挥之不去的钝痛或酸痛，常和身体部位连用（headache, backache）。",
+      "when_to_use": "久坐腰酸、熬夜头隐隐作痛、健身后肌肉酸痛。",
+      "when_awkward": "被针扎到或蜜蜂蜇到那种瞬间剧痛。",
+      "example": {
+        "en": "My legs still ache after yesterday's hike.",
+        "zh": "昨天徒步完，今天腿还在酸痛。"
+      }
+    },
+    {
+      "word": "cramp",
+      "phonetic": "/kræmp/",
+      "level": 2,
+      "zh": "抽筋 / 绞痛",
+      "tag": "肌肉骤然紧缩",
+      "en_gloss": "A sudden, tight, involuntary muscle contraction.",
+      "zh_gloss": "肌肉突然拧紧缩成一团的疼，常见于小腿抽筋、胃痉挛或生理期腹痛。",
+      "when_to_use": "游泳抽筋、肚子绞痛。",
+      "when_awkward": "普通擦伤或皮肤表面刺痛。",
+      "example": {
+        "en": "He had to stop swimming because of a calf cramp.",
+        "zh": "他因为小腿抽筋不得不停下游泳。"
+      }
+    },
+    {
+      "word": "sting",
+      "phonetic": "/stɪŋ/",
+      "level": 2,
+      "zh": "刺痛 / 蛰痛",
+      "tag": "表层 + 尖锐灼烧感",
+      "en_gloss": "A sudden, sharp, burning pain on the surface of the skin or eyes.",
+      "zh_gloss": "像被碘酒抹到伤口或被虫蛰到的那种表层尖锐刺痛。",
+      "when_to_use": "切洋葱熏眼睛、酒精消毒伤口、被蜜蜂蛰。",
+      "when_awkward": "深层骨头或肌肉的长期酸痛。",
+      "example": {
+        "en": "The antiseptic will sting for a second.",
+        "zh": "消毒水涂上去会刺痛一下。"
+      }
+    },
+    {
+      "word": "throb",
+      "phonetic": "/θrɒb/",
+      "level": 2,
+      "zh": "一跳一跳地搏动痛",
+      "tag": "强 + 随心跳节奏跳痛",
+      "en_gloss": "Beat or ache in strong, rhythmic pulses.",
+      "zh_gloss": "像里面有颗心脏在砰砰跳一样的节律性剧痛，偏头痛和牙痛的精准描述。",
+      "when_to_use": "偏头痛、发炎的牙痛、砸到手指后的跳痛。",
+      "when_awkward": "轻微、平缓的疲惫酸感。",
+      "example": {
+        "en": "My temple started to throb after three hours in the sun.",
+        "zh": "在太阳底下待了三小时后，我太阳穴开始一跳一跳地痛。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought"],
+    "SD": ["walk"],
+    "FW": ["but"],
+    "notes_zh": "看医生时把笼统的 pain 换成一个精准小词（ache / cramp / sting / throb），能让诊断效率翻倍。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在 2D 痛感罗盘拖动圆点：横向调「尖锐度（钝痛↔刺痛）」，纵向调「节奏（持续↔突发/跳动）」，精准向医生描述你的感受。",
+    "prompt_en": "Drag across Dull vs. Sharp (X) and Steady vs. Sudden/Pulsing (Y) to pinpoint the exact kind of pain.",
+    "axes": {
+      "x_low_zh": "钝 / 酸 · Dull",
+      "x_high_zh": "尖锐 / 猛烈 · Sharp",
+      "y_low_zh": "持续绵延 · Lingering",
+      "y_high_zh": "突发 / 搏动 · Sudden"
+    },
+    "template_en": "I felt a distinct {verb} right away.",
+    "template_zh": "我立刻感到一阵明显的{zh_verb}。",
+    "points": [
+      { "word": "ache", "past": "dull ache", "zh_verb": "挥之不去的隐隐酸痛", "x": 20, "y": 22, "tier": "micro", "note_zh": "不尖锐但持续磨人，常见于肌肉劳损或久坐。", "note_en": "Low-grade, continuous, dull discomfort." },
+      { "word": "pain", "past": "pain", "zh_verb": "疼痛（泛指）", "x": 50, "y": 48, "tier": "macro", "note_zh": "兜底大词：来不及细说时先用它指明痛点。", "note_en": "Universal macro term for physical hurt." },
+      { "word": "cramp", "past": "tight cramp", "zh_verb": "肌肉拧紧般的抽筋绞痛", "x": 42, "y": 82, "tier": "micro", "note_zh": "突然收紧痉挛，常见于小腿或腹部。", "note_en": "Sudden involuntary muscle tightening." },
+      { "word": "sting", "past": "sharp sting", "zh_verb": "表层火辣辣的刺痛", "x": 86, "y": 80, "tier": "micro", "note_zh": "像伤口碰酒精或被虫蛰到的尖锐表层痛。", "note_en": "Brief, sharp, surface-level burning hurt." },
+      { "word": "throb", "past": "heavy throb", "zh_verb": "跟着心跳一跳一跳的剧痛", "x": 76, "y": 32, "tier": "micro", "note_zh": "有节奏地搏动发痛，偏头痛和牙髓炎最典型。", "note_en": "Strong pain pulsing in rhythm with your heartbeat." }
+    ]
+  }
+}

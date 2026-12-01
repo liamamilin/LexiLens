@@ -1,0 +1,105 @@
+{
+  "id": "belief",
+  "category": "RU",
+  "ru": "values",
+  "related_rus": ["mind", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "belief",
+    "phonetic": "/bɪˈliːf/",
+    "zh": "信念 / 看法（大词 · 价值锚点）",
+    "en_gloss": "Something you accept as true or valuable — ranging from personal views to deep faith.",
+    "zh_gloss": "价值与思想领域最中性的兜底大词：不管是个人主张、人生信条还是宗教信仰，都能先用 belief 表达。",
+    "example": {
+      "en": "Good design starts with the belief that clarity respects the reader.",
+      "zh": "好设计始于一个信念：清晰表达是对读者的尊重。"
+    }
+  },
+  "micros": [
+    {
+      "word": "opinion",
+      "phonetic": "/əˈpɪnjən/",
+      "level": 2,
+      "zh": "个人看法 / 意见",
+      "tag": "轻量可讨论 · 随时可改",
+      "en_gloss": "A personal judgment or viewpoint that remains open to debate.",
+      "zh_gloss": "最轻松、没有包袱的个人观点，承认别人完全可以有不同意见。",
+      "when_to_use": "日常讨论电影好不好看、产品方案二选一。",
+      "when_awkward": "形容愿意用一生守护的伦理原则。",
+      "example": {
+        "en": "In my opinion, the simpler prototype is far easier to grasp.",
+        "zh": "在我看来，更简洁的那个原型要好懂得多。"
+      }
+    },
+    {
+      "word": "conviction",
+      "phonetic": "/kənˈvɪkʃən/",
+      "level": 2,
+      "zh": "坚定笃信（深思后的确信）",
+      "tag": "极其坚定 + 经得起考验（褒义）",
+      "en_gloss": "A deeply held, well-considered belief that guides bold action.",
+      "zh_gloss": "不是盲信，而是思考透彻后发自内心的笃定（high-conviction bet 高确信度押注）；法律语境下另指“定罪”。",
+      "when_to_use": "赞美创业者、创作者或领导者笃定而有底气的信念。",
+      "when_awkward": "形容还没想清楚的随口猜测。",
+      "example": {
+        "en": "She spoke with quiet conviction about keeping the tool free and open.",
+        "zh": "她语气平静却无比笃定地谈到要让这个工具保持免费开放。"
+      }
+    },
+    {
+      "word": "creed",
+      "phonetic": "/kriːd/",
+      "level": 3,
+      "zh": "信条 / 宣言准则",
+      "tag": "成文体系 · 群体共享的精神纲领",
+      "en_gloss": "A formal statement of shared principles or faith guiding a community.",
+      "zh_gloss": "不只是心里想想，而是被清晰写出来、一群人共同奉行的行为信条（如刺客信条 Assassin's Creed）。",
+      "when_to_use": "组织核心信条、宗教信经、人生座右铭体系。",
+      "when_awkward": "随口聊聊今晚吃什么。",
+      "example": {
+        "en": "The craft guild lived by a simple creed: build things that last.",
+        "zh": "这个手艺人行会奉行一条简明信条：造出经久耐用的东西。"
+      }
+    },
+    {
+      "word": "dogma",
+      "phonetic": "/ˈdɒɡmə/",
+      "level": 3,
+      "zh": "教条（僵化、不容质疑）",
+      "tag": "极强排他 · 拒绝证据与讨论（贬义）",
+      "en_gloss": "Rigid doctrine laid down as absolute truth, immune to evidence or questioning.",
+      "zh_gloss": "把观点变成不容置疑的死规矩，哪怕事实已经变了也不肯改口，带明显批判色彩。",
+      "when_to_use": "批评僵化的管理教条、盲从理论而不看现实。",
+      "when_awkward": "夸赞自己团队的价值观时千万别用 dogma！",
+      "example": {
+        "en": "Real science tests assumptions instead of defending dogma.",
+        "zh": "真正的科学会检验假设，而不是死守教条。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "rule", "group"],
+    "FW": ["but"],
+    "notes_zh": "同样是“相信一件事”，按「坚定程度」和「对质疑的开放度」一画，conviction（笃信）与 dogma（教条）的天壤之别瞬间立现。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「坚定程度（轻量↔不可动摇）」与「对质疑的态度（开放讨论↔僵化排斥）」，瞬间分清五个价值小词。",
+    "prompt_en": "Drag across Strength (Light to Unshakable) and Rigidity (Open to Dogmatic) to feel the boundary between conviction and dogma.",
+    "axes": {
+      "x_low_zh": "轻量可改 · Light",
+      "x_high_zh": "坚定深厚 · Deep",
+      "y_low_zh": "开放 / 可讨论 · Open",
+      "y_high_zh": "成文 / 不容质疑 · Rigid"
+    },
+    "template_en": "Over time, that idea hardened into a {verb}.",
+    "template_zh": "久而久之，那个想法沉淀成了一种{zh_verb}。",
+    "points": [
+      { "word": "opinion", "past": "casual opinion", "zh_verb": "轻松开放的个人看法", "x": 18, "y": 18, "tier": "micro", "note_zh": "最轻量、随时欢迎讨论和修正。", "note_en": "Light personal view, happily open to debate." },
+      { "word": "belief", "past": "core belief", "zh_verb": "基本信念（中性）", "x": 50, "y": 46, "tier": "macro", "note_zh": "兜底大词：不带褒贬，覆盖一切价值观与信念。", "note_en": "Neutral macro anchor for held truths." },
+      { "word": "conviction", "past": "quiet conviction", "zh_verb": "深思熟虑后的坚定笃信", "x": 84, "y": 24, "tier": "micro", "note_zh": "极其坚定，但建立在思考与勇气之上，而非盲从。", "note_en": "Deeply grounded certainty that stays honest and earned." },
+      { "word": "creed", "past": "shared creed", "zh_verb": "群体奉行的成文信条", "x": 74, "y": 68, "tier": "micro", "note_zh": "明确写出来的行为纲领或共同宣言。", "note_en": "Articulated set of shared guiding principles." },
+      { "word": "dogma", "past": "rigid dogma", "zh_verb": "不容质疑的僵化教条", "x": 90, "y": 90, "tier": "micro", "note_zh": "拒绝新证据与反驳的死规矩，自带批判意味。", "note_en": "Unquestioned doctrine that resists evidence." }
+    ]
+  }
+}

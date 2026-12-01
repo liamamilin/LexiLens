@@ -1,0 +1,144 @@
+{
+  "id": "thought",
+  "category": "RU",
+  "ru": "mind",
+  "related_rus": ["psychology", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "thought",
+    "phonetic": "/θɔːt/",
+    "zh": "想法 / 念头（大词 · 认知锚点）",
+    "en_gloss": "Any mental idea or consideration — whether fleeting, rough, or carefully reasoned.",
+    "zh_gloss": "心智领域最通用的大词：不管是一闪而过的直觉，还是深思熟虑的结论，都能先用 thought 兜住。",
+    "example": {
+      "en": "That's an interesting thought — let's note it down.",
+      "zh": "这个想法挺有意思的，我们记下来吧。"
+    }
+  },
+  "micros": [
+    {
+      "word": "hunch",
+      "phonetic": "/hʌntʃ/",
+      "level": 2,
+      "zh": "直觉 / 预感",
+      "tag": "尚无实证 · 经验嗅觉",
+      "en_gloss": "An intuitive feeling or guess before hard evidence arrives.",
+      "zh_gloss": "还没拿出数据证明，但心里隐隐觉得“八成是这样”的第六感。",
+      "when_to_use": "排查 bug、做早期假设、聊对某件事的直觉判断。",
+      "when_awkward": "已经有完整实验报告时再说 hunch 会显得你太谦虚或不够严谨。",
+      "example": {
+        "en": "I have a hunch the bottleneck is in the caching layer.",
+        "zh": "我直觉瓶颈出在缓存层。"
+      }
+    },
+    {
+      "word": "insight",
+      "phonetic": "/ˈɪnsaɪt/",
+      "level": 2,
+      "zh": "洞察 / 真知灼见",
+      "tag": "穿透表象 · 高含金量",
+      "en_gloss": "A sudden, deep understanding of the hidden structure behind a problem.",
+      "zh_gloss": "看穿表象、直击本质的那一下顿悟，含金量远高于普通 thought。",
+      "when_to_use": "赞美别人一针见血的分析、总结研究发现。",
+      "when_awkward": "把“今天天冷要多穿衣”这种常识叫 insight 会显得浮夸。",
+      "example": {
+        "en": "Grouping words around referable units was the key insight.",
+        "zh": "以可讨论对象为锚点来组织词汇，是整个项目最关键的洞察。"
+      }
+    },
+    {
+      "word": "fallacy",
+      "phonetic": "/ˈfæləsi/",
+      "level": 3,
+      "zh": "谬误（逻辑漏洞）",
+      "tag": "看似有理 · 实则逻辑错误",
+      "en_gloss": "A mistaken belief based on unsound or deceptive reasoning.",
+      "zh_gloss": "不只是“错的想法”，而是听起来很像那么回事、但推理链条断掉的逻辑陷阱。",
+      "when_to_use": "拆解辩论漏洞、写评论或讨论认知偏差（如 sunk-cost fallacy）。",
+      "when_awkward": "普通记错日期或算错账，用 mistake 就够了，不必上到 fallacy。",
+      "example": {
+        "en": "Assuming longer study hours always mean better fluency is a common fallacy.",
+        "zh": "以为学得越久口语就一定越好，是一个常见谬误。"
+      }
+    }
+  ],
+  "links": {
+    "SD": ["walk"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "在「心智」RU 中，把模糊的 thought 升级成 hunch / insight / fallacy，能瞬间标明这个想法的“证据强度”与“可靠度”。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "滑动焦距，看看一个模糊的「想法」如何按证据可靠度与穿透力分化成精准小词。",
+    "prompt_en": "Slide the lens to sharpen a generic 'thought' into precise cognitive micro-words.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "something on my mind",
+        "zh": "心里有点事（超泛指）",
+        "zoom": "0.5× 广角",
+        "naturalness": "broad",
+        "scene_zh": "还没整理成明确句子前的开场",
+        "scene_en": "Opening a conversation before articulating the idea",
+        "sentence_en": "There's been something on my mind all morning.",
+        "sentence_zh": "整个上午我心里一直在琢磨一件事。",
+        "insight_zh": "最模糊的广角：只告诉对方“我在想事”，完全没定性。",
+        "insight_en": "Widest framing: signals mental activity without naming its shape."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "thought",
+        "zh": "想法（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常讨论、头脑风暴、分享观点",
+        "scene_en": "Everyday discussion and brainstorming",
+        "sentence_en": "Quick thought — what if we test this with one interactive game first?",
+        "sentence_zh": "冒出个想法——我们先用一个交互小游戏验证怎么样？",
+        "insight_zh": "最百搭的锚点词：轻量、不给对方压力，适合抛砖引玉。",
+        "insight_en": "Low-pressure macro word — ideal for floating ideas."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "hunch",
+        "zh": "直觉预感（未证实的小词）",
+        "zoom": "3× 聚焦",
+        "naturalness": "sharp",
+        "scene_zh": "诚实标明“目前只是直觉，还没证据”",
+        "scene_en": "Signaling an untested intuition honestly",
+        "sentence_en": "Just a hunch, but I think users will love the 2D compass most.",
+        "sentence_zh": "纯粹是个直觉，我觉得用户会最喜欢那个 2D 罗盘。",
+        "insight_zh": "极其好用的诚实小词：自动给你的判断加上“待验证”免责标签。",
+        "insight_en": "Signals honesty: you're sharing a gut call, not claiming proof."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "insight",
+        "zh": "深度洞察（高含金量小词）",
+        "zoom": "10× 穿透",
+        "naturalness": "sharp",
+        "scene_zh": "总结规律、赞美一针见血的发现",
+        "scene_en": "Naming a breakthrough realization",
+        "sentence_en": "Her insight reshaped how the entire team organized the curriculum.",
+        "sentence_zh": "她的洞察重塑了整个团队组织课程的方式。",
+        "insight_zh": "高浓度赞誉词：留给真正看穿底层结构的想法，别滥用在普通小点子上。",
+        "insight_en": "Reserve for genuine breakthroughs — overuse dilutes its punch."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你还没跑实验数据，但直觉觉得新版页面转化率会更高，想诚实跟团队提一句。",
+        "scenario_en": "Scenario 1: You have no data yet, just a gut feeling the new page will convert better.",
+        "target_level": 2,
+        "feedback_ok_zh": "答对了！用 hunch 既表达了判断，又诚实说明还没验证。",
+        "feedback_ok_en": "Exactly right! 'Hunch' communicates intuition without overclaiming.",
+        "feedback_miss_zh": "再试试：这里需要一个明确表示“凭直觉猜、还没实证”的小词。"
+      }
+    ]
+  }
+}

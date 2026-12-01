@@ -1,0 +1,144 @@
+{
+  "id": "plant",
+  "category": "RU",
+  "ru": "agriculture",
+  "related_rus": ["life", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "plant",
+    "phonetic": "/plænt/",
+    "zh": "植物（大词 · 农业与生态锚点）",
+    "en_gloss": "Any living organism growing in soil or water — from houseplants to wheat fields.",
+    "zh_gloss": "农业与自然里最百搭的大词：盆栽、庄稼、花草一时叫不出名字时，先说 plant 就够了。",
+    "example": {
+      "en": "Remember to water the indoor plants before leaving town.",
+      "zh": "出门前记得给室内的植物浇水。"
+    }
+  },
+  "micros": [
+    {
+      "word": "seedling",
+      "phonetic": "/ˈsiːdlɪŋ/",
+      "level": 2,
+      "zh": "幼苗 / 秧苗",
+      "tag": "刚发芽 · 脆弱需要呵护",
+      "en_gloss": "A very young plant newly sprouted from a seed.",
+      "zh_gloss": "刚从种子里顶出嫩叶的小苗，也常用来比喻刚起步的早期项目。",
+      "when_to_use": "春耕育苗、园艺移栽、比喻脆弱的新生事物。",
+      "when_awkward": "形容一棵长了五十年的参天大树。",
+      "example": {
+        "en": "Late frost can easily damage tender tomato seedlings.",
+        "zh": "倒春寒很容易冻伤娇嫩的番茄幼苗。"
+      }
+    },
+    {
+      "word": "crop",
+      "phonetic": "/krɒp/",
+      "level": 2,
+      "zh": "农作物 / 一季收成",
+      "tag": "规模化种植 · 面向收获",
+      "en_gloss": "Plants deliberately cultivated on a large scale for food or fiber.",
+      "zh_gloss": "只要是为了丰收和食用而大面积耕种的植物（小麦、玉米、水稻），在农业里都叫 crop。",
+      "when_to_use": "聊粮食产量、气候对农业的影响、轮作。",
+      "when_awkward": "指客厅窗台上养的一盆多肉（那是 houseplant）。",
+      "example": {
+        "en": "Steady spring rain promises a strong wheat crop this year.",
+        "zh": "充沛的春雨预示着今年小麦会迎来好收成。"
+      }
+    },
+    {
+      "word": "weed",
+      "phonetic": "/wiːd/",
+      "level": 2,
+      "zh": "杂草（长错地方的植物）",
+      "tag": "不受欢迎 · 抢养分",
+      "en_gloss": "Any wild plant growing where it isn't wanted, competing with crops or lawns.",
+      "zh_gloss": "植物学上没有绝对的杂草，只要它长在菜地或草坪里抢养分，就叫 weed；作动词 weed out 意为“筛除、淘汰”。",
+      "when_to_use": "除草、比喻剔除低质量内容（weed out）。",
+      "when_awkward": "赞美公园里精心养护的花圃。",
+      "example": {
+        "en": "We spent Saturday morning pulling weeds from the vegetable patch.",
+        "zh": "我们周六一整个上午都在菜地里拔杂草。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "fish"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "同一个绿色植物，在人类农业视角下按“角色”分化成 seedling（幼苗）、crop（庄稼）和 weed（杂草）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看看广义的「植物（plant）」在农田视角下如何按生长阶段与用途精确区分。",
+    "prompt_en": "Zoom from generic 'plant' to fragile 'seedling', cultivated 'crop', and unwanted 'weed'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "vegetation",
+        "zh": "植被（宏观生态广角）",
+        "zoom": "0.5× 卫星视角",
+        "naturalness": "broad",
+        "scene_zh": "航拍、地理或气候报道里的整片绿色覆盖",
+        "scene_en": "Broad plant cover across a landscape",
+        "sentence_en": "Dense vegetation helps anchor hillside soil during storms.",
+        "sentence_zh": "茂密的植被有助于在暴雨中固住山坡土壤。",
+        "insight_zh": "从高空俯瞰整片生态的集合词，日常买花不会用它。",
+        "insight_en": "Landscape-scale term — too clinical for a windowsill pot."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "plant",
+        "zh": "植物（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "居家绿植、日常自然观察",
+        "scene_en": "Everyday plants at home or outdoors",
+        "sentence_en": "This plant thrives even in low winter light.",
+        "sentence_zh": "这种植物即使在冬天弱光下也能长得很好。",
+        "insight_zh": "最自然的生活锚点词。",
+        "insight_en": "Natural, universal fallback."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "crop",
+        "zh": "农作物（农业生产小词）",
+        "zoom": "3× 农田特写",
+        "naturalness": "sharp",
+        "scene_zh": "耕种、粮食安全、气候对收成的影响",
+        "scene_en": "Farming yields and cultivated harvests",
+        "sentence_en": "Drought threatened nearly a third of the region's corn crop.",
+        "sentence_zh": "干旱威胁到了该地区近三分之一的玉米收成。",
+        "insight_zh": "立刻切入农业经济视角：强调“成片耕种以待收获”。",
+        "insight_en": "Signals deliberate farming and harvest value."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "seedling",
+        "zh": "幼苗（精确生长阶段小词）",
+        "zoom": "10× 嫩芽特写",
+        "naturalness": "sharp",
+        "scene_zh": "刚破土发芽、需要移栽与保温的嫩苗",
+        "scene_en": "Freshly sprouted young plant",
+        "sentence_en": "She transplanted thirty basil seedlings into sunny pots.",
+        "sentence_zh": "她把三十株罗勒幼苗移栽到了向阳的花盆里。",
+        "insight_zh": "精确锁定生命周期最初阶段，充满脆弱与希望感。",
+        "insight_en": "Pinpoints the earliest, tender stage of growth."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在新闻里读到“今年异常干旱导致该省小麦收成受损”，这里应该用哪个词？",
+        "scenario_en": "Scenario 1: A news report explains that drought damaged the province's wheat harvest.",
+        "target_level": 2,
+        "feedback_ok_zh": "答对了！大规模耕种并用于收获的庄稼必须用 crop。",
+        "feedback_ok_en": "Spot on! 'Crop' is the exact agricultural term.",
+        "feedback_miss_zh": "再调调焦距：找专门代表“农作物/收成”的农业小词。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "well",
+  "category": "Others",
+  "ru": "cross-ru",
+  "related_rus": ["language", "work", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "well",
+    "phonetic": "/wel/",
+    "zh": "嗯 / 那个……（大词 · 万能话语缓冲）",
+    "en_gloss": "The everyday conversational cushion — buys you a second to frame your point.",
+    "zh_gloss": "口语里最高频的话语标记大词：还没想好怎么接、或者要温和转折时，先用一声 Well... 垫一下最自然。",
+    "example": {
+      "en": "Well, it depends on how much time we have this week.",
+      "zh": "嗯，这取决于我们这周还有多少时间。"
+    }
+  },
+  "micros": [
+    {
+      "word": "frankly",
+      "phonetic": "/ˈfræŋkli/",
+      "level": 2,
+      "zh": "坦白说 / 老实讲",
+      "tag": "直球预警 · 准备说真话",
+      "en_gloss": "Signals you are about to speak candidly, even if it's slightly blunt.",
+      "zh_gloss": "像提前打个招呼：“下面我要不绕弯子、说点实在话了”。",
+      "when_to_use": "给出坦诚反馈、点破房间里的大象。",
+      "when_awkward": "夸人“你今天穿得真好看”前面加 frankly 会有点怪。",
+      "example": {
+        "en": "Frankly, the old layout had too many buttons on one screen.",
+        "zh": "坦白说，旧版布局在一屏里塞了太多按钮。"
+      }
+    },
+    {
+      "word": "admittedly",
+      "phonetic": "/ədˈmɪtɪdli/",
+      "level": 2,
+      "zh": "诚然 / 我得承认",
+      "tag": "主动认短板 · 提升说服力",
+      "en_gloss": "Concedes a fair weakness up front before defending your main point.",
+      "zh_gloss": "极高段位的论证话语词：抢在对方挑刺前主动承认小缺点，反而让你后面的核心观点更有可信度。",
+      "when_to_use": "方案评审、写文章做客观权衡。",
+      "when_awkward": "纯粹分享一个好消息时不需要“承认”。",
+      "example": {
+        "en": "Admittedly, building the taxonomy took longer, but now adding words is effortless.",
+        "zh": "诚然，梳理体系多花了些时间，但现在新增词簇毫不费力。"
+      }
+    },
+    {
+      "word": "incidentally",
+      "phonetic": "/ˌɪnsɪˈdentəli/",
+      "level": 2,
+      "zh": "顺便提一句（优雅切话题）",
+      "tag": "丝滑插播 · 书面与体面口语",
+      "en_gloss": "Introduces a related side note smoothly — a polished cousin of 'by the way'.",
+      "zh_gloss": "比 by the way 更优雅体面的“顺带一提”，适合在讨论中自然带出关联信息。",
+      "when_to_use": "邮件补充细节、访谈或播客里丝滑过渡到相关话题。",
+      "when_awkward": "非常紧急、必须立刻打断的重大警报。",
+      "example": {
+        "en": "Incidentally, all 25 domains are already wired into the validator.",
+        "zh": "顺便提一句，全部 25 个主题域都已经接进校验脚本了。"
+      }
+    }
+  ],
+  "links": {
+    "Others": ["yes"],
+    "FW": ["but", "if"],
+    "RU": ["thought", "news"],
+    "notes_zh": "话语开场小词（Discourse Markers）就像方向盘转向灯：提前 1 秒告诉听众你接下来是要说直话（frankly）、认短板（admittedly）还是顺便补充（incidentally）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换开场“转向灯”，感受同样一句话前面换一个话语标记词，听众的心理预期如何瞬间变化。",
+    "prompt_en": "Flip the discourse marker at the start of a sentence to steer how your listener receives what follows.",
+    "base_intent_zh": "核心意图：给接下来的话打“心理转向灯”",
+    "base_intent_en": "Core Intent: Signaling your stance before speaking",
+    "channels": [
+      {
+        "id": "well",
+        "label_zh": "基准 · 缓冲垫话",
+        "label_en": "Soft Cushion",
+        "word": "Well,",
+        "tier": "macro",
+        "warmth": 60,
+        "formality": 35,
+        "prompt_q_en": "\"Is the v1 release ready to share?\"",
+        "reply_en": "Well, the core toys work, and we can polish the rest next week.",
+        "reply_zh": "嗯，核心玩具都跑通了，剩下的我们下周再打磨。",
+        "tip_zh": "万能口语缓冲词：给自己半秒思考，同时软化即将说出的保留意见。",
+        "tip_en": "Buys a beat of time and softens what comes next."
+      },
+      {
+        "id": "frankly",
+        "label_zh": "直球 · 坦诚建言",
+        "label_en": "Candid Truth",
+        "word": "Frankly,",
+        "tier": "micro",
+        "warmth": 42,
+        "formality": 68,
+        "prompt_q_en": "\"What do you think of keeping a giant flat word list?\"",
+        "reply_en": "Frankly, nobody remembers a flat list — interactive toys stick much better.",
+        "reply_zh": "坦白说，没人记得住平铺的词表——交互小玩具好记得多。",
+        "tip_zh": "直接亮明“我要说大实话”，省去客套，清晰有力。",
+        "tip_en": "Signals honesty and directness right out of the gate."
+      },
+      {
+        "id": "admittedly",
+        "label_zh": "稳健 · 先认短板",
+        "label_en": "Fair Concession",
+        "word": "Admittedly,",
+        "tier": "micro",
+        "warmth": 58,
+        "formality": 82,
+        "prompt_q_en": "\"Isn't zero-build vanilla JS a bit old-school?\"",
+        "reply_en": "Admittedly, it's minimal, yet it deploys to GitHub Pages in five seconds.",
+        "reply_zh": "诚然，它很极简，但推送到 GitHub Pages 五秒就能上线。",
+        "tip_zh": "以退为进的高手招式：先承认局限，再甩出核心优势。",
+        "tip_en": "Builds credibility by acknowledging a trade-off first."
+      },
+      {
+        "id": "incidentally",
+        "label_zh": "丝滑 · 顺带补充",
+        "label_en": "Polished Side Note",
+        "word": "Incidentally,",
+        "tier": "micro",
+        "warmth": 66,
+        "formality": 78,
+        "prompt_q_en": "\"Great, let's test the fish cluster first.\"",
+        "reply_en": "Incidentally, you can click the speaker icon to hear every sentence aloud.",
+        "reply_zh": "顺便提一句，点击小喇叭图标还能听每个例句的英文朗读。",
+        "tip_zh": "优雅地插播一条有用信息，比 by the way 更显从容体面。",
+        "tip_en": "Gracefully drops in a helpful side note."
+      }
+    ]
+  }
+}

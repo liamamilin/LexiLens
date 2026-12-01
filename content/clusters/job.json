@@ -1,0 +1,144 @@
+{
+  "id": "job",
+  "category": "RU",
+  "ru": "work",
+  "related_rus": ["economy", "learning"],
+  "status": "evergreen",
+  "macro": {
+    "word": "job",
+    "phonetic": "/dʒɒb/",
+    "zh": "工作 / 职位（大词 · 职场锚点）",
+    "en_gloss": "A paid position or task — the everyday fallback for how you earn a living.",
+    "zh_gloss": "职场领域最通用的兜底大词：不管兼职、全职还是长期职业，日常都可以先说 job。",
+    "example": {
+      "en": "She landed a new job at a clean-energy startup.",
+      "zh": "她在一家清洁能源初创公司拿到了一份新工作。"
+    }
+  },
+  "micros": [
+    {
+      "word": "gig",
+      "phonetic": "/ɡɪɡ/",
+      "level": 2,
+      "zh": "零工 / 短期项目活",
+      "tag": "灵活短期 · 自由职业高频",
+      "en_gloss": "A short-term, flexible paid engagement — originally a live music show.",
+      "zh_gloss": "原指乐队接的一场演出，现在泛指按次结算的短期外包、自由职业或零工（gig economy）。",
+      "when_to_use": "接了个两周的设计外包、聊零工经济。",
+      "when_awkward": "称呼一份干了十五年的银行高管职位。",
+      "example": {
+        "en": "He took a three-month consulting gig before launching his own studio.",
+        "zh": "在创立自己工作室前，他接了一个三个月的咨询短活。"
+      }
+    },
+    {
+      "word": "vocation",
+      "phonetic": "/voʊˈkeɪʃən/",
+      "level": 2,
+      "zh": "天职 / 志业",
+      "tag": "使命感 · 发自热爱的长期呼唤",
+      "en_gloss": "A calling you feel deeply drawn to pursue, beyond just a paycheck.",
+      "zh_gloss": "不止为了谋生，而是心里觉得“我天生就该做这件事”的事业召唤（常见于教育、医疗、创作）。",
+      "when_to_use": "形容把教书、行医或写作当成一生志业的人。",
+      "when_awkward": "形容纯粹为了过渡刷简历的暑期实习。",
+      "example": {
+        "en": "For her, teaching was never just a job — it was a vocation.",
+        "zh": "对她来说，教书从来不只是一份工作，而是一生志业。"
+      }
+    },
+    {
+      "word": "tenure",
+      "phonetic": "/ˈtenjər/",
+      "level": 3,
+      "zh": "任期 / 终身教职",
+      "tag": "高度稳定 · 学术与高管专用",
+      "en_gloss": "The guaranteed holding of a position — especially permanent academic status.",
+      "zh_gloss": "既指某人在位的时间长度（任期），也特指大学教授拿到“非升即走”后的终身教职。",
+      "when_to_use": "评价 CEO 任期表现，或教授拿到终身教职。",
+      "when_awkward": "刚入职两个月的普通实习生。",
+      "example": {
+        "en": "During her five-year tenure, the lab doubled its open-source output.",
+        "zh": "在她五年任期内，实验室的开源产出翻了一倍。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "money"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "用 job 兜底没问题，但换成 gig（短活）、vocation（志业）或 tenure（任期/终身教职），一眼就能看出稳定度和使命感。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，感受从「临时零工」到「普通工作」，再到「一生志业」与「终身任期」的承诺跨度。",
+    "prompt_en": "Slide from a flexible 'gig' to everyday 'job', deep 'vocation', and institutional 'tenure'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "gig",
+        "zh": "短期零工（轻承诺）",
+        "zoom": "0.5× 灵活",
+        "naturalness": "sharp",
+        "scene_zh": "自由职业、短期外包、按项目结算",
+        "scene_en": "Freelance, short-term, flexible",
+        "sentence_en": "She picked up a weekend photography gig.",
+        "sentence_zh": "她接了个周末摄影的短活。",
+        "insight_zh": "轻快灵活，做完结账，不绑定长期身份。",
+        "insight_en": "Light and transactional — zero long-term lock-in."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "job",
+        "zh": "工作（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常问候“你在哪工作”、聊求职跳槽",
+        "scene_en": "Everyday talk about employment",
+        "sentence_en": "He enjoys his new job in product design.",
+        "sentence_zh": "他很喜欢自己在产品设计领域的新工作。",
+        "insight_zh": "最百搭的日常锚点，涵盖几乎所有受雇职位。",
+        "insight_en": "The universal, natural default for paid work."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "vocation",
+        "zh": "志业 / 天职（深使命）",
+        "zoom": "3× 使命感",
+        "naturalness": "sharp",
+        "scene_zh": "谈论超越薪水的人生热爱与社会价值",
+        "scene_en": "A deep personal calling beyond salary",
+        "sentence_en": "Many nurses describe healthcare as a lifelong vocation.",
+        "sentence_zh": "许多护士把医疗护理视为一生的志业。",
+        "insight_zh": "立刻拔高精神维度：说明这不是谋生工具，而是自我实现。",
+        "insight_en": "Elevates work from income to deep personal calling."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "tenure",
+        "zh": "任期 / 终身教职（制度保障）",
+        "zoom": "10× 制度级",
+        "naturalness": "overkill",
+        "scene_zh": "高校终身教职或高管/公职任期评估",
+        "scene_en": "Permanent academic status or executive term",
+        "sentence_en": "Earning tenure gave her the freedom to pursue ten-year research.",
+        "sentence_zh": "拿到终身教职后，她得以放手去做十年的长线研究。",
+        "insight_zh": "高度制度化的词，普通上班族聊换工作别误用。",
+        "insight_en": "Institutional term — reserve for academia or leadership terms."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：朋友问你最近辞职后在干嘛，你想说自己接了几个灵活的短期设计外包。",
+        "scenario_en": "Scenario 1: A friend asks what you're doing after quitting — you've taken a few short freelance design projects.",
+        "target_level": 0,
+        "feedback_ok_zh": "地道！说 freelance gig 瞬间传达出灵活、按单结算的自由职业状态。",
+        "feedback_ok_en": "Spot on! 'Gig' nails the flexible, project-based feel.",
+        "feedback_miss_zh": "再往左拉：这里强调短期灵活，不是长期职位或终身教职。"
+      }
+    ]
+  }
+}

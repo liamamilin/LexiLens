@@ -1,0 +1,144 @@
+{
+  "id": "road",
+  "category": "RU",
+  "ru": "city",
+  "related_rus": ["matter-space"],
+  "status": "evergreen",
+  "macro": {
+    "word": "road",
+    "phonetic": "/roʊd/",
+    "zh": "路 / 道路（大词 · 城市空间锚点）",
+    "en_gloss": "Any paved route connecting two places — the universal fallback for streets and highways.",
+    "zh_gloss": "城市与出行中最通用的大词：不管小巷还是林荫大道，说 road 永远能指明白。",
+    "example": {
+      "en": "The road to the coast winds through pine hills.",
+      "zh": "通往海岸的公路蜿蜒穿过松林山丘。"
+    }
+  },
+  "micros": [
+    {
+      "word": "alley",
+      "phonetic": "/ˈæli/",
+      "level": 2,
+      "zh": "小巷 / 弄堂",
+      "tag": "极窄 · 夹在建筑之间",
+      "en_gloss": "A narrow passage running between or behind buildings.",
+      "zh_gloss": "仅容行人或小车穿过的狭窄背街小巷，常藏着宝藏小店或老城烟火气。",
+      "when_to_use": "描述藏在巷子里的咖啡馆、胡同、老城捷径。",
+      "when_awkward": "形容双向八车道的城市主干道。",
+      "example": {
+        "en": "We ducked into a quiet alley to find the hidden ramen shop.",
+        "zh": "我们拐进一条安静的小巷，去找那家隐藏的拉面店。"
+      }
+    },
+    {
+      "word": "avenue",
+      "phonetic": "/ˈævənuː/",
+      "level": 2,
+      "zh": "宽阔大街 / 林荫道",
+      "tag": "宽敞大气 · 城市骨架街道",
+      "en_gloss": "A wide urban street, often lined with trees or grand storefronts.",
+      "zh_gloss": "比普通 street 更宽、更有城市气派的主街（如纽约第五大道 Fifth Avenue），也可引申为“途径/出路”。",
+      "when_to_use": "市中心宽阔商业街、引申表达“探索新途径（explore new avenues）”。",
+      "when_awkward": "乡间泥土小径。",
+      "example": {
+        "en": "Autumn leaves covered the wide avenue outside the museum.",
+        "zh": "秋叶铺满了博物馆外宽阔的大道。"
+      }
+    },
+    {
+      "word": "boulevard",
+      "phonetic": "/ˈbʊləvɑːrd/",
+      "level": 3,
+      "zh": "林荫景观大道",
+      "tag": "法语借词 · 中央绿化带 + 礼仪感",
+      "en_gloss": "A grand, wide street featuring landscaped medians and shaded sidewalks.",
+      "zh_gloss": "比 avenue 更有法式景观与仪式感的大道，往往带中央绿化隔离带与宽敞步行道。",
+      "when_to_use": "海滨景观大道、巴黎式林荫大马路。",
+      "when_awkward": "普通居民区内部小路。",
+      "example": {
+        "en": "Cafés spilled onto the sunlit boulevard by noon.",
+        "zh": "到了中午，咖啡馆的露天座一直摆到了阳光明媚的林荫大道上。"
+      }
+    }
+  ],
+  "links": {
+    "SD": ["walk"],
+    "RU": ["wind"],
+    "FW": ["but"],
+    "notes_zh": "城市街道尺度一目了然：alley（窄巷）→ road（通用路）→ avenue（宽街）→ boulevard（景观林荫大道）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动滑块，感受城市道路从「狭窄小巷」一步步拓宽到「法式景观林荫大道」的空间画面。",
+    "prompt_en": "Slide across urban road scale — from a narrow 'alley' to a grand landscaped 'boulevard'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "alley",
+        "zh": "小巷 / 弄堂（极窄空间）",
+        "zoom": "0.5× 窄巷",
+        "naturalness": "sharp",
+        "scene_zh": "楼宇之间的狭窄通道与宝藏老街",
+        "scene_en": "Tight passageways between buildings",
+        "sentence_en": "String lights glowed overhead in the narrow alley.",
+        "sentence_zh": "狭窄小巷的头顶亮起了一串串暖色小灯。",
+        "insight_zh": "立刻带来亲密、隐秘、烟火气十足的画面感。",
+        "insight_en": "Instant sense of intimacy and hidden local charm."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "road",
+        "zh": "路 / 道路（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "指路、导航、泛指任何通车道路",
+        "scene_en": "General routes and everyday directions",
+        "sentence_en": "Stay on this road for two miles before turning left.",
+        "sentence_zh": "沿着这条路直走两英里再左转。",
+        "insight_zh": "最通用的兜底大词，城乡通吃。",
+        "insight_en": "Universal fallback across city and countryside."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "avenue",
+        "zh": "宽阔大街（城市主干）",
+        "zoom": "3× 宽街",
+        "naturalness": "sharp",
+        "scene_zh": "市中心商业主街、成排建筑与行道树",
+        "scene_en": "Wide, prominent city thoroughfare",
+        "sentence_en": "Flags fluttered along the central avenue.",
+        "sentence_zh": "旗帜沿着中央大街迎风飘扬。",
+        "insight_zh": "比 road 更都市、更宽敞，自带开阔格局。",
+        "insight_en": "Wider, more civic and urban than plain road."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "boulevard",
+        "zh": "景观林荫大道（礼仪级宽街）",
+        "zoom": "10× 景观大道",
+        "naturalness": "sharp",
+        "scene_zh": "带中央绿化带、宽大步道与浓荫的标志性大道",
+        "scene_en": "Grand landscaped arterial street",
+        "sentence_en": "Palm trees lined the oceanfront boulevard.",
+        "sentence_zh": "棕榈树沿着海滨景观大道一字排开。",
+        "insight_zh": "画面感极强：宽阔、绿化丰富、适合漫步与观景。",
+        "insight_en": "Evokes greenery, grandeur, and wide promenades."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想告诉朋友“那家超好吃的小馆子藏在两栋老楼夹着的窄巷子里”。",
+        "scenario_en": "Scenario 1: You want to describe a hidden eatery tucked inside a tight lane between two old buildings.",
+        "target_level": 0,
+        "feedback_ok_zh": "精准命中！alley 一词就把“窄、隐蔽、夹在楼间”的画面立住了。",
+        "feedback_ok_en": "Spot on! 'Alley' paints the exact tucked-away scene.",
+        "feedback_miss_zh": "再往左拉到最窄的那一档。"
+      }
+    ]
+  }
+}

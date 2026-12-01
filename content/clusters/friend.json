@@ -1,0 +1,144 @@
+{
+  "id": "friend",
+  "category": "RU",
+  "ru": "relationships",
+  "related_rus": ["society", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "friend",
+    "phonetic": "/frend/",
+    "zh": "朋友（大词 · 关系锚点）",
+    "en_gloss": "Someone you know and like — the warm, default word for social ties.",
+    "zh_gloss": "人际关系中最万能的兜底大词：从普通熟人到挚友，日常都可以先统称为 friend。",
+    "example": {
+      "en": "I'm meeting a friend for coffee after work.",
+      "zh": "下班后我要去见个朋友喝咖啡。"
+    }
+  },
+  "micros": [
+    {
+      "word": "acquaintance",
+      "phonetic": "/əˈkweɪntəns/",
+      "level": 2,
+      "zh": "点头之交 / 认识的人",
+      "tag": "认识但不深交",
+      "en_gloss": "Someone you know slightly, without a close personal bond.",
+      "zh_gloss": "见过几面、叫得出名字，但不会约周末吃饭的“普通熟人”。",
+      "when_to_use": "准确划清边界，说明彼此只是认识、不算私交。",
+      "when_awkward": "把关系很好的铁哥们叫 acquaintance 会伤对方心。",
+      "example": {
+        "en": "He's more of a business acquaintance than a close friend.",
+        "zh": "他更像是生意场上的点头之交，算不上密友。"
+      }
+    },
+    {
+      "word": "ally",
+      "phonetic": "/ˈælaɪ/",
+      "level": 2,
+      "zh": "盟友 / 并肩作战的伙伴",
+      "tag": "共同目标 · 职场/公共议题高频",
+      "en_gloss": "Someone who actively supports your goal or stands with you in a challenge.",
+      "zh_gloss": "未必私下天天聊天，但在关键问题上站在你这边支持你的人。",
+      "when_to_use": "跨部门推进项目、社会议题、战略合作。",
+      "when_awkward": "形容一起打羽毛球的普通球友显得太严肃。",
+      "example": {
+        "en": "Finding an ally in the engineering team made the launch much smoother.",
+        "zh": "在工程团队里找到一位盟友，让这次发布顺利得多。"
+      }
+    },
+    {
+      "word": "confidant",
+      "phonetic": "/ˈkɒnfɪdænt/",
+      "level": 3,
+      "zh": "知己 / 倾诉对象",
+      "tag": "极高信任 · 能托付秘密",
+      "en_gloss": "A deeply trusted person with whom you share private thoughts and secrets.",
+      "zh_gloss": "词根来自 confide（吐露心声）：真正能把脆弱和秘密交出去的少数知己。",
+      "when_to_use": "形容最信赖的灵魂挚友、人生导师。",
+      "when_awkward": "刚加微信聊过两次的新朋友。",
+      "example": {
+        "en": "Over the years, she became his closest advisor and confidant.",
+        "zh": "这些年来，她成了他最信赖的顾问与知己。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "英文里人际距离分得很细：contact（联系人）→ acquaintance（点头之交）→ friend（朋友）→ confidant（知己）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距滑块，感受人际关系从「通讯录陌生联系人」一步步拉近到「托付秘密的知己」。",
+    "prompt_en": "Zoom in along the trust spectrum — from a casual contact to a lifelong confidant.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "acquaintance",
+        "zh": "点头之交（远距广角）",
+        "zoom": "0.5× 礼貌距离",
+        "naturalness": "broad",
+        "scene_zh": "见过几面、礼貌寒暄但无私交",
+        "scene_en": "Faces you recognize with polite distance",
+        "sentence_en": "We're just acquaintances from a design meetup last fall.",
+        "sentence_zh": "我们只是去年秋天设计聚会上认识的点头之交。",
+        "insight_zh": "礼貌而诚实地标明距离：既不显得冷漠，也不夸大交情。",
+        "insight_en": "Honest boundary: polite recognition without claiming closeness."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "friend",
+        "zh": "朋友（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常社交最自然、最温暖的默认称呼",
+        "scene_en": "Warm, effortless everyday default",
+        "sentence_en": "A friend recommended this little noodle shop.",
+        "sentence_zh": "一个朋友给我推荐了这家小面馆。",
+        "insight_zh": "最省心的兜底词：英语母语者日常把很宽范围的熟人都轻松叫做 friend。",
+        "insight_en": "The cozy catch-all — friendly and zero-friction."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "ally",
+        "zh": "盟友（目标绑定小词）",
+        "zoom": "3× 聚焦立场",
+        "naturalness": "sharp",
+        "scene_zh": "职场协同、共同目标、关键时刻力挺你的人",
+        "scene_en": "Shared mission and active backing",
+        "sentence_en": "Having a strong ally on the board changed the outcome.",
+        "sentence_zh": "在董事会上有一位坚定的盟友彻底改变了结果。",
+        "insight_zh": "聚焦“同一战壕”：不一定私下吃饭，但行动上坚定支持你。",
+        "insight_en": "Focuses on aligned action and mutual backing."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "confidant",
+        "zh": "知己（最高信任小词）",
+        "zoom": "10× 内心深处",
+        "naturalness": "sharp",
+        "scene_zh": "无话不谈、可以倾诉秘密与软肋的少数人",
+        "scene_en": "Deep private trust and shared secrets",
+        "sentence_en": "He has many friends, yet only one true confidant.",
+        "sentence_zh": "他朋友很多，但真正的知己只有一位。",
+        "insight_zh": "信任度拉满：只有真正能听你倾吐心声的人配得上这个词。",
+        "insight_en": "Reserved for the rarest circle of private trust."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想向同事说明“我跟对方只是上次会议换过名片，不算私交”，避免大家误会你们很熟。",
+        "scenario_en": "Scenario 1: You want to clarify that you only met someone briefly at a conference, not as close friends.",
+        "target_level": 0,
+        "feedback_ok_zh": "精准！用 acquaintance 礼貌又准确地划出了社交边界。",
+        "feedback_ok_en": "Spot on! 'Acquaintance' sets a polite, accurate boundary.",
+        "feedback_miss_zh": "焦距太近啦，往最远端拉一拉，找“点头之交”。"
+      }
+    ]
+  }
+}

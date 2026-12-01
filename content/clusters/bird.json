@@ -1,0 +1,143 @@
+{
+  "id": "bird",
+  "category": "RU",
+  "ru": "life",
+  "related_rus": ["environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "bird",
+    "phonetic": "/bɜːrd/",
+    "zh": "鸟（大词 · 生命锚点）",
+    "en_gloss": "Any feathered, winged vertebrate — the effortless everyday anchor.",
+    "zh_gloss": "和 fish 一样经典的高频兜底大词：散步听到清脆叫声、认不出品种时，说 bird 最自然。",
+    "example": {
+      "en": "The morning air was full of birds singing in the trees.",
+      "zh": "清晨的空气里满是树上小鸟的歌声。"
+    }
+  },
+  "micros": [
+    {
+      "word": "sparrow",
+      "phonetic": "/ˈspæroʊ/",
+      "level": 2,
+      "zh": "麻雀",
+      "tag": "城市最常见 · 小巧褐羽",
+      "en_gloss": "A small, plump brown-and-gray songbird familiar in nearly every city.",
+      "zh_gloss": "最亲近人类烟火气的小鸟，常在咖啡馆外蹦跳着捡面包屑。",
+      "when_to_use": "描写城市清晨、窗台、公园长椅边的小雀。",
+      "when_awkward": "形容在高空盘旋的猛禽。",
+      "example": {
+        "en": "A pair of sparrows hopped across the patio hunting for crumbs.",
+        "zh": "一对麻雀在露台上蹦跳着寻找面包屑。"
+      }
+    },
+    {
+      "word": "hawk",
+      "phonetic": "/hɔːk/",
+      "level": 2,
+      "zh": "鹰 / 隼类猛禽",
+      "tag": "锐利目光 · 高空盘旋捕猎",
+      "en_gloss": "A sharp-eyed bird of prey; also used metaphorically for a hardliner.",
+      "zh_gloss": "视力极锐利的昼行猛禽（watch like a hawk 像鹰一样紧盯），政治经济里还引申为“鹰派”。",
+      "when_to_use": "描写高空猛禽、敏锐紧盯、或经济政策里的鹰派立场。",
+      "when_awkward": "公园里温顺的小鸣禽。",
+      "example": {
+        "en": "A red-tailed hawk circled effortlessly above the ridge.",
+        "zh": "一只红尾鹰在山脊上空毫不费力地盘旋。"
+      }
+    },
+    {
+      "word": "heron",
+      "phonetic": "/ˈherən/",
+      "level": 3,
+      "zh": "鹭 / 苍鹭",
+      "tag": "湿地长腿 · 静立水边捕鱼",
+      "en_gloss": "A tall, long-legged wading bird that stands motionless in shallow water.",
+      "zh_gloss": "长颈长腿、常常一动不动站在浅滩等鱼游过来的优雅水鸟。",
+      "when_to_use": "湿地公园、湖边观鸟、自然生态写作。",
+      "when_awkward": "普通城市楼顶飞过的小鸟。",
+      "example": {
+        "en": "A great blue heron stood frozen in the reeds, waiting for a fish.",
+        "zh": "一只大蓝鹭静立在芦苇荡里，一动不动地等着鱼游过来。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "plant", "wind"],
+    "FW": ["but"],
+    "notes_zh": "就像 fish → bass 一样，从 wildlife → bird → hawk → red-tailed hawk，2 分钟就能看清自然物种词汇的缩放层级。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "举起观鸟望远镜拖动滑块：从「野生动物」拉近到「鸟」，再精准认出「鹰」与「湿地苍鹭」。",
+    "prompt_en": "Adjust the birdwatching lens from 'wildlife' to 'bird', 'hawk', and 'great blue heron'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "wildlife",
+        "zh": "野生动物（生态广角）",
+        "zoom": "0.5× 保护区广角",
+        "naturalness": "broad",
+        "scene_zh": "国家公园公告、生态保护宏观话题",
+        "scene_en": "Nature reserves and conservation",
+        "sentence_en": "The wetland sanctuary protects over 200 species of wildlife.",
+        "sentence_zh": "这片湿地保护区守护着超过 200 种野生动物。",
+        "insight_zh": "涵盖飞禽走兽与水生生物的整体生态视野。",
+        "insight_en": "Sweeps in all untamed animals across a habitat."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "bird",
+        "zh": "鸟（大词锚点）",
+        "zoom": "1× 肉眼标准",
+        "naturalness": "natural",
+        "scene_zh": "日常听鸟鸣、随口指路边飞过的鸟",
+        "scene_en": "Casual everyday observation",
+        "sentence_en": "Did you see that bright blue bird on the fence?",
+        "sentence_zh": "你看到篱笆上那只亮蓝色的小鸟了吗？",
+        "insight_zh": "最自然的生活大词，不用背物种学名也能聊得很开心。",
+        "insight_en": "Effortless everyday default."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "hawk",
+        "zh": "鹰（鲜明特征小词）",
+        "zoom": "3× 望远镜特写",
+        "naturalness": "sharp",
+        "scene_zh": "一眼认出猛禽轮廓、或借用其“紧盯/鹰派”隐喻",
+        "scene_en": "Spotting a raptor or using the sharp-eyed metaphor",
+        "sentence_en": "A hawk glided silently over the golden meadow.",
+        "sentence_zh": "一只鹰无声地滑翔过金色草甸。",
+        "insight_zh": "画面张力立刻拉满：自带利爪、盘旋、敏锐的视觉联想。",
+        "insight_en": "Instant visual drama: gliding, hunting, sharp focus."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "great blue heron",
+        "zh": "大蓝鹭（观鸟图鉴级）",
+        "zoom": "10× 长焦图鉴",
+        "naturalness": "overkill",
+        "scene_zh": "观鸟笔记、湿地导览或自然摄影配文",
+        "scene_en": "Field guides and birding logs",
+        "sentence_en": "We spotted a great blue heron wading through the morning mist.",
+        "sentence_zh": "我们在晨雾中发现了一只涉水而行的大蓝鹭。",
+        "insight_zh": "观鸟同好会眼前一亮，但在急促日常闲聊中说 heron 或 bird 就够了。",
+        "insight_en": "Delightful in a field log; trim to 'heron' or 'bird' in quick chat."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在户外徒步，看到一只猛禽在山谷上空盘旋，想准确说出“那是一只鹰”。",
+        "scenario_en": "Scenario 1: While hiking, you spot a bird of prey circling over the valley.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！用 hawk 一眼就能把猛禽的气场传达出来。",
+        "feedback_ok_en": "Spot on! 'Hawk' captures the raptor immediately.",
+        "feedback_miss_zh": "再调调焦距：bird 太宽泛，大蓝鹭又是站在水里的水鸟。"
+      }
+    ]
+  }
+}

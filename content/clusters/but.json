@@ -1,0 +1,201 @@
+{
+  "id": "but",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": ["daily-life", "climate", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "but",
+    "phonetic": "/bʌt/",
+    "zh": "但是（大词 · 万能转折骨架）",
+    "en_gloss": "The universal contrast hinge — works in almost any spoken or written sentence.",
+    "zh_gloss": "万能转折大词：口语和书面都通吃，直接把前后两件事拉开对比。",
+    "example": {
+      "en": "The plan sounds simple, but execution takes discipline.",
+      "zh": "计划听起来简单，但执行需要自律。"
+    }
+  },
+  "micros": [
+    {
+      "word": "whereas",
+      "phonetic": "/ˌwerˈæz/",
+      "level": 2,
+      "zh": "而 / 反观（平行对照）",
+      "tag": "客观对比两个对象",
+      "en_gloss": "Highlights a clean side-by-side contrast between two subjects without否定 either.",
+      "zh_gloss": "把 A 和 B 并排放在天平两端客观对比，没有“推翻前文”的火药味。",
+      "when_to_use": "比较两种鱼、两家公司或两种趋势的特征。",
+      "when_awkward": "同一件事的意外反转（如“他很累，但他还是来了”不能用 whereas）。",
+      "example": {
+        "en": "Salmon is rich and oily, whereas cod is lean and flaky.",
+        "zh": "三文鱼肥美多油，而鳕鱼清淡易散。"
+      }
+    },
+    {
+      "word": "albeit",
+      "phonetic": "/ɔːlˈbiːɪt/",
+      "level": 2,
+      "zh": "尽管 / 虽然（轻量让步）",
+      "tag": "精致书面 · 后接短语不接完整句",
+      "en_gloss": "Concedes a small limitation concisely — followed by a phrase, not a full clause.",
+      "zh_gloss": "优雅地补一个小小瑕疵，整体依然肯定前半句；后面常直接跟形容词或副词短语。",
+      "when_to_use": "写报告、评论、总结进展时做克制修饰。",
+      "when_awkward": "跟朋友随口闲聊时用会显得略微端着。",
+      "example": {
+        "en": "Emissions fell last year, albeit slowly.",
+        "zh": "去年排放量下降了，尽管速度很慢。"
+      }
+    },
+    {
+      "word": "yet",
+      "phonetic": "/jet/",
+      "level": 2,
+      "zh": "然而（意外反差）",
+      "tag": "强调“按理说不该如此，偏偏如此”",
+      "en_gloss": "Signals a surprising or ironic twist stronger than plain 'but'.",
+      "zh_gloss": "比 but 多一层“出乎意料”的戏剧张力，常用来制造观点反差。",
+      "when_to_use": "指出反常识的事实或令人意外的坚持。",
+      "when_awkward": "毫无意外感的平淡对比。",
+      "example": {
+        "en": "Revenue doubled, yet net profit barely moved.",
+        "zh": "营收翻了一倍，然而净利润几乎没动。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "wind"],
+    "SD": ["walk"],
+    "Others": ["yes"],
+    "notes_zh": "跨 RU 通用骨架：点击下方场景标签，看同一组功能词如何在「饮食」「气候」「经济」三个 RU 里投影。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "先选一个 RU 场景，再拨动中间的功能词开关——观察天平倾斜方向和整句话的逻辑重心怎么瞬间改变。",
+    "prompt_en": "Pick an RU domain scenario, then flip the function-word switch to watch the logic balance shift.",
+    "scenarios": [
+      {
+        "ru": "daily-life",
+        "ru_zh": "饮食 · daily-life",
+        "clause_a_en": "Salmon is rich and oily",
+        "clause_a_zh": "三文鱼肥美多油",
+        "switches": [
+          {
+            "word": "but",
+            "tier": "macro",
+            "clause_b_en": "cod is lean and flaky.",
+            "clause_b_zh": "但鳕鱼清淡易散。",
+            "tilt": 18,
+            "relation_zh": "基础转折（兜底）",
+            "relation_en": "Basic Contrast",
+            "nuance_zh": "完全正确且自然，稍微把注意力引向后半句的鳕鱼。",
+            "nuance_en": "Totally fine; gently pivots attention to cod."
+          },
+          {
+            "word": "whereas",
+            "tier": "micro",
+            "clause_b_en": "cod is lean and flaky.",
+            "clause_b_zh": "而鳕鱼清淡易散。",
+            "tilt": 0,
+            "relation_zh": "平行天平（最佳匹配）",
+            "relation_en": "Balanced Comparison",
+            "nuance_zh": "天平完全水平！客观并列两种鱼的特点，专业食评和科普最爱。",
+            "nuance_en": "Perfectly level scale: crisp side-by-side comparison."
+          },
+          {
+            "word": "albeit",
+            "tier": "micro",
+            "clause_b_en": "a bit heavy for summer.",
+            "clause_b_zh": "尽管夏天吃略显厚重。",
+            "tilt": -45,
+            "relation_zh": "主句占优 + 轻量让步",
+            "relation_en": "Small Concession",
+            "nuance_zh": "重心稳稳留在前半句（肯定三文鱼），后面只轻轻补一个小缺点。",
+            "nuance_en": "Main praise stays intact; adds only a tiny caveat."
+          }
+        ]
+      },
+      {
+        "ru": "climate",
+        "ru_zh": "气候 · climate",
+        "clause_a_en": "Clean energy grew rapidly",
+        "clause_a_zh": "清洁能源增长迅猛",
+        "switches": [
+          {
+            "word": "but",
+            "tier": "macro",
+            "clause_b_en": "global temperatures still hit a record.",
+            "clause_b_zh": "但全球气温仍创下新高。",
+            "tilt": 25,
+            "relation_zh": "直接转折",
+            "relation_en": "Direct Turn",
+            "nuance_zh": "直白交代现实，重心转向后半句的严峻事实。",
+            "nuance_en": "Plain pivot toward the sobering reality."
+          },
+          {
+            "word": "yet",
+            "tier": "micro",
+            "clause_b_en": "global temperatures still hit a record.",
+            "clause_b_zh": "然而全球气温仍创下新高。",
+            "tilt": 65,
+            "relation_zh": "强烈反差 / 出乎意料",
+            "relation_en": "Surprising Twist",
+            "nuance_zh": "天平重重倒向右侧：放大了“明明做了努力，结果却依然严峻”的张力。",
+            "nuance_en": "Heavy tilt right: amplifies the irony and urgency."
+          },
+          {
+            "word": "albeit",
+            "tier": "micro",
+            "clause_b_en": "unevenly across regions.",
+            "clause_b_zh": "尽管各地区发展不均。",
+            "tilt": -42,
+            "relation_zh": "保留主调的克制限定",
+            "relation_en": "Measured Qualification",
+            "nuance_zh": "整体依然是好消息，只是严谨地补了一句限定。",
+            "nuance_en": "Keeps the headline positive while adding precision."
+          }
+        ]
+      },
+      {
+        "ru": "economy",
+        "ru_zh": "经济 · economy",
+        "clause_a_en": "Quarterly revenue doubled",
+        "clause_a_zh": "季度营收翻了一倍",
+        "switches": [
+          {
+            "word": "but",
+            "tier": "macro",
+            "clause_b_en": "operating costs rose just as fast.",
+            "clause_b_zh": "但运营成本涨得一样快。",
+            "tilt": 22,
+            "relation_zh": "常规转折",
+            "relation_en": "Standard Pivot",
+            "nuance_zh": "中性汇报，把注意力带到成本端。",
+            "nuance_en": "Neutral shift to the cost side."
+          },
+          {
+            "word": "yet",
+            "tier": "micro",
+            "clause_b_en": "net profit barely budged.",
+            "clause_b_zh": "然而净利润几乎纹丝不动。",
+            "tilt": 70,
+            "relation_zh": "犀利反讽 / 财报质疑",
+            "relation_en": "Sharp Contrast",
+            "nuance_zh": "瞬间制造“增收不增利”的强烈反差感，分析师最常用。",
+            "nuance_en": "Highlights the striking paradox of growth without profit."
+          },
+          {
+            "word": "whereas",
+            "tier": "micro",
+            "clause_b_en": "their main rival shrank by 8%.",
+            "clause_b_zh": "而主要竞争对手缩水了 8%。",
+            "tilt": 0,
+            "relation_zh": "双雄横向对比",
+            "relation_en": "Side-by-Side Benchmark",
+            "nuance_zh": "把两家公司并列展示，不带惊讶，纯客观对比。",
+            "nuance_en": "Clean, objective benchmark between two firms."
+          }
+        ]
+      }
+    ]
+  }
+}

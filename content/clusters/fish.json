@@ -1,0 +1,167 @@
+{
+  "id": "fish",
+  "category": "RU",
+  "ru": "daily-life",
+  "related_rus": ["life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "fish",
+    "phonetic": "/fɪʃ/",
+    "zh": "鱼（大词 · 兜底锚点）",
+    "en_gloss": "Any aquatic vertebrate — the natural, effortless fallback when species doesn't matter.",
+    "zh_gloss": "高频兜底大词：日常聊天、泛指饮食偏好或水产时最自然，不用刻意说具体品种。",
+    "example": {
+      "en": "I'm trying to eat more fish this month.",
+      "zh": "这个月我想多吃点鱼。"
+    }
+  },
+  "micros": [
+    {
+      "word": "bass",
+      "phonetic": "/bæs/",
+      "level": 2,
+      "zh": "鲈鱼",
+      "tag": "钓鱼 & 餐厅高频",
+      "en_gloss": "Firm, mildly sweet fish prized by both anglers and chefs.",
+      "zh_gloss": "肉质紧实清甜的常见食用与垂钓鱼种；点菜或聊钓鱼战利品时比 fish 精准得多。",
+      "when_to_use": "在餐厅点菜、菜市场挑选、或者炫耀今天钓到了什么鱼。",
+      "when_awkward": "只是随口说“我不太爱吃鱼”时，说成 bass 会把范围缩得太窄。",
+      "example": {
+        "en": "She pan-seared a fillet of sea bass with lemon and thyme.",
+        "zh": "她用柠檬和百里香煎了一块海鲈鱼排。"
+      }
+    },
+    {
+      "word": "salmon",
+      "phonetic": "/ˈsæmən/",
+      "level": 2,
+      "zh": "三文鱼 / 鲑鱼",
+      "tag": "富含油脂 · 洄游鱼类",
+      "en_gloss": "Rich, pink-fleshed fish famous for swimming upstream to spawn.",
+      "zh_gloss": "橙红肉质、油脂丰厚，日常饮食与自然纪录片里都是高频小词。",
+      "when_to_use": "区分肥美油脂口感，或讨论洄游生态时。",
+      "when_awkward": "泛指“湖里有很多鱼”且你根本没看清品种时。",
+      "example": {
+        "en": "Smoked salmon on toast is my go-to Sunday breakfast.",
+        "zh": "吐司配烟熏三文鱼是我周日最常吃的早餐。"
+      }
+    },
+    {
+      "word": "cod",
+      "phonetic": "/kɒd/",
+      "level": 2,
+      "zh": "鳕鱼",
+      "tag": "白肉少刺 · 炸鱼薯条经典",
+      "en_gloss": "Mild, flaky white fish — the classic choice for fish and chips.",
+      "zh_gloss": "清淡、蒜瓣肉质、几乎无刺的白肉鱼，英式炸鱼薯条的灵魂。",
+      "when_to_use": "强调清淡少刺口感，或点英式炸鱼薯条时。",
+      "when_awkward": "对方只问“今晚想吃肉还是吃鱼”时，直接回 cod 略显跳步。",
+      "example": {
+        "en": "Salmon is rich and oily, whereas cod is lean and flaky.",
+        "zh": "三文鱼肥美多油，而鳕鱼清淡易散。"
+      }
+    },
+    {
+      "word": "largemouth bass",
+      "phonetic": "/ˈlɑːrdʒmaʊθ bæs/",
+      "level": 3,
+      "zh": "大口黑鲈",
+      "tag": "垂钓发烧友级超细小词",
+      "en_gloss": "A prized freshwater game fish in North America.",
+      "zh_gloss": "北美路亚钓鱼圈最经典的淡水目标鱼，精准到亚种级别。",
+      "when_to_use": "跟钓鱼同好交流装备、水域、或者写生态观察笔记。",
+      "when_awkward": "跟不钓鱼的朋友闲聊晚餐吃了什么时，显得过于硬核。",
+      "example": {
+        "en": "He landed a five-pound largemouth bass near the reeds.",
+        "zh": "他在芦苇丛边钓起了一条五磅重的大口黑鲈。"
+      }
+    }
+  ],
+  "links": {
+    "SD": ["walk"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "围绕 fish，常用动作方向词如 sear（猛火煎）/ poach（水煮），对比功能词如 whereas（而），语用强调如 hands down（毫无疑问）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距滑块，感受从「泛指大词」一步步拉近到「垂钓亚种」的清晰度与违和感边界。",
+    "prompt_en": "Drag the focus slider to zoom from broad macro words to hyper-specific micro words — notice when precision helps and when it feels overkill.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "seafood",
+        "zh": "海鲜 / 水产（超上位）",
+        "zoom": "0.5× 广角",
+        "naturalness": "broad",
+        "scene_zh": "问过敏原或餐厅大类",
+        "scene_en": "Checking allergies or cuisine type",
+        "sentence_en": "Are you allergic to any seafood?",
+        "sentence_zh": "你对任何海鲜过敏吗？",
+        "insight_zh": "视野最广：连虾、蟹、贝类都一网打尽，适合快速排除大类。",
+        "insight_en": "Widest lens: covers fish, shrimp, and shellfish in one sweep."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "fish",
+        "zh": "鱼（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常饮食偏好 / 泛指水里游的鱼",
+        "scene_en": "Everyday diet & casual chat",
+        "sentence_en": "I'm trying to eat more fish this month.",
+        "sentence_zh": "这个月我想多吃点鱼。",
+        "insight_zh": "最舒服的日常焦距：省力、自然、覆盖面大，90% 的闲聊用它就够了。",
+        "insight_en": "The sweet spot for daily talk: effortless, natural, zero friction."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "bass",
+        "zh": "鲈鱼（精准小词）",
+        "zoom": "3× 特写",
+        "naturalness": "sharp",
+        "scene_zh": "餐厅点单 / 市场买菜 / 聊味道",
+        "scene_en": "Ordering dinner or describing flavor",
+        "sentence_en": "We ordered steamed sea bass with ginger and scallions.",
+        "sentence_zh": "我们点了姜葱清蒸海鲈鱼。",
+        "insight_zh": "画面立刻清晰：听众马上联想到紧实清甜的白肉，信息密度飙升。",
+        "insight_en": "Instant clarity: your listener can practically taste the firm white flesh."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "largemouth bass",
+        "zh": "大口黑鲈（专业超细词）",
+        "zoom": "10× 显微",
+        "naturalness": "overkill",
+        "scene_zh": "路亚钓友交流 / 物种记录",
+        "scene_en": "Angling forums & field notes",
+        "sentence_en": "He hooked a five-pound largemouth bass near the reeds.",
+        "sentence_zh": "他在芦苇丛边钓起了一条五磅重的大口黑鲈。",
+        "insight_zh": "警惕“过度精准”：在专业圈子里是行话加分项，但在普通餐桌上说会显得像在念百科。",
+        "insight_en": "Watch for overkill: impressive among anglers, weirdly clinical at a casual dinner."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：朋友问你“最近饮食怎么调整的？”——你想说自己少吃红肉、多吃鱼。",
+        "scenario_en": "Scenario 1: A friend asks how your diet is going — you want to say you're eating less red meat and more fish.",
+        "target_level": 1,
+        "feedback_ok_zh": "精准命中！日常聊饮食结构时，大词 fish 最自然，强行说 bass 反而奇怪。",
+        "feedback_ok_en": "Spot on! Macro 'fish' is the most natural choice for general diet talk.",
+        "feedback_miss_zh": "再调调焦距：这里不需要具体到某个品种，也不必扩大到全部海鲜。"
+      },
+      {
+        "scenario_zh": "场景 2：服务员递来菜单，你打算点一道清蒸鲈鱼。",
+        "scenario_en": "Scenario 2: The waiter hands you the menu and you want to order steamed bass.",
+        "target_level": 2,
+        "feedback_ok_zh": "漂亮！点单场景必须拉近到小词 bass，服务员才知道你要哪道菜。",
+        "feedback_ok_en": "Nailed it! Ordering requires zooming in to micro 'bass'.",
+        "feedback_miss_zh": "焦距不太对：说 fish 太模糊，说 largemouth bass 又太像钓鱼比赛了。"
+      }
+    ]
+  }
+}

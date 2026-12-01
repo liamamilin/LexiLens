@@ -1,0 +1,165 @@
+{
+  "id": "yes",
+  "category": "Others",
+  "ru": "language",
+  "related_rus": ["relationships", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "yes",
+    "phonetic": "/jes/",
+    "zh": "是的（大词 · 基础肯定回应）",
+    "en_gloss": "The plain, direct affirmative — clear and universal, with neutral warmth.",
+    "zh_gloss": "最直白的基础肯定词：清晰无歧义，但缺少社交温度、热情或保留层次。",
+    "example": {
+      "en": "Yes, I can send the draft before five.",
+      "zh": "好的，我五点前可以把草稿发过去。"
+    }
+  },
+  "micros": [
+    {
+      "word": "you bet",
+      "phonetic": "/juː bet/",
+      "level": 2,
+      "zh": "没问题 / 包在我身上",
+      "tag": "熟人 · 热情爽快",
+      "en_gloss": "Warm, upbeat informal 'yes' — shows you are genuinely happy to help.",
+      "zh_gloss": "非常美式、爽快、带笑意的“当然没问题”，瞬间拉近距离。",
+      "when_to_use": "朋友、熟悉的同事请你顺手帮忙。",
+      "when_awkward": "回复陌生大客户或正式合同邮件时太随意。",
+      "example": {
+        "en": "\"Could you grab me a coffee?\" — \"You bet!\"",
+        "zh": "“能顺手帮我带杯咖啡吗？”——“包在我身上！”"
+      }
+    },
+    {
+      "word": "by all means",
+      "phonetic": "/baɪ ɔːl miːnz/",
+      "level": 2,
+      "zh": "请便 / 当然可以",
+      "tag": "礼貌得体 · 职场大方授权",
+      "en_gloss": "Polite, gracious permission or encouragement.",
+      "zh_gloss": "比 yes 更礼貌、更敞亮，传达“完全欢迎、尽管去做”的姿态。",
+      "when_to_use": "会议中同意对方插话、允许同事借用方案或调整日程。",
+      "when_awkward": "回答“你吃饭了吗”这种是非事实题（它只用于允许或鼓励）。",
+      "example": {
+        "en": "\"Mind if I share this with the design team?\" — \"By all means.\"",
+        "zh": "“介意我把这个分享给设计团队吗？”——“请便，完全可以。”"
+      }
+    },
+    {
+      "word": "indeed",
+      "phonetic": "/ɪnˈdiːd/",
+      "level": 2,
+      "zh": "确实如此 / 诚然",
+      "tag": "正式书面 · 沉稳背书",
+      "en_gloss": "Measured, formal confirmation that validates a point with weight.",
+      "zh_gloss": "带分量感的确认，像轻轻点头说“你说得非常对”，常见于正式讨论或学术场合。",
+      "when_to_use": "正式访谈、论文写作、认同对方深思熟虑的观点。",
+      "when_awkward": "日常买奶茶被问“要加冰吗”时回答 Indeed 会像穿越来的贵族。",
+      "example": {
+        "en": "The evidence is, indeed, far stronger than we expected.",
+        "zh": "证据确实比我们预期的有力得多。"
+      }
+    },
+    {
+      "word": "fair enough",
+      "phonetic": "/fer ɪˈnʌf/",
+      "level": 2,
+      "zh": "有道理 / 行吧（保留同意）",
+      "tag": "高情商让步 · 接受对方逻辑",
+      "en_gloss": "Accepts the other person's point as reasonable without necessarily loving it.",
+      "zh_gloss": "不等于热烈赞成，而是说“你的理由站得住脚，我接受这个安排”。",
+      "when_to_use": "讨论出现分歧、对方给出合理解释后体面收尾。",
+      "when_awkward": "对方满怀期待向你求婚或邀请庆祝时说 fair enough 会很扫兴。",
+      "example": {
+        "en": "\"Let's ship the simpler version first.\" — \"Fair enough, we can iterate next week.\"",
+        "zh": "“我们先发精简版吧。”——“有道理，下周再迭代。”"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "fish"],
+    "SD": ["walk"],
+    "FW": ["but"],
+    "notes_zh": "话语回应词（Others）的精髓不在字典意思，而在「社交距离」和「热情温度」。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同说话对象与场合推子，听听同样一个“同意”，如何从大词 yes 切换成最得体的小词。",
+    "prompt_en": "Switch the social context channels to see how a plain 'yes' transforms in warmth, formality, and stance.",
+    "base_intent_zh": "核心意图：表示同意 / 答应对方",
+    "base_intent_en": "Core Intent: Agreeing or saying yes",
+    "channels": [
+      {
+        "id": "neutral",
+        "label_zh": "基准 · 万能兜底",
+        "label_en": "Baseline",
+        "word": "Yes",
+        "tier": "macro",
+        "warmth": 50,
+        "formality": 50,
+        "prompt_q_en": "\"Can we move the sync to 3 PM?\"",
+        "reply_en": "Yes, 3 PM works for me.",
+        "reply_zh": "好的，下午三点我可以。",
+        "tip_zh": "永远不会出错的大词，但语气平直，缺少情绪信息。",
+        "tip_en": "Always safe, always clear, emotionally neutral."
+      },
+      {
+        "id": "casual",
+        "label_zh": "熟人 · 热情爽快",
+        "label_en": "Warm & Casual",
+        "word": "You bet!",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 15,
+        "prompt_q_en": "\"Could you review my slides before lunch?\"",
+        "reply_en": "You bet! Send them right over.",
+        "reply_zh": "包在我身上！马上发过来吧。",
+        "tip_zh": "温度拉满、距离拉近：传达“我很乐意帮这个忙，别客气”。",
+        "tip_en": "High warmth, low distance: genuinely glad to help."
+      },
+      {
+        "id": "work",
+        "label_zh": "职场 · 大方授权",
+        "label_en": "Gracious Work",
+        "word": "By all means",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 78,
+        "prompt_q_en": "\"Mind if I invite two engineers to join?\"",
+        "reply_en": "By all means — the more perspective, the better.",
+        "reply_zh": "请便，当然欢迎——视角越多越好。",
+        "tip_zh": "专业又有风度：专门用来大方批准对方的请求。",
+        "tip_en": "Polished and generous permission — ideal for workplace collaboration."
+      },
+      {
+        "id": "formal",
+        "label_zh": "正式 · 沉稳背书",
+        "label_en": "Formal Weight",
+        "word": "Indeed",
+        "tier": "micro",
+        "warmth": 38,
+        "formality": 95,
+        "prompt_q_en": "\"Does this trend hold across all five regions?\"",
+        "reply_en": "Indeed, the pattern is remarkably consistent.",
+        "reply_zh": "确实如此，这一趋势在五个区域都高度一致。",
+        "tip_zh": "权威感与分量感拉满，适合演讲、访谈和严谨论证。",
+        "tip_en": "Adds gravitas and analytical authority."
+      },
+      {
+        "id": "concede",
+        "label_zh": "分歧 · 体面让步",
+        "label_en": "Reasoned Concession",
+        "word": "Fair enough",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 35,
+        "prompt_q_en": "\"I'd rather test one small prototype before scaling.\"",
+        "reply_en": "Fair enough — let's validate the small version first.",
+        "reply_zh": "有道理——那我们先验证小原型。",
+        "tip_zh": "成熟沟通必备：承认对方逻辑合理，不卑不亢地达成一致。",
+        "tip_en": "Acknowledges a reasonable point without over-enthusiasm."
+      }
+    ]
+  }
+}

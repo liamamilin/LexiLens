@@ -1,0 +1,619 @@
+import { renderZoomLens } from './toys/zoomLens.js';
+import { renderDirectionCompass } from './toys/directionCompass.js';
+import { renderLogicSwitch } from './toys/logicSwitch.js';
+import { renderContextMixer } from './toys/contextMixer.js';
+import { getMasteredSet, toggleMastered, speakEnglish } from './utils.js';
+
+const state = {
+  taxonomy: null,
+  manifest: null,
+  clusters: [],
+  clusterMap: new Map(),
+  ruMap: new Map(),
+  mastered: getMasteredSet(),
+  view: 'playground', // 'playground' | 'map' | 'clusters' | 'cluster'
+  activeClusterId: null,
+  filterCategory: 'ALL',
+  filterRu: 'ALL',
+  search: '',
+  langMode: 'bilingual', // 'bilingual' | 'en'
+};
+
+const STAGE_LABEL = {
+  seed: { zh: '🌱 种子', en: '🌱 Seed' },
+  sprout: { zh: '🌿 发芽', en: '🌿 Sprout' },
+  evergreen: { zh: '🌲 常青', en: '🌲 Evergreen' },
+};
+
+const TOY_LABEL = {
+  'zoom-lens': { zh: '语义缩放镜', en: 'Zoom Lens' },
+  'direction-compass': { zh: '语义方向罗盘', en: '2D Compass' },
+  'logic-switch': { zh: '句子骨架开关', en: 'Logic Switch' },
+  'context-mixer': { zh: '语境调音台', en: 'Context Mixer' },
+};
+
+function escAttr(s) {
+  return String(s || '').replace(/"/g, '&quot;');
+}
+
+function updateTopStats() {
+  const statsEl = document.getElementById('garden-stats');
+  if (statsEl) {
+    const done = state.mastered.size;
+    statsEl.textContent =
+      done > 0
+        ? `${state.clusters.length} 词簇 · 已玩懂 ${done}/${state.clusters.length}`
+        : `${state.clusters.length} 词簇 · ${state.ruMap.size} RU`;
+  }
+}
+
+async function loadData() {
+  const [taxRes, manRes] = await Promise.all([
+    fetch('./content/taxonomy.json'),
+    fetch('./content/manifest.json'),
+  ]);
+  if (!taxRes.ok || !manRes.ok) {
+    throw new Error('Failed to load taxonomy.json or manifest.json');
+  }
+  state.taxonomy = await taxRes.json();
+  state.manifest = await manRes.json();
+
+  state.taxonomy.domains.forEach((domain) => {
+    domain.rus.forEach((ru) => {
+      state.ruMap.set(ru.slug, { ...ru, domain });
+    });
+  });
+
+  const clusterPromises = state.manifest.clusters.map(async (item) => {
+    const res = await fetch(`./content/clusters/${item.file}`);
+    if (!res.ok) throw new Error(`Failed to load cluster ${item.file}`);
+    return res.json();
+  });
+
+  state.clusters = await Promise.all(clusterPromises);
+  state.clusters.forEach((c) => state.clusterMap.set(c.id, c));
+  updateTopStats();
+}
+
+function getRuClusters(ruSlug) {
+  return state.clusters.filter(
+    (c) => c.ru === ruSlug || (Array.isArray(c.related_rus) && c.related_rus.includes(ruSlug))
+  );
+}
+
+function getFilteredClusters() {
+  const q = state.search.trim().toLowerCase();
+  return state.clusters.filter((c) => {
+    if (state.filterCategory !== 'ALL' && c.category !== state.filterCategory) return false;
+    if (state.filterRu !== 'ALL') {
+      const inRu = c.ru === state.filterRu || (c.related_rus || []).includes(state.filterRu);
+      if (!inRu) return false;
+    }
+    if (!q) return true;
+    const ruInfo = state.ruMap.get(c.ru);
+    const haystack = [
+      c.id,
+      c.category,
+      c.ru,
+      ruInfo?.zh || '',
+      ruInfo?.en || '',
+      c.macro.word,
+      c.macro.zh,
+      ...(c.micros || []).flatMap((m) => [m.word, m.zh, m.tag || '']),
+    ]
+      .join(' ')
+      .toLowerCase();
+    return haystack.includes(q);
+  });
+}
+
+function renderClusterCard(c) {
+  const isEn = state.langMode === 'en';
+  const stage = STAGE_LABEL[c.status] || STAGE_LABEL.seed;
+  const toyMeta = c.toy ? TOY_LABEL[c.toy.type] : null;
+  const ruInfo = state.ruMap.get(c.ru);
+  const ruBadge =
+    c.ru === 'cross-ru'
+      ? isEn
+        ? 'Cross-RU Spine'
+        : '跨 RU 通用骨架'
+      : ruInfo
+      ? isEn
+        ? ruInfo.en
+        : `${ruInfo.zh} · ${ruInfo.slug}`
+      : c.ru;
+
+  const microPreview = (c.micros || [])
+    .slice(0, 3)
+    .map((m) => m.word)
+    .join(' / ');
+
+  const isDone = state.mastered.has(c.id);
+
+  return `
+    <article class="cluster-card" data-open-cluster="${c.id}">
+      <div class="cluster-card-top">
+        <span class="badge badge-${c.category}">${c.category}</span>
+        <div style="display:flex; gap:6px; align-items:center;">
+          ${isDone ? `<span class="badge badge-done">✓ ${isEn ? 'Played' : '已玩懂'}</span>` : ''}
+          <span class="badge badge-stage">${isEn ? stage.en : stage.zh}</span>
+        </div>
+      </div>
+      <div class="cluster-word-line">
+        <span class="cluster-macro-word">${c.macro.word}</span>
+        <span class="cluster-arrow">→</span>
+        <span class="cluster-micro-preview">${microPreview}</span>
+      </div>
+      <p class="cluster-gloss">${isEn ? c.macro.en_gloss : c.macro.zh_gloss}</p>
+      <div class="cluster-card-foot">
+        <span>${ruBadge}</span>
+        ${toyMeta ? `<span class="toy-tag">▶ ${isEn ? toyMeta.en : toyMeta.zh}</span>` : ''}
+      </div>
+    </article>
+  `;
+}
+
+function renderPlayground(root) {
+  const isEn = state.langMode === 'en';
+  const featuredIds = ['fish', 'walk', 'but', 'yes', 'thought', 'increase', 'if', 'well'];
+  const featured = featuredIds.map((id) => state.clusterMap.get(id)).filter(Boolean);
+
+  root.innerHTML = `
+    <section class="hero">
+      <div class="hero-eyebrow">
+        ${isEn ? 'Living Lexicon · 5×25 RU Map · 4 Interactive Toys' : '内容持续生长 · 5×25 RU 全覆盖 · 4 套 2 分钟交互玩具'}
+      </div>
+      <h1>${isEn ? 'Learn English words by playing with their exact boundaries.' : '别再死背词表：玩 2 分钟交互玩具，直觉悟懂大词与小词'}</h1>
+      <p>
+        ${
+          isEn
+            ? 'Every cluster pairs one fallback Macro word with precise Micro words across 4 functional categories (RU, SD, FW, Others), anchored to a complete 5×25 Referable Unit map.'
+            : '这里按 5 大认知圈层 × 25 个「可讨论对象 RU」锚定世界，把每个词簇拆成兜底的「大词」和精准的「小词」（例如 fish → bass），再配一个 2 分钟可交互网页玩具，直接玩明白语义边界。'
+        }
+      </p>
+
+      <div class="category-strip">
+        ${state.taxonomy.categories
+          .map(
+            (cat) => `
+          <button class="cat-pill-card" data-jump-cat="${cat.id}">
+            <div class="cat-pill-head">
+              <span class="badge badge-${cat.id}">${cat.id} · ${isEn ? cat.en : cat.zh}</span>
+            </div>
+            <div class="cat-pill-desc">${isEn ? cat.desc_en : cat.desc_zh}</div>
+          </button>
+        `
+          )
+          .join('')}
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>${isEn ? 'Featured 2-Minute Playgrounds' : '精选 2 分钟交互入口（四大类代表）'}</h2>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn-ghost" id="jump-map-btn">${isEn ? 'Explore 5×25 RU Map →' : '探索 5×25 RU 地图 →'}</button>
+        <button class="btn-primary" id="jump-all-btn">${isEn ? `All ${state.clusters.length} Clusters` : `查看全部 ${state.clusters.length} 个词簇`}</button>
+      </div>
+    </div>
+
+    <div class="cluster-grid">
+      ${featured.map(renderClusterCard).join('')}
+    </div>
+  `;
+
+  root.querySelector('#jump-map-btn')?.addEventListener('click', () => navigate('map'));
+  root.querySelector('#jump-all-btn')?.addEventListener('click', () => {
+    state.filterRu = 'ALL';
+    state.filterCategory = 'ALL';
+    navigate('clusters');
+  });
+
+  root.querySelectorAll('[data-jump-cat]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.filterCategory = btn.dataset.jumpCat;
+      state.filterRu = 'ALL';
+      navigate('clusters');
+    });
+  });
+
+  bindClusterOpeners(root);
+}
+
+function renderRuMap(root) {
+  const isEn = state.langMode === 'en';
+  root.innerHTML = `
+    <div class="section-head" style="margin-top:0;">
+      <h2>${isEn ? '5 Cognitive Rings × 25 Referable Units (RU)' : '5 大认知圈层 × 25 个 RU 体系地图'}</h2>
+      <span class="section-sub">${isEn ? 'All 25 RUs are active — click any tile to play its clusters' : '全部 25 个 RU 已点亮，点击任意卡片进入对应词簇'}</span>
+    </div>
+
+    ${state.taxonomy.domains
+      .map(
+        (domain) => `
+      <section class="ring-section">
+        <div class="ring-header">
+          <div class="ring-title-wrap">
+            <span class="ring-num" style="background:${domain.accent};">${domain.ring}</span>
+            <h3 class="ring-title">${isEn ? domain.en : `${domain.zh} · ${domain.en}`}</h3>
+          </div>
+          <span class="ring-desc">${isEn ? domain.desc_en : domain.desc_zh}</span>
+        </div>
+        <div class="ru-grid">
+          ${domain.rus
+            .map((ru) => {
+              const linked = getRuClusters(ru.slug);
+              return `
+              <button class="ru-tile ${linked.length > 0 ? 'has-content' : ''}" data-open-ru="${ru.slug}">
+                <div class="ru-tile-top">
+                  <span class="ru-tile-zh">${isEn ? ru.en : ru.zh}</span>
+                  <span class="ru-count ${linked.length === 0 ? 'empty' : ''}">
+                    ${linked.length > 0 ? `${linked.length} 词簇` : '待生长'}
+                  </span>
+                </div>
+                <span class="ru-tile-en">${ru.slug}</span>
+                <span class="ru-tile-hint">${ru.hint}</span>
+              </button>
+            `;
+            })
+            .join('')}
+        </div>
+      </section>
+    `
+      )
+      .join('')}
+  `;
+
+  root.querySelectorAll('[data-open-ru]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.filterRu = btn.dataset.openRu;
+      state.filterCategory = 'ALL';
+      navigate('clusters');
+    });
+  });
+}
+
+function renderClustersList(root) {
+  const isEn = state.langMode === 'en';
+  const filtered = getFilteredClusters();
+  const activeRuInfo = state.filterRu !== 'ALL' ? state.ruMap.get(state.filterRu) : null;
+
+  root.innerHTML = `
+    <div class="section-head" style="margin-top:0;">
+      <h2>
+        ${
+          activeRuInfo
+            ? isEn
+              ? `RU: ${activeRuInfo.en}`
+              : `RU 锚点：${activeRuInfo.zh}（${activeRuInfo.slug}）`
+            : isEn
+            ? 'All Growing Clusters'
+            : '全部词簇目录'
+        }
+      </h2>
+      <span class="section-sub">${filtered.length} ${isEn ? 'clusters matched' : '个匹配词簇'}</span>
+    </div>
+
+    <div class="filter-bar">
+      ${['ALL', 'RU', 'SD', 'FW', 'Others']
+        .map(
+          (cat) => `
+        <button class="filter-chip ${state.filterCategory === cat ? 'active' : ''}" data-cat="${cat}">
+          ${cat === 'ALL' ? (isEn ? 'All Categories' : '全部四类') : cat}
+        </button>
+      `
+        )
+        .join('')}
+      ${
+        state.filterRu !== 'ALL'
+          ? `<button class="filter-chip" id="clear-ru-filter">✕ ${isEn ? 'Clear RU filter' : `清除 RU 筛选 (${activeRuInfo?.zh || state.filterRu})`}</button>`
+          : ''
+      }
+    </div>
+
+    ${
+      filtered.length > 0
+        ? `<div class="cluster-grid">${filtered.map(renderClusterCard).join('')}</div>`
+        : `
+      <div class="hero" style="text-align:center;">
+        <h3 style="margin-top:0;">${isEn ? 'No matching clusters' : '未找到匹配的词簇'}</h3>
+        <p style="margin:0 auto 14px;">试试换个关键词，或者清空筛选条件查看全部已有词簇。</p>
+        <button class="btn-primary" id="reset-filters-btn">${isEn ? 'Show all clusters' : '查看全部已有词簇'}</button>
+      </div>
+    `
+    }
+  `;
+
+  root.querySelectorAll('[data-cat]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.filterCategory = btn.dataset.cat;
+      render();
+    });
+  });
+
+  const clearRuBtn = root.querySelector('#clear-ru-filter');
+  if (clearRuBtn) {
+    clearRuBtn.addEventListener('click', () => {
+      state.filterRu = 'ALL';
+      render();
+    });
+  }
+
+  const resetBtn = root.querySelector('#reset-filters-btn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      state.filterRu = 'ALL';
+      state.filterCategory = 'ALL';
+      state.search = '';
+      document.getElementById('search-input').value = '';
+      render();
+    });
+  }
+
+  bindClusterOpeners(root);
+}
+
+function renderClusterStudio(root) {
+  const c = state.clusterMap.get(state.activeClusterId);
+  if (!c) {
+    navigate('playground');
+    return;
+  }
+
+  const isEn = state.langMode === 'en';
+  const stage = STAGE_LABEL[c.status] || STAGE_LABEL.seed;
+  const ruInfo = state.ruMap.get(c.ru);
+  const ruLabel =
+    c.ru === 'cross-ru'
+      ? isEn
+        ? 'Cross-RU Spine'
+        : '跨 RU 通用骨架'
+      : ruInfo
+      ? `${ruInfo.zh} (${ruInfo.slug})`
+      : c.ru;
+
+  const linkedIds = [];
+  if (c.links) {
+    ['RU', 'SD', 'FW', 'Others'].forEach((cat) => {
+      (c.links[cat] || []).forEach((id) => {
+        if (state.clusterMap.has(id) && id !== c.id) {
+          linkedIds.push({ cat, cluster: state.clusterMap.get(id) });
+        }
+      });
+    });
+  }
+
+  const isMastered = state.mastered.has(c.id);
+
+  root.innerHTML = `
+    <div class="back-bar">
+      <button class="back-btn" id="back-to-prev">← ${isEn ? 'Back' : '返回广场'}</button>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <span class="badge badge-${c.category}">${c.category}</span>
+        <span class="badge badge-stage">${isEn ? stage.en : stage.zh}</span>
+        <span class="badge badge-micro">RU: ${ruLabel}</span>
+        <button class="mastery-btn ${isMastered ? 'done' : ''}" id="toggle-mastery-btn">
+          ${isMastered ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? 'Mark as Mastered' : '标记为已玩懂')}
+        </button>
+      </div>
+    </div>
+
+    <section class="studio-header">
+      <div class="badge badge-macro">${isEn ? 'Macro Anchor Word' : '父级大词 · 兜底锚点'}</div>
+      <div class="studio-title-row">
+        <h1 class="studio-word">${c.macro.word}</h1>
+        <button class="speak-btn" data-speak="${escAttr(c.macro.word)}" title="朗读单词">🔊</button>
+        <span class="studio-phonetic">${c.macro.phonetic || ''}</span>
+        ${isEn ? '' : `<span class="studio-zh">${c.macro.zh}</span>`}
+      </div>
+      <p style="margin:10px 0 6px; color:var(--ink-muted);">${isEn ? c.macro.en_gloss : c.macro.zh_gloss}</p>
+      <div style="font-size:14px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <strong>${c.macro.example.en}</strong>
+        <button class="speak-btn" data-speak="${escAttr(c.macro.example.en)}" title="朗读例句">🔊 例句</button>
+        ${isEn ? '' : `<span style="color:var(--ink-subtle);">${c.macro.example.zh}</span>`}
+      </div>
+    </section>
+
+    <section class="toy-panel" id="toy-mount"></section>
+
+    <div class="section-head">
+      <h2>${isEn ? `Micro Words under "${c.macro.word}"` : `挂靠在「${c.macro.word}」下的精准小词（${c.micros.length}）`}</h2>
+      <span class="section-sub">${isEn ? 'When to zoom in — and when not to' : '知道什么时候用，更要知道什么时候别乱用'}</span>
+    </div>
+
+    <div class="micro-grid">
+      ${c.micros
+        .map(
+          (m) => `
+        <div class="micro-card">
+          <div class="micro-head">
+            <div style="display:flex; align-items:center; gap:6px;">
+              <span class="micro-word">${m.word}</span>
+              <button class="speak-btn" data-speak="${escAttr(m.word)}" title="朗读">🔊</button>
+            </div>
+            <span class="badge badge-micro">L${m.level || 2} · ${m.tag || ''}</span>
+          </div>
+          <div class="micro-meta">${m.phonetic || ''} ${isEn ? '' : `· ${m.zh}`}</div>
+          <p style="margin:2px 0; font-size:14px;">${isEn ? m.en_gloss : m.zh_gloss}</p>
+          ${
+            !isEn && (m.when_to_use || m.when_awkward)
+              ? `
+            <div class="micro-rule">
+              ${m.when_to_use ? `<div><strong>适用：</strong>${m.when_to_use}</div>` : ''}
+              ${m.when_awkward ? `<div style="margin-top:4px;"><strong>避坑：</strong>${m.when_awkward}</div>` : ''}
+            </div>
+          `
+              : ''
+          }
+          <div class="micro-example">
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+              <span>${m.example.en}</span>
+              <button class="speak-btn" data-speak="${escAttr(m.example.en)}" title="朗读例句">🔊</button>
+            </div>
+            ${isEn ? '' : `<div style="color:var(--ink-subtle); font-size:12.5px; margin-top:2px;">${m.example.zh}</div>`}
+          </div>
+        </div>
+      `
+        )
+        .join('')}
+    </div>
+
+    ${
+      linkedIds.length > 0
+        ? `
+      <section class="links-panel">
+        <h3 style="margin:0 0 6px; font-size:16px;">${isEn ? 'Explore Linked Categories Around This RU' : '围绕同一语义网络的四类联动'}</h3>
+        ${!isEn && c.links?.notes_zh ? `<p class="section-sub" style="margin:0;">${c.links.notes_zh}</p>` : ''}
+        <div class="link-chips">
+          ${linkedIds
+            .map(
+              ({ cat, cluster }) => `
+            <button class="link-chip" data-open-cluster="${cluster.id}">
+              <span class="badge badge-${cat}">${cat}</span>
+              <span>${cluster.macro.word}</span>
+            </button>
+          `
+            )
+            .join('')}
+        </div>
+      </section>
+    `
+        : ''
+    }
+  `;
+
+  const toyMount = root.querySelector('#toy-mount');
+  if (c.toy && toyMount) {
+    if (c.toy.type === 'zoom-lens') renderZoomLens(toyMount, c, state.langMode);
+    else if (c.toy.type === 'direction-compass') renderDirectionCompass(toyMount, c, state.langMode);
+    else if (c.toy.type === 'logic-switch') renderLogicSwitch(toyMount, c, state.langMode);
+    else if (c.toy.type === 'context-mixer') renderContextMixer(toyMount, c, state.langMode);
+  } else if (toyMount) {
+    toyMount.innerHTML = `<p class="section-sub">该词簇仍处于种子阶段（seed），尚未挂载交互玩具。</p>`;
+  }
+
+  root.querySelector('#back-to-prev').addEventListener('click', () => navigate('playground'));
+  root.querySelector('#toggle-mastery-btn')?.addEventListener('click', () => {
+    const nowDone = toggleMastered(c.id);
+    if (nowDone) state.mastered.add(c.id);
+    else state.mastered.delete(c.id);
+    updateTopStats();
+    renderClusterStudio(root);
+  });
+  root.querySelectorAll('[data-speak]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      speakEnglish(btn.dataset.speak);
+    });
+  });
+  bindClusterOpeners(root);
+}
+
+function bindClusterOpeners(root) {
+  root.querySelectorAll('[data-open-cluster]').forEach((el) => {
+    el.addEventListener('click', () => {
+      state.activeClusterId = el.dataset.openCluster;
+      navigate('cluster', state.activeClusterId);
+    });
+  });
+}
+
+function navigate(view, clusterId = null) {
+  state.view = view;
+  if (view === 'cluster' && clusterId) {
+    state.activeClusterId = clusterId;
+    window.location.hash = `#/cluster/${clusterId}`;
+  } else if (view === 'map') {
+    window.location.hash = '#/map';
+  } else if (view === 'clusters') {
+    window.location.hash = '#/clusters';
+  } else {
+    window.location.hash = '#/';
+  }
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function syncFromHash() {
+  const hash = window.location.hash || '#/';
+  if (hash.startsWith('#/cluster/')) {
+    const id = hash.replace('#/cluster/', '').trim();
+    if (state.clusterMap.has(id)) {
+      state.view = 'cluster';
+      state.activeClusterId = id;
+      return;
+    }
+  }
+  if (hash === '#/map') {
+    state.view = 'map';
+  } else if (hash === '#/clusters') {
+    state.view = 'clusters';
+  } else {
+    state.view = 'playground';
+  }
+}
+
+function render() {
+  const root = document.getElementById('app-root');
+  if (!root || !state.taxonomy) return;
+
+  document.querySelectorAll('.nav-tab').forEach((tab) => {
+    tab.classList.toggle('active', tab.dataset.view === state.view);
+  });
+
+  if (state.view === 'playground') renderPlayground(root);
+  else if (state.view === 'map') renderRuMap(root);
+  else if (state.view === 'clusters') renderClustersList(root);
+  else if (state.view === 'cluster') renderClusterStudio(root);
+}
+
+function bindGlobalControls() {
+  document.querySelectorAll('.nav-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      if (tab.dataset.view === 'clusters') {
+        state.filterRu = 'ALL';
+      }
+      navigate(tab.dataset.view);
+    });
+  });
+
+  const searchInput = document.getElementById('search-input');
+  searchInput.addEventListener('input', (e) => {
+    state.search = e.target.value;
+    if (state.search.trim() && state.view !== 'clusters') {
+      state.view = 'clusters';
+    }
+    render();
+  });
+
+  const langBtn = document.getElementById('lang-toggle');
+  langBtn.addEventListener('click', () => {
+    state.langMode = state.langMode === 'bilingual' ? 'en' : 'bilingual';
+    langBtn.textContent = state.langMode === 'bilingual' ? '中 / EN' : 'EN Only';
+    render();
+  });
+
+  window.addEventListener('hashchange', () => {
+    syncFromHash();
+    render();
+  });
+}
+
+async function init() {
+  try {
+    await loadData();
+    bindGlobalControls();
+    syncFromHash();
+    render();
+  } catch (err) {
+    const root = document.getElementById('app-root');
+    root.innerHTML = `
+      <div class="hero">
+        <h2>无法加载本地数据</h2>
+        <p>请通过本地 HTTP 服务打开（例如 <code>python3 -m http.server 8080</code>），或直接部署到 GitHub Pages 访问。</p>
+        <p style="color:#b91c1c; font-family:var(--font-mono); font-size:12.5px; margin-top:10px;">${err.message}</p>
+      </div>
+    `;
+  }
+}
+
+init();

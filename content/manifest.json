@@ -1,0 +1,268 @@
+{
+  "version": "1.0",
+  "total_clusters": 29,
+  "total_rus": 25,
+  "clusters": [
+    {
+      "id": "belief",
+      "file": "belief.json",
+      "category": "RU",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "belief",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "bird",
+      "file": "bird.json",
+      "category": "RU",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "bird",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "fear",
+      "file": "fear.json",
+      "category": "RU",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "fear",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "fish",
+      "file": "fish.json",
+      "category": "RU",
+      "ru": "daily-life",
+      "status": "evergreen",
+      "macro": "fish",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "friend",
+      "file": "friend.json",
+      "category": "RU",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "friend",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "fuel",
+      "file": "fuel.json",
+      "category": "RU",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "fuel",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "group",
+      "file": "group.json",
+      "category": "RU",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "group",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "job",
+      "file": "job.json",
+      "category": "RU",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "job",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "light",
+      "file": "light.json",
+      "category": "RU",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "light",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "money",
+      "file": "money.json",
+      "category": "RU",
+      "ru": "economy",
+      "status": "evergreen",
+      "macro": "money",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "music",
+      "file": "music.json",
+      "category": "RU",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "music",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "news",
+      "file": "news.json",
+      "category": "RU",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "news",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "pain",
+      "file": "pain.json",
+      "category": "RU",
+      "ru": "health",
+      "status": "evergreen",
+      "macro": "pain",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "period",
+      "file": "period.json",
+      "category": "RU",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "period",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "plant",
+      "file": "plant.json",
+      "category": "RU",
+      "ru": "agriculture",
+      "status": "evergreen",
+      "macro": "plant",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "road",
+      "file": "road.json",
+      "category": "RU",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "road",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "rule",
+      "file": "rule.json",
+      "category": "RU",
+      "ru": "governance-law",
+      "status": "evergreen",
+      "macro": "rule",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "skill",
+      "file": "skill.json",
+      "category": "RU",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "skill",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "test",
+      "file": "test.json",
+      "category": "RU",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "test",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "thought",
+      "file": "thought.json",
+      "category": "RU",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "thought",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "tool",
+      "file": "tool.json",
+      "category": "RU",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "tool",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "waste",
+      "file": "waste.json",
+      "category": "RU",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "waste",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "increase",
+      "file": "increase.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "increase",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "walk",
+      "file": "walk.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "walk",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "but",
+      "file": "but.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "but",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "if",
+      "file": "if.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "if",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "well",
+      "file": "well.json",
+      "category": "Others",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "well",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "yes",
+      "file": "yes.json",
+      "category": "Others",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "yes",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "wind",
+      "file": "wind.json",
+      "category": "RU",
+      "ru": "climate",
+      "status": "sprout",
+      "macro": "wind",
+      "toy": "direction-compass"
+    }
+  ]
+}

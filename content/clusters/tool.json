@@ -1,0 +1,144 @@
+{
+  "id": "tool",
+  "category": "RU",
+  "ru": "technology",
+  "related_rus": ["work", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "tool",
+    "phonetic": "/tuːl/",
+    "zh": "工具（大词 · 技术锚点）",
+    "en_gloss": "Anything — physical or digital — built to help you accomplish a task.",
+    "zh_gloss": "技术与工程里最通用的大词：从扳手、锤子到软件插件、AI 助手，都可以统称为 tool。",
+    "example": {
+      "en": "A good search tool saves hours of manual digging every week.",
+      "zh": "好用的搜索工具每周能省下好几个小时的手工翻找。"
+    }
+  },
+  "micros": [
+    {
+      "word": "gadget",
+      "phonetic": "/ˈɡædʒɪt/",
+      "level": 2,
+      "zh": "小巧电子玩意 / 新奇小工具",
+      "tag": "便携有趣 · 消费级硬件",
+      "en_gloss": "A small, clever mechanical or electronic device — often fun or novel.",
+      "zh_gloss": "带一点“好玩、精巧、科技小玩意”味道的消费级小设备（kitchen gadget, tech gadget）。",
+      "when_to_use": "便携咖啡机、智能手环、桌搭电子小玩意。",
+      "when_awkward": "称呼医院里的核磁共振仪或大型工业机床。",
+      "example": {
+        "en": "He loves collecting clever travel gadgets that fit in a pocket.",
+        "zh": "他热衷于收集能塞进口袋的精巧旅行小工具。"
+      }
+    },
+    {
+      "word": "apparatus",
+      "phonetic": "/ˌæpəˈrætəs/",
+      "level": 3,
+      "zh": "仪器装置 / 成套设备",
+      "tag": "科研或专业系统 · 多部件协同",
+      "en_gloss": "A complex set of specialized equipment designed for scientific or technical work.",
+      "zh_gloss": "不是单个小零件，而是实验室或消防救援里成套协同运作的专业装置（breathing apparatus 呼吸器）。",
+      "when_to_use": "物理/化学实验装置、消防呼吸装置、引申指庞大的官僚体系。",
+      "when_awkward": "把家里的开瓶器或记事本软件叫 apparatus。",
+      "example": {
+        "en": "The students assembled the optical apparatus on the lab bench.",
+        "zh": "学生们在实验台上组装好了光学实验装置。"
+      }
+    },
+    {
+      "word": "rig",
+      "phonetic": "/rɪɡ/",
+      "level": 2,
+      "zh": "定制整套装备 / 机架平台",
+      "tag": "发烧友/工程定制 · 硬核拼装",
+      "en_gloss": "A custom-assembled setup of hardware built for a demanding job.",
+      "zh_gloss": "极客与工程师最爱的硬核词：摄影机套件（camera rig）、游戏主机平台（gaming rig）、钻井平台（oil rig）。",
+      "when_to_use": "影视拍摄套件、多卡 AI 工作站、硬核 DIY 装备。",
+      "when_awkward": "日常买一支圆珠笔或下载个待办 App。",
+      "example": {
+        "en": "She built a quiet dual-GPU rig for local model testing.",
+        "zh": "她自己组装了一台安静的双显卡工作站用于本地模型测试。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "skill"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "技术造物的英文层次：tool（万能工具）→ gadget（精巧小玩意）→ rig（硬核定制套件）→ apparatus（实验室成套装置）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，从最通用的「工具（tool）」一步步切换到「新奇小玩意」「硬核定制套件」与「实验室专业装置」。",
+    "prompt_en": "Zoom across technical objects — from everyday 'tool' to 'gadget', custom 'rig', and lab 'apparatus'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "gadget",
+        "zh": "科技小玩意（轻量好玩）",
+        "zoom": "0.5× 掌上精巧",
+        "naturalness": "sharp",
+        "scene_zh": "消费电子、桌搭、精巧的日常小发明",
+        "scene_en": "Clever consumer pocket devices",
+        "sentence_en": "This tiny magnetic cable clip is my favorite desk gadget.",
+        "sentence_zh": "这个小小的磁吸理线夹是我最喜欢的桌面小玩意。",
+        "insight_zh": "自带轻松有趣的消费感，适合轻量化硬件。",
+        "insight_en": "Playful, compact, and consumer-friendly."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "tool",
+        "zh": "工具（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "软硬件通吃，一切帮你干活的手段",
+        "scene_en": "Universal anchor for physical and digital tools",
+        "sentence_en": "Pick the simplest tool that gets the job done reliably.",
+        "sentence_zh": "选那个最简单、能可靠把活干完的工具。",
+        "insight_zh": "工程界最高频锚点：硬件、命令行、软件框架都能叫 tool。",
+        "insight_en": "Covers wrenches, scripts, and AI workflows alike."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "rig",
+        "zh": "定制硬核套件（DIY 平台）",
+        "zoom": "3× 发烧友套件",
+        "naturalness": "sharp",
+        "scene_zh": "摄影机稳定套件、多显卡主机、户外或工业作业平台",
+        "scene_en": "Custom-assembled pro hardware setup",
+        "sentence_en": "The filmmaker carried a compact handheld camera rig.",
+        "sentence_zh": "导演背着一套紧凑的手持摄影机套件。",
+        "insight_zh": "一眼透出“由多个专业组件亲手拼装调校”的硬核感。",
+        "insight_en": "Signals a customized, multi-part performance setup."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "apparatus",
+        "zh": "专业成套装置（科研/制度级）",
+        "zoom": "10× 实验室系统",
+        "naturalness": "overkill",
+        "scene_zh": "精密科学实验装置、医疗/救援专业设备",
+        "scene_en": "Formal scientific or technical systems",
+        "sentence_en": "Every sensor in the vacuum apparatus was calibrated twice.",
+        "sentence_zh": "真空装置里的每个传感器都校准了两遍。",
+        "insight_zh": "非常书面和硬核，别拿来指手机 App 或普通小工具。",
+        "insight_en": "Formal and clinical — save for labs or complex machinery."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你给朋友晒自己组装的一套带兔笼、外接监视器和麦克风的摄影机硬核装备，用哪个词最地道？",
+        "scenario_en": "Scenario 1: You're showing off your custom camera setup with cage, monitor, and mic.",
+        "target_level": 2,
+        "feedback_ok_zh": "太地道了！影视和极客圈管这种定制拼装套件就叫 rig。",
+        "feedback_ok_en": "Spot on! A custom pro setup like that is a 'rig'.",
+        "feedback_miss_zh": "再调调焦距：gadget 太像小玩具，apparatus 又太像化学实验室了。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "period",
+  "category": "RU",
+  "ru": "history",
+  "related_rus": ["matter-space", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "period",
+    "phonetic": "/ˈpɪriəd/",
+    "zh": "时期 / 一段时间（大词 · 历史锚点）",
+    "en_gloss": "Any stretch of time with a beginning and end — from a week to a century.",
+    "zh_gloss": "历史与时间叙述中最稳妥的大词：不管长短、不管有没有标志性转折，都可以先用 period。",
+    "example": {
+      "en": "The city grew rapidly during that thirty-year period.",
+      "zh": "在那三十年间，这座城市飞速扩张。"
+    }
+  },
+  "micros": [
+    {
+      "word": "phase",
+      "phonetic": "/feɪz/",
+      "level": 2,
+      "zh": "阶段（流程中的一环）",
+      "tag": "短期有序 · 项目与成长高频",
+      "en_gloss": "One distinct stage in a larger unfolding cycle or project.",
+      "zh_gloss": "强调“这是整个演进链条里的第几步”，后面一定会过渡到下一阶段。",
+      "when_to_use": "产品研发一期/二期、孩子成长阶段、历史变革的过渡期。",
+      "when_awkward": "形容长达几百年的帝国时代。",
+      "example": {
+        "en": "We're entering the testing phase of the project next Monday.",
+        "zh": "下周一我们将进入项目的测试阶段。"
+      }
+    },
+    {
+      "word": "era",
+      "phonetic": "/ˈɪrə/",
+      "level": 2,
+      "zh": "时代（有鲜明气质的大时期）",
+      "tag": "数十年到数百年 · 标志性特征",
+      "en_gloss": "A long historical span defined by a signature technology, mood, or culture.",
+      "zh_gloss": "不是冷冰冰的时间段，而是自带强烈时代滤镜的岁月（如蒸汽时代、互联网时代、爵士时代）。",
+      "when_to_use": "总结某种技术或文化主导的整个时代（the AI era）。",
+      "when_awkward": "形容只有两周的短期冲刺。",
+      "example": {
+        "en": "Smartphones ushered in an era of constant connectivity.",
+        "zh": "智能手机开启了一个时刻在线的时代。"
+      }
+    },
+    {
+      "word": "epoch",
+      "phonetic": "/ˈepək/",
+      "level": 3,
+      "zh": "纪元 / 划时代新纪元",
+      "tag": "地质级或文明转折级 · 极其宏大",
+      "en_gloss": "A vast span of history or geology marked by a profound turning point.",
+      "zh_gloss": "尺度最大、分量最重的历史/地质纪元（如人类世 Anthropocene epoch，或 AI 训练里遍历完一遍全量数据）。",
+      "when_to_use": "文明史大转折、地质纪元、深度学习训练轮次。",
+      "when_awkward": "形容“我大二那段爱喝冰美式的时期”。",
+      "example": {
+        "en": "The printing press opened a new epoch in human knowledge.",
+        "zh": "印刷术开启了人类知识传播的新纪元。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "rule"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "历史时间尺度逐级放大：phase（阶段）→ period（时期）→ era（时代）→ epoch（文明/地质纪元）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "滑动时间望远镜，从短期项目里的「阶段（phase）」一路拉远到文明转折级的「纪元（epoch）」。",
+    "prompt_en": "Slide the historical telescope from a short project 'phase' out to a civilization-scale 'epoch'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "phase",
+        "zh": "阶段（进程中的一环）",
+        "zoom": "0.5× 短期步骤",
+        "naturalness": "sharp",
+        "scene_zh": "项目里程碑、事物演变的过渡环节",
+        "scene_en": "A temporary stage inside a sequence",
+        "sentence_en": "Phase one focuses on building the core taxonomy.",
+        "sentence_zh": "第一阶段聚焦于把核心体系搭稳。",
+        "insight_zh": "自带“承上启下、很快会进入下一阶段”的动态感。",
+        "insight_en": "Signals a step in a larger unfolding process."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "period",
+        "zh": "时期（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "任意长短的时间区间，客观中性",
+        "scene_en": "Any neutral span of time",
+        "sentence_en": "After a quiet period, trade began to recover.",
+        "sentence_zh": "经历了一段沉寂期后，贸易开始复苏。",
+        "insight_zh": "最稳妥的兜底大词，长短皆宜、不夸大分量。",
+        "insight_en": "Safe, neutral anchor for any timeframe."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "era",
+        "zh": "时代（鲜明气质的大跨度）",
+        "zoom": "3× 时代格局",
+        "naturalness": "sharp",
+        "scene_zh": "由某项技术、思潮或人物定义的历史时期",
+        "scene_en": "A defining cultural or technological age",
+        "sentence_en": "We are living through the early days of the AI era.",
+        "sentence_zh": "我们正身处人工智能时代的早期。",
+        "insight_zh": "赋予一段历史鲜明的“主题标签”与集体记忆。",
+        "insight_en": "Gives a historical stretch a signature identity."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "epoch",
+        "zh": "纪元（文明/地质级转折）",
+        "zoom": "10× 史诗尺度",
+        "naturalness": "overkill",
+        "scene_zh": "文明史大拐点或地质年代划分",
+        "scene_en": "Civilization-scale or geological turning point",
+        "sentence_en": "Geologists debate whether we have entered a new epoch.",
+        "sentence_zh": "地质学家正在争论我们是否已步入一个新纪元。",
+        "insight_zh": "史诗级分量：留给真正改写文明或地球史的节点。",
+        "insight_en": "Monumental weight — avoid for ordinary short trends."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在做项目规划，想说“我们现在处于原型验证阶段，下个月进入正式开发”。",
+        "scenario_en": "Scenario 1: Planning a roadmap, you want to name the prototype stage before development begins.",
+        "target_level": 0,
+        "feedback_ok_zh": "精准！项目推进里的分步环节就该用 phase。",
+        "feedback_ok_en": "Spot on! 'Phase' is built for sequential project stages.",
+        "feedback_miss_zh": "尺度太大了，往最左端调到短期有序的“阶段”。"
+      }
+    ]
+  }
+}

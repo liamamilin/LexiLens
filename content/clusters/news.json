@@ -1,0 +1,165 @@
+{
+  "id": "news",
+  "category": "RU",
+  "ru": "media",
+  "related_rus": ["language", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "news",
+    "phonetic": "/nuːz/",
+    "zh": "消息 / 新闻（大词 · 传播锚点）",
+    "en_gloss": "Newly received information about recent events — neutral in source and reliability.",
+    "zh_gloss": "媒体与日常交流的通用大词：不管是官方公告还是朋友近况，都可以统称 news（注意不可数）。",
+    "example": {
+      "en": "Have you heard the news about the new subway line?",
+      "zh": "你听说新地铁线的消息了吗？"
+    }
+  },
+  "micros": [
+    {
+      "word": "headline",
+      "phonetic": "/ˈhedlaɪn/",
+      "level": 2,
+      "zh": "头条标题 / 大新闻焦点",
+      "tag": "公开 + 夺人眼球",
+      "en_gloss": "The bold top title of a story — or an event big enough to dominate public attention.",
+      "zh_gloss": "不仅指报纸网页最醒目的标题，也指“上头条的轰动大事”（make headlines）。",
+      "when_to_use": "概括今天最受瞩目的公开热点。",
+      "when_awkward": "私下悄悄流传的未证实小道消息。",
+      "example": {
+        "en": "The breakthrough made headlines around the world.",
+        "zh": "这项突破登上了全球各地的头条。"
+      }
+    },
+    {
+      "word": "scoop",
+      "phonetic": "/skuːp/",
+      "level": 2,
+      "zh": "独家猛料",
+      "tag": "抢先曝光 · 新闻界荣誉词",
+      "en_gloss": "An important story published first by one outlet before rivals get it.",
+      "zh_gloss": "原意是“一勺挖起来”，引申为记者抢在所有同行之前挖到的独家重磅新闻。",
+      "when_to_use": "夸某家媒体抢先爆出重磅独家报道。",
+      "when_awkward": "所有官方渠道同步群发的通稿（那叫 press release）。",
+      "example": {
+        "en": "The tech blog landed a huge scoop on the upcoming chip.",
+        "zh": "这家科技博客拿到了关于新款芯片的重磅独家。"
+      }
+    },
+    {
+      "word": "leak",
+      "phonetic": "/liːk/",
+      "level": 2,
+      "zh": "内部泄密 / 偷跑消息",
+      "tag": "非官方渠道流出 · 半真半假",
+      "en_gloss": "Confidential information intentionally or accidentally disclosed to the public.",
+      "zh_gloss": "本该保密的内部文件、产品谍照或政策草案，提前漏到了媒体手里。",
+      "when_to_use": "新手机发布前的谍照、政府或公司内部流出的备忘录。",
+      "when_awkward": "公司主动召开的发布会公告。",
+      "example": {
+        "en": "According to a leak, the redesign will ship in autumn.",
+        "zh": "据内部泄露消息称，改版将在秋季发布。"
+      }
+    },
+    {
+      "word": "rumor",
+      "phonetic": "/ˈruːmər/",
+      "level": 2,
+      "zh": "传闻 / 谣言",
+      "tag": "未经核实 · 口耳相传",
+      "en_gloss": "A circulating story of uncertain or doubtful truth.",
+      "zh_gloss": "大家都在传，但还没人拿出实锤证实的消息（可真可假，但默认存疑）。",
+      "when_to_use": "茶水间八卦、市场未证实的并购传闻。",
+      "when_awkward": "已经白纸黑字官宣的事实。",
+      "example": {
+        "en": "Take that rumor with a grain of salt until they confirm it.",
+        "zh": "在官方证实之前，这个传闻先听听就好。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "friend"],
+    "FW": ["but"],
+    "Others": ["yes"],
+    "notes_zh": "看懂英文媒体，关键是辨别消息的「可信度」与「公开程度」：rumor → leak → scoop → headline。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同信息来源渠道，观察同一条“公司要发新产品”的消息，如何从泛泛的 news 变成精准媒体小词。",
+    "prompt_en": "Switch the media channel to see how the exact same story shifts from plain 'news' to rumor, leak, scoop, or headline.",
+    "base_intent_zh": "核心对象：一条新消息的传播形态",
+    "base_intent_en": "Core Subject: How a piece of news travels",
+    "channels": [
+      {
+        "id": "neutral",
+        "label_zh": "基准 · 泛指消息",
+        "label_en": "Plain News",
+        "word": "news",
+        "tier": "macro",
+        "warmth": 50,
+        "formality": 55,
+        "prompt_q_en": "Source: General conversation",
+        "reply_en": "Did you catch the news about the autumn launch?",
+        "reply_zh": "你看到秋季发布会的消息了吗？",
+        "tip_zh": "兜底大词：不强调消息是偷跑的还是官宣的。",
+        "tip_en": "Neutral macro term — says nothing about how it broke."
+      },
+      {
+        "id": "rumor",
+        "label_zh": "茶水间 · 未证实",
+        "label_en": "Unverified",
+        "word": "rumor",
+        "tier": "micro",
+        "warmth": 30,
+        "formality": 20,
+        "prompt_q_en": "Source: Whispered in the hallway",
+        "reply_en": "There's a rumor going around that they're scrapping the old model.",
+        "reply_zh": "外面都在传他们要砍掉旧机型。",
+        "tip_zh": "自动标明“我可没核实过”，可信度最低。",
+        "tip_en": "Signals hearsay — low verification, high caution."
+      },
+      {
+        "id": "leak",
+        "label_zh": "内部偷跑 · 谍照",
+        "label_en": "Internal Leak",
+        "word": "leak",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 45,
+        "prompt_q_en": "Source: Supply-chain photo",
+        "reply_en": "A fresh leak just revealed the exact battery specs.",
+        "reply_zh": "最新一份内部偷跑直接曝光了电池参数。",
+        "tip_zh": "说明消息本该保密却提前流了出来，往往有一定内部源头。",
+        "tip_en": "Unauthorized disclosure from inside the pipeline."
+      },
+      {
+        "id": "scoop",
+        "label_zh": "媒体抢先 · 独家",
+        "label_en": "Exclusive Scoop",
+        "word": "scoop",
+        "tier": "micro",
+        "warmth": 78,
+        "formality": 70,
+        "prompt_q_en": "Source: Investigative journalist",
+        "reply_en": "The newsletter scored a major scoop hours before the press release.",
+        "reply_zh": "这家通讯比官方通稿提前几小时拿下了重磅独家。",
+        "tip_zh": "强调记者的挖掘与速度优势：抢在所有人之前报道。",
+        "tip_en": "Celebrates beating every rival outlet to a verified story."
+      },
+      {
+        "id": "headline",
+        "label_zh": "全网焦点 · 头条",
+        "label_en": "Front-Page",
+        "word": "headline",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 88,
+        "prompt_q_en": "Source: Major front pages",
+        "reply_en": "The announcement dominated every headline this morning.",
+        "reply_zh": "这条官宣今天一早霸占了所有头条。",
+        "tip_zh": "最大公开影响力：已经成为人人都在讨论的公共焦点。",
+        "tip_en": "Maximum public visibility and mainstream impact."
+      }
+    ]
+  }
+}
