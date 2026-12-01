@@ -1,0 +1,149 @@
+{
+  "id": "daily-freq",
+  "category": "FW",
+  "ru": "daily-life",
+  "related_rus": ["health", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "usually / rarely / hardly",
+    "phonetic": "/ˈjuːʒuəli · ˈrerli · ˈhɑːrdli/",
+    "zh": "日常起居频率三剑客（常规 vs 罕见 vs 几乎不）",
+    "en_gloss": "Three high-frequency adverbs that calibrate daily habits — and prevent the classic 'hardly' mistake.",
+    "zh_gloss": "聊生活习惯最高频的频率词：常规习惯用 **usually**，偶尔才做一次用 **rarely**，而 **hardly** 本身就表示“几乎不”（绝对不要再加 not！）。",
+    "example": {
+      "en": "I usually brew coffee at home, rarely order pastries, and hardly ever drink soda.",
+      "zh": "我通常在家煮咖啡，很少点甜点，而且几乎从不喝汽水。"
+    }
+  },
+  "micros": [
+    {
+      "word": "usually",
+      "phonetic": "/ˈjuːʒuəli/",
+      "level": 2,
+      "zh": "usually · 通常 / 八成时候（常规习惯）",
+      "tag": "75%-85% 频率 · 默认生活节奏",
+      "en_gloss": "Describes your normal default routine — what happens most days without being a strict rule.",
+      "zh_gloss": "比 always 真实、留有弹性：说明“平时一般都这样”，放在实义动词前、be 动词后。",
+      "when_to_use": "介绍日常作息、常吃的早餐、平时通勤方式。",
+      "when_awkward": "一辈子只发生一两次的罕见事。",
+      "example": {
+        "en": "We usually cook a big batch of soup on Sunday afternoons.",
+        "zh": "我们通常周日下午会煮一大锅汤。"
+      }
+    },
+    {
+      "word": "rarely",
+      "phonetic": "/ˈrerli/",
+      "level": 2,
+      "zh": "rarely · 很少 / 难得一次（5%-10%）",
+      "tag": "低频但确实偶尔发生 · 不带否定词",
+      "en_gloss": "Happening very infrequently — softer and cleaner than 'almost never'.",
+      "zh_gloss": "干净利落表示“一年到头难得几回”，本身已带否定含义，不要说 doesn't rarely ❌。",
+      "when_to_use": "很少吃夜宵、难得叫外卖、很少熬夜。",
+      "when_awkward": "每周固定做三次的事。",
+      "example": {
+        "en": "She rarely eats heavy fried food on weekday nights.",
+        "zh": "工作日晚上她很少吃油腻的油炸食物。"
+      }
+    },
+    {
+      "word": "hardly",
+      "phonetic": "/ˈhɑːrdli/",
+      "level": 2,
+      "zh": "hardly · 几乎不（致命防错：≠ hard！）",
+      "tag": "接近 0% · 自带否定，与努力 hard 无关",
+      "en_gloss": "Almost not at all — completely different from the adverb 'hard' (with great effort).",
+      "zh_gloss": "头号避坑词：**work hard** 是“努力工作”，**hardly work** 是“几乎没干活摸鱼”！而且 hardly 本身就是否定词，后面不要再加 not。",
+      "when_to_use": "几乎不喝含糖饮料（hardly ever）、忙到几乎没时间做饭（hardly have time）。",
+      "when_awkward": "想夸人“学习很刻苦”（必须用 study hard ✅，千万别说 study hardly ❌！）。",
+      "example": {
+        "en": "He works so hard during harvest week that he hardly sleeps.",
+        "zh": "秋收那周他干活拼命得几乎没怎么睡。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["meal", "clothes", "cup"],
+    "SD": ["cook", "clean", "wear"],
+    "FW": ["kitchen-prep", "med-time"],
+    "notes_zh": "记住两条铁律：1) rarely 和 hardly 自己就是半个否定词，前面不准加 don't/doesn't；2) work hard = 努力，hardly work = 几乎不干活！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动日常频率开关，直观感受从「80% 常规习惯（usually）」一路降到「10% 难得一次（rarely）」与「2% 几乎不（hardly）」。",
+    "prompt_en": "Flip between 'usually' (~80%), 'rarely' (~10%), and 'hardly' (~2%) to lock in frequency and avoid the 'hard/hardly' trap.",
+    "scenarios": [
+      {
+        "ru": "daily-life",
+        "ru_zh": "日常饮食 · 频率刻度",
+        "clause_a_en": "Watch how one adverb completely flips your weekly habit:",
+        "clause_a_zh": "换一个频率词，整周的生活习惯瞬间反转：",
+        "switches": [
+          {
+            "word": "usually",
+            "tier": "macro",
+            "clause_b_en": "I usually pack a simple lunch from home on weekdays.",
+            "clause_b_zh": "工作日我通常从家里带一份简餐午饭（约 80% 频率）。",
+            "tilt": -52,
+            "relation_zh": "常规高频（~80%）",
+            "relation_en": "Normal Routine (~80%)",
+            "nuance_zh": "放在实义动词 pack 前面，表明这是你的默认习惯。",
+            "nuance_en": "Sits before the main verb to set your baseline habit."
+          },
+          {
+            "word": "rarely",
+            "tier": "micro",
+            "clause_b_en": "I rarely buy sugary drinks when eating out.",
+            "clause_b_zh": "在外面吃饭时，我很少点含糖饮料（约 10% 频率）。",
+            "tilt": 28,
+            "relation_zh": "偶尔难得（~10%）",
+            "relation_en": "Infrequent (~10%)",
+            "nuance_zh": "干净利落，千万别写成 I don't rarely buy ❌。",
+            "nuance_en": "Already negative in feel — never pair with 'don't'."
+          },
+          {
+            "word": "hardly",
+            "tier": "micro",
+            "clause_b_en": "I hardly ever skip breakfast before a busy morning.",
+            "clause_b_zh": "忙碌的早晨前，我几乎从来不跳过早饭（接近 0%）。",
+            "tilt": 58,
+            "relation_zh": "几乎为零（~2% · 非努力！）",
+            "relation_en": "Almost Never (~2%)",
+            "nuance_zh": "记住：hardly ≠ hard！hardly ever = 几乎从不。",
+            "nuance_en": "Remember: 'hardly' means almost zero, never 'with effort'."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "起居与工作 · hard vs hardly 避坑",
+        "clause_a_en": "Spot the life-saving difference between 'hard' and 'hardly':",
+        "clause_a_zh": "一字之差、意思完全相反的经典对比：",
+        "switches": [
+          {
+            "word": "usually",
+            "tier": "macro",
+            "clause_b_en": "She usually works hard in the morning and rests by seven.",
+            "clause_b_zh": "她通常上午很拼命工作，七点前就收工休息（works hard = 努力）。",
+            "tilt": -40,
+            "relation_zh": "常规 + 努力（work hard）",
+            "relation_en": "Effortful Routine",
+            "nuance_zh": "夸人努力、用力刷锅，副词永远用 hard（不加 -ly！）。",
+            "nuance_en": "'Hard' (no -ly) is the real adverb for high effort."
+          },
+          {
+            "word": "hardly",
+            "tier": "micro",
+            "clause_b_en": "That old sponge hardly cleaned the burnt pan at all.",
+            "clause_b_zh": "那块旧海绵几乎完全没把糊锅刷干净（hardly = 几乎没有）。",
+            "tilt": 54,
+            "relation_zh": "几乎没有（hardly）",
+            "relation_en": "Almost Zero Effect",
+            "nuance_zh": "一加上 -ly 就变成否定词“几乎不”，再也不表示努力！",
+            "nuance_en": "Adding -ly flips the meaning to 'barely at all'."
+          }
+        ]
+      }
+    ]
+  }
+}

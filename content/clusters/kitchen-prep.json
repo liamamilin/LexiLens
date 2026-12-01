@@ -1,0 +1,160 @@
+{
+  "id": "kitchen-prep",
+  "category": "FW",
+  "ru": "daily-life",
+  "related_rus": ["body", "matter-space"],
+  "status": "evergreen",
+  "macro": {
+    "word": "in / on / with",
+    "phonetic": "/ɪn · ɒn · wɪð/",
+    "zh": "餐桌与厨房介词三剑客",
+    "en_gloss": "Three spatial & ingredient hinges that make recipes and café orders sound instantly native.",
+    "zh_gloss": "点餐和看菜谱最容易用混的三个介词：放进杯/锅/油里用 **in**，摆在盘/菜单/炉面上用 **on**，配着调料/小菜一起吃用 **with**。",
+    "example": {
+      "en": "Sear the sea bass in olive oil, serve it on a warm plate, and finish with lemon.",
+      "zh": "用橄榄油煎海鲈鱼（in），装在温热的盘子里（on），最后淋上柠檬汁（with）。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in (a mug / olive oil / a pan)",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "in · 盛在深容器里 / 浸在油脂汤汁里烹",
+      "tag": "马克杯 / 碗 / 锅 / 用黄油煎",
+      "en_gloss": "Used for deep vessels (mug, bowl, pot) and cooking mediums (butter, olive oil, broth).",
+      "zh_gloss": "记住两个厨房神规律：1) 深壁容器（tea in a mug、soup in a bowl）用 in；2) “用黄油/橄榄油煎”英文也说 cook **in** butter（不是 with！）。",
+      "when_to_use": "咖啡倒进杯里、用橄榄油煎鱼、汤盛在碗里。",
+      "when_awkward": "把烤鱼平铺在浅餐盘上（浅盘用 on a plate）。",
+      "example": {
+        "en": "Sear the salmon fillet in a tablespoon of olive oil.",
+        "zh": "用一汤匙橄榄油煎三文鱼排。"
+      }
+    },
+    {
+      "word": "on (a plate / the menu / low heat)",
+      "phonetic": "/ɒn/",
+      "level": 2,
+      "zh": "on · 摆在浅盘/菜单/炉火档位上",
+      "tag": "餐盘 / 吐司片 / 菜单 / 小火",
+      "en_gloss": "Used for flat surfaces (plate, toast, counter), menus, and stove heat levels.",
+      "zh_gloss": "浅平的表面一律用 on：煎鱼装盘（on a plate）、吐司抹酱（on toast）、菜单上有（on the menu）、小火慢炖（on low heat）。",
+      "when_to_use": "装盘、看菜单有什么、调炉灶火力大小。",
+      "when_awkward": "把汤盛在深碗里（深碗用 in a bowl）。",
+      "example": {
+        "en": "Freshly caught sea bass is back on the menu tonight.",
+        "zh": "新鲜捕捞的海鲈鱼今晚重新回到菜单上了。"
+      }
+    },
+    {
+      "word": "with (lemon / herbs / a side)",
+      "phonetic": "/wɪð/",
+      "level": 2,
+      "zh": "with · 搭配香料、配菜或加料",
+      "tag": "点餐加料 / 撒海盐 / 配薯条",
+      "en_gloss": "Pairs a main dish with seasonings, toppings, sauces, or a side dish.",
+      "zh_gloss": "点菜最实用：牛排配烤土豆（with roasted potatoes）、冰美式加燕麦奶（with oat milk）、撒一把百里香（season with thyme）。",
+      "when_to_use": "点咖啡加奶、主菜配配菜、用盐胡椒调味。",
+      "when_awkward": "说“把茶倒在马克杯里”（容器内要用 in）。",
+      "example": {
+        "en": "We ordered grilled cod with roasted carrots and a wedge of lemon.",
+        "zh": "我们点了烤鳕鱼，搭配烤胡萝卜和一块柠檬。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "cup", "meal"],
+    "SD": ["cook", "clean", "taste"],
+    "FW": ["through", "daily-freq"],
+    "notes_zh": "厨房点餐 3 秒记忆法：深碗热油锅里用 in，浅盘菜单炉火上用 on，配菜加料调味用 with！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "在「厨房烹饪」与「餐厅点单」场景下拨动介词开关——一眼分清 in（深器皿/油汤介质）、on（浅盘/菜单/火候）与 with（搭配加料）。",
+    "prompt_en": "Pick Kitchen or Café mode and flip between 'in', 'on', and 'with' to master culinary prepositions.",
+    "scenarios": [
+      {
+        "ru": "daily-life",
+        "ru_zh": "厨房下厨 · 容器与火候",
+        "clause_a_en": "Notice how physical depth and medium decide the preposition:",
+        "clause_a_zh": "看器皿深浅与烹饪介质如何决定介词：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "macro",
+            "clause_b_en": "Simmer the chopped tomatoes gently in olive oil.",
+            "clause_b_zh": "把切碎的番茄放进橄榄油里小火慢炖（油脂介质用 in）。",
+            "tilt": -42,
+            "relation_zh": "油脂/深锅内部（in）",
+            "relation_en": "Inside Pot / Oil",
+            "nuance_zh": "中文说“用橄榄油煎”，英文习惯把油当成浸入的介质，说 cook in olive oil。",
+            "nuance_en": "Cooking fats (butter, oil) take 'in' as the heating medium."
+          },
+          {
+            "word": "on",
+            "tier": "micro",
+            "clause_b_en": "Keep the soup simmering on low heat for twenty minutes.",
+            "clause_b_zh": "把汤开在最小火候上慢炖二十分钟（火候/浅盘用 on）。",
+            "tilt": 0,
+            "relation_zh": "炉火档位 / 浅盘表面（on）",
+            "relation_en": "Heat Setting / Flat Plate",
+            "nuance_zh": "炉灶火候（on high / low heat）和装在浅盘里（on a plate）一律用 on。",
+            "nuance_en": "Stove heat levels and flat plates always take 'on'."
+          },
+          {
+            "word": "with",
+            "tier": "micro",
+            "clause_b_en": "Finish the seared fish with sea salt and fresh thyme.",
+            "clause_b_zh": "用海盐和新鲜百里香给煎鱼收尾调味（撒料搭配用 with）。",
+            "tilt": 44,
+            "relation_zh": "调味与点缀（with）",
+            "relation_en": "Seasoning & Garnish",
+            "nuance_zh": "盐、胡椒、香草、酱汁这类“加风味的配角”，一律用 with。",
+            "nuance_en": "Seasonings, toppings, and accompaniments pair with 'with'."
+          }
+        ]
+      },
+      {
+        "ru": "cup",
+        "ru_zh": "咖啡馆点单 · 杯盘与加奶",
+        "clause_a_en": "Spot the exact café phrasing native speakers use:",
+        "clause_a_zh": "看懂地道英文咖啡馆点单里的介词分工：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "macro",
+            "clause_b_en": "Could I have my latte in a ceramic mug for here?",
+            "clause_b_zh": "我堂食，麻烦把我的拿铁装在陶瓷马克杯里好吗？（深杯用 in）。",
+            "tilt": -40,
+            "relation_zh": "装在杯子里（in a mug）",
+            "relation_en": "Inside a Cup",
+            "nuance_zh": "点堂食咖啡防一次性纸杯，说 “in a mug / in my own tumbler” 最地道。",
+            "nuance_en": "Deep cups and travel tumblers take 'in'."
+          },
+          {
+            "word": "on",
+            "tier": "micro",
+            "clause_b_en": "They served the warm croissant on a small wooden board.",
+            "clause_b_zh": "他们把温热的可颂摆在小木托盘上端了过来（平面用 on）。",
+            "tilt": 0,
+            "relation_zh": "平盘 / 吐司面（on）",
+            "relation_en": "On a Flat Surface",
+            "nuance_zh": "只要东西是“摆在平面上”（on a plate / on toast），就用 on。",
+            "nuance_en": "Anything resting atop a flat dish or toast uses 'on'."
+          },
+          {
+            "word": "with",
+            "tier": "micro",
+            "clause_b_en": "I'll take an iced black tea with a slice of lemon.",
+            "clause_b_zh": "我要一杯冰红茶，配一片柠檬（加料用 with）。",
+            "tilt": 42,
+            "relation_zh": "加奶/加柠檬（with）",
+            "relation_en": "Add-ins & Sides",
+            "nuance_zh": "加冰、加燕麦奶（with oat milk）、配柠檬片，全靠 with 一句搞定。",
+            "nuance_en": "Effortless way to customize drinks and sides."
+          }
+        ]
+      }
+    ]
+  }
+}

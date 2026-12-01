@@ -1,0 +1,159 @@
+{
+  "id": "clothes",
+  "category": "RU",
+  "ru": "daily-life",
+  "related_rus": ["climate", "body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "clothes",
+    "phonetic": "/kloʊðz/",
+    "zh": "衣服（大词 · 穿戴起居锚点）",
+    "en_gloss": "Items worn to cover the body — always plural in English, the universal everyday anchor.",
+    "zh_gloss": "日常衣着最通用的大词（注意 clothes 永远是复数，没有单数 a clothe ❌，单件衣服说 a piece of clothing）：洗衣服、打包衣服全用它。",
+    "example": {
+      "en": "Pack warm clothes — coastal evenings get chilly fast.",
+      "zh": "带上暖和的衣服——海边晚上降温很快。"
+    }
+  },
+  "micros": [
+    {
+      "word": "outfit",
+      "phonetic": "/ˈaʊtfɪt/",
+      "level": 2,
+      "zh": "一整套穿搭",
+      "tag": "上下身+鞋子配色整体 · 时尚高频",
+      "en_gloss": "A coordinated set of clothes and shoes worn together for a specific occasion.",
+      "zh_gloss": "不是零散几件衣服，而是经过搭配“今天出门穿的这一整身”（love your outfit 你今天这身真好看！）。",
+      "when_to_use": "夸别人今天穿搭好看、准备面试或旅行的整套衣服。",
+      "when_awkward": "把衣柜里等待洗的一堆脏袜子和睡衣统称 outfit。",
+      "example": {
+        "en": "That linen shirt and canvas sneaker combo makes a clean summer outfit.",
+        "zh": "那件亚麻衬衫配帆布鞋搭出了一身清爽的夏日穿搭。"
+      }
+    },
+    {
+      "word": "hoodie",
+      "phonetic": "/ˈhʊdi/",
+      "level": 2,
+      "zh": "连帽卫衣",
+      "tag": "极高舒适度 · 周末/程序员/校园标配",
+      "en_gloss": "A soft, casual sweatshirt with a hood attached at the neck.",
+      "zh_gloss": "带帽子的套头或拉链厚卫衣，欧美校园和科技公司出镜率最高的一件单品。",
+      "when_to_use": "居家、坐长途飞机、休闲周末套一件就出门。",
+      "when_awkward": "出席要求正式西装礼服的晚宴。",
+      "example": {
+        "en": "He pulled on a soft gray hoodie before stepping out for coffee.",
+        "zh": "出门买咖啡前，他套上了一件柔软的灰色连帽卫衣。"
+      }
+    },
+    {
+      "word": "blazer",
+      "phonetic": "/ˈbleɪzər/",
+      "level": 2,
+      "zh": "单穿西装外套（商务休闲风）",
+      "tag": "比西装套装轻松 · 见客户/聚餐百搭",
+      "en_gloss": "A tailored jacket worn alone over jeans or trousers — sharper than a hoodie, lighter than a suit.",
+      "zh_gloss": "不配成套西裤、单穿用来提升精神气和得体度的西装外套（搭白 T 恤和牛仔裤就是经典 smart casual）。",
+      "when_to_use": "演讲、见客户、稍微正式一点的晚餐约会。",
+      "when_awkward": "去海滩游泳或健身房跑步。",
+      "example": {
+        "en": "Throwing a navy blazer over a plain tee instantly sharpens the look.",
+        "zh": "纯色 T 恤外面搭一件藏青西装外套，整个人瞬间精神利落。"
+      }
+    },
+    {
+      "word": "parka",
+      "phonetic": "/ˈpɑːrkə/",
+      "level": 3,
+      "zh": "极寒防风大羽绒服（派克大衣）",
+      "tag": "带毛领防风雪 · 零下严寒专用",
+      "en_gloss": "A heavy, windproof, insulated winter coat with a hood built for freezing cold.",
+      "zh_gloss": "比普通 jacket 厚重得多的过冬硬核装备，带防风帽子，零下雪天出门必备。",
+      "when_to_use": "暴雪天、极寒旅行、防风保暖。",
+      "when_awkward": "春天二十度微风穿的薄风衣或小夹克。",
+      "example": {
+        "en": "Zip up your insulated parka before heading into that winter gale.",
+        "zh": "走进那股冬季狂风前，把防风大羽绒服拉链拉好。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "skin", "cup"],
+    "SD": ["wear", "clean"],
+    "FW": ["daily-freq"],
+    "notes_zh": "从整堆衣服（clothes）到一整身穿搭（outfit），再到具体单品 hoodie（卫衣）→ blazer（单西外套）→ parka（极寒防风大衣），看天气和场合一秒选对。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动穿衣焦距，从最广义的「衣着（clothes）」聚焦到「整套穿搭（outfit）」，再锁定「连帽卫衣」与「极寒派克大衣」。",
+    "prompt_en": "Zoom from broad 'clothes' to a coordinated 'outfit', casual 'hoodie', and winter 'parka'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "wardrobe",
+        "zh": "衣橱 / 全部行头（集合广角）",
+        "zoom": "0.5× 整个衣柜",
+        "naturalness": "broad",
+        "scene_zh": "整理四季衣物、胶囊衣橱（capsule wardrobe）",
+        "scene_en": "Your entire collection of clothes",
+        "sentence_en": "A simple capsule wardrobe makes getting dressed effortless.",
+        "sentence_zh": "一个简洁的胶囊衣橱让每天穿衣毫不费力。",
+        "insight_zh": "俯瞰整个衣柜的集合视角，既指物理衣柜也指个人穿衣风格库。",
+        "insight_en": "Covers your whole closet and personal style range."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "clothes",
+        "zh": "衣服（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "洗衣、打包行李、买新衣服",
+        "scene_en": "Everyday laundry, packing, and shopping",
+        "sentence_en": "Fold dry clothes right out of the dryer to skip ironing.",
+        "sentence_zh": "刚从烘干机拿出来的干衣服立刻叠好，就能省掉熨烫。",
+        "insight_zh": "最常用的兜底大词，记住它永远用复数形式。",
+        "insight_en": "Universal everyday anchor (always plural)."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "outfit",
+        "zh": "整套穿搭（场景搭配）",
+        "zoom": "3× 浑身搭配",
+        "naturalness": "sharp",
+        "scene_zh": "夸赞别人今天的整体造型搭配",
+        "scene_en": "Coordinated look from head to toe",
+        "sentence_en": "Your autumn outfit looks warm and effortless today.",
+        "sentence_zh": "你今天的秋日穿搭看着既暖和又松弛好看。",
+        "insight_zh": "把单件衣服串联成整体审美，社交夸人超实用。",
+        "insight_en": "Focuses on the coordinated look rather than separate items."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "parka",
+        "zh": "极寒防风大衣（极端气候单品）",
+        "zoom": "10× 硬核单品",
+        "naturalness": "sharp",
+        "scene_zh": "暴雪零下低温的防风保暖外套",
+        "scene_en": "Heavy-duty freezing-weather coat",
+        "sentence_en": "A waterproof parka keeps freezing sleet out during winter walks.",
+        "sentence_zh": "一件防水防风大衣能在冬日步行时把冰雨雪彻底挡在外面。",
+        "insight_zh": "高度特化的御寒单品，普通春秋凉风用 jacket 就够了。",
+        "insight_en": "Specialized deep-winter gear — overkill for mild autumn."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想夸朋友今天“衬衫、裤子和鞋子搭出来的一整身造型特别好看”，用哪个词最地道？",
+        "scenario_en": "Scenario 1: You want to compliment a friend's coordinated shirt, pants, and shoes together.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！夸一整身搭配就说 Love your outfit!，绝不说 Love your clothes（那样像夸布料）。",
+        "feedback_ok_en": "Spot on! Complimenting a coordinated look always uses 'outfit'.",
+        "feedback_miss_zh": "再调调焦距：找专门指“上下搭配成一套的造型”的词。"
+      }
+    ]
+  }
+}

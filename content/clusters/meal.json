@@ -1,0 +1,145 @@
+{
+  "id": "meal",
+  "category": "RU",
+  "ru": "daily-life",
+  "related_rus": ["health", "body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "meal",
+    "phonetic": "/miːl/",
+    "zh": "一顿正餐（大词 · 饮食规模锚点）",
+    "en_gloss": "A regular sitting to eat food — breakfast, lunch, or dinner.",
+    "zh_gloss": "饮食安排最通用的大词：一天吃几顿正餐（three meals a day）、饭后服药（after meals），日常永远先用 meal。",
+    "example": {
+      "en": "Cooking a simple meal at home beats ordering soggy takeout.",
+      "zh": "在家做一顿简单的正餐，胜过点软塌塌的外卖。"
+    }
+  },
+  "micros": [
+    {
+      "word": "snack",
+      "phonetic": "/snæk/",
+      "level": 2,
+      "zh": "零食 / 垫肚子加餐",
+      "tag": "轻量零碎 · 两顿正餐之间",
+      "en_gloss": "A small, quick bite eaten between regular meals to tide you over.",
+      "zh_gloss": "一把坚果、一根香蕉、几块饼干，不算正经一顿饭，只是下午三点垫一下肚子。",
+      "when_to_use": "下午茶加餐、追剧小零食、长途车包里备干粮。",
+      "when_awkward": "把一家人围坐吃两小时的年夜饭叫 snack。",
+      "example": {
+        "en": "Pack a handful of almonds as an afternoon snack before the hike.",
+        "zh": "徒步前抓一把杏仁当下午加餐带上。"
+      }
+    },
+    {
+      "word": "brunch",
+      "phonetic": "/brʌntʃ/",
+      "level": 2,
+      "zh": "早午餐（周末十一点悠闲聚餐）",
+      "tag": "breakfast + lunch 合成词 · 松弛周末",
+      "en_gloss": "A late-morning meal combining breakfast and lunch — usually leisurely and social.",
+      "zh_gloss": "睡个懒觉十点半起床，约朋友吃松饼、班尼迪克蛋配冰美式，两顿并一顿的周末经典社交局。",
+      "when_to_use": "周六周日十点到一点的聚餐约会。",
+      "when_awkward": "工作日早上七点匆匆咽下的豆浆油条。",
+      "example": {
+        "en": "Let's meet for Sunday brunch at the sunny patio café.",
+        "zh": "周日我们约在阳光露台咖啡馆吃早午餐吧。"
+      }
+    },
+    {
+      "word": "feast",
+      "phonetic": "/fiːst/",
+      "level": 2,
+      "zh": "盛宴 / 丰盛大餐",
+      "tag": "满桌丰盛 · 节日或庆功专属",
+      "en_gloss": "An abundant, celebratory spread of rich food shared on a special occasion.",
+      "zh_gloss": "满桌硬菜、吃得扶墙出的丰盛大餐（视觉盛宴也叫 a visual feast！）。",
+      "when_to_use": "节日家宴、庆功大餐、比喻视觉/听觉盛宴。",
+      "when_awkward": "一个人微波炉热一盒便当。",
+      "example": {
+        "en": "They prepared an unforgettable seafood feast for the family reunion.",
+        "zh": "他们为家庭团聚准备了一桌令人难忘的海鲜盛宴。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "cup", "smell"],
+    "SD": ["cook", "eat", "taste"],
+    "FW": ["daily-freq", "kitchen-prep"],
+    "Others": ["help-yourself"],
+    "notes_zh": "一顿饭的规模感一目了然：food（食物总称）→ snack（轻量加餐）→ meal（标准正餐）→ brunch（周末早午餐）→ feast（丰盛盛宴）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动餐桌规模滑块，从最宽泛的「食物（food）」聚焦到「正餐（meal）」「周末早午餐」与「丰盛盛宴」。",
+    "prompt_en": "Zoom across meal scale — from general 'food' to a daily 'meal', relaxed 'brunch', and grand 'feast'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "food",
+        "zh": "食物（物质总称）",
+        "zoom": "0.5× 原料广角",
+        "naturalness": "broad",
+        "scene_zh": "买菜、粮食、菜系风味与一切可吃的东西",
+        "scene_en": "Anything edible, raw or cooked",
+        "sentence_en": "Fresh local food is the highlight of any coastal trip.",
+        "sentence_zh": "新鲜的本地美食是任何海滨旅行的重头戏。",
+        "insight_zh": "不可数总称，关注“吃什么”，还不限定是一顿饭的仪式。",
+        "insight_en": "Uncountable substance — doesn't frame a sitting or occasion."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "meal",
+        "zh": "一顿正餐（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "早中晚三餐、做一顿饭、服药时间",
+        "scene_en": "Regular daily breakfast, lunch, or dinner",
+        "sentence_en": "Sharing a home-cooked meal slows the whole evening down.",
+        "sentence_zh": "一起吃一顿家常便饭，能让整个夜晚慢下来。",
+        "insight_zh": "可数名词锚点，把零散食物变成“坐下来好好吃的一顿”。",
+        "insight_en": "Turns generic food into a structured sitting."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "brunch",
+        "zh": "周末早午餐（场景特化小词）",
+        "zoom": "3× 周末松弛",
+        "naturalness": "sharp",
+        "scene_zh": "睡懒觉后十一点约朋友吃一顿轻松社交餐",
+        "scene_en": "Late-morning weekend social meal",
+        "sentence_en": "Avocado toast and iced coffee make a classic weekend brunch.",
+        "sentence_zh": "牛油果吐司配冰咖啡是经典的周末早午餐。",
+        "insight_zh": "一说出口就自带时间点（10:30–13:00）和松弛社交氛围。",
+        "insight_en": "Carries an instant time window and relaxed weekend vibe."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "feast",
+        "zh": "丰盛盛宴（隆重满桌）",
+        "zoom": "10× 庆典满席",
+        "naturalness": "overkill",
+        "scene_zh": "节日团圆饭、庆功宴、或比喻“视觉盛宴”",
+        "scene_en": "Abundant celebration or rich metaphor",
+        "sentence_en": "The autumn harvest table looked like a royal feast.",
+        "sentence_zh": "秋收长桌丰盛得就像一场皇室盛宴。",
+        "insight_zh": "分量极满：平时自己下碗面别叫 feast，留给真正丰盛的欢聚。",
+        "insight_en": "Abundant celebration — overkill for a quick solo lunch."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：周六你想约朋友睡到十点半起床去吃一顿早饭午饭合并的松弛聚餐，约什么？",
+        "scenario_en": "Scenario 1: You want to invite a friend for a late-morning Saturday meal combining breakfast and lunch.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准命中！十点半到一点的早午餐社交局就是 brunch。",
+        "feedback_ok_en": "Spot on! That late-morning weekend classic is 'brunch'.",
+        "feedback_miss_zh": "再调调焦距：找专门指“早饭+午饭合并的周末聚餐”的小词。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "cook",
+  "category": "SD",
+  "ru": "daily-life",
+  "related_rus": ["body", "matter-space"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cook",
+    "phonetic": "/kʊk/",
+    "zh": "做饭 / 烹饪（大词 · 厨房动作原点）",
+    "en_gloss": "Prepare food by applying heat — the universal everyday anchor for making meals.",
+    "zh_gloss": "厨房里最通用的兜底大词：在家做饭（cook at home）、煮熟（cook through），不管煎炒烹炸都能先用 cook。",
+    "example": {
+      "en": "Let's cook fresh fish with lemon and herbs tonight.",
+      "zh": "今晚我们用柠檬和香草来做新鲜的鱼吧。"
+    }
+  },
+  "micros": [
+    {
+      "word": "simmer",
+      "phonetic": "/ˈsɪmər/",
+      "level": 2,
+      "zh": "小火慢炖 / 微微冒泡煨煮",
+      "tag": "低温 + 汤汁微沸 · 熬汤炖肉灵魂",
+      "en_gloss": "Cook gently in liquid just below boiling, with tiny lazy bubbles.",
+      "zh_gloss": "不是大火咕嘟翻滚（boil），而是转小火盖盖慢慢煨出浓香（也比喻情绪“暗暗酝酿发火”）。",
+      "when_to_use": "慢炖番茄牛腩、熬高汤、比喻暗自压抑火气。",
+      "when_awkward": "大火快炒青菜或炙烤牛排。",
+      "example": {
+        "en": "Let the tomato broth simmer gently for twenty minutes.",
+        "zh": "让番茄高汤小火慢炖二十分钟。"
+      }
+    },
+    {
+      "word": "poach",
+      "phonetic": "/poʊtʃ/",
+      "level": 2,
+      "zh": "温水轻煮 / 水波嫩煮",
+      "tag": "极温和 + 水浸保持嫩滑（水波蛋/三文鱼）",
+      "en_gloss": "Cook delicate food gently submerged in barely simmering water or broth.",
+      "zh_gloss": "西餐处理嫩鱼（poached salmon）和水波蛋（poached egg）的绝技：水温不滚沸，靠温柔浸熟锁住水分。",
+      "when_to_use": "水波蛋、低温水煮白肉鱼、保持食材极其嫩滑。",
+      "when_awkward": "把食材放进滚油里炸脆。",
+      "example": {
+        "en": "Poaching salmon in mild broth keeps every flake silky and moist.",
+        "zh": "用清淡高汤温水轻煮三文鱼，能让每一瓣鱼肉都嫩滑多汁。"
+      }
+    },
+    {
+      "word": "roast",
+      "phonetic": "/roʊst/",
+      "level": 2,
+      "zh": "烤箱烘烤 / 干热慢烤",
+      "tag": "干热 · 蔬菜焦糖化与烤肉外脆里嫩",
+      "en_gloss": "Cook uncovered in dry oven heat so edges caramelize and brown.",
+      "zh_gloss": "用烤箱干热烤出焦香边缘：烤根茎蔬菜（roasted carrots）、烤鸡、烘焙咖啡豆（roasted coffee）。",
+      "when_to_use": "烤箱烤土豆胡萝卜、烤全鸡、咖啡豆烘焙。",
+      "when_awkward": "在汤锅里煮面条或熬粥。",
+      "example": {
+        "en": "Roast the carrots at high heat until the edges turn sweet and golden.",
+        "zh": "把胡萝卜放进高温烤箱烘烤，直到边缘变成焦糖金黄色。"
+      }
+    },
+    {
+      "word": "sear",
+      "phonetic": "/sɪr/",
+      "level": 2,
+      "zh": "猛火快煎（锁住表面焦香）",
+      "tag": "极高热 + 瞬间美拉德反应",
+      "en_gloss": "Brown the surface quickly over very high heat to lock in flavor and crispness.",
+      "zh_gloss": "平底锅烧到冒烟，鱼排（pan-seared sea bass）或牛排下锅几秒钟煎出焦脆金壳的餐厅级秘诀！",
+      "when_to_use": "煎牛排、煎海鲈鱼排、锁住肉汁焦香外壳。",
+      "when_awkward": "小火慢熬白粥。",
+      "example": {
+        "en": "Sear the sea bass skin-side down for three minutes until crisp.",
+        "zh": "把海鲈鱼鱼皮朝下猛火煎三分钟，直到煎出酥脆金壳。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "meal", "cup"],
+    "SD": ["eat", "taste", "clean"],
+    "FW": ["kitchen-prep"],
+    "notes_zh": "和 fish、taste 直接打通：只要看「火力高低」×「靠水汤还是靠干热油锅」，simmer / poach / roast / sear 一秒变大厨。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「火力温度（低温温柔↔猛火高温）」与「传热介质（汤水湿煮↔干烤/油煎）」，一秒分清四种英文烹饪法。",
+    "prompt_en": "Drag across Heat (Gentle to Blazing) and Medium (Liquid/Broth to Dry/Pan) to pick the exact cooking verb.",
+    "axes": {
+      "x_low_zh": "低温 / 温柔 · Gentle",
+      "x_high_zh": "高温 / 猛火 · High Heat",
+      "y_low_zh": "汤水湿煮 · Wet / Broth",
+      "y_high_zh": "干烤 / 煎锅 · Dry / Pan"
+    },
+    "template_en": "Tonight's recipe asks you to {verb} the fillet carefully.",
+    "template_zh": "今晚的菜谱要求你把鱼排{zh_verb}。",
+    "points": [
+      { "word": "poach", "past": "poach", "zh_verb": "用微温清汤温柔浸煮熟", "x": 16, "y": 24, "tier": "micro", "note_zh": "最低温、水不沸腾，专门锁住水波蛋和嫩鱼的水分。", "note_en": "Gentle submersion in barely simmering liquid." },
+      { "word": "simmer", "past": "simmer", "zh_verb": "转小火微微冒泡慢炖", "x": 38, "y": 16, "tier": "micro", "note_zh": "小泡慢煨熬出浓汤风味，比大火沸煮柔和得多。", "note_en": "Low, lazy bubbles for stews and sauces." },
+      { "word": "cook", "past": "cook", "zh_verb": "烹熟（通用）", "x": 50, "y": 50, "tier": "macro", "note_zh": "原点大词：日常统称做饭煮熟。", "note_en": "Neutral macro anchor for preparing food with heat." },
+      { "word": "roast", "past": "roast", "zh_verb": "放进烤箱干热烘烤上色", "x": 76, "y": 78, "tier": "micro", "note_zh": "烤箱干热环流，把蔬菜和肉类烤出焦糖甜香。", "note_en": "Dry oven heat for caramelizing and browning." },
+      { "word": "sear", "past": "sear", "zh_verb": "在滚烫平底锅猛火快煎出脆壳", "x": 92, "y": 90, "tier": "micro", "note_zh": "最高锅温瞬间煎出美拉德焦脆外壳，海鲈鱼排绝配。", "note_en": "Blazing pan heat for a crisp golden crust." }
+    ]
+  }
+}

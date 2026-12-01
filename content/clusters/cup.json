@@ -1,0 +1,145 @@
+{
+  "id": "cup",
+  "category": "RU",
+  "ru": "daily-life",
+  "related_rus": ["body", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cup",
+    "phonetic": "/kʌp/",
+    "zh": "杯子（大词 · 日常饮具锚点）",
+    "en_gloss": "A small open container for drinking — the everyday fallback for tea, coffee, and water.",
+    "zh_gloss": "饮具最通用的大词：喝一杯咖啡（a cup of coffee）、纸杯（paper cup），日常不挑材质和形状时先用 cup。",
+    "example": {
+      "en": "She set a warm cup of green tea beside her keyboard.",
+      "zh": "她在键盘旁边放了一杯温热的绿茶。"
+    }
+  },
+  "micros": [
+    {
+      "word": "mug",
+      "phonetic": "/mʌɡ/",
+      "level": 2,
+      "zh": "马克杯（带大把手厚杯）",
+      "tag": "居家办公 · 热咖啡/热可可专属",
+      "en_gloss": "A sturdy, cylindrical cup with a handle, usually ceramic, built for hot drinks without a saucer.",
+      "zh_gloss": "没有托盘、带大把手的厚实陶瓷杯——工位上喝美式、冬天捧热可可最常用的就是 mug（不是 cup）。",
+      "when_to_use": "办公室陶瓷杯、清晨热咖啡、拿在手里暖手。",
+      "when_awkward": "去酒吧喝威士忌或正式西餐喝红酒。",
+      "example": {
+        "en": "He wrapped both hands around a heavy ceramic mug on the porch.",
+        "zh": "他在门廊上用双手捧着一个厚实的陶瓷马克杯。"
+      }
+    },
+    {
+      "word": "tumbler",
+      "phonetic": "/ˈtʌmblər/",
+      "level": 2,
+      "zh": "平底直筒杯 / 随行保温杯",
+      "tag": "无把手 · 冰美式/威士忌/车载杯",
+      "en_gloss": "A flat-bottomed drinking cup with no handle or stem — glass or insulated steel.",
+      "zh_gloss": "没有把手的直筒平底杯：既指倒冰饮和威士忌的厚底玻璃杯，也指现在超流行的不锈钢随行保温杯（travel tumbler）。",
+      "when_to_use": "户外带冰美式随行杯、酒吧平底玻璃杯。",
+      "when_awkward": "带小托盘的英式下午茶瓷杯（那是 teacup）。",
+      "example": {
+        "en": "Her insulated tumbler keeps iced tea cold through a four-hour train ride.",
+        "zh": "她的保温随行杯能让冰茶在四小时火车旅途中一直冰凉。"
+      }
+    },
+    {
+      "word": "goblet",
+      "phonetic": "/ˈɡɒblət/",
+      "level": 3,
+      "zh": "高脚大酒杯 / 圣杯",
+      "tag": "仪式感 · 带底座长柄",
+      "en_gloss": "A formal drinking vessel with a deep bowl mounted on a stem and foot.",
+      "zh_gloss": "带长柄和高脚底座的仪式感大杯（《哈利·波特与火焰杯》就是 Goblet of Fire），宴会和奇幻小说高频。",
+      "when_to_use": "中世纪风格宴会、仪式感餐桌、奇幻故事。",
+      "when_awkward": "早上赶地铁顺手买的外带纸杯美式。",
+      "example": {
+        "en": "Candles flickered beside heavy silver goblets on the banquet table.",
+        "zh": "宴会桌上的厚重银质高脚杯旁，烛光微微摇曳。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "meal", "smell"],
+    "SD": ["cook", "clean"],
+    "FW": ["kitchen-prep"],
+    "Others": ["help-yourself"],
+    "notes_zh": "日常喝水别只会说 a cup：工位带把手的厚瓷杯叫 mug，没把手的冰饮随行杯叫 tumbler，高脚仪式大杯叫 goblet。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动饮具焦距，从最泛指的「容器」拉近到「杯子」，再精准锁定「工位马克杯」与「高脚大酒杯」。",
+    "prompt_en": "Zoom from broad 'container' to everyday 'cup', sturdy 'mug', and ceremonial 'goblet'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "container",
+        "zh": "容器（超上位泛指）",
+        "zoom": "0.5× 储物广角",
+        "naturalness": "broad",
+        "scene_zh": "饭盒、罐子、瓶子、杯子的总称",
+        "scene_en": "Any box, jar, or vessel holding things",
+        "sentence_en": "Pack the soup in a leak-proof container before leaving.",
+        "sentence_zh": "出门前把汤装进防漏容器里。",
+        "insight_zh": "涵盖便当盒与瓶罐，还没有聚焦到“喝水用的杯”。",
+        "insight_en": "Covers lunchboxes and jars too — not yet drink-specific."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "cup",
+        "zh": "杯子（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "点咖啡、倒杯水、烘焙量杯",
+        "scene_en": "Everyday drinking and measuring",
+        "sentence_en": "Would you like a cup of coffee before we start?",
+        "sentence_zh": "开始之前你想喝杯咖啡吗？",
+        "insight_zh": "最自然的生活锚点，点单和日常问候永远先用它。",
+        "insight_en": "Universal everyday default for hot or cold drinks."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "mug",
+        "zh": "马克杯（带把手厚杯）",
+        "zoom": "3× 工位特写",
+        "naturalness": "sharp",
+        "scene_zh": "工位热饮、居家手捧温暖陶瓷杯",
+        "scene_en": "Handled ceramic cup for hot drinks",
+        "sentence_en": "My favorite ceramic mug keeps tea warm all morning.",
+        "sentence_zh": "我最喜欢的陶瓷马克杯能整个上午都让茶保持温热。",
+        "insight_zh": "瞬间多出生活温度和触感：大把手、厚杯壁、居家或工位。",
+        "insight_en": "Adds cozy tactile detail — sturdy handle, no saucer."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "goblet",
+        "zh": "高脚圣杯（仪式感特化）",
+        "zoom": "10× 宴会仪式",
+        "naturalness": "overkill",
+        "scene_zh": "正式古风宴会、戏剧舞台或奇幻文学",
+        "scene_en": "Ceremonial stemmed drinking vessel",
+        "sentence_en": "A crystal goblet stood at every guest's place setting.",
+        "sentence_zh": "每位客人的餐位前都摆着一只水晶高脚杯。",
+        "insight_zh": "仪式感极强，拿来指工位喝水的杯子会像在演古装剧。",
+        "insight_en": "Ceremonial and ornate — overkill for desk coffee."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想让同事顺便把你工位上那个“带大把手的陶瓷咖啡杯”洗一下，用哪个词最地道？",
+        "scenario_en": "Scenario 1: You point to your sturdy, handled ceramic coffee cup on your desk.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！工位上带把手的厚陶瓷杯在英语里几乎一律叫 mug。",
+        "feedback_ok_en": "Spot on! A sturdy, handled desk cup is a 'mug'.",
+        "feedback_miss_zh": "再调调焦距：比 cup 更具象，但不是高脚仪式酒杯。"
+      }
+    ]
+  }
+}

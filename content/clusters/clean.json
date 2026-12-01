@@ -1,0 +1,106 @@
+{
+  "id": "clean",
+  "category": "SD",
+  "ru": "daily-life",
+  "related_rus": ["health", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "clean",
+    "phonetic": "/kliːn/",
+    "zh": "打扫 / 洗干净（大词 · 居家整理原点）",
+    "en_gloss": "Remove dirt, mess, or clutter — the universal everyday anchor for chores.",
+    "zh_gloss": "家务清洁最通用的大词：收拾房间（clean the room）、刷牙洗碗，日常永远先用 clean。",
+    "example": {
+      "en": "Spending ten minutes to clean the kitchen before bed makes mornings peaceful.",
+      "zh": "睡前花十分钟把厨房收拾干净，能让第二天早晨神清气爽。"
+    }
+  },
+  "micros": [
+    {
+      "word": "tidy",
+      "phonetic": "/ˈtaɪdi/",
+      "level": 2,
+      "zh": "整理归位（不一定要沾水）",
+      "tag": "物品摆整齐 · tidy up the desk",
+      "en_gloss": "Put scattered items back in neat order without heavy scrubbing or water.",
+      "zh_gloss": "桌面东西有点乱但并不脏，把书码齐、线理顺就叫 tidy up（和脏污无关，纯粹是“归整秩序”）。",
+      "when_to_use": "收拾书桌、把客厅抱枕摆正、整理代码目录。",
+      "when_awkward": "刷洗沾满焦糊油渍的烤盘。",
+      "example": {
+        "en": "Let's tidy up the living room before our guests arrive.",
+        "zh": "客人来之前，我们把客厅简单整理归位一下。"
+      }
+    },
+    {
+      "word": "wipe",
+      "phonetic": "/waɪp/",
+      "level": 2,
+      "zh": "擦拭（抹布/纸巾抹掉表面水渍）",
+      "tag": "轻擦表面 · wipe down the counter",
+      "en_gloss": "Pass a cloth or paper towel lightly across a surface to remove spills or dust.",
+      "zh_gloss": "打翻咖啡用纸巾一抹、做完饭擦擦灶台（wipe the counter），动作轻快平顺。",
+      "when_to_use": "擦桌子、擦眼镜、抹干水渍。",
+      "when_awkward": "用水龙头冲掉碗里的洗洁精泡沫。",
+      "example": {
+        "en": "Wipe the kitchen counter dry after washing the mugs.",
+        "zh": "洗完马克杯后，把厨房台面擦干。"
+      }
+    },
+    {
+      "word": "rinse",
+      "phonetic": "/rɪns/",
+      "level": 2,
+      "zh": "清水冲洗（冲掉泡沫或浮尘）",
+      "tag": "不用刷子 · 水流冲净",
+      "en_gloss": "Wash lightly with clean running water to remove soap, dust, or loose scraps.",
+      "zh_gloss": "洗菜冲浮尘、洗完杯子把洗洁精泡沫冲干净（rinse the mug）、吃完饭把盘子冲一下再进洗碗机。",
+      "when_to_use": "冲洗水果蔬菜、冲掉肥皂泡、漱口（rinse your mouth）。",
+      "when_awkward": "用干抹布擦拭书架灰尘。",
+      "example": {
+        "en": "Always rinse fresh berries under cool water right before eating.",
+        "zh": "吃新鲜浆果前，先用凉水冲洗一下。"
+      }
+    },
+    {
+      "word": "scrub",
+      "phonetic": "/skrʌb/",
+      "level": 2,
+      "zh": "用力刷洗 / 猛搓顽固污渍",
+      "tag": "最大力气 · 钢丝球/硬刷上阵",
+      "en_gloss": "Rub hard with a brush or sponge to remove stubborn, baked-on grime.",
+      "zh_gloss": "轻擦搞不定了，必须拿刷子或百洁布使劲来回搓（scrub the burnt pan 刷糊锅、scrub data 彻底清洗脏数据）。",
+      "when_to_use": "刷糊底的锅、刷瓷砖缝、清理顽固污渍。",
+      "when_awkward": "轻手轻脚擦拭昂贵相机镜头。",
+      "example": {
+        "en": "Soak the pan in warm water first so you don't have to scrub so hard.",
+        "zh": "先把锅用温水泡一下，省得待会儿那么费劲猛刷。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["cup", "clothes", "waste"],
+    "SD": ["cook", "touch"],
+    "FW": ["kitchen-prep", "daily-freq"],
+    "notes_zh": "家务动词全靠手感和水感区分：干手摆整齐是 tidy，抹布轻抹是 wipe，水流冲泡沫是 rinse，硬刷使劲搓是 scrub。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「用力度（轻巧随手↔使劲猛搓）」与「用湿介质（干整/归位↔冲水刷洗）」，一秒选准家务动词。",
+    "prompt_en": "Drag across Effort (Light to Heavy) and Water Use (Dry/Order to Wet/Soap) to pick the exact cleaning verb.",
+    "axes": {
+      "x_low_zh": "轻巧 / 省力 · Light",
+      "x_high_zh": "用力 / 顽固 · Heavy Effort",
+      "y_low_zh": "干手整理 / 少水 · Dry & Order",
+      "y_high_zh": "冲水 / 湿洗 · Wet & Water"
+    },
+    "template_en": "After dinner, it took just five minutes to {verb} the sink area.",
+    "template_zh": "晚饭后，只花了五分钟就把水槽区{zh_verb}。",
+    "points": [
+      { "word": "tidy", "past": "tidy up", "zh_verb": "顺手整理归位好了", "x": 18, "y": 16, "tier": "micro", "note_zh": "不沾水，纯粹把散落物品摆回整齐秩序。", "note_en": "Dry organizing — putting clutter back in place." },
+      { "word": "wipe", "past": "wipe down", "zh_verb": "用抹布轻擦干净了", "x": 28, "y": 54, "tier": "micro", "note_zh": "抹布一擦而过，带走表面水渍和碎屑。", "note_en": "Quick surface sweep with a cloth." },
+      { "word": "clean", "past": "clean", "zh_verb": "打扫干净了（通用）", "x": 52, "y": 46, "tier": "macro", "note_zh": "原点大词：涵盖收拾、擦洗、吸尘全套家务。", "note_en": "Neutral macro anchor for housekeeping." },
+      { "word": "rinse", "past": "rinse out", "zh_verb": "用流动清水冲洗干净了", "x": 42, "y": 88, "tier": "micro", "note_zh": "省力但大量用水：专指冲掉浮尘或洗洁精泡沫。", "note_en": "Running water flush without heavy scrubbing." },
+      { "word": "scrub", "past": "scrub clean", "zh_verb": "拿刷子使劲刷洗干净了", "x": 90, "y": 84, "tier": "micro", "note_zh": "水 + 刷子 + 最大力气，专克顽固焦垢。", "note_en": "Heavy-duty brushing against stubborn grime." }
+    ]
+  }
+}

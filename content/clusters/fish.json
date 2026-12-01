@@ -78,10 +78,11 @@
     }
   ],
   "links": {
-    "SD": ["walk"],
-    "FW": ["but"],
-    "Others": ["yes"],
-    "notes_zh": "围绕 fish，常用动作方向词如 sear（猛火煎）/ poach（水煮），对比功能词如 whereas（而），语用强调如 hands down（毫无疑问）。"
+    "RU": ["meal", "cup", "smell"],
+    "SD": ["cook", "eat", "taste"],
+    "FW": ["kitchen-prep", "but"],
+    "Others": ["help-yourself", "yes"],
+    "notes_zh": "围绕 fish，常用动作方向词如 sear（猛火煎）/ poach（水煮），对比功能词如 whereas（而），语用待客如 dig in / help yourself。"
   },
   "toy": {
     "type": "zoom-lens",

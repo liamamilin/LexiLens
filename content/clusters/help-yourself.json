@@ -1,0 +1,171 @@
+{
+  "id": "help-yourself",
+  "category": "Others",
+  "ru": "daily-life",
+  "related_rus": ["relationships", "culture-arts"],
+  "status": "evergreen",
+  "macro": {
+    "word": "enjoy",
+    "phonetic": "/ɪnˈdʒɔɪ/",
+    "zh": "请慢用（大词 · 餐桌待客兜底语）",
+    "en_gloss": "Warm, simple wish as you hand over food or coffee — the universal café and host staple.",
+    "zh_gloss": "服务员端上咖啡、朋友做好菜递给你时最常用的两个字：Enjoy!（请慢用/祝你喜欢），简单自然。",
+    "example": {
+      "en": "Here's your fresh bass and lemon tea — enjoy!",
+      "zh": "这是您的鲜鲈鱼和柠檬茶——请慢用！"
+    }
+  },
+  "micros": [
+    {
+      "word": "help yourself",
+      "phonetic": "/help jərˈself/",
+      "level": 2,
+      "zh": "别客气，自己拿 / 随意用",
+      "tag": "主人待客 · 水果/茶水/零食随意取用",
+      "en_gloss": "Invites a guest warmly to take food, drinks, or seconds without waiting to be served.",
+      "zh_gloss": "朋友来家里做客，桌上摆着切好的水果和热茶，最地道的主人招呼语就是 Please, help yourself!（别拘束，自己拿）。",
+      "when_to_use": "招待客人吃水果喝茶、自助餐或公司茶水间。",
+      "when_awkward": "餐厅里服务员端盘子上菜给你（服务员不会对客人说 help yourself）。",
+      "example": {
+        "en": "Fresh mugs are on the shelf — help yourself to coffee anytime.",
+        "zh": "干净马克杯在架子上——随时自己倒咖啡别客气。"
+      }
+    },
+    {
+      "word": "dig in",
+      "phonetic": "/dɪɡ ɪn/",
+      "level": 2,
+      "zh": "开吃吧！/ 快动筷子趁热吃",
+      "tag": "热气腾腾刚上桌 · 热情招呼开动",
+      "en_gloss": "Enthusiastic, casual invitation to start eating right away before the food cools.",
+      "zh_gloss": "大家围坐一桌，最后一道热菜刚端上来，主人笑着拍手说一声 Let's dig in!（趁热开动吧！），烟火气拉满。",
+      "when_to_use": "家常聚餐开饭、野餐打开食盒。",
+      "when_awkward": "极其拘谨的国宴或正式商务敬酒前。",
+      "example": {
+        "en": "Dinner's hot and ready on the table — everyone, dig in!",
+        "zh": "晚饭热腾腾端上桌啦——大家快动筷开吃吧！"
+      }
+    },
+    {
+      "word": "save room",
+      "phonetic": "/seɪv ruːm/",
+      "level": 2,
+      "zh": "留点肚子（给后面的甜点/硬菜）",
+      "tag": "贴心剧透 · 后面还有好吃的",
+      "en_gloss": "Playful reminder not to fill up completely because dessert or another course is coming.",
+      "zh_gloss": "看朋友面包吃太猛时赶紧提醒：Save room for dessert!（留点肚子吃甜点！），又贴心又好玩。",
+      "when_to_use": "正餐还没上甜点、烤肉最后还有招牌面。",
+      "when_awkward": "只吃一碗面没有后续菜品时。",
+      "example": {
+        "en": "Don't fill up on bread — save room for the warm apple tart.",
+        "zh": "别光吃面包吃饱了——给热苹果挞留点肚子。"
+      }
+    },
+    {
+      "word": "my treat",
+      "phonetic": "/maɪ triːt/",
+      "level": 2,
+      "zh": "这顿我请 / 算我的",
+      "tag": "抢买单金句 · 轻松大方不显摆",
+      "en_gloss": "Friendly, warm way to insist on paying for someone's coffee, meal, or snack.",
+      "zh_gloss": "比 I will pay for you 柔和自然十倍！咖啡柜台前抢先刷卡时笑着说一句 Coffee's on me, my treat!（我请客）。",
+      "when_to_use": "请朋友喝咖啡、庆祝好消息请客吃饭。",
+      "when_awkward": "公司报销或明确 AA 制（AA 制英文说 split the bill / go Dutch）。",
+      "example": {
+        "en": "Put your wallet away — lunch is my treat today.",
+        "zh": "把钱包收起来——今天午饭我请客。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["meal", "fish", "cup"],
+    "SD": ["eat", "cook"],
+    "Others": ["yes", "excuse-me"],
+    "notes_zh": "餐桌待客五连招：上菜说 enjoy，家里自取说 help yourself，开饭喊 dig in，提醒有甜点说 save room，请客买单说 my treat。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种餐桌与做客瞬间，听听英语母语者在开动、招呼自取和请客买单时最自然的话。",
+    "prompt_en": "Flip through 5 dining & hosting moments to hear the warmest everyday table phrases.",
+    "base_intent_zh": "核心场景：一起吃饭、做客或喝咖啡时的餐桌社交",
+    "base_intent_en": "Core Moment: Hosting, dining, and sharing food",
+    "meters": {
+      "a_zh": "热情亲近度 Warmth",
+      "a_en": "Warmth",
+      "b_zh": "待客主动度 Initiative",
+      "b_en": "Initiative"
+    },
+    "channels": [
+      {
+        "id": "enjoy",
+        "label_zh": "基准 · 请慢用",
+        "label_en": "Simple & Warm",
+        "word": "Enjoy",
+        "tier": "macro",
+        "warmth": 70,
+        "formality": 45,
+        "prompt_q_en": "Moment: Handing over a fresh cup of tea",
+        "reply_en": "Here's your jasmine tea — sit back and enjoy!",
+        "reply_zh": "您的茉莉花茶好了——坐下慢用！",
+        "tip_zh": "百搭安全大词：咖啡店员、朋友递零食都能说。",
+        "tip_en": "Effortless classic for serving any food or drink."
+      },
+      {
+        "id": "help-yourself",
+        "label_zh": "做客 · 别客气自己拿",
+        "label_en": "Make Yourself at Home",
+        "word": "help yourself",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 62,
+        "prompt_q_en": "Moment: Guests arrive and snacks are on the counter",
+        "reply_en": "Help yourself to strawberries and cold sparkling water anytime.",
+        "reply_zh": "草莓和冰气泡水都在那儿，随时自己拿别客气。",
+        "tip_zh": "把主人家的拘束感瞬间卸掉，让客人自在取用。",
+        "tip_en": "Removes guest hesitation immediately."
+      },
+      {
+        "id": "dig-in",
+        "label_zh": "开饭 · 趁热开动",
+        "label_en": "Time to Eat",
+        "word": "dig in",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 78,
+        "prompt_q_en": "Moment: Hot seared bass lands in the middle of the table",
+        "reply_en": "Everything's piping hot — grab a fork and dig in!",
+        "reply_zh": "菜全都热腾腾出锅啦——拿起叉子开吃吧！",
+        "tip_zh": "烟火气与热情度拉满的开饭口令。",
+        "tip_en": "Lively, hungry, welcoming cue to start eating."
+      },
+      {
+        "id": "save-room",
+        "label_zh": "贴心 · 留肚子吃甜点",
+        "label_en": "Dessert Heads-Up",
+        "word": "save room",
+        "tier": "micro",
+        "warmth": 84,
+        "formality": 72,
+        "prompt_q_en": "Moment: Friends are filling up fast before dessert arrives",
+        "reply_en": "Slow down on the bread and save room for homemade pie!",
+        "reply_zh": "面包少吃点，给自制派留点肚子！",
+        "tip_zh": "既贴心又制造小期待的餐桌金句。",
+        "tip_en": "Thoughtful heads-up that builds excitement for dessert."
+      },
+      {
+        "id": "my-treat",
+        "label_zh": "买单 · 今天我请客",
+        "label_en": "Paying the Bill",
+        "word": "my treat",
+        "tier": "micro",
+        "warmth": 95,
+        "formality": 96,
+        "prompt_q_en": "Moment: Reaching the café register after a great catch-up",
+        "reply_en": "No splitting today — this round is my treat!",
+        "reply_zh": "今天不 AA——这一轮我请客！",
+        "tip_zh": "主动度拉满又毫不显摆的请客表达。",
+        "tip_en": "Generous, breezy way to cover the check."
+      }
+    ]
+  }
+}
