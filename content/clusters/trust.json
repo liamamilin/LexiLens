@@ -1,0 +1,145 @@
+{
+  "id": "trust",
+  "category": "RU",
+  "ru": "relationships",
+  "related_rus": ["psychology", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "trust",
+    "phonetic": "/trʌst/",
+    "zh": "信任（大词 · 关系基石锚点）",
+    "en_gloss": "Confidence that someone is honest, reliable, and safe — the foundation of every close tie.",
+    "zh_gloss": "人际关系最核心的基石大词：互信（mutual trust）、赢得信任（earn trust），名动皆可，日常永远先用 trust。",
+    "example": {
+      "en": "Trust takes years to build and only one broken promise to shake.",
+      "zh": "信任需要好几年才能建立，一次食言就足以动摇。"
+    }
+  },
+  "micros": [
+    {
+      "word": "familiarity",
+      "phonetic": "/fəˌmɪliˈærəti/",
+      "level": 2,
+      "zh": "熟稔 / 面熟习惯",
+      "tag": "见过多次 · 还不等于深信",
+      "en_gloss": "Easy comfort with someone you know well by habit — distinct from deep trust.",
+      "zh_gloss": "彼此混了个脸熟、聊天不尴尬，但不代表关键时刻一定靠得住（名谚 Familiarity breeds contempt 太熟易生轻慢）。",
+      "when_to_use": "描述邻居、老同事之间熟络不生分的舒适感。",
+      "when_awkward": "表达愿意把身家性命或重要秘密托付给对方。",
+      "example": {
+        "en": "Years of working side by side built an easy familiarity between them.",
+        "zh": "多年并肩共事在他们之间建立起轻松的熟稔感。"
+      }
+    },
+    {
+      "word": "rapport",
+      "phonetic": "/ræˈpɔːr/",
+      "level": 2,
+      "zh": "默契融洽 / 投缘气场",
+      "tag": "法语借词（t 不发音）· 沟通同频",
+      "en_gloss": "A smooth, warm sense of connection where two people understand each other easily.",
+      "zh_gloss": "访谈、谈判或第一次见面就能聊到一块去的“同频共振感”（build rapport 建立融洽默契，注意末尾 t 不发音！）。",
+      "when_to_use": "面试官和候选人聊得很投机、医生安抚患者建立信任。",
+      "when_awkward": "形容相爱十年的夫妻誓言（那太轻了，用 devotion / loyalty）。",
+      "example": {
+        "en": "Good listeners build genuine rapport within the first five minutes.",
+        "zh": "善于倾听的人在头五分钟内就能建立起真诚的沟通默契。"
+      }
+    },
+    {
+      "word": "loyalty",
+      "phonetic": "/ˈlɔɪəlti/",
+      "level": 2,
+      "zh": "忠诚 / 义气相守",
+      "tag": "逆境不背叛 · 长期考验",
+      "en_gloss": "Steadfast faithfulness to a friend, partner, or principle even when it costs you.",
+      "zh_gloss": "不是顺风局一起开心，而是逆境里依然站你这边、不背后拆台的坚定守护（brand loyalty 品牌忠诚度也用它）。",
+      "when_to_use": "赞美老友义气、伴侣坚守、用户长期信赖。",
+      "when_awkward": "刚加微信聊了三句的新网友。",
+      "example": {
+        "en": "Quiet loyalty shows up most clearly when things get tough.",
+        "zh": "安静的忠诚往往在最艰难的时刻才看得最清楚。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["friend", "conflict"],
+    "SD": ["support", "meet"],
+    "FW": ["rel-prep", "rel-who"],
+    "Others": ["no-worries"],
+    "notes_zh": "英文把人与人的连接分得很细：面熟顺眼是 familiarity，聊得同频是 rapport，放心托付是 trust，逆境不散是 loyalty。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动信任焦距，从最表层的「面熟（familiarity）」拉近到「同频默契」「核心信任」与逆境不散的「忠诚」。",
+    "prompt_en": "Zoom the bond lens from casual 'familiarity' to smooth 'rapport', core 'trust', and steadfast 'loyalty'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "familiarity",
+        "zh": "面熟习常（表层广角）",
+        "zoom": "0.5× 混个脸熟",
+        "naturalness": "broad",
+        "scene_zh": "常常见面、打招呼不生分，但还没经过大事检验",
+        "scene_en": "Comfortable recognition from repeated contact",
+        "sentence_en": "Daily small talk creates warmth and familiarity across a team.",
+        "sentence_zh": "日常闲聊能在团队里营造温暖的熟稔感。",
+        "insight_zh": "最轻的一层连接：熟悉名字与习惯，不等于深层托付。",
+        "insight_en": "Lightest layer — ease without deep commitment yet."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "rapport",
+        "zh": "投缘默契（沟通同频）",
+        "zoom": "2× 聊天同频",
+        "naturalness": "sharp",
+        "scene_zh": "面试、合作、初次深聊时一拍即合的融洽感",
+        "scene_en": "Instant conversational chemistry",
+        "sentence_en": "Sharing a coffee helped them build quick rapport before the meeting.",
+        "sentence_zh": "开会前一起喝杯咖啡，帮他们迅速建立起了融洽的默契。",
+        "insight_zh": "职场与社交高分词：专门形容“说话接得住梗、气场很顺”。",
+        "insight_en": "Pinpoints smooth conversational chemistry."
+      },
+      {
+        "level": 2,
+        "tier": "macro",
+        "word": "trust",
+        "zh": "信任（大词锚点）",
+        "zoom": "4× 核心基石",
+        "naturalness": "natural",
+        "scene_zh": "把重要任务、秘密或承诺交出去的底气",
+        "scene_en": "Core belief in someone's reliability",
+        "sentence_en": "Real trust grows every time you keep a small promise.",
+        "sentence_zh": "每一次兑现小承诺，都会让真正的信任多长一分。",
+        "insight_zh": "关系网的中心锚点：没有它，熟悉和默契都站不稳。",
+        "insight_en": "The central anchor holding every close bond together."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "loyalty",
+        "zh": "忠诚相守（逆境检验级）",
+        "zoom": "10× 患难见真情",
+        "naturalness": "sharp",
+        "scene_zh": "低谷期不离不弃、不背后拆台的坚定情义",
+        "scene_en": "Faithfulness tested under pressure",
+        "sentence_en": "True loyalty means defending a friend even when they aren't in the room.",
+        "sentence_zh": "真正的忠诚，是在朋友不在场时依然站出来维护他。",
+        "insight_zh": "分量最重的关系词，留给经得起风浪的长期情义。",
+        "insight_en": "Heaviest commitment — proven when stakes are high."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在面试或商务合作前想先跟对方轻松聊两句，“迅速建立起聊得来的融洽氛围”，用哪个词最地道？",
+        "scenario_en": "Scenario 1: Before jumping into business, you want to build warm conversational chemistry quickly.",
+        "target_level": 1,
+        "feedback_ok_zh": "太地道了！build rapport（建立融洽默契）是欧美职场和访谈里的黄金表达。",
+        "feedback_ok_en": "Spot on! 'Build rapport' is the exact idiom for quick chemistry.",
+        "feedback_miss_zh": "再调调焦距：比普通面熟更同频，但还没到患难忠诚。"
+      }
+    ]
+  }
+}

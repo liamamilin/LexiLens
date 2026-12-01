@@ -1,0 +1,160 @@
+{
+  "id": "rel-who",
+  "category": "FW",
+  "ru": "relationships",
+  "related_rus": ["language", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "who / whose / whom",
+    "phonetic": "/huː · huːz · huːm/",
+    "zh": "人物关系从句三剑客（谁 / 谁的 / 跟谁）",
+    "en_gloss": "Three relative connectors for describing people smoothly without breaking into choppy sentences.",
+    "zh_gloss": "介绍一个人时最核心的骨架：**who** 充当行动主语（那个帮过我的人），**whose** 表示“他的/她的……”（那位建议救了我的人），**whom** 仅接在介词后面显得正式得体（with whom I worked）。",
+    "example": {
+      "en": "She's the friend who stood by me and whose calm advice I still trust.",
+      "zh": "她就是那个一直站在我身边、她的冷静建议我至今信赖的朋友。"
+    }
+  },
+  "micros": [
+    {
+      "word": "who",
+      "phonetic": "/huː/",
+      "level": 2,
+      "zh": "who · 那个做某事的人（日常 95% 通吃）",
+      "tag": "主语与日常宾语都可用 · 最自然",
+      "en_gloss": "The everyday default for referring to a person — works smoothly in speech and writing.",
+      "zh_gloss": "口语里不管是主语还是宾语，几乎全用 who 就够了（the friend who called me / the colleague who I met），千万别硬用 which 指人！",
+      "when_to_use": "介绍朋友、同事、任何人物背景。",
+      "when_awkward": "把人写成 the friend which helped me ❌（必须用 who 或 that）。",
+      "example": {
+        "en": "I bumped into a designer who builds interactive learning games.",
+        "zh": "我偶遇了一位专门做交互式学习游戏的设计师。"
+      }
+    },
+    {
+      "word": "whose",
+      "phonetic": "/huːz/",
+      "level": 2,
+      "zh": "whose · 那个“他的……”的人（所有格纽带）",
+      "tag": "中文“其……” · 后直接跟名词",
+      "en_gloss": "Connects a person to something belonging to them (advice, loyalty, humor, studio).",
+      "zh_gloss": "极省句子的高阶骨架：不用拆成两句“我有个朋友，他的幽默感很棒”，一句 `a friend whose humor lights up the room` 搞定！",
+      "when_to_use": "夸某人的品格、作品、声音或建议让人印象深刻。",
+      "when_awkward": "把它和 who's（= who is / who has）拼混！",
+      "example": {
+        "en": "Find mentors whose work you admire and whose values match yours.",
+        "zh": "去寻找那些作品让你钦佩、且价值观与你契合的导师。"
+      }
+    },
+    {
+      "word": "whom",
+      "phonetic": "/huːm/",
+      "level": 3,
+      "zh": "whom · 正式宾格（尤其紧跟介词后）",
+      "tag": "正式书面 · to whom / with whom",
+      "en_gloss": "Formal object pronoun used mainly right after prepositions like 'to', 'with', or 'for'.",
+      "zh_gloss": "口语里几乎被 who 取代了，但一旦把介词提前（the person **with whom** I collaborated / **To whom** it may concern），必须用 whom！",
+      "when_to_use": "正式推荐信、演讲致谢、紧跟介词 to/with/for 后。",
+      "when_awkward": "跟死党闲聊说 Whom did you have lunch with?（太像语法书，说 Who did you have lunch with?）。",
+      "example": {
+        "en": "She is the colleague with whom I built the entire first prototype.",
+        "zh": "她就是和我一起搭出整个第一版原型的同事。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["friend", "trust"],
+    "SD": ["support", "meet"],
+    "FW": ["rel-prep", "but"],
+    "notes_zh": "一句话记住人物定语从句：日常开口一律用 who，要说“他的某个特质/作品”用 whose，介词提前配正式书面才用 with whom。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动人物连接词开关，亲眼看 who（做动作）、whose（他的东西）与 with whom（正式介词搭配）如何把两句话丝滑合并。",
+    "prompt_en": "Flip between 'who' (subject/everyday), 'whose' (possession), and 'whom' (formal object after a preposition).",
+    "scenarios": [
+      {
+        "ru": "relationships",
+        "ru_zh": "人物介绍 · 三种语法角色",
+        "clause_a_en": "Notice how each connector links the friend to the rest of the sentence:",
+        "clause_a_zh": "观察三个连接词分别把“朋友”和后半句接成什么关系：",
+        "switches": [
+          {
+            "word": "who",
+            "tier": "macro",
+            "clause_b_en": "She is the friend who always checks in during tough weeks.",
+            "clause_b_zh": "她就是那个总会在艰难周里主动关心我的朋友（who = 行动主语）。",
+            "tilt": -40,
+            "relation_zh": "行动主体（who）",
+            "relation_en": "Subject / Everyday Default",
+            "nuance_zh": "日常 95% 的人物介绍用 who 就足够清晰自然。",
+            "nuance_en": "Covers 95% of everyday introductions naturally."
+          },
+          {
+            "word": "whose",
+            "tier": "micro",
+            "clause_b_en": "She is the friend whose calm voice steadies the whole room.",
+            "clause_b_zh": "她就是那个沉稳嗓音能稳住全场的朋友（whose = 她的嗓音）。",
+            "tilt": 0,
+            "relation_zh": "所属特质（whose + 名词）",
+            "relation_en": "Possession (whose + noun)",
+            "nuance_zh": "后面紧跟名词（voice / humor / insight），避免写成两句碎话！",
+            "nuance_en": "Links directly to a noun — compact and expressive."
+          },
+          {
+            "word": "whom",
+            "tier": "micro",
+            "clause_b_en": "She is the friend in whom I place complete trust.",
+            "clause_b_zh": "她就是那位我完全信赖托付的朋友（介词 in + whom 正式书面）。",
+            "tilt": 48,
+            "relation_zh": "正式介词宾格（prep + whom）",
+            "relation_en": "Formal Preposition + Whom",
+            "nuance_zh": "介词（in / with / to）一旦提到前面，后面必跟 whom；口语通常把介词放句尾用 who。",
+            "nuance_en": "Required right after a fronted preposition in formal prose."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "职场致谢 · 口语 vs 正式",
+        "clause_a_en": "Compare casual praise with formal written acknowledgment:",
+        "clause_a_zh": "对比日常口语致谢与正式推荐信/致辞写法：",
+        "switches": [
+          {
+            "word": "who",
+            "tier": "macro",
+            "clause_b_en": "Huge thanks to the mentor who guided me through the launch.",
+            "clause_b_zh": "非常感谢一路带我跑通上线的那位导师（口语自然）。",
+            "tilt": -35,
+            "relation_zh": "自然口语（who）",
+            "relation_en": "Warm Spoken Praise",
+            "nuance_zh": "团队频道或口头感谢时，who 温暖又利落。",
+            "nuance_en": "Warm and natural in spoken thanks."
+          },
+          {
+            "word": "whose",
+            "tier": "micro",
+            "clause_b_en": "Credit goes to the engineer whose sharp eye caught the bug.",
+            "clause_b_zh": "功劳属于那位火眼金睛抓出 bug 的工程师（whose + sharp eye）。",
+            "tilt": 0,
+            "relation_zh": "归功具体才华（whose）",
+            "relation_en": "Crediting Specific Skill",
+            "nuance_zh": "把赞美精准落到对方的“眼光/耐心/构思”上，极具诚意。",
+            "nuance_en": "Spotlights the exact quality you appreciate."
+          },
+          {
+            "word": "whom",
+            "tier": "micro",
+            "clause_b_en": "I owe a great deal to the partners with whom I worked closely.",
+            "clause_b_zh": "我由衷感激与我密切共事的各位伙伴（with whom 正式致谢）。",
+            "tilt": 45,
+            "relation_zh": "正式书面致谢（with whom）",
+            "relation_en": "Formal Written Tribute",
+            "nuance_zh": "推荐信、序言或领奖词里的优雅高阶句式。",
+            "nuance_en": "Polished register for letters and speeches."
+          }
+        ]
+      }
+    ]
+  }
+}

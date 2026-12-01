@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["thought"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["trust", "conflict", "thought"],
+    "SD": ["meet", "support", "argue"],
+    "FW": ["rel-prep", "rel-who"],
+    "Others": ["no-worries", "yes"],
     "notes_zh": "英文里人际距离分得很细：contact（联系人）→ acquaintance（点头之交）→ friend（朋友）→ confidant（知己）。"
   },
   "toy": {

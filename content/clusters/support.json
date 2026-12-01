@@ -1,0 +1,172 @@
+{
+  "id": "support",
+  "category": "SD",
+  "ru": "relationships",
+  "related_rus": ["work", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "help",
+    "phonetic": "/help/",
+    "zh": "帮忙 / 支持（大词 · 互助动作原点）",
+    "en_gloss": "Make things easier or better for someone — the universal everyday anchor.",
+    "zh_gloss": "人与人互相帮忙最通用的大词：帮个忙（help me out）、搭把手，日常永远先用 help。",
+    "example": {
+      "en": "Thank you for helping me carry those heavy boxes upstairs.",
+      "zh": "谢谢你帮我把那些重箱子搬上楼。"
+    }
+  },
+  "micros": [
+    {
+      "word": "look out for",
+      "phonetic": "/lʊk aʊt fɔːr/",
+      "level": 2,
+      "zh": "暗中照应 / 帮人留心避坑",
+      "tag": "日常温暖 · 像哥哥姐姐一样护着你",
+      "en_gloss": "Watch over someone quietly to protect their interests and keep them out of trouble.",
+      "zh_gloss": "不张扬地替你在意安全与机会：朋友出门提醒注意安全、同事偷偷帮你盯着截止时间别漏掉。",
+      "when_to_use": "老友互相照顾、室友互相留心、团队默契保护。",
+      "when_awkward": "大张旗鼓公开站在台上背书。",
+      "example": {
+        "en": "Good teammates always look out for each other before deadlines.",
+        "zh": "好队友总会在截止日期前互相留心照应。"
+      }
+    },
+    {
+      "word": "back up",
+      "phonetic": "/bæk ʌp/",
+      "level": 2,
+      "zh": "公开力挺 / 撑腰背书",
+      "tag": "关键时刻站出来 · 替你兜底",
+      "en_gloss": "Support someone openly in a meeting, dispute, or tough moment so they aren't alone.",
+      "zh_gloss": "开会时有人质疑你，队友立刻接话“我赞同她，数据我也看过！”这就叫 back someone up（也是数据备份 backup 的由来）。",
+      "when_to_use": "会议室公开力挺同事、遇到冲突替朋友撑腰。",
+      "when_awkward": "单纯顺手帮人递张纸巾。",
+      "example": {
+        "en": "Thank you for backing me up during that tough design review.",
+        "zh": "谢谢你在那场尖锐的设计评审会上公开力挺我。"
+      }
+    },
+    {
+      "word": "stand by",
+      "phonetic": "/stænd baɪ/",
+      "level": 2,
+      "zh": "不离不弃 / 坚贞守在身旁",
+      "tag": "低谷考验 · 全世界质疑时依然陪着",
+      "en_gloss": "Stay loyal and present beside someone through scandal, grief, or hard times.",
+      "zh_gloss": "情感浓度最高的支持：不管对方跌得多惨，始终站在他身边不走开（stand by your friends）。",
+      "when_to_use": "人生低谷陪伴、逆境忠贞不渝。",
+      "when_awkward": "帮朋友顺手取个快递。",
+      "example": {
+        "en": "Real friends stand by you long after the celebration ends.",
+        "zh": "真正的朋友会在热闹散场很久之后依然守在你身旁。"
+      }
+    },
+    {
+      "word": "mentor",
+      "phonetic": "/ˈmentɔːr/",
+      "level": 2,
+      "zh": "带教引路 / 担任人生导师",
+      "tag": "经验传承 · 长期手把手培养",
+      "en_gloss": "Guide and advise a less experienced person thoughtfully over time.",
+      "zh_gloss": "不只是替对方干活，而是把自己的眼光、经验和人脉倾囊相授，帮新人自己长出本事。",
+      "when_to_use": "资深工程师带新人、行业前辈长期指导。",
+      "when_awkward": "同龄室友之间互相借盐。",
+      "example": {
+        "en": "She spent years mentoring young writers in the community.",
+        "zh": "她花了好几年时间在社区里悉心带教年轻作者。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["trust", "friend"],
+    "SD": ["meet", "cope"],
+    "FW": ["rel-who", "rel-prep"],
+    "Others": ["no-worries", "hang-in-there"],
+    "notes_zh": "支持别人的层次感：日常搭把手是 help，暗中留心护着是 look out for，会议室公开撑腰是 back up，低谷不离不弃是 stand by，长期引路是 mentor。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种“帮人一把”的真实情景，对比不同动词背后的「公开撑腰度」与「长期投入度」。",
+    "prompt_en": "Flip through 5 ways of supporting someone to see how Public Backing and Long-Term Commitment scale.",
+    "base_intent_zh": "核心意图：用不同深度和方式站在别人这边",
+    "base_intent_en": "Core Intent: Standing up or caring for someone",
+    "meters": {
+      "a_zh": "公开撑腰度 Public Backing",
+      "a_en": "Public Backing",
+      "b_zh": "长期投入度 Commitment",
+      "b_en": "Commitment"
+    },
+    "channels": [
+      {
+        "id": "help",
+        "label_zh": "基准 · 搭把手帮忙",
+        "label_en": "Everyday Help",
+        "word": "help",
+        "tier": "macro",
+        "warmth": 45,
+        "formality": 30,
+        "prompt_q_en": "Moment: Friend is moving apartments on Saturday",
+        "reply_en": "I'll come over at nine to help pack the kitchen boxes.",
+        "reply_zh": "我九点过来帮你打包厨房纸箱。",
+        "tip_zh": "最直白万能，解决眼前具体小事。",
+        "tip_en": "Clear, practical help with a specific task."
+      },
+      {
+        "id": "look-out-for",
+        "label_zh": "默契 · 暗中留心照应",
+        "label_en": "Quiet Care",
+        "word": "look out for",
+        "tier": "micro",
+        "warmth": 35,
+        "formality": 74,
+        "prompt_q_en": "Moment: New colleague navigates a tricky first week",
+        "reply_en": "Don't worry, we all look out for each other on this team.",
+        "reply_zh": "别担心，我们团队大家都会互相留心照应的。",
+        "tip_zh": "不声张却很温暖的长期照看感。",
+        "tip_en": "Quiet, ongoing watchfulness behind the scenes."
+      },
+      {
+        "id": "back-up",
+        "label_zh": "职场 · 公开力挺撑腰",
+        "label_en": "Openly Back Up",
+        "word": "back up",
+        "tier": "micro",
+        "warmth": 94,
+        "formality": 62,
+        "prompt_q_en": "Moment: A teammate's proposal gets challenged in a meeting",
+        "reply_en": "I want to back up Maya's point — the user numbers confirm it.",
+        "reply_zh": "我公开力挺 Maya 的观点——用户数据完全印证了这一点。",
+        "tip_zh": "公开力挺度拉满！关键时刻让人不孤单。",
+        "tip_en": "Maximum public solidarity when stakes are live."
+      },
+      {
+        "id": "mentor",
+        "label_zh": "传承 · 长期带教引路",
+        "label_en": "Long-Term Mentor",
+        "word": "mentor",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 92,
+        "prompt_q_en": "Moment: Guiding a junior designer over six months",
+        "reply_en": "I'd be glad to mentor two new contributors this autumn.",
+        "reply_zh": "我很乐意今年秋天带教两位新加入的贡献者。",
+        "tip_zh": "投入周期长、注重方法传承与成长。",
+        "tip_en": "Sustained investment in someone else's growth."
+      },
+      {
+        "id": "stand-by",
+        "label_zh": "挚友 · 低谷不离不弃",
+        "label_en": "Loyal Through Storms",
+        "word": "stand by",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 98,
+        "prompt_q_en": "Moment: Close friend faces a painful public setback",
+        "reply_en": "No matter how messy this gets, I'll stand by you.",
+        "reply_zh": "不管事情变得多糟，我都会一直站在你这边。",
+        "tip_zh": "最高情感承诺：风雨同行、绝不抽身。",
+        "tip_en": "Deepest loyalty when things get dark."
+      }
+    ]
+  }
+}

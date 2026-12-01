@@ -1,0 +1,106 @@
+{
+  "id": "argue",
+  "category": "SD",
+  "ru": "relationships",
+  "related_rus": ["psychology", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "argue",
+    "phonetic": "/ˈɑːrɡjuː/",
+    "zh": "争论 / 争吵（大词 · 分歧交锋原点）",
+    "en_gloss": "Disagree verbally with emotion — or present reasoned evidence for a claim.",
+    "zh_gloss": "观点交锋与吵架最通用的大词：既指情侣拌嘴（argue over small things），也指学术辩论“主张某观点（argue that...）”。",
+    "example": {
+      "en": "It's okay to argue over ideas as long as everyone stays respectful.",
+      "zh": "只要大家彼此尊重，为了想法争论一番完全没问题。"
+    }
+  },
+  "micros": [
+    {
+      "word": "bicker",
+      "phonetic": "/ˈbɪkər/",
+      "level": 2,
+      "zh": "斗嘴 / 为鸡毛蒜皮拌嘴",
+      "tag": "低烈度 + 高频碎碎念 · 兄弟姐妹/老夫老妻",
+      "en_gloss": "Argue pettily back and forth over trivial things like dishes or directions.",
+      "zh_gloss": "声音未必大、也不伤感情，就是为了“昨晚谁没关灯、导航该走哪条路”不停斗嘴（bicker like an old couple）。",
+      "when_to_use": "兄妹抢零食斗嘴、伴侣日常鸡毛蒜皮拌嘴。",
+      "when_awkward": "国会辩论或法庭严肃交锋。",
+      "example": {
+        "en": "The two siblings bickered over the front passenger seat all morning.",
+        "zh": "兄妹俩整个上午都在为了谁坐副驾驶座斗嘴。"
+      }
+    },
+    {
+      "word": "debate",
+      "phonetic": "/dɪˈbeɪt/",
+      "level": 2,
+      "zh": "理性辩论 / 探讨",
+      "tag": "高理性 + 摆事实讲道理",
+      "en_gloss": "Discuss opposing views formally and thoughtfully with structured arguments.",
+      "zh_gloss": "火药味极低、智识含量极高：围绕政策、技术方案或社会议题各自摆出论据交锋（也指内心纠结 debate whether to go）。",
+      "when_to_use": "团队技术方案评审、辩论赛、公共议题探讨。",
+      "when_awkward": "两口子为了谁忘倒垃圾气呼呼对喊。",
+      "example": {
+        "en": "The team debated the pros and cons of rewriting the script calmly.",
+        "zh": "团队冷静地辩论了重写脚本的利弊。"
+      }
+    },
+    {
+      "word": "clash",
+      "phonetic": "/klæʃ/",
+      "level": 2,
+      "zh": "正面交锋 / 激烈碰撞",
+      "tag": "高烈度 + 针锋相对不让步",
+      "en_gloss": "Collide sharply in opinion, personality, or schedule — like metal hitting metal.",
+      "zh_gloss": "像两把剑当啷一声撞在一起：价值观或利益彻底对立、谁也不肯让步的尖锐碰撞（colors clash 颜色撞得刺眼也用它）。",
+      "when_to_use": "会议室针锋相对、两代人观念碰撞、日程撞车。",
+      "when_awkward": "温和友好的学术切磋。",
+      "example": {
+        "en": "The two directors clashed openly over the final release date.",
+        "zh": "两位总监就最终发布日期公开产生了激烈交锋。"
+      }
+    },
+    {
+      "word": "feud",
+      "phonetic": "/fjuːd/",
+      "level": 3,
+      "zh": "宿怨 / 长期互相拆台交恶",
+      "tag": "持久战 · 积怨已久",
+      "en_gloss": "A bitter, long-running hostility between two people, families, or rivals.",
+      "zh_gloss": "不是吵一架就完，而是持续几个月甚至几十年的宿怨敌对（如罗密欧与朱丽叶两大家族世仇 family feud）。",
+      "when_to_use": "邻里积怨、同行宿敌、娱乐圈或商业长期骂战。",
+      "when_awkward": "十分钟前刚因为点菜起了一点小争执。",
+      "example": {
+        "en": "A pointless neighborhood feud over a fence dragged on for five years.",
+        "zh": "邻里间围绕一道篱笆的毫无意义的积怨竟然拖了五年。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["conflict", "trust"],
+    "SD": ["angry", "speak"],
+    "FW": ["rel-prep", "but"],
+    "notes_zh": "吵架分清质感：鸡毛蒜皮斗嘴是 bicker，理性讲道理是 debate，针锋相对撞火花是 clash，记仇多年是 feud。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「烈度与情感伤害（琐碎/理性↔尖锐宿怨）」与「交锋方式（琐碎/长期拉锯↔当场理性或激烈交锋）」，分清五种争论。",
+    "prompt_en": "Drag across Heat/Stakes (Low to Bitter) and Style (Petty/Lingering to Sharp/Structured) to pick the right conflict verb.",
+    "axes": {
+      "x_low_zh": "低烈度 / 理性 · Low Heat",
+      "x_high_zh": "高烈度 / 敌意 · Bitter",
+      "y_low_zh": "琐碎 / 长期积怨 · Petty / Long",
+      "y_high_zh": "当场正经交锋 · Direct Clash"
+    },
+    "template_en": "For twenty minutes, the two sides {verb} over the new plan.",
+    "template_zh": "整整二十分钟，双方围绕新方案{zh_verb}。",
+    "points": [
+      { "word": "bicker", "past": "bickered", "zh_verb": "为鸡毛蒜皮斗起了嘴", "x": 18, "y": 20, "tier": "micro", "note_zh": "琐碎、高频、不伤大雅的日常拌嘴。", "note_en": "Petty back-and-forth over trivial details." },
+      { "word": "debate", "past": "debated", "zh_verb": "摆事实讲道理地理性辩论了一番", "x": 22, "y": 82, "tier": "micro", "note_zh": "高理性、低火药味，用论据交锋。", "note_en": "Structured, respectful exchange of arguments." },
+      { "word": "argue", "past": "argued", "zh_verb": "争论了起来（通用）", "x": 52, "y": 50, "tier": "macro", "note_zh": "原点大词：日常吵架与讲道理都通吃。", "note_en": "Neutral macro anchor for disagreement." },
+      { "word": "clash", "past": "clashed sharply", "zh_verb": "针锋相对发生了激烈正面碰撞", "x": 86, "y": 84, "tier": "micro", "note_zh": "高烈度正面撞火花，互不相让。", "note_en": "Sharp, uncompromising head-on collision." },
+      { "word": "feud", "past": "feuded bitterly", "zh_verb": "结下宿怨长期敌对拆台", "x": 90, "y": 22, "tier": "micro", "note_zh": "持续很久的深层怨恨与敌对状态。", "note_en": "Long-running, bitter hostility." }
+    ]
+  }
+}

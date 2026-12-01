@@ -1,0 +1,107 @@
+{
+  "id": "meet",
+  "category": "SD",
+  "ru": "relationships",
+  "related_rus": ["city", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "meet",
+    "phonetic": "/miːt/",
+    "zh": "见面 / 遇见（大词 · 相聚动作原点）",
+    "en_gloss": "Come together with someone — either for the first time or by plan.",
+    "zh_gloss": "人际相见最通用的大词：初次认识（nice to meet you）、约好碰面（meet at three），日常永远先用 meet。",
+    "example": {
+      "en": "Let's meet outside the subway exit at six.",
+      "zh": "我们六点在地铁口外面碰面吧。"
+    }
+  },
+  "micros": [
+    {
+      "word": "bump into",
+      "phonetic": "/bʌmp ˈɪntuː/",
+      "level": 2,
+      "zh": "偶遇 / 街角撞见",
+      "tag": "完全没约 · 惊喜或尴尬巧遇",
+      "en_gloss": "Run into someone you know purely by chance in public.",
+      "zh_gloss": "逛超市、坐地铁毫无预兆地迎面撞见老熟人（Guess who I bumped into today! 猜我今天偶遇谁了！），比 meet by chance 地道十倍。",
+      "when_to_use": "街角偶遇老同学、电梯碰见前同事。",
+      "when_awkward": "提前一周发日历邀请约好的正式会议。",
+      "example": {
+        "en": "I bumped into my college roommate at the farmer's market yesterday.",
+        "zh": "昨天我在农夫市集偶遇了我的大学室友。"
+      }
+    },
+    {
+      "word": "catch up",
+      "phonetic": "/kætʃ ʌp/",
+      "level": 2,
+      "zh": "叙旧 / 聊聊各自近况",
+      "tag": "久未联系 · 补上彼此这段时间的故事",
+      "en_gloss": "Meet or call someone you haven't seen in a while to swap life updates.",
+      "zh_gloss": "英文约老朋友神句：**Let's catch up over coffee!**（好久不见，喝杯咖啡聊聊近况！），重点不在见一面，而在把错过的近况补齐。",
+      "when_to_use": "约半年没见的老友喝茶聊天、跟进项目最新进展。",
+      "when_awkward": "每天坐对面的工位同事（天天见不需要 catch up）。",
+      "example": {
+        "en": "It's been ages — let's grab coffee this Friday and catch up!",
+        "zh": "好久不见了——这周五喝杯咖啡好好叙叙旧吧！"
+      }
+    },
+    {
+      "word": "hang out",
+      "phonetic": "/hæŋ aʊt/",
+      "level": 2,
+      "zh": "一起闲逛 / 随便待着",
+      "tag": "无目的纯陪伴 · 熟人零压力",
+      "en_gloss": "Spend relaxed, unstructured time together with no fixed agenda.",
+      "zh_gloss": "不一定非要干什么正事，就是聚在客厅打游戏、公园压马路、纯陪伴消磨时间（hang out with friends）。",
+      "when_to_use": "周末朋友聚会、纯放松陪伴、不赶行程的社交。",
+      "when_awkward": "跟大客户开季度复盘会（千万别说 let's hang out ❌）。",
+      "example": {
+        "en": "We just hung out on the rooftop watching the sunset until dark.",
+        "zh": "我们就这么在天台上待着看日落，一直聊到天黑。"
+      }
+    },
+    {
+      "word": "reunite",
+      "phonetic": "/ˌriːjuːˈnaɪt/",
+      "level": 2,
+      "zh": "重逢 / 团聚",
+      "tag": "久别重逢 · 分离很久后的正式相聚",
+      "en_gloss": "Come back together after a long separation, distance, or years apart.",
+      "zh_gloss": "带强烈情感重量或仪式感：过年全家团圆、大学毕业十周年全班重聚（class reunion）、走失宠物回到主人怀抱。",
+      "when_to_use": "跨国亲人团聚、十年老友重逢、乐队重组。",
+      "when_awkward": "午休结束后回办公室碰面。",
+      "example": {
+        "en": "Ten years after graduation, the whole studio team reunited in Lisbon.",
+        "zh": "毕业十年后，整个工作室团队在里斯本重逢团聚。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["friend", "trust"],
+    "SD": ["support", "walk"],
+    "FW": ["rel-prep", "rel-who"],
+    "Others": ["no-worries"],
+    "notes_zh": "约人见面别只会说 meet：街上偶遇是 bump into，纯陪伴瞎逛是 hang out，约老友聊近况是 catch up，久别团圆是 reunite。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「计划与仪式感（偶然随性↔久别重逢）」与「交流深度（顺便招呼↔深入叙旧陪伴）」，分清五种相聚。",
+    "prompt_en": "Drag across Planning (Chance/Casual to Planned/Milestone) and Depth (Brief Hello to Deep Reconnection) to pick the right meeting verb.",
+    "axes": {
+      "x_low_zh": "偶然 / 随性 · Chance",
+      "x_high_zh": "约好 / 正式重逢 · Planned",
+      "y_low_zh": "简短 / 轻松消磨 · Light",
+      "y_high_zh": "叙旧 / 深情团聚 · Deep"
+    },
+    "template_en": "Next Saturday, I'm hoping to {verb} my old college friends.",
+    "template_zh": "下周六，我希望能和大学老友们{zh_verb}。",
+    "points": [
+      { "word": "bump into", "past": "bump into", "zh_verb": "街头惊喜偶遇", "x": 14, "y": 24, "tier": "micro", "note_zh": "零计划、纯巧合的迎面撞见。", "note_en": "Purely accidental public encounter." },
+      { "word": "hang out", "past": "hang out with", "zh_verb": "毫无压力地待在一起闲逛", "x": 32, "y": 16, "tier": "micro", "note_zh": "不设议程、纯图自在陪伴消磨时光。", "note_en": "Unstructured, relaxed hanging around." },
+      { "word": "meet", "past": "meet", "zh_verb": "见个面（通用）", "x": 52, "y": 50, "tier": "macro", "note_zh": "原点大词：约定碰面或初次相识通用。", "note_en": "Neutral macro anchor for getting together." },
+      { "word": "catch up", "past": "catch up with", "zh_verb": "喝杯咖啡好好聊聊近况", "x": 66, "y": 78, "tier": "micro", "note_zh": "专门用来把许久未见的空白故事补齐。", "note_en": "Swapping life updates after time apart." },
+      { "word": "reunite", "past": "reunite with", "zh_verb": "久别重逢、热闹团聚", "x": 90, "y": 86, "tier": "micro", "note_zh": "长久分离后的重磅团聚，充满仪式与感慨。", "note_en": "Emotional coming-together after long separation." }
+    ]
+  }
+}

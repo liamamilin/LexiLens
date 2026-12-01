@@ -1,0 +1,171 @@
+{
+  "id": "no-worries",
+  "category": "Others",
+  "ru": "relationships",
+  "related_rus": ["language", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "you're welcome",
+    "phonetic": "/jʊr ˈwelkəm/",
+    "zh": "不客气（大词 · 回应感谢兜底语）",
+    "en_gloss": "The standard, polite reply to 'thank you' — always clear and safe.",
+    "zh_gloss": "回应别人感谢最标准的兜底表达：礼貌清晰，但有时显得略微公式化；在朋友、同事和热情待客之间，母语者更常换用轻快或更暖的小词。",
+    "example": {
+      "en": "\"Thanks for sending the link!\" — \"You're welcome!\"",
+      "zh": "“谢谢你发来链接！”——“不客气！”"
+    }
+  },
+  "micros": [
+    {
+      "word": "no worries",
+      "phonetic": "/noʊ ˈwɜːriz/",
+      "level": 2,
+      "zh": "没事儿 / 别放心里（回应感谢或小道歉）",
+      "tag": "极度松弛友好 · 瞬间帮对方卸下歉意",
+      "en_gloss": "Breezy, reassuring reply to both 'thanks' and small apologies like 'sorry I'm late'.",
+      "zh_gloss": "澳洲与北美年轻人超爱的万能顺滑语：别人说不好意思麻烦你了，回一句 No worries!（小事一桩，别挂心！），瞬间消除尴尬。",
+      "when_to_use": "朋友轻微迟到道歉、同事感谢你顺手帮忙。",
+      "when_awkward": "在极其庄重的商务签约或严肃投诉赔偿中。",
+      "example": {
+        "en": "\"Sorry I forgot to attach the file!\" — \"No worries, send it whenever.\"",
+        "zh": "“抱歉刚才忘加附件了！”——“没事儿，随时发就行。”"
+      }
+    },
+    {
+      "word": "no problem",
+      "phonetic": "/noʊ ˈprɒbləm/",
+      "level": 2,
+      "zh": "没问题 / 小意思",
+      "tag": "日常高频 · 爽快实用",
+      "en_gloss": "Casual, straightforward reassurance that helping was zero trouble.",
+      "zh_gloss": "职场同事、店员与熟人之间最常说的“举手之劳”（注意部分传统长辈偏爱 you're welcome 或 my pleasure，但日常完全通用）。",
+      "when_to_use": "顺手帮同事改个文档、借个充电器后的回应。",
+      "when_awkward": "五星级酒店礼宾或高端客户服务（用 My pleasure 更显优雅）。",
+      "example": {
+        "en": "\"Thanks for holding the elevator!\" — \"No problem!\"",
+        "zh": "“谢谢帮我按住电梯！”——“没问题，小事！”"
+      }
+    },
+    {
+      "word": "anytime",
+      "phonetic": "/ˈenitaɪm/",
+      "level": 2,
+      "zh": "随时客气啥 / 下次有需要再找我",
+      "tag": "温暖敞亮 · 留出长期关系门缝",
+      "en_gloss": "Warm, generous reply meaning 'I'm always happy to help you again anytime.'",
+      "zh_gloss": "特别拉好感的一句话！不止回应这一次，还顺便递出一句“以后随时找我帮忙我都乐意”。",
+      "when_to_use": "帮完朋友或学弟学妹、关系更近一步的温暖收尾。",
+      "when_awkward": "一次性陌生交易（比如给路人指完路通常不说 anytime）。",
+      "example": {
+        "en": "\"Thanks for walking me through the whole setup!\" — \"Anytime!\"",
+        "zh": "“谢谢你带我把整套配置走了一遍！”——“随时找我！”"
+      }
+    },
+    {
+      "word": "my pleasure",
+      "phonetic": "/maɪ ˈpleʒər/",
+      "level": 2,
+      "zh": "我的荣幸 / 帮到你我很开心",
+      "tag": "优雅体面 · 客户服务与长辈高分",
+      "en_gloss": "Gracious, warm, slightly formal reply saying helping genuinely brought you joy.",
+      "zh_gloss": "比 you're welcome 更有教养和温度，比 no worries 更端庄：传达“帮到你是我自己的荣幸与快乐”。",
+      "when_to_use": "服务客户、回应长辈或导师致谢、高质量款待。",
+      "when_awkward": "哥们之间顺手递瓶水（太客气显得见外）。",
+      "example": {
+        "en": "\"Thank you for hosting such a thoughtful dinner.\" — \"My pleasure.\"",
+        "zh": "“谢谢您准备了这么用心的晚餐。”——“我的荣幸。”"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["friend", "trust"],
+    "SD": ["support", "meet"],
+    "Others": ["yes", "excuse-me", "help-yourself"],
+    "notes_zh": "别每次都机械回复 You're welcome：朋友迟到或感谢用 no worries，日常顺手帮忙用 no problem，希望以后常联系用 anytime，正式优雅场合用 my pleasure。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种“别人向你道谢或小道歉”的社交场合，听听如何用一句话把关系温度调到刚刚好。",
+    "prompt_en": "Flip through 5 everyday moments of gratitude or apology to calibrate Casualness vs. Warmth.",
+    "base_intent_zh": "核心意图：回应别人的“谢谢”或轻微道歉",
+    "base_intent_en": "Core Intent: Responding to thanks or a small apology",
+    "meters": {
+      "a_zh": "轻松松弛度 Casualness",
+      "a_en": "Casualness",
+      "b_zh": "热情暖意 Warmth",
+      "b_en": "Warmth"
+    },
+    "channels": [
+      {
+        "id": "youre-welcome",
+        "label_zh": "基准 · 标准不客气",
+        "label_en": "Classic Standard",
+        "word": "You're welcome",
+        "tier": "macro",
+        "warmth": 45,
+        "formality": 62,
+        "prompt_q_en": "\"Thank you for returning my umbrella!\"",
+        "reply_en": "You're welcome — glad it stayed dry in my bag.",
+        "reply_zh": "不客气——幸好它在我包里没淋湿。",
+        "tip_zh": "永远不会出错的课本标准答案，清晰有礼。",
+        "tip_en": "Always polite and clear, slightly traditional."
+      },
+      {
+        "id": "no-problem",
+        "label_zh": "日常 · 小意思没问题",
+        "label_en": "Quick & Practical",
+        "word": "No problem",
+        "tier": "micro",
+        "warmth": 78,
+        "formality": 58,
+        "prompt_q_en": "\"Thanks for reviewing my pull request so fast!\"",
+        "reply_en": "No problem — the changes were super clean to read.",
+        "reply_zh": "没问题——你的改动写得特别清爽好读。",
+        "tip_zh": "职场与日常最高频的爽快回应。",
+        "tip_en": "Breezy, practical everyday workhorse."
+      },
+      {
+        "id": "no-worries",
+        "label_zh": "松弛 · 小事别挂心",
+        "label_en": "Zero-Stress Cushion",
+        "word": "No worries",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 80,
+        "prompt_q_en": "\"Sorry I'm running five minutes late for coffee!\"",
+        "reply_en": "No worries at all — I'm just enjoying the sunshine outside.",
+        "reply_zh": "完全没事儿——我正好在外面晒晒太阳。",
+        "tip_zh": "松弛感拉满！既能回感谢也能接住小道歉。",
+        "tip_en": "Disarms mild guilt immediately."
+      },
+      {
+        "id": "anytime",
+        "label_zh": "暖心 · 随时尽管找我",
+        "label_en": "Open Door Warmth",
+        "word": "Anytime",
+        "tier": "micro",
+        "warmth": 76,
+        "formality": 94,
+        "prompt_q_en": "\"Thanks for helping me practice before the interview!\"",
+        "reply_en": "Anytime! Text me right after you hear back from them.",
+        "reply_zh": "随时找我！收到他们回复后马上发微信告诉我。",
+        "tip_zh": "暖意拉满：把单次帮忙延展成长期友情的邀请。",
+        "tip_en": "Signals ongoing friendship and open-door warmth."
+      },
+      {
+        "id": "my-pleasure",
+        "label_zh": "优雅 · 我的荣幸",
+        "label_en": "Gracious Polish",
+        "word": "My pleasure",
+        "tier": "micro",
+        "warmth": 22,
+        "formality": 90,
+        "prompt_q_en": "\"Thank you for taking time to guide our new team.\"",
+        "reply_en": "My pleasure — watching everyone catch on quickly was rewarding.",
+        "reply_zh": "我的荣幸——看着大家这么快上手我也很有成就感。",
+        "tip_zh": "正式优雅场合的高分回答，显教养又有温度。",
+        "tip_en": "Refined, gracious, and deeply welcoming."
+      }
+    ]
+  }
+}

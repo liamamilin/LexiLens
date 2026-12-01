@@ -1,0 +1,160 @@
+{
+  "id": "rel-prep",
+  "category": "FW",
+  "ru": "relationships",
+  "related_rus": ["psychology", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "to / with / between",
+    "phonetic": "/tuː · wɪð · bɪˈtwiːn/",
+    "zh": "人际关系介词三剑客（态度/相处/纽带）",
+    "en_gloss": "Three spatial hinges that separate one-way kindness (to), shared interaction (with), and a bond linking two people (between).",
+    "zh_gloss": "英文描述人际态度最容易写错的三个介词：对人友善/亲近用 **to**（be kind to / close to），跟人相处/沟通/吵架用 **with**（get along with / honest with），两人之间的默契或裂痕用 **between**。",
+    "example": {
+      "en": "She is kind to newcomers, honest with friends, and keeps strong trust between teammates.",
+      "zh": "她对新人友善（to），对朋友坦诚（with），在队友之间守住牢固信任（between）。"
+    }
+  },
+  "micros": [
+    {
+      "word": "to (kind to / close to / loyal to)",
+      "phonetic": "/tuː/",
+      "level": 2,
+      "zh": "to · 单向态度或亲近指向（对……好/亲近）",
+      "tag": "kind to / close to / married to",
+      "en_gloss": "Points an attitude or closeness toward someone (never 'married with' ❌ or 'kind for' ❌).",
+      "zh_gloss": "记住三组高频铁搭配：**kind to**（对人好）、**close to**（和某人亲近）、**married to**（和某人结婚——千万别说 married with ❌！）。",
+      "when_to_use": "对人礼貌/友善、跟家人亲近、忠于朋友（loyal to）。",
+      "when_awkward": "表达“和某人相处融洽”（相处互动用 get along with）。",
+      "example": {
+        "en": "Even after moving abroad, he stayed very close to his younger sister.",
+        "zh": "即使搬到国外之后，他和妹妹依然非常亲近。"
+      }
+    },
+    {
+      "word": "with (get along with / honest with)",
+      "phonetic": "/wɪð/",
+      "level": 2,
+      "zh": "with · 双向互动（相处/坦诚/分享）",
+      "tag": "get along with / share with / honest with",
+      "en_gloss": "Captures two-way interaction: getting along, talking openly, or clashing side by side.",
+      "zh_gloss": "只要画面是“两个人面对面互动”，几乎全用 with：**get along with**（相处得好）、**patient with**（对人有耐心）、**honest with**（对人坦白）。",
+      "when_to_use": "和室友处得好、跟同事摊牌坦诚、对小孩有耐心。",
+      "when_awkward": "说“和某人结婚”（英文说 married to someone ✅）。",
+      "example": {
+        "en": "Being honest with each other early prevents tiny friction from growing.",
+        "zh": "早点彼此坦诚相待，就能防止小摩擦越滚越大。"
+      }
+    },
+    {
+      "word": "between (trust between / rift between)",
+      "phonetic": "/bɪˈtwiːn/",
+      "level": 2,
+      "zh": "between · 两者之间架起的桥梁或鸿沟",
+      "tag": "默契 / 秘密 / 裂痕都在两人之间",
+      "en_gloss": "Locates a bond, secret, or rift spanning the space connecting two people.",
+      "zh_gloss": "把关系当成横跨在 A 和 B 之间的一座桥或一条河：**trust between us**（我们之间的信任）、**just between you and me**（天知地知你知我知）。",
+      "when_to_use": "描述两人之间的默契、共识、秘密或裂痕。",
+      "when_awkward": "三人以上混成一片的群体内部（多人群体常改用 among）。",
+      "example": {
+        "en": "Just between you and me, I think the surprise gift will make her day.",
+        "zh": "就你我知道啊，我觉得这份惊喜礼物一定会让她开心一整天。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["friend", "trust", "conflict"],
+    "SD": ["meet", "argue", "support"],
+    "FW": ["rel-who", "feel-prep"],
+    "notes_zh": "一句话防错：对待态度/结婚用 to（kind to / married to），面对面相处用 with（get along with），两人之间的纽带或裂痕用 between！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换不同人际互动场景，拨动介词开关——彻底分清 to（态度指向）、with（面对面互动）与 between（两人纽带）。",
+    "prompt_en": "Flip between 'to' (directed attitude), 'with' (two-way interaction), and 'between' (shared bond or gap).",
+    "scenarios": [
+      {
+        "ru": "relationships",
+        "ru_zh": "人际搭配 · 避坑实战",
+        "clause_a_en": "Pick the preposition that matches the relationship geometry:",
+        "clause_a_zh": "根据关系几何方向选出最地道的介词：",
+        "switches": [
+          {
+            "word": "to",
+            "tier": "macro",
+            "clause_b_en": "She has always been deeply loyal to her childhood friends.",
+            "clause_b_zh": "她一直对发小格外忠诚（loyal to / kind to / married to）。",
+            "tilt": -42,
+            "relation_zh": "指向某人的态度（to）",
+            "relation_en": "Directed Attitude (to)",
+            "nuance_zh": "kind / polite / close / loyal / married 后面一律配 to！",
+            "nuance_en": "Always 'to' for kind, polite, close, loyal, and married."
+          },
+          {
+            "word": "with",
+            "tier": "micro",
+            "clause_b_en": "It's effortless to get along with people who listen well.",
+            "clause_b_zh": "和善于倾听的人相处起来总是毫不费力（get along with）。",
+            "tilt": 0,
+            "relation_zh": "面对面相处（with）",
+            "relation_en": "Two-Way Interaction (with)",
+            "nuance_zh": "相处（get along with）、沟通、吵架、坦诚都带着“面对面”的 with。",
+            "nuance_en": "Marks side-by-side social interaction."
+          },
+          {
+            "word": "between",
+            "tier": "micro",
+            "clause_b_en": "Years of teamwork built rare rapport between the two co-founders.",
+            "clause_b_zh": "多年协作在两位联合创始人之间筑起了难得的默契（between）。",
+            "tilt": 44,
+            "relation_zh": "两人之间的桥梁（between）",
+            "relation_en": "Spanning Two People",
+            "nuance_zh": "强调存在于 A 和 B 中间的默契、信任、秘密或裂痕。",
+            "nuance_en": "Highlights the invisible bridge (or rift) linking two people."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "团队协作 · 沟通分寸",
+        "clause_a_en": "See how each preposition frames workplace dynamics:",
+        "clause_a_zh": "看看三个介词在职场协作里如何各司其职：",
+        "switches": [
+          {
+            "word": "with",
+            "tier": "micro",
+            "clause_b_en": "Be patient with new teammates while they learn the codebase.",
+            "clause_b_zh": "新队友刚熟悉代码库时，多对他们保持耐心（patient with）。",
+            "tilt": -36,
+            "relation_zh": "对人有耐心（patient with）",
+            "relation_en": "Patience With People",
+            "nuance_zh": "记住“对某人有耐心”是 patient with（绝不说 patient to ❌）。",
+            "nuance_en": "Fixed pairing: 'patient with', not 'patient to'."
+          },
+          {
+            "word": "to",
+            "tier": "macro",
+            "clause_b_en": "Always stay respectful to critics even when you disagree.",
+            "clause_b_zh": "哪怕意见不合，对提出批评的人也要始终保持礼貌尊重（respectful to）。",
+            "tilt": 0,
+            "relation_zh": "礼貌对待（respectful to）",
+            "relation_en": "Respectful Toward",
+            "nuance_zh": "展现修养与职业风度时，polite / respectful + to 最稳。",
+            "nuance_en": "Cleanly marks outward courtesy."
+          },
+          {
+            "word": "between",
+            "tier": "micro",
+            "clause_b_en": "Healthy feedback bridges the gap between design and engineering.",
+            "clause_b_zh": "健康的反馈弥合了设计与工程团队之间的鸿沟（between）。",
+            "tilt": 42,
+            "relation_zh": "跨团队桥梁（between）",
+            "relation_en": "Bridging Two Teams",
+            "nuance_zh": "把两个团队并列放在两端，说明中间如何连接。",
+            "nuance_en": "Connects two distinct groups or roles."
+          }
+        ]
+      }
+    ]
+  }
+}

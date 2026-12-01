@@ -1,0 +1,145 @@
+{
+  "id": "conflict",
+  "category": "RU",
+  "ru": "relationships",
+  "related_rus": ["psychology", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "conflict",
+    "phonetic": "/ˈkɒnflɪkt/",
+    "zh": "冲突 / 矛盾（大词 · 关系张力锚点）",
+    "en_gloss": "A serious clash of needs, values, or goals — the universal anchor for interpersonal or schedule clashes.",
+    "zh_gloss": "矛盾与分歧最通用的大词：利益冲突（conflict of interest）、时间撞车（schedule conflict）、化解矛盾，日常永远先用 conflict。",
+    "example": {
+      "en": "Open conversation can turn a quiet conflict into a clear agreement.",
+      "zh": "坦诚沟通能把暗处的冲突变成清晰的共识。"
+    }
+  },
+  "micros": [
+    {
+      "word": "friction",
+      "phonetic": "/ˈfrɪkʃən/",
+      "level": 2,
+      "zh": "小摩擦 / 别扭磕碰",
+      "tag": "物理隐喻 · 日常合住或协作小卡顿",
+      "en_gloss": "Small, recurring irritation when two people or habits rub against each other.",
+      "zh_gloss": "原意是物理“摩擦力”：室友生活习惯不同、设计师和工程师工作交接时那种不大不小但天天磨人的卡顿感。",
+      "when_to_use": "室友小摩擦、团队协作阻力（reduce friction 减少摩擦）。",
+      "when_awkward": "两国爆发全面战争或彻底决裂。",
+      "example": {
+        "en": "Clear shared checklists remove daily friction between roommates.",
+        "zh": "清晰的共用清单能消除室友之间的日常小摩擦。"
+      }
+    },
+    {
+      "word": "rift",
+      "phonetic": "/rɪft/",
+      "level": 2,
+      "zh": "裂痕 / 明显隔阂",
+      "tag": "地面裂开一条缝 · 关系出现硬伤",
+      "en_gloss": "A serious split or crack in a close relationship caused by a major disagreement.",
+      "zh_gloss": "不再是小打小闹，而是像冰川裂开一道深缝一样，两人之间有了很难轻易跨过去的原则分歧（heal a rift 修复裂痕）。",
+      "when_to_use": "好友因价值观闹僵、团队核心成员出现严重隔阂。",
+      "when_awkward": "因为今天谁洗碗斗嘴两句。",
+      "example": {
+        "en": "An unspoken misunderstanding slowly widened into a painful rift.",
+        "zh": "一个没说开的误会慢慢扩大成了一道痛心的裂痕。"
+      }
+    },
+    {
+      "word": "estrangement",
+      "phonetic": "/ɪˈstreɪndʒmənt/",
+      "level": 3,
+      "zh": "形同陌路 / 彻底疏远断联",
+      "tag": "词根 strange（陌生）· 亲人或挚友变陌生人",
+      "en_gloss": "A prolonged, painful separation where once-close people become strangers.",
+      "zh_gloss": "中间藏着 **strange（陌生）**：原本很亲近的家人或老友，因为多年裂痕彻底不联系、变成陌生人（adj. estranged 疏远的）。",
+      "when_to_use": "文学、心理咨询或家庭关系报道中的长期断联。",
+      "when_awkward": "同事上周休假几天没聊微信。",
+      "example": {
+        "en": "Years of estrangement ended with one honest phone call.",
+        "zh": "多年的疏远断联，在一通坦诚的电话后画上了句号。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["friend", "trust"],
+    "SD": ["argue", "support"],
+    "FW": ["rel-prep"],
+    "Others": ["no-worries"],
+    "notes_zh": "关系变质的四级缩放：日常磨人小别扭（friction）→ 摆上台面的矛盾（conflict）→ 裂开一条深缝（rift）→ 彻底变陌生人（estrangement）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动裂痕焦距，从最轻的「日常摩擦（friction）」拉近到「冲突」「深层裂痕」与「形同陌路」。",
+    "prompt_en": "Zoom the tension lens from minor 'friction' to 'conflict', a painful 'rift', and total 'estrangement'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "friction",
+        "zh": "小摩擦（日常磨损）",
+        "zoom": "0.5× 表层磨损",
+        "naturalness": "sharp",
+        "scene_zh": "工作习惯差异、家务分工小磕碰",
+        "scene_en": "Everyday rubbing and minor irritation",
+        "sentence_en": "A quick weekly sync prevents small friction from piling up.",
+        "sentence_zh": "每周开个短会同步一下，能防止小摩擦越积越多。",
+        "insight_zh": "物理感极强：还没伤感情，只是两个齿轮转动不够顺滑。",
+        "insight_en": "Low-drama word — gears rubbing, not broken."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "conflict",
+        "zh": "冲突（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "利益、观点或日程正面撞车",
+        "scene_en": "Clear clash of goals or views",
+        "sentence_en": "Healthy teams handle conflict openly instead of hiding it.",
+        "sentence_zh": "健康的团队会坦诚面对冲突，而不是把它藏起来。",
+        "insight_zh": "中性稳妥的大词，职场、家庭和国际新闻全通用。",
+        "insight_en": "Universal, objective anchor for clashes."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "rift",
+        "zh": "深层裂痕（关系裂缝）",
+        "zoom": "3× 裂缝特写",
+        "naturalness": "sharp",
+        "scene_zh": "一次重大伤害或分歧后留下的明显隔阂",
+        "scene_en": "Deep crack dividing close people",
+        "sentence_en": "Both sides tried hard to mend the rift before the holidays.",
+        "sentence_zh": "双方都在节前努力修补那道裂痕。",
+        "insight_zh": "画面震撼：不再只是意见不合，而是心与心之间裂开了缝。",
+        "insight_en": "Vivid metaphor of a split that needs mending."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "estrangement",
+        "zh": "彻底疏远（形同陌路）",
+        "zoom": "10× 冰冻断联",
+        "naturalness": "sharp",
+        "scene_zh": "亲密关系长期断联、彼此活成陌生人",
+        "scene_en": "Long-term emotional distance and silence",
+        "sentence_en": "Painful estrangement can soften when someone takes the first step.",
+        "sentence_zh": "当有人迈出第一步时，痛苦的长期疏远也会慢慢融化。",
+        "insight_zh": "极沉重的情感距离词，记住中间藏着 strange（陌生）。",
+        "insight_en": "Heavy term for long-term silence between former intimates."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想在团队复盘时指出“大家目标一致，只是交接流程上有一些小磕碰阻力”，用哪个词最不伤和气？",
+        "scenario_en": "Scenario 1: You want to name small, everyday workflow bumps without making it sound like a war.",
+        "target_level": 0,
+        "feedback_ok_zh": "太高明了！用 friction 既点出了卡顿，又完全不带火药味。",
+        "feedback_ok_en": "Smart! 'Friction' names workflow bumps without raising heat.",
+        "feedback_miss_zh": "往最轻的那一档拉：找来自物理“摩擦力”的那个词。"
+      }
+    ]
+  }
+}
