@@ -1,0 +1,123 @@
+{
+  "id": "recycle",
+  "category": "SD",
+  "ru": "environment",
+  "related_rus": ["daily-life", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "recycle",
+    "phonetic": "/ˌriːˈsaɪkəl/",
+    "zh": "回收再造（大词 · 循环利用锚点）",
+    "en_gloss": "To collect used paper, glass, aluminum, or plastic and process it into new raw materials.",
+    "zh_gloss": "环保行动最出圈的大词；但很多人忘了绿色“3R 原则”是有严格先后顺序的：**Reduce（源头减量）> Reuse（直接再用）> Recycle（打碎重造）**！",
+    "example": {
+      "en": "Always rinse glass jars before dropping them into the recycling bin.",
+      "zh": "把玻璃罐扔进可回收垃圾桶前记得先冲干净。"
+    }
+  },
+  "micros": [
+    {
+      "word": "reduce",
+      "phonetic": "/rɪˈduːs/",
+      "level": 2,
+      "zh": "源头减量（少买少用）",
+      "tag": "第一优先级 · 根本不产生垃圾",
+      "en_gloss": "To buy and consume less in the first place so fewer items ever become waste.",
+      "zh_gloss": "3R 里含金量最高的第一步：自带水杯、拒绝多余快递包装——根本不用去回收，因为从一开始就没制造垃圾！",
+      "when_to_use": "减少一次性塑料使用、精简包装（reduce packaging）。",
+      "when_awkward": "把一个旧玻璃罐拿去当笔筒（那是 reuse）。",
+      "example": {
+        "en": "Refillable soap bottles cut single-use plastic waste far more than recycling alone.",
+        "zh": "可补充装的洗手液瓶比单纯回收更能从源头减少一次性塑料垃圾。"
+      }
+    },
+    {
+      "word": "reuse",
+      "phonetic": "/ˌriːˈjuːz/",
+      "level": 2,
+      "zh": "直接重复使用",
+      "tag": "第二优先级 · 不回炉省能源",
+      "en_gloss": "To use an item again as it is — or repurpose it — instead of throwing it out or melting it down.",
+      "zh_gloss": "比 recycle 更省能源：帆布袋背一百次、玻璃酸奶罐洗干净装坚果、旧手机转手给家人用（reusable 重复使用的）。",
+      "when_to_use": "随身带可重复使用水杯（reusable mug）、二手循环利用。",
+      "when_awkward": "把易拉罐送进冶炼厂高温融化成新铝锭（那是 recycle）。",
+      "example": {
+        "en": "Glass jam jars are sturdy enough to reuse for dry spices and screws.",
+        "zh": "玻璃果酱罐很结实，洗干净可以直接用来装干香料和螺丝钉。"
+      }
+    },
+    {
+      "word": "compost",
+      "phonetic": "/ˈkɑːmpoʊst/",
+      "level": 2,
+      "zh": "堆肥转化（厨余变黑土）",
+      "tag": "有机闭环 · 咖啡渣果皮归土",
+      "en_gloss": "To turn food scraps, coffee grounds, and yard leaves into rich soil rather than landfill.",
+      "zh_gloss": "做动词用超实用！别把苹果核和咖啡渣扔进填埋垃圾袋（会发臭产生甲烷），把它们送进堆肥桶变成养花黑土！",
+      "when_to_use": "处理厨余果皮、咖啡渣、落叶剪枝。",
+      "when_awkward": "把塑料袋或废电池扔进堆肥箱（千万不能！）。",
+      "example": {
+        "en": "Our café composts all espresso grounds and shares the soil with community gardens.",
+        "zh": "我们咖啡馆把所有意式浓缩咖啡渣拿去堆肥，再把花土分给社区花园。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["waste", "habitat", "pollution"],
+    "SD": ["protect-env", "pollute"],
+    "FW": ["env-prep", "env-scale"],
+    "Others": ["go-green"],
+    "notes_zh": "绿色循环四级阶梯（越靠前越省能源）：源头不买叫 reduce，原样再用叫 reuse，厨余归土叫 compost，回炉重造叫 recycle。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头走完绿色循环阶梯：从最高效的「源头减量（reduce）」「直接再用（reuse）」到「有机堆肥（compost）」与「回炉再造（recycle）」。",
+    "prompt_en": "Slide through the zero-waste hierarchy: 'reduce', 'reuse', 'compost', and 'recycle'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "reduce",
+        "zh": "源头减量（少制造垃圾）",
+        "zoom": "0.5× 消费源头",
+        "sentence_en": "Simple habits like bringing a tote bag reduce plastic bag demand overnight.",
+        "sentence_zh": "自带帆布袋这样的简单习惯一夜之间就能减少塑料袋需求。",
+        "zoom_note_zh": "第一优先级：根本不产生废弃物，零运输与处理能耗。",
+        "zoom_note_en": "Top priority — avoids creating waste in the first place."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "reuse",
+        "zh": "重复使用（原样延寿）",
+        "zoom": "1× 延长寿命",
+        "sentence_en": "Sturdy metal lunchboxes let commuters reuse the same container for years.",
+        "sentence_zh": "结实的金属饭盒让通勤族可以连续多年重复使用同一个容器。",
+        "zoom_note_zh": "第二优先级：不拆不融，直接继续用。",
+        "zoom_note_en": "Keeps existing items working without reprocessing."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "compost",
+        "zh": "有机堆肥（厨余归土）",
+        "zoom": "3× 生物循环",
+        "sentence_en": "When households compost vegetable peels, landfill methane drops sharply.",
+        "sentence_zh": "当家庭把菜皮拿去堆肥时，填埋场的甲烷排放就会大幅下降。",
+        "zoom_note_zh": "专属于食物残渣与落叶的生物闭环。",
+        "zoom_note_en": "Biological loop returning food and yard scraps to soil."
+      },
+      {
+        "level": 3,
+        "tier": "macro",
+        "word": "recycle",
+        "zh": "回收再造（打碎重炼）",
+        "zoom": "10× 工业再生",
+        "sentence_en": "Factories can recycle aluminum cans endlessly without losing metal strength.",
+        "sentence_zh": "工厂可以无限次回收再造铝制易拉罐，且金属强度丝毫不减。",
+        "zoom_note_zh": "工业兜底环节：把废旧金属、纸张、玻璃送回工厂重新熔铸。",
+        "zoom_note_en": "Industrial reprocessing back into raw materials."
+      }
+    ]
+  }
+}

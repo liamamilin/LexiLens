@@ -1,0 +1,146 @@
+{
+  "id": "env-scale",
+  "category": "FW",
+  "ru": "environment",
+  "related_rus": ["resources", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "green",
+    "phonetic": "/ɡriːn/",
+    "zh": "绿色的 / 环保的（大词 · 生态标签锚点）",
+    "en_gloss": "The everyday shorthand for environmentally friendly — easy in casual talk, though vague on labels.",
+    "zh_gloss": "口语里最顺嘴的“环保”标签（green energy / go green）；但看懂包装和政策，必须分清“可再生”“可持续”“可生物降解”和“有毒”。",
+    "example": {
+      "en": "Every office in the building switched to green electricity this year.",
+      "zh": "今年这栋楼里的每间办公室都切换成了绿色电力。"
+    }
+  },
+  "micros": [
+    {
+      "word": "renewable",
+      "phonetic": "/rɪˈnuːəbl/",
+      "level": 2,
+      "zh": "可再生的（取之不尽）",
+      "tag": "太阳能/风能/潮汐 · 自然补充",
+      "en_gloss": "Replenished naturally faster than humans can use it up (sunlight, wind, hydro).",
+      "zh_gloss": "专指能源来源：**renewable energy**（可再生能源，风、光、水），反义词是“不可再生”（non-renewable，如煤炭石油）。",
+      "when_to_use": "讨论光伏、风电等取之不竭的能源结构。",
+      "when_awkward": "把一个用完可放回回收箱的玻璃瓶说成 renewable ❌（玻璃瓶是 recyclable 可回收，不是 renewable）。",
+      "example": {
+        "en": "Wind and solar are now the cheapest sources of new renewable power.",
+        "zh": "风能和太阳能如今已是新增可再生电力中最便宜的来源。"
+      }
+    },
+    {
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "level": 2,
+      "zh": "可持续的（不透支未来）",
+      "tag": "长期平衡 · 既顾当下又留后代",
+      "en_gloss": "Able to continue long-term without draining natural resources or harming future generations.",
+      "zh_gloss": "比 green 格局更大的核心词：捕鱼只捕能自然恢复的量、盖房用可再生木材，确保人类和地球能长期共存下去。",
+      "when_to_use": "评价商业模式、渔业配额、城市交通的可持续性。",
+      "when_awkward": "夸一把只能用一次就扔的塑料叉子。",
+      "example": {
+        "en": "Sustainable forestry plants two saplings for every mature tree harvested.",
+        "zh": "可持续林业每采伐一棵成树，就会补种两棵树苗。"
+      }
+    },
+    {
+      "word": "biodegradable",
+      "phonetic": "/ˌbaɪoʊdɪˈɡreɪdəbl/",
+      "level": 3,
+      "zh": "可生物降解的",
+      "tag": "微生物吃得掉 · 自然分解归土",
+      "en_gloss": "Capable of being broken down naturally by bacteria and fungi into harmless earth.",
+      "zh_gloss": "外卖盒和快递袋上最常看到的词：埋进土里后，微生物能把它分解成水和二氧化碳，不会像普通塑料那样留存五百年。",
+      "when_to_use": "挑选环保快递袋、纸吸管、可降解餐盒。",
+      "when_awkward": "形容一块花岗岩石头或纯铝金属。",
+      "example": {
+        "en": "The festival switched from foam cups to biodegradable plant-fiber bowls.",
+        "zh": "音乐节把泡沫塑料杯换成了可生物降解的植物纤维碗。"
+      }
+    },
+    {
+      "word": "toxic",
+      "phonetic": "/ˈtɑːksɪk/",
+      "level": 2,
+      "zh": "有毒的（危害生命健康）",
+      "tag": "危险红线 · 也喻指有毒关系/文化",
+      "en_gloss": "Containing poisonous substances that harm living things — also used for harmful workplace cultures.",
+      "zh_gloss": "电池重金属、化工废液等明确带毒的物质叫 toxic waste；当代口语也高频借用来吐槽“让人窒息内耗的职场文化/关系”（toxic culture）。",
+      "when_to_use": "警示有毒化学溶剂、重金属电池垃圾、内耗职场环境。",
+      "when_awkward": "形容厨余西瓜皮（西瓜皮无毒且可堆肥）。",
+      "example": {
+        "en": "Old batteries contain toxic metals and must never go into household trash.",
+        "zh": "废旧电池含有有毒重金属，绝不能扔进普通生活垃圾桶。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["pollution", "waste", "habitat"],
+    "SD": ["protect-env", "recycle", "pollute"],
+    "FW": ["env-prep"],
+    "Others": ["go-green"],
+    "notes_zh": "绿色标签别混用：能源自然补给叫 renewable，长期不透支叫 sustainable，细菌能分解叫 biodegradable，带毒危险叫 toxic。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动环保属性开关，分清“可再生能源（renewable）”“可持续模式（sustainable）”“可降解材料（biodegradable）”和“有毒警示（toxic）”。",
+    "prompt_en": "Flip between 'renewable', 'sustainable', 'biodegradable', and 'toxic' to read eco-labels accurately.",
+    "scenarios": [
+      {
+        "ru": "environment",
+        "ru_zh": "环保标签 · 四大精准定性",
+        "clause_a_en": "Pick the exact adjective that matches the material or system:",
+        "clause_a_zh": "看清对象是能源、模式、包装材料还是危险废物：",
+        "switches": [
+          {
+            "word": "renewable",
+            "tier": "micro",
+            "clause_b_en": "Coastal wind turbines generate renewable power without burning coal.",
+            "clause_b_zh": "沿海风力涡轮机不烧煤就能发出可再生电力（能源用 renewable）。",
+            "tilt": -40,
+            "relation_zh": "自然补给能源（renewable）",
+            "relation_en": "Self-Refilling Energy",
+            "nuance_zh": "专配太阳、风、水等自然界源源不断补给的能量。",
+            "nuance_en": "Natural energy flows that replenish quickly."
+          },
+          {
+            "word": "sustainable",
+            "tier": "micro",
+            "clause_b_en": "Strict catch limits keep the local crab fishery sustainable for decades.",
+            "clause_b_zh": "严格的捕捞限额让当地螃蟹渔业得以持续数十年而不枯竭。",
+            "tilt": -10,
+            "relation_zh": "长期不透支（sustainable）",
+            "relation_en": "Long-Term Balance",
+            "nuance_zh": "强调“系统平衡”，今天用了明天还能接着用。",
+            "nuance_en": "Balances today's needs with tomorrow's supply."
+          },
+          {
+            "word": "biodegradable",
+            "tier": "micro",
+            "clause_b_en": "Starch-based packing peanuts are fully biodegradable in backyard compost.",
+            "clause_b_zh": "淀粉基防震泡沫颗粒在后院堆肥里就能完全生物降解。",
+            "tilt": 25,
+            "relation_zh": "可自然分解（biodegradable）",
+            "relation_en": "Breaks Down Naturally",
+            "nuance_zh": "描述材料结局：能不能被微生物安安全全吃掉归土。",
+            "nuance_en": "Material breaks down harmlessly via microbes."
+          },
+          {
+            "word": "toxic",
+            "tier": "micro",
+            "clause_b_en": "Never pour toxic paint thinners down the kitchen sink.",
+            "clause_b_zh": "千万不要把有毒的油漆稀释剂倒进厨房下水道。",
+            "tilt": 55,
+            "relation_zh": "有毒危险红线（toxic）",
+            "relation_en": "Poisonous Hazard",
+            "nuance_zh": "明确带毒、必须专门安全处置的危险品。",
+            "nuance_en": "Poisonous to water, soil, and living cells."
+          }
+        ]
+      }
+    ]
+  }
+}

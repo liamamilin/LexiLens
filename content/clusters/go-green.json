@@ -1,0 +1,172 @@
+{
+  "id": "go-green",
+  "category": "Others",
+  "ru": "environment",
+  "related_rus": ["daily-life", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "eco-friendly",
+    "phonetic": "/ˌiːkoʊ ˈfrendli/",
+    "zh": "环保的（大词 · 绿色生活锚点）",
+    "en_gloss": "Designed not to harm the environment — clear and friendly, though overused on marketing tags.",
+    "zh_gloss": "产品包装和日常聊天最常见的“环保的”大词；用上下面四个地道环保短语，立刻从口号党升级为内行人。",
+    "example": {
+      "en": "Switching to an eco-friendly detergent kept our greywater safe for garden plants.",
+      "zh": "换成环保洗衣液后，我们的生活灰水对花园植物安全多了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "go green",
+      "phonetic": "/ɡoʊ ɡriːn/",
+      "level": 2,
+      "zh": "践行绿色环保 / 转型低碳",
+      "tag": "行动号召 · 从口号变行动",
+      "en_gloss": "To actively adopt more environmentally friendly habits at home, work, or school.",
+      "zh_gloss": "英语里最顺口的一句环保行动号召：公司或个人开始省电、减塑、骑车上班（Our office is going green this spring）。",
+      "when_to_use": "鼓励公司或家庭开启环保低碳新习惯。",
+      "when_awkward": "指植物春天发芽叶子变绿（叶子变绿用 turn green ✅）。",
+      "example": {
+        "en": "The neighborhood café went green by offering discounts for reusable tumblers.",
+        "zh": "街角咖啡馆通过给自带随行杯打折来践行绿色环保。"
+      }
+    },
+    {
+      "word": "carbon footprint",
+      "phonetic": "/ˈkɑːrbən ˈfʊtprɪnt/",
+      "level": 2,
+      "zh": "碳足迹",
+      "tag": "量化你的排放印记",
+      "en_gloss": "The total amount of greenhouse gases caused directly or indirectly by a person, flight, or product.",
+      "zh_gloss": "坐一趟飞机、点一次外卖、开一整天空调在地球大气层踩下的“碳排放脚印”（shrink your carbon footprint 缩小碳足迹）。",
+      "when_to_use": "对比坐高铁和坐飞机的排放差异、核算个人或企业排放。",
+      "when_awkward": "真的在沙滩上低头看脚印大小。",
+      "example": {
+        "en": "Taking high-speed rail instead of short flights slashes your carbon footprint.",
+        "zh": "改坐高铁代替短途航班能大幅削减你的碳足迹。"
+      }
+    },
+    {
+      "word": "zero waste",
+      "phonetic": "/ˈzɪroʊ weɪst/",
+      "level": 2,
+      "zh": "零废弃（生活方式）",
+      "tag": "极简循环 · 不进填埋场",
+      "en_gloss": "A lifestyle and design goal aiming to send nothing to landfills or incinerators.",
+      "zh_gloss": "自带玻璃罐去散装超市打酱油买燕麦、厨余全部堆肥——追求“几乎不扔任何垃圾进垃圾桶”的零废弃生活。",
+      "when_to_use": "介绍散装无包装商店（zero-waste store）、极简环保生活。",
+      "when_awkward": "点了一桌子带十个塑料盒的外卖。",
+      "example": {
+        "en": "A zero-waste grocery lets shoppers bring their own jars for oats and spices.",
+        "zh": "零废弃杂货店允许顾客自带玻璃罐来散装购买燕麦和香料。"
+      }
+    },
+    {
+      "word": "tipping point",
+      "phonetic": "/ˈtɪpɪŋ pɔɪnt/",
+      "level": 3,
+      "zh": "临界点 / 不可逆转折点",
+      "tag": "气候警钟 · 一旦越过难以回头",
+      "en_gloss": "The critical threshold where small ongoing changes suddenly trigger a huge, irreversible shift.",
+      "zh_gloss": "就像把桌子推到悬崖边最后那轻轻一碰：气候科学里指冰盖融化或森林退化一旦跨过这个门槛，就会自我加速、很难再拉回来。",
+      "when_to_use": "讨论全球变暖临界点、或正面指某种清洁技术普及的引爆点。",
+      "when_awkward": "在餐厅结账问服务员小费给多少（给小费是 tip，与 tipping point 无关）。",
+      "example": {
+        "en": "Climate scientists warn that melting permafrost could pass an irreversible tipping point.",
+        "zh": "气候科学家警告，永冻土融化可能会跨过不可逆的临界点。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["habitat", "pollution", "waste"],
+    "SD": ["protect-env", "recycle", "pollute"],
+    "FW": ["env-prep", "env-scale"],
+    "Others": ["in-the-wild", "yes"],
+    "notes_zh": "绿色生活与气候讨论的四大高频词：开启环保行动叫 go green，排放账单叫 carbon footprint，不制造垃圾叫 zero waste，不可逆门槛叫 tipping point。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同环保行动与气候议题场景，把笼统的 eco-friendly 换成精准有力的绿色表达。",
+    "prompt_en": "Switch sustainability contexts to pick 'go green', 'carbon footprint', 'zero waste', or 'tipping point'.",
+    "base_intent_zh": "核心意图：聊环保行动或生态危机节点",
+    "base_intent_en": "Core Intent: Sustainability actions and climate thresholds",
+    "meters": {
+      "a_zh": "个人可执行度 Personal Action",
+      "a_en": "Personal Action",
+      "b_zh": "宏观科学分量 Macro Urgency",
+      "b_en": "Macro Urgency"
+    },
+    "channels": [
+      {
+        "id": "eco",
+        "label_zh": "基准 · 泛指环保",
+        "label_en": "Eco-Friendly",
+        "word": "eco-friendly",
+        "tier": "macro",
+        "warmth": 70,
+        "formality": 20,
+        "prompt_q_en": "Context: Product packaging label",
+        "reply_en": "They switched to eco-friendly bamboo toothbrushes for the guest bath.",
+        "reply_zh": "他们给客房浴室换上了环保竹制牙刷。",
+        "tip_zh": "日常好懂但略显泛泛，常被商家当营销词。",
+        "tip_en": "Friendly everyday label, though broad."
+      },
+      {
+        "id": "go-green",
+        "label_zh": "行动 · 开启绿色转型",
+        "label_en": "Go Green",
+        "word": "go green",
+        "tier": "micro",
+        "warmth": 94,
+        "formality": 40,
+        "prompt_q_en": "Context: Office or household pledge",
+        "reply_en": "Our school decided to go green by replacing paper flyers with QR codes.",
+        "reply_zh": "我们学校决定用二维码取代纸质传单，开启绿色环保行动。",
+        "tip_zh": "门槛最低、行动感最强：立刻就能从小事做起。",
+        "tip_en": "Easiest on-ramp for everyday green habits."
+      },
+      {
+        "id": "footprint",
+        "label_zh": "量化 · 碳足迹账单",
+        "label_en": "Carbon Footprint",
+        "word": "carbon footprint",
+        "tier": "micro",
+        "warmth": 80,
+        "formality": 74,
+        "prompt_q_en": "Context: Comparing travel choices",
+        "reply_en": "Eating seasonal local vegetables shrinks your weekly carbon footprint.",
+        "reply_zh": "吃本地应季蔬菜能缩小你每周的碳足迹。",
+        "tip_zh": "把抽象的碳排放变成人人能算得清的“脚印账单”。",
+        "tip_en": "Turns invisible emissions into a measurable footprint."
+      },
+      {
+        "id": "zero-waste",
+        "label_zh": "极简 · 零废弃生活",
+        "label_en": "Zero Waste",
+        "word": "zero waste",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 65,
+        "prompt_q_en": "Context: Refill grocery shopping",
+        "reply_en": "Her zero waste kitchen relies on cloth napkins and glass storage jars.",
+        "reply_zh": "她的零废弃厨房全靠布餐巾和玻璃储物罐。",
+        "tip_zh": "个人执行极致：从源头拒接一切一次性垃圾。",
+        "tip_en": "Highest personal rigor — nothing sent to landfill."
+      },
+      {
+        "id": "tipping",
+        "label_zh": "警钟 · 气候临界点",
+        "label_en": "Tipping Point",
+        "word": "tipping point",
+        "tier": "micro",
+        "warmth": 20,
+        "formality": 96,
+        "prompt_q_en": "Context: Global climate science",
+        "reply_en": "Coral bleaching warnings show reefs are nearing a dangerous tipping point.",
+        "reply_zh": "珊瑚白化预警表明，珊瑚礁正逼近一个危险的临界点。",
+        "tip_zh": "宏观紧迫感拉满：提醒人类在越线前及时刹车。",
+        "tip_en": "Highest macro urgency — irreversible system threshold."
+      }
+    ]
+  }
+}

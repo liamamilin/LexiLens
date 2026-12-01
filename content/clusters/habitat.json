@@ -1,0 +1,123 @@
+{
+  "id": "habitat",
+  "category": "RU",
+  "ru": "environment",
+  "related_rus": ["life", "climate"],
+  "status": "evergreen",
+  "macro": {
+    "word": "habitat",
+    "phonetic": "/ˈhæbɪtæt/",
+    "zh": "栖息地（大词 · 生态空间锚点）",
+    "en_gloss": "The natural home environment where a plant or animal normally lives, feeds, and breeds.",
+    "zh_gloss": "生态保护里最核心的“家”：**habitat**（natural habitat 自然栖息地、habitat loss 栖息地丧失），比单纯说 home 或 place 专业得多。",
+    "example": {
+      "en": "Reconnecting forest corridors gives bears a wider, safer habitat.",
+      "zh": "重新打通森林廊道能为熊群提供更广阔、安全的栖息地。"
+    }
+  },
+  "micros": [
+    {
+      "word": "wetland",
+      "phonetic": "/ˈwetlənd/",
+      "level": 2,
+      "zh": "湿地（沼泽/滩涂）",
+      "tag": "地球之肾 · 蓄洪净水",
+      "en_gloss": "Low-lying land saturated with shallow water — marshes, swamps, and coastal mudflats.",
+      "zh_gloss": "别再把所有有水草的地方都叫湖了！沼泽、芦苇荡、红树林滩涂统称 **wetland**，是候鸟驿站与天然海绵。",
+      "when_to_use": "湿地公园、防洪蓄水、候鸟停歇补给站。",
+      "when_awkward": "干燥缺水的戈壁沙漠。",
+      "example": {
+        "en": "Coastal wetlands absorb storm surges far better than concrete seawalls.",
+        "zh": "滨海湿地吸收风暴潮冲击的能力远胜过水泥海堤。"
+      }
+    },
+    {
+      "word": "ecosystem",
+      "phonetic": "/ˈiːkoʊsɪstəm/",
+      "level": 2,
+      "zh": "生态系统",
+      "tag": "牵一发动全身 · 生物与环境网",
+      "en_gloss": "All living organisms in one area interacting together with water, soil, air, and sunlight.",
+      "zh_gloss": "不止是“一块地方”（habitat），而是强调阳光、水土、微生物、植物与动物互相依存的那张“关系网”（也常比喻科技生态）。",
+      "when_to_use": "解释食物链连锁反应、珊瑚礁生态脆弱性、软件平台生态。",
+      "when_awkward": "单纯指动物园里的一间熊猫馆舍。",
+      "example": {
+        "en": "Removing top predators can throw an entire forest ecosystem out of balance.",
+        "zh": "移除顶级捕食者可能会让整片森林生态系统失去平衡。"
+      }
+    },
+    {
+      "word": "biosphere",
+      "phonetic": "/ˈbaɪəsfɪr/",
+      "level": 3,
+      "zh": "生物圈（地球全部生命层）",
+      "tag": "行星尺度 · 从深海到高空",
+      "en_gloss": "The global thin shell of Earth's land, water, and atmosphere where all life exists.",
+      "zh_gloss": "最大生态尺度：把全球所有海洋、森林、冻土和大气底层加在一起，地球上所有生命共同栖居的那一层薄膜。",
+      "when_to_use": "宏观地球科学、全球气候变化与碳循环讨论。",
+      "when_awkward": "聊小区门口那片五百平米的小草坪。",
+      "example": {
+        "en": "Oceans and forests work together to keep Earth's biosphere breathable.",
+        "zh": "海洋与森林共同协作，维持着地球生物圈的可呼吸环境。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["waste", "pollution", "tree"],
+    "SD": ["protect-env", "recycle", "pollute"],
+    "FW": ["env-prep", "env-scale"],
+    "Others": ["go-green"],
+    "notes_zh": "生态空间四重镜：具体小生境叫 wetland，物种家园叫 habitat，互相依存的关系网叫 ecosystem，整颗星球的生命层叫 biosphere。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动生态望远镜，从具体的「湿地（wetland）」放大到「栖息地（habitat）」「生态系统（ecosystem）」和行星级的「生物圈（biosphere）」。",
+    "prompt_en": "Zoom out across ecological scale: 'wetland', 'habitat', 'ecosystem', and 'biosphere'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "wetland",
+        "zh": "湿地（具体生境切片）",
+        "zoom": "0.5× 局部生境",
+        "sentence_en": "Restoring a single urban wetland brought twenty heron pairs back.",
+        "sentence_zh": "修复一片城市湿地就把二十对苍鹭迎了回来。",
+        "zoom_note_zh": "具体可感的一块水草滩涂：能走进去看、能划界保护。",
+        "zoom_note_en": "Concrete local habitat — marshes, reeds, and shallow water."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "habitat",
+        "zh": "栖息地（物种家园）",
+        "zoom": "1× 物种视角",
+        "sentence_en": "Fragmented highways split the deer's winter habitat in two.",
+        "sentence_zh": "纵横切割的高速公路把鹿群的冬季栖息地劈成了两半。",
+        "zoom_note_zh": "以“某种生物住在哪里”为中心的通用核心词。",
+        "zoom_note_en": "Defined by what a specific species needs to live."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "ecosystem",
+        "zh": "生态系统（万物互联网络）",
+        "zoom": "3× 关系网络",
+        "sentence_en": "Coral reefs support the most colorful marine ecosystem on the planet.",
+        "sentence_zh": "珊瑚礁支撑着地球上色彩最绚丽的海洋生态系统。",
+        "zoom_note_zh": "聚焦物质流、能量流和跨物种连锁反应。",
+        "zoom_note_en": "Web of living and nonliving interactions."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "biosphere",
+        "zh": "生物圈（地球生命总和）",
+        "zoom": "10× 行星全景",
+        "sentence_en": "Every drop of rain cycles through Earth's thin, shared biosphere.",
+        "sentence_zh": "每一滴雨水都在地球这层薄薄的共享生物圈里循环。",
+        "zoom_note_zh": "最高行星尺度：把整颗星球看作一个呼吸的整体。",
+        "zoom_note_en": "Planetary scale — all life zones on Earth combined."
+      }
+    ]
+  }
+}

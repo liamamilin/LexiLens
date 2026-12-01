@@ -63,8 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["wind", "road"],
-    "FW": ["but"],
+    "RU": ["habitat", "pollution", "wind", "road"],
+    "SD": ["protect-env", "recycle", "pollute"],
+    "FW": ["env-prep", "env-scale"],
+    "Others": ["go-green"],
     "notes_zh": "环保英文里按「物理形态（固/液/气）」和「来源尺度（个人↔工业）」一拆，litter、sewage、emissions 立刻清晰。"
   },
   "toy": {

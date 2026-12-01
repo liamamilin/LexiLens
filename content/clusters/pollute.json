@@ -1,0 +1,107 @@
+{
+  "id": "pollute",
+  "category": "SD",
+  "ru": "environment",
+  "related_rus": ["resources", "agriculture"],
+  "status": "evergreen",
+  "macro": {
+    "word": "pollute",
+    "phonetic": "/pəˈluːt/",
+    "zh": "污染（动词大词 · 环境破坏锚点）",
+    "en_gloss": "The everyday verb for making air, rivers, or land dirty and harmful with waste or chemicals.",
+    "zh_gloss": "环境破坏最通用的动词大词；但在生态报告里，下毒污染（contaminate）、把资源抽干（deplete）、慢慢退化（degrade）和水土侵蚀（erode）各有不同病灶。",
+    "example": {
+      "en": "Untreated dye from upstream mills used to pollute the whole river.",
+      "zh": "上游染厂未经处理的染料过去常污染整条河流。"
+    }
+  },
+  "micros": [
+    {
+      "word": "contaminate",
+      "phonetic": "/kənˈtæmɪneɪt/",
+      "level": 2,
+      "zh": "毒害污染 / 渗入弄脏（水土食物）",
+      "tag": "危及安全 · 极少一滴就废掉",
+      "en_gloss": "To taint clean water, soil, or food with toxins, heavy metals, or germs so it becomes unsafe.",
+      "zh_gloss": "比 pollute 更尖锐：哪怕渗进一点点铅、化工溶剂或病菌，整口井或一整批食物就彻底不能喝不能吃了！",
+      "when_to_use": "化工厂泄漏污染地下水、生肉交叉污染蔬菜。",
+      "when_awkward": "形容夜晚城市路灯太亮看不见星星（光污染用 pollute）。",
+      "example": {
+        "en": "Leaking underground fuel tanks can contaminate drinking wells for miles.",
+        "zh": "渗漏的地下储油罐会污染方圆数英里的饮用水井。"
+      }
+    },
+    {
+      "word": "deplete",
+      "phonetic": "/dɪˈpliːt/",
+      "level": 3,
+      "zh": "耗竭 / 抽干（资源/臭氧/鱼群）",
+      "tag": "只出不进 · 存量见底",
+      "en_gloss": "To use up a natural resource, water table, or fish stock faster than nature can refill it.",
+      "zh_gloss": "不是往里面倒脏东西，而是**只取不还、把家底掏空**（deplete groundwater 抽干地下水、deplete the ozone layer 损耗臭氧层）。",
+      "when_to_use": "过度抽取地下水、过度捕捞导致渔场枯竭、土壤肥力耗尽。",
+      "when_awkward": "往河里倒了一桶油漆（倒脏东西用 pollute / contaminate）。",
+      "example": {
+        "en": "Pumping aquifers nonstop has depleted groundwater reserves across the basin.",
+        "zh": "不间断抽取含水层已经耗竭了整个流域的地下水储备。"
+      }
+    },
+    {
+      "word": "degrade",
+      "phonetic": "/dɪˈɡreɪd/",
+      "level": 3,
+      "zh": "使退化 / 品质恶化",
+      "tag": "慢性损伤 · 土地沙化、珊瑚白化",
+      "en_gloss": "To steadily lower the health, fertility, or quality of soil, reefs, or habitats over time.",
+      "zh_gloss": "不是一下子炸毁，而是长年累月放牧过度、酸雨或高温让土地一步步沙化退化（land degradation 土地退化）。",
+      "when_to_use": "描述长期过牧导致草原退化、珊瑚礁生态健康下降。",
+      "when_awkward": "形容垃圾车每天把塑料袋倒进海里。",
+      "example": {
+        "en": "Clearing mangrove roots slowly degraded the shoreline's natural fish nursery.",
+        "zh": "砍掉红树林根系慢慢让海岸线的天然鱼苗育场发生了退化。"
+      }
+    },
+    {
+      "word": "erode",
+      "phonetic": "/ɪˈroʊd/",
+      "level": 2,
+      "zh": "侵蚀 / 冲刷流失（水土/海岸）",
+      "tag": "风吹水冲 · 表土一层层剥落",
+      "en_gloss": "To gradually wear away topsoil, riverbanks, or cliffs through wind, rain, or waves.",
+      "zh_gloss": "没了树根抓地，雨水海浪把肥沃的表层土和河岸一点点咬掉冲走（soil erosion 水土流失；也可比喻“侵蚀信任” erode trust）。",
+      "when_to_use": "海岸线被海浪侵蚀、砍树后山坡水土流失。",
+      "when_awkward": "形容工厂烟囱排出二氧化碳。",
+      "example": {
+        "en": "Without deep tree roots, spring floods erode fertile topsoil within seasons.",
+        "zh": "没有深层树根固土，春季洪水几个季节就能把肥沃表土冲刷殆尽。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["pollution", "waste", "habitat"],
+    "SD": ["protect-env", "recycle"],
+    "FW": ["env-prep", "env-scale"],
+    "Others": ["go-green"],
+    "notes_zh": "生态受损的五种机制：往里倒脏叫 pollute，渗毒不能喝叫 contaminate，只抽不还掏空叫 deplete，慢火变差叫 degrade，风吹水冲剥走表土叫 erode。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「掏空/物理冲刷 ↔ 注入毒害/污染」与「慢性退化 ↔ 急性高危」坐标上，定位生态破坏的 5 个精准动词。",
+    "prompt_en": "Map environmental-harm verbs across mechanism (depletion/erosion vs. toxic input) and urgency.",
+    "axes": {
+      "x_low_zh": "掏空 / 冲刷流失 · Deplete & Erode",
+      "x_high_zh": "注入污染物 · Add Toxins",
+      "y_low_zh": "慢性渐进 · Gradual",
+      "y_high_zh": "急性 / 严重危机 · Severe"
+    },
+    "template_en": "Decades of unchecked factory runoff began to {verb} the river basin.",
+    "template_zh": "几十年毫无节制的工厂排污与过度开发，开始让整个河谷{zh_verb}。",
+    "points": [
+      { "word": "erode", "past": "erode", "zh_verb": "发生严重的水土冲刷流失", "x": 16, "y": 24, "tier": "micro", "note_zh": "物理剥离：风吹水冲把表土和河岸咬走。", "note_en": "Physically wears away soil and banks." },
+      { "word": "deplete", "past": "deplete", "zh_verb": "透支抽干导致资源枯竭", "x": 18, "y": 82, "tier": "micro", "note_zh": "存量归零：过度索取让鱼群或地下水见底。", "note_en": "Drains reserves faster than they can refill." },
+      { "word": "degrade", "past": "degrade", "zh_verb": "整体生态健康持续退化", "x": 46, "y": 26, "tier": "micro", "note_zh": "慢火恶化：生境品质和肥力一天天下降。", "note_en": "Slow, steady decline in habitat quality." },
+      { "word": "pollute", "past": "pollute", "zh_verb": "遭到全面污染（通用）", "x": 74, "y": 54, "tier": "macro", "note_zh": "通用大词：往空气、水或土壤里排放有害物。", "note_en": "General verb for dirtying air, water, or land." },
+      { "word": "contaminate", "past": "contaminate", "zh_verb": "被有毒物质渗入致不可饮用", "x": 90, "y": 88, "tier": "micro", "note_zh": "最高安全警报：直接威胁饮水与食物安全。", "note_en": "Toxic taint making water or food unsafe." }
+    ]
+  }
+}

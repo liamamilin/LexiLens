@@ -1,0 +1,172 @@
+{
+  "id": "pollution",
+  "category": "RU",
+  "ru": "environment",
+  "related_rus": ["city", "health"],
+  "status": "evergreen",
+  "macro": {
+    "word": "pollution",
+    "phonetic": "/pəˈluːʃən/",
+    "zh": "污染（大词 · 环境威胁锚点）",
+    "en_gloss": "Any harmful substance or energy introduced into air, water, or soil (air/water/noise pollution).",
+    "zh_gloss": "环保领域最通用的“污染”大词（不可数）；但在新闻和科研里，光雾霾、农田径流、微塑料和化学毒物渗漏各有精准专词。",
+    "example": {
+      "en": "Cleaner public transit is the quickest cure for urban air pollution.",
+      "zh": "更清洁的公共交通是治理城市空气污染最快的良方。"
+    }
+  },
+  "micros": [
+    {
+      "word": "smog",
+      "phonetic": "/smɑːɡ/",
+      "level": 2,
+      "zh": "烟雾 / 城市雾霾",
+      "tag": "smoke + fog 合成词 · 大气污染",
+      "en_gloss": "Thick, hazy polluted air formed when smoke and vehicle exhaust react in sunlight.",
+      "zh_gloss": "1905 年由 **smoke（烟）+ fog（雾）** 拼出的合成词：专指汽车尾气和工业烟尘混合而成的灰黄色空气雾霾。",
+      "when_to_use": "描述城市能见度差的大气污染、冬日逆温层雾霾。",
+      "when_awkward": "形容清晨山谷里洁净的白色水汽薄雾（那是 mist 或 fog）。",
+      "example": {
+        "en": "Mountain breezes finally blew away three days of heavy summer smog.",
+        "zh": "山风终于吹散了持续三天的严重夏季雾霾。"
+      }
+    },
+    {
+      "word": "runoff",
+      "phonetic": "/ˈrʌnɔːf/",
+      "level": 3,
+      "zh": "地表径流污染（农田/路面冲刷）",
+      "tag": "雨水冲刷带入河湖 · 隐形杀手",
+      "en_gloss": "Rainwater that washes fertilizers, oil, and street grime off land directly into rivers and lakes.",
+      "zh_gloss": "环保必考词：不是工厂一根排污管排出来的，而是大雨冲刷农田化肥和柏油路面油污，顺着坡流进河湖的“面源污染”（agricultural runoff）。",
+      "when_to_use": "解释湖泊藻类爆发（富营养化）、暴雨后海滩水质变差。",
+      "when_awkward": "形容工厂烟囱冒出的黑烟。",
+      "example": {
+        "en": "Planting grassy buffer strips along streams traps fertilizer runoff before it hits the bay.",
+        "zh": "在溪流旁种植草本缓冲带，能在化肥径流进入海湾前将其截留。"
+      }
+    },
+    {
+      "word": "microplastics",
+      "phonetic": "/ˌmaɪkroʊˈplæstɪks/",
+      "level": 2,
+      "zh": "微塑料（肉眼难见的塑料微粒）",
+      "tag": "直径小于 5 毫米 · 进入食物链",
+      "en_gloss": "Tiny plastic fragments worn down from bottles, tires, and synthetic clothes that persist in water and food.",
+      "zh_gloss": "塑料瓶、轮胎磨损和化纤衣服洗出来的极细塑料碎屑，顺着水体进入浮游生物和鱼类体内。",
+      "when_to_use": "海洋环保、过滤饮用水、化纤洗衣微纤维话题。",
+      "when_awkward": "形容海滩上一个完整的矿泉水空瓶。",
+      "example": {
+        "en": "Washing-machine filters help catch synthetic microplastics before they reach rivers.",
+        "zh": "洗衣机滤网能在合成纤维微塑料流入河流前将其截留。"
+      }
+    },
+    {
+      "word": "contamination",
+      "phonetic": "/kənˌtæmɪˈneɪʃən/",
+      "level": 3,
+      "zh": "有毒污染 / 玷污渗漏",
+      "tag": "侵入纯净水土 · 极难清除",
+      "en_gloss": "The presence of dangerous chemicals, bacteria, or toxins in water, soil, or food.",
+      "zh_gloss": "比普通 pollution 更强调“原本干净的水源、地下水或土壤被有毒物质或细菌侵入玷污了”，常带来饮水或食品安全危机。",
+      "when_to_use": "地下水重金属渗漏、饮用水检测出细菌污染。",
+      "when_awkward": "形容街上汽车喇叭太吵（吵闹是 noise pollution，不叫 contamination）。",
+      "example": {
+        "en": "Testing the old well early prevented chemical contamination from spreading.",
+        "zh": "及早检测那口老井防止了化学污染进一步扩散。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["waste", "habitat"],
+    "SD": ["pollute", "protect-env", "recycle"],
+    "FW": ["env-prep", "env-scale"],
+    "Others": ["go-green"],
+    "notes_zh": "污染的四种真实面孔：城市大气灰霾叫 smog，雨水冲刷带毒入河叫 runoff，碎进食物链叫 microplastics，渗入洁净水土叫 contamination。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同污染媒介推子，看笼统的「污染（pollution）」如何显形为城市雾霾、农田径流、微塑料或有毒渗漏。",
+    "prompt_en": "Switch environmental media to distinguish 'pollution', 'smog', 'runoff', 'microplastics', and 'contamination'.",
+    "base_intent_zh": "核心对象：进入自然界的不同污染物形态",
+    "base_intent_en": "Core Subject: Specific forms of environmental pollution",
+    "meters": {
+      "a_zh": "肉眼可见度 Visibility",
+      "a_en": "Visibility",
+      "b_zh": "隐蔽持久度 Persistence",
+      "b_en": "Persistence"
+    },
+    "channels": [
+      {
+        "id": "smog",
+        "label_zh": "大气 · 城市雾霾",
+        "label_en": "Urban Smog",
+        "word": "smog",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 25,
+        "prompt_q_en": "Medium: Air over busy highways",
+        "reply_en": "A gray dome of smog hid the distant skyline until afternoon rain arrived.",
+        "reply_zh": "一层灰色的雾霾遮住了远处的天际线，直到午后下雨才散去。",
+        "tip_zh": "肉眼最明显：遮住阳光和远山，但随风可散。",
+        "tip_en": "Most visible — hangs in the sky, yet clears with wind."
+      },
+      {
+        "id": "pollution",
+        "label_zh": "基准 · 通用污染",
+        "label_en": "Plain Pollution",
+        "word": "pollution",
+        "tier": "macro",
+        "warmth": 65,
+        "formality": 50,
+        "prompt_q_en": "Medium: Air, water, or noise",
+        "reply_en": "Light pollution makes stargazing nearly impossible inside big cities.",
+        "reply_zh": "光污染让大城市里几乎无法观星。",
+        "tip_zh": "唯一能和“光（light）”“噪音（noise）”搭配的万能大词。",
+        "tip_en": "Universal umbrella — works for air, water, noise, and light."
+      },
+      {
+        "id": "runoff",
+        "label_zh": "水体 · 雨水径流",
+        "label_en": "Storm Runoff",
+        "word": "runoff",
+        "tier": "micro",
+        "warmth": 45,
+        "formality": 68,
+        "prompt_q_en": "Medium: Rain washing streets & fields",
+        "reply_en": "Stormwater runoff carries road salt and oil straight into urban creeks.",
+        "reply_zh": "暴雨径流把融雪盐和路面油污直接冲进城市溪流。",
+        "tip_zh": "跟着暴雨发生，顺着地势流进河湖，很难单点拦截。",
+        "tip_en": "Non-point water wash-off from streets and farmland."
+      },
+      {
+        "id": "microplastics",
+        "label_zh": "食物链 · 微塑料",
+        "label_en": "Microplastics",
+        "word": "microplastics",
+        "tier": "micro",
+        "warmth": 12,
+        "formality": 95,
+        "prompt_q_en": "Medium: Tiny fibers in oceans",
+        "reply_en": "Scientists detected trace microplastics even in remote alpine snow.",
+        "reply_zh": "科学家甚至在偏远的高山积雪里也检测到了微量微塑料。",
+        "tip_zh": "肉眼几乎看不见，却能跨越百年不降解、进入食物链。",
+        "tip_en": "Invisible to the naked eye, extremely persistent."
+      },
+      {
+        "id": "contamination",
+        "label_zh": "渗漏 · 有毒玷污",
+        "label_en": "Toxic Contamination",
+        "word": "contamination",
+        "tier": "micro",
+        "warmth": 18,
+        "formality": 90,
+        "prompt_q_en": "Medium: Groundwater or soil toxins",
+        "reply_en": "Groundwater contamination forced three towns to install deep carbon filters.",
+        "reply_zh": "地下水污染迫使三个小镇安装了深层活性炭过滤设备。",
+        "tip_zh": "直击饮水与土壤安全底线：隐蔽性强、治理代价极高。",
+        "tip_en": "Hidden chemical or bacterial taint in water, soil, or food."
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 195,
+  "total_clusters": 203,
   "total_rus": 25,
   "clusters": [
     {
@@ -220,6 +220,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "habitat",
+      "file": "habitat.json",
+      "category": "RU",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "habitat",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "hand",
       "file": "hand.json",
       "category": "RU",
@@ -434,6 +443,15 @@
       "status": "evergreen",
       "macro": "plant",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "pollution",
+      "file": "pollution.json",
+      "category": "RU",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "pollution",
+      "toy": "context-mixer"
     },
     {
       "id": "post",
@@ -1012,6 +1030,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "pollute",
+      "file": "pollute.json",
+      "category": "SD",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "pollute",
+      "toy": "direction-compass"
+    },
+    {
       "id": "practice",
       "file": "practice.json",
       "category": "SD",
@@ -1027,6 +1054,15 @@
       "ru": "language",
       "status": "evergreen",
       "macro": "praise",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "protect-env",
+      "file": "protect-env.json",
+      "category": "SD",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "protect",
       "toy": "direction-compass"
     },
     {
@@ -1054,6 +1090,15 @@
       "ru": "history",
       "status": "evergreen",
       "macro": "record",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "recycle",
+      "file": "recycle.json",
+      "category": "SD",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "recycle",
       "toy": "zoom-lens"
     },
     {
@@ -1324,6 +1369,24 @@
       "ru": "psychology",
       "status": "evergreen",
       "macro": "-ed vs -ing",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "env-prep",
+      "file": "env-prep.json",
+      "category": "FW",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "from / into / on / to",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "env-scale",
+      "file": "env-scale.json",
+      "category": "FW",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "green",
       "toy": "logic-switch"
     },
     {
@@ -1603,6 +1666,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "take care",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "go-green",
+      "file": "go-green.json",
+      "category": "Others",
+      "ru": "environment",
+      "status": "evergreen",
+      "macro": "eco-friendly",
       "toy": "context-mixer"
     },
     {

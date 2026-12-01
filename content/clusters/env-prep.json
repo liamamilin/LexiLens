@@ -1,0 +1,131 @@
+{
+  "id": "env-prep",
+  "category": "FW",
+  "ru": "environment",
+  "related_rus": ["language", "life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "from / into / on / to",
+    "phonetic": "/frʌm · ˈɪntuː · ɑːn · tuː/",
+    "zh": "环保因果与行动四大介词骨架",
+    "en_gloss": "Four key environmental prepositions: protect from harm, dump into rivers, rely on coal, harmful to reefs.",
+    "zh_gloss": "写环保短文或读生态报道最常配的四个介词：**protect ... from**（保护……免受），**dump ... into**（排入水体），**rely on**（依赖某能源），**harmful to**（对……有害）。",
+    "example": {
+      "en": "We must protect reefs from chemicals dumped into rivers while we still rely on plastic harmful to sea life.",
+      "zh": "当人类仍依赖对海洋生物有害的塑料时，我们必须保护珊瑚礁免受排入河道的化学品伤害。"
+    }
+  },
+  "micros": [
+    {
+      "word": "protect ... from",
+      "phonetic": "/prəˈtekt frʌm/",
+      "level": 2,
+      "zh": "from · 保护……免受（伤害）",
+      "tag": "护盾朝外 · 挡住威胁",
+      "en_gloss": "Pairs with 'protect', 'shield', or 'save' to name the danger you are blocking ('protect soil from erosion').",
+      "zh_gloss": "中文常漏掉后面的搭配！记住固定结构：**protect A from B**（保护 A 免受 B 的伤害），绝不说 protect A of B ❌。",
+      "when_to_use": "湿地保护海岸免受风暴侵袭、防晒霜保护皮肤免受紫外线。",
+      "when_awkward": "把“对海洋有害”说成 harmful from the ocean ❌（对……有害用 to ✅）。",
+      "example": {
+        "en": "Thick mangrove belts protect coastal villages from monsoon storm surges.",
+        "zh": "茂密的红树林带保护沿海村庄免受季风风暴潮侵袭。"
+      }
+    },
+    {
+      "word": "into (rivers / oceans / landfills)",
+      "phonetic": "/ˈɪntuː/",
+      "level": 2,
+      "zh": "into · 排入 / 流入 / 扔进（填埋场）",
+      "tag": "动态流向 · 跨越边界进入",
+      "en_gloss": "Shows waste, runoff, or carbon moving from outside directly into air, water, or landfills.",
+      "zh_gloss": "只要带“排放、倾倒、流入、转化”的动态过程，介词用 **into**：release CO2 into the air、end up in / go into landfills。",
+      "when_to_use": "追踪塑料袋最终流入海洋、废气排入大气。",
+      "when_awkward": "静态说“鱼在海里游”（静态所在用 in ✅）。",
+      "example": {
+        "en": "Rainwater washes tire dust off highways directly into nearby salmon streams.",
+        "zh": "雨水把高速公路上的轮胎粉尘直接冲入附近的鲑鱼溪流。"
+      }
+    },
+    {
+      "word": "harmful to / rely on",
+      "phonetic": "/tuː · ɑːn/",
+      "level": 2,
+      "zh": "to（对……有害/有益）& on（依赖……）",
+      "tag": "harmful to · rely on",
+      "en_gloss": "'Harmful to' / 'beneficial to' targets the affected ecosystem; 'rely on' / 'depend on' names our energy crutch.",
+      "zh_gloss": "两个高频铁打搭配：**harmful to**（对……有害，不用 for ❌）和 **rely on**（依赖……，如 rely heavily on coal）。",
+      "when_to_use": "说明某化学品对蜜蜂有害、某地区高度依赖水力发电。",
+      "when_awkward": "把 rely on 写成 rely of ❌。",
+      "example": {
+        "en": "Pesticides harmful to wild bees threaten crops that rely on natural pollination.",
+        "zh": "对野蜂有害的杀虫剂威胁着依赖自然授粉的农作物。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["habitat", "pollution", "waste"],
+    "SD": ["protect-env", "pollute", "recycle"],
+    "FW": ["env-scale"],
+    "Others": ["go-green"],
+    "notes_zh": "环保因果介词四连：免受伤害用 protect ... from，流入排放用 into，依赖能源用 rely on，对生态有害用 harmful to。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动环保介词开关，练熟“免受伤害（from）”“排入水体（into）”“依赖能源（on）”和“对生态有害（to）”。",
+    "prompt_en": "Flip between 'from', 'into', 'on', and 'to' to master environmental cause-and-effect collocations.",
+    "scenarios": [
+      {
+        "ru": "environment",
+        "ru_zh": "生态因果 · 四大介词块",
+        "clause_a_en": "Pick the preposition that completes the environmental relationship:",
+        "clause_a_zh": "看清句子里的保护、流向、依赖或危害对象：",
+        "switches": [
+          {
+            "word": "from",
+            "tier": "macro",
+            "clause_b_en": "Buffer forests shield mountain streams from muddy construction runoff.",
+            "clause_b_zh": "缓冲林保护山间溪流免受泥泞施工径流的污染（protect/shield from）。",
+            "tilt": -40,
+            "relation_zh": "阻挡来源（protect/shield ... from）",
+            "relation_en": "Shield Against",
+            "nuance_zh": "记住固定搭配：protect / save / shield A from B。",
+            "nuance_en": "Names the threat you are blocking out."
+          },
+          {
+            "word": "into",
+            "tier": "micro",
+            "clause_b_en": "Billions of plastic fibers wash into coastal waters every laundry day.",
+            "clause_b_zh": "每逢洗衣日，数以十亿计的塑料微纤维随水流排入近海。",
+            "tilt": -10,
+            "relation_zh": "流向进入（wash/dump ... into）",
+            "relation_en": "Flowing Into",
+            "nuance_zh": "突出“从陆地/管口跨越边界进入水体或大气”。",
+            "nuance_en": "Dynamic movement into air, rivers, or oceans."
+          },
+          {
+            "word": "on",
+            "tier": "micro",
+            "clause_b_en": "Island grids once had to rely entirely on shipped diesel fuel.",
+            "clause_b_zh": "海岛电网过去不得不完全依赖船运柴油发电（rely on）。",
+            "tilt": 25,
+            "relation_zh": "能源依赖（rely/depend on）",
+            "relation_en": "Dependence",
+            "nuance_zh": "rely 和 depend 永远绑定介词 on。",
+            "nuance_en": "Always pair 'rely' and 'depend' with 'on'."
+          },
+          {
+            "word": "to",
+            "tier": "micro",
+            "clause_b_en": "Excess nitrogen in lakes is deeply harmful to native trout.",
+            "clause_b_zh": "湖泊中过量的氮对本土鳟鱼极其有害（harmful to）。",
+            "tilt": 55,
+            "relation_zh": "作用对象（harmful/toxic to）",
+            "relation_en": "Harmful Target",
+            "nuance_zh": "记住“对……有害/有毒”用 harmful to / toxic to。",
+            "nuance_en": "Use 'to' with harmful, toxic, or beneficial."
+          }
+        ]
+      }
+    ]
+  }
+}
