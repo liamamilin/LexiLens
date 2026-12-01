@@ -1,0 +1,131 @@
+{
+  "id": "work-status",
+  "category": "FW",
+  "ru": "work",
+  "related_rus": ["daily-life", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "full-time",
+    "phonetic": "/ˌfʊl ˈtaɪm/",
+    "zh": "全职的（大词 · 工作制锚点）",
+    "en_gloss": "Working the standard full week — the traditional baseline for employment schedules.",
+    "zh_gloss": "招聘启事与合同里最标准的“全职”大词；但现代职场光说全职还不够，还得说明在不在办公室、随不随时待命。",
+    "example": {
+      "en": "The studio is hiring a full-time illustrator with benefits.",
+      "zh": "这家工作室正在招聘一名带福利的全职插画师。"
+    }
+  },
+  "micros": [
+    {
+      "word": "remote",
+      "phonetic": "/rɪˈmoʊt/",
+      "level": 2,
+      "zh": "远程办公的",
+      "tag": "不进办公室 · 地点自由",
+      "en_gloss": "Done from home or anywhere outside a central office via internet tools.",
+      "zh_gloss": "彻底不用去公司打卡，在家、咖啡馆或任何城市都能在线完成工作（fully remote 完全远程）。",
+      "when_to_use": "筛选招聘岗位、说明自己今天在家远程办公（working remotely）。",
+      "when_awkward": "必须每天穿着工装站在实验室或门店柜台前的工作。",
+      "example": {
+        "en": "Our engineering team has been fully remote since 2020.",
+        "zh": "我们的工程团队自 2020 年起就实行全员远程办公。"
+      }
+    },
+    {
+      "word": "hybrid",
+      "phonetic": "/ˈhaɪbrɪd/",
+      "level": 2,
+      "zh": "混合办公的",
+      "tag": "部分到岗 + 部分居家",
+      "en_gloss": "Splitting the workweek between in-office days and remote days from home.",
+      "zh_gloss": "每周固定两三天回公司开会碰撞，其余时间在家办公的“混合模式”（3 days in office, 2 remote）。",
+      "when_to_use": "描述现代公司最常见的“周二到周四坐班、周一五居家”制度。",
+      "when_awkward": "一年 365 天从未见过同事面的完全远程岗位。",
+      "example": {
+        "en": "They switched to a hybrid schedule: Tuesdays and Thursdays in the office.",
+        "zh": "他们改成了混合办公制：每周二和周四回办公室。"
+      }
+    },
+    {
+      "word": "on call",
+      "phonetic": "/ɑːn kɔːl/",
+      "level": 2,
+      "zh": "待命 / 值班随时响应",
+      "tag": "随叫随到 · 急救与运维",
+      "en_gloss": "Required to stay reachable and ready to step in immediately if an urgent issue hits.",
+      "zh_gloss": "虽然不在工位坐着，但手机不能静音——一旦半夜服务器报警或急诊缺人，必须立刻响应（on-call rotation 轮值）。",
+      "when_to_use": "医生值夜班待命、后端工程师轮值线上故障报警。",
+      "when_awkward": "周末完全关机去深山露营、彻底失联的休假状态。",
+      "example": {
+        "en": "Every backend engineer takes a one-week on-call rotation each quarter.",
+        "zh": "每位后端工程师每季度都会轮值一周线上待命。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job", "boss", "meeting"],
+    "SD": ["manage", "quit"],
+    "FW": ["work-prep"],
+    "Others": ["out-of-office"],
+    "notes_zh": "看懂招聘启事上的工作制标签：标准坐班全职是 full-time，全居家是 remote，坐班加居家是 hybrid，随时待命救火是 on call。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动工作制开关，分清现代职场日历与 JD 里最常见的四种排班状态。",
+    "prompt_en": "Flip between work-mode labels to distinguish 'full-time', 'remote', 'hybrid', and 'on call'.",
+    "scenarios": [
+      {
+        "ru": "work",
+        "ru_zh": "工作模式 · 地点与待命边界",
+        "clause_a_en": "Check the exact work arrangement on the offer:",
+        "clause_a_zh": "看清这份工作对办公地点与响应时间的要求：",
+        "switches": [
+          {
+            "word": "full-time",
+            "tier": "macro",
+            "clause_b_en": "It is a full-time role with forty hours a week and health coverage.",
+            "clause_b_zh": "这是一份每周四十小时、含医疗保险的全职岗位。",
+            "tilt": -40,
+            "relation_zh": "工时标准（全职 vs 兼职）",
+            "relation_en": "Hours Commitment",
+            "nuance_zh": "只回答“干多少小时”（对比 part-time 兼职），不说明去不去办公室。",
+            "nuance_en": "Defines weekly hours, not physical location."
+          },
+          {
+            "word": "remote",
+            "tier": "micro",
+            "clause_b_en": "The role is fully remote, so you can work from any city in the country.",
+            "clause_b_zh": "这个岗位完全远程，你可以在国内任何城市办公。",
+            "tilt": -10,
+            "relation_zh": "地点自由（全远程）",
+            "relation_en": "Anywhere Online",
+            "nuance_zh": "零通勤要求，全靠线上工具协同。",
+            "nuance_en": "Zero office days required."
+          },
+          {
+            "word": "hybrid",
+            "tier": "micro",
+            "clause_b_en": "Our hybrid policy asks everyone to come in three days a week.",
+            "clause_b_zh": "我们的混合办公政策要求大家每周来办公室三天。",
+            "tilt": 22,
+            "relation_zh": "混合折中（坐班+居家）",
+            "relation_en": "Split Week",
+            "nuance_zh": "兼顾面对面碰撞和居家深度专注。",
+            "nuance_en": "Blends fixed office days with work-from-home days."
+          },
+          {
+            "word": "on call",
+            "tier": "micro",
+            "clause_b_en": "During her on-call weekend, she keeps her laptop within reach for outages.",
+            "clause_b_zh": "轮到她值班待命的周末，她会把笔记本放在手边随时处理故障。",
+            "tilt": 55,
+            "relation_zh": "随叫随到（轮值待命）",
+            "relation_en": "Emergency Standby",
+            "nuance_zh": "强调紧急响应责任，常见于医疗、运维与安保。",
+            "nuance_en": "Ready to respond immediately to urgent alerts."
+          }
+        ]
+      }
+    ]
+  }
+}

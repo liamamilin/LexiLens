@@ -1,0 +1,138 @@
+{
+  "id": "meeting",
+  "category": "RU",
+  "ru": "work",
+  "related_rus": ["language", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "meeting",
+    "phonetic": "/ˈmiːtɪŋ/",
+    "zh": "会议（大词 · 协同场景锚点）",
+    "en_gloss": "The universal word for any scheduled gathering at work — says nothing about length or format.",
+    "zh_gloss": "职场日历里最泛用的大词：10 分钟站会、两小时头脑风暴还是千人峰会，全都能先叫 meeting。",
+    "example": {
+      "en": "I have two back-to-back meetings right after lunch.",
+      "zh": "午饭后我有两个连轴转的会。"
+    }
+  },
+  "micros": [
+    {
+      "word": "standup",
+      "phonetic": "/ˈstændʌp/",
+      "level": 2,
+      "zh": "每日站会 / 简短碰头会",
+      "tag": "10–15 分钟 · 同步进度",
+      "en_gloss": "A quick daily team check-in (often 10–15 minutes) to share progress and blockers.",
+      "zh_gloss": "敏捷团队高频词：站着开 10 分钟，只说三件事——昨天做了啥、今天做啥、卡在哪里。",
+      "when_to_use": "团队每天早上的短平快同步会（daily standup）。",
+      "when_awkward": "把一场长达三小时、要吵预算的季度复盘叫 standup。",
+      "example": {
+        "en": "Flag that server bug during tomorrow's morning standup.",
+        "zh": "明天早上的站会记得把那个服务器漏洞提出来。"
+      }
+    },
+    {
+      "word": "brainstorm",
+      "phonetic": "/ˈbreɪnstɔːrm/",
+      "level": 2,
+      "zh": "头脑风暴会",
+      "tag": "发散点子 · 不急着否定",
+      "en_gloss": "A creative session dedicated to throwing out fresh ideas freely before filtering them.",
+      "zh_gloss": "专门用来撞出新点子的会议：先求量不求精，鼓励天马行空，之后再筛选。",
+      "when_to_use": "新活动策划、起产品名、解决棘手设计难题的发散期。",
+      "when_awkward": "财务部单向宣读年度报销新规的合规会议。",
+      "example": {
+        "en": "Let's book a whiteboard room for a thirty-minute brainstorm.",
+        "zh": "我们订个带白板的会议室，开三十分钟头脑风暴吧。"
+      }
+    },
+    {
+      "word": "workshop",
+      "phonetic": "/ˈwɜːrkʃɑːp/",
+      "level": 2,
+      "zh": "工作坊 / 实战共创会",
+      "tag": "动手产出 · 不是干听",
+      "en_gloss": "An interactive session where participants actively build, practice, or solve a problem together.",
+      "zh_gloss": "不是一个人念 PPT、大家干坐着听，而是分组画图、写原型、现场演练的“实战型会议”。",
+      "when_to_use": "跨团队共创流程、技能实操培训、设计冲刺。",
+      "when_awkward": "只有十分钟的礼节性寒暄电话。",
+      "example": {
+        "en": "By the end of the workshop, every team had a working prototype.",
+        "zh": "工作坊结束时，每个小组都做出了可运行的原型。"
+      }
+    },
+    {
+      "word": "summit",
+      "phonetic": "/ˈsʌmɪt/",
+      "level": 3,
+      "zh": "峰会 / 高层大会",
+      "tag": "高规格 · 行业或跨国级",
+      "en_gloss": "A major high-level conference bringing together top leaders or industry experts.",
+      "zh_gloss": "原指“山顶”，引申为行业领袖、国家首脑或全公司高层齐聚的高规格年度峰会。",
+      "when_to_use": "全球气候峰会、年度科技领袖峰会（leadership summit）。",
+      "when_awkward": "和同桌同事约在茶水间聊五分钟需求。",
+      "example": {
+        "en": "Founders from forty cities gathered for the clean-tech summit.",
+        "zh": "来自四十座城市的创始人齐聚这场清洁科技峰会。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job", "boss"],
+    "SD": ["cooperate", "manage", "explain"],
+    "FW": ["work-prep", "work-status"],
+    "Others": ["out-of-office"],
+    "notes_zh": "别让日历里只写着冷冰冰的 meeting：短平快同步叫 standup，撞点子叫 brainstorm，动手共创叫 workshop，高层大聚会叫 summit。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看同一场「工作碰头（meeting）」如何随规模与产出方式变成站会、脑暴、工作坊或峰会。",
+    "prompt_en": "Slide the lens from a 10-minute 'standup' to a 'meeting', 'workshop', and high-level 'summit'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "standup",
+        "zh": "每日站会（15 分钟）",
+        "zoom": "0.5× 极简短会",
+        "sentence_en": "Our daily standup wraps up in twelve minutes flat.",
+        "sentence_zh": "我们的每日站会十二分钟准时结束。",
+        "zoom_note_zh": "最小颗粒度：站着快速对齐进度与卡点，开完就干活。",
+        "zoom_note_en": "Tightest format — quick status & blockers only."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "meeting",
+        "zh": "会议（通用大词）",
+        "zoom": "1× 标准",
+        "sentence_en": "Could we move Tuesday's meeting to three o'clock?",
+        "sentence_zh": "我们能把周二的会议改到三点吗？",
+        "zoom_note_zh": "日历邀请最通用的锚点，不预先限定形式。",
+        "zoom_note_en": "Default umbrella for any scheduled sync."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "workshop",
+        "zh": "实战工作坊（动手产出）",
+        "zoom": "3× 共创实操",
+        "sentence_en": "The two-hour workshop ended with a clear launch checklist.",
+        "sentence_zh": "两小时的工作坊最后产出了一份清晰的上线清单。",
+        "zoom_note_zh": "强调“全员动手做”，离开时手里有实打实的产出。",
+        "zoom_note_en": "Hands-on collaboration that leaves with tangible output."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "summit",
+        "zh": "高层峰会（行业级）",
+        "zoom": "10× 高规格",
+        "sentence_en": "Policy leaders debated AI safety at the Geneva summit.",
+        "sentence_zh": "政策制定者在日内瓦峰会上辩论了人工智能安全问题。",
+        "zoom_note_zh": "最高层级与声量：跨机构、跨城市的重磅聚首。",
+        "zoom_note_en": "Highest-stakes gathering of senior decision-makers."
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 131,
+  "total_clusters": 139,
   "total_rus": 25,
   "clusters": [
     {
@@ -47,6 +47,15 @@
       "status": "evergreen",
       "macro": "bone",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "boss",
+      "file": "boss.json",
+      "category": "RU",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "boss",
+      "toy": "context-mixer"
     },
     {
       "id": "clothes",
@@ -226,6 +235,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "medicine",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "meeting",
+      "file": "meeting.json",
+      "category": "RU",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "meeting",
       "toy": "zoom-lens"
     },
     {
@@ -535,6 +553,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "cooperate",
+      "file": "cooperate.json",
+      "category": "SD",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "cooperate",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "cope",
       "file": "cope.json",
       "category": "SD",
@@ -697,6 +724,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "manage",
+      "file": "manage.json",
+      "category": "SD",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "manage",
+      "toy": "direction-compass"
+    },
+    {
       "id": "meet",
       "file": "meet.json",
       "category": "SD",
@@ -730,6 +766,15 @@
       "ru": "language",
       "status": "evergreen",
       "macro": "praise",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "quit",
+      "file": "quit.json",
+      "category": "SD",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "quit",
       "toy": "direction-compass"
     },
     {
@@ -1066,6 +1111,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "work-prep",
+      "file": "work-prep.json",
+      "category": "FW",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "work for / at / on / in",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "work-status",
+      "file": "work-status.json",
+      "category": "FW",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "full-time",
+      "toy": "logic-switch"
+    },
+    {
       "id": "encore",
       "file": "encore.json",
       "category": "Others",
@@ -1144,6 +1207,15 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "ouch",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "out-of-office",
+      "file": "out-of-office.json",
+      "category": "Others",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "busy",
       "toy": "context-mixer"
     },
     {

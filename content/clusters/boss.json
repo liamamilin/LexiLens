@@ -1,0 +1,172 @@
+{
+  "id": "boss",
+  "category": "RU",
+  "ru": "work",
+  "related_rus": ["relationships", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "boss",
+    "phonetic": "/bɔːs/",
+    "zh": "老板 / 上司（大词 · 职场角色锚点）",
+    "en_gloss": "The everyday informal word for whoever is in charge of your work — direct and unceremonious.",
+    "zh_gloss": "口语里最顺嘴的“老板/领导”大词，但在正式邮件、简历或大公司跨部门介绍里往往显得太随意或带命令感。",
+    "example": {
+      "en": "I need to check with my boss before booking the flight.",
+      "zh": "订机票前我得先跟老板确认一下。"
+    }
+  },
+  "micros": [
+    {
+      "word": "manager",
+      "phonetic": "/ˈmænɪdʒər/",
+      "level": 2,
+      "zh": "直属经理 / 主管",
+      "tag": "职场标准称呼 · 正式稳妥",
+      "en_gloss": "The professional neutral title for the person who oversees your team, goals, and reviews.",
+      "zh_gloss": "正式职场里最标准、最安全的称呼（hiring manager 招聘经理、line manager 直属经理），绝不踩雷。",
+      "when_to_use": "写英文简历、面试聊上一份工作、在跨部门邮件里提及直属上司。",
+      "when_awkward": "称呼一位完全不管具体业务的资深技术导师或顾问。",
+      "example": {
+        "en": "My manager gave me clear feedback during our weekly one-on-one.",
+        "zh": "我直属经理在每周一对一沟通时给了我非常清晰的反馈。"
+      }
+    },
+    {
+      "word": "supervisor",
+      "phonetic": "/ˈsuːpərvaɪzər/",
+      "level": 2,
+      "zh": "督导 / 现场主管 / 导师",
+      "tag": "一线盯进度 · 或高校博导",
+      "en_gloss": "A person who directly monitors daily tasks on site — or oversees a graduate student's research.",
+      "zh_gloss": "侧重“盯着日常执行与合规”，常见于门店、工厂、医院实习或大学论文导师（academic supervisor）。",
+      "when_to_use": "实习证明签字人、客服/门店班组主管、研究生导师。",
+      "when_awkward": "称呼一家百人科技公司的联合创始人或 VP。",
+      "example": {
+        "en": "Please ask your shift supervisor to sign the safety checklist.",
+        "zh": "请让你的当班主管在安全检查表上签字。"
+      }
+    },
+    {
+      "word": "mentor",
+      "phonetic": "/ˈmentɔːr/",
+      "level": 2,
+      "zh": "职业导师 / 引路人",
+      "tag": "不带行政压迫 · 传帮带",
+      "en_gloss": "An experienced person who guides your growth without necessarily having formal authority over you.",
+      "zh_gloss": "不一定给你打绩效，但愿意分享经验、帮你避坑、拉你成长的前辈或引路人。",
+      "when_to_use": "新人入职配对的导师、行业里长期指导你的前辈。",
+      "when_awkward": "只负责每天催你交报销单、不关心你成长的行政主管。",
+      "example": {
+        "en": "Having a candid mentor made my first year in engineering far less daunting.",
+        "zh": "有一位坦诚的导师，让我做工程师的第一年没那么发怵。"
+      }
+    },
+    {
+      "word": "executive",
+      "phonetic": "/ɪɡˈzekjətɪv/",
+      "level": 3,
+      "zh": "公司高管 / 决策层",
+      "tag": "高层战略 · 远离一线执行",
+      "en_gloss": "A senior leader responsible for organization-wide strategy and major decisions.",
+      "zh_gloss": "坐镇公司高层的决策者（如 CEO / CFO 等 C-suite 高管），拍板方向与预算，不管具体排班。",
+      "when_to_use": "报道高管层变动（senior executives）、写给高管的简报（executive summary）。",
+      "when_awkward": "称呼刚带两个实习生的小组长。",
+      "example": {
+        "en": "Several executives attended the town hall to answer tough questions.",
+        "zh": "几位高管出席了全员大会，回答了尖锐的提问。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job", "meeting"],
+    "SD": ["manage", "cooperate", "quit"],
+    "FW": ["work-prep", "work-status"],
+    "Others": ["out-of-office"],
+    "notes_zh": "别把所有上级都叫 boss：正式汇报用 manager，盯一线执行或论文用 supervisor，带成长引路用 mentor，决策高层叫 executive。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同职场对话场景，看口语的「老板（boss）」如何精准切换为经理、督导、导师或高管。",
+    "prompt_en": "Switch workplace settings to see when 'boss' should sharpen into manager, supervisor, mentor, or executive.",
+    "base_intent_zh": "核心对象：职场中的上级或引路人",
+    "base_intent_en": "Core Subject: Leaders and guides at work",
+    "meters": {
+      "a_zh": "正式专业度 Formality",
+      "a_en": "Formality",
+      "b_zh": "组织层级 Hierarchy",
+      "b_en": "Hierarchy"
+    },
+    "channels": [
+      {
+        "id": "boss",
+        "label_zh": "口语 · 闲聊吐槽",
+        "label_en": "Casual Boss",
+        "word": "boss",
+        "tier": "macro",
+        "warmth": 20,
+        "formality": 45,
+        "prompt_q_en": "Context: Coffee chat with a friend",
+        "reply_en": "My boss approved the extra two days off right before the holiday.",
+        "reply_zh": "我老板在节前痛快批了多出来的两天假。",
+        "tip_zh": "朋友间聊天最自然，但正式邮件和简历里尽量换成 manager。",
+        "tip_en": "Natural in casual speech — swap for 'manager' in resumes or formal mail."
+      },
+      {
+        "id": "mentor",
+        "label_zh": "成长 · 传帮带导师",
+        "label_en": "Career Mentor",
+        "word": "mentor",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 35,
+        "prompt_q_en": "Context: Career advice & growth",
+        "reply_en": "My mentor encouraged me to pitch the redesign to the product team.",
+        "reply_zh": "我的导师鼓励我去向产品团队提案这个改版。",
+        "tip_zh": "重在信任与启发，没有生硬的上下级命令感。",
+        "tip_en": "Guidance without administrative hierarchy."
+      },
+      {
+        "id": "supervisor",
+        "label_zh": "一线 · 当班督导",
+        "label_en": "Site Supervisor",
+        "word": "supervisor",
+        "tier": "micro",
+        "warmth": 70,
+        "formality": 40,
+        "prompt_q_en": "Context: Internship or floor operations",
+        "reply_en": "Check with your supervisor before locking up the lab equipment.",
+        "reply_zh": "锁好实验室设备前，先跟你的督导确认一下。",
+        "tip_zh": "贴近现场日常流程与安全合规把关。",
+        "tip_en": "Hands-on oversight of daily shifts, labs, or compliance."
+      },
+      {
+        "id": "manager",
+        "label_zh": "职场 · 直属经理",
+        "label_en": "Line Manager",
+        "word": "manager",
+        "tier": "micro",
+        "warmth": 85,
+        "formality": 62,
+        "prompt_q_en": "Context: Formal email or interview",
+        "reply_en": "I aligned with my manager on the Q3 roadmap this morning.",
+        "reply_zh": "今天上午我已和直属经理对齐了第三季度路线图。",
+        "tip_zh": "跨部门协作与面试时最专业得体的标准称呼。",
+        "tip_en": "Standard, polished term for interviews and corporate mail."
+      },
+      {
+        "id": "executive",
+        "label_zh": "高层 · 战略决策者",
+        "label_en": "Senior Executive",
+        "word": "executive",
+        "tier": "micro",
+        "warmth": 95,
+        "formality": 95,
+        "prompt_q_en": "Context: Company-wide strategy",
+        "reply_en": "Every senior executive signed off on the five-year sustainability plan.",
+        "reply_zh": "每位高管都在这份五年可持续发展计划上签字拍板了。",
+        "tip_zh": "组织顶层：定方向、批预算、不直接管日常排班。",
+        "tip_en": "Top organizational tier — sets direction and budgets."
+      }
+    ]
+  }
+}

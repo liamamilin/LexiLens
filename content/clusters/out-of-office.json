@@ -1,0 +1,172 @@
+{
+  "id": "out-of-office",
+  "category": "Others",
+  "ru": "work",
+  "related_rus": ["language", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "busy",
+    "phonetic": "/ˈbɪzi/",
+    "zh": "很忙（大词 · 职场推辞锚点）",
+    "en_gloss": "The blunt default for having no free time — can sound dismissive without softer workplace phrasing.",
+    "zh_gloss": "直说 I'm busy 很容易让同事或客户觉得你在敷衍赶人；换上地道职场话术，既守住时间边界又显得专业靠谱。",
+    "example": {
+      "en": "I'm really busy today — can we talk tomorrow?",
+      "zh": "我今天真的很忙——我们明天聊行吗？"
+    }
+  },
+  "micros": [
+    {
+      "word": "swamped",
+      "phonetic": "/swɑːmpt/",
+      "level": 2,
+      "zh": "忙得不可开交 / 被活淹没了",
+      "tag": "熟人共情 · 形象生动",
+      "en_gloss": "Completely overwhelmed with urgent tasks — like standing in a swamp up to your neck.",
+      "zh_gloss": "比 busy 更有画面感：“我今天被工单/邮件彻底淹没了（I'm completely swamped）”，立刻博得同事同情。",
+      "when_to_use": "跟熟悉的同事解释为什么还没来得及看他的消息。",
+      "when_awkward": "写给重要外部大客户的正式拒信（用词偏口语）。",
+      "example": {
+        "en": "Sorry for the late reply — I've been swamped with audit prep all week.",
+        "zh": "抱歉晚回——我这周一直被审计准备工作淹没了。"
+      }
+    },
+    {
+      "word": "on my plate",
+      "phonetic": "/ɑːn maɪ pleɪt/",
+      "level": 2,
+      "zh": "手头排满的活（盘子里的事）",
+      "tag": "客观亮容量 · 拒绝不伤人",
+      "en_gloss": "The workload currently sitting in front of you ('I have a lot on my plate right now').",
+      "zh_gloss": "把待办任务比作“盘子里的菜”，温和又客观地告诉领导或同事“我盘子已经满到冒尖了”，是优雅推掉加塞的神器。",
+      "when_to_use": "跟经理对齐优先级，委婉说明暂时接不下新需求。",
+      "when_awkward": "真的在餐厅点菜时问服务员盘子里有什么。",
+      "example": {
+        "en": "I'd love to help, though I already have three launches on my plate this month.",
+        "zh": "我很想帮忙，不过这个月我手头已经排了三个上线项目。"
+      }
+    },
+    {
+      "word": "circle back",
+      "phonetic": "/ˈsɜːrkl bæk/",
+      "level": 2,
+      "zh": "稍后回头再跟进",
+      "tag": "体面延期 · 留好回音",
+      "en_gloss": "To return to a topic, request, or conversation later once you have time or new info.",
+      "zh_gloss": "英文职场最体面的“先放一放，晚点再说”：既不草率答应，也不把话堵死（Let's circle back next Tuesday）。",
+      "when_to_use": "会议跑偏时拉回正题、邮件里承诺下周再跟进。",
+      "when_awkward": "面对火灾报警或立刻要签字的紧急故障。",
+      "example": {
+        "en": "Let's circle back on the budget numbers once finance sends the update.",
+        "zh": "等财务发来更新数据，我们再回头跟进预算数字。"
+      }
+    },
+    {
+      "word": "out of office",
+      "phonetic": "/ˌaʊt əv ˈɔːfɪs/",
+      "level": 2,
+      "zh": "休假中 / 暂不办公（OOO）",
+      "tag": "正式边界 · 自动回复",
+      "en_gloss": "Formally away on leave or travel with limited or no access to email.",
+      "zh_gloss": "请假、出差或休年假时的标准自动回复头衔（简写 OOO），礼貌告知何时回来以及紧急联系人是谁。",
+      "when_to_use": "设置假期邮件自动回复、在日历与群签名里标注休假状态。",
+      "when_awkward": "只是去茶水间倒杯水五分钟回来。",
+      "example": {
+        "en": "I'll be out of office until Monday with limited access to email.",
+        "zh": "我将休假至周一，期间查收邮件不便。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job", "boss", "meeting"],
+    "SD": ["manage", "cooperate", "quit"],
+    "FW": ["work-prep", "work-status"],
+    "Others": ["no-worries", "yes"],
+    "notes_zh": "告别生硬的 I'm busy：熟人诉苦用 swamped，委婉拒加塞用 on my plate，体面延后用 circle back，休假立边界用 out of office。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同职场沟通对象，看生硬的「我很忙（busy）」如何变成既守住精力边界又得体靠谱的回应。",
+    "prompt_en": "Switch workplace channels to turn a blunt 'I'm busy' into polished, boundary-setting replies.",
+    "base_intent_zh": "核心意图：说明精力已满或暂缓处理",
+    "base_intent_en": "Core Intent: Communicating workload or unavailability",
+    "meters": {
+      "a_zh": "专业得体度 Polish",
+      "a_en": "Polish",
+      "b_zh": "边界清晰度 Boundary Clarity",
+      "b_en": "Boundary Clarity"
+    },
+    "channels": [
+      {
+        "id": "busy",
+        "label_zh": "基准 · 直白生硬",
+        "label_en": "Blunt Busy",
+        "word": "busy",
+        "tier": "macro",
+        "warmth": 25,
+        "formality": 40,
+        "prompt_q_en": "To: A teammate asking for a favor",
+        "reply_en": "I'm too busy right now to look at your slides.",
+        "reply_zh": "我现在太忙了，看不了你的幻灯片。",
+        "tip_zh": "信息传达到了，但容易听起来像不耐烦的拒绝。",
+        "tip_en": "Direct, though it can sound curt without context."
+      },
+      {
+        "id": "swamped",
+        "label_zh": "熟人 · 被活淹没",
+        "label_en": "Swamped",
+        "word": "swamped",
+        "tier": "micro",
+        "warmth": 52,
+        "formality": 58,
+        "prompt_q_en": "To: A close colleague on chat",
+        "reply_en": "Swamped with release bugs today — mind if I review them tomorrow morning?",
+        "reply_zh": "今天被上线漏洞淹没了——介意我明早再看吗？",
+        "tip_zh": "先亮苦衷再给替代时间，同事马上理解。",
+        "tip_en": "Relatable and vivid — pairs best with a clear follow-up time."
+      },
+      {
+        "id": "plate",
+        "label_zh": "上级 · 盘子已满",
+        "label_en": "Full Plate",
+        "word": "on my plate",
+        "tier": "micro",
+        "warmth": 82,
+        "formality": 78,
+        "prompt_q_en": "To: Your manager assigning a new task",
+        "reply_en": "With two client audits already on my plate, which priority should come first?",
+        "reply_zh": "我盘子里已经有两份客户审计了，您看哪一项该排最前面？",
+        "tip_zh": "高情商拒绝术：不直接说“我不干”，而是请对方帮你排优先级。",
+        "tip_en": "Frames capacity objectively and invites reprioritization."
+      },
+      {
+        "id": "circle-back",
+        "label_zh": "跨组 · 稍后跟进",
+        "label_en": "Circle Back",
+        "word": "circle back",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 72,
+        "prompt_q_en": "To: An external partner in a meeting",
+        "reply_en": "Let's circle back next Thursday once our legal review wraps up.",
+        "reply_zh": "等我们法务审查结束，下周四我们再回头跟进这件事。",
+        "tip_zh": "把不确定的追问变成有明确节点的体面延后。",
+        "tip_en": "Polite deferral anchored to a concrete follow-up trigger."
+      },
+      {
+        "id": "ooo",
+        "label_zh": "休假 · 自动回复",
+        "label_en": "Out of Office",
+        "word": "out of office",
+        "tier": "micro",
+        "warmth": 95,
+        "formality": 96,
+        "prompt_q_en": "To: Anyone emailing during vacation",
+        "reply_en": "Thanks for reaching out — I'm out of office until October 8 and will reply on return.",
+        "reply_zh": "感谢来信——我休假至十月八日，回来后会第一时间回复。",
+        "tip_zh": "最清晰的边界保护：休假期间不内耗、不愧疚。",
+        "tip_en": "Crisp auto-responder that protects rest without friction."
+      }
+    ]
+  }
+}

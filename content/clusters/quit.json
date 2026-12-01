@@ -1,0 +1,107 @@
+{
+  "id": "quit",
+  "category": "SD",
+  "ru": "work",
+  "related_rus": ["relationships", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "quit",
+    "phonetic": "/kwɪt/",
+    "zh": "辞职 / 放弃（大词 · 离开职场锚点）",
+    "en_gloss": "The blunt, everyday verb for leaving a job — direct, informal, and sometimes abrupt.",
+    "zh_gloss": "口语里最直白的“不干了/辞职”大词，但自带一丝干脆甚至略显生硬的语气，正式发告别邮件很少写 I quit。",
+    "example": {
+      "en": "He quit his sales job to go back to school.",
+      "zh": "他辞掉了销售工作，回去读书了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "resign",
+      "phonetic": "/rɪˈzaɪn/",
+      "level": 2,
+      "zh": "正式辞职",
+      "tag": "书面得体 · 走完交接",
+      "en_gloss": "To formally and politely announce that you are leaving a position.",
+      "zh_gloss": "写辞职信（resignation letter）或发正式新闻稿的标准用词：体面、礼貌、走完两周交接流程。",
+      "when_to_use": "给 HR 和经理发正式辞职邮件、新闻报道官员/高管主动请辞。",
+      "when_awkward": "朋友间随意吐槽“我明天就不干了，拜拜”。",
+      "example": {
+        "en": "She resigned with three weeks' notice to help train her replacement.",
+        "zh": "她提前三周正式提出辞职，好帮忙培训接替者。"
+      }
+    },
+    {
+      "word": "retire",
+      "phonetic": "/rɪˈtaɪər/",
+      "level": 2,
+      "zh": "退休（告别职业生涯）",
+      "tag": "功成身退 · 长期谢幕",
+      "en_gloss": "To permanently leave working life after reaching a certain age or career milestone.",
+      "zh_gloss": "不是跳槽去下一家，而是结束整个职业生涯、光荣退休（也指运动员“退役”）。",
+      "when_to_use": "长辈到了退休年龄退下来、球星宣布退役。",
+      "when_awkward": "26 岁离开第一家公司跳槽去第二家（那是 resign 或 move on，不是 retire）。",
+      "example": {
+        "en": "After thirty-five years at the library, Mr. Chen is retiring next month.",
+        "zh": "在图书馆工作了三十五年后，陈先生下个月就要退休了。"
+      }
+    },
+    {
+      "word": "step down",
+      "phonetic": "/step daʊn/",
+      "level": 2,
+      "zh": "卸任 / 退居二线",
+      "tag": "高层让贤 · 体面交棒",
+      "en_gloss": "To leave an important leadership role voluntarily, often to pass the baton.",
+      "zh_gloss": "常用于高管、主席、教练等重要岗位：体面地把头把交椅让出来（有时仍留在公司当顾问）。",
+      "when_to_use": "CEO 卸任交棒给继任者、社团主席任期满退下。",
+      "when_awkward": "刚入职三个月的初级专员换工作。",
+      "example": {
+        "en": "The founder decided to step down as CEO while staying on the board.",
+        "zh": "创始人决定卸任首席执行官一职，但继续留在董事会。"
+      }
+    },
+    {
+      "word": "walk out",
+      "phonetic": "/wɔːk aʊt/",
+      "level": 2,
+      "zh": "愤然离场 / 罢工抗议",
+      "tag": "情绪决裂 · 拒绝妥协",
+      "en_gloss": "To leave a workplace or meeting abruptly in anger or protest.",
+      "zh_gloss": "不是和平交接，而是因为受不了不公待遇或谈判破裂，当场起身走人或集体罢工（walkout）。",
+      "when_to_use": "谈判谈崩当场离席、员工因欠薪或安全问题集体罢工离岗。",
+      "when_awkward": "和平拿到更好的 offer 后提前一个月体面告别同事。",
+      "example": {
+        "en": "Half the shift walked out after management cut safety breaks.",
+        "zh": "管理层砍掉安全休息时间后，一半当班员工愤然离岗抗议。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job", "boss"],
+    "SD": ["manage", "cooperate"],
+    "FW": ["work-status", "work-prep"],
+    "Others": ["out-of-office"],
+    "notes_zh": "离开岗位的体面梯度：怒而拂袖而去叫 walk out，口语直白说 quit，正式交接叫 resign，高层交棒叫 step down，告别职场生涯叫 retire。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「情绪决裂 ↔ 礼貌体面」和「单份岗位 ↔ 退位/终身谢幕」两个维度上，定位 quit 的 4 个精准小词。",
+    "prompt_en": "Map exit verbs across tone (abrupt protest vs. graceful handoff) and career scope.",
+    "axes": {
+      "x_low_zh": "决裂 / 生硬 · Abrupt",
+      "x_high_zh": "体面 / 正式 · Graceful",
+      "y_low_zh": "单份工作 · One Role",
+      "y_high_zh": "高层交棒 / 谢幕 · Milestone"
+    },
+    "template_en": "After six intense years at the firm, he decided to {verb}.",
+    "template_zh": "在公司高强度工作了六年之后，他决定{zh_verb}。",
+    "points": [
+      { "word": "walk out", "past": "walk out", "zh_verb": "因不满当场愤然离去", "x": 12, "y": 24, "tier": "micro", "note_zh": "最激烈抗议：谈崩或忍无可忍，直接走人。", "note_en": "Abrupt exit in anger or protest." },
+      { "word": "quit", "past": "quit", "zh_verb": "干脆辞掉不干了（通用）", "x": 38, "y": 36, "tier": "macro", "note_zh": "口语大词：直白爽快，但正式书面偏生硬。", "note_en": "Blunt everyday word — too casual for a resignation email." },
+      { "word": "resign", "past": "resign", "zh_verb": "递交书面辞呈正式离职", "x": 76, "y": 32, "tier": "micro", "note_zh": "标准职场礼仪：正式通知、留足交接期。", "note_en": "Polite, formal departure with proper notice." },
+      { "word": "step down", "past": "step down", "zh_verb": "主动卸任把位子让出来", "x": 80, "y": 76, "tier": "micro", "note_zh": "高层交棒专词：主动让贤、退居二线。", "note_en": "Leadership transition — hands the reins to a successor." },
+      { "word": "retire", "past": "retire", "zh_verb": "彻底退休告别职场", "x": 92, "y": 92, "tier": "micro", "note_zh": "职业生涯的圆满句号，而非跳槽下一站。", "note_en": "Permanent exit from working life altogether." }
+    ]
+  }
+}

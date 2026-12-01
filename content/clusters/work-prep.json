@@ -1,0 +1,131 @@
+{
+  "id": "work-prep",
+  "category": "FW",
+  "ru": "work",
+  "related_rus": ["language", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "work for / at / on / in",
+    "phonetic": "/wɜːrk/",
+    "zh": "work 职场四大介词骨架",
+    "en_gloss": "Four tiny prepositions after 'work' that separate your employer, office, project, and industry.",
+    "zh_gloss": "自我介绍最容易混用的四个“我在……工作”：**for** 接雇主公司，**at** 接具体机构/地点，**on** 接正在做的具体项目，**in** 接行业或部门。",
+    "example": {
+      "en": "I work in healthcare, work for a small clinic, and I'm working on a patient app.",
+      "zh": "我在医疗行业工作，受雇于一家小型诊所，目前正在做一款患者端应用。"
+    }
+  },
+  "micros": [
+    {
+      "word": "work for",
+      "phonetic": "/wɜːrk fɔːr/",
+      "level": 2,
+      "zh": "受雇于（某公司/老板）",
+      "tag": "雇佣关系 · 谁发工资",
+      "en_gloss": "Names the company, organization, or person that employs you.",
+      "zh_gloss": "强调“谁是你的雇主/甲方”：I work for an architecture firm（我为一家建筑事务所工作）。",
+      "when_to_use": "介绍你的雇主是谁、自由职业者服务哪位客户。",
+      "when_awkward": "接一个具体的项目任务（做某个项目用 work on，不用 work for）。",
+      "example": {
+        "en": "She worked for a nonprofit before starting her own consultancy.",
+        "zh": "在创办自己的咨询公司前，她在一家非营利机构任职。"
+      }
+    },
+    {
+      "word": "work on",
+      "phonetic": "/wɜːrk ɑːn/",
+      "level": 2,
+      "zh": "忙于 / 攻克（具体项目或任务）",
+      "tag": "手头活计 · 正在打磨",
+      "en_gloss": "Points to the specific project, product, or skill you are actively building or improving.",
+      "zh_gloss": "别人问你“最近在忙什么项目呀？”，100% 用 **working on**：I'm working on the Q4 budget。",
+      "when_to_use": "汇报手头正在推进的项目、打磨某项个人技能（work on my pronunciation）。",
+      "when_awkward": "接你所在公司的名字（不说 I work on Google ❌）。",
+      "example": {
+        "en": "Right now our squad is working on cutting page load time in half.",
+        "zh": "我们小组目前正在全力把页面加载时间砍半。"
+      }
+    },
+    {
+      "word": "work in",
+      "phonetic": "/wɜːrk ɪn/",
+      "level": 2,
+      "zh": "从事（某行业/专业领域/部门）",
+      "tag": "大行业圈 · 职能部门",
+      "en_gloss": "Identifies your broad industry, field, or internal department (in tech, in finance, in HR).",
+      "zh_gloss": "回答“你在哪个行当/哪个部门混”：work in finance（做金融的）、work in marketing（在市场部）。",
+      "when_to_use": "自我介绍所属行业、职能部门或所在的物理城市（work in Seattle）。",
+      "when_awkward": "接具体某一家公司的名字（公司名用 at 或 for）。",
+      "example": {
+        "en": "Both of my parents work in public education.",
+        "zh": "我父母都在公立教育系统工作。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job", "boss", "meeting"],
+    "SD": ["manage", "cooperate", "quit"],
+    "FW": ["work-status"],
+    "Others": ["out-of-office"],
+    "notes_zh": "一秒不卡壳：雇主用 for，机构地点用 at，手头项目用 on，行业部门用 in！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动 work 后面的介词开关，一秒锁定你到底在说「雇主公司（for）」「办公地点（at）」「手头项目（on）」还是「所属行业（in）」。",
+    "prompt_en": "Flip between 'for', 'at', 'on', and 'in' after 'work' to nail every career introduction.",
+    "scenarios": [
+      {
+        "ru": "work",
+        "ru_zh": "自我介绍 · work 四大介词分工",
+        "clause_a_en": "Choose the preposition that matches what follows 'work':",
+        "clause_a_zh": "看清你想介绍的是雇主、地点、项目还是行业：",
+        "switches": [
+          {
+            "word": "for",
+            "tier": "macro",
+            "clause_b_en": "I work for a renewable-energy startup based in Austin.",
+            "clause_b_zh": "我受雇于一家总部设在奥斯汀的可再生能源初创公司。",
+            "tilt": -40,
+            "relation_zh": "雇主 / 发薪方（work for）",
+            "relation_en": "Employer",
+            "nuance_zh": "强调雇佣与服务关系：我为这家公司或客户效力。",
+            "nuance_en": "Highlights who employs or pays you."
+          },
+          {
+            "word": "at",
+            "tier": "micro",
+            "clause_b_en": "She works at the downtown hospital near the river.",
+            "clause_b_zh": "她在河边的市中心医院上班。",
+            "tilt": -12,
+            "relation_zh": "具体单位 / 物理场所（work at）",
+            "relation_en": "Workplace / Brand",
+            "nuance_zh": "把具体公司品牌或办公地点当作一个打卡地标。",
+            "nuance_en": "Treats the company or building as your workplace location."
+          },
+          {
+            "word": "on",
+            "tier": "micro",
+            "clause_b_en": "We are working on a simpler checkout flow this sprint.",
+            "clause_b_zh": "这个迭代周期我们正在打磨一个更简洁的结账流程。",
+            "tilt": 22,
+            "relation_zh": "具体项目 / 任务（work on）",
+            "relation_en": "Active Project",
+            "nuance_zh": "回答“你在忙啥活”的唯一正解，也能接个人想提升的技能。",
+            "nuance_en": "Pairs with the exact project, bug, or skill you're tackling."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "He has worked in logistics for over twelve years.",
+            "clause_b_zh": "他在物流行业已经深耕了十二年多。",
+            "tilt": 55,
+            "relation_zh": "行业 / 部门 / 城市（work in）",
+            "relation_en": "Industry / Dept",
+            "nuance_zh": "接大行当（in tech / in finance）或部门（in legal / in HR）。",
+            "nuance_en": "Pairs with broad industries, departments, or cities."
+          }
+        ]
+      }
+    ]
+  }
+}

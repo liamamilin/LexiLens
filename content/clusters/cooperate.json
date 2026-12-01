@@ -1,0 +1,123 @@
+{
+  "id": "cooperate",
+  "category": "SD",
+  "ru": "work",
+  "related_rus": ["relationships", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cooperate",
+    "phonetic": "/koʊˈɑːpəreɪt/",
+    "zh": "配合 / 合作（大词 · 协同动作锚点）",
+    "en_gloss": "The general verb for working together or complying smoothly — can sound slightly dutiful.",
+    "zh_gloss": "通用的“配合/合作”大词，但有时带点“配合检查/服从规则”的味道；真正在项目里并肩作战，老外更爱用下面三个小词。",
+    "example": {
+      "en": "Both departments agreed to cooperate during the system migration.",
+      "zh": "两个部门同意在系统迁移期间相互配合。"
+    }
+  },
+  "micros": [
+    {
+      "word": "pitch in",
+      "phonetic": "/pɪtʃ ɪn/",
+      "level": 2,
+      "zh": "搭把手 / 一起出份力",
+      "tag": "热心救火 · 不分你我",
+      "en_gloss": "To jump in voluntarily and help a group finish a shared task.",
+      "zh_gloss": "看到同事忙不过来、活动缺人手时，二话不说挽起袖子一起干（If everyone pitches in, we'll finish by five）。",
+      "when_to_use": "团队赶截止日期大家一起分担、搬家或办活动互相搭把手。",
+      "when_awkward": "签署一份严谨的跨国公司战略合资协议（那用 partner 或 collaborate）。",
+      "example": {
+        "en": "Even the legal team pitched in to pack welcome kits before the event.",
+        "zh": "活动开始前，连法务团队都过来搭把手打包迎新礼盒。"
+      }
+    },
+    {
+      "word": "coordinate",
+      "phonetic": "/koʊˈɔːrdɪneɪt/",
+      "level": 2,
+      "zh": "协调对齐（节奏与资源）",
+      "tag": "排期衔接 · 齿轮咬合",
+      "en_gloss": "To organize schedules, people, and handoffs so different parts move in sync.",
+      "zh_gloss": "像乐队指挥或项目经理一样，把时间表、物流、上下游接口对整齐，防止撞车或掉链子。",
+      "when_to_use": "协调三个时区的会议时间、对接供应链与研发进度。",
+      "when_awkward": "两个设计师坐在一起从零共创同一张海报（那用 collaborate）。",
+      "example": {
+        "en": "She coordinated flights and hotel bookings for twenty visiting speakers.",
+        "zh": "她协调安排了二十位受邀演讲嘉宾的机票与酒店预订。"
+      }
+    },
+    {
+      "word": "collaborate",
+      "phonetic": "/kəˈlæbəreɪt/",
+      "level": 2,
+      "zh": "深度共创 / 联合研发",
+      "tag": "平等共创 · 1+1>2",
+      "en_gloss": "To work side by side as equals to co-create something neither could build alone.",
+      "zh_gloss": "最高质量的团队合作：不是你做完甩给我，而是思想碰撞、共同署名、一起打磨出一个新成果。",
+      "when_to_use": "两个团队联合开发新功能、艺术家与品牌跨界联名。",
+      "when_awkward": "配合交警出示驾照（那是 cooperate，绝不能说 collaborate with police ❌）。",
+      "example": {
+        "en": "Engineers and writers collaborated closely on the interactive tutorials.",
+        "zh": "工程师与文案作者紧密共创了这些交互式教程。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["meeting", "boss", "job"],
+    "SD": ["manage", "support", "explain"],
+    "FW": ["work-prep"],
+    "Others": ["out-of-office"],
+    "notes_zh": "合作不是只有 cooperate：热心搭把手叫 pitch in，对表排期叫 coordinate，平等深度共创叫 collaborate。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看“一起干活（cooperate）”如何从临时搭把手（pitch in）、对表协调（coordinate）升级到深度共创（collaborate）。",
+    "prompt_en": "Slide the lens from casual 'pitch in' to general 'cooperate', structured 'coordinate', and deep 'collaborate'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "pitch in",
+        "zh": "搭把手（热心分担）",
+        "zoom": "0.5× 随手支援",
+        "sentence_en": "Everyone can pitch in for an hour to clear the support queue.",
+        "sentence_zh": "大家都可以搭把手干一小时，把客服积压工单全清完。",
+        "zoom_note_zh": "轻快有人情味：不计较分工，先帮着把活干完。",
+        "zoom_note_en": "Warm, informal teamwork to get a shared chore done."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "cooperate",
+        "zh": "配合（通用大词）",
+        "zoom": "1× 标准",
+        "sentence_en": "Rival vendors rarely cooperate on open hardware standards.",
+        "sentence_zh": "竞争对手厂商很少在开放硬件标准上互相配合。",
+        "zoom_note_zh": "中性兜底词：强调愿意配合、不扯皮。",
+        "zoom_note_en": "Neutral umbrella for mutual compliance or joint effort."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "coordinate",
+        "zh": "协调对齐（排期接口）",
+        "zoom": "3× 齿轮咬合",
+        "sentence_en": "We need one owner to coordinate releases across three time zones.",
+        "sentence_zh": "我们需要一位负责人来协调跨越三个时区的版本发布。",
+        "zoom_note_zh": "聚焦到“秩序与同步”：让各部门节奏严丝合缝。",
+        "zoom_note_en": "Aligns timing, handoffs, and dependencies."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "collaborate",
+        "zh": "深度共创（联合打造）",
+        "zoom": "10× 共同创造",
+        "sentence_en": "The museum invited local weavers to collaborate on the textile exhibit.",
+        "sentence_zh": "博物馆邀请当地织布工匠共同参与策展那场纺织展。",
+        "zoom_note_zh": "最高协同深度：平等共创出一方单独做不出的作品。",
+        "zoom_note_en": "Deep, equal co-creation yielding something brand new."
+      }
+    ]
+  }
+}

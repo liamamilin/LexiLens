@@ -1,0 +1,107 @@
+{
+  "id": "manage",
+  "category": "SD",
+  "ru": "work",
+  "related_rus": ["relationships", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "manage",
+    "phonetic": "/ˈmænɪdʒ/",
+    "zh": "管理 / 统筹（大词 · 带队动作锚点）",
+    "en_gloss": "The broad default verb for directing people, projects, or time — says nothing about management style.",
+    "zh_gloss": "职场最通用的“管理/搞定”大词：管团队（manage a team）、管时间（manage time）都能用，但看不出是放权、盯着还是亲自抠细节。",
+    "example": {
+      "en": "She manages a cross-functional team of twelve designers and engineers.",
+      "zh": "她管理着一个由十二名设计师和工程师组成的跨职能团队。"
+    }
+  },
+  "micros": [
+    {
+      "word": "delegate",
+      "phonetic": "/ˈdelɪɡeɪt/",
+      "level": 2,
+      "zh": "授权委派",
+      "tag": "信任放权 · 抓大放小",
+      "en_gloss": "To hand off specific tasks and decision power to teammates so you can focus on higher-level work.",
+      "zh_gloss": "优秀管理者的核心动作：不是事必躬亲，而是把任务和权限放心地交出去（learn to delegate）。",
+      "when_to_use": "鼓励新手主管别什么都自己扛、把子任务分派给团队成员。",
+      "when_awkward": "把自己的本职私事推给实习生去跑腿（那叫 dump work on someone）。",
+      "example": {
+        "en": "Great founders know which decisions to keep and which to delegate.",
+        "zh": "优秀的创始人知道哪些决策要自己抓，哪些该授权出去。"
+      }
+    },
+    {
+      "word": "oversee",
+      "phonetic": "/ˌoʊvərˈsiː/",
+      "level": 2,
+      "zh": "统筹监督 / 把关全局",
+      "tag": "高屋建瓴 · 宏观把控",
+      "en_gloss": "To watch over an operation or department from a high level to ensure quality and direction.",
+      "zh_gloss": "站在高处俯瞰全局（over + see），确保几条业务线方向不偏、质量达标，而不用天天插手每行代码。",
+      "when_to_use": "简历上写自己“统筹全球供应链/负责三个地区的运营把关”。",
+      "when_awkward": "形容只自己一个人独立画完一张海报。",
+      "example": {
+        "en": "In her new role, she oversees quality across four regional factories.",
+        "zh": "在新岗位上，她统筹把关四个区域工厂的产品质量。"
+      }
+    },
+    {
+      "word": "micromanage",
+      "phonetic": "/ˈmaɪkroʊmænɪdʒ/",
+      "level": 2,
+      "zh": "过度微观管理 / 事事插手",
+      "tag": "强贬义 · 窒息感十足",
+      "en_gloss": "To control every tiny detail of a teammate's work instead of trusting their judgment.",
+      "zh_gloss": "职场最讨厌的管理方式：连邮件用什么字体、几点回复都要管，把团队逼得喘不过气。",
+      "when_to_use": "吐槽某个领导控制欲太强、事无巨细都要审批。",
+      "when_awkward": "在简历里夸自己“擅长 micromanage 团队” ❌（绝对扣分项！）。",
+      "example": {
+        "en": "When leaders micromanage every pixel, talented people quickly stop caring.",
+        "zh": "当领导连每个像素都要微观干预时，有才华的人很快就会失去热情。"
+      }
+    },
+    {
+      "word": "streamline",
+      "phonetic": "/ˈstriːmlaɪn/",
+      "level": 3,
+      "zh": "精简优化（流程）",
+      "tag": "砍掉冗余 · 提效降耗",
+      "en_gloss": "To redesign a clunky workflow or system so it runs faster and with fewer steps.",
+      "zh_gloss": "像造流线型跑车一样把臃肿的审批、重复的表格砍掉，让流程丝滑高效（resume 高频加分动词！）。",
+      "when_to_use": "简历写项目成果、复盘优化审批/发布流程。",
+      "when_awkward": "形容直接管人安抚情绪（streamline 只能接流程、系统、工作流）。",
+      "example": {
+        "en": "Automating invoices streamlined our monthly closing from five days to one.",
+        "zh": "自动开票把我们的月度结账流程从五天精简到了一天。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["boss", "job", "meeting"],
+    "SD": ["cooperate", "quit", "explain"],
+    "FW": ["work-prep", "work-status"],
+    "Others": ["out-of-office"],
+    "notes_zh": "管理方式一眼看穿：放手交任务叫 delegate，高处把关叫 oversee，事事插手叫 micromanage，砍冗余提效叫 streamline。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「过度插手 ↔ 信任放权」与「微观细节 ↔ 宏观流程」两个维度上，定位 manage 的 4 个精准小词。",
+    "prompt_en": "Map management verbs across autonomy (control vs. trust) and altitude (micro details vs. macro systems).",
+    "axes": {
+      "x_low_zh": "紧抓不放 · Control",
+      "x_high_zh": "信任放权 · Empower",
+      "y_low_zh": "具体执行 · Task-Level",
+      "y_high_zh": "全局/流程 · System-Level"
+    },
+    "template_en": "To keep the launch on track, the team lead had to {verb} the workflow.",
+    "template_zh": "为了让上线顺利推进，团队负责人必须把工作流{zh_verb}。",
+    "points": [
+      { "word": "micromanage", "past": "micromanage", "zh_verb": "事无巨细地微观干预", "x": 14, "y": 20, "tier": "micro", "note_zh": "控制欲拉满、紧盯最细枝末节，最易耗尽团队信任。", "note_en": "Maximum control at the tiniest level — drains morale." },
+      { "word": "manage", "past": "manage", "zh_verb": "管理起来（通用）", "x": 50, "y": 48, "tier": "macro", "note_zh": "中心基准：可松可紧，覆盖一切管理行为。", "note_en": "Neutral baseline — says nothing about style." },
+      { "word": "delegate", "past": "delegate", "zh_verb": "拆解并授权下去", "x": 88, "y": 26, "tier": "micro", "note_zh": "最高信任度：把具体任务与决策权交给合适的人。", "note_en": "Hands ownership of tasks to teammates." },
+      { "word": "streamline", "past": "streamline", "zh_verb": "精简优化掉冗余环节", "x": 38, "y": 86, "tier": "micro", "note_zh": "聚焦系统效率：砍掉多余步骤，让流程更丝滑。", "note_en": "Eliminates friction from the system itself." },
+      { "word": "oversee", "past": "oversee", "zh_verb": "站在全局高度统筹把关", "x": 82, "y": 84, "tier": "micro", "note_zh": "高空视野 + 信任团队：只盯方向与最终质量。", "note_en": "High-altitude supervision without hovering." }
+    ]
+  }
+}

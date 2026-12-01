@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["skill", "money"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["boss", "meeting", "skill", "money"],
+    "SD": ["manage", "cooperate", "quit"],
+    "FW": ["work-prep", "work-status"],
+    "Others": ["out-of-office"],
     "notes_zh": "用 job 兜底没问题，但换成 gig（短活）、vocation（志业）或 tenure（任期/终身教职），一眼就能看出稳定度和使命感。"
   },
   "toy": {
