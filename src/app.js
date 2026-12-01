@@ -11,6 +11,7 @@ const state = {
   clusterMap: new Map(),
   ruMap: new Map(),
   mastered: getMasteredSet(),
+  autoSpeak: false,
   view: 'playground', // 'playground' | 'map' | 'clusters' | 'cluster'
   activeClusterId: null,
   filterCategory: 'ALL',
@@ -191,6 +192,7 @@ function renderPlayground(root) {
     <div class="section-head">
       <h2>${isEn ? 'Featured 2-Minute Playgrounds' : '精选 2 分钟交互入口（四大类代表）'}</h2>
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn-ghost" id="random-play-btn">${isEn ? '🎲 Play 1 Random (2 min)' : '🎲 随机玩 1 个（2 分钟）'}</button>
         <button class="btn-ghost" id="jump-map-btn">${isEn ? 'Explore 5×25 RU Map →' : '探索 5×25 RU 地图 →'}</button>
         <button class="btn-primary" id="jump-all-btn">${isEn ? `All ${state.clusters.length} Clusters` : `查看全部 ${state.clusters.length} 个词簇`}</button>
       </div>
@@ -201,6 +203,12 @@ function renderPlayground(root) {
     </div>
   `;
 
+  root.querySelector('#random-play-btn')?.addEventListener('click', () => {
+    const pool = state.clusters.filter((c) => !state.mastered.has(c.id));
+    const list = pool.length > 0 ? pool : state.clusters;
+    const pick = list[Math.floor(Math.random() * list.length)];
+    if (pick) navigate('cluster', pick.id);
+  });
   root.querySelector('#jump-map-btn')?.addEventListener('click', () => navigate('map'));
   root.querySelector('#jump-all-btn')?.addEventListener('click', () => {
     state.filterRu = 'ALL';
@@ -242,12 +250,13 @@ function renderRuMap(root) {
           ${domain.rus
             .map((ru) => {
               const linked = getRuClusters(ru.slug);
+              const doneCount = linked.filter((c) => state.mastered.has(c.id)).length;
               return `
               <button class="ru-tile ${linked.length > 0 ? 'has-content' : ''}" data-open-ru="${ru.slug}">
                 <div class="ru-tile-top">
                   <span class="ru-tile-zh">${isEn ? ru.en : ru.zh}</span>
                   <span class="ru-count ${linked.length === 0 ? 'empty' : ''}">
-                    ${linked.length > 0 ? `${linked.length} 词簇` : '待生长'}
+                    ${linked.length > 0 ? (doneCount > 0 ? `✓ ${doneCount}/${linked.length}` : `${linked.length} 词簇`) : '待生长'}
                   </span>
                 </div>
                 <span class="ru-tile-en">${ru.slug}</span>
@@ -441,6 +450,9 @@ function renderClusterStudio(root) {
         <span class="badge badge-${c.category}">${c.category}</span>
         <span class="badge badge-stage">${isEn ? stage.en : stage.zh}</span>
         <span class="badge badge-micro">RU: ${ruLabel}</span>
+        <button class="btn-ghost auto-speak-btn ${state.autoSpeak ? 'active' : ''}" id="toggle-autospeak-btn">
+          ${state.autoSpeak ? (isEn ? '🔊 Auto-Speak: ON' : '🔊 切换即读：开') : (isEn ? '🔇 Auto-Speak: OFF' : '🔇 切换即读：关')}
+        </button>
         <button class="mastery-btn ${isMastered ? 'done' : ''}" id="toggle-mastery-btn">
           ${isMastered ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? 'Mark as Mastered' : '标记为已玩懂')}
         </button>
@@ -473,7 +485,7 @@ function renderClusterStudio(root) {
     <div class="micro-grid">
       ${c.micros
         .map(
-          (m) => `
+          (m, idx) => `
         <div class="micro-card">
           <div class="micro-head">
             <div style="display:flex; align-items:center; gap:6px;">
@@ -495,11 +507,18 @@ function renderClusterStudio(root) {
               : ''
           }
           <div class="micro-example">
-            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-              <span>${m.example.en}</span>
-              <button class="speak-btn" data-speak="${escAttr(m.example.en)}" title="朗读例句">🔊</button>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap;">
+              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <span>${m.example.en}</span>
+                <button class="speak-btn" data-speak="${escAttr(m.example.en)}" title="朗读例句">🔊</button>
+              </div>
+              <button class="compare-toggle-btn" data-compare-idx="${idx}">${isEn ? 'vs Macro' : '🔄 对比大词'}</button>
             </div>
             ${isEn ? '' : `<div style="color:var(--ink-subtle); font-size:12.5px; margin-top:2px;">${m.example.zh}</div>`}
+            <div class="compare-macro-box" id="compare-box-${idx}" hidden>
+              <div><strong>${isEn ? 'Macro fallback' : '大词兜底说法'} (${c.macro.word}):</strong> ${c.macro.example.en}</div>
+              ${isEn ? '' : `<div style="color:var(--ink-subtle); margin-top:2px;">${c.macro.example.zh}</div>`}
+            </div>
           </div>
         </div>
       `
@@ -531,23 +550,41 @@ function renderClusterStudio(root) {
     }
   `;
 
+  const toyOpts = {
+    onSelectWord: (text) => {
+      if (state.autoSpeak) speakEnglish(text);
+    },
+  };
+
   const toyMount = root.querySelector('#toy-mount');
   if (c.toy && toyMount) {
-    if (c.toy.type === 'zoom-lens') renderZoomLens(toyMount, c, state.langMode);
-    else if (c.toy.type === 'direction-compass') renderDirectionCompass(toyMount, c, state.langMode);
-    else if (c.toy.type === 'logic-switch') renderLogicSwitch(toyMount, c, state.langMode);
-    else if (c.toy.type === 'context-mixer') renderContextMixer(toyMount, c, state.langMode);
+    if (c.toy.type === 'zoom-lens') renderZoomLens(toyMount, c, state.langMode, toyOpts);
+    else if (c.toy.type === 'direction-compass') renderDirectionCompass(toyMount, c, state.langMode, toyOpts);
+    else if (c.toy.type === 'logic-switch') renderLogicSwitch(toyMount, c, state.langMode, toyOpts);
+    else if (c.toy.type === 'context-mixer') renderContextMixer(toyMount, c, state.langMode, toyOpts);
   } else if (toyMount) {
     toyMount.innerHTML = `<p class="section-sub">该词簇仍处于种子阶段（seed），尚未挂载交互玩具。</p>`;
   }
 
   root.querySelector('#back-to-prev').addEventListener('click', () => navigate('playground'));
+  root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', () => {
+    state.autoSpeak = !state.autoSpeak;
+    renderClusterStudio(root);
+  });
   root.querySelector('#toggle-mastery-btn')?.addEventListener('click', () => {
     const nowDone = toggleMastered(c.id);
     if (nowDone) state.mastered.add(c.id);
     else state.mastered.delete(c.id);
     updateTopStats();
     renderClusterStudio(root);
+  });
+  root.querySelectorAll('[data-compare-idx]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const box = root.querySelector(`#compare-box-${btn.dataset.compareIdx}`);
+      if (!box) return;
+      box.hidden = !box.hidden;
+      btn.classList.toggle('active', !box.hidden);
+    });
   });
   root.querySelectorAll('[data-speak]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
