@@ -1,0 +1,107 @@
+{
+  "id": "stretch",
+  "category": "SD",
+  "ru": "matter-space",
+  "related_rus": ["body", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "stretch",
+    "phonetic": "/stretʃ/",
+    "zh": "拉伸 / 伸展（大词 · 形变锚点）",
+    "en_gloss": "To pull longer or wider without breaking — from rubber bands and warm-up muscles to time and budgets.",
+    "zh_gloss": "材料和身体最常用的“拉长”动词（stretch a rubber band 拉橡皮筋、stretch your legs 伸展双腿）；但受压变扁、弯曲、膨胀和彻底碎裂各有鲜明物理动词。",
+    "example": {
+      "en": "Natural rubber can stretch to five times its resting length and snap back.",
+      "zh": "天然橡胶能被拉长到原本长度的五倍再弹回原样。"
+    }
+  },
+  "micros": [
+    {
+      "word": "compress",
+      "phonetic": "/kəmˈpres/",
+      "level": 2,
+      "zh": "压缩 / 挤紧压扁",
+      "tag": "stretch 的反义 · 体积变小",
+      "en_gloss": "To press or squeeze gas, springs, or digital files into a smaller space.",
+      "zh_gloss": "把弹簧压紧、把羽绒服塞进真空压缩袋、把电脑大文件打包成 ZIP（compressed file 压缩文件）。",
+      "when_to_use": "打包行李压缩衣物、气缸压缩空气、文件压缩。",
+      "when_awkward": "把一根橡皮筋往两头使劲拉长。",
+      "example": {
+        "en": "Steel coil springs compress smoothly under heavy train cars.",
+        "zh": "钢制螺旋弹簧在沉重的火车车厢下平稳压缩。"
+      }
+    },
+    {
+      "word": "bend",
+      "phonetic": "/bend/",
+      "level": 2,
+      "zh": "弯曲 / 折弯（不折断）",
+      "tag": "改变角度 · 柔韧不断",
+      "en_gloss": "To curve a straight rod, branch, or knee without snapping it (past tense: bent).",
+      "zh_gloss": "风吹弯竹子、电工把铜管折弯成 90 度、弯腰弯膝盖（也常比喻“通融一下规矩” bend the rules）。",
+      "when_to_use": "描述竹子随风弯曲、河道拐弯（a bend in the river）。",
+      "when_awkward": "形容玻璃杯掉到瓷砖上摔得粉碎（玻璃不会弯，玻璃会 shatter）。",
+      "example": {
+        "en": "Young bamboo stalks bend nearly to the ground in typhoons without breaking.",
+        "zh": "台风来袭时，年轻的竹竿弯到几乎贴地却不会折断。"
+      }
+    },
+    {
+      "word": "expand",
+      "phonetic": "/ɪkˈspænd/",
+      "level": 2,
+      "zh": "膨胀 / 扩大（热胀冷缩）",
+      "tag": "向四周变大 · 体积扩张",
+      "en_gloss": "To increase in volume, length, or size — like metal rails heating up in summer sun.",
+      "zh_gloss": "物理“热胀冷缩”里的“热胀”就是 **expand**（冷缩是 contract）：所以铁轨接缝和桥梁都要留伸缩缝（expansion joint）！",
+      "when_to_use": "解释热胀冷缩、气球充气变大、公司业务扩张。",
+      "when_awkward": "形容用力把弹簧往里按压变短（那是 compress）。",
+      "example": {
+        "en": "Steel bridge beams expand slightly on scorching summer afternoons.",
+        "zh": "钢制桥梁在炙热的夏日午后会轻微热胀伸长。"
+      }
+    },
+    {
+      "word": "shatter",
+      "phonetic": "/ˈʃætər/",
+      "level": 2,
+      "zh": "粉碎 / 摔成无数碎片",
+      "tag": "脆性崩裂 · 无法复原",
+      "en_gloss": "To break suddenly and violently into dozens of sharp pieces (glass, ice, or dreams).",
+      "zh_gloss": "不是裂成两半（crack），而是“哗啦一声碎成满地玻璃碴”（shatterproof 防碎的；也可比喻希望或纪录被彻底粉碎 shatter a record）。",
+      "when_to_use": "玻璃杯掉在地上摔碎、冰面脆裂、打破世界纪录。",
+      "when_awkward": "形容橡皮泥被捏扁或弹簧被拉长。",
+      "example": {
+        "en": "Frozen glass bottles shatter instantly if boiling water is poured inside.",
+        "zh": "冰冻的玻璃瓶如果直接倒进开水，会瞬间炸裂成碎片。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["material", "space-scale", "light"],
+    "SD": ["measure-ms", "shine"],
+    "FW": ["ms-prep", "ms-shape"],
+    "Others": ["out-of-thin-air"],
+    "notes_zh": "物质受力的五种结局：受压变紧叫 compress，弯而不折叫 bend，拉长延展叫 stretch，四周胀大叫 expand，脆裂成碴叫 shatter。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「挤压收缩 ↔ 拉伸膨胀」与「柔韧可逆 ↔ 永久崩碎」坐标上，定位物质形变的 5 个精准动词。",
+    "prompt_en": "Map physical deformation verbs across direction (compress vs. expand) and reversibility.",
+    "axes": {
+      "x_low_zh": "挤压 / 弯曲 · Squeeze & Bend",
+      "x_high_zh": "拉长 / 膨胀 · Stretch & Grow",
+      "y_low_zh": "柔韧可恢复 · Elastic",
+      "y_high_zh": "剧烈 / 碎裂 · Extreme or Shatter"
+    },
+    "template_en": "Under heavy pressure in the lab, the test bar started to {verb}.",
+    "template_zh": "在实验室的高压测试下，那根测试棒开始{zh_verb}。",
+    "points": [
+      { "word": "compress", "past": "compress", "zh_verb": "受压向内紧缩变短", "x": 16, "y": 24, "tier": "micro", "note_zh": "向内挤紧：体积或长度明显缩小。", "note_en": "Squeezes inward into smaller volume." },
+      { "word": "bend", "past": "bend", "zh_verb": "顺势弯曲改变角度", "x": 30, "y": 54, "tier": "micro", "note_zh": "柔韧形变：弯出弧度但不断裂。", "note_en": "Curves smoothly without snapping." },
+      { "word": "shatter", "past": "shatter", "zh_verb": "达到极限轰然碎成无数片", "x": 20, "y": 90, "tier": "micro", "note_zh": "脆性破坏极限：彻底崩碎无法恢复。", "note_en": "Violent brittle collapse into sharp fragments." },
+      { "word": "stretch", "past": "stretch", "zh_verb": "被拉长延展（通用）", "x": 78, "y": 26, "tier": "macro", "note_zh": "单向拉长：常见于弹性材料与肌肉拉伸。", "note_en": "Pulls longer without breaking." },
+      { "word": "expand", "past": "expand", "zh_verb": "受热或受压向四周膨胀变大", "x": 88, "y": 82, "tier": "micro", "note_zh": "全向扩张：体积与尺寸全面变大。", "note_en": "Grows outward in size or volume." }
+    ]
+  }
+}

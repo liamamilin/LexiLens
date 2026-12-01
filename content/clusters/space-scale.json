@@ -1,0 +1,138 @@
+{
+  "id": "space-scale",
+  "category": "RU",
+  "ru": "matter-space",
+  "related_rus": ["science", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "space",
+    "phonetic": "/speɪs/",
+    "zh": "空间 / 太空（大词 · 尺度锚点）",
+    "en_gloss": "An empty or available area — from room on a desk to outer space between stars.",
+    "zh_gloss": "既能指书桌上“腾出点地方”（make space），也能指头顶浩瀚的“外太空”（outer space），是英文空间尺度的原点大词。",
+    "example": {
+      "en": "Clearing old boxes opened up enough space for a bright reading corner.",
+      "zh": "清理掉旧纸箱后，腾出了足够空间来打造一个明亮的阅读角。"
+    }
+  },
+  "micros": [
+    {
+      "word": "atom",
+      "phonetic": "/ˈætəm/",
+      "level": 2,
+      "zh": "原子（物质微观基石）",
+      "tag": "肉眼不可见 · 十亿分之一米",
+      "en_gloss": "The smallest ordinary unit of a chemical element — carbon, oxygen, or gold.",
+      "zh_gloss": "构成世间万物的最基础积木块：铁原子、碳原子、氢原子（atomic energy 原子能）。",
+      "when_to_use": "科普物质微观结构、比喻极小极基本的一个单元。",
+      "when_awkward": "把一粒肉眼能看见的沙子或灰尘叫 atom ❌。",
+      "example": {
+        "en": "Every water molecule links two hydrogen atoms to one oxygen atom.",
+        "zh": "每一个水分子都把两个氢原子和一个氧原子连在一起。"
+      }
+    },
+    {
+      "word": "grain",
+      "phonetic": "/ɡreɪn/",
+      "level": 2,
+      "zh": "微粒 / 一粒（沙、盐、米）",
+      "tag": "肉眼勉强可见 · 极细小颗粒",
+      "en_gloss": "A single tiny hard seed or speck of sand, salt, sugar, or rice (also wood texture!).",
+      "zh_gloss": "一粒沙（a grain of sand）、一粒盐（a grain of salt）——也指木头的天然纹理（wood grain）或谷物粮食。",
+      "when_to_use": "形容极微小的颗粒、木纹质感、习语 take it with a grain of salt。",
+      "when_awkward": "形容比人还高的大块岩石（那叫 boulder）。",
+      "example": {
+        "en": "A single grain of beach sand holds tiny polished crystals of quartz.",
+        "zh": "仅仅一粒海滩沙子里就藏着微小的抛光石英晶体。"
+      }
+    },
+    {
+      "word": "horizon",
+      "phonetic": "/həˈraɪzən/",
+      "level": 2,
+      "zh": "地平线 / 天际线视野",
+      "tag": "远眺极限 · 也喻指眼界",
+      "en_gloss": "The distant line where Earth's land or sea appears to meet the sky (also 'broaden horizons').",
+      "zh_gloss": "站在海边或草原尽头，天空和大地亲吻的那条线；也常用来比喻“开拓眼界”（broaden your horizons）或“即将发生”（on the horizon）。",
+      "when_to_use": "看日出日落海平线、比喻拓宽人生视野。",
+      "when_awkward": "指头顶正上方的一片云。",
+      "example": {
+        "en": "Sailboats looked like tiny white triangles along the blue horizon.",
+        "zh": "帆船在蔚蓝的天际海平线上看着就像一个个小小的白色三角形。"
+      }
+    },
+    {
+      "word": "universe",
+      "phonetic": "/ˈjuːnɪvɜːrs/",
+      "level": 2,
+      "zh": "宇宙（万事万物总和）",
+      "tag": "最大空间与时间总和",
+      "en_gloss": "All of space, time, galaxies, stars, and matter taken together as one whole.",
+      "zh_gloss": "装下所有星系、黑洞、时间与物质的终极容器（注意前面几乎总是带 the：**the universe**；现代游戏电影还借用为“漫威电影宇宙”）。",
+      "when_to_use": "天文学科普、哲学感叹人类与宇宙的关系。",
+      "when_awkward": "漏掉 the 直接单数光秃秃写 universe is big ❌（必须写 **the universe** ✅）。",
+      "example": {
+        "en": "Telescopes peering deeper into space reveal galaxies formed early in the universe.",
+        "zh": "望远镜向太空深处凝望，揭示出宇宙早期形成的星系。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["light", "material"],
+    "SD": ["shine", "measure-ms", "stretch"],
+    "FW": ["ms-prep", "ms-shape"],
+    "Others": ["out-of-thin-air"],
+    "notes_zh": "从微观到宏观的五级宇宙尺：原子 atom → 沙粒 grain → 空间 space → 地平线 horizon → 宇宙 the universe。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "把缩放滑块从左拉到右，体验从十亿分之一米的「原子（atom）」一路拉远到浩瀚「宇宙（universe）」的尺度震撼。",
+    "prompt_en": "Slide across 26 orders of magnitude: 'atom', 'grain', 'horizon', and 'universe'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "atom",
+        "zh": "原子（微观基石）",
+        "zoom": "0.5× 纳米微观",
+        "sentence_en": "A single gold atom is millions of times narrower than a human hair.",
+        "sentence_zh": "一个金原子比一根人类头发丝还要细上数百万倍。",
+        "zoom_note_zh": "最小物质积木：肉眼与普通光学显微镜都看不见。",
+        "zoom_note_en": "Sub-nanometer building block of elements."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "grain",
+        "zh": "一粒沙（掌心微粒）",
+        "zoom": "1× 肉眼极限",
+        "sentence_en": "She brushed a stubborn grain of salt off the camera lens.",
+        "sentence_zh": "她把镜头上粘着的一粒顽固盐粒轻轻拂掉。",
+        "zoom_note_zh": "人类肉眼刚好看得清的最小日常尺度。",
+        "zoom_note_en": "Smallest everyday speck visible to the naked eye."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "horizon",
+        "zh": "地平线（大地视野极限）",
+        "zoom": "3× 地球曲率",
+        "sentence_en": "An orange full moon rose slowly above the flat desert horizon.",
+        "sentence_zh": "一轮橘红色的满月缓缓升出平坦的沙漠地平线。",
+        "zoom_note_zh": "站在地球表面时，人眼视线能触及的最远边界。",
+        "zoom_note_en": "Farthest visual edge where earth meets sky."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "universe",
+        "zh": "宇宙（万事万物总和）",
+        "zoom": "10× 深空全景",
+        "sentence_en": "Light from distant stars travels billions of years across the expanding universe.",
+        "sentence_zh": "遥远恒星的光芒穿越膨胀的宇宙，历经数十亿年才抵达我们眼前。",
+        "zoom_note_zh": "最大尺度极值：包含一切星系、空间与时间。",
+        "zoom_note_en": "Total expanse of all galaxies, time, and space."
+      }
+    ]
+  }
+}

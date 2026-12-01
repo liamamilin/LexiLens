@@ -78,9 +78,10 @@
     }
   ],
   "links": {
-    "RU": ["wind", "road"],
-    "SD": ["walk"],
-    "FW": ["but"],
+    "RU": ["material", "space-scale", "wind", "road"],
+    "SD": ["shine", "measure-ms", "stretch"],
+    "FW": ["ms-prep", "ms-shape"],
+    "Others": ["out-of-thin-air"],
     "notes_zh": "光线的英文小词全靠两个物理直觉分清：「亮度舒不舒服」×「稳定还是跳动」。"
   },
   "toy": {

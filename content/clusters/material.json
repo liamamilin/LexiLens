@@ -1,0 +1,172 @@
+{
+  "id": "material",
+  "category": "RU",
+  "ru": "matter-space",
+  "related_rus": ["science", "resources"],
+  "status": "evergreen",
+  "macro": {
+    "word": "matter",
+    "phonetic": "/ˈmætər/",
+    "zh": "物质（大词 · 物理存在锚点）",
+    "en_gloss": "Any physical substance that has mass and takes up space — solid, liquid, or gas.",
+    "zh_gloss": "物理学最基础的“物质”大词（不可数；如 dark matter 暗物质、printed matter 印刷品）；在日常与科学中主要按固体、液体、气体和水汽区分。",
+    "example": {
+      "en": "Every drop of rain and grain of sand is made of ordinary matter.",
+      "zh": "每一滴雨水和每一粒沙子都是由普通物质构成的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "solid",
+      "phonetic": "/ˈsɑːlɪd/",
+      "level": 2,
+      "zh": "固体 / 坚固结实的",
+      "tag": "形态固定 · 不可压缩",
+      "en_gloss": "Firm and stable in shape — neither liquid nor gas (also means 'reliable' like a solid plan).",
+      "zh_gloss": "冰块、钢铁、岩石等有固定形状和体积的“固体”（也常夸人靠谱 a solid friend 或方案扎实）。",
+      "when_to_use": "区分固液气三态、夸奖结构结实或论据扎实。",
+      "when_awkward": "形容倒进杯子里会流动的水或牛奶。",
+      "example": {
+        "en": "Lake water turns completely solid once deep winter freezes the surface.",
+        "zh": "深冬封冻湖面后，湖水就会变成完全坚硬的固体。"
+      }
+    },
+    {
+      "word": "liquid",
+      "phonetic": "/ˈlɪkwɪd/",
+      "level": 2,
+      "zh": "液体 / 液态的",
+      "tag": "随容器变形 · 自由流动",
+      "en_gloss": "A flowing substance like water or oil that takes the shape of its container.",
+      "zh_gloss": "机场安检牌上写着 **Liquids**（随身携带液体不得超过 100 毫升），金融里还喻指“随时能变现的流动资产（liquid assets）”。",
+      "when_to_use": "机场安检液体规定、物理状态转换、金融流动性。",
+      "when_awkward": "形容空气里的氧气或屋顶上的砖瓦。",
+      "example": {
+        "en": "Airport security limits carry-on liquid bottles to 100 milliliters each.",
+        "zh": "机场安检规定随身携带的液体瓶每瓶不得超过 100 毫升。"
+      }
+    },
+    {
+      "word": "gas",
+      "phonetic": "/ɡæs/",
+      "level": 2,
+      "zh": "气体（注意美式口语也指汽油）",
+      "tag": "无固定形状 · 弥漫充满空间",
+      "en_gloss": "An air-like substance with no fixed shape or volume that expands to fill any space.",
+      "zh_gloss": "物理课上指氦气、二氧化碳等“气体”；但美式日常开车说 **get gas / gas station** 指“汽油”，千万别看上下文错意！",
+      "when_to_use": "科普大气成分（greenhouse gas 温室气体）、美式开车加油。",
+      "when_awkward": "在英式英语里去加油站说 gas（英式叫 petrol）。",
+      "example": {
+        "en": "Helium is a light gas that lifts weather balloons miles into the sky.",
+        "zh": "氦气是一种轻质气体，能把气象气球托举到数英里高的天空。"
+      }
+    },
+    {
+      "word": "vapor",
+      "phonetic": "/ˈveɪpər/",
+      "level": 3,
+      "zh": "水汽 / 蒸汽薄雾",
+      "tag": "液态蒸发而来 · 肉眼可见或隐形水汽",
+      "en_gloss": "Tiny suspended drops or invisible gas diffused from a substance normally liquid at room temperature.",
+      "zh_gloss": "水在常温下蒸发散在空气里的 **water vapor**（水蒸气，区别于烧开水壶嘴喷出的滚烫白色 steam）。",
+      "when_to_use": "气象科普大气水汽、解释云雾凝结来源。",
+      "when_awkward": "形容电热水壶沸腾喷出的滚烫蒸汽（水壶喷出的是 steam ✅）。",
+      "example": {
+        "en": "Warm ocean air holds far more water vapor than cold winter air.",
+        "zh": "温暖的海风比寒冷的冬日空气能容纳多得多的水汽。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["light", "space-scale"],
+    "SD": ["shine", "measure-ms", "stretch"],
+    "FW": ["ms-prep", "ms-shape"],
+    "Others": ["out-of-thin-air"],
+    "notes_zh": "物质存在形态一线排开：有形坚硬是 solid，流动顺滑是 liquid，弥漫扩散是 gas，常温蒸发的水汽是 vapor，统称 matter。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换物质物理状态频道，感受「物质（matter）」如何在固体、液体、水汽与气体之间改变流动性与分子松紧。",
+    "prompt_en": "Switch physical-state channels to contrast 'solid', 'liquid', 'vapor', 'gas', and 'matter'.",
+    "base_intent_zh": "核心对象：物质存在的物理形态",
+    "base_intent_en": "Core Subject: Physical states of matter",
+    "meters": {
+      "a_zh": "流动性 Fluidity",
+      "a_en": "Fluidity",
+      "b_zh": "弥散隐形度 Dispersion",
+      "b_en": "Dispersion"
+    },
+    "channels": [
+      {
+        "id": "solid",
+        "label_zh": "形态 · 坚硬固体",
+        "label_en": "Solid State",
+        "word": "solid",
+        "tier": "micro",
+        "warmth": 8,
+        "formality": 10,
+        "prompt_q_en": "State: Fixed shape & tight lattice",
+        "reply_en": "Granite stays completely solid even under immense mountain weight.",
+        "reply_zh": "哪怕承受巨大山体重量，花岗岩依然保持完全坚硬的固体形态。",
+        "tip_zh": "流动性最低、形状最固定：分子紧紧锁在一起。",
+        "tip_en": "Zero fluidity — fixed shape and tight structure."
+      },
+      {
+        "id": "liquid",
+        "label_zh": "形态 · 流动液体",
+        "label_en": "Liquid State",
+        "word": "liquid",
+        "tier": "micro",
+        "warmth": 64,
+        "formality": 25,
+        "prompt_q_en": "State: Flows to fit any container",
+        "reply_en": "Warm honey pours slowly, yet it is still a true liquid.",
+        "reply_zh": "温热的蜂蜜倒起来很慢，但它依然是货真价实的液体。",
+        "tip_zh": "体积不变，但顺着容器自由流动变形。",
+        "tip_en": "Fixed volume, adapts smoothly to any container."
+      },
+      {
+        "id": "matter",
+        "label_zh": "基准 · 物质总称",
+        "label_en": "Plain Matter",
+        "word": "matter",
+        "tier": "macro",
+        "warmth": 50,
+        "formality": 50,
+        "prompt_q_en": "State: Physical substance overall",
+        "reply_en": "Heating or cooling matter changes how tightly its molecules pack together.",
+        "reply_zh": "加热或冷却物质会改变其分子排列的紧密程度。",
+        "tip_zh": "物理学总纲大词：涵盖固液气一切有质量的存在。",
+        "tip_en": "Universal scientific umbrella for all physical substance."
+      },
+      {
+        "id": "vapor",
+        "label_zh": "水汽 · 蒸发微雾",
+        "label_en": "Water Vapor",
+        "word": "vapor",
+        "tier": "micro",
+        "warmth": 84,
+        "formality": 78,
+        "prompt_q_en": "State: Evaporated moisture in air",
+        "reply_en": "Invisible water vapor rises from sunlit leaves all afternoon.",
+        "reply_zh": "整个下午，看不见的水汽不断从晒着太阳的树叶上升腾。",
+        "tip_zh": "由液态挥发而来，遇冷很快又能凝结成露珠或云。",
+        "tip_en": "Evaporated gas phase that readily condenses back to mist."
+      },
+      {
+        "id": "gas",
+        "label_zh": "气态 · 自由弥散",
+        "label_en": "Gas State",
+        "word": "gas",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 95,
+        "prompt_q_en": "State: Expands freely into space",
+        "reply_en": "Every gas expands rapidly to fill the entire volume of a room.",
+        "reply_zh": "任何气体都会迅速膨胀扩散，充满整个房间的空间。",
+        "tip_zh": "流动性与弥散度满分：无固定形状也无固定体积。",
+        "tip_en": "Maximum dispersion — fills every corner of any container."
+      }
+    ]
+  }
+}

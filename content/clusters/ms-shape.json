@@ -1,0 +1,146 @@
+{
+  "id": "ms-shape",
+  "category": "FW",
+  "ru": "matter-space",
+  "related_rus": ["science", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "clear / solid",
+    "phonetic": "/klɪr · ˈsɑːlɪd/",
+    "zh": "透亮 / 实心（大词 · 物理属性锚点）",
+    "en_gloss": "Basic everyday words for see-through or firm objects — replaced by sharper physical adjectives in design and science.",
+    "zh_gloss": "描述物体质地时，日常只会说 clear / solid / heavy；换成下面四个物理属性词，选材料、看产品说明瞬间精准。",
+    "example": {
+      "en": "Clear glass lets daylight in, while solid oak blocks street noise.",
+      "zh": "透明玻璃能把日光引进来，而实心橡木能挡住街道噪音。"
+    }
+  },
+  "micros": [
+    {
+      "word": "transparent",
+      "phonetic": "/trænsˈperənt/",
+      "level": 2,
+      "zh": "透明的（光线与视线直透）",
+      "tag": "清晰看见对面 · 也喻指“公开透明”",
+      "en_gloss": "Allowing light and clear images to pass straight through — also used for open, honest governance.",
+      "zh_gloss": "和 clear 相比更科学、更正式：能看清玻璃后面物体的才叫 **transparent**（如果是半透明磨砂玻璃，叫 translucent）；商业和政治里也指“账目公开透明”。",
+      "when_to_use": "光学镜片、透明包装盒、要求决策过程公开透明。",
+      "when_awkward": "形容一块一点光都透不过去的黑色铁板（铁板是 opaque）。",
+      "example": {
+        "en": "Museum display cases use ultra-clear, transparent glass to stop reflections.",
+        "zh": "博物馆展柜采用超白透明玻璃来消除反光。"
+      }
+    },
+    {
+      "word": "opaque",
+      "phonetic": "/oʊˈpeɪk/",
+      "level": 3,
+      "zh": "不透明的 / 晦涩难懂的",
+      "tag": "transparent 的反义 · 光线完全进不去",
+      "en_gloss": "Not letting any light pass through at all — also used for dense, hard-to-read writing.",
+      "zh_gloss": "注意读音 **/oʊˈpeɪk/**！陶瓷杯、黑窗帘、木门把光线彻底挡在外面；也可吐槽一份财报或合同写得“云里雾里、不透明”（opaque terms）。",
+      "when_to_use": "遮光窗帘、不透光药瓶、批评晦涩不透明的制度。",
+      "when_awkward": "形容一池一眼能见底的清澈泉水。",
+      "example": {
+        "en": "Store olive oil in dark, opaque glass bottles so sunlight doesn't spoil it.",
+        "zh": "把橄榄油装在不透光的深色玻璃瓶里，以免阳光晒坏。"
+      }
+    },
+    {
+      "word": "hollow",
+      "phonetic": "/ˈhɑːloʊ/",
+      "level": 2,
+      "zh": "空心的 / 中空的",
+      "tag": "外实内空 · 敲起来咚咚响",
+      "en_gloss": "Having an empty space inside rather than being solid all the way through (like bamboo or a bell).",
+      "zh_gloss": "竹子、吸管、羽毛管、空心砖——外表看着结实，里面却是空的（所以轻又耐弯；也可比喻“空洞的承诺” hollow promise）。",
+      "when_to_use": "解释鸟骨中空减轻飞行重量、竹竿中空结构。",
+      "when_awkward": "形容一块实打实的实心铅块或花岗岩。",
+      "example": {
+        "en": "Birds evolved hollow bones that stay remarkably strong without weighing them down.",
+        "zh": "鸟类演化出了中空骨骼，既极其坚固又不会拖累体重。"
+      }
+    },
+    {
+      "word": "dense",
+      "phonetic": "/dens/",
+      "level": 2,
+      "zh": "致密的 / 浓密的（密度极高）",
+      "tag": "tightly packed · 沉重或密不透风",
+      "en_gloss": "Closely packed together with very little empty space — heavy iron, thick fog, or crowded cities.",
+      "zh_gloss": "分子或事物挤得水泄不通：铁比木头密度大（dense）、浓雾（dense fog）、密林（dense forest）、人口稠密的城市（dense city）。",
+      "when_to_use": "物理密度对比、浓雾森林描写、文章信息密度高（dense prose）。",
+      "when_awkward": "形容蓬松轻飘飘的棉花糖或稀疏的草原。",
+      "example": {
+        "en": "Ironwood is so dense that a fresh block sinks straight to the bottom of a pond.",
+        "zh": "铁木密度极高，一块新砍的木头扔进池塘会直接沉底。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["material", "light", "space-scale"],
+    "SD": ["shine", "measure-ms", "stretch"],
+    "FW": ["ms-prep"],
+    "Others": ["out-of-thin-air"],
+    "notes_zh": "物理材质四大属性：光线直透叫 transparent，彻底挡光叫 opaque，外实内空叫 hollow，挤得严严实实叫 dense。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动物体属性开关，分清“透明（transparent）”“不透光（opaque）”“中空（hollow）”和“致密（dense）”。",
+    "prompt_en": "Flip between 'transparent', 'opaque', 'hollow', and 'dense' to describe physical structure.",
+    "scenarios": [
+      {
+        "ru": "matter-space",
+        "ru_zh": "材质属性 · 光线与内部结构",
+        "clause_a_en": "Choose the physical adjective that reveals what's inside:",
+        "clause_a_zh": "看清光线能否穿透、内部是空还是满：",
+        "switches": [
+          {
+            "word": "transparent",
+            "tier": "micro",
+            "clause_b_en": "Pure quartz stays completely transparent so laser beams pass straight through.",
+            "clause_b_zh": "纯石英保持完全透明，激光束可以笔直穿透。",
+            "tilt": -45,
+            "relation_zh": "完全透光（transparent）",
+            "relation_en": "See-Through",
+            "nuance_zh": "光线与视线无障碍穿透，也常比喻信息公开。",
+            "nuance_en": "Lets light and clear vision pass right through."
+          },
+          {
+            "word": "opaque",
+            "tier": "micro",
+            "clause_b_en": "Heavy wool theater curtains are completely opaque, blocking noon sun.",
+            "clause_b_zh": "厚重的羊毛剧院幕布完全不透光（opaque），能挡住正午烈日。",
+            "tilt": -12,
+            "relation_zh": "完全挡光（opaque）",
+            "relation_en": "Blocks All Light",
+            "nuance_zh": "transparent 的反义词：一点光都透不过去。",
+            "nuance_en": "Opposite of transparent — zero light gets through."
+          },
+          {
+            "word": "hollow",
+            "tier": "micro",
+            "clause_b_en": "Bamboo stems are hollow inside, giving them high strength at half the weight.",
+            "clause_b_zh": "竹竿内部是中空的（hollow），以一半的重量实现了极高强度。",
+            "tilt": 25,
+            "relation_zh": "外实内空（hollow）",
+            "relation_en": "Empty Core",
+            "nuance_zh": "结构轻量化的秘密，也是“空洞承诺”的喻体。",
+            "nuance_en": "Empty interior cavity inside a solid shell."
+          },
+          {
+            "word": "dense",
+            "tier": "micro",
+            "clause_b_en": "Lead is so dense that a small brick feels startlingly heavy in your hand.",
+            "clause_b_zh": "铅的密度极高（dense），小小一块拿在手里却沉得惊人。",
+            "tilt": 58,
+            "relation_zh": "紧密沉重（dense）",
+            "relation_en": "Tightly Packed",
+            "nuance_zh": "既形容物质密度大，也形容浓雾、密林和人口稠密。",
+            "nuance_en": "High mass per volume — also thick fog or crowds."
+          }
+        ]
+      }
+    ]
+  }
+}

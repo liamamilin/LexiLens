@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 219,
+  "total_clusters": 227,
   "total_rus": 25,
   "clusters": [
     {
@@ -292,6 +292,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "material",
+      "file": "material.json",
+      "category": "RU",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "matter",
+      "toy": "context-mixer"
+    },
+    {
       "id": "meal",
       "file": "meal.json",
       "category": "RU",
@@ -559,6 +568,15 @@
       "ru": "agriculture",
       "status": "evergreen",
       "macro": "soil",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "space-scale",
+      "file": "space-scale.json",
+      "category": "RU",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "space",
       "toy": "zoom-lens"
     },
     {
@@ -1084,6 +1102,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "measure-ms",
+      "file": "measure-ms.json",
+      "category": "SD",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "measure",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "meet",
       "file": "meet.json",
       "category": "SD",
@@ -1255,6 +1282,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "shine",
+      "file": "shine.json",
+      "category": "SD",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "shine",
+      "toy": "direction-compass"
+    },
+    {
       "id": "sick",
       "file": "sick.json",
       "category": "SD",
@@ -1279,6 +1315,15 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "speak",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "stretch",
+      "file": "stretch.json",
+      "category": "SD",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "stretch",
       "toy": "direction-compass"
     },
     {
@@ -1651,6 +1696,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "ms-prep",
+      "file": "ms-prep.json",
+      "category": "FW",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "through / beyond / toward / throughout",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "ms-shape",
+      "file": "ms-shape.json",
+      "category": "FW",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "clear / solid",
+      "toy": "logic-switch"
+    },
+    {
       "id": "rel-prep",
       "file": "rel-prep.json",
       "category": "FW",
@@ -1900,6 +1963,15 @@
       "ru": "work",
       "status": "evergreen",
       "macro": "busy",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "out-of-thin-air",
+      "file": "out-of-thin-air.json",
+      "category": "Others",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "suddenly",
       "toy": "context-mixer"
     },
     {

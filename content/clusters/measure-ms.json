@@ -1,0 +1,138 @@
+{
+  "id": "measure-ms",
+  "category": "SD",
+  "ru": "matter-space",
+  "related_rus": ["science", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "measure",
+    "phonetic": "/ˈmeʒər/",
+    "zh": "测量 / 衡量（大词 · 量化锚点）",
+    "en_gloss": "To find the exact size, length, weight, or duration of something using a standard unit.",
+    "zh_gloss": "拿尺子量尺寸、用表计时、甚至“衡量进步”（measure progress）最通用的动词；但估摸大概、上秤称重、仪表读数和数学推算各有专词。",
+    "example": {
+      "en": "Measure the doorframe twice before sawing a single piece of oak.",
+      "zh": "锯任何一块橡木之前，先量两遍门框尺寸。"
+    }
+  },
+  "micros": [
+    {
+      "word": "estimate",
+      "phonetic": "/ˈestɪmeɪt/",
+      "level": 2,
+      "zh": "估算 / 大致估计",
+      "tag": "不用精密工具 · 心算大致区间",
+      "en_gloss": "To make an informed rough calculation without measuring every detail exactly.",
+      "zh_gloss": "装修报价单（estimate）、粗算一下人数或山路还剩多远——不追求小数点后两位，只求快速给出靠谱的大致数量。",
+      "when_to_use": "估算工期预算、目测房间面积、看人群大概有多少。",
+      "when_awkward": "把化学实验里用精密天平称出 0.001 克叫 estimate。",
+      "example": {
+        "en": "Astronomers estimate that our galaxy holds over a hundred billion stars.",
+        "zh": "天文学家估算我们的银河系拥有超过一千亿颗恒星。"
+      }
+    },
+    {
+      "word": "weigh",
+      "phonetic": "/weɪ/",
+      "level": 2,
+      "zh": "称重 / 权衡利弊",
+      "tag": "上秤看克数 · 也指“掂量轻重”",
+      "en_gloss": "To find how heavy something is on a scale — or carefully compare pros and cons ('weigh options').",
+      "zh_gloss": "既指去邮局寄包裹上秤称有多重（weigh 5 pounds），也极常用来比喻做决定前“权衡利弊”（weigh the options）。",
+      "when_to_use": "机场托运行李称重、做饭称面粉克数、权衡两份 offer。",
+      "when_awkward": "拿卷尺量一张桌子的长度（长度用 measure）。",
+      "example": {
+        "en": "Bakers weigh flour on a digital scale instead of scooping by volume.",
+        "zh": "面包师用电子秤称量面粉，而不是按体积舀取。"
+      }
+    },
+    {
+      "word": "gauge",
+      "phonetic": "/ɡeɪdʒ/",
+      "level": 3,
+      "zh": "测度 / 仪表读数 / 摸清判断",
+      "tag": "注意拼写 g-a-u-g-e · 读 /ɡeɪdʒ/",
+      "en_gloss": "To check a pressure, thickness, or fuel meter — or read people's mood and reaction.",
+      "zh_gloss": "名词指胎压表、油表、铁路轨距（track gauge）；做动词既可测厚度压力，也常指“察言观色摸清反应”（gauge the crowd's reaction）。",
+      "when_to_use": "检查胎压（pressure gauge）、试探观众或客户反应。",
+      "when_awkward": "把 25 × 48 这种纯算数乘法说成 gauge。",
+      "example": {
+        "en": "Pilots glance at fuel gauges before every short-hop takeoff.",
+        "zh": "飞行员每次短途起飞前都会扫一眼燃油表。"
+      }
+    },
+    {
+      "word": "calculate",
+      "phonetic": "/ˈkælkjuleɪt/",
+      "level": 2,
+      "zh": "精确计算（用公式/算力）",
+      "tag": "严谨数学推演 · 非猜非量",
+      "en_gloss": "To determine an exact number mathematically from known formulas and measurements.",
+      "zh_gloss": "不再靠眼睛估或拿尺子直接量，而是拿已知的半径、速度、税率代入公式“精确算出答案”（calculator 计算器）。",
+      "when_to_use": "计算轨道倾角、算出房贷月供、化学配比计算。",
+      "when_awkward": "拿皮尺量腰围（量腰围直接 measure ✅）。",
+      "example": {
+        "en": "Navigators calculate ship speed by timing distance between coastal beacons.",
+        "zh": "航海员通过计算海岸灯标之间的航行时间来推算船速。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["space-scale", "material", "light"],
+    "SD": ["stretch", "shine"],
+    "FW": ["ms-prep", "ms-shape"],
+    "Others": ["out-of-thin-air"],
+    "notes_zh": "量化世界的四级精度：大致心算叫 estimate，拿秤称重叫 weigh，尺表实测叫 measure / gauge，代入公式精确推算叫 calculate。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动精度放大镜，看人类如何从「粗略估算（estimate）」走到「实物测量（measure）」「仪表校准（gauge）」与「公式精算（calculate）」。",
+    "prompt_en": "Slide across precision: 'estimate', 'measure', 'gauge', and 'calculate'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "estimate",
+        "zh": "粗略估算（无需工具）",
+        "zoom": "0.5× 大致估摸",
+        "sentence_en": "Hikers estimate remaining daylight by holding fingers above the western ridge.",
+        "sentence_zh": "徒步者通过把手指比在西边山脊上方来估算剩下的白天时间。",
+        "zoom_note_zh": "最快给出大概范围，不追求小数点。",
+        "zoom_note_en": "Quick ballpark figure without precision tools."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "measure",
+        "zh": "实物测量（尺表基准）",
+        "zoom": "1× 刻度实测",
+        "sentence_en": "Carpenters measure every beam to the millimeter before cutting joints.",
+        "sentence_zh": "木匠切割榫卯前，会把每根木梁都精确测量到毫米。",
+        "zoom_note_zh": "拿标准尺或计时器直接量出客观数值。",
+        "zoom_note_en": "Direct physical reading against a standard scale."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "gauge",
+        "zh": "仪表测度 / 摸清状态",
+        "zoom": "3× 仪表校准",
+        "sentence_en": "Engineers gauge pipe pressure every hour to prevent winter bursts.",
+        "sentence_zh": "工程师每小时监测一次管道压力以防冬季爆管。",
+        "zoom_note_zh": "读取压力、厚度、轨距或试探真实状态。",
+        "zoom_note_en": "Reads pressure, thickness, or subtle shifts."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "calculate",
+        "zh": "精确计算（公式推演）",
+        "zoom": "10× 数学精算",
+        "sentence_en": "Orbital teams calculate fuel burn down to the tenth of a second.",
+        "sentence_zh": "航天轨道团队把燃料燃烧时间精确计算到十分之一秒。",
+        "zoom_note_zh": "最高数值精度：用公式和算力推导出确切答案。",
+        "zoom_note_en": "Highest mathematical precision from formulas."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "shine",
+  "category": "SD",
+  "ru": "matter-space",
+  "related_rus": ["climate", "culture-arts"],
+  "status": "evergreen",
+  "macro": {
+    "word": "shine",
+    "phonetic": "/ʃaɪn/",
+    "zh": "发光 / 照耀（大词 · 光学动作锚点）",
+    "en_gloss": "To give off bright, steady light — or polish a surface until it catches light.",
+    "zh_gloss": "形容太阳、星星、手电筒发光最通用的动词（过去式 shone）；但星光眨眼、水面波光、珠宝碎闪和光影黯淡各有绝美画面词。",
+    "example": {
+      "en": "Brass door handles shine brightly after a quick polish.",
+      "zh": "黄铜门把手稍微擦亮一下就闪闪发光。"
+    }
+  },
+  "micros": [
+    {
+      "word": "sparkle",
+      "phonetic": "/ˈspɑːrkəl/",
+      "level": 2,
+      "zh": "闪耀星芒 / 晶莹闪烁",
+      "tag": "碎亮跳动 · 阳光下的海面、钻石、笑容",
+      "en_gloss": "To shine with tiny, lively flashes of bright light — like sunlight on ripples or snow.",
+      "zh_gloss": "像阳光洒在干净的海面、刚落下的雪粒或眼睛里的笑意那样，冒出无数颗灵动的小亮点（sparkling water 气泡水也是它！）。",
+      "when_to_use": "阳光下波光粼粼、眼睛闪闪发亮、香槟或气泡水。",
+      "when_awkward": "形容阴暗隧道里一盏快坏掉的发暗黄灯泡。",
+      "example": {
+        "en": "Fresh snow crystals sparkle like crushed glass under crisp morning sun.",
+        "zh": "新鲜的雪晶在清冽的晨光下像碎玻璃一样晶莹闪烁。"
+      }
+    },
+    {
+      "word": "shimmer",
+      "phonetic": "/ˈʃɪmər/",
+      "level": 3,
+      "zh": "泛起微光波纹 / 朦胧晃动光影",
+      "tag": "柔美流动 · 丝绸、月光水面、热浪",
+      "en_gloss": "To shine with a soft, wavering, silky light that trembles gently across a surface.",
+      "zh_gloss": "比 sparkle 更柔和、更像丝绸或水波一样轻轻荡漾（如夏夜月光照在湖面、柏油路夏天升腾的热浪空气）。",
+      "when_to_use": "月光下轻轻晃动的水面、丝绸裙摆反光、远方热浪扭曲。",
+      "when_awkward": "形容激光笔射出的一条死死不动的红线。",
+      "example": {
+        "en": "Silver moonlight shimmered gently across the quiet harbor ripples.",
+        "zh": "银色的月光在宁静海港的涟漪上轻轻荡漾闪动。"
+      }
+    },
+    {
+      "word": "reflect",
+      "phonetic": "/rɪˈflekt/",
+      "level": 2,
+      "zh": "反射 / 倒映（镜面成像）",
+      "tag": "光学反弹 · 也喻指“深思反省”",
+      "en_gloss": "To bounce light, heat, or an image back from a smooth surface — or think quietly about past events.",
+      "zh_gloss": "镜子、平静湖面和白雪把光或影子“原样照回来”（reflection 倒影/反思）；高阶阅读里极常考“反映出……（reflect a trend）”。",
+      "when_to_use": "湖面映出雪山倒影、浅色屋顶反射太阳热量、静下来反思。",
+      "when_awkward": "形容太阳自己主动向外发光（太阳是 emit / shine，镜子才是 reflect）。",
+      "example": {
+        "en": "Still morning lakes reflect pine peaks like a flawless sheet of glass.",
+        "zh": "清晨平静的湖面像一面无瑕的玻璃一样倒映出松林山峰。"
+      }
+    },
+    {
+      "word": "fade",
+      "phonetic": "/feɪd/",
+      "level": 2,
+      "zh": "褪色 / 逐渐黯淡消失",
+      "tag": "shine 的反面 · 光线或记忆变淡",
+      "en_gloss": "To slowly lose brightness, color, sound, or strength until disappearing.",
+      "zh_gloss": "晚霞慢慢暗下去、牛仔裤洗久了泛白褪色、音乐渐渐淡出（fade out）、旧记忆逐渐模糊。",
+      "when_to_use": "日落后天光暗下、晒褪色的窗帘、声音渐弱。",
+      "when_awkward": "形容探照灯突然一瞬间“啪”地全部打开。",
+      "example": {
+        "en": "Pink sunset colors began to fade into deep indigo above the hills.",
+        "zh": "山峦上空的粉色晚霞开始渐渐褪色，融入深靛蓝的夜色。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["light", "material", "space-scale"],
+    "SD": ["measure-ms", "stretch"],
+    "FW": ["ms-prep", "ms-shape"],
+    "Others": ["out-of-thin-air"],
+    "notes_zh": "光影动作五连拍：渐暗退场叫 fade，镜面照回叫 reflect，稳定发亮叫 shine，柔波轻荡叫 shimmer，碎亮闪烁叫 sparkle。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「黯淡退去 ↔ 明亮耀眼」与「平稳/镜面 ↔ 灵动碎闪」坐标上，定位光学与光影动作的 5 个动词。",
+    "prompt_en": "Map light-action verbs across brightness (fade vs. sparkle) and motion (still vs. lively).",
+    "axes": {
+      "x_low_zh": "黯淡 / 被动 · Dim or Bounce",
+      "x_high_zh": "明亮 / 闪耀 · Bright & Radiant",
+      "y_low_zh": "平稳 / 柔缓 · Steady & Soft",
+      "y_high_zh": "灵动 / 碎闪 · Lively & Sharp"
+    },
+    "template_en": "As evening fell over the harbor, the water surface began to {verb}.",
+    "template_zh": "当夜幕降临海港时，水面开始{zh_verb}。",
+    "points": [
+      { "word": "fade", "past": "fade", "zh_verb": "随着天黑渐渐黯淡下去", "x": 14, "y": 20, "tier": "micro", "note_zh": "亮度持续下降，直到隐入夜色。", "note_en": "Steadily loses light and color." },
+      { "word": "reflect", "past": "reflect", "zh_verb": "像镜子般清晰倒映岸边灯光", "x": 28, "y": 72, "tier": "micro", "note_zh": "自己不发光，却把光线和倒影准确照回来。", "note_en": "Mirrors incoming light cleanly." },
+      { "word": "shine", "past": "shine", "zh_verb": "泛起明亮的光泽（通用）", "x": 64, "y": 46, "tier": "macro", "note_zh": "发光大词：稳定、直接、明亮。", "note_en": "Steady, clear brightness." },
+      { "word": "shimmer", "past": "shimmer", "zh_verb": "随着水波泛起柔和的丝绸微光", "x": 74, "y": 22, "tier": "micro", "note_zh": "柔美晃动：像月光在涟漪上轻颤。", "note_en": "Soft, silky wavering light." },
+      { "word": "sparkle", "past": "sparkle", "zh_verb": "跳跃着碎银般的晶莹星芒", "x": 90, "y": 88, "tier": "micro", "note_zh": "最灵动闪耀：无数明亮小光点此起彼伏。", "note_en": "Lively, crisp flashes of tiny bright points." }
+    ]
+  }
+}

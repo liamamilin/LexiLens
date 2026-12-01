@@ -1,0 +1,172 @@
+{
+  "id": "out-of-thin-air",
+  "category": "Others",
+  "ru": "matter-space",
+  "related_rus": ["language", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "suddenly",
+    "phonetic": "/ˈsʌdənli/",
+    "zh": "突然 / 固定不变（大词 · 物理隐喻锚点）",
+    "en_gloss": "Quickly and unexpectedly — plain and clear, while English loves vivid matter-and-space idioms for surprise, permanence, and rarity.",
+    "zh_gloss": "英文日常表达“凭空冒出”“板上钉钉”“冰山一角”“千载难逢”时，全是从空气、石头、冰山和月亮借来的物理画面词！",
+    "example": {
+      "en": "The solution suddenly appeared right before the deadline.",
+      "zh": "解决方案在截止日期前突然冒了出来。"
+    }
+  },
+  "micros": [
+    {
+      "word": "out of thin air",
+      "phonetic": "/aʊt əv θɪn er/",
+      "level": 2,
+      "zh": "凭空出现 / 无中生有",
+      "tag": "从稀薄空气里变出来 · 极度惊喜或质疑",
+      "en_gloss": "Appearing or disappearing mysteriously as if from nowhere ('vanished into thin air').",
+      "zh_gloss": "魔术师变鸽子、或预算突然多出十万块：就像从稀薄的空气里直接抓出来一样（消失则说 vanish into thin air！）。",
+      "when_to_use": "惊叹灵感或方案凭空冒出、质疑“你不能凭空捏造数据”。",
+      "when_awkward": "经过半年一步步规划按期交付的普通工程。",
+      "example": {
+        "en": "You can't pull reliable statistics out of thin air — show the survey data.",
+        "zh": "你不能凭空编出靠谱的统计数字——把调查数据拿出来。"
+      }
+    },
+    {
+      "word": "set in stone",
+      "phonetic": "/set ɪn stoʊn/",
+      "level": 2,
+      "zh": "刻在石头上 / 板上钉钉不可更改",
+      "tag": "常用于否定 · Nothing is set in stone",
+      "en_gloss": "Permanent and impossible to change — most often heard in 'Nothing is set in stone yet'.",
+      "zh_gloss": "职场高频金句！刻进花岗岩就改不了了，所以开会讨论草案时大家常说 **Nothing is set in stone yet**（目前一切都还没拍死，还能商量调整）。",
+      "when_to_use": "发初步方案给同事时安慰大家“还没定死，欢迎提意见”。",
+      "when_awkward": "形容每天都在实时波动的股票价格。",
+      "example": {
+        "en": "Our travel dates aren't set in stone yet, so feel free to suggest alternatives.",
+        "zh": "我们的出行日期还没完全定死，欢迎随时提替代方案。"
+      }
+    },
+    {
+      "word": "tip of the iceberg",
+      "phonetic": "/tɪp əv ðə ˈaɪsbɜːrɡ/",
+      "level": 2,
+      "zh": "冰山一角",
+      "tag": "露出水面的 10% · 水下还有 90%",
+      "en_gloss": "Only a tiny visible hint of a much larger hidden problem or achievement.",
+      "zh_gloss": "物理学上冰山只有约十分之一露在海面以上——用来提醒大家“你看到的麻烦（或冰山下的海量工作），只是露出来的冰山一角”。",
+      "when_to_use": "指出已知漏洞只是表面现象、或成果背后有大量隐形积累。",
+      "when_awkward": "形容一件已经摆在明面上、再无任何隐藏细节的小事。",
+      "example": {
+        "en": "These three delayed shipments are just the tip of the iceberg at the port.",
+        "zh": "这三批延误的货物只是港口积压问题的冰山一角。"
+      }
+    },
+    {
+      "word": "once in a blue moon",
+      "phonetic": "/wʌns ɪn ə bluː muːn/",
+      "level": 2,
+      "zh": "千载难逢 / 极罕见地偶尔一次",
+      "tag": "天文罕见现象 · 比 rarely 生动十倍",
+      "en_gloss": "Very rarely — roughly as uncommon as seeing two full moons inside one calendar month.",
+      "zh_gloss": "“蓝月亮”指一个月里难得出现两次满月，后来成了英文里最诗意的“极少极罕见”（I eat fast food once in a blue moon 我极少吃快餐）。",
+      "when_to_use": "聊自己极少做某事、或感叹某天象/机会极其罕见。",
+      "when_awkward": "形容每天早上都会发生的日出或刷牙。",
+      "example": {
+        "en": "We live in different cities now, so we only catch up in person once in a blue moon.",
+        "zh": "我们现在住在不同城市，所以极少能线下碰面叙旧。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["material", "space-scale", "light"],
+    "SD": ["shine", "measure-ms", "stretch"],
+    "FW": ["ms-prep", "ms-shape"],
+    "Others": ["stand-the-test-of-time", "yes"],
+    "notes_zh": "物理与时空借来的四大金句：凭空出现叫 out of thin air，不可更改叫 set in stone，冰山一角叫 tip of the iceberg，极罕见叫 once in a blue moon。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同物理隐喻场景，把平淡的 suddenly / rarely / fixed 换成地道又好记的时空习语。",
+    "prompt_en": "Switch physical-metaphor moments to pick 'out of thin air', 'set in stone', 'tip of the iceberg', or 'once in a blue moon'.",
+    "base_intent_zh": "核心意图：用物质与时空意象强调突发、定局、隐藏或罕见",
+    "base_intent_en": "Core Intent: Vivid matter-and-space idioms",
+    "meters": {
+      "a_zh": "持久/体量感 Permanence & Scale",
+      "a_en": "Permanence & Scale",
+      "b_zh": "画面惊奇度 Vividness",
+      "b_en": "Vividness"
+    },
+    "channels": [
+      {
+        "id": "suddenly",
+        "label_zh": "基准 · 普通突然",
+        "label_en": "Plain Suddenly",
+        "word": "suddenly",
+        "tier": "macro",
+        "warmth": 20,
+        "formality": 20,
+        "prompt_q_en": "Moment: Unexpected turn",
+        "reply_en": "Suddenly, the heavy mist lifted and revealed the whole valley.",
+        "reply_zh": "突然，浓雾散开，露出了整座山谷。",
+        "tip_zh": "直白好懂，但画面张力不如习语。",
+        "tip_en": "Direct baseline adverb without physical imagery."
+      },
+      {
+        "id": "thin-air",
+        "label_zh": "突发 · 凭空冒出",
+        "label_en": "Out of Thin Air",
+        "word": "out of thin air",
+        "tier": "micro",
+        "warmth": 12,
+        "formality": 88,
+        "prompt_q_en": "Moment: Appearing from nowhere",
+        "reply_en": "An extra grant appeared out of thin air just before the lab closed.",
+        "reply_zh": "就在实验室关门前，一笔额外资助金仿佛凭空冒了出来。",
+        "tip_zh": "突发性拉满：像从稀薄空气里直接抓出来一样。",
+        "tip_en": "Maximum surprise — conjured from nothing."
+      },
+      {
+        "id": "stone",
+        "label_zh": "定局 · 刻在石上",
+        "label_en": "Set in Stone",
+        "word": "set in stone",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 62,
+        "prompt_q_en": "Moment: Draft schedule vs final",
+        "reply_en": "Relax — the Friday launch time isn't set in stone yet.",
+        "reply_zh": "放轻松——周五的上线时间还没完全定死呢。",
+        "tip_zh": "持久度最高：石头代表“改不动”，常配否定表达弹性。",
+        "tip_en": "Stone solidity — most useful when softened with 'not yet'."
+      },
+      {
+        "id": "iceberg",
+        "label_zh": "隐藏 · 冰山一角",
+        "label_en": "Tip of the Iceberg",
+        "word": "tip of the iceberg",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 90,
+        "prompt_q_en": "Moment: Hidden complexity below surface",
+        "reply_en": "Fixing the homepage button was only the tip of the iceberg for the redesign.",
+        "reply_zh": "改好首页按钮只是这次改版庞大工程的冰山一角。",
+        "tip_zh": "体量感极强：水面下藏着十倍工作量或问题。",
+        "tip_en": "Reveals huge hidden scale beneath a small visible tip."
+      },
+      {
+        "id": "blue-moon",
+        "label_zh": "罕见 · 蓝月一次",
+        "label_en": "Blue Moon",
+        "word": "once in a blue moon",
+        "tier": "micro",
+        "warmth": 40,
+        "formality": 95,
+        "prompt_q_en": "Moment: Rare celestial event or habit",
+        "reply_en": "Our whole extended family gathers in one house once in a blue moon.",
+        "reply_zh": "我们一大家子难得在同一个屋檐下聚齐，简直千载难逢。",
+        "tip_zh": "画面感与诗意双高：把“极少发生”说成天文奇观。",
+        "tip_en": "Poetic, memorable way to express extreme rarity."
+      }
+    ]
+  }
+}

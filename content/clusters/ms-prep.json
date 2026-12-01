@@ -1,0 +1,131 @@
+{
+  "id": "ms-prep",
+  "category": "FW",
+  "ru": "matter-space",
+  "related_rus": ["city", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "through / beyond / toward / throughout",
+    "phonetic": "/θruː · bɪˈjɑːnd · tɔːrd · θruːˈaʊt/",
+    "zh": "空间与时间穿透矢量四大介词",
+    "en_gloss": "Four dynamic vector prepositions: through glass, beyond the horizon, toward dawn, throughout the universe.",
+    "zh_gloss": "描述光线、声音、运动和时间流向最传神的四个介词：**through**（从内部穿过）、**beyond**（越过……之外）、**toward**（朝向……方向）、**throughout**（遍及整个空间或自始至终）。",
+    "example": {
+      "en": "Sunlight streams through clear glass, fades toward dusk, and reaches beyond the clouds throughout the sky.",
+      "zh": "阳光穿过透明玻璃，向黄昏渐隐，并越过云层照遍整片天空。"
+    }
+  },
+  "micros": [
+    {
+      "word": "through",
+      "phonetic": "/θruː/",
+      "level": 2,
+      "zh": "through · 从（三维物体/空间）内部穿过",
+      "tag": "对比 across（表面跨过）",
+      "en_gloss": "Moving or shining inside one side and out the other (through a tunnel, through glass, through the woods).",
+      "zh_gloss": "永远记住 **across vs through** 的画面差：跨过马路/桥面是 **across**（平面），钻进隧道/森林/玻璃里面穿过是 **through**（立体穿透）！",
+      "when_to_use": "阳光穿透玻璃、火车穿过山洞、熬过冬天（get through winter）。",
+      "when_awkward": "说“横过马路”用 through the street ❌（走过马路表面用 across ✅）。",
+      "example": {
+        "en": "Morning light passes straight through clean quartz windows without distortion.",
+        "zh": "晨光毫无扭曲地笔直穿过洁净的石英玻璃窗。"
+      }
+    },
+    {
+      "word": "beyond",
+      "phonetic": "/bɪˈjɑːnd/",
+      "level": 2,
+      "zh": "beyond · 在……更远处 / 超越边界",
+      "tag": "越过极限 · beyond the horizon",
+      "en_gloss": "Farther away than a border, limit, or visible edge — also 'beyond repair' or 'beyond words'.",
+      "zh_gloss": "不仅指空间上“翻过那座山脊更远的地方”（beyond the ridge），也是高频抽象表达：超出想象（beyond imagination）、无法修复（beyond repair）。",
+      "when_to_use": "望向天际线之外、形容美得无法用言语形容（beyond words）。",
+      "when_awkward": "形容就在桌子里面的抽屉（在里面用 in / inside）。",
+      "example": {
+        "en": "Snowy peaks rise faintly beyond the coastal fog bank.",
+        "zh": "沿海雾带更远处隐约耸立着雪峰。"
+      }
+    },
+    {
+      "word": "toward / throughout",
+      "phonetic": "/tɔːrd · θruːˈaʊt/",
+      "level": 2,
+      "zh": "toward（朝向某方向）& throughout（自始至终/遍及全处）",
+      "tag": "方向矢量 vs 全域覆盖",
+      "en_gloss": "'Toward' aims in a direction (not necessarily arriving); 'throughout' covers every part of a space or period.",
+      "zh_gloss": "精准区分：**toward** 只表朝那个方向走/近（toward noon 临近中午、toward the exit 朝出口去），**throughout** 则是“从头到尾每一寸、每一刻无一遗漏”（throughout the year 全年、throughout the house 满屋子）。",
+      "when_to_use": "描述光线随时间变化（toward sunset）、香气弥漫整栋房子（throughout）。",
+      "when_awkward": "用 toward 表示“已经稳稳抵达终点”（抵达终点用 to / at）。",
+      "example": {
+        "en": "Cedar warmth spreads throughout the cabin as evening cools toward midnight.",
+        "zh": "随着夜色向午夜渐凉，雪松木的暖意弥漫了整间木屋。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["light", "material", "space-scale"],
+    "SD": ["shine", "measure-ms", "stretch"],
+    "FW": ["ms-shape"],
+    "Others": ["out-of-thin-air"],
+    "notes_zh": "空间矢量四连拍：内部穿透用 through，越出边界用 beyond，朝向趋近用 toward，遍及全处全程用 throughout。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动空间矢量开关，一秒看清“立体穿过（through）”“越出边界（beyond）”“朝向趋近（toward）”和“遍及全处（throughout）”。",
+    "prompt_en": "Flip between 'through', 'beyond', 'toward', and 'throughout' to visualize spatial and time vectors.",
+    "scenarios": [
+      {
+        "ru": "matter-space",
+        "ru_zh": "空间与时间 · 四大矢量介词",
+        "clause_a_en": "Pick the preposition that matches the physical path:",
+        "clause_a_zh": "看清光线、声音或物体在空间里怎么走，选对介词：",
+        "switches": [
+          {
+            "word": "through",
+            "tier": "macro",
+            "clause_b_en": "Sound waves travel much faster through solid steel than through open air.",
+            "clause_b_zh": "声波穿过固态钢铁的速度比穿过空气快得多（内部穿透）。",
+            "tilt": -40,
+            "relation_zh": "内部穿透（through）",
+            "relation_en": "3D Penetration",
+            "nuance_zh": "从介质内部一穿而过：玻璃、隧道、树林全用 through。",
+            "nuance_en": "Passes inside from one side out the other."
+          },
+          {
+            "word": "beyond",
+            "tier": "micro",
+            "clause_b_en": "Infrared cameras see heat signals far beyond what human eyes notice.",
+            "clause_b_zh": "红外相机能看到远远超出人眼感知边界的热信号（beyond）。",
+            "tilt": -10,
+            "relation_zh": "越出边界之外（beyond）",
+            "relation_en": "Past the Limit",
+            "nuance_zh": "站在边界之外更远的地方，也可接抽象极限。",
+            "nuance_en": "Further than a boundary or limit."
+          },
+          {
+            "word": "toward",
+            "tier": "micro",
+            "clause_b_en": "Sunflowers slowly turn their faces toward the afternoon light.",
+            "clause_b_zh": "向日葵慢慢把花盘转向午后的阳光方向（toward）。",
+            "tilt": 25,
+            "relation_zh": "朝向某方向（toward）",
+            "relation_en": "Directional Aim",
+            "nuance_zh": "只表明朝向与趋近，不必真的碰到目标。",
+            "nuance_en": "Points or moves in a direction without implying arrival."
+          },
+          {
+            "word": "throughout",
+            "tier": "micro",
+            "clause_b_en": "Tiny dust motes floated evenly throughout the sunlit cathedral.",
+            "clause_b_zh": "细小的尘埃均匀地漂浮在阳光照耀的整座教堂各处（throughout）。",
+            "tilt": 55,
+            "relation_zh": "遍及全处 / 自始至终（throughout）",
+            "relation_en": "Everywhere Within",
+            "nuance_zh": "空间上“无处不在”，时间上“从头到尾”。",
+            "nuance_en": "In every single corner or across the whole duration."
+          }
+        ]
+      }
+    ]
+  }
+}
