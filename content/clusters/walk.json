@@ -108,10 +108,11 @@
     }
   ],
   "links": {
-    "RU": ["fish"],
+    "RU": ["hand", "face", "road"],
+    "SD": ["look", "touch", "breathe"],
     "FW": ["but"],
-    "Others": ["yes"],
-    "notes_zh": "所有小词都以 walk 为中心，只要调整「速度」和「刻意/控制感」两个维度，就能直觉定位。"
+    "Others": ["ouch"],
+    "notes_zh": "所有步行小词都以 walk 为原点，同时联动视觉（look）、触碰（touch）和呼吸节奏（breathe）。"
   },
   "toy": {
     "type": "direction-compass",

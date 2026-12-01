@@ -63,10 +63,10 @@
     }
   ],
   "links": {
-    "SD": ["walk"],
-    "RU": ["pain", "tool"],
-    "FW": ["but"],
-    "notes_zh": "补齐 body 领域的 RU 锚点：从整条手臂（arm）→ 手（hand）→ 手掌/拳头（palm/fist）→ 具体指节（knuckle）。"
+    "RU": ["face", "pain", "tool"],
+    "SD": ["touch", "walk", "look"],
+    "Others": ["ouch"],
+    "notes_zh": "在「身体」领域内，hand 直接联动触碰动词（touch）、面部神情（face）与感官本能反应（ouch）。"
   },
   "toy": {
     "type": "zoom-lens",
