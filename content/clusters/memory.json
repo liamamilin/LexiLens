@@ -1,0 +1,145 @@
+{
+  "id": "memory",
+  "category": "RU",
+  "ru": "mind",
+  "related_rus": ["psychology", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "memory",
+    "phonetic": "/ˈmeməri/",
+    "zh": "记忆（大词 · 认知存储锚点）",
+    "en_gloss": "The mind's ability to store and retrieve past experiences — also a single remembered event.",
+    "zh_gloss": "记忆与回忆最通用的大词：既指“记忆力”（good memory），也指具体的“一段回忆”（childhood memory）。",
+    "example": {
+      "en": "Smelling roasted chestnuts always brings back a warm memory.",
+      "zh": "闻到烤栗子的香味总能唤起一段温暖的回忆。"
+    }
+  },
+  "micros": [
+    {
+      "word": "recall",
+      "phonetic": "/rɪˈkɔːl/",
+      "level": 2,
+      "zh": "主动回想 / 清晰想起",
+      "tag": "刻意提取细节 · 证词/考试高频",
+      "en_gloss": "Deliberately pull a specific fact, name, or detail back out of memory.",
+      "zh_gloss": "不是被动闪回，而是努力从脑海档案库里把某个名字、数字或细节精准调取出来。",
+      "when_to_use": "回忆某人名字、复盘会议细节、产品召回（product recall）。",
+      "when_awkward": "沉浸在感伤柔和的童年怀旧情绪里（用 nostalgia / reminiscence）。",
+      "example": {
+        "en": "I recognize her face, though I can't quite recall her last name.",
+        "zh": "我认得她的脸，但一时想不起她姓什么了。"
+      }
+    },
+    {
+      "word": "nostalgia",
+      "phonetic": "/nɒˈstældʒə/",
+      "level": 2,
+      "zh": "怀旧 / 念旧情愫",
+      "tag": "带滤镜的温暖与淡淡惆怅",
+      "en_gloss": "A bittersweet longing for a familiar past time, place, or feeling.",
+      "zh_gloss": "加了一层温柔滤镜的回忆：听到老歌、闻到旧书味时心里泛起的温暖又略带伤感的怀念。",
+      "when_to_use": "聊老电影、老游戏、毕业季或家乡旧时光。",
+      "when_awkward": "努力回忆昨天刚改过的 Wi-Fi 密码。",
+      "example": {
+        "en": "Hearing that old song filled the room with quiet nostalgia.",
+        "zh": "听到那首老歌，房间里顿时弥漫起静静的怀旧气息。"
+      }
+    },
+    {
+      "word": "blackout",
+      "phonetic": "/ˈblækaʊt/",
+      "level": 3,
+      "zh": "记忆断片（彻底空白）",
+      "tag": "整段记忆丢失 · 也指停电",
+      "en_gloss": "A sudden, complete blank gap in memory — or a total electrical power failure.",
+      "zh_gloss": "某段时间内记忆彻底抹白、想不起来任何画面；同时也指全城大停电或新闻封锁。",
+      "when_to_use": "撞头脑震荡后短时失忆、醉酒断片、区域停电。",
+      "when_awkward": "只是偶尔忘了把钥匙放哪儿。",
+      "example": {
+        "en": "He had a brief memory blackout right after the bike crash.",
+        "zh": "骑车摔倒后，他出现了一段短暂的记忆断片。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "focus"],
+    "SD": ["think", "forget"],
+    "FW": ["why-mind"],
+    "Others": ["i-think"],
+    "notes_zh": "和 thought、forget 强联动：按「主动提取还是被动情绪」放大看，recall（精准调取）和 nostalgia（滤镜怀旧）的差别一目了然。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动记忆焦距，从模糊的「脑海痕迹」拉近到「记忆」，再聚焦到「精准调取」与「滤镜怀旧」。",
+    "prompt_en": "Zoom the cognitive lens from faint 'trace' to 'memory', active 'recall', and bittersweet 'nostalgia'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "trace",
+        "zh": "微弱痕迹（模糊广角）",
+        "zoom": "0.5× 模糊残影",
+        "naturalness": "broad",
+        "scene_zh": "几乎忘光、只剩一点若隐若现的印象",
+        "scene_en": "Faintest remaining impression",
+        "sentence_en": "Only a faint trace of the dream remained by breakfast.",
+        "sentence_zh": "到了早饭时间，那个梦只剩下一丝微弱的痕迹。",
+        "insight_zh": "捕捉“快要消失、只留残影”的记忆边缘状态。",
+        "insight_en": "Captures a fading impression before it vanishes."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "memory",
+        "zh": "记忆（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常聊记性好不好、珍藏的回忆",
+        "scene_en": "Everyday talk about remembering",
+        "sentence_en": "Learning through visual toys creates a far stronger memory.",
+        "sentence_zh": "通过可视化玩具学习能留下深刻得多的记忆。",
+        "insight_zh": "最通用的大词，涵盖记忆能力与具体往事。",
+        "insight_en": "Universal anchor for both capacity and remembered moments."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "recall",
+        "zh": "精准回想（主动调取）",
+        "zoom": "3× 档案检索",
+        "naturalness": "sharp",
+        "scene_zh": "主动检索某个具体事实、人名或步骤",
+        "scene_en": "Active retrieval of specific facts",
+        "sentence_en": "Active recall beats passive rereading every single time.",
+        "sentence_zh": "主动回想提取的效果每一次都完胜被动重读。",
+        "insight_zh": "学习科学核心词：强调“自己从脑子里主动掏出来”。",
+        "insight_en": "Active retrieval — the core engine of real learning."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "nostalgia",
+        "zh": "怀旧情愫（情绪滤镜级）",
+        "zoom": "10× 情绪特写",
+        "naturalness": "sharp",
+        "scene_zh": "追忆旧时光里温暖又略带感伤的味道",
+        "scene_en": "Warm, bittersweet longing for the past",
+        "sentence_en": "Old pixel games always trigger a wave of nostalgia.",
+        "sentence_zh": "老像素游戏总能勾起一阵怀旧之情。",
+        "insight_zh": "不只是记得过去，还带着对逝去时光的温柔眷恋。",
+        "insight_en": "Memory tinted with warm, wistful longing."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想表达“主动闭卷回想比反复干看笔记更能记住知识”，用哪个词最地道？",
+        "scenario_en": "Scenario 1: You want to name actively pulling facts out of memory without looking at notes.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！学习科学里著名的“主动提取”就叫 active recall。",
+        "feedback_ok_en": "Spot on! 'Active recall' is the exact term.",
+        "feedback_miss_zh": "再调调焦距：找强调“主动从记忆库提取细节”的小词。"
+      }
+    ]
+  }
+}

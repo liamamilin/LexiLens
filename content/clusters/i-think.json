@@ -1,0 +1,172 @@
+{
+  "id": "i-think",
+  "category": "Others",
+  "ru": "mind",
+  "related_rus": ["language", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "I think",
+    "phonetic": "/aɪ θɪŋk/",
+    "zh": "我觉得（大词 · 表达观点兜底框架）",
+    "en_gloss": "The everyday all-purpose opener for sharing a personal view without sounding pushy.",
+    "zh_gloss": "提出个人看法最常用的大词：日常开会或聊天先用 I think 永远稳妥，但连说十遍会显得单调或不够自信。",
+    "example": {
+      "en": "I think this version is much easier for newcomers to understand.",
+      "zh": "我觉得这个版本对新手来说好懂得多。"
+    }
+  },
+  "micros": [
+    {
+      "word": "I suppose",
+      "phonetic": "/aɪ səˈpoʊz/",
+      "level": 2,
+      "zh": "我猜大概吧 / 想必是这样（勉强或试探）",
+      "tag": "低自信度 · 试探性松口",
+      "en_gloss": "Tentative, slightly reluctant agreement or mild guesswork.",
+      "zh_gloss": "语气里带着“也没别的好办法，大概行吧”的轻度保留或试探，英式口语尤其高频。",
+      "when_to_use": "不太确定但愿意试试、温和妥协接受方案。",
+      "when_awkward": "在融资路演或关键评审上力挺自己的核心判断。",
+      "example": {
+        "en": "I suppose we could test the simpler layout first and see how users react.",
+        "zh": "我想我们大概可以先测一下更简单的布局，看看用户反应。"
+      }
+    },
+    {
+      "word": "from my perspective",
+      "phonetic": "/frʌm maɪ pərˈspektɪv/",
+      "level": 2,
+      "zh": "从我的视角来看（专业留余地）",
+      "tag": "职场高情商 · 亮明立场但不强加于人",
+      "en_gloss": "Frames your view as coming from your specific role or experience, inviting dialogue.",
+      "zh_gloss": "开会神句！既清晰亮出观点，又礼貌说明“这是基于我所处位置的观察”，把其他角色拉进平等讨论。",
+      "when_to_use": "跨部门评审、给同事提不同意见、复盘会。",
+      "when_awkward": "跟死党争论哪家奶茶好喝。",
+      "example": {
+        "en": "From my perspective, cutting clutter matters more than adding extra charts.",
+        "zh": "从我的视角来看，删掉杂乱信息比多加几张图表更重要。"
+      }
+    },
+    {
+      "word": "I'd argue",
+      "phonetic": "/aɪd ˈɑːrɡjuː/",
+      "level": 2,
+      "zh": "我认为更有说服力的说法是……",
+      "tag": "强立场 + 讲道理（学术/职场辩论王牌）",
+      "en_gloss": "Confidently puts forward a reasoned claim you are ready to back up with evidence.",
+      "zh_gloss": "注意这里 argue 不是“吵架”，而是“有理有据地主张”——比 I think 更有底气、比 You're wrong 更有礼貌！",
+      "when_to_use": "提出反直觉观点、学术讨论、方案辩护。",
+      "when_awkward": "没有证据支撑的纯主观喜好（如“我认为蓝色最好看”）。",
+      "example": {
+        "en": "I'd argue that four reusable toys beat twenty one-off gimmicks.",
+        "zh": "我认为四套可复用的玩具引擎比二十个一次性花活儿强得多。"
+      }
+    },
+    {
+      "word": "if you ask me",
+      "phonetic": "/ɪf juː æsk miː/",
+      "level": 2,
+      "zh": "要我说的话 / 老实讲（直爽表态）",
+      "tag": "口语直爽 · 鲜明个人态度",
+      "en_gloss": "Candid, conversational way to drop an unfiltered personal verdict.",
+      "zh_gloss": "哪怕其实没人问你，口语里也可以轻松来一句 If you ask me...，自带“依我看啊，这事儿就是……”的直爽感。",
+      "when_to_use": "和朋友吐槽、轻松圆桌讨论、发表鲜明直觉判断。",
+      "when_awkward": "正式法律或学术论文。",
+      "example": {
+        "en": "If you ask me, simplicity is the hardest part of any design.",
+        "zh": "要我说啊，把东西做简单才是所有设计里最难的部分。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "focus"],
+    "SD": ["think", "know", "decide"],
+    "FW": ["why-mind", "though-mind"],
+    "Others": ["well", "yes"],
+    "notes_zh": "把单调的 I think 换成 I suppose / from my perspective / I'd argue / if you ask me，你在英语里的“思考分量”立刻上两个台阶。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种发表观点的开场白，感受同样一句话在「自信笃定度」与「社交礼貌缓冲」上的微妙切换。",
+    "prompt_en": "Flip through 5 opinion openers to hear how conviction and tact shift across casual and executive rooms.",
+    "base_intent_zh": "核心意图：提出自己的判断或不同意见",
+    "base_intent_en": "Core Intent: Framing a personal judgment",
+    "meters": {
+      "a_zh": "自信笃定度 Conviction",
+      "a_en": "Conviction",
+      "b_zh": "礼貌缓冲度 Tact",
+      "b_en": "Tact"
+    },
+    "channels": [
+      {
+        "id": "suppose",
+        "label_zh": "试探 · 大概行吧",
+        "label_en": "Tentative",
+        "word": "I suppose",
+        "tier": "micro",
+        "warmth": 28,
+        "formality": 72,
+        "prompt_q_en": "Room: Brainstorming an untested idea",
+        "reply_en": "I suppose we could try that shorter onboarding flow.",
+        "reply_zh": "我想我们大概可以试试那个更短的新手引导流程。",
+        "tip_zh": "低锋芒、试探性松口，适合还没完全被说服但愿意一试。",
+        "tip_en": "Low commitment, gentle concession."
+      },
+      {
+        "id": "i-think",
+        "label_zh": "基准 · 我觉得",
+        "label_en": "Everyday Default",
+        "word": "I think",
+        "tier": "macro",
+        "warmth": 55,
+        "formality": 60,
+        "prompt_q_en": "Room: Everyday team check-in",
+        "reply_en": "I think the new color contrast reads much better.",
+        "reply_zh": "我觉得新的色彩对比度读起来好多了。",
+        "tip_zh": "万能安全牌，但不宜在同一段话里连续重复三次。",
+        "tip_en": "Safe everyday anchor — just avoid repeating it every sentence."
+      },
+      {
+        "id": "perspective",
+        "label_zh": "职场 · 从我的视角",
+        "label_en": "Role-Framed Tact",
+        "word": "From my perspective",
+        "tier": "micro",
+        "warmth": 70,
+        "formality": 94,
+        "prompt_q_en": "Room: Cross-team design review",
+        "reply_en": "From my perspective, shipping a clean v1 beats waiting for perfection.",
+        "reply_zh": "从我的视角来看，先发出干净的 v1 比干等完美强得多。",
+        "tip_zh": "礼貌缓冲度拉满！既有主见又尊重其他部门的视角。",
+        "tip_en": "High tact, clear stance — invites collaboration instead of friction."
+      },
+      {
+        "id": "argue",
+        "label_zh": "辩论 · 我有理有据主张",
+        "label_en": "Reasoned Claim",
+        "word": "I'd argue",
+        "tier": "micro",
+        "warmth": 90,
+        "formality": 78,
+        "prompt_q_en": "Room: Debating product architecture",
+        "reply_en": "I'd argue that interactive boundaries stick ten times longer than flashcards.",
+        "reply_zh": "我认为有理有据地说，交互式边界比死背单词卡记忆持久十倍。",
+        "tip_zh": "知识分子与高级职场最爱：坚定、理性、不失礼貌。",
+        "tip_en": "Confident, evidence-ready, and intellectually respectful."
+      },
+      {
+        "id": "ask-me",
+        "label_zh": "直爽 · 要我说的话",
+        "label_en": "Candid Verdict",
+        "word": "If you ask me",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 25,
+        "prompt_q_en": "Room: Coffee chat with a close peer",
+        "reply_en": "If you ask me, that 2D compass is the star of the whole site.",
+        "reply_zh": "要我说啊，那个 2D 罗盘就是整个网站最出彩的地方。",
+        "tip_zh": "缓冲最少、态度最鲜明，熟人聊天特别生动。",
+        "tip_en": "Direct, colorful, zero corporate stiffness."
+      }
+    ]
+  }
+}

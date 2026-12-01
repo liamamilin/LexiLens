@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "SD": ["walk"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["memory", "focus", "belief"],
+    "SD": ["think", "know", "decide", "forget"],
+    "FW": ["why-mind", "though-mind"],
+    "Others": ["i-think", "yes"],
     "notes_zh": "在「心智」RU 中，把模糊的 thought 升级成 hunch / insight / fallacy，能瞬间标明这个想法的“证据强度”与“可靠度”。"
   },
   "toy": {

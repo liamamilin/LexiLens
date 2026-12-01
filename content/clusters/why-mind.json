@@ -1,0 +1,160 @@
+{
+  "id": "why-mind",
+  "category": "FW",
+  "ru": "mind",
+  "related_rus": ["science", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "because / since / therefore",
+    "phonetic": "/bɪˈkɒz · sɪns · ˈðerfɔːr/",
+    "zh": "因果推理三剑客（心智逻辑骨架）",
+    "en_gloss": "Three essential hinges for explaining causes, shared premises, and reasoned conclusions.",
+    "zh_gloss": "思考与论证最核心的逻辑骨架：给出全新原因用 **because**，顺着双方都知道的前提往下推用 **since**，把结论亮出来用 **therefore**。",
+    "example": {
+      "en": "Since you already know the macro word, therefore only the nuance needs focus.",
+      "zh": "既然你已经认识大词了，只需把注意力放在微差上即可。"
+    }
+  },
+  "micros": [
+    {
+      "word": "because",
+      "phonetic": "/bɪˈkɒz/",
+      "level": 2,
+      "zh": "because · 直接解释“为什么”（新信息重心）",
+      "tag": "回答 Why · 原因本身才是焦点",
+      "en_gloss": "Introduces the direct, primary reason the listener doesn't know yet.",
+      "zh_gloss": "当听众最关心“到底为什么？”时，用 because 把核心原因放在后半句亮出来。",
+      "when_to_use": "回答为什么迟到、解释为什么这样设计。",
+      "when_awkward": "把大家都早已心知肚明的前提硬当成新闻来解释。",
+      "example": {
+        "en": "The toy works because you see the sentence change live.",
+        "zh": "这个玩具之所以管用，是因为你能实时看见句子怎么变。"
+      }
+    },
+    {
+      "word": "since",
+      "phonetic": "/sɪns/",
+      "level": 2,
+      "zh": "since · 既然（已知前提顺水推舟）",
+      "tag": "双方已有共识 · 重心在后面的行动",
+      "en_gloss": "Frames a known, accepted fact as the launching pad for what to do next.",
+      "zh_gloss": "重点不在原因本身，而在“既然如此，那我们接下来就……”；极常放在句首，自然带出后面的决策。",
+      "when_to_use": "既然天气这么好不如散步、既然文件已校验直接推送。",
+      "when_awkward": "单独简短回答别人的问题 “Why?”（不能只回一句 Since... ❌，必须用 Because... ✅）。",
+      "example": {
+        "en": "Since every cluster is plain JSON, adding new words takes minutes.",
+        "zh": "既然每个词簇都是纯 JSON，新增词汇只需要几分钟。"
+      }
+    },
+    {
+      "word": "therefore",
+      "phonetic": "/ˈðerfɔːr/",
+      "level": 2,
+      "zh": "therefore · 因此 / 由此推出（结论箭头）",
+      "tag": "前因已毕 · 正式亮出推导结果",
+      "en_gloss": "Formal logic arrow pointing forward from an established reason to its necessary conclusion.",
+      "zh_gloss": "注意和 so 区分：because/since 后面跟“原因”，而 therefore 后面跟的是“结论”（且它是副词，不能直接用逗号连两句，需加分号或句号）。",
+      "when_to_use": "写论证文章、技术结论、数学或商业推理收口。",
+      "when_awkward": "跟朋友闲聊“我饿了所以去买面”（口语用 so 更自然）。",
+      "example": {
+        "en": "The old list lacked context; therefore, learners forgot words quickly.",
+        "zh": "旧词表缺少语境；因此，学习者很快就忘了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "memory", "focus"],
+    "SD": ["think", "know", "decide"],
+    "FW": ["though-mind", "but"],
+    "notes_zh": "一句话记住推理方向：because 往后指“原因”，since 往前垫“已知前提”，therefore 往后推出“正式结论”。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换「认知学习」或「日常决策」场景，拨动推理开关，看原因（because）、前提（since）与结论（therefore）如何反转句子重心。",
+    "prompt_en": "Pick a Cognitive or Decision scenario, then flip between 'because', 'since', and 'therefore' to watch the spotlight move.",
+    "scenarios": [
+      {
+        "ru": "mind",
+        "ru_zh": "心智学习 · 因果与结论",
+        "clause_a_en": "Notice which half of the sentence carries the main spotlight:",
+        "clause_a_zh": "留意句子哪一端才是说话人真正想突出的重点：",
+        "switches": [
+          {
+            "word": "because",
+            "tier": "macro",
+            "clause_b_en": "Active recall sticks because your brain works to retrieve it.",
+            "clause_b_zh": "主动回想记得牢，是因为大脑出力去提取了（重心在原因）。",
+            "tilt": 45,
+            "relation_zh": "揭示新原因（重心在右侧）",
+            "relation_en": "Spotlight on Reason",
+            "nuance_zh": "listener 想知道“为什么记得牢？”，because 把最核心的新解释放在右侧。",
+            "nuance_en": "Delivers the key explanation the listener didn't know yet."
+          },
+          {
+            "word": "since",
+            "tier": "micro",
+            "clause_b_en": "Since you already know 'think', focus on 'ponder' and 'analyze'.",
+            "clause_b_zh": "既然你已经会用 think，直接重点学 ponder 和 analyze（重心在行动）。",
+            "tilt": -42,
+            "relation_zh": "已知前提顺推行动",
+            "relation_en": "Shared Premise → Action",
+            "nuance_zh": "“会用 think”是双方已知事实，since 一带而过，直接把重心推给接下来的行动建议。",
+            "nuance_en": "Treats the cause as already obvious and spotlights the next step."
+          },
+          {
+            "word": "therefore",
+            "tier": "micro",
+            "clause_b_en": "Isolated lists lack boundaries; therefore, interactive toys work better.",
+            "clause_b_zh": "孤立词表缺少边界；因此，交互玩具效果更好（正式结论）。",
+            "tilt": 60,
+            "relation_zh": "严谨推导结论（因此）",
+            "relation_en": "Logical Conclusion",
+            "nuance_zh": "前因铺完，therefore 像逻辑箭头一样重重指向右侧最终结论。",
+            "nuance_en": "Draws a crisp, formal conclusion from the preceding evidence."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "工作决策 · 语法防踩坑",
+        "clause_a_en": "Watch how punctuation and emphasis change cleanly:",
+        "clause_a_zh": "留意不同推理词在正式书面里的标点与语气：",
+        "switches": [
+          {
+            "word": "because",
+            "tier": "macro",
+            "clause_b_en": "We paused the feature because user tests showed confusion.",
+            "clause_b_zh": "我们暂停了这个功能，因为用户测试显示大家会困惑。",
+            "tilt": 40,
+            "relation_zh": "直接归因",
+            "relation_en": "Direct Cause",
+            "nuance_zh": "最直白地交代决策背后的真实依据。",
+            "nuance_en": "Plainly states the driving reason."
+          },
+          {
+            "word": "since",
+            "tier": "micro",
+            "clause_b_en": "Since the prototype is already live, let's collect real feedback first.",
+            "clause_b_zh": "既然原型已经上线了，我们先收集真实反馈吧。",
+            "tilt": -40,
+            "relation_zh": "顺势提议",
+            "relation_en": "Pragmatic Pivot",
+            "nuance_zh": "用既成事实做垫脚石，温和推进下一步计划。",
+            "nuance_en": "Smoothly builds a proposal on an existing fact."
+          },
+          {
+            "word": "therefore",
+            "tier": "micro",
+            "clause_b_en": "The data is inconclusive; therefore, we will run one more trial.",
+            "clause_b_zh": "数据尚无定论；因此，我们决定再跑一轮试验。",
+            "tilt": 58,
+            "relation_zh": "分号 + therefore 正式结论",
+            "relation_en": "Formal Sign-Off",
+            "nuance_zh": "记住写作铁律：therefore 前面用分号 `;` 或句号 `.`，别直接用逗号！",
+            "nuance_en": "Remember: use a semicolon or period before 'therefore', not a comma."
+          }
+        ]
+      }
+    ]
+  }
+}

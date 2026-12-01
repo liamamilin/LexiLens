@@ -1,0 +1,144 @@
+{
+  "id": "focus",
+  "category": "RU",
+  "ru": "mind",
+  "related_rus": ["learning", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "focus",
+    "phonetic": "/ˈfoʊkəs/",
+    "zh": "专注 / 焦点（大词 · 注意力锚点）",
+    "en_gloss": "Directing mental energy clearly onto one thing — the everyday anchor for attention.",
+    "zh_gloss": "注意力管理最通用的大词：集中精力（stay focused）、项目重点（main focus），名动皆可且简洁有力。",
+    "example": {
+      "en": "Silence notifications for an hour to protect your morning focus.",
+      "zh": "把通知静音一小时，保护好早上的专注力。"
+    }
+  },
+  "micros": [
+    {
+      "word": "concentration",
+      "phonetic": "/ˌkɒnsənˈtreɪʃən/",
+      "level": 2,
+      "zh": "全神贯注 / 高度凝神",
+      "tag": "高负荷脑力 · 解题/手术/写作",
+      "en_gloss": "Deep, sustained mental effort locked onto a demanding task.",
+      "zh_gloss": "比 focus 更吃劲、更持久的“高度集中精神”，需要刻意排除干扰才能维持。",
+      "when_to_use": "做高难度数学推导、写核心代码、精密操作。",
+      "when_awkward": "随便刷手机看短视频。",
+      "example": {
+        "en": "Debugging race conditions takes unbroken concentration.",
+        "zh": "排查并发竞态问题需要不被打断的高度专注。"
+      }
+    },
+    {
+      "word": "tunnel vision",
+      "phonetic": "/ˈtʌnəl ˈvɪʒən/",
+      "level": 2,
+      "zh": "管窥效应 / 钻牛角尖",
+      "tag": "过度聚焦 · 忽略周围全局风险",
+      "en_gloss": "Fixating so narrowly on one detail that you miss the bigger picture.",
+      "zh_gloss": "和 focus 过头了的负面提醒：像在隧道里只看得见前方一个点，完全忽略了旁边的机会或危险。",
+      "when_to_use": "提醒团队别只顾着抠局部像素而忘了用户核心需求。",
+      "when_awkward": "纯粹夸赞别人工作认真投入。",
+      "example": {
+        "en": "Watch out for tunnel vision — step back and check the whole layout.",
+        "zh": "小心钻牛角尖——退后一步看看整体布局。"
+      }
+    },
+    {
+      "word": "flow",
+      "phonetic": "/floʊ/",
+      "level": 3,
+      "zh": "心流（沉浸忘我状态）",
+      "tag": "零阻力 · 忘记时间流逝",
+      "en_gloss": "Effortless, joyful absorption where time seems to disappear (flow state).",
+      "zh_gloss": "心理学名概念“心流”：难度和能力刚好匹配，做着做着忘了看表，专注得毫不费力。",
+      "when_to_use": "写文章写顺手、画画、弹琴或高效编程时忘我沉浸。",
+      "when_awkward": "被老板盯着用意志力硬撑写周报。",
+      "example": {
+        "en": "Once he hit a flow state, two hours passed like ten minutes.",
+        "zh": "一旦进入心流状态，两小时过得就像十分钟。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "memory", "skill"],
+    "SD": ["think", "know"],
+    "FW": ["though-mind"],
+    "notes_zh": "注意力的焦距变化很有趣：觉察（awareness）→ 聚焦（focus）→ 硬核凝神（concentration）或忘我心流（flow），过头了就变成钻牛角尖（tunnel vision）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动注意力焦距，从宽广的「全景觉察」一步步缩紧到「专注」「高负荷凝神」，再到过窄的「管窥效应」。",
+    "prompt_en": "Zoom the attention lens from wide 'awareness' to 'focus', deep 'concentration', and narrow 'tunnel vision'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "awareness",
+        "zh": "觉察（全景广角）",
+        "zoom": "0.5× 全景雷达",
+        "naturalness": "broad",
+        "scene_zh": "不锁定单一目标，保持对周围环境与自身状态的感知",
+        "scene_en": "Open, wide-angle perception",
+        "sentence_en": "Self-awareness helps you notice fatigue before you burn out.",
+        "sentence_zh": "自我觉察能帮你在彻底耗竭前就察觉到疲惫。",
+        "insight_zh": "最开阔的广角镜头，先看见全局再决定聚焦哪里。",
+        "insight_en": "Wide-angle radar before narrowing onto a single task."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "focus",
+        "zh": "专注（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常工作学习定目标、抓重点",
+        "scene_en": "Everyday priority and attention",
+        "sentence_en": "Keep your main focus on shipping one clean prototype first.",
+        "sentence_zh": "把主要注意力放在先把一个干净的原型做出来上。",
+        "insight_zh": "清晰稳健的日常锚点，既能当名词也能当动词。",
+        "insight_en": "Clear everyday anchor as both noun and verb."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "concentration",
+        "zh": "高度凝神（吃劲深潜）",
+        "zoom": "3× 高压深潜",
+        "naturalness": "sharp",
+        "scene_zh": "攻克难题、考试、需要屏蔽一切噪音的深度思考",
+        "scene_en": "Heavy, unbroken mental effort",
+        "sentence_en": "Loud chatter broke her concentration right before the final step.",
+        "sentence_zh": "就在最后一步前，喧闹的聊天声打断了她的高度专注。",
+        "insight_zh": "强调极高的脑力投入与“不能被打断”的脆弱性。",
+        "insight_en": "High mental effort that breaks easily under interruption."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "tunnel vision",
+        "zh": "管窥效应（过窄警告）",
+        "zoom": "10× 过窄盲区",
+        "naturalness": "overkill",
+        "scene_zh": "警示只盯着局部细节却忘了全局大方向",
+        "scene_en": "Dangerously narrow fixation",
+        "sentence_en": "Deadlines often cause tunnel vision, hiding simpler alternatives.",
+        "sentence_zh": "死线压力常让人陷入管窥效应，看不见更简单的替代方案。",
+        "insight_zh": "焦距缩过头的反面教材：清晰了一个点，丢了整片森林。",
+        "insight_en": "Over-zoomed focus that blinds you to the big picture."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想提醒自己“别只顾着调一个按钮颜色，退一步看看整体体验”，这种只盯局部的毛病叫什么？",
+        "scenario_en": "Scenario 1: You want to warn against fixating on one tiny detail while ignoring the big picture.",
+        "target_level": 3,
+        "feedback_ok_zh": "太准了！焦距缩过头看不见全局，就是 tunnel vision。",
+        "feedback_ok_en": "Spot on! Narrow fixation that misses the big picture is 'tunnel vision'.",
+        "feedback_miss_zh": "往最窄、带警示意味的那一档拉一拉。"
+      }
+    ]
+  }
+}

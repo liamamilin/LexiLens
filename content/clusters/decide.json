@@ -1,0 +1,107 @@
+{
+  "id": "decide",
+  "category": "SD",
+  "ru": "mind",
+  "related_rus": ["work", "values"],
+  "status": "evergreen",
+  "macro": {
+    "word": "decide",
+    "phonetic": "/dɪˈsaɪd/",
+    "zh": "决定（大词 · 判断拍板原点）",
+    "en_gloss": "Make a choice after considering options — the universal verb for picking a path.",
+    "zh_gloss": "做决定最通用的大词：决定留下来（decide to stay）、还没定（haven't decided），日常永远先用 decide。",
+    "example": {
+      "en": "We decided to polish one domain thoroughly before scaling.",
+      "zh": "我们决定先彻底打磨好一个领域，再往外扩展。"
+    }
+  },
+  "micros": [
+    {
+      "word": "hesitate",
+      "phonetic": "/ˈhezɪteɪt/",
+      "level": 2,
+      "zh": "犹豫 / 踌躇不前",
+      "tag": "尚未拍板 · 停在门槛边",
+      "en_gloss": "Pause nervously or feel unsure right before acting or choosing.",
+      "zh_gloss": "话到嘴边又咽回去、鼠标悬在发布按钮上迟迟没点下去的那几秒犹豫（Don't hesitate to ask 有问题尽管问）。",
+      "when_to_use": "描写入手前的迟疑、鼓励别人别客气尽管开口。",
+      "when_awkward": "形容已经干脆利落签完合同。",
+      "example": {
+        "en": "She hesitated for a beat before hitting the publish button.",
+        "zh": "按下发布键前，她犹豫了半拍。"
+      }
+    },
+    {
+      "word": "lean toward",
+      "phonetic": "/liːn tɔːrd/",
+      "level": 2,
+      "zh": "倾向于（还没锁死但已有偏向）",
+      "tag": "70% 偏向 · 会议讨论王牌词",
+      "en_gloss": "Favor one option over others without making a final, locked-in ruling yet.",
+      "zh_gloss": "开会和聊方案最实用的缓冲词：“我目前倾向于 A 方案（I'm leaning toward Option A），不过还可以再听听大家意见”。",
+      "when_to_use": "方案二选一表态、还没完全拍板但已有明显偏好。",
+      "when_awkward": "法官宣判或已经盖章生效的决定。",
+      "example": {
+        "en": "Right now I'm leaning toward the simpler two-tab layout.",
+        "zh": "目前我更倾向于更简洁的双标签布局。"
+      }
+    },
+    {
+      "word": "settle on",
+      "phonetic": "/ˈsetəl ɒn/",
+      "level": 2,
+      "zh": "最终敲定（挑花眼后选定）",
+      "tag": "反复权衡后落定 · 略带折中收尾",
+      "en_gloss": "Finally choose one option after weighing many possibilities.",
+      "zh_gloss": "在十几个备选里来回比较折腾了一圈之后，终于“就定这个吧！”（settle on a name 敲定名字）。",
+      "when_to_use": "起项目名字、选餐厅菜单、敲定最终配色。",
+      "when_awkward": "一见钟情、毫无纠结秒选。",
+      "example": {
+        "en": "After testing six names, we finally settled on LexiLens.",
+        "zh": "试了六个名字后，我们最终敲定了 LexiLens。"
+      }
+    },
+    {
+      "word": "commit",
+      "phonetic": "/kəˈmɪt/",
+      "level": 2,
+      "zh": "全力投入 / 坚定承诺执行",
+      "tag": "最高决心 · 破釜沉舟不再回头",
+      "en_gloss": "Lock yourself firmly into a course of action with full responsibility.",
+      "zh_gloss": "不只是口头选了 A，而是把时间、资源和信用全押上去执行，不再朝三暮四（也是 Git 提交 `git commit` 的词根！）。",
+      "when_to_use": "定下年度长期方向、团队立军令状、代码提交快照。",
+      "when_awkward": "晚上点外卖选吃面还是吃饭（小题大做）。",
+      "example": {
+        "en": "Once we commit to a clean architecture, adding content stays effortless.",
+        "zh": "一旦坚定投入把干净架构搭好，后续加内容就毫不费力。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "focus"],
+    "SD": ["think", "know"],
+    "FW": ["though-mind"],
+    "Others": ["i-think"],
+    "notes_zh": "从迟疑到拍板的完整心智光谱：hesitate（犹豫）→ lean toward（倾向）→ decide（决定）→ settle on（权衡敲定）→ commit（全力押注）。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「确定度（犹豫未决↔彻底锁死）」与「投入重量（轻量试试↔全力押注）」，感受五个决策动词的分寸。",
+    "prompt_en": "Drag across Certainty (Unsure to Locked In) and Weight (Light to All-In) to pick the right decision verb.",
+    "axes": {
+      "x_low_zh": "犹豫 / 未定 · Unsure",
+      "x_high_zh": "敲定 / 锁死 · Locked In",
+      "y_low_zh": "轻量 / 折中 · Light",
+      "y_high_zh": "重承诺 / 全力投入 · High Stakes"
+    },
+    "template_en": "After weighing the trade-offs, she decided to {verb} Option B.",
+    "template_zh": "权衡利弊后，她对 B 方案{zh_verb}。",
+    "points": [
+      { "word": "hesitate", "past": "hesitate over", "zh_verb": "迟疑了一下、拿不定主意", "x": 14, "y": 24, "tier": "micro", "note_zh": "还没迈出一步，停在门外反复观望。", "note_en": "Pausing nervously before choosing." },
+      { "word": "lean toward", "past": "lean toward", "zh_verb": "初步倾向于选择", "x": 36, "y": 32, "tier": "micro", "note_zh": "已有明显偏好，但故意留出讨论修改空间。", "note_en": "Favoring one path while staying open." },
+      { "word": "decide", "past": "choose and decide on", "zh_verb": "做出了决定", "x": 58, "y": 54, "tier": "macro", "note_zh": "原点大词：明确选边，干脆中性。", "note_en": "Neutral macro anchor for choosing." },
+      { "word": "settle on", "past": "settle on", "zh_verb": "兜兜转转后最终敲定了", "x": 82, "y": 28, "tier": "micro", "note_zh": "从一堆备选里收尾定案，常带轻松落地感。", "note_en": "Landing on a final pick after comparing many." },
+      { "word": "commit", "past": "commit fully to", "zh_verb": "破釜沉舟全力投入了", "x": 92, "y": 88, "tier": "micro", "note_zh": "决心与责任双拉满，选定即不再回头。", "note_en": "Full, irreversible dedication to the path." }
+    ]
+  }
+}

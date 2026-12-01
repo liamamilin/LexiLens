@@ -1,0 +1,106 @@
+{
+  "id": "think",
+  "category": "SD",
+  "ru": "mind",
+  "related_rus": ["learning", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "think",
+    "phonetic": "/θɪŋk/",
+    "zh": "想 / 思考（大词 · 思维动作原点）",
+    "en_gloss": "Use your mind to form ideas, consider options, or hold a view — the universal cognitive verb.",
+    "zh_gloss": "思考活动最通用的大词：想想看（think about it）、我觉得（I think），日常永远可以先用 think 兜底。",
+    "example": {
+      "en": "Let's pause and think carefully before changing the layout.",
+      "zh": "改动布局之前，我们先停下来仔细想想。"
+    }
+  },
+  "micros": [
+    {
+      "word": "wonder",
+      "phonetic": "/ˈwʌndər/",
+      "level": 2,
+      "zh": "好奇琢磨 / 想知道",
+      "tag": "轻快好奇 · 还没答案的发散",
+      "en_gloss": "Feel curious and gently ask yourself 'what if?' or 'why?'.",
+      "zh_gloss": "不带压力的脑海发问：仰望星空琢磨宇宙、或者礼貌问一句“不知您能否帮个忙（I was wondering if...）”。",
+      "when_to_use": "提出好奇疑问、极其礼貌地提出请求。",
+      "when_awkward": "拿着数据报表做严谨财务审计。",
+      "example": {
+        "en": "I sometimes wonder how many words an adult actually uses every day.",
+        "zh": "我有时会琢磨，一个成年人每天实际到底会用多少个词。"
+      }
+    },
+    {
+      "word": "ponder",
+      "phonetic": "/ˈpɒndər/",
+      "level": 2,
+      "zh": "沉思 / 反复斟酌",
+      "tag": "慢 + 深沉安静地掂量",
+      "en_gloss": "Think quietly, slowly, and deeply over a weighty question.",
+      "zh_gloss": "词根和 pound（磅/掂重量）同源：把一个重大问题放在心里反复掂量沉思，不急着立刻下结论。",
+      "when_to_use": "思考人生选择、权衡长远利弊、哲学式沉思。",
+      "when_awkward": "午饭点外卖选麻辣烫还是盖浇饭。",
+      "example": {
+        "en": "She sat by the lake pondering her next career move.",
+        "zh": "她坐在湖边，沉思着自己职业生涯的下一步。"
+      }
+    },
+    {
+      "word": "brainstorm",
+      "phonetic": "/ˈbreɪnstɔːrm/",
+      "level": 2,
+      "zh": "头脑风暴（发散碰撞点子）",
+      "tag": "快 + 发散求量不设限",
+      "en_gloss": "Generate lots of wild, unfiltered ideas quickly before judging them.",
+      "zh_gloss": "把理性批评先关掉，快速抛出一堆点子碰撞火花，常见于团队白板讨论或自己列草稿。",
+      "when_to_use": "项目起步找创意、起名字、列备选方案。",
+      "when_awkward": "一个人安静做微积分证明或核对合同条款。",
+      "example": {
+        "en": "We spent twenty minutes brainstorming playful names for the site.",
+        "zh": "我们花了二十分钟头脑风暴，给网站起了好几个有意思的名字。"
+      }
+    },
+    {
+      "word": "analyze",
+      "phonetic": "/ˈænəlaɪz/",
+      "level": 2,
+      "zh": "拆解分析（结构化剖析）",
+      "tag": "高度理性 · 拆成部件找规律",
+      "en_gloss": "Break a complex subject down into smaller parts to study how it works.",
+      "zh_gloss": "和发散的 brainstorm 相反，analyze 是拿手术刀把问题一层层剖开，用证据和逻辑找因果。",
+      "when_to_use": "复盘数据、排查系统瓶颈、写行业分析。",
+      "when_awkward": "纯靠直觉浪漫地胡思乱想。",
+      "example": {
+        "en": "Let's analyze where learners get stuck instead of guessing.",
+        "zh": "我们来分析一下学习者到底卡在哪里，别光靠猜。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "focus", "memory"],
+    "SD": ["decide", "know"],
+    "FW": ["why-mind"],
+    "notes_zh": "思考的四个象限极其清晰：「发散探索 ↔ 严谨收敛」×「轻快流转 ↔ 深沉慢炖」，一眼就能选中最贴切的动词。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「思维方向（开放发散↔逻辑收敛）」与「节奏分量（轻快随想↔沉重深思）」，分清五种思考。",
+    "prompt_en": "Drag across Mode (Divergent to Analytical) and Depth (Light to Heavy) to pick the exact thinking verb.",
+    "axes": {
+      "x_low_zh": "发散 / 好奇 · Open",
+      "x_high_zh": "逻辑 / 收敛 · Analytical",
+      "y_low_zh": "轻快 / 即兴 · Light",
+      "y_high_zh": "深沉 / 严谨 · Deep"
+    },
+    "template_en": "Before answering, he took a minute to {verb} the question.",
+    "template_zh": "回答之前，他花了一分钟{zh_verb}这个问题。",
+    "points": [
+      { "word": "wonder", "past": "wonder about", "zh_verb": "好奇地琢磨着", "x": 18, "y": 20, "tier": "micro", "note_zh": "轻快、开放、没有标准答案的好奇发问。", "note_en": "Light, curious, open-ended questioning." },
+      { "word": "brainstorm", "past": "brainstorm angles on", "zh_verb": "快速发散头脑风暴", "x": 22, "y": 72, "tier": "micro", "note_zh": "高能量、求量不设限地疯狂碰撞点子。", "note_en": "Energetic, unfiltered idea generation." },
+      { "word": "think", "past": "think over", "zh_verb": "平常地思考了一下", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：日常兜底，不偏发散也不偏学究。", "note_en": "Neutral macro anchor for using your mind." },
+      { "word": "ponder", "past": "ponder", "zh_verb": "安静而深沉地反复掂量", "x": 66, "y": 86, "tier": "micro", "note_zh": "慢节奏、有分量地反复权衡重大问题。", "note_en": "Slow, quiet, weighty reflection." },
+      { "word": "analyze", "past": "analyze", "zh_verb": "条分缕析地拆解", "x": 90, "y": 76, "tier": "micro", "note_zh": "把问题拆成组件与因果，最理性客观。", "note_en": "Structured, evidence-driven breakdown." }
+    ]
+  }
+}

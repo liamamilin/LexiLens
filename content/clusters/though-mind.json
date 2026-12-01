@@ -1,0 +1,160 @@
+{
+  "id": "though-mind",
+  "category": "FW",
+  "ru": "mind",
+  "related_rus": ["values", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "although / despite / even if",
+    "phonetic": "/ɔːlˈðoʊ · dɪˈspaɪt · ˈiːvən ɪf/",
+    "zh": "认知让步三剑客（心智转折骨架）",
+    "en_gloss": "Three high-value hinges for holding two conflicting ideas in mind without losing clarity.",
+    "zh_gloss": "成熟思考的标志是能同时容下反面事实：**although** 后接完整句子，**despite** 后接名词短语（绝不加 of），**even if** 则用于假设让步。",
+    "example": {
+      "en": "Although the idea felt risky, we shipped it despite tight time — and would do so even if traffic tripled.",
+      "zh": "尽管这个点子有点冒险，我们还是顶着时间紧把它发了出去——就算流量翻三倍也照样行。"
+    }
+  },
+  "micros": [
+    {
+      "word": "although",
+      "phonetic": "/ɔːlˈðoʊ/",
+      "level": 2,
+      "zh": "although · 尽管（后接完整主谓句）",
+      "tag": "真实事实让步 · 记住绝不和 but 连用！",
+      "en_gloss": "Admits a real fact (full clause) before delivering the surprising main outcome.",
+      "zh_gloss": "中文常说“虽然……但是……”，英文铁律是 **although 和 but 二选一，绝对不能同时出现**！",
+      "when_to_use": "承认一个真实存在的困难，但后半句依然成立。",
+      "when_awkward": "后面只接一个名词（例如不能说 although the rain ❌，要说 despite the rain ✅）。",
+      "example": {
+        "en": "Although he felt nervous at first, his presentation went smoothly.",
+        "zh": "尽管一开始他很紧张，演讲进行得却非常顺利。"
+      }
+    },
+    {
+      "word": "despite",
+      "phonetic": "/dɪˈspaɪt/",
+      "level": 2,
+      "zh": "despite · 顶着……阻碍（后接名词/动名词）",
+      "tag": "紧凑有力 · 绝不加 of",
+      "en_gloss": "Compact preposition taking a noun or -ing phrase to show you pushed past an obstacle.",
+      "zh_gloss": "新闻和商业写作最爱的精炼介词：记住 **despite 直接跟名词**（despite the rain ✅，千万别写成 despite of ❌；要加 of 必须用 in spite of）。",
+      "when_to_use": "用简洁名词概括阻力（despite high costs / despite the noise）。",
+      "when_awkward": "后面直接跟带主语动词的完整句子（除非加 the fact that）。",
+      "example": {
+        "en": "She stayed remarkably calm despite the noisy crowd.",
+        "zh": "尽管人群喧闹，她依然保持着惊人的镇定。"
+      }
+    },
+    {
+      "word": "even if",
+      "phonetic": "/ˈiːvən ɪf/",
+      "level": 2,
+      "zh": "even if · 就算 / 哪怕（极端假设）",
+      "tag": "还没发生 · 表明底线不受影响",
+      "en_gloss": "Tests an extreme hypothetical scenario to prove your conclusion still holds.",
+      "zh_gloss": "和 although（既成事实）最大的区别：even if 讨论的是“就算退一万步真的发生了……我也照样……”。",
+      "when_to_use": "做压力测试、表达坚定立场、预判最坏情况。",
+      "when_awkward": "描述已经确定发生过的真实过去（事实要用 even though / although）。",
+      "example": {
+        "en": "Keep the architecture simple even if the team grows to fifty people.",
+        "zh": "哪怕以后团队扩到五十人，也要把架构保持简洁。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["thought", "focus"],
+    "SD": ["decide", "think"],
+    "FW": ["why-mind", "but", "if"],
+    "notes_zh": "2 分钟破除中国学习者两大顽疾：1) although 后面不准再写 but；2) despite 后面不准加 of；3) 事实用 although，假设用 even if！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动三种让步开关，直观对比「既成事实（although + 完整句）」「名词浓缩阻力（despite + 名词）」与「极端假设（even if）」。",
+    "prompt_en": "Flip between 'although' (real fact + clause), 'despite' (compact noun obstacle), and 'even if' (hypothetical stress test).",
+    "scenarios": [
+      {
+        "ru": "mind",
+        "ru_zh": "认知与表达 · 事实 vs 假设",
+        "clause_a_en": "Watch how grammar and reality shift across the three hinges:",
+        "clause_a_zh": "观察三个让步词如何改变语法结构与“是否真实发生”：",
+        "switches": [
+          {
+            "word": "although",
+            "tier": "macro",
+            "clause_b_en": "Although the problem looked tangled, he spotted the pattern quickly.",
+            "clause_b_zh": "尽管问题看起来错综复杂，他还是很快看出了规律（既成事实 + 完整句）。",
+            "tilt": -35,
+            "relation_zh": "既成事实让步（后接完整句）",
+            "relation_en": "Real Fact + Full Clause",
+            "nuance_zh": "问题确实复杂（事实），记住主句前面不要再画蛇添足加 but！",
+            "nuance_en": "Admits a real fact — never add 'but' before the main clause."
+          },
+          {
+            "word": "despite",
+            "tier": "micro",
+            "clause_b_en": "Despite the noisy café, she stayed in deep concentration.",
+            "clause_b_zh": "顶着咖啡馆的喧闹，她依然保持着高度专注（名词阻力）。",
+            "tilt": 0,
+            "relation_zh": "浓缩名词阻力（绝不加 of）",
+            "relation_en": "Compact Noun Obstacle",
+            "nuance_zh": "把整句话压成一个干净的名词短语，写标题和职场总结格外利落。",
+            "nuance_en": "Packs the obstacle into a tight noun phrase — no 'of'!"
+          },
+          {
+            "word": "even if",
+            "tier": "micro",
+            "clause_b_en": "Even if the first hunch fails, the test still teaches us something.",
+            "clause_b_zh": "就算第一个直觉错了，这次测试依然能教会我们点什么（假设让步）。",
+            "tilt": 55,
+            "relation_zh": "极端假设压力测试",
+            "relation_en": "Hypothetical Stress Test",
+            "nuance_zh": "还没发生！提前把最坏情况摆上桌，证明你的结论依然站得住。",
+            "nuance_en": "Tests an imaginary worst-case to prove resilience."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "项目推进 · 避坑实战",
+        "clause_a_en": "Spot the exact structure in project communication:",
+        "clause_a_zh": "在项目沟通里精准挑出最利落的让步句式：",
+        "switches": [
+          {
+            "word": "despite",
+            "tier": "micro",
+            "clause_b_en": "We shipped on Friday despite two last-minute bugs.",
+            "clause_b_zh": "尽管临门一脚冒出两个 bug，我们周五还是准时上线了。",
+            "tilt": 0,
+            "relation_zh": "干脆利落 · 顶着阻碍达成",
+            "relation_en": "Crisp Obstacle Bypass",
+            "nuance_zh": "英文报道和复盘里最显高级的句型：主句放前面，despite + 阻力放后面。",
+            "nuance_en": "High-impact executive summary style."
+          },
+          {
+            "word": "although",
+            "tier": "macro",
+            "clause_b_en": "Although the draft works well, we should verify every link.",
+            "clause_b_zh": "虽然草稿跑得不错，我们还是应该把每个链接核实一遍。",
+            "tilt": -32,
+            "relation_zh": "先肯定后补充",
+            "relation_en": "Balanced Caveat",
+            "nuance_zh": "先承认优点再提改进，语气比一上来就说 but 更温和。",
+            "nuance_en": "Acknowledges progress smoothly before adding a check."
+          },
+          {
+            "word": "even if",
+            "tier": "micro",
+            "clause_b_en": "Save a local copy even if cloud sync looks green.",
+            "clause_b_zh": "哪怕云同步显示正常，也还是存一份本地备份。",
+            "tilt": 52,
+            "relation_zh": "防患未然底线原则",
+            "relation_en": "Safety-First Rule",
+            "nuance_zh": "不管好不好使都先留后手，和 in case 绝配！",
+            "nuance_en": "Pairs naturally with defensive habits."
+          }
+        ]
+      }
+    ]
+  }
+}

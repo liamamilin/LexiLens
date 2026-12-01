@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 65,
+  "total_clusters": 74,
   "total_rus": 25,
   "clusters": [
     {
@@ -64,6 +64,15 @@
       "ru": "daily-life",
       "status": "evergreen",
       "macro": "fish",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "focus",
+      "file": "focus.json",
+      "category": "RU",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "focus",
       "toy": "zoom-lens"
     },
     {
@@ -163,6 +172,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "medicine",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "memory",
+      "file": "memory.json",
+      "category": "RU",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "memory",
       "toy": "zoom-lens"
     },
     {
@@ -346,6 +364,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "decide",
+      "file": "decide.json",
+      "category": "SD",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "decide",
+      "toy": "direction-compass"
+    },
+    {
       "id": "eat",
       "file": "eat.json",
       "category": "SD",
@@ -370,6 +397,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "fit",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "forget",
+      "file": "forget.json",
+      "category": "SD",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "forget",
       "toy": "direction-compass"
     },
     {
@@ -398,6 +434,15 @@
       "status": "evergreen",
       "macro": "increase",
       "toy": "direction-compass"
+    },
+    {
+      "id": "know",
+      "file": "know.json",
+      "category": "SD",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "know",
+      "toy": "context-mixer"
     },
     {
       "id": "laugh",
@@ -451,6 +496,15 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "taste",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "think",
+      "file": "think.json",
+      "category": "SD",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "think",
       "toy": "direction-compass"
     },
     {
@@ -526,12 +580,30 @@
       "toy": "logic-switch"
     },
     {
+      "id": "though-mind",
+      "file": "though-mind.json",
+      "category": "FW",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "although / despite / even if",
+      "toy": "logic-switch"
+    },
+    {
       "id": "through",
       "file": "through.json",
       "category": "FW",
       "ru": "body",
       "status": "evergreen",
       "macro": "through",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "why-mind",
+      "file": "why-mind.json",
+      "category": "FW",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "because / since / therefore",
       "toy": "logic-switch"
     },
     {
@@ -550,6 +622,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "take care",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "i-think",
+      "file": "i-think.json",
+      "category": "Others",
+      "ru": "mind",
+      "status": "evergreen",
+      "macro": "I think",
       "toy": "context-mixer"
     },
     {
