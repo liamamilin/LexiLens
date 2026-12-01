@@ -1,0 +1,143 @@
+{
+  "id": "theory",
+  "category": "RU",
+  "ru": "science",
+  "related_rus": ["mind", "values"],
+  "status": "evergreen",
+  "macro": {
+    "word": "theory",
+    "phonetic": "/ˈθɪri/",
+    "zh": "科学理论（大词 · 知识框架锚点）",
+    "en_gloss": "In science, a well-tested framework backed by massive evidence — never 'just a wild guess'!",
+    "zh_gloss": "全英文世界误解最深的词：口语说“我有个 theory”常指“我瞎猜的”；但在科学里，**theory（如相对论、演化论）是经过成千上万次实验检验的最高级解释框架**！",
+    "example": {
+      "en": "Plate tectonic theory explains earthquakes, volcanoes, and mountain ranges together.",
+      "zh": "板块构造理论将地震、火山和山脉的形成统一解释清楚了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "guess",
+      "phonetic": "/ɡes/",
+      "level": 2,
+      "zh": "猜测 / 瞎猜",
+      "tag": "零实验支撑 · 随口一说",
+      "en_gloss": "An opinion or answer formed with little or no evidence — pure intuition or luck.",
+      "zh_gloss": "完全没有数据支撑的随口猜测（wild guess 瞎猜、educated guess 有根据的猜测）。",
+      "when_to_use": "猜硬币正反面、没看数据前先猜个数字。",
+      "when_awkward": "把爱因斯坦广义相对论称为 a guess ❌。",
+      "example": {
+        "en": "Without checking the thermometer, any estimate is just a wild guess.",
+        "zh": "不看温度计的话，任何估算都只是瞎猜。"
+      }
+    },
+    {
+      "word": "hypothesis",
+      "phonetic": "/haɪˈpɑːθəsɪs/",
+      "level": 2,
+      "zh": "科学假说（待实验检验的猜想）",
+      "tag": "实验起点 · 必须“可证伪”",
+      "en_gloss": "A specific, testable prediction proposed before running an experiment (plural: hypotheses).",
+      "zh_gloss": "科研第一步！科学家看到现象后提出一个“可以设计实验来打脸或证实的猜想”（test a hypothesis，复数把 -is 改成 -es）。",
+      "when_to_use": "写实验报告、A/B 测试先立下待验证假设。",
+      "when_awkward": "形容已经经过百年验证的万有引力定律。",
+      "example": {
+        "en": "Our hypothesis is that shaded soil loses half as much moisture by noon.",
+        "zh": "我们的假说是：遮荫土壤到正午时流失的水分只有暴晒土的一半。"
+      }
+    },
+    {
+      "word": "law",
+      "phonetic": "/lɔː/",
+      "level": 2,
+      "zh": "科学定律（描述自然恒定关系）",
+      "tag": "公式化规律 · 讲“是什么”，不讲“为什么”",
+      "en_gloss": "A concise rule or equation describing a consistent natural pattern under given conditions.",
+      "zh_gloss": "牛顿运动定律、热力学定律：用简洁公式精准描述“自然界每次都会怎么表现”；而 **theory** 则负责解释“背后深层机制为什么如此”。",
+      "when_to_use": "引用物理学或化学的普适定量规律。",
+      "when_awkward": "把一个还没做过实验的新点子叫 scientific law。",
+      "example": {
+        "en": "Newton's law of cooling predicts how fast hot tea reaches room temperature.",
+        "zh": "牛顿冷却定律能预测热茶降到室温的速度有多快。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "evidence"],
+    "SD": ["observe-sci", "prove", "discover"],
+    "FW": ["sci-prep", "sci-cause"],
+    "Others": ["back-to-the-drawing-board"],
+    "notes_zh": "科学认知四级台阶：随口一说叫 guess，待实验验证叫 hypothesis，海量证据支撑的解释框架叫 theory，恒定定量公式叫 law。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换科研成熟度推子，彻底分清「随口猜（guess）」「待测假说（hypothesis）」「成熟理论（theory）」与「自然定律（law）」。",
+    "prompt_en": "Slide across scientific maturity to separate 'guess', 'hypothesis', 'theory', and 'law'.",
+    "base_intent_zh": "核心对象：科学解释的不同成熟层级",
+    "base_intent_en": "Core Subject: Levels of scientific explanation",
+    "meters": {
+      "a_zh": "实证支撑度 Empirical Backing",
+      "a_en": "Empirical Backing",
+      "b_zh": "解释覆盖广度 Explanatory Scope",
+      "b_en": "Explanatory Scope"
+    },
+    "channels": [
+      {
+        "id": "guess",
+        "label_zh": "起点 · 随口猜测",
+        "label_en": "Wild Guess",
+        "word": "guess",
+        "tier": "micro",
+        "warmth": 8,
+        "formality": 12,
+        "prompt_q_en": "Stage: Before any data or logic",
+        "reply_en": "My first guess was that copper cools slower than aluminum, before checking the chart.",
+        "reply_zh": "在看图表之前，我一开始瞎猜铜比铝散热慢。",
+        "tip_zh": "零实验支撑：纯靠直觉或运气。",
+        "tip_en": "Zero testing — pure hunch."
+      },
+      {
+        "id": "hypothesis",
+        "label_zh": "立项 · 可检验假说",
+        "label_en": "Testable Hypothesis",
+        "word": "hypothesis",
+        "tier": "micro",
+        "warmth": 42,
+        "formality": 38,
+        "prompt_q_en": "Stage: Designing an experiment",
+        "reply_en": "We ran three trials to test our hypothesis about overnight battery drain.",
+        "reply_zh": "我们跑了三轮试验，来检验关于夜间电池掉电的假说。",
+        "tip_zh": "窄而锋利：专门写出来等着被实验证实或推翻。",
+        "tip_en": "Focused, testable prediction ready for the lab."
+      },
+      {
+        "id": "theory",
+        "label_zh": "框架 · 科学理论",
+        "label_en": "Scientific Theory",
+        "word": "theory",
+        "tier": "macro",
+        "warmth": 92,
+        "formality": 95,
+        "prompt_q_en": "Stage: Broad, heavily tested explanation",
+        "reply_en": "Germ theory revolutionized hospitals by explaining why handwashing saves lives.",
+        "reply_zh": "细菌理论解释了为什么洗手能救命，从而彻底革新了现代医院。",
+        "tip_zh": "实证与覆盖面双极高：科学界解释“为什么”的最高殿堂。",
+        "tip_en": "Peak scientific explanation backed by mountains of evidence."
+      },
+      {
+        "id": "law",
+        "label_zh": "定律 · 恒定规律",
+        "label_en": "Natural Law",
+        "word": "law",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 74,
+        "prompt_q_en": "Stage: Universal quantitative rule",
+        "reply_en": "The law of conservation of energy states that energy changes form without vanishing.",
+        "reply_zh": "能量守恒定律指出能量只会转换形式，而不会凭空消失。",
+        "tip_zh": "简洁精准描述自然界“总是如何发生”的恒定关系。",
+        "tip_en": "Describes an invariable pattern across nature."
+      }
+    ]
+  }
+}

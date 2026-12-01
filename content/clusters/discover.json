@@ -1,0 +1,143 @@
+{
+  "id": "discover",
+  "category": "SD",
+  "ru": "science",
+  "related_rus": ["technology", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "discover",
+    "phonetic": "/dɪˈskʌvər/",
+    "zh": "发现（原本已存在之物）（大词 · 探索锚点）",
+    "en_gloss": "To find a hidden law of nature, planet, cure, or island that already existed before anyone knew it.",
+    "zh_gloss": "科学史最神圣的分水岭：**discover** 是“把盖在自然真相上的布掀开（dis + cover）”，发现**本来就存在**的规律或事物；人类从零造出来的东西则必须用 **invent**！",
+    "example": {
+      "en": "Marie Curie helped discover two previously unknown radioactive elements.",
+      "zh": "居里夫人协助发现了两种此前未知的放射性元素。"
+    }
+  },
+  "micros": [
+    {
+      "word": "spot",
+      "phonetic": "/spɑːt/",
+      "level": 2,
+      "zh": "一眼认出 / 捕捉到（微弱信号）",
+      "tag": "视力敏锐 · 从杂乱里挑出来",
+      "en_gloss": "To catch sight of a subtle pattern, comet, or error amid a crowded background.",
+      "zh_gloss": "在一大堆星图、代码或显微镜照片里，眼尖地一眼揪出那个异常亮点（spot a typo / spot a comet）。",
+      "when_to_use": "在望远镜照片里一眼认出新彗星、在报表里揪出异常点。",
+      "when_awkward": "把爱迪生反复试错造出实用白炽灯泡说成 spot a lightbulb ❌。",
+      "example": {
+        "en": "Amateur stargazers often spot faint comets before automated surveys do.",
+        "zh": "业余观星者常常比自动巡天望远镜更早捕捉到暗淡彗星。"
+      }
+    },
+    {
+      "word": "uncover",
+      "phonetic": "/ʌnˈkʌvər/",
+      "level": 2,
+      "zh": "揭开 / 挖掘出隐藏真相",
+      "tag": "层层剥开 · 埋藏已久",
+      "en_gloss": "To bring to light something long buried, hidden, or covered up — fossils, ruins, or root causes.",
+      "zh_gloss": "像考古刷去泥土、记者翻出档案一样，把藏在深处的底层原因或埋藏文物一步步揭露出来。",
+      "when_to_use": "挖掘化石、揭开疾病致病机理、查明事故深层原因。",
+      "when_awkward": "发明一台全新的显微镜（那是 invent）。",
+      "example": {
+        "en": "Drilling mud cores uncovered pollen from an ancient subtropical forest.",
+        "zh": "钻取泥芯揭开了远古亚热带森林花粉的秘密。"
+      }
+    },
+    {
+      "word": "invent",
+      "phonetic": "/ɪnˈvent/",
+      "level": 2,
+      "zh": "发明 / 从零创造（自然界原本没有）",
+      "tag": "绝不与 discover 混用！",
+      "en_gloss": "To design and build a brand-new device, tool, or method that never existed before.",
+      "zh_gloss": "黄金对比铁律：牛顿**发现**（discovered）万有引力，因为引力本来就在；贝尔**发明**（invented）电话，因为自然界长不出电话机！",
+      "when_to_use": "发明指南针、发明新算法、创造新工具。",
+      "when_awkward": "写成 Columbus invented America ❌（美洲本来就在，是 discovered/reached，不是发明出来的！）。",
+      "example": {
+        "en": "Engineers invented a folded solar array that fits inside a narrow rocket nose.",
+        "zh": "工程师们发明了一种能装进狭窄火箭头锥里的折叠太阳能阵列。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "evidence", "theory"],
+    "SD": ["observe-sci", "prove"],
+    "FW": ["sci-prep", "sci-cause"],
+    "Others": ["back-to-the-drawing-board"],
+    "notes_zh": "别再混用 discover 与 invent：自然界本来就有的叫 discover（发现），人类大脑和双手从零造出来的叫 invent（发明）！"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换探索与创造场景，彻底分清「一眼捕捉（spot）」「揭开掩盖（uncover）」「发现自然（discover）」和「从零发明（invent）」。",
+    "prompt_en": "Switch science contexts to separate 'spot', 'uncover', 'discover', and 'invent'.",
+    "base_intent_zh": "核心意图：找到未知事物或造出新东西",
+    "base_intent_en": "Core Intent: Finding what exists vs. creating what's new",
+    "meters": {
+      "a_zh": "自然既有 ↔ 人类创造 Creation",
+      "a_en": "Human Invention",
+      "b_zh": "突破分量 Breakthrough",
+      "b_en": "Breakthrough"
+    },
+    "channels": [
+      {
+        "id": "spot",
+        "label_zh": "眼尖 · 捕捉微弱信号",
+        "label_en": "Spot a Clue",
+        "word": "spot",
+        "tier": "micro",
+        "warmth": 10,
+        "formality": 35,
+        "prompt_q_en": "Action: Quick visual catch",
+        "reply_en": "Software helped astronomers spot a tiny wobble in the star's orbit.",
+        "reply_zh": "软件帮助天文学家捕捉到了恒星轨道上的微小摆动。",
+        "tip_zh": "纯粹观察既有信号：眼尖抓出隐藏在背景里的异常。",
+        "tip_en": "Spots an existing signal hidden in noise."
+      },
+      {
+        "id": "uncover",
+        "label_zh": "剥茧 · 揭开埋藏真相",
+        "label_en": "Uncover",
+        "word": "uncover",
+        "tier": "micro",
+        "warmth": 20,
+        "formality": 74,
+        "prompt_q_en": "Action: Digging beneath the surface",
+        "reply_en": "Genetic sequencing uncovered how wildflowers survived the ice age.",
+        "reply_zh": "基因测序揭开了野花如何在冰河期存活下来的秘密。",
+        "tip_zh": "去掉遮盖：把长久以来藏在底层的原因翻出来。",
+        "tip_en": "Removes layers to reveal a buried truth."
+      },
+      {
+        "id": "discover",
+        "label_zh": "探索 · 发现自然规律",
+        "label_en": "Discover",
+        "word": "discover",
+        "tier": "macro",
+        "warmth": 15,
+        "formality": 95,
+        "prompt_q_en": "Action: Finding an unknown law or world",
+        "reply_en": "Biologists continue to discover glowing deep-sea species near ocean trenches.",
+        "reply_zh": "生物学家不断在海沟附近发现会发光的深海物种。",
+        "tip_zh": "高突破、纯探索：对象在人类到来前就已客观存在。",
+        "tip_en": "Major finding of something that already existed in nature."
+      },
+      {
+        "id": "invent",
+        "label_zh": "造物 · 从零发明工具",
+        "label_en": "Invent",
+        "word": "invent",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 95,
+        "prompt_q_en": "Action: Creating a brand-new device",
+        "reply_en": "Optical physicists had to invent a sharper mirror before they could see that far.",
+        "reply_zh": "光学物理学家必须先发明出更精密的反射镜，才能看清那么远的地方。",
+        "tip_zh": "100% 人类创造：没有人类动手设计，宇宙里原本没有它。",
+        "tip_en": "Pure human creation — did not exist before."
+      }
+    ]
+  }
+}

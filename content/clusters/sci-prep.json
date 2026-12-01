@@ -1,0 +1,131 @@
+{
+  "id": "sci-prep",
+  "category": "FW",
+  "ru": "science",
+  "related_rus": ["technology", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "in / under / via / based on",
+    "phonetic": "/ɪn · ˈʌndər · ˈvaɪə · beɪst ɑːn/",
+    "zh": "科研与实验四大逻辑介词骨架",
+    "en_gloss": "Four staple academic prepositions: in theory / in practice, under controlled conditions, via laser, based on data.",
+    "zh_gloss": "读论文和写实验报告每天都见到的四个固定骨架：**in** theory vs **in** practice（理论上 vs 实践中）、**under** controlled conditions（在受控条件下）、**via**（通过某仪器/手段）、**based on**（基于数据/证据）。",
+    "example": {
+      "en": "In theory the reaction works fast, yet under cold lab conditions observed via microscope and based on new data, it slows down.",
+      "zh": "理论上该反应很快，但在低温实验条件下通过显微镜观测并基于新数据来看，它会变慢。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in theory / in practice",
+      "phonetic": "/ɪn ˈθɪri · ɪn ˈpræktɪs/",
+      "level": 2,
+      "zh": "in · 理论上 vs 实际运行中",
+      "tag": "神级对照 · 理想很丰满，现实看实测",
+      "en_gloss": "'In theory' describes what should work on paper; 'in practice' reveals what actually happens in the real world.",
+      "zh_gloss": "科学和工程评审最常用的一对词：**In theory, it's simple; in practice, friction ruins it**（理论上很简单，实际操作中摩擦力把它毁了）。",
+      "when_to_use": "对比理想模型与真实实验误差、论文讨论局限性。",
+      "when_awkward": "把“在理论上”写成 on theory ❌（固定用 **in theory** ✅）。",
+      "example": {
+        "en": "In theory the battery charges in ten minutes, though in practice heat slows it down.",
+        "zh": "理论上电池十分钟就能充满，不过实际使用中发热会让速度变慢。"
+      }
+    },
+    {
+      "word": "under (conditions / pressure)",
+      "phonetic": "/ˈʌndər/",
+      "level": 2,
+      "zh": "under · 在（某种实验条件/压力）下",
+      "tag": "under the microscope · under pressure",
+      "en_gloss": "Specifies the exact temperature, pressure, or lab rules governing an experiment ('under lab conditions').",
+      "zh_gloss": "只要设定实验室条件或外部环境约束，介词用 **under**：under controlled conditions（受控条件下）、under high pressure（高压下）、under a microscope（显微镜下）。",
+      "when_to_use": "写实验方法部分交代温度气压条件、生物在显微镜下观测。",
+      "when_awkward": "写成 in controlled conditions ❌（实验条件常规用 under ✅）。",
+      "example": {
+        "en": "Water boils well below 100 °C under thin high-altitude air pressure.",
+        "zh": "在稀薄的高海拔气压下，水远低于一百摄氏度就会沸腾。"
+      }
+    },
+    {
+      "word": "based on / via",
+      "phonetic": "/beɪst ɑːn · ˈvaɪə/",
+      "level": 2,
+      "zh": "based on（基于数据）& via（经由某仪器方法）",
+      "tag": "论据底座 vs 实验手段",
+      "en_gloss": "'Based on' anchors conclusions in evidence; 'via' names the instrument or channel used to measure.",
+      "zh_gloss": "论文结论靠 **based on** 亮出证据底座（千万别漏掉 d 写成 base on ❌！）；方法路径用 **via**（通过 X 光或卫星测量）。",
+      "when_to_use": "引出数据支撑的结论、说明观测使用的仪器手段。",
+      "when_awkward": "把“基于这份数据”写成 basing on the data ❌（必须用 **based on** ✅）。",
+      "example": {
+        "en": "Based on satellite images captured via radar, the ice shelf thinned by two meters.",
+        "zh": "基于雷达捕获的卫星图像，该冰架变薄了两米。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "evidence", "theory"],
+    "SD": ["observe-sci", "prove", "discover"],
+    "FW": ["sci-cause"],
+    "Others": ["back-to-the-drawing-board"],
+    "notes_zh": "论文与实验四件套：理论与实践对比用 in，受控实验条件用 under，仪器途径用 via，数据底座用 based on。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动科研介词开关，练熟“理论与实践（in）”“实验条件（under）”“仪器手段（via）”和“数据支撑（based on）”。",
+    "prompt_en": "Flip between 'in', 'under', 'via', and 'based on' to write crisp scientific statements.",
+    "scenarios": [
+      {
+        "ru": "science",
+        "ru_zh": "实验报告 · 四大精准连接",
+        "clause_a_en": "Connect the scientific claim to its condition or method:",
+        "clause_a_zh": "看清你在交代理论对比、实验条件、仪器还是证据底座：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "macro",
+            "clause_b_en": "In theory, superconductors carry current with zero heat loss.",
+            "clause_b_zh": "在理论上，超导体传输电流时可以实现零热损耗（in theory）。",
+            "tilt": -40,
+            "relation_zh": "理论 / 实践对比（in theory / in practice）",
+            "relation_en": "Theory vs Practice",
+            "nuance_zh": "固定搭配永远是 in theory 和 in practice。",
+            "nuance_en": "Always pair 'theory' and 'practice' with 'in'."
+          },
+          {
+            "word": "under",
+            "tier": "micro",
+            "clause_b_en": "Identical seeds behaved differently under low-oxygen greenhouse conditions.",
+            "clause_b_zh": "相同的种子在低氧温室条件下表现出了不同的生长状态（under conditions）。",
+            "tilt": -10,
+            "relation_zh": "实验条件约束（under conditions）",
+            "relation_en": "Controlled Conditions",
+            "nuance_zh": "温度、压力、光照和显微镜观察一律用 under。",
+            "nuance_en": "Standard frame for pressure, temperature, and lab rules."
+          },
+          {
+            "word": "via",
+            "tier": "micro",
+            "clause_b_en": "Chemists tracked the molecule's shape via X-ray crystallography.",
+            "clause_b_zh": "化学家通过 X 射线晶体学追踪到了该分子的形状（via）。",
+            "tilt": 25,
+            "relation_zh": "经由仪器/方法（via）",
+            "relation_en": "Experimental Method",
+            "nuance_zh": "比 using 更简洁学术：直接点出检测手段。",
+            "nuance_en": "Crisp marker for the technical instrument or channel."
+          },
+          {
+            "word": "based on",
+            "tier": "micro",
+            "clause_b_en": "Based on ten years of blood samples, the trial cleared safety review.",
+            "clause_b_zh": "基于十年的血液样本，该试验通过了安全审查（based on）。",
+            "tilt": 55,
+            "relation_zh": "证据底座（based on）",
+            "relation_en": "Evidence Foundation",
+            "nuance_zh": "注意拼写：句首和句中都用过去分词 based on，不写 base on。",
+            "nuance_en": "Always 'based on' (with -d) when citing evidence."
+          }
+        ]
+      }
+    ]
+  }
+}

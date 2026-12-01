@@ -1,0 +1,123 @@
+{
+  "id": "evidence",
+  "category": "RU",
+  "ru": "science",
+  "related_rus": ["governance-law", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "evidence",
+    "phonetic": "/ˈevɪdəns/",
+    "zh": "证据 / 实证依据（大词 · 科学立论锚点）",
+    "en_gloss": "Facts, measurements, or observations that support a scientific claim or verdict (uncountable!).",
+    "zh_gloss": "科研与辩论里最稳重的核心词（注意不可数：可以说 a piece of evidence，绝不能说 an evidence ❌！）；从零散线索到铁证，分量逐级递增。",
+    "example": {
+      "en": "Strong evidence from ice cores shows how Earth's climate shifted over millennia.",
+      "zh": "来自冰芯的强有力证据显示了地球气候几千年来的演变。"
+    }
+  },
+  "micros": [
+    {
+      "word": "clue",
+      "phonetic": "/kluː/",
+      "level": 2,
+      "zh": "线索 / 蛛丝马迹",
+      "tag": "前期微弱 · 引导方向",
+      "en_gloss": "A small hint or trace that points investigators toward a possible answer.",
+      "zh_gloss": "破案或科研刚起步时的“微弱提示”（not a clue 一点头绪都没有）：还远不够定论，但指明了往哪边查。",
+      "when_to_use": "化石上的咬痕线索、破案找到的第一枚指纹。",
+      "when_awkward": "把已经经过十年双盲试验确认的医学铁证只叫 clue。",
+      "example": {
+        "en": "Tiny scratches on fossil teeth gave researchers a clue about ancient diets.",
+        "zh": "化石牙齿上的细微划痕为研究者提供了关于远古食谱的线索。"
+      }
+    },
+    {
+      "word": "data",
+      "phonetic": "/ˈdeɪtə/",
+      "level": 2,
+      "zh": "原始数据 / 观测记录",
+      "tag": "尚未解释的数字与事实集合",
+      "en_gloss": "Raw numbers, readings, and facts collected before interpretation (plural or mass noun).",
+      "zh_gloss": "温度计读数、问卷结果、基因序列——本身还没讲出故事，经过清洗和分析后才变成支撑结论的 evidence。",
+      "when_to_use": "收集实验读数（collect data）、对比公开数据集（dataset）。",
+      "when_awkward": "在日常闲聊里把朋友告诉你的一个小八卦叫 data。",
+      "example": {
+        "en": "Raw sensor data only becomes useful evidence once outliers are checked.",
+        "zh": "原始传感器数据只有经过异常值核查后，才能成为有用的证据。"
+      }
+    },
+    {
+      "word": "proof",
+      "phonetic": "/pruːf/",
+      "level": 2,
+      "zh": "确凿证明 / 数学铁证",
+      "tag": "最高确定性 · 几乎无懈可击",
+      "en_gloss": "Conclusive evidence or logical reasoning that establishes a fact beyond serious doubt.",
+      "zh_gloss": "比 evidence 更绝对！数学定理的“严谨证明”（a mathematical proof）或一锤定音的实锤铁证（waterproof / bulletproof 也借用此词根）。",
+      "when_to_use": "数学几何证明、拿出决定性一锤定音的铁证。",
+      "when_awkward": "在实证科学里动辄说“百分百绝对 proof”——实证科学家通常更谨慎地用 strong evidence ✅。",
+      "example": {
+        "en": "In geometry, a single counterexample defeats an entire attempted proof.",
+        "zh": "在几何学中，只要一个反例就能推翻整套试探性证明。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "theory"],
+    "SD": ["observe-sci", "prove", "discover"],
+    "FW": ["sci-prep", "sci-cause"],
+    "Others": ["back-to-the-drawing-board"],
+    "notes_zh": "科学定论的四阶分量：微弱提示叫 clue，原始读数叫 data，支撑假说叫 evidence（不可数），无懈可击的定论叫 proof。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动确定性放大镜，看科研依据如何从零散的「线索（clue）」「原始数据（data）」一步步夯实为「实证（evidence）」与「铁证（proof）」。",
+    "prompt_en": "Slide across certainty: 'clue', 'data', 'evidence', and 'proof'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "clue",
+        "zh": "线索（初步提示）",
+        "zoom": "0.5× 蛛丝马迹",
+        "sentence_en": "Faint ripples in the starlight offered the first clue of a hidden planet.",
+        "sentence_zh": "星光中微弱的波动提供了隐藏行星的第一条线索。",
+        "zoom_note_zh": "确定性最低，但足够点燃好奇心和下一步实验。",
+        "zoom_note_en": "Early hint — points where to look next."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "data",
+        "zh": "原始数据（客观读数）",
+        "zoom": "1× 测量记录",
+        "sentence_en": "Weather balloons beam back pressure and wind data twice a day.",
+        "sentence_zh": "气象气球每天两次传回气压和风速数据。",
+        "zoom_note_zh": "客观但未加工：一堆等待分析的事实与数字。",
+        "zoom_note_en": "Raw measurements waiting for analysis."
+      },
+      {
+        "level": 2,
+        "tier": "macro",
+        "word": "evidence",
+        "zh": "实证依据（不可数大词）",
+        "zoom": "3× 支撑结论",
+        "sentence_en": "Growing evidence links clean indoor air filters to sharper afternoon focus.",
+        "sentence_zh": "越来越多的证据将洁净室内空气过滤与午后更清晰的专注力联系起来。",
+        "zoom_note_zh": "科学界最严谨稳妥的用词：足以支撑判断但仍保持开放。",
+        "zoom_note_en": "Carefully interpreted facts supporting a claim (uncountable)."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "proof",
+        "zh": "确凿证明（终极铁证）",
+        "zoom": "10× 一锤定音",
+        "sentence_en": "After a century of attempts, her equation provided airtight mathematical proof.",
+        "sentence_zh": "历经一个世纪的尝试，她的方程终于给出了无懈可击的数学证明。",
+        "zoom_note_zh": "最高确定性：主要留在数学逻辑或无可辩驳的实锤现场。",
+        "zoom_note_en": "Conclusive certainty — standard in math and airtight cases."
+      }
+    ]
+  }
+}

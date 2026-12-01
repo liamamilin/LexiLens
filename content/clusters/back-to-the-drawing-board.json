@@ -1,0 +1,172 @@
+{
+  "id": "back-to-the-drawing-board",
+  "category": "Others",
+  "ru": "science",
+  "related_rus": ["learning", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "try again",
+    "phonetic": "/traɪ əˈɡen/",
+    "zh": "再试一次（大词 · 科研试错锚点）",
+    "en_gloss": "To make another attempt after failing — simple and honest, while labs and engineering teams use richer idioms.",
+    "zh_gloss": "做实验、搞研发每天都在试错和重来；学会下面四个英语实验室与工程界最爱说的习惯用语，瞬间融入科研团队。",
+    "example": {
+      "en": "The first prototype leaked, so we need to try again.",
+      "zh": "第一个原型漏水了，所以我们得再试一次。"
+    }
+  },
+  "micros": [
+    {
+      "word": "back to the drawing board",
+      "phonetic": "/bæk tuː ðə ˈdrɔːɪŋ bɔːrd/",
+      "level": 2,
+      "zh": "推倒重来 / 回到绘图板前",
+      "tag": "原型失败 · 坦然从头设计",
+      "en_gloss": "Starting a plan or design over from scratch because the current attempt completely failed.",
+      "zh_gloss": "源自早期飞机设计师测试失败后把图纸摊回绘图板：当方案彻底走不通时，笑着说一句 **Back to the drawing board!**（推倒重来吧！），不崩溃也不甩锅。",
+      "when_to_use": "实验彻底证伪、新功能测试全挂需要重新设计架构。",
+      "when_awkward": "只是改了一个小错别字（小修改不用推倒重来）。",
+      "example": {
+        "en": "When the bridge model buckled at half load, the team went back to the drawing board.",
+        "zh": "当桥梁模型在半载时就屈曲变形，团队立刻回到绘图板推倒重来。"
+      }
+    },
+    {
+      "word": "rule of thumb",
+      "phonetic": "/ruːl əv θʌm/",
+      "level": 2,
+      "zh": "经验法则 / 大致实用的土办法",
+      "tag": "不用精密公式 · 一眼估算管用",
+      "en_gloss": "A practical, rough guideline learned from experience rather than strict scientific formulas.",
+      "zh_gloss": "就像用大拇指大致比划长度一样：虽然不是 100% 精确，但日常特别好使的经验规律（As a rule of thumb, ... 按经验来看）。",
+      "when_to_use": "分享煮饭、写代码、户外徒步的实用经验公式。",
+      "when_awkward": "在发射火箭计算轨道时说“我们按大概经验法则来” ❌。",
+      "example": {
+        "en": "As a rule of thumb, pack one extra liter of water for every two hours in desert sun.",
+        "zh": "按经验法则，在沙漠烈日下每徒步两小时就要多带一升水。"
+      }
+    },
+    {
+      "word": "margin of error",
+      "phonetic": "/ˈmɑːrdʒɪn əv ˈerər/",
+      "level": 2,
+      "zh": "误差范围 / 容错余地",
+      "tag": "科学谦逊 · 承认测量有波动",
+      "en_gloss": "The small built-in range showing how far a poll, measurement, or estimate might stray from true reality.",
+      "zh_gloss": "严谨科研与民调的标配（plus or minus 3%）：既指统计学误差区间，也喻指工程上留出的安全容错余地（zero margin for error 零容错）。",
+      "when_to_use": "解读民意调查置信区间、强调航天对接几乎没有容错空间。",
+      "when_awkward": "和朋友约晚饭迟到了半小时（那叫 running late）。",
+      "example": {
+        "en": "The survey carries a three-point margin of error on both sides.",
+        "zh": "这项调查结果在正负两端各有三个百分点的误差范围。"
+      }
+    },
+    {
+      "word": "eureka moment",
+      "phonetic": "/jʊˈriːkə ˈmoʊmənt/",
+      "level": 2,
+      "zh": "灵光乍现的顿悟时刻",
+      "tag": "阿基米德“我找到了！” · 高光瞬间",
+      "en_gloss": "A sudden flash of joy and insight when a stubborn puzzle finally clicks into place.",
+      "zh_gloss": "源自古希腊阿基米德泡澡悟出浮力定律时喊出的 **Eureka!（我找到了！）**——指苦思冥想几天后突然彻底想通的那一秒！",
+      "when_to_use": "终于找到折磨三天的代码 bug 根因、科研思路突然打通。",
+      "when_awkward": "日常按部就班照着菜谱炒了一盘普通青菜。",
+      "example": {
+        "en": "Halfway through her morning jog, she had a eureka moment about the missing equation.",
+        "zh": "晨跑到一半时，她对那个缺失的方程突然迎来了灵光乍现的顿悟。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "evidence", "theory"],
+    "SD": ["observe-sci", "prove", "discover"],
+    "FW": ["sci-prep", "sci-cause"],
+    "Others": ["got-it", "yes"],
+    "notes_zh": "科研与工程界的四大真实心法：挂了重来叫 back to the drawing board，实用经验叫 rule of thumb，承认波动叫 margin of error，顿悟突破叫 eureka moment。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换实验室与研发日常瞬间，把平淡的 try again 换成充满科研质感与幽默感的地道表达。",
+    "prompt_en": "Switch lab moments to pick 'back to the drawing board', 'rule of thumb', 'margin of error', or 'eureka moment'.",
+    "base_intent_zh": "核心意图：面对实验成败、估算或顿悟",
+    "base_intent_en": "Core Intent: Handling failure, estimates, and breakthroughs",
+    "meters": {
+      "a_zh": "突破兴奋度 Breakthrough",
+      "a_en": "Breakthrough",
+      "b_zh": "实操严谨度 Pragmatism",
+      "b_en": "Pragmatism"
+    },
+    "channels": [
+      {
+        "id": "try-again",
+        "label_zh": "基准 · 再试一次",
+        "label_en": "Try Again",
+        "word": "try again",
+        "tier": "macro",
+        "warmth": 40,
+        "formality": 45,
+        "prompt_q_en": "Moment: Minor retry",
+        "reply_en": "Reset the timer and try again with a fresh batch of yeast.",
+        "reply_zh": "把计时器归零，换一批新酵母再试一次。",
+        "tip_zh": "朴实通用，适合小步重试。",
+        "tip_en": "Simple baseline for another attempt."
+      },
+      {
+        "id": "drawing-board",
+        "label_zh": "重启 · 推倒重来",
+        "label_en": "Drawing Board",
+        "word": "back to the drawing board",
+        "tier": "micro",
+        "warmth": 18,
+        "formality": 86,
+        "prompt_q_en": "Moment: Prototype fails completely",
+        "reply_en": "Our wing design stalled in the wind tunnel — back to the drawing board!",
+        "reply_zh": "我们的机翼设计在风洞里失速了——推倒回绘图板重来！",
+        "tip_zh": "科研坦诚最高境界：不掩饰失败，干脆清零重构。",
+        "tip_en": "Candid engineering reset when a whole approach fails."
+      },
+      {
+        "id": "rule-thumb",
+        "label_zh": "经验 · 实用土法则",
+        "label_en": "Rule of Thumb",
+        "word": "rule of thumb",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 88,
+        "prompt_q_en": "Moment: Quick field estimate",
+        "reply_en": "A handy rule of thumb is to double your first time estimate for lab setup.",
+        "reply_zh": "一个好用的经验法则是：把你最初估算的实验准备时间翻倍。",
+        "tip_zh": "极实用接地气：老手用经验快速避坑。",
+        "tip_en": "Practical shortcut that works in most everyday cases."
+      },
+      {
+        "id": "margin",
+        "label_zh": "严谨 · 误差范围",
+        "label_en": "Margin of Error",
+        "word": "margin of error",
+        "tier": "micro",
+        "warmth": 50,
+        "formality": 96,
+        "prompt_q_en": "Moment: Interpreting lab readings",
+        "reply_en": "Both samples fall within the instrument's two-percent margin of error.",
+        "reply_zh": "两份样本的差异都在仪器百分之二的误差范围之内。",
+        "tip_zh": "科学严谨度满分：不被随机噪声误导。",
+        "tip_en": "Highest analytical rigor — respects measurement limits."
+      },
+      {
+        "id": "eureka",
+        "label_zh": "高光 · 顿悟时刻",
+        "label_en": "Eureka Moment",
+        "word": "eureka moment",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 72,
+        "prompt_q_en": "Moment: Sudden breakthrough insight",
+        "reply_en": "Spotting the upside-down lens gave the whole optical team a true eureka moment.",
+        "reply_zh": "发现装反的那枚透镜让整个光学团队迎来了真正的顿悟时刻。",
+        "tip_zh": "兴奋感爆棚：卡了很久的谜题瞬间豁然开朗。",
+        "tip_en": "Peak breakthrough joy when the missing piece snaps in."
+      }
+    ]
+  }
+}

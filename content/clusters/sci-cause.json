@@ -1,0 +1,131 @@
+{
+  "id": "sci-cause",
+  "category": "FW",
+  "ru": "science",
+  "related_rus": ["mind", "health"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cause",
+    "phonetic": "/kɔːz/",
+    "zh": "导致 / 引起（大词 · 因果逻辑锚点）",
+    "en_gloss": "To directly make something happen — the strongest claim in science, never use it for mere coincidence!",
+    "zh_gloss": "科学思维第一铁律：**Correlation is not causation（相关不等于因果）**！只有确定 A 直接触发 B 才能用 **cause**；如果只是同时出现、间接引发或彻底排除嫌疑，必须换词。",
+    "example": {
+      "en": "Turning off the fan doesn't just coincide with warming — it causes the sensor to heat up.",
+      "zh": "关掉风扇不只是和升温同时发生——它直接导致了传感器发热。"
+    }
+  },
+  "micros": [
+    {
+      "word": "correlate with",
+      "phonetic": "/ˈkɔːrəleɪt wɪð/",
+      "level": 3,
+      "zh": "与……相关（但未必谁导致谁）",
+      "tag": "诚实严谨 · 只说“一起变化”",
+      "en_gloss": "To rise or fall alongside another factor without proving which one directly causes the other.",
+      "zh_gloss": "比如“夏天冰淇淋销量和溺水人数同时上升”——两者高度 **correlate with**（正相关），但不是吃冰淇淋导致溺水，而是背后的“夏天高温”！",
+      "when_to_use": "在只看相关性数据、还没做因果实验时保持科学诚实。",
+      "when_awkward": "把“按开关导致灯亮”说成 merely correlates with ❌。",
+      "example": {
+        "en": "Ice cream sales correlate with sunburns because hot weather drives both.",
+        "zh": "冰淇淋销量与晒伤率呈正相关，因为炎热天气同时推高了两者。"
+      }
+    },
+    {
+      "word": "lead to",
+      "phonetic": "/liːd tuː/",
+      "level": 2,
+      "zh": "引发 / 一步步通向（间接链条）",
+      "tag": "多米诺骨牌 · 因果链条",
+      "en_gloss": "To trigger a chain of steps that eventually produces a result.",
+      "zh_gloss": "比直接粗暴的 cause 更柔和、更适合多步连锁反应：森林砍伐 → 水土流失 → 河流浑浊（deforestation can lead to muddy rivers）。",
+      "when_to_use": "描述多米诺骨牌式的长期或间接后果。",
+      "when_awkward": "描述“用锤子砸碎玻璃”这种一秒钟直接物理撞击。",
+      "example": {
+        "en": "Skipping sleep for a week can easily lead to slower reaction times.",
+        "zh": "连续一周睡眠不足很容易导致反应速度变慢。"
+      }
+    },
+    {
+      "word": "rule out",
+      "phonetic": "/ruːl aʊt/",
+      "level": 2,
+      "zh": "排除（某嫌疑因素）",
+      "tag": "控制变量 · 排除法破案",
+      "en_gloss": "To eliminate a possible cause or explanation after testing shows it cannot be responsible.",
+      "zh_gloss": "做科学实验和医生诊断最常用的“排除法”：先做个对照实验把仪器故障或病毒感染 **rule out**（排除嫌疑），剩下的才是真凶！",
+      "when_to_use": "医生化验排除某种疾病、实验排除了温度干扰。",
+      "when_awkward": "把刚发现的真正元凶说成 rule out ❌。",
+      "example": {
+        "en": "Blood tests quickly ruled out bacterial infection as the cause of her fever.",
+        "zh": "验血很快排除了细菌感染作为她发烧原因的可能。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "evidence", "theory"],
+    "SD": ["observe-sci", "prove", "discover"],
+    "FW": ["sci-prep"],
+    "Others": ["back-to-the-drawing-board"],
+    "notes_zh": "科学因果四把手术刀：同时波动叫 correlate with，多步引向叫 lead to，直接触发叫 cause，排除嫌疑叫 rule out。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动因果逻辑开关，练就科学家最核心的严谨分寸：分清“只是相关（correlate with）”“间接引发（lead to）”“直接导致（cause）”和“排除嫌疑（rule out）”。",
+    "prompt_en": "Flip between 'correlate with', 'lead to', 'cause', and 'rule out' to avoid false causation.",
+    "scenarios": [
+      {
+        "ru": "science",
+        "ru_zh": "因果分寸 · 四种逻辑关系",
+        "clause_a_en": "Choose the verb that honestly matches what the data actually proves:",
+        "clause_a_zh": "看清你的数据到底能证明到哪一步，绝不乱下因果结论：",
+        "switches": [
+          {
+            "word": "correlate with",
+            "tier": "micro",
+            "clause_b_en": "Taller shoe sizes correlate with higher reading scores in kids — because age drives both.",
+            "clause_b_zh": "孩子的鞋码越大阅读分数越高，但两者只是相关（correlate with），真正原因都是年龄增长。",
+            "tilt": -45,
+            "relation_zh": "统计相关（未必有因果）",
+            "relation_en": "Co-Movement Only",
+            "nuance_zh": "最高学术诚实：只陈述“两者一起变化”，不贸然说谁引起谁。",
+            "nuance_en": "Honest statistical link — says nothing about direct cause."
+          },
+          {
+            "word": "lead to",
+            "tier": "micro",
+            "clause_b_en": "Overheating batteries can gradually lead to shorter driving range over years.",
+            "clause_b_zh": "电池过热会在几年内逐步引发续航里程缩短（多步链条）。",
+            "tilt": -10,
+            "relation_zh": "链式通向（间接/逐步引发）",
+            "relation_en": "Chain Reaction",
+            "nuance_zh": "适合中间隔着好几步生物或工程过程的结果。",
+            "nuance_en": "Connects a trigger to a downstream consequence."
+          },
+          {
+            "word": "cause",
+            "tier": "macro",
+            "clause_b_en": "A loose ground wire caused the lab sensor to spike instantly.",
+            "clause_b_zh": "一根松动的接地线直接导致了实验室传感器瞬间飙高。",
+            "tilt": 25,
+            "relation_zh": "直接触发因果（cause）",
+            "relation_en": "Direct Mechanism",
+            "nuance_zh": "只在机制明确、直接触发时才动用的强力词。",
+            "nuance_en": "Strongest claim — A directly makes B happen."
+          },
+          {
+            "word": "rule out",
+            "tier": "micro",
+            "clause_b_en": "Replacing the cable ruled out hardware noise as a source of error.",
+            "clause_b_zh": "更换线缆后，就排除了硬件噪声作为误差来源的可能。",
+            "tilt": 55,
+            "relation_zh": "排除嫌疑因素（rule out）",
+            "relation_en": "Eliminate Suspect",
+            "nuance_zh": "对照实验和排查故障的灵魂动作：逐个划掉假嫌疑。",
+            "nuance_en": "Clears away false explanations systematically."
+          }
+        ]
+      }
+    ]
+  }
+}

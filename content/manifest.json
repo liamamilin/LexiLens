@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 227,
+  "total_clusters": 235,
   "total_rus": 25,
   "clusters": [
     {
@@ -136,6 +136,15 @@
       "ru": "history",
       "status": "evergreen",
       "macro": "event",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "evidence",
+      "file": "evidence.json",
+      "category": "RU",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "evidence",
       "toy": "zoom-lens"
     },
     {
@@ -616,6 +625,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "theory",
+      "file": "theory.json",
+      "category": "RU",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "theory",
+      "toy": "context-mixer"
+    },
+    {
       "id": "thought",
       "file": "thought.json",
       "category": "RU",
@@ -875,6 +893,15 @@
       "status": "evergreen",
       "macro": "decide",
       "toy": "direction-compass"
+    },
+    {
+      "id": "discover",
+      "file": "discover.json",
+      "category": "SD",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "discover",
+      "toy": "context-mixer"
     },
     {
       "id": "eat",
@@ -1138,6 +1165,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "observe-sci",
+      "file": "observe-sci.json",
+      "category": "SD",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "observe",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "pass-law",
       "file": "pass-law.json",
       "category": "SD",
@@ -1198,6 +1234,15 @@
       "ru": "society",
       "status": "evergreen",
       "macro": "protest",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "prove",
+      "file": "prove.json",
+      "category": "SD",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "prove",
       "toy": "direction-compass"
     },
     {
@@ -1759,6 +1804,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "sci-cause",
+      "file": "sci-cause.json",
+      "category": "FW",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "cause",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "sci-prep",
+      "file": "sci-prep.json",
+      "category": "FW",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "in / under / via / based on",
+      "toy": "logic-switch"
+    },
+    {
       "id": "soc-prep",
       "file": "soc-prep.json",
       "category": "FW",
@@ -1829,6 +1892,15 @@
       "status": "evergreen",
       "macro": "full-time",
       "toy": "logic-switch"
+    },
+    {
+      "id": "back-to-the-drawing-board",
+      "file": "back-to-the-drawing-board.json",
+      "category": "Others",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "try again",
+      "toy": "context-mixer"
     },
     {
       "id": "by-the-book",

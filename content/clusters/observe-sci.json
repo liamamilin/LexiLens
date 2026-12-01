@@ -1,0 +1,123 @@
+{
+  "id": "observe-sci",
+  "category": "SD",
+  "ru": "science",
+  "related_rus": ["mind", "climate"],
+  "status": "evergreen",
+  "macro": {
+    "word": "observe",
+    "phonetic": "/əbˈzɜːrv/",
+    "zh": "观察 / 科学观测（大词 · 实证动作锚点）",
+    "en_gloss": "To watch and record phenomena carefully and neutrally — the starting engine of all science.",
+    "zh_gloss": "一切科学发现的起点动词：不是随便看一眼（look），而是带着客观记录意识“细心观测”（observation 观测结果）。",
+    "example": {
+      "en": "Good field biologists observe silently for hours before writing a single conclusion.",
+      "zh": "优秀的野外生物学家在写下任何结论前会静静观测数小时。"
+    }
+  },
+  "micros": [
+    {
+      "word": "notice",
+      "phonetic": "/ˈnoʊtɪs/",
+      "level": 2,
+      "zh": "注意到 / 偶然察觉",
+      "tag": "一闪而过 · 捕捉异常细节",
+      "en_gloss": "To become aware of an unexpected detail or pattern — often the accidental spark of discovery.",
+      "zh_gloss": "很多伟大发现都始于一句 **I noticed something strange...**（我突然注意到一个奇怪的小现象）——比如弗莱明注意到培养皿里青霉周围没长细菌！",
+      "when_to_use": "在实验记录或生活里突然发现一个细微异常。",
+      "when_awkward": "描述卫星连续五年每天定时监测海温（持续跟踪用 monitor）。",
+      "example": {
+        "en": "Lab assistants noticed that molds near the window stopped bacteria from spreading.",
+        "zh": "实验助理注意到窗边的霉菌阻止了细菌扩散。"
+      }
+    },
+    {
+      "word": "monitor",
+      "phonetic": "/ˈmɑːnɪtər/",
+      "level": 2,
+      "zh": "持续监测 / 长期追踪",
+      "tag": "不断档 · 盯紧指标变化",
+      "en_gloss": "To check and track a patient, volcano, or system continuously over time.",
+      "zh_gloss": "不是看一次就走，而是接上仪器或定期采样，连续几天几个月盯着变化曲线（heart-rate monitor 心率监测仪）。",
+      "when_to_use": "监测火山地震活动、ICU 生命体征监测、服务器负载监控。",
+      "when_awkward": "在街上偶然瞥见一只红色甲虫飞过去。",
+      "example": {
+        "en": "Seismic sensors monitor tiny tremors beneath the volcano every second.",
+        "zh": "地震传感器每秒都在监测火山下方的微小震颤。"
+      }
+    },
+    {
+      "word": "analyze",
+      "phonetic": "/ˈænəlaɪz/",
+      "level": 2,
+      "zh": "深入分析（拆解数据找规律）",
+      "tag": "数据入脑 · 抽丝剥茧",
+      "en_gloss": "To break complex data, samples, or texts into parts to uncover hidden causes and patterns.",
+      "zh_gloss": "观测和监测收集来一堆数据后，坐下来用统计或化学方法把样本拆开看本质（analysis 分析，复数 analyses）。",
+      "when_to_use": "化验血样成分、统计分析实验结果、拆解失败原因。",
+      "when_awkward": "只是站在窗边用肉眼看看外面下雨没有。",
+      "example": {
+        "en": "Chemists analyzed water samples from twelve wells to pinpoint the mineral source.",
+        "zh": "化学家分析了十二口水井的水样，以精准锁定矿物质来源。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "evidence", "theory"],
+    "SD": ["prove", "discover"],
+    "FW": ["sci-prep", "sci-cause"],
+    "Others": ["back-to-the-drawing-board"],
+    "notes_zh": "科学之眼的四档聚焦：偶然瞥见异常叫 notice，客观静心观察叫 observe，长期连续盯梢叫 monitor，拆解样本找规律叫 analyze。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，走完科学观察的四层深度：「偶然察觉（notice）」「系统观测（observe）」「长期监测（monitor）」与「深度分析（analyze）」。",
+    "prompt_en": "Slide through scientific attention: 'notice', 'observe', 'monitor', and 'analyze'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "notice",
+        "zh": "偶然察觉（捕捉异常火花）",
+        "zoom": "0.5× 第一眼火花",
+        "sentence_en": "She was the first to notice tiny frost crystals forming even above zero.",
+        "sentence_zh": "她是第一个注意到零度以上居然也结出微小霜晶的人。",
+        "zoom_note_zh": "灵感瞬间：在一堆平常现象里抓到那一个“不对劲”。",
+        "zoom_note_en": "The spark — spotting one unexpected detail."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "observe",
+        "zh": "科学观测（客观记录大词）",
+        "zoom": "1× 严谨观测",
+        "sentence_en": "Astronomers observe Jupiter's moons shifting position night after night.",
+        "sentence_zh": "天文学家夜复一夜地观测木星卫星位置的变化。",
+        "zoom_note_zh": "科学基本功：不带偏见地看清并记录过程。",
+        "zoom_note_en": "Careful, neutral watching and recording."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "monitor",
+        "zh": "持续监测（连续曲线追踪）",
+        "zoom": "3× 连续跟踪",
+        "sentence_en": "Automated buoys monitor ocean acidity across the reef year-round.",
+        "sentence_zh": "自动浮标全年持续监测整片珊瑚礁的海水酸度。",
+        "zoom_note_zh": "时间拉长：24 小时不停表，专抓趋势和预警。",
+        "zoom_note_en": "Continuous tracking over hours, months, or years."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "analyze",
+        "zh": "深度分析（拆解找因果）",
+        "zoom": "10× 实验室解构",
+        "sentence_en": "Researchers analyze thousands of radar echoes to map hidden riverbeds.",
+        "sentence_zh": "研究人员分析数千条雷达回波，以绘制隐藏的河床地图。",
+        "zoom_note_zh": "从“看见”进入“理解”：把复杂信号拆解出背后规律。",
+        "zoom_note_en": "Breaks collected data apart to reveal hidden patterns."
+      }
+    ]
+  }
+}

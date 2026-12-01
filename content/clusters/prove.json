@@ -1,0 +1,107 @@
+{
+  "id": "prove",
+  "category": "SD",
+  "ru": "science",
+  "related_rus": ["governance-law", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "prove",
+    "phonetic": "/pruːv/",
+    "zh": "证明（大词 · 验证裁决锚点）",
+    "en_gloss": "To show clearly with logic or decisive evidence that a claim is true.",
+    "zh_gloss": "科学和日常辩论最常用的“证明”大词；但在真实科研共同体里，学者极少动辄喊 prove，更多是在复核（verify）、证实（confirm）、质疑（challenge）和证伪（disprove）之间推进认知。",
+    "example": {
+      "en": "Independent teams reproduced the steps to prove the effect was real.",
+      "zh": "独立研究团队复现了实验步骤，证明这一效应是真实的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "verify",
+      "phonetic": "/ˈverɪfaɪ/",
+      "level": 2,
+      "zh": "核实 / 复核验证",
+      "tag": "查对真伪 · 实验与事实核查",
+      "en_gloss": "To double-check that data, measurements, or sources are accurate and repeatable.",
+      "zh_gloss": "比 prove 更脚踏实地：对照原始记录、换台仪器再测一遍，确认数字没算错、结果能复现（fact-check & verify）。",
+      "when_to_use": "核对实验数据、新闻事实核查、软件校验文件哈希值。",
+      "when_awkward": "形容哲学的终极人生意义。",
+      "example": {
+        "en": "Two independent labs must verify the temperature readings before publication.",
+        "zh": "论文发表前，必须由两家独立实验室复核验证这些温度读数。"
+      }
+    },
+    {
+      "word": "confirm",
+      "phonetic": "/kənˈfɜːrm/",
+      "level": 2,
+      "zh": "证实 / 进一步确认",
+      "tag": "新证据印证旧判断",
+      "en_gloss": "To add solid new evidence showing that an earlier report or suspicion is true.",
+      "zh_gloss": "心里原本有八分把握，新测试一出来刚好印证了它（confirm a diagnosis 确诊、confirm a prediction 证实预测）。",
+      "when_to_use": "新望远镜图像证实早年理论预测、医学检测确诊。",
+      "when_awkward": "把一个从头到尾被推翻的错误猜想说成 confirm ❌。",
+      "example": {
+        "en": "High-resolution scans confirmed the presence of water ice in lunar craters.",
+        "zh": "高分辨率扫描证实了月球陨石坑中存在水冰。"
+      }
+    },
+    {
+      "word": "challenge",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "level": 2,
+      "zh": "质疑 / 挑战既有定论",
+      "tag": "科学进步引擎 · 有理有据发问",
+      "en_gloss": "To question an accepted idea or finding with new data or sharper arguments.",
+      "zh_gloss": "科学不是背圣经，而是靠不断 **challenge** 旧共识前进：指出现有模型解释不了的反常现象。",
+      "when_to_use": "新化石挑战人类迁徙旧时间表、公开辩论质疑某项结论。",
+      "when_awkward": "毫无依据地瞎抬杠（瞎抬杠是 argue blindly，不是严谨 challenge）。",
+      "example": {
+        "en": "Deep-sea vents challenged the old belief that all life depends on sunlight.",
+        "zh": "深海热泉挑战了“所有生命都依赖阳光”的旧观念。"
+      }
+    },
+    {
+      "word": "disprove",
+      "phonetic": "/ˌdɪsˈpruːv/",
+      "level": 2,
+      "zh": "证伪 / 推翻（错误假说）",
+      "tag": "一票否决 · 证明它不对",
+      "en_gloss": "To show conclusively with evidence or a counterexample that a claim is false.",
+      "zh_gloss": "现代科学哲学（波普尔）的灵魂动作：只要找到一个反例，就能干净利落地 **disprove** 一条错误假说，帮人类少走弯路！",
+      "when_to_use": "实验结果彻底推翻某个流言或错误假说。",
+      "when_awkward": "证明一条完全正确的定理（证明正确用 prove）。",
+      "example": {
+        "en": "One clean negative control was enough to disprove the contamination rumor.",
+        "zh": "仅仅一个干净的阴性对照实验就足以推翻污染传闻。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["test", "evidence", "theory"],
+    "SD": ["observe-sci", "discover"],
+    "FW": ["sci-prep", "sci-cause"],
+    "Others": ["back-to-the-drawing-board"],
+    "notes_zh": "科学检验五重奏：证伪推翻叫 disprove，理性发问叫 challenge，复核对齐叫 verify，印证强化叫 confirm，铁证确立叫 prove。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「推翻质疑 ↔ 证实确立」与「初步核查 ↔ 决定性裁决」坐标上，定位科学检验的 5 个核心动词。",
+    "prompt_en": "Map verification verbs across outcome (disprove vs. prove) and decisiveness.",
+    "axes": {
+      "x_low_zh": "质疑 / 推翻 · Question & Refute",
+      "x_high_zh": "核实 / 确立 · Support & Prove",
+      "y_low_zh": "核查 / 初步 · Check & Test",
+      "y_high_zh": "决定性裁决 · Decisive"
+    },
+    "template_en": "After repeating the experiment twelve times, the team could finally {verb} the early claim.",
+    "template_zh": "把实验重复了十二遍之后，团队终于能够对早期的说法予以{zh_verb}。",
+    "points": [
+      { "word": "disprove", "past": "disprove", "zh_verb": "彻底证伪并推翻", "x": 12, "y": 88, "tier": "micro", "note_zh": "一锤否决：拿出反例证明原说法不成立。", "note_en": "Shows conclusively that a claim is false." },
+      { "word": "challenge", "past": "challenge", "zh_verb": "提出有理有据的质疑", "x": 24, "y": 32, "tier": "micro", "note_zh": "打开缺口：指出旧解释的漏洞，但未必全盘推翻。", "note_en": "Questions accepted views with fresh evidence." },
+      { "word": "verify", "past": "verify", "zh_verb": "逐项复核验证真伪", "x": 62, "y": 24, "tier": "micro", "note_zh": "严谨核对：确保数字、步骤与来源真实可复现。", "note_en": "Double-checks accuracy and repeatability." },
+      { "word": "confirm", "past": "confirm", "zh_verb": "用新结果进一步证实", "x": 76, "y": 60, "tier": "micro", "note_zh": "强化定论：新证据印证了早先的判断。", "note_en": "Adds solid proof to an earlier expectation." },
+      { "word": "prove", "past": "prove", "zh_verb": "铁证确立证明（通用）", "x": 92, "y": 90, "tier": "macro", "note_zh": "最高正面裁决：无可辩驳地证明成立。", "note_en": "Decisively establishes truth." }
+    ]
+  }
+}
