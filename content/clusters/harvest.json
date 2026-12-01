@@ -1,0 +1,107 @@
+{
+  "id": "harvest",
+  "category": "SD",
+  "ru": "agriculture",
+  "related_rus": ["daily-life", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "harvest",
+    "phonetic": "/ˈhɑːrvɪst/",
+    "zh": "收获 / 收割（大词 · 农事收官锚点）",
+    "en_gloss": "The core verb and noun for gathering ripe crops from the fields — autumn harvest.",
+    "zh_gloss": "农忙收官最核心的大词：既指收麦子、收稻谷，也常比喻“收获多年努力的成果”；但播种、剪枝、手摘和储藏各有专词。",
+    "example": {
+      "en": "Farmers race to harvest wheat before the late-summer storms arrive.",
+      "zh": "农民们赶在夏末暴风雨来临前抢收小麦。"
+    }
+  },
+  "micros": [
+    {
+      "word": "sow",
+      "phonetic": "/soʊ/",
+      "level": 2,
+      "zh": "播种 / 撒种",
+      "tag": "春耕起点 · 不规则变化 sowed / sown",
+      "en_gloss": "To scatter or plant seeds in prepared soil at the start of the growing season.",
+      "zh_gloss": "谚语“种瓜得瓜，种豆得豆”就是 **You reap what you sow**！专门指把种子撒进土里（过去分词常作 sown）。",
+      "when_to_use": "春季撒播麦种菜籽、比喻“播下信任/怀疑的种子”。",
+      "when_awkward": "秋天拿着镰刀收割庄稼。",
+      "example": {
+        "en": "Sow spinach seeds two weeks before the last spring frost.",
+        "zh": "在春季最后一次霜冻前两周播下菠菜种子。"
+      }
+    },
+    {
+      "word": "prune",
+      "phonetic": "/pruːn/",
+      "level": 2,
+      "zh": "修剪枝叶（果树/玫瑰）",
+      "tag": "舍末保本 · 让果实更甜",
+      "en_gloss": "To trim away dead or overgrown branches so a tree channels energy into healthier fruit.",
+      "zh_gloss": "冬天果农拿大剪刀修剪杂枝（做减法是为了明年结更甜的果），也常比喻软件/写作“砍掉冗余枝蔓”（注意名词 prune 也指西梅干）。",
+      "when_to_use": "冬剪果树枝条、修剪月季残花、精简项目功能枝蔓。",
+      "when_awkward": "拿着割草机推平草坪（割草坪用 mow the lawn）。",
+      "example": {
+        "en": "Pruning fruit trees in late winter boosts air flow and summer sweetness.",
+        "zh": "冬末修剪果树能改善通风，让夏天的果子更甜。"
+      }
+    },
+    {
+      "word": "pick",
+      "phonetic": "/pɪk/",
+      "level": 2,
+      "zh": "采摘（手摘鲜果花朵）",
+      "tag": "轻巧手摘 · 草莓/苹果/茶叶",
+      "en_gloss": "To pluck ripe fruit, berries, or flowers gently by hand.",
+      "zh_gloss": "联合收割机收小麦用 harvest / reap，但伸手摘一颗草莓、摘一篮蓝莓或采茶，口语一律用 **pick**（pick-your-own 采摘园）。",
+      "when_to_use": "去草莓园采摘、摘院子里刚熟的无花果。",
+      "when_awkward": "开着大型联合收割机收割两千亩玉米（那用 harvest）。",
+      "example": {
+        "en": "Pick blackberries early in the morning while they are still cool and firm.",
+        "zh": "趁着清晨还凉爽饱满时去摘黑莓。"
+      }
+    },
+    {
+      "word": "preserve",
+      "phonetic": "/prɪˈzɜːrv/",
+      "level": 2,
+      "zh": "腌制 / 加工保鲜",
+      "tag": "留住风味 · 做成果酱泡菜",
+      "en_gloss": "To treat harvested food — by canning, drying, salting, or freezing — so it lasts through winter.",
+      "zh_gloss": "丰收时吃不完怎么办？熬成果酱、晒干、盐渍或装罐保存（名词 preserves 指果酱！），把夏天的味道留到冬天。",
+      "when_to_use": "熬草莓果酱、做泡菜腌黄瓜、风干香草。",
+      "when_awkward": "直接从树上摘下水果塞进嘴里现吃。",
+      "example": {
+        "en": "We preserved extra summer plums as spiced jam for winter mornings.",
+        "zh": "我们把多出来的夏日李子熬成了香料果酱，留着冬天早上吃。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["plant", "farm", "soil"],
+    "SD": ["grow-crop", "water-crop", "cook"],
+    "FW": ["agri-prep", "agri-when"],
+    "Others": ["in-season"],
+    "notes_zh": "农事四季动作链：春耕撒种叫 sow，冬春剪枝叫 prune，手摘鲜果叫 pick，大田收割叫 harvest，加工留香叫 preserve。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「农事前端（播种养护）↔ 收获与留存」和「精细手工 ↔ 大田/加工」坐标上，定位四季农事的 5 个关键动词。",
+    "prompt_en": "Map farming verbs across season phase (planting/care vs. harvest/storage) and scale.",
+    "axes": {
+      "x_low_zh": "播种 / 养护 · Plant & Care",
+      "x_high_zh": "采收 / 保鲜 · Reap & Keep",
+      "y_low_zh": "精细手工 · Handcraft",
+      "y_high_zh": "大田 / 长期留存 · Scale & Preserve"
+    },
+    "template_en": "Each season brings a different rhythm as farmers {verb}.",
+    "template_zh": "每个季节都有不同的农忙节奏，农人会适时{zh_verb}。",
+    "points": [
+      { "word": "prune", "past": "prune", "zh_verb": "修剪多余枝条以利结果", "x": 18, "y": 24, "tier": "micro", "note_zh": "精准做减法：用剪刀打理每一棵果树。", "note_en": "Selective hand-trimming for healthier growth." },
+      { "word": "sow", "past": "sow", "zh_verb": "在春土里撒下种子", "x": 20, "y": 82, "tier": "micro", "note_zh": "全年起点：大面积播种开启生长季。", "note_en": "Opening move — scatters seeds across fields." },
+      { "word": "pick", "past": "pick", "zh_verb": "用手轻巧采摘鲜果", "x": 76, "y": 16, "tier": "micro", "note_zh": "手摘鲜果：保留表皮娇嫩与鲜度。", "note_en": "Gentle hand-plucking of ripe berries or fruit." },
+      { "word": "harvest", "past": "harvest", "zh_verb": "收割整季收成（通用）", "x": 78, "y": 58, "tier": "macro", "note_zh": "收获大词：大田粮食与规模化采收。", "note_en": "Core term for gathering a full season's crop." },
+      { "word": "preserve", "past": "preserve", "zh_verb": "加工熬酱保鲜过冬", "x": 90, "y": 90, "tier": "micro", "note_zh": "跨越季节：把丰收成果锁进罐子里。", "note_en": "Extends harvest life via canning, drying, or curing." }
+    ]
+  }
+}

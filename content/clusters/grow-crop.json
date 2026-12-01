@@ -1,0 +1,107 @@
+{
+  "id": "grow-crop",
+  "category": "SD",
+  "ru": "agriculture",
+  "related_rus": ["life", "climate"],
+  "status": "evergreen",
+  "macro": {
+    "word": "grow",
+    "phonetic": "/ɡroʊ/",
+    "zh": "生长 / 种植（大词 · 作物发育锚点）",
+    "en_gloss": "The everyday verb for plants getting bigger — works for both what a plant does and what a farmer does.",
+    "zh_gloss": "农业与园艺最通用的大词：既可作不及物动词（tomatoes grow fast 番茄长得快），也可作及物动词（grow rice 种水稻）。",
+    "example": {
+      "en": "Herbs grow surprisingly well on a sunny kitchen windowsill.",
+      "zh": "香草在向阳的厨房窗台上长得惊人地好。"
+    }
+  },
+  "micros": [
+    {
+      "word": "sprout",
+      "phonetic": "/spraʊt/",
+      "level": 2,
+      "zh": "发芽 / 冒出新苗",
+      "tag": "破土第一瞬 · 春意萌动",
+      "en_gloss": "To send out tiny new shoots or leaves from a seed or bulb.",
+      "zh_gloss": "种子吸饱水后顶破泥土冒出第一点绿意（也指吃的豆芽 bean sprouts）。",
+      "when_to_use": "播种五天后终于看见冒芽、土豆在橱柜里发芽了。",
+      "when_awkward": "形容十月份金黄沉甸甸准备收割的稻谷。",
+      "example": {
+        "en": "Radish seeds usually sprout within four days of warm watering.",
+        "zh": "萝卜种子浇温水后通常四天内就会发芽。"
+      }
+    },
+    {
+      "word": "thrive",
+      "phonetic": "/θraɪv/",
+      "level": 2,
+      "zh": "茁壮繁茂 / 欣欣向荣",
+      "tag": "不止活着 · 长得极旺",
+      "en_gloss": "To grow vigorously and healthily because conditions suit it perfectly.",
+      "zh_gloss": "比 grow 更有生命张力：不是勉强活着，而是水土太对口、叶子油亮、花开满枝地蓬勃生长（也常比喻人在好环境里成长）。",
+      "when_to_use": "夸某种植物极适应当地气候、或某人到了新城市如鱼得水。",
+      "when_awkward": "形容在干旱里快要枯死的小草。",
+      "example": {
+        "en": "Olive trees thrive in dry, rocky Mediterranean summers.",
+        "zh": "橄榄树在干燥多石的地中海夏季里长得格外繁茂。"
+      }
+    },
+    {
+      "word": "ripen",
+      "phonetic": "/ˈraɪpən/",
+      "level": 2,
+      "zh": "成熟 / 变甜上色",
+      "tag": "临近采摘 · 果实转熟",
+      "en_gloss": "To become fully developed, soft, colorful, and sweet enough to harvest and eat.",
+      "zh_gloss": "青涩的小果子在阳光下慢慢变红、变软、糖分拉满，终于能摘下来吃了（形容词 ripe 成熟的）。",
+      "when_to_use": "香蕉放两天变熟、番茄在枝头晒熟（vine-ripened）。",
+      "when_awkward": "形容刚种进土里的种子发芽。",
+      "example": {
+        "en": "Peaches ripen sweetest when left on the tree through August sun.",
+        "zh": "桃子在八月的阳光下留在树上自然成熟，甜度最高。"
+      }
+    },
+    {
+      "word": "wither",
+      "phonetic": "/ˈwɪðər/",
+      "level": 3,
+      "zh": "枯萎 / 凋谢干瘪",
+      "tag": "反向警示 · 缺水或霜冻",
+      "en_gloss": "To dry up, curl, and lose life from drought, heat, or frost.",
+      "zh_gloss": "忘了浇水或遭遇寒潮时，叶片卷曲发黄、失去生机地枯萎（也比喻热情或希望逐渐消退）。",
+      "when_to_use": "记录干旱对庄稼的打击、提醒室内盆栽缺水快枯了。",
+      "when_awkward": "夸奖春雨过后田野一片绿油油。",
+      "example": {
+        "en": "Without shade cloth, tender lettuce leaves quickly wither in midday heat.",
+        "zh": "没有遮阳网的话，娇嫩的生菜叶在正午烈日下很快就会枯萎。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["plant", "soil", "farm"],
+    "SD": ["harvest", "water-crop"],
+    "FW": ["agri-prep", "agri-when"],
+    "Others": ["in-season"],
+    "notes_zh": "作物一生的五个关键节点：发芽破土是 sprout，普通生长是 grow，长得极旺是 thrive，转甜变熟是 ripen，失水凋零是 wither。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「衰败枯萎 ↔ 蓬勃生长」与「生命周期起点 ↔ 成熟终局」坐标上，定位作物发育的 5 个精准动词。",
+    "prompt_en": "Map plant-growth verbs across vitality (wither vs. thrive) and lifecycle stage.",
+    "axes": {
+      "x_low_zh": "衰败 / 停滞 · Decline",
+      "x_high_zh": "生机 / 繁茂 · Flourish",
+      "y_low_zh": "萌芽初期 · Early Stage",
+      "y_high_zh": "成熟终局 · Late Stage"
+    },
+    "template_en": "After the early spring rain, the young vines began to {verb}.",
+    "template_zh": "早春一场雨后，年轻的葡萄藤开始{zh_verb}。",
+    "points": [
+      { "word": "wither", "past": "wither", "zh_verb": "因随后寒潮而卷叶枯萎", "x": 12, "y": 78, "tier": "micro", "note_zh": "生命力急剧流失：干瘪、失水、走向凋零。", "note_en": "Shrivels and loses vitality under stress." },
+      { "word": "sprout", "past": "sprout", "zh_verb": "纷纷抽出嫩绿的新芽", "x": 76, "y": 16, "tier": "micro", "note_zh": "生命起点：第一声破土而出。", "note_en": "First burst of tiny shoots from dormancy." },
+      { "word": "grow", "past": "grow", "zh_verb": "稳步生长（通用）", "x": 58, "y": 46, "tier": "macro", "note_zh": "通用大词：只说在长，不标明旺不旺。", "note_en": "Neutral baseline for getting larger." },
+      { "word": "thrive", "past": "thrive", "zh_verb": "趁着好水土蓬勃疯长", "x": 92, "y": 54, "tier": "micro", "note_zh": "生命力极值：状态好到挡不住。", "note_en": "Peak vigor and healthy expansion." },
+      { "word": "ripen", "past": "ripen", "zh_verb": "慢慢挂果并转甜成熟", "x": 80, "y": 88, "tier": "micro", "note_zh": "发育终点：果实上色变甜，准备收获。", "note_en": "Final stage — fruit reaches full sweetness." }
+    ]
+  }
+}

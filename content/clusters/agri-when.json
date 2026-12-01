@@ -1,0 +1,131 @@
+{
+  "id": "agri-when",
+  "category": "FW",
+  "ru": "agriculture",
+  "related_rus": ["daily-life", "health"],
+  "status": "evergreen",
+  "macro": {
+    "word": "fresh",
+    "phonetic": "/freʃ/",
+    "zh": "新鲜的（大词 · 食材品质锚点）",
+    "en_gloss": "Recently picked, made, or harvested — the universal compliment for produce and baked goods.",
+    "zh_gloss": "买菜做饭最常用的“新鲜”大词；但在货架和果园里，果子熟没熟透（ripe）、有没有打化学农药（organic）、放久发蔫了（stale）各有精准形容词。",
+    "example": {
+      "en": "Fresh herbs picked right before dinner lift the simplest soup.",
+      "zh": "晚饭前现摘的新鲜香草能让最简单的汤瞬间提鲜。"
+    }
+  },
+  "micros": [
+    {
+      "word": "ripe",
+      "phonetic": "/raɪp/",
+      "level": 2,
+      "zh": "熟透了的 / 刚好可吃的",
+      "tag": "水果牛油果 · 不生不烂",
+      "en_gloss": "Fully grown and ready to eat — sweet, fragrant, and gently yielding (unlike 'cooked'!).",
+      "zh_gloss": "注意中文“熟了”有两种：**做熟了**是 cooked / done，**长熟了可以摘了**（牛油果捏起来微软、桃子甜了）才是 **ripe**（青涩没熟叫 unripe）！",
+      "when_to_use": "在超市挑牛油果、芒果、香蕉看熟没熟（Is this avocado ripe?）。",
+      "when_awkward": "问服务员“牛排烤熟了吗” ❌（烤熟是 cooked / well-done，绝不能问 Is the steak ripe?）。",
+      "example": {
+        "en": "A ripe peach should smell fragrant at the stem and give slightly when pressed.",
+        "zh": "熟透的桃子果蒂处应该有清香，轻按微软。"
+      }
+    },
+    {
+      "word": "organic",
+      "phonetic": "/ɔːrˈɡænɪk/",
+      "level": 2,
+      "zh": "有机的（无合成化肥农药）",
+      "tag": "生态耕作 · 超市高频标签",
+      "en_gloss": "Grown without synthetic pesticides, artificial fertilizers, or genetic engineering.",
+      "zh_gloss": "超市生鲜区最显眼的绿标：**organic**（有机蔬果、有机牛奶），强调顺应自然土壤生态种植（也可比喻“自然而然发生的增长” organic growth）。",
+      "when_to_use": "挑选有机认证食材、聊生态农业方式。",
+      "when_awkward": "单纯想表达“这把青菜是今天早上刚割的”（刚割叫 fresh，不是 organic）。",
+      "example": {
+        "en": "Local organic growers use compost and ladybugs instead of chemical sprays.",
+        "zh": "当地有机种植户用堆肥和瓢虫代替化学喷剂。"
+      }
+    },
+    {
+      "word": "stale",
+      "phonetic": "/steɪl/",
+      "level": 2,
+      "zh": "不新鲜的 / 放干发潮了的",
+      "tag": "面包饼干过夜 · 失去脆劲与香气",
+      "en_gloss": "No longer fresh — dry, tough, or flat after sitting out too long (especially bread and chips).",
+      "zh_gloss": "注意它和“彻底烂掉发臭（rotten）”的区别！面包放三天干硬了、薯片受潮不脆了、空气闷久了，英文全用 **stale**。",
+      "when_to_use": "形容放久发硬的面包、受潮不脆的饼干、老掉牙的笑话。",
+      "when_awkward": "形容刚腐烂生蛆、发绿长毛的肉或水果（那用 rotten / spoiled）。",
+      "example": {
+        "en": "Don't throw away stale sourdough — slice it up for crunchy garlic croutons.",
+        "zh": "放干了的酸面包别扔——切片烤成香脆蒜香面包丁正合适。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["farm", "plant", "soil"],
+    "SD": ["harvest", "grow-crop", "cook"],
+    "FW": ["agri-prep"],
+    "Others": ["in-season"],
+    "notes_zh": "挑食材四个必会形容词：今天刚摘叫 fresh，长熟甜了叫 ripe，无合成农药叫 organic，放干不脆叫 stale。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动食材状态开关，分清“现摘新鲜（fresh）”“自然长熟（ripe）”“有机耕作（organic）”和“放干失鲜（stale）”。",
+    "prompt_en": "Flip between 'fresh', 'ripe', 'organic', and 'stale' to nail grocery and harvest adjectives.",
+    "scenarios": [
+      {
+        "ru": "agriculture",
+        "ru_zh": "食材挑选 · 四种状态标签",
+        "clause_a_en": "Choose the adjective that tells the shopper what matters most:",
+        "clause_a_zh": "站在农夫市集摊位前，选对形容词精准描述食材状态：",
+        "switches": [
+          {
+            "word": "fresh",
+            "tier": "macro",
+            "clause_b_en": "These snap peas are so fresh they were still on the vine at dawn.",
+            "clause_b_zh": "这些甜脆豌豆特别新鲜，天亮时还挂在藤上呢。",
+            "tilt": -40,
+            "relation_zh": "采摘不久（时间新鲜）",
+            "relation_en": "Just Harvested",
+            "nuance_zh": "强调离地/出炉时间极短，水分和脆度在线。",
+            "nuance_en": "Highlights minimal time since harvest."
+          },
+          {
+            "word": "ripe",
+            "tier": "micro",
+            "clause_b_en": "Wait two days until the green mangoes turn soft and ripe.",
+            "clause_b_zh": "等两天，让青芒果变软熟透再吃（长熟了用 ripe）。",
+            "tilt": -10,
+            "relation_zh": "自然长熟（生物成熟度）",
+            "relation_en": "Ready to Eat",
+            "nuance_zh": "专指水果蔬菜长到最佳甜度，绝对不用于“菜炒熟了”。",
+            "nuance_en": "Biological maturity for fruit — never for cooked meat."
+          },
+          {
+            "word": "organic",
+            "tier": "micro",
+            "clause_b_en": "Certified organic berries grow without synthetic chemical sprays.",
+            "clause_b_zh": "认证有机浆果在种植中不使用合成化学喷剂。",
+            "tilt": 25,
+            "relation_zh": "耕作方式（有机认证）",
+            "relation_en": "Farming Method",
+            "nuance_zh": "讲的是怎么种出来的，而不代表一定刚摘下（也能放冰箱）。",
+            "nuance_en": "Describes cultivation standards, not harvest hour."
+          },
+          {
+            "word": "stale",
+            "tier": "micro",
+            "clause_b_en": "Leaving the baguette unwrapped overnight made the crust stale.",
+            "clause_b_zh": "法棍敞着口放了一夜，外皮变得干硬不新鲜了。",
+            "tilt": 55,
+            "relation_zh": "放久失鲜（干硬/受潮）",
+            "relation_en": "Past Freshness",
+            "nuance_zh": "还没烂掉发臭，但已经失去刚出炉或刚采摘的鲜脆感。",
+            "nuance_en": "Dry, flat, or tough — not yet spoiled or rotten."
+          }
+        ]
+      }
+    ]
+  }
+}

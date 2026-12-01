@@ -1,0 +1,172 @@
+{
+  "id": "farm",
+  "category": "RU",
+  "ru": "agriculture",
+  "related_rus": ["daily-life", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "farm",
+    "phonetic": "/fɑːrm/",
+    "zh": "农场（大词 · 农业场所锚点）",
+    "en_gloss": "The everyday umbrella word for land and buildings used to grow crops or raise animals.",
+    "zh_gloss": "农业最通用的“农场”大词；但英文里果园、葡萄园、大牧场和温室大棚各有专属名词，混用立刻暴露外行。",
+    "example": {
+      "en": "We drove past three dairy farms on our way up the valley.",
+      "zh": "沿着山谷往上开时，我们路过了三家奶牛农场。"
+    }
+  },
+  "micros": [
+    {
+      "word": "orchard",
+      "phonetic": "/ˈɔːrtʃərd/",
+      "level": 2,
+      "zh": "果园",
+      "tag": "成片果树 · 苹果/柑橘/樱桃",
+      "en_gloss": "A piece of land planted systematically with fruit or nut trees.",
+      "zh_gloss": "专门种苹果、梨、桃、核桃等木本果树的“果园”（apple orchard 苹果园），秋天摘果子就去这里。",
+      "when_to_use": "周末带家人去果园摘苹果、聊果园开花季。",
+      "when_awkward": "把种满玉米或小麦的平原农田叫 orchard。",
+      "example": {
+        "en": "Every October, families visit the hillside apple orchard to pick Honeycrisps.",
+        "zh": "每年十月，家家户户都会去山坡苹果园采摘脆苹果。"
+      }
+    },
+    {
+      "word": "vineyard",
+      "phonetic": "/ˈvɪnjərd/",
+      "level": 2,
+      "zh": "葡萄园",
+      "tag": "酿酒或鲜食葡萄 · 梯田藤蔓",
+      "en_gloss": "A plantation of grapevines grown mainly for winemaking or table grapes.",
+      "zh_gloss": "注意读音不是 /vaɪn/，而是 **/ˈvɪnjərd/**！专指顺着木架成排攀爬的葡萄种植园。",
+      "when_to_use": "聊纳帕谷酒庄葡萄园、葡萄酒年份风土。",
+      "when_awkward": "种草莓或土豆的菜地。",
+      "example": {
+        "en": "Morning mist drifted slowly across the terraced vineyard.",
+        "zh": "晨雾缓缓飘过层层梯田般的葡萄园。"
+      }
+    },
+    {
+      "word": "ranch",
+      "phonetic": "/ræntʃ/",
+      "level": 2,
+      "zh": "大牧场（放牧牛羊马）",
+      "tag": "广袤草场 · 畜牧为主",
+      "en_gloss": "A large farm dedicated to raising cattle, sheep, or horses on open pasture.",
+      "zh_gloss": "不是种菜种麦子，而是漫山遍野放牧牛群、羊群和马匹的广阔牧场（cattle ranch 养牛牧场）。",
+      "when_to_use": "聊西部牧场、草原放牧、草饲牛肉产地。",
+      "when_awkward": "城郊两亩大的有机蔬菜大棚。",
+      "example": {
+        "en": "His grandparents ran a cattle ranch in eastern Montana for forty years.",
+        "zh": "他的祖父母在蒙大拿州东部经营了一座养牛牧场四十年。"
+      }
+    },
+    {
+      "word": "greenhouse",
+      "phonetic": "/ˈɡriːnhaʊs/",
+      "level": 2,
+      "zh": "温室大棚",
+      "tag": "玻璃/薄膜控温 · 反季育苗",
+      "en_gloss": "A glass or plastic-roofed structure that traps sunlight to grow tender plants year-round.",
+      "zh_gloss": "把冬天挡在门外的玻璃或薄膜温室（也是“温室效应” greenhouse effect 的词根由来）。",
+      "when_to_use": "早春育苗、冬天吃到的温室番茄、植物园热带温室。",
+      "when_awkward": "露天的万亩小麦田。",
+      "example": {
+        "en": "The heated greenhouse keeps fresh basil growing even during January snow.",
+        "zh": "即便在一月大雪天里，恒温温室也能让新鲜罗勒继续生长。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["plant", "soil"],
+    "SD": ["grow-crop", "harvest", "water-crop"],
+    "FW": ["agri-prep", "agri-when"],
+    "Others": ["in-season"],
+    "notes_zh": "农场地貌一眼分清：果树林叫 orchard，葡萄架叫 vineyard，放牧牛羊叫 ranch，控温大棚叫 greenhouse。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同农业生产类型，看笼统的「农场（farm）」如何精确变成温室、果园、葡萄园或大牧场。",
+    "prompt_en": "Switch agricultural settings to see how plain 'farm' sharpens into greenhouse, orchard, vineyard, and ranch.",
+    "base_intent_zh": "核心对象：不同用途的农业生产场所",
+    "base_intent_en": "Core Subject: Specialized agricultural sites",
+    "meters": {
+      "a_zh": "环境受控度 Climate Control",
+      "a_en": "Climate Control",
+      "b_zh": "土地空间尺度 Land Scale",
+      "b_en": "Land Scale"
+    },
+    "channels": [
+      {
+        "id": "greenhouse",
+        "label_zh": "大棚 · 控温温室",
+        "label_en": "Greenhouse",
+        "word": "greenhouse",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 15,
+        "prompt_q_en": "Setting: Glass-roofed climate control",
+        "reply_en": "Inside the greenhouse, winter tomatoes stay warm and sweet.",
+        "reply_zh": "在温室大棚里，冬天的番茄依然温暖香甜。",
+        "tip_zh": "受控度最高、占地最小：把四季锁进玻璃房里。",
+        "tip_en": "Highest climate control, smallest footprint."
+      },
+      {
+        "id": "farm",
+        "label_zh": "基准 · 通用农场",
+        "label_en": "Plain Farm",
+        "word": "farm",
+        "tier": "macro",
+        "warmth": 45,
+        "formality": 50,
+        "prompt_q_en": "Setting: Mixed crops & barns",
+        "reply_en": "The family farm grows corn, squash, and sunflowers every summer.",
+        "reply_zh": "这家家庭农场每年夏天都种玉米、南瓜和向日葵。",
+        "tip_zh": "万能大词：适合综合种植或暂时不确定具体类型时。",
+        "tip_en": "Universal anchor for general crop and animal cultivation."
+      },
+      {
+        "id": "orchard",
+        "label_zh": "果林 · 苹果梨园",
+        "label_en": "Fruit Orchard",
+        "word": "orchard",
+        "tier": "micro",
+        "warmth": 35,
+        "formality": 64,
+        "prompt_q_en": "Setting: Rows of fruit trees",
+        "reply_en": "White blossoms lit up the pear orchard across the valley.",
+        "reply_zh": "洁白的梨花点亮了山谷那头的整片梨园。",
+        "tip_zh": "专指多年生木本果树或坚果林，不用于一年生蔬菜。",
+        "tip_en": "Specifically rows of fruit or nut trees."
+      },
+      {
+        "id": "vineyard",
+        "label_zh": "酿酒 · 葡萄庄园",
+        "label_en": "Vineyard",
+        "word": "vineyard",
+        "tier": "micro",
+        "warmth": 40,
+        "formality": 72,
+        "prompt_q_en": "Setting: Sunlit grape trellises",
+        "reply_en": "Steep rocky slopes give this vineyard its crisp mineral grapes.",
+        "reply_zh": "陡峭的碎石山坡赋予了这座葡萄园爽脆的矿物质风味。",
+        "tip_zh": "风土极强：藤蔓、阳光与酿酒传统紧密绑定。",
+        "tip_en": "Dedicated to grapevines — often tied to terroir and wine."
+      },
+      {
+        "id": "ranch",
+        "label_zh": "草原 · 放牧大牧场",
+        "label_en": "Cattle Ranch",
+        "word": "ranch",
+        "tier": "micro",
+        "warmth": 10,
+        "formality": 96,
+        "prompt_q_en": "Setting: Open grazing land",
+        "reply_en": "Cattle graze across thousands of open acres on the northern ranch.",
+        "reply_zh": "牛群在北方大牧场上千英亩的开阔草场上自由吃草。",
+        "tip_zh": "空间尺度最大：靠天吃饭的广袤畜牧草场。",
+        "tip_en": "Largest land scale — open pasture for grazing livestock."
+      }
+    ]
+  }
+}

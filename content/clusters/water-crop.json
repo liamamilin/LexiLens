@@ -1,0 +1,123 @@
+{
+  "id": "water-crop",
+  "category": "SD",
+  "ru": "agriculture",
+  "related_rus": ["climate", "resources"],
+  "status": "evergreen",
+  "macro": {
+    "word": "water",
+    "phonetic": "/ˈwɔːtər/",
+    "zh": "浇水（大词 · 灌溉锚点）",
+    "en_gloss": "The everyday verb for giving water to houseplants, garden beds, or flowers.",
+    "zh_gloss": "家里养花、阳台上种菜最顺手的“浇水”大词（water the plants）；但从细雨喷洒、农业工程灌溉到发大水淹没，水量差十万倍。",
+    "example": {
+      "en": "Water the herb pots early in the morning before the sun gets strong.",
+      "zh": "趁着太阳还没晒起来，一大早给香草花盆浇水。"
+    }
+  },
+  "micros": [
+    {
+      "word": "sprinkle",
+      "phonetic": "/ˈsprɪŋkəl/",
+      "level": 2,
+      "zh": "轻洒 / 洒水喷雾",
+      "tag": "水珠细密 · 温柔不冲根",
+      "en_gloss": "To scatter light drops of water gently over seedlings, lawns, or leaves.",
+      "zh_gloss": "像细雨或花洒头那样轻轻洒上一层水珠（花园自动草坪喷头就叫 sprinkler），不会把刚撒的种子冲跑。",
+      "when_to_use": "给刚发芽的幼苗轻洒水、草坪旋转喷灌（也用于做饭时“撒盐/撒芝麻”）。",
+      "when_awkward": "给干裂的万亩小麦田抗旱引黄河水（那用 irrigate）。",
+      "example": {
+        "en": "Lightly sprinkle the seed tray with a mist bottle twice a day.",
+        "zh": "每天用喷雾瓶给育苗盘轻轻洒两次水。"
+      }
+    },
+    {
+      "word": "irrigate",
+      "phonetic": "/ˈɪrɪɡeɪt/",
+      "level": 2,
+      "zh": "农业灌溉（修渠/滴灌）",
+      "tag": "工程供水 · 规模农田",
+      "en_gloss": "To supply dry farmland with water systematically through canals, pipes, or drip lines.",
+      "zh_gloss": "不是拎水壶浇花，而是修水渠、铺滴灌带（drip irrigation），系统性解决整片干旱农田的供水问题。",
+      "when_to_use": "新闻报道干旱地区引水灌溉农田、节水滴灌技术。",
+      "when_awkward": "拿个小喷壶给办公桌上的多肉滴两滴水。",
+      "example": {
+        "en": "Drip lines irrigate the vineyard roots while cutting water waste by half.",
+        "zh": "滴灌管线精准灌溉葡萄园根系，同时把水资源浪费减少了一半。"
+      }
+    },
+    {
+      "word": "flood",
+      "phonetic": "/flʌd/",
+      "level": 2,
+      "zh": "漫灌 / 洪水淹没",
+      "tag": "水量过猛 · 稻田或涝灾",
+      "en_gloss": "To cover land completely with water — intentionally for rice paddies, or destructively in storms.",
+      "zh_gloss": "水直接漫过地面：水田插秧前需要人工引水漫灌（flood the rice paddies）；但对普通蔬菜来说，flood 往往意味着涝灾烂根。",
+      "when_to_use": "水稻田放水淹田、暴雨导致低洼农田被淹（也比喻邮件涌入邮箱）。",
+      "when_awkward": "形容用细喷壶给娇嫩兰花保湿。",
+      "example": {
+        "en": "Heavy autumn rain flooded the low-lying cabbage fields overnight.",
+        "zh": "秋夜一场暴雨一夜之间淹没了低洼的白菜田。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["plant", "soil", "farm"],
+    "SD": ["grow-crop", "harvest"],
+    "FW": ["agri-prep", "agri-when"],
+    "Others": ["in-season"],
+    "notes_zh": "给作物供水的四档水量：喷雾轻洒叫 sprinkle，居家正常浇叫 water，管道渠系规模化供水叫 irrigate，彻底淹过地表叫 flood。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头调整水量与工程尺度，看“给植物补水”如何从「轻洒（sprinkle）」「浇水（water）」放大到「工程灌溉（irrigate）」与「彻底淹没（flood）」。",
+    "prompt_en": "Slide across water volume and scale: 'sprinkle', 'water', 'irrigate', and 'flood'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "sprinkle",
+        "zh": "轻洒喷雾（水珠细密）",
+        "zoom": "0.5× 细水雾",
+        "sentence_en": "Just sprinkle the newly sown lettuce bed so the tiny seeds stay put.",
+        "sentence_zh": "给刚播下的生菜苗床轻轻洒点水就行，别把小种子冲走。",
+        "zoom_note_zh": "最小水滴、最温柔：保护娇嫩幼苗与表土。",
+        "zoom_note_en": "Gentlest mist — keeps delicate seeds from washing away."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "water",
+        "zh": "浇水（日常大词）",
+        "zoom": "1× 花园水壶",
+        "sentence_en": "Remember to water the tomato containers whenever the top inch feels dry.",
+        "sentence_zh": "摸到表土一英寸干了，就记得给番茄盆栽浇水。",
+        "zoom_note_zh": "家庭园艺最自然的高频锚点。",
+        "zoom_note_en": "Everyday anchor for home gardens and pots."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "irrigate",
+        "zh": "农田灌溉（渠道/滴灌系统）",
+        "zoom": "3× 工程供水",
+        "sentence_en": "Stone canals built centuries ago still irrigate mountain terraces today.",
+        "sentence_zh": "几百年前修建的石渠至今仍在灌溉着山间梯田。",
+        "zoom_note_zh": "跃升到农业工程尺度：依赖渠道、水泵与管网。",
+        "zoom_note_en": "Systematic farm-scale water engineering."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "flood",
+        "zh": "漫灌 / 淹没（水量极值）",
+        "zoom": "10× 汪洋漫地",
+        "sentence_en": "Farmers flood the terraced rice paddies each spring before transplanting.",
+        "sentence_zh": "每年春天插秧前，农人都会往梯田稻田里放水漫灌。",
+        "zoom_note_zh": "水量极值：水深盖过整个田面（水稻必需，旱作致命）。",
+        "zoom_note_en": "Submerges the whole field — essential for rice, fatal for most crops."
+      }
+    ]
+  }
+}

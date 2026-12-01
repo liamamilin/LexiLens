@@ -1,0 +1,131 @@
+{
+  "id": "agri-prep",
+  "category": "FW",
+  "ru": "agriculture",
+  "related_rus": ["daily-life", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "on / in / from / per",
+    "phonetic": "/ɑːn · ɪn · frʌm · pɜːr/",
+    "zh": "农业与风土四大介词骨架",
+    "en_gloss": "Four key prepositions in farming & food: on the farm, in season / in the soil, from farm to table, yield per acre.",
+    "zh_gloss": "英文聊农场和食材产地必用的四个介词：**on** the farm（在农场上，注意不用 in！）、**in** the soil / **in** season（在土里/当季）、**from** farm to table（从农场到餐桌）、**per** acre（每英亩产量）。",
+    "example": {
+      "en": "Apples grown on this farm, in rich volcanic soil, go straight from orchard to table.",
+      "zh": "这座农场里种在肥沃火山土中的苹果，直接从果园直达餐桌。"
+    }
+  },
+  "micros": [
+    {
+      "word": "on (a farm / ranch)",
+      "phonetic": "/ɑːn/",
+      "level": 2,
+      "zh": "on · 在农场上（不用 in）",
+      "tag": "开阔地面 · on the farm / on the vine",
+      "en_gloss": "Used for farms, ranches, and fruit hanging on plants ('work on a farm', 'ripen on the vine').",
+      "zh_gloss": "超级常见中式错误：说“我在农场长大”总是想用 in，其实英文习惯把大片开阔地看作平面，必须用 **on a farm / on a ranch**！藤上熟透也是 on the vine。",
+      "when_to_use": "介绍在农场工作或长大、番茄在藤上自然熟（on the vine）。",
+      "when_awkward": "把“种在泥土里”说成 on the soil（扎根在土里面要用 in the soil ✅）。",
+      "example": {
+        "en": "Growing up on a small dairy farm taught her to wake before sunrise.",
+        "zh": "在一座小奶牛场长大的经历教会了她日出前就起床。"
+      }
+    },
+    {
+      "word": "in (soil / season)",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "in · 在土壤里 / 处于当季",
+      "tag": "包裹其中 · in the soil / in season",
+      "en_gloss": "Marks roots buried inside earth ('in clay soil') or produce currently at its seasonal peak ('in season').",
+      "zh_gloss": "根系被泥土包裹着（in rich soil），或者水果正处在最佳赏味季节里（**in season**，反义 out of season 反季）。",
+      "when_to_use": "描述土壤酸碱度适合某种植物、问菜摊老板什么正应季。",
+      "when_awkward": "说“在农场上工作”（农场用 on ✅）。",
+      "example": {
+        "en": "Sweet corn is finally in season at the Saturday farmers' market.",
+        "zh": "周六农夫市集上的甜玉米终于到应季的时候了。"
+      }
+    },
+    {
+      "word": "from ... to ... / per",
+      "phonetic": "/frʌm · pɜːr/",
+      "level": 2,
+      "zh": "from（产地溯源）& per（单位亩产）",
+      "tag": "from farm to table · yield per acre",
+      "en_gloss": "'From' traces origin and supply chains; 'per' measures output per unit of land ('tons per hectare').",
+      "zh_gloss": "两个高频商业与生态连接词：**from** 标出食材从哪里来（locally sourced from），**per** 算出每亩/每公顷的产出效率（per acre）。",
+      "when_to_use": "餐厅菜单标注食材来源、农业报告对比单位面积产量。",
+      "when_awkward": "把“每英亩”漏掉 per 说成 yield one acre ❌。",
+      "example": {
+        "en": "Drip irrigation boosted wheat yield per acre by twenty percent.",
+        "zh": "滴灌技术让每英亩小麦产量提高了百分之二十。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["farm", "soil", "plant"],
+    "SD": ["grow-crop", "harvest", "water-crop"],
+    "FW": ["agri-when"],
+    "Others": ["in-season"],
+    "notes_zh": "农田介词一眼分清：在农场/枝头上用 on，在泥土/当季里用 in，溯源链条用 from，计算亩产用 per。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动农田介词开关，彻底改掉“in a farm ❌”的习惯，掌握 on / in / from / per 的地道用法。",
+    "prompt_en": "Flip between 'on', 'in', 'from', and 'per' to master farming and food-origin prepositions.",
+    "scenarios": [
+      {
+        "ru": "agriculture",
+        "ru_zh": "农场与风土 · 四大介词",
+        "clause_a_en": "Pick the preposition that matches the agricultural frame:",
+        "clause_a_zh": "看清你在说开阔农场、土壤季节、产地还是亩产：",
+        "switches": [
+          {
+            "word": "on",
+            "tier": "macro",
+            "clause_b_en": "He spent every summer helping his uncle on a family orchard.",
+            "clause_b_zh": "他每年夏天都在叔叔家的家庭果园里帮忙（农场/果园用 on）。",
+            "tilt": -40,
+            "relation_zh": "在农场/枝头上（on a farm / on the vine）",
+            "relation_en": "Farm & Vine Surface",
+            "nuance_zh": "牢记：work on a farm, live on a ranch, ripen on the tree。",
+            "nuance_en": "Standard English uses 'on' for farms, ranches, and vines."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "Blueberries thrive in acidic soil and taste best in peak season.",
+            "clause_b_zh": "蓝莓在酸性土壤里长得最旺，在盛季时味道最好。",
+            "tilt": -10,
+            "relation_zh": "在泥土/季节中（in soil / in season）",
+            "relation_en": "Inside Soil & Season",
+            "nuance_zh": "植物扎根在土里（in soil）、处于当季时间窗里（in season）。",
+            "nuance_en": "Used for soil depth and seasonal windows."
+          },
+          {
+            "word": "from",
+            "tier": "micro",
+            "clause_b_en": "Our kitchen buys honey directly from beekeepers twenty miles away.",
+            "clause_b_zh": "我们厨房直接从二十英里外的养蜂人那里采购蜂蜜。",
+            "tilt": 25,
+            "relation_zh": "产地溯源（from + 来源）",
+            "relation_en": "Origin & Supply Chain",
+            "nuance_zh": "搭配动词 source / buy / harvest，亮出食材起点。",
+            "nuance_en": "Traces food back to its exact producer."
+          },
+          {
+            "word": "per",
+            "tier": "micro",
+            "clause_b_en": "Rotating clover with corn cut fertilizer cost per acre in half.",
+            "clause_b_zh": "将三叶草与玉米轮作，让每英亩的化肥成本减半。",
+            "tilt": 55,
+            "relation_zh": "单位产出/成本（per acre）",
+            "relation_en": "Rate Per Unit",
+            "nuance_zh": "农业经济和气候报告的标配：per acre / per hectare。",
+            "nuance_en": "Measures yield, water, or cost per unit of land."
+          }
+        ]
+      }
+    ]
+  }
+}

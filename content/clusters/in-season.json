@@ -1,0 +1,172 @@
+{
+  "id": "in-season",
+  "category": "Others",
+  "ru": "agriculture",
+  "related_rus": ["daily-life", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "fresh",
+    "phonetic": "/freʃ/",
+    "zh": "很新鲜（大词 · 买菜选品锚点）",
+    "en_gloss": "The basic compliment for good produce — works everywhere, though farmers' markets have richer idioms.",
+    "zh_gloss": "逛农夫市集或看餐厅黑板菜单时，比干说 fresh 更懂行的四个表达：应季、农场直供、本地种植、过了最佳赏味期。",
+    "example": {
+      "en": "The strawberries look really fresh today.",
+      "zh": "今天的草莓看着真新鲜。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in season",
+      "phonetic": "/ɪn ˈsiːzən/",
+      "level": 2,
+      "zh": "正应季 / 当季最好吃",
+      "tag": "顺应天时 · 便宜又甜",
+      "en_gloss": "Available naturally at that time of year — usually when flavor is highest and prices are lowest.",
+      "zh_gloss": "买水果点菜的第一金律：“现在什么**正应季**？”（What's in season right now?），比点反季大棚货香得多。",
+      "when_to_use": "在农夫市集问摊主什么最好吃、看餐厅时令菜单。",
+      "when_awkward": "形容常年工业化批量生产的罐头或瓶装矿泉水。",
+      "example": {
+        "en": "Figs are only in season for a few brief weeks in late summer.",
+        "zh": "无花果一年只在夏末短短几周里正应季。"
+      }
+    },
+    {
+      "word": "locally grown",
+      "phonetic": "/ˈloʊkəli ɡroʊn/",
+      "level": 2,
+      "zh": "本地种植的 / 短途直采",
+      "tag": "减少冷链里程 · 支持本地农户",
+      "en_gloss": "Raised nearby rather than shipped thousands of miles in refrigerated trucks.",
+      "zh_gloss": "没有经过长途冷冻运输，就在方圆几十公里内种出来的鲜货（超市牌子上常写 Locally Grown）。",
+      "when_to_use": "夸赞食材新鲜、支持社区农业与减少碳足迹。",
+      "when_awkward": "在冰岛超市买从南美空运来的香蕉。",
+      "example": {
+        "en": "Buying locally grown greens supports nearby family farms.",
+        "zh": "买本地种植的绿叶菜能直接支持附近的家庭农场。"
+      }
+    },
+    {
+      "word": "farm-to-table",
+      "phonetic": "/ˌfɑːrm tə ˈteɪbəl/",
+      "level": 2,
+      "zh": "农场直达餐桌的",
+      "tag": "零中间环节 · 主厨时令菜",
+      "en_gloss": "A dining style where restaurants buy ingredients directly from nearby farms with minimal middlemen.",
+      "zh_gloss": "欧美精品餐厅极爱的定位词：早上刚从地里拔出来的萝卜，晚上就端上餐桌（farm-to-table dining）。",
+      "when_to_use": "介绍主打时令新鲜食材的特色餐厅。",
+      "when_awkward": "形容微波炉加热的连锁快餐冷冻汉堡。",
+      "example": {
+        "en": "The farm-to-table bistro rewrites its menu every week around new harvests.",
+        "zh": "这家农场直达餐桌的小酒馆每周都会根据新收成重写菜单。"
+      }
+    },
+    {
+      "word": "past its prime",
+      "phonetic": "/pæst ɪts praɪm/",
+      "level": 3,
+      "zh": "过了最佳赏味期 / 有点老了",
+      "tag": "委婉挑货 · 不直接骂“烂了”",
+      "en_gloss": "Starting to lose crispness, flavor, or juiciness after its peak window has passed.",
+      "zh_gloss": "看见货架上的生菜叶子有点发蔫、桃子略软时最体面的说法：“这批货刚过巅峰期了”（也可温和指人或球队过了巅峰期）。",
+      "when_to_use": "委婉解释为什么没买某箱水果、清理冰箱挑出快不新鲜的菜。",
+      "when_awkward": "夸赞刚摘下来的第一茬头采樱桃。",
+      "example": {
+        "en": "Those asparagus spears look a little past their prime — let's grab peas instead.",
+        "zh": "那捆芦笋看着有点过季发老了——我们改买豌豆吧。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["farm", "plant", "soil"],
+    "SD": ["harvest", "grow-crop", "cook"],
+    "FW": ["agri-prep", "agri-when"],
+    "Others": ["help-yourself", "on-the-house"],
+    "notes_zh": "农夫市集与餐厅菜单四大懂行话术：正应季叫 in season，本地种叫 locally grown，直达餐桌叫 farm-to-table，过峰发蔫叫 past its prime。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换农夫市集与餐厅点菜场景，把普通的 fresh 换成懂行的时令与风土表达。",
+    "prompt_en": "Switch market and dining moments to choose between 'in season', 'locally grown', 'farm-to-table', and 'past its prime'.",
+    "base_intent_zh": "核心意图：评价食材的时令感与来源",
+    "base_intent_en": "Core Intent: Talking about seasonal freshness and origin",
+    "meters": {
+      "a_zh": "赏味巅峰度 Peak Flavor",
+      "a_en": "Peak Flavor",
+      "b_zh": "风土溯源感 Provenance",
+      "b_en": "Provenance"
+    },
+    "channels": [
+      {
+        "id": "fresh",
+        "label_zh": "基准 · 普通新鲜",
+        "label_en": "Plain Fresh",
+        "word": "fresh",
+        "tier": "macro",
+        "warmth": 70,
+        "formality": 20,
+        "prompt_q_en": "Moment: Everyday grocery check",
+        "reply_en": "Grab a bunch of fresh cilantro for the tacos tonight.",
+        "reply_zh": "拿一把新鲜香菜，今晚做塔可用。",
+        "tip_zh": "日常兜底大词：好懂直接，但缺少时令和产地细节。",
+        "tip_en": "Reliable everyday word, light on origin story."
+      },
+      {
+        "id": "in-season",
+        "label_zh": "市集 · 正当季",
+        "label_en": "In Season",
+        "word": "in season",
+        "tier": "micro",
+        "warmth": 94,
+        "formality": 58,
+        "prompt_q_en": "Moment: Asking the grower what tastes best",
+        "reply_en": "Cherries are right in season this week — sweet, dark, and half the usual price.",
+        "reply_zh": "樱桃这周正好正应季——又甜又紫黑，价格还只有平时一半。",
+        "tip_zh": "风味与性价比双高：顺应自然节气的黄金时刻。",
+        "tip_en": "Peak natural sweetness and best seasonal value."
+      },
+      {
+        "id": "locally",
+        "label_zh": "货架 · 本地种植",
+        "label_en": "Locally Grown",
+        "word": "locally grown",
+        "tier": "micro",
+        "warmth": 84,
+        "formality": 86,
+        "prompt_q_en": "Moment: Checking produce labels",
+        "reply_en": "We prefer locally grown apples over fruit shipped across oceans.",
+        "reply_zh": "比起漂洋过海运来的水果，我们更喜欢本地种植的苹果。",
+        "tip_zh": "产地距离最短、冷链损耗最少。",
+        "tip_en": "Short supply chain supporting regional growers."
+      },
+      {
+        "id": "farm-table",
+        "label_zh": "餐厅 · 农场直供",
+        "label_en": "Farm-to-Table",
+        "word": "farm-to-table",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 95,
+        "prompt_q_en": "Moment: Describing a seasonal bistro",
+        "reply_en": "That farm-to-table café prints a new harvest list on its chalkboard daily.",
+        "reply_zh": "那家农场直达餐桌的小馆每天都在黑板上写新的当日采收单。",
+        "tip_zh": "风土溯源感拉满：主厨直接对接农夫。",
+        "tip_en": "Highest provenance — direct chef-to-farmer partnership."
+      },
+      {
+        "id": "past-prime",
+        "label_zh": "挑货 · 过季发蔫",
+        "label_en": "Past Its Prime",
+        "word": "past its prime",
+        "tier": "micro",
+        "warmth": 22,
+        "formality": 40,
+        "prompt_q_en": "Moment: Skipping tired greens",
+        "reply_en": "This bag of spinach looks past its prime — let's pick crisp kale instead.",
+        "reply_zh": "这袋菠菜看着有点过赏味期发蔫了——我们改拿脆嫩的羽衣甘蓝吧。",
+        "tip_zh": "赏味度跌落时的礼貌提醒：不嫌脏，只说过了巅峰期。",
+        "tip_en": "Polite way to spot fading freshness without sounding harsh."
+      }
+    ]
+  }
+}

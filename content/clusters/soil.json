@@ -1,0 +1,123 @@
+{
+  "id": "soil",
+  "category": "RU",
+  "ru": "agriculture",
+  "related_rus": ["environment", "matter-space"],
+  "status": "evergreen",
+  "macro": {
+    "word": "soil",
+    "phonetic": "/sɔɪl/",
+    "zh": "土壤（大词 · 耕作根基锚点）",
+    "en_gloss": "The living upper layer of earth that nourishes roots — rich, scientific, and respectful of the land.",
+    "zh_gloss": "农业和园艺最标准的“土壤”大词：强调能养活植物、有养分的活土（rich soil 肥沃土壤）；别把它和鞋底沾的脏泥灰 dirt 混用。",
+    "example": {
+      "en": "Healthy soil holds rainwater like a sponge during dry weeks.",
+      "zh": "健康的土壤在干旱几周里能像海绵一样锁住雨水。"
+    }
+  },
+  "micros": [
+    {
+      "word": "dirt",
+      "phonetic": "/dɜːrt/",
+      "level": 2,
+      "zh": "泥土 / 灰尘脏土",
+      "tag": "无生命感 · 鞋子与土路",
+      "en_gloss": "Loose earth or dust — often seen as messy or lifeless ('dirt road', 'dirt on your shoes').",
+      "zh_gloss": "农业专家常说：**Soil is alive; dirt is dead.** 踩在脚下的土路（dirt road）、裤腿上的泥点（dirt）用 dirt；种菜养花用 soil。",
+      "when_to_use": "泥土小路、衣服上的泥灰、小孩在土堆里玩耍。",
+      "when_awkward": "在严谨的农学论文里夸奖“肥沃的黑土”（农学用 soil ✅）。",
+      "example": {
+        "en": "Kick the dry dirt off your boots before stepping onto the porch.",
+        "zh": "走上木廊前，把靴子上的干泥土抖掉。"
+      }
+    },
+    {
+      "word": "compost",
+      "phonetic": "/ˈkɑːmpoʊst/",
+      "level": 2,
+      "zh": "堆肥 / 腐殖营养土",
+      "tag": "厨余落叶发酵 · 黑色黄金",
+      "en_gloss": "Decayed leaves, kitchen scraps, and plant matter turned into rich organic fertilizer.",
+      "zh_gloss": "把枯枝落叶、菜叶果皮堆在一起发酵腐熟而成的有机黑土（被称为园艺界的“黑色黄金”）。",
+      "when_to_use": "家庭堆肥箱、给菜畦追肥改善土质。",
+      "when_awkward": "化工厂合成的白色颗粒化肥（化肥叫 chemical fertilizer）。",
+      "example": {
+        "en": "Adding homemade compost every spring doubled our strawberry yield.",
+        "zh": "每年春天加点自制堆肥，让我们的草莓产量翻了一倍。"
+      }
+    },
+    {
+      "word": "loam",
+      "phonetic": "/loʊm/",
+      "level": 3,
+      "zh": "壤土（沙粘适中的黄金耕土）",
+      "tag": "园艺梦中情土 · 透气又保水",
+      "en_gloss": "Ideal fertile soil made of a balanced mix of sand, silt, and clay.",
+      "zh_gloss": "既不像纯沙土那样漏水，也不像纯黏土那样板结——沙、粉粒、黏土黄金比例混合的顶级耕作壤土。",
+      "when_to_use": "阅读园艺种植指南、评估一块农田的土壤等级。",
+      "when_awkward": "跟朋友随口说“我手上沾了点土”（那用 dirt）。",
+      "example": {
+        "en": "Root vegetables like carrots grow straightest in deep sandy loam.",
+        "zh": "像胡萝卜这样的根茎类蔬菜，在深厚的沙质壤土里长得最笔直。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["plant", "farm"],
+    "SD": ["grow-crop", "harvest", "water-crop"],
+    "FW": ["agri-prep", "agri-when"],
+    "Others": ["in-season"],
+    "notes_zh": "脚下踩的“土”也有尊卑：鞋底灰土叫 dirt，活的耕作层叫 soil，枯叶发酵的黑金肥叫 compost，沙粘黄金配比叫 loam。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头，看脚下的“土”如何从没有养分的「灰土（dirt）」升级为「耕作土壤（soil）」「黄金壤土（loam）」与「发酵堆肥（compost）」。",
+    "prompt_en": "Slide the lens from lifeless 'dirt' to living 'soil', balanced 'loam', and nutrient-dense 'compost'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "dirt",
+        "zh": "灰土 / 泥巴（无养分视角）",
+        "zoom": "0.5× 鞋底路尘",
+        "sentence_en": "Rain turned the unpaved dirt path into a muddy track.",
+        "sentence_zh": "一场雨把没铺装的泥土小路变成了泥泞小道。",
+        "zoom_note_zh": "物理表层视角：只谈脏不脏、踩着滑不滑，不谈肥力。",
+        "zoom_note_en": "Surface dust or mud — nothing about plant nutrition."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "soil",
+        "zh": "土壤（生命耕作层）",
+        "zoom": "1× 标准耕层",
+        "sentence_en": "Cover crops protect topsoil from blowing away in winter winds.",
+        "sentence_zh": "覆盖作物能保护表层土壤不被冬风吹走。",
+        "zoom_note_zh": "生态视角开启：有微生物、水分和养分的活土。",
+        "zoom_note_en": "Living earth that anchors roots and ecosystems."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "loam",
+        "zh": "黄金壤土（完美配比）",
+        "zoom": "3× 颗粒结构",
+        "sentence_en": "Crumbling dark loam drains extra rain while keeping roots moist.",
+        "sentence_zh": "疏松的黑壤土既能排掉多余雨水，又能让根系保持湿润。",
+        "zoom_note_zh": "放大到物理结构：沙、粉、黏比例刚刚好。",
+        "zoom_note_en": "Zooms into texture — balanced sand, silt, and clay."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "compost",
+        "zh": "有机堆肥（黑色营养精华）",
+        "zoom": "10× 养分精华",
+        "sentence_en": "Spread two inches of aged compost around the fruit trees in autumn.",
+        "sentence_zh": "秋天在果树周围铺上两英寸厚的腐熟堆肥。",
+        "zoom_note_zh": "养分浓度最高：枯叶厨余重归土壤循环。",
+        "zoom_note_en": "Pure recycled organic nutrition for the garden."
+      }
+    ]
+  }
+}

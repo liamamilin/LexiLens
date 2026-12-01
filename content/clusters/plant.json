@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["wind", "fish"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["farm", "soil", "wind", "fish"],
+    "SD": ["grow-crop", "harvest", "water-crop"],
+    "FW": ["agri-prep", "agri-when"],
+    "Others": ["in-season"],
     "notes_zh": "同一个绿色植物，在人类农业视角下按“角色”分化成 seedling（幼苗）、crop（庄稼）和 weed（杂草）。"
   },
   "toy": {
