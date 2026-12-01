@@ -1,0 +1,131 @@
+{
+  "id": "climate-prep",
+  "category": "FW",
+  "ru": "climate",
+  "related_rus": ["daily-life", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "in / under / below / above",
+    "phonetic": "/ɪn · ˈʌndər · bɪˈloʊ · əˈbʌv/",
+    "zh": "天气与气温四大介词骨架",
+    "en_gloss": "Four everyday weather prepositions: in the rain / in the shade, under clear skies, below freezing, above zero.",
+    "zh_gloss": "聊天气温度最容易顺口错用的介词：**in** the rain / **in** the sun（在雨里/太阳下晒着），**under** gray skies（在灰云下），**below** zero（零下），**above** freezing（冰点以上）。",
+    "example": {
+      "en": "Walking in the rain under gray skies feels brisk when temperatures stay above freezing.",
+      "zh": "只要气温保持在冰点以上，在灰蒙蒙的天空下淋雨散步也挺神清气爽。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in (the rain / sun / shade)",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "in · 在雨中 / 太阳下 / 树荫里",
+      "tag": "注意：太阳底下晒着是 in the sun！",
+      "en_gloss": "Used for being surrounded by weather or light ('wait in the rain', 'sit in the shade', 'dry in the sun').",
+      "zh_gloss": "超级高频陷阱：中文说“在太阳底下”，英文不说 under the sun ❌，而是 **in the sun**（被阳光包裹着）和 **in the shade**（在阴凉里）！",
+      "when_to_use": "在雨里等车（in the rain）、在树荫下乘凉（in the shade）、晒太阳（in the sun）。",
+      "when_awkward": "把“在零度以下”说成 in zero ❌（温度刻度用 below / above ✅）。",
+      "example": {
+        "en": "Hang the wet towels in the sun so they dry before evening.",
+        "zh": "把湿毛巾挂在太阳底下，傍晚前就能晒干。"
+      }
+    },
+    {
+      "word": "below (freezing / zero)",
+      "phonetic": "/bɪˈloʊ/",
+      "level": 2,
+      "zh": "below · 在（冰点/零度）以下",
+      "tag": "温度计刻度 · 零下用 below",
+      "en_gloss": "Used for temperatures dropping beneath a benchmark on the thermometer ('ten below zero', 'below freezing').",
+      "zh_gloss": "看温度计上下刻度一律用 **below / above**（不用 under ❌）：ten degrees below zero（零下十度）、drop below freezing（跌破冰点）。",
+      "when_to_use": "播报零下气温、提醒夜间路面结冰风险。",
+      "when_awkward": "说“躲在雨伞下面”（物理遮挡物体下面用 under ✅）。",
+      "example": {
+        "en": "Wrap outdoor faucets whenever overnight lows dip below freezing.",
+        "zh": "只要夜间最低温跌破冰点，就把室外水龙头包好防冻。"
+      }
+    },
+    {
+      "word": "under / above",
+      "phonetic": "/ˈʌndər · əˈbʌv/",
+      "level": 2,
+      "zh": "under（头顶天色/伞下）& above（高于某温度/海平面）",
+      "tag": "under blue skies · above average",
+      "en_gloss": "'Under' fits skies and umbrellas; 'above' measures temperatures or sea levels higher than a benchmark.",
+      "zh_gloss": "干净分工：**under** 配蓝天或乌云（under clear skies）以及雨伞（under an umbrella）；**above** 配温度计或海平面（above zero / above sea level）。",
+      "when_to_use": "描写在晴朗蓝天下野餐、气温回升到零度以上。",
+      "when_awkward": "说“站在太阳下面晒着”用 under the sun（用 in the sun ✅；under the sun 只用来表示“普天之下一切事物”）。",
+      "example": {
+        "en": "We ate lunch under clear blue skies once temperatures rose above fifteen degrees.",
+        "zh": "气温升到十五度以上后，我们在晴朗蓝天下吃了午饭。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rain", "wind", "storm"],
+    "SD": ["forecast", "freeze", "clear-up"],
+    "FW": ["climate-temp"],
+    "Others": ["under-the-weather"],
+    "notes_zh": "气象介词黄金律：雨中/树荫/太阳下用 in，伞下/天幕下用 under，温度计零上零下用 above / below！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动气象介词开关，彻底记住“晒太阳是 in the sun”，而“零下十度是 below zero”。",
+    "prompt_en": "Flip between 'in', 'under', 'below', and 'above' to lock in weather and thermometer prepositions.",
+    "scenarios": [
+      {
+        "ru": "climate",
+        "ru_zh": "天气与气温 · 四大介词",
+        "clause_a_en": "Pick the preposition that fits the sky or thermometer:",
+        "clause_a_zh": "看清你在说太阳雨水、头顶云层还是温度刻度：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "macro",
+            "clause_b_en": "Tomatoes ripen sweeter when they sit in the sun all afternoon.",
+            "clause_b_zh": "番茄整个下午晒在太阳里（in the sun），长熟后会更甜。",
+            "tilt": -40,
+            "relation_zh": "包裹其中（in the sun / rain / shade）",
+            "relation_en": "Surrounded By Weather",
+            "nuance_zh": "阳光、雨雪、阴凉、浓雾把你包在里面，全用 in。",
+            "nuance_en": "Always 'in the sun', 'in the rain', and 'in the shade'."
+          },
+          {
+            "word": "under",
+            "tier": "micro",
+            "clause_b_en": "Two friends shared dry stories under a tiny folding umbrella.",
+            "clause_b_zh": "两个朋友挤在一把小小的折叠伞下（under）聊着趣事。",
+            "tilt": -10,
+            "relation_zh": "遮挡物或天幕之下（under）",
+            "relation_en": "Beneath Cover or Sky",
+            "nuance_zh": "有“顶盖”的感觉：伞下（under an umbrella）、星空下（under the stars）。",
+            "nuance_en": "Physical shelter or open sky overhead."
+          },
+          {
+            "word": "below",
+            "tier": "micro",
+            "clause_b_en": "Keep potted citrus indoors when January nights drop below freezing.",
+            "clause_b_zh": "一月夜间气温跌破冰点（below freezing）时，把柑橘盆栽搬进屋里。",
+            "tilt": 25,
+            "relation_zh": "温度刻度下方（below zero / freezing）",
+            "relation_en": "Colder Than Benchmark",
+            "nuance_zh": "温度计和海拔数字低于某条线，一律用 below。",
+            "nuance_en": "Used for temperatures or elevations beneath a mark."
+          },
+          {
+            "word": "above",
+            "tier": "micro",
+            "clause_b_en": "Mountain passes stay snow-free once daytime highs climb above ten degrees.",
+            "clause_b_zh": "一旦白天最高温升到十度以上（above），山口就不会再积雪。",
+            "tilt": 55,
+            "relation_zh": "温度刻度上方（above zero / average）",
+            "relation_en": "Warmer Than Benchmark",
+            "nuance_zh": "比常年偏高（above average）、零度以上（above zero）全用 above。",
+            "nuance_en": "Temperatures or averages higher than a threshold."
+          }
+        ]
+      }
+    ]
+  }
+}

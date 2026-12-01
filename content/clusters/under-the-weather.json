@@ -1,0 +1,172 @@
+{
+  "id": "under-the-weather",
+  "category": "Others",
+  "ru": "climate",
+  "related_rus": ["health", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "bad weather",
+    "phonetic": "/bæd ˈweðər/",
+    "zh": "坏天气（大词 · 天气习语锚点）",
+    "en_gloss": "Rough or unpleasant weather — clear literally, while English borrows weather imagery for health, grit, and suspense.",
+    "zh_gloss": "英文是全世界最爱用“天气”打比方的语言：身体微恙、倾盆大雨、风雨无阻、暴风雨前的宁静，全藏在下面四个经典习语里。",
+    "example": {
+      "en": "Bad weather delayed the outdoor market until Sunday.",
+      "zh": "坏天气把露天集市推迟到了周日。"
+    }
+  },
+  "micros": [
+    {
+      "word": "under the weather",
+      "phonetic": "/ˈʌndər ðə ˈweðər/",
+      "level": 2,
+      "zh": "有点不舒服 / 身体微恙",
+      "tag": "职场请假神句 · 温和不吓人",
+      "en_gloss": "Feeling slightly sick, tired, or off — the most natural polite way to take a sick day.",
+      "zh_gloss": "源于旧时海员遇到风浪晕船躲到甲板下面：现在用来表示“有点感冒发蔫、不太舒服”（I'm feeling a bit under the weather），发请假邮件绝佳！",
+      "when_to_use": "轻微感冒请病假、关心朋友今天气色不太好。",
+      "when_awkward": "发生了骨折或需要送急救室的严重急症（那是 serious injury / emergency）。",
+      "example": {
+        "en": "I'm feeling a bit under the weather today, so I'll join the meeting from home.",
+        "zh": "我今天身体有点不太舒服，所以就在家线上参加会议了。"
+      }
+    },
+    {
+      "word": "rain or shine",
+      "phonetic": "/reɪn ɔːr ʃaɪn/",
+      "level": 2,
+      "zh": "风雨无阻",
+      "tag": "活动海报必备 · 绝不改期",
+      "en_gloss": "Happening no matter what the weather does — whether sunny or pouring.",
+      "zh_gloss": "社区集市、马拉松、户外市集海报底部最常印的四个字：**Rain or Shine**（无论晴雨、照常举行，绝不取消！）。",
+      "when_to_use": "活动通知承诺风雨无阻、夸朋友每天清晨坚持跑步。",
+      "when_awkward": "一场明确写着“若下雨就取消”的露天观星活动。",
+      "example": {
+        "en": "The Saturday farmers' market runs from eight to noon, rain or shine.",
+        "zh": "周六农夫市集从八点开到中午，风雨无阻。"
+      }
+    },
+    {
+      "word": "raining cats and dogs",
+      "phonetic": "/ˈreɪnɪŋ kæts ænd dɔːɡz/",
+      "level": 2,
+      "zh": "下着倾盆大雨",
+      "tag": "趣味经典习语 · 形象夸张",
+      "en_gloss": "A playful, classic idiom for pouring rain (though younger speakers also love 'pouring').",
+      "zh_gloss": "英文最家喻户晓的天象比喻之一：外面雨下得像猫猫狗狗哗啦啦往地上掉一样大！（适合趣味表达与阅读理解）。",
+      "when_to_use": "跟朋友绘声绘色描述外面突然下起超大暴雨。",
+      "when_awkward": "在严谨的政府气象水文公报里写这句话。",
+      "example": {
+        "en": "Good thing we packed ponchos — it started raining cats and dogs halfway down the trail.",
+        "zh": "幸亏我们带了雨衣——走到半山腰时突然下起了倾盆大雨。"
+      }
+    },
+    {
+      "word": "calm before the storm",
+      "phonetic": "/kɑːm bɪˈfɔːr ðə stɔːrm/",
+      "level": 2,
+      "zh": "暴风雨前的宁静",
+      "tag": "高压前兆 · 既指天气也指职场",
+      "en_gloss": "A deceptive quiet period right before a burst of chaos, rush, or major trouble.",
+      "zh_gloss": "既可指台风眼或雷雨前那十几分钟诡异无风的闷静，也常用来形容“双十一大促/产品上线前夜”办公室难得的安静。",
+      "when_to_use": "大型活动开门迎客前的最后十分钟安静、风暴来临前的低气压。",
+      "when_awkward": "一场已经彻底结束、大家开心庆祝的庆功宴。",
+      "example": {
+        "en": "That quiet Monday morning turned out to be just the calm before the storm.",
+        "zh": "那个安静的周一早晨原来只是暴风雨前的宁静。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rain", "wind", "storm"],
+    "SD": ["forecast", "freeze", "clear-up"],
+    "FW": ["climate-prep", "climate-temp"],
+    "Others": ["out-of-office", "yes"],
+    "notes_zh": "英文借天气造出的四大高光习语：微恙请假说 under the weather，风雨无阻说 rain or shine，倾盆大雨说 raining cats and dogs，前夜宁静说 calm before the storm。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换天气与生活双关场景，把普通的 bad weather 换成母语者脱口而出的经典天气习语。",
+    "prompt_en": "Switch literal and metaphorical scenes to pick 'under the weather', 'rain or shine', 'raining cats and dogs', or 'calm before the storm'.",
+    "base_intent_zh": "核心意图：用天气意象表达状态、承诺或气氛",
+    "base_intent_en": "Core Intent: Weather idioms in daily life",
+    "meters": {
+      "a_zh": "隐喻引申度 Metaphor",
+      "a_en": "Metaphor",
+      "b_zh": "场景戏剧张力 Drama",
+      "b_en": "Drama"
+    },
+    "channels": [
+      {
+        "id": "bad-weather",
+        "label_zh": "基准 · 字面坏天气",
+        "label_en": "Bad Weather",
+        "word": "bad weather",
+        "tier": "macro",
+        "warmth": 10,
+        "formality": 25,
+        "prompt_q_en": "Scene: Plain flight delay",
+        "reply_en": "Flights were pushed back an hour due to bad weather along the coast.",
+        "reply_zh": "由于沿海恶劣天气，航班推迟了一个小时。",
+        "tip_zh": "纯字面意思：客观实在，毫无双关。",
+        "tip_en": "Purely literal — clear for schedules and notices."
+      },
+      {
+        "id": "cats-dogs",
+        "label_zh": "暴雨 · 倾盆而下",
+        "label_en": "Cats & Dogs",
+        "word": "raining cats and dogs",
+        "tier": "micro",
+        "warmth": 25,
+        "formality": 78,
+        "prompt_q_en": "Scene: Sudden cloudburst",
+        "reply_en": "Stay inside with your coffee — it's raining cats and dogs out there!",
+        "reply_zh": "端着咖啡待在屋里吧——外面正下着倾盆大雨呢！",
+        "tip_zh": "用夸张画面描写真正在下的暴雨。",
+        "tip_en": "Playful, vivid exaggeration for literal heavy rain."
+      },
+      {
+        "id": "rain-shine",
+        "label_zh": "承诺 · 风雨无阻",
+        "label_en": "Rain or Shine",
+        "word": "rain or shine",
+        "tier": "micro",
+        "warmth": 60,
+        "formality": 62,
+        "prompt_q_en": "Scene: Reliable commitment",
+        "reply_en": "My grandfather walks the neighborhood loop at six, rain or shine.",
+        "reply_zh": "我爷爷每天六点绕社区散步一圈，风雨无阻。",
+        "tip_zh": "从天气跨界到“可靠承诺”：绝不受外界干扰。",
+        "tip_en": "Signals rock-solid reliability regardless of conditions."
+      },
+      {
+        "id": "under-weather",
+        "label_zh": "请假 · 身体微恙",
+        "label_en": "Under the Weather",
+        "word": "under the weather",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 45,
+        "prompt_q_en": "Scene: Mild cold / sick day",
+        "reply_en": "I'm a bit under the weather this morning, so I'll take it slow today.",
+        "reply_zh": "我今早有点不太舒服，今天节奏放慢一点。",
+        "tip_zh": "完全离开天气本义：最温柔体面的“轻微生病”。",
+        "tip_en": "Pure idiom — gentle, polite way to say you feel unwell."
+      },
+      {
+        "id": "calm-storm",
+        "label_zh": "前夜 · 暴风雨前宁静",
+        "label_en": "Calm Before Storm",
+        "word": "calm before the storm",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 95,
+        "prompt_q_en": "Scene: Quiet night before launch day",
+        "reply_en": "The empty inbox at 8 AM was clearly the calm before the storm.",
+        "reply_zh": "早上八点空荡荡的收件箱显然只是暴风雨前的宁静。",
+        "tip_zh": "戏剧张力最高：用宁静衬托即将到来的风暴。",
+        "tip_en": "Peak suspense — eerie quiet right before chaos hits."
+      }
+    ]
+  }
+}

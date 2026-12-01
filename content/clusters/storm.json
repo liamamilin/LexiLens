@@ -1,0 +1,172 @@
+{
+  "id": "storm",
+  "category": "RU",
+  "ru": "climate",
+  "related_rus": ["environment", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "storm",
+    "phonetic": "/stɔːrm/",
+    "zh": "暴风雨 / 恶劣天气（大词 · 极端天气锚点）",
+    "en_gloss": "Any severe weather event with strong winds, heavy rain, snow, or lightning.",
+    "zh_gloss": "极端恶劣天气最通用的大词；但在新闻预警里，夏季雷暴、冬季暴风雪、热带飓风和长达数月的干旱各有截然不同的威胁。",
+    "example": {
+      "en": "The ferry harbor closed early ahead of the coastal storm.",
+      "zh": "沿海风暴来临前，渡轮港口提前关闭了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "thunderstorm",
+      "phonetic": "/ˈθʌndərstɔːrm/",
+      "level": 2,
+      "zh": "雷暴（闪电+雷鸣+暴雨）",
+      "tag": "夏季午后常见 · 声光电齐发",
+      "en_gloss": "A storm with lightning, thunder, and heavy rain — usually fast-moving in warm months.",
+      "zh_gloss": "夏夜最典型的天气：闪电划破天空、轰隆打雷，紧接着一阵急雨（thunderstorm warning 雷暴预警）。",
+      "when_to_use": "夏夜打雷下雨、航班因雷暴延误。",
+      "when_awkward": "形容零下二十度刮着干雪的极地暴雪。",
+      "example": {
+        "en": "A summer thunderstorm cooled the muggy streets in twenty minutes.",
+        "zh": "一场夏季雷暴二十分钟就让闷热的街道凉爽了下来。"
+      }
+    },
+    {
+      "word": "blizzard",
+      "phonetic": "/ˈblɪzərd/",
+      "level": 2,
+      "zh": "暴风雪（白茫茫能见度极低）",
+      "tag": "严寒 + 狂风 + 大雪封路",
+      "en_gloss": "A severe winter snowstorm with fierce winds and near-zero visibility.",
+      "zh_gloss": "不是浪漫的小雪花，而是狂风卷着暴雪把路完全吹白、出门睁不开眼的“暴风雪”（whiteout 雪盲能见度归零）。",
+      "when_to_use": "北方冬季暴雪停课停航、山区暴风雪预警。",
+      "when_awkward": "形容八月份海边的热带台风。",
+      "example": {
+        "en": "The overnight blizzard buried parked cars under three feet of snow.",
+        "zh": "一夜暴风雪把停在路边的汽车埋在了三英尺厚的雪下。"
+      }
+    },
+    {
+      "word": "hurricane",
+      "phonetic": "/ˈhɜːrɪkeɪn/",
+      "level": 2,
+      "zh": "飓风 / 强台风",
+      "tag": "热带海洋气旋 · 破坏力极强",
+      "en_gloss": "A massive rotating tropical storm with sustained winds over 74 mph (called 'typhoon' in East Asia).",
+      "zh_gloss": "大西洋和东北太平洋叫 **hurricane**（飓风），西太平洋亚洲沿海叫 **typhoon**（台风）——本质都是拥有台风眼的巨型热带气旋。",
+      "when_to_use": "报道热带气旋登陆、海滨防风防汛撤离。",
+      "when_awkward": "形容内陆山区一场普通的半小时雷阵雨。",
+      "example": {
+        "en": "Coastal towns boarded up shop windows before the hurricane made landfall.",
+        "zh": "飓风登陆前，沿海城镇纷纷用木板封好了商店橱窗。"
+      }
+    },
+    {
+      "word": "drought",
+      "phonetic": "/draʊt/",
+      "level": 2,
+      "zh": "干旱 / 久旱",
+      "tag": "静默灾难 · 数月无雨",
+      "en_gloss": "A prolonged, abnormally dry period with far too little rain, drying rivers and soil.",
+      "zh_gloss": "和暴风雪相反的另一种极端气候：几个月甚至几年一滴雨不下，水库见底、庄稼枯萎（注意读音 /draʊt/，不要读成 dough！）。",
+      "when_to_use": "农业抗旱、森林山火高发季、城市限水令。",
+      "when_awkward": "形容连下一周暴雨发洪水。",
+      "example": {
+        "en": "A two-year drought shrank the reservoir to its lowest mark in decades.",
+        "zh": "长达两年的干旱让这座水库萎缩到了几十年来的最低水位。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "rain"],
+    "SD": ["forecast", "freeze", "clear-up"],
+    "FW": ["climate-prep", "climate-temp"],
+    "Others": ["under-the-weather"],
+    "notes_zh": "四种标志性极端天气：闪电暴雨叫 thunderstorm，狂风大雪叫 blizzard，巨型海旋叫 hurricane，久旱无雨叫 drought。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同气象预警频道，看笼统的「恶劣天气（storm）」如何在雷暴、暴风雪、飓风与干旱之间精准切换。",
+    "prompt_en": "Switch weather-alert channels to distinguish 'storm', 'thunderstorm', 'blizzard', 'hurricane', and 'drought'.",
+    "base_intent_zh": "核心对象：不同成因的极端天气",
+    "base_intent_en": "Core Subject: Severe weather & climate extremes",
+    "meters": {
+      "a_zh": "水汽/降水烈度 Moisture & Surge",
+      "a_en": "Moisture & Surge",
+      "b_zh": "破坏尺度 Impact Scale",
+      "b_en": "Impact Scale"
+    },
+    "channels": [
+      {
+        "id": "drought",
+        "label_zh": "干极 · 持久干旱",
+        "label_en": "Prolonged Drought",
+        "word": "drought",
+        "tier": "micro",
+        "warmth": 4,
+        "formality": 86,
+        "prompt_q_en": "Alert: Months with zero rain",
+        "reply_en": "A severe summer drought left pastures brown and rivers barely trickling.",
+        "reply_zh": "严重的夏季干旱让牧场一片枯黄，河流几乎断流。",
+        "tip_zh": "水分归零的慢性灾害，却带来深远的生态与农业冲击。",
+        "tip_en": "Zero-moisture extreme — slow-moving yet devastating."
+      },
+      {
+        "id": "storm",
+        "label_zh": "基准 · 通用风暴",
+        "label_en": "Plain Storm",
+        "word": "storm",
+        "tier": "macro",
+        "warmth": 60,
+        "formality": 45,
+        "prompt_q_en": "Alert: Rough wind & rain",
+        "reply_en": "Bring the patio cushions inside before tonight's storm hits.",
+        "reply_zh": "今晚风暴来之前把露台坐垫收进屋里吧。",
+        "tip_zh": "日常兜底大词：只要风雨交加就能用。",
+        "tip_en": "Everyday umbrella for rough wind and rain."
+      },
+      {
+        "id": "thunderstorm",
+        "label_zh": "夏季 · 雷鸣闪电",
+        "label_en": "Thunderstorm",
+        "word": "thunderstorm",
+        "tier": "micro",
+        "warmth": 78,
+        "formality": 58,
+        "prompt_q_en": "Alert: Lightning & heavy rain",
+        "reply_en": "A rolling thunderstorm lit up the bay with purple lightning.",
+        "reply_zh": "一场滚滚而来的雷暴用紫色闪电照亮了整片海湾。",
+        "tip_zh": "声光电俱全的局地强对流天气，常见于夏末。",
+        "tip_en": "Lightning, thunder, and heavy rain — fast and dramatic."
+      },
+      {
+        "id": "blizzard",
+        "label_zh": "严冬 · 暴风大雪",
+        "label_en": "Winter Blizzard",
+        "word": "blizzard",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 84,
+        "prompt_q_en": "Alert: Freezing wind & whiteout snow",
+        "reply_en": "Highway crews worked nonstop through the blizzard to keep ambulance lanes clear.",
+        "reply_zh": "公路清雪队在暴风雪中连轴转，保证救护车通道畅通。",
+        "tip_zh": "寒潮 + 狂风 + 零能见度暴雪的组合拳。",
+        "tip_en": "Freezing gale plus blinding snow."
+      },
+      {
+        "id": "hurricane",
+        "label_zh": "海洋 · 强飓风",
+        "label_en": "Hurricane",
+        "word": "hurricane",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 98,
+        "prompt_q_en": "Alert: Category 4 tropical cyclone",
+        "reply_en": "Warm ocean currents fueled the hurricane before it brushed the barrier islands.",
+        "reply_zh": "温暖的洋流助长了这场飓风的威力，随后它擦过外围沙洲岛。",
+        "tip_zh": "降水与破坏力双极值：跨数百公里的巨型海洋气旋。",
+        "tip_en": "Peak wind and storm-surge scale across entire coastlines."
+      }
+    ]
+  }
+}

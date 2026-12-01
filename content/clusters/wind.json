@@ -3,7 +3,7 @@
   "category": "RU",
   "ru": "climate",
   "related_rus": ["environment", "matter-space"],
-  "status": "sprout",
+  "status": "evergreen",
   "macro": {
     "word": "wind",
     "phonetic": "/wɪnd/",
@@ -78,9 +78,10 @@
     }
   ],
   "links": {
-    "SD": ["walk"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["rain", "storm", "road"],
+    "SD": ["forecast", "freeze", "clear-up"],
+    "FW": ["climate-prep", "climate-temp"],
+    "Others": ["under-the-weather"],
     "notes_zh": "和 walk 一样，wind 家族也能用两个物理维度（风力大小 × 持续还是突发）2 分钟彻底分清。"
   },
   "toy": {

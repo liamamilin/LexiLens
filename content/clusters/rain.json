@@ -1,0 +1,138 @@
+{
+  "id": "rain",
+  "category": "RU",
+  "ru": "climate",
+  "related_rus": ["environment", "agriculture"],
+  "status": "evergreen",
+  "macro": {
+    "word": "rain",
+    "phonetic": "/reɪn/",
+    "zh": "雨（大词 · 降水锚点）",
+    "en_gloss": "Water falling from clouds in drops — the universal everyday noun and verb.",
+    "zh_gloss": "天气预报和日常聊天最通用的“雨”大词；但毛毛雨不用打伞、阵雨十分钟就停、倾盆大雨浇透全身，英文各有精准画风。",
+    "example": {
+      "en": "Steady spring rain woke up every green shoot in the garden.",
+      "zh": "绵绵春雨唤醒了花园里的每一株嫩芽。"
+    }
+  },
+  "micros": [
+    {
+      "word": "drizzle",
+      "phonetic": "/ˈdrɪzəl/",
+      "level": 2,
+      "zh": "毛毛细雨 / 霏霏小雨",
+      "tag": "细如牛毛 · 戴帽就行",
+      "en_gloss": "Very light, fine mist-like rain falling slowly in tiny drops.",
+      "zh_gloss": "像雾又像雨的极细小雨丝（也可作动词“在甜点上淋一圈蜂蜜/橄榄油” drizzle olive oil！）。",
+      "when_to_use": "伦敦式阴天细雨、散步不用撑伞的微雨。",
+      "when_awkward": "形容台风天把街面淹成河的暴雨。",
+      "example": {
+        "en": "A cool morning drizzle left tiny pearls on the spiderwebs.",
+        "zh": "清晨的毛毛细雨在蜘蛛网上留下了晶莹的小水珠。"
+      }
+    },
+    {
+      "word": "shower",
+      "phonetic": "/ˈʃaʊər/",
+      "level": 2,
+      "zh": "阵雨（下一阵就停）",
+      "tag": "短时局部 · 很快出太阳",
+      "en_gloss": "A brief fall of rain lasting only a short time, often with bright sky right after.",
+      "zh_gloss": "天气预报里最常见的 **scattered showers**（局地阵雨）：哗啦下十分钟，太阳一出来就停了（和淋浴同一个词）。",
+      "when_to_use": "春夏午后说来就来、说走就走的短时阵雨。",
+      "when_awkward": "连下三天三夜不停的梅雨季节。",
+      "example": {
+        "en": "Wait inside for ten minutes — this afternoon shower will pass quickly.",
+        "zh": "在屋里等十分钟吧——这场午后阵雨很快就会过去。"
+      }
+    },
+    {
+      "word": "downpour",
+      "phonetic": "/ˈdaʊnpɔːr/",
+      "level": 2,
+      "zh": "倾盆大雨 / 骤降暴雨",
+      "tag": "像从天上倒水 · 瞬间湿透",
+      "en_gloss": "A sudden, heavy, drenching fall of rain that pours down nonstop.",
+      "zh_gloss": "字面就是“往下倾倒”（down + pour）：雨点密得连雨刷器开到最快都看不清路（动词直接说 It's pouring）。",
+      "when_to_use": "夏夜突袭的倾盆暴雨、躲进屋檐避雨。",
+      "when_awkward": "形容沾衣欲湿的春日细雨。",
+      "example": {
+        "en": "We got caught in a sudden downpour three blocks from the subway.",
+        "zh": "离地铁站还有三个街区时，我们撞上了一场突如其来的倾盆大雨。"
+      }
+    },
+    {
+      "word": "flood",
+      "phonetic": "/flʌd/",
+      "level": 2,
+      "zh": "洪水 / 城市内涝",
+      "tag": "雨量超载 · 水漫街道",
+      "en_gloss": "An overflow of water submerging dry streets, basements, or river valleys.",
+      "zh_gloss": "雨下到排水管和河道装不下了，漫上马路和地下室（flash flood 山洪暴发）。",
+      "when_to_use": "暴雨积水预警、河水漫堤新闻。",
+      "when_awkward": "形容刚把地砖打湿的小雨。",
+      "example": {
+        "en": "Blocked storm drains turned the underpass into a shallow flood within an hour.",
+        "zh": "堵塞的雨水井一小时内就把地下通道淹成了浅滩。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "storm"],
+    "SD": ["forecast", "freeze", "clear-up"],
+    "FW": ["climate-prep", "climate-temp"],
+    "Others": ["under-the-weather"],
+    "notes_zh": "雨势从轻到重四档镜头：细雾毛雨叫 drizzle，短时来去叫 shower，普通下雨叫 rain，倾盆倒水叫 downpour，漫上街道叫 flood。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动雨量调节杆，感受降水从「毛毛细雨（drizzle）」「短时阵雨（shower）」「普通雨（rain）」一路升级到「倾盆暴雨（downpour）」。",
+    "prompt_en": "Slide across rainfall intensity: 'drizzle', 'shower', 'rain', and 'downpour'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "drizzle",
+        "zh": "毛毛细雨（细密轻柔）",
+        "zoom": "0.5× 细雾微雨",
+        "sentence_en": "A light drizzle barely damped the wool shoulders of our coats.",
+        "sentence_zh": "毛毛细雨几乎只是把我们大衣的羊毛肩头沾湿了一点。",
+        "zoom_note_zh": "雨滴最小、几乎无声，不用急着撑伞。",
+        "zoom_note_en": "Finest mist-like drops — quiet and gentle."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "shower",
+        "zh": "短时阵雨（来去匆匆）",
+        "zoom": "1× 局地阵雨",
+        "sentence_en": "An April shower soaked the patio for five minutes before sunlight returned.",
+        "sentence_zh": "四月的一场阵雨把露台淋湿了五分钟，随后阳光又回来了。",
+        "zoom_note_zh": "时间短、变化快，雨后常挂彩虹。",
+        "zoom_note_en": "Brief burst that clears quickly."
+      },
+      {
+        "level": 2,
+        "tier": "macro",
+        "word": "rain",
+        "zh": "下雨（通用大词）",
+        "zoom": "3× 常规降水",
+        "sentence_en": "Steady autumn rain tapped against the attic skylight all evening.",
+        "sentence_zh": "绵绵秋雨整晚都在轻轻敲打着阁楼天窗。",
+        "zoom_note_zh": "日常兜底大词，长短大小都能用。",
+        "zoom_note_en": "Universal anchor for falling water."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "downpour",
+        "zh": "倾盆大雨（如倒水般）",
+        "zoom": "10× 倾盆暴雨",
+        "sentence_en": "Drivers pulled over as a blinding downpour drummed on every roof.",
+        "sentence_zh": "令人目盲的倾盆大雨砸在车顶上，司机们纷纷靠边停车。",
+        "zoom_note_zh": "雨势极值：雨伞往往都挡不住的猛烈水柱。",
+        "zoom_note_en": "Sudden, heavy drenching wall of water."
+      }
+    ]
+  }
+}

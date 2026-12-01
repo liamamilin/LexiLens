@@ -1,0 +1,107 @@
+{
+  "id": "freeze",
+  "category": "SD",
+  "ru": "climate",
+  "related_rus": ["matter-space", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "freeze",
+    "phonetic": "/friːz/",
+    "zh": "结冰 / 冻住（大词 · 温度相变锚点）",
+    "en_gloss": "To turn from liquid into solid ice at or below 0 °C (32 °F) — also feeling icy cold.",
+    "zh_gloss": "温度跨过零度线最核心的动词：湖面结冰、水管冻裂（I'm freezing 我快冻僵了）；与解冻、融化和蒸发构成完整水循环。",
+    "example": {
+      "en": "Shallow puddles freeze overnight whenever temperatures dip below zero.",
+      "zh": "只要气温降到零度以下，浅水洼一夜之间就会结冰。"
+    }
+  },
+  "micros": [
+    {
+      "word": "chill",
+      "phonetic": "/tʃɪl/",
+      "level": 2,
+      "zh": "变凉 / 透出寒意（未结冰）",
+      "tag": "零上几度 · 凉意沁人",
+      "en_gloss": "To make noticeably cool without turning solid — also casual slang for relaxing ('chill out').",
+      "zh_gloss": "还没到结冰的程度，但风一吹明显让人拉紧衣领（chilly 微冷）；冰箱冷藏室也叫 chill（冷冻才是 freeze）。",
+      "when_to_use": "秋夜气温转凉、把白葡萄酒放进冰箱冰镇一下。",
+      "when_awkward": "形容北极海面结出三米厚的坚冰（那是 freeze）。",
+      "example": {
+        "en": "Evening breezes from the snowpeaks quickly chill the valley air.",
+        "zh": "雪峰吹来的夜风很快让山谷空气透出寒意。"
+      }
+    },
+    {
+      "word": "thaw",
+      "phonetic": "/θɔː/",
+      "level": 2,
+      "zh": "解冻 / 冰雪消融（回暖变软）",
+      "tag": "零度回升 · 冻土或冻肉化开",
+      "en_gloss": "To warm up from a frozen state until ice softens or frozen ground loosens.",
+      "zh_gloss": "专门指“原本冻硬的东西回暖化开”：春天冻土解冻（spring thaw）、从冷冻室拿出牛排解冻（也比喻冰封的外交关系回暖）。",
+      "when_to_use": "初春河冰开始解冻、做饭前把冷冻肉解冻。",
+      "when_awkward": "形容大热天太阳把柏油路晒化或糖在热茶里溶解（糖溶解用 dissolve）。",
+      "example": {
+        "en": "Mountain streams swell as winter snowbanks begin to thaw in April.",
+        "zh": "四月冬雪堆开始解冻，山间溪流随之涨水。"
+      }
+    },
+    {
+      "word": "melt",
+      "phonetic": "/melt/",
+      "level": 2,
+      "zh": "融化（冰/雪/黄油化为液体）",
+      "tag": "固态变液态 · 最常用",
+      "en_gloss": "To change from a solid into a liquid through heat (ice, snow, butter, or chocolate).",
+      "zh_gloss": "比 thaw 更广：雪人融化成水、冰川消融、黄油在热锅里化开、巧克力在手里化了（melt in your mouth 入口即化）。",
+      "when_to_use": "春雪融化、冰激凌化了、冰川退缩。",
+      "when_awkward": "形容盐在水里化开（盐溶于水是 dissolve ✅，不是 melt ❌！）。",
+      "example": {
+        "en": "Warm midday sun melted the thin frost off the garden gate.",
+        "zh": "正午温暖的阳光把花园门上的薄霜晒化了。"
+      }
+    },
+    {
+      "word": "evaporate",
+      "phonetic": "/ɪˈvæpəreɪt/",
+      "level": 2,
+      "zh": "蒸发（液态变水汽升空）",
+      "tag": "晒干消失 · 水循环闭环",
+      "en_gloss": "To change from liquid water into invisible vapor rising into the air.",
+      "zh_gloss": "太阳一晒，地上的水洼悄悄变成水蒸气飘上天空（也常比喻“希望/积蓄瞬间蒸发”）。",
+      "when_to_use": "解释水循环蒸发阶段、雨后太阳一晒路面很快干了。",
+      "when_awkward": "形容冰块在零度变成液态水（那是 melt）。",
+      "example": {
+        "en": "Morning puddles evaporate within an hour under dry desert sun.",
+        "zh": "干燥的沙漠阳光下，清晨的水洼一小时内就会蒸发干净。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rain", "wind", "storm"],
+    "SD": ["forecast", "clear-up"],
+    "FW": ["climate-prep", "climate-temp"],
+    "Others": ["under-the-weather"],
+    "notes_zh": "水与温度的五重相变：降温变凉叫 chill，零下冻硬叫 freeze，回暖解冻叫 thaw，化为液水叫 melt，升空化汽叫 evaporate。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「降温凝固 ↔ 升温化散」与「温和微调 ↔ 彻底相变」坐标上，定位温度与水态变化的 5 个精准动词。",
+    "prompt_en": "Map temperature & phase verbs across cooling vs. warming and intensity.",
+    "axes": {
+      "x_low_zh": "降温 / 凝结 · Cool & Solidify",
+      "x_high_zh": "升温 / 消散 · Warm & Disperse",
+      "y_low_zh": "温和过渡 · Gentle Shift",
+      "y_high_zh": "彻底相变 · Phase Change"
+    },
+    "template_en": "As mountain air shifted from dawn to noon, surface water began to {verb}.",
+    "template_zh": "随着山地气温从黎明变到正午，地表的水开始{zh_verb}。",
+    "points": [
+      { "word": "chill", "past": "chill", "zh_verb": "透出凉意但尚未结冰", "x": 24, "y": 22, "tier": "micro", "note_zh": "温和降温：冰凉透骨但仍是液态。", "note_en": "Turns noticeably cold without solidifying." },
+      { "word": "freeze", "past": "freeze", "zh_verb": "彻底封冻成冰（通用）", "x": 14, "y": 86, "tier": "macro", "note_zh": "跌破零度：液态水凝成坚冰。", "note_en": "Crosses 0 °C into solid ice." },
+      { "word": "thaw", "past": "thaw", "zh_verb": "随日出慢慢解冻变软", "x": 64, "y": 24, "tier": "micro", "note_zh": "回暖起点：冻硬的冰面或冻土松动化开。", "note_en": "Begins warming out of a frozen state." },
+      { "word": "melt", "past": "melt", "zh_verb": "彻底融化成流动的液态水", "x": 76, "y": 64, "tier": "micro", "note_zh": "固转液相变：冰与雪彻底化水。", "note_en": "Solid ice or snow turns cleanly into liquid." },
+      { "word": "evaporate", "past": "evaporate", "zh_verb": "化作看不见的水汽蒸发升空", "x": 92, "y": 90, "tier": "micro", "note_zh": "液转气相变：水洼晒干回归云层。", "note_en": "Liquid water rises into invisible vapor." }
+    ]
+  }
+}

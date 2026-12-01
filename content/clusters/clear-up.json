@@ -1,0 +1,107 @@
+{
+  "id": "clear-up",
+  "category": "SD",
+  "ru": "climate",
+  "related_rus": ["daily-life", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "clear up",
+    "phonetic": "/klɪr ʌp/",
+    "zh": "放晴 / 转好（大词 · 天气转晴锚点）",
+    "en_gloss": "When clouds break, rain stops, and blue sky returns — also used for clearing up misunderstandings.",
+    "zh_gloss": "老外盼望坏天气结束最常说的一句：**I hope it clears up soon**（希望天快点放晴）；也用于“澄清误会”或“皮肤过敏消退”。",
+    "example": {
+      "en": "The morning fog usually clears up before ten o'clock.",
+      "zh": "晨雾通常在十点前就会散去放晴。"
+    }
+  },
+  "micros": [
+    {
+      "word": "cloud over",
+      "phonetic": "/klaʊd ˈoʊvər/",
+      "level": 2,
+      "zh": "阴云密布 / 变阴天",
+      "tag": "变天前奏 · 阳光被遮住",
+      "en_gloss": "When gray clouds roll in and cover a previously bright sky.",
+      "zh_gloss": "刚才还晒着太阳，突然飘来一片乌云把天盖住（也可比喻某人脸色突然沉下来）。",
+      "when_to_use": "野餐时看到天色突然转阴、预告快要下雨了。",
+      "when_awkward": "万里无云的晴朗正午。",
+      "example": {
+        "en": "The sky began to cloud over right as we reached the summit.",
+        "zh": "我们刚登上山顶，天色就开始阴云密布了。"
+      }
+    },
+    {
+      "word": "pour",
+      "phonetic": "/pɔːr/",
+      "level": 2,
+      "zh": "下起倾盆大雨（口语超地道）",
+      "tag": "It's pouring! · 像水桶往下倒",
+      "en_gloss": "To rain heavily and steadily — native speakers say 'It's pouring!' far more than 'raining heavily'.",
+      "zh_gloss": "别再只说 It's raining very hard ❌ 了！推开窗看到外面哗哗下大雨，母语者脱口而出就是 **It's pouring!**。",
+      "when_to_use": "突然下起瓢泼大雨、解释自己全身湿透的原因。",
+      "when_awkward": "外面只飘着两三滴几乎感觉不到的毛毛雨。",
+      "example": {
+        "en": "Grab the big umbrella — it's starting to pour outside.",
+        "zh": "拿那把大伞——外面开始下倾盆大雨了。"
+      }
+    },
+    {
+      "word": "blow over",
+      "phonetic": "/bloʊ ˈoʊvər/",
+      "level": 2,
+      "zh": "（风暴/风波）吹散过去",
+      "tag": "雨过天晴 · 也喻指风波平息",
+      "en_gloss": "When a storm moves away and settles down — or when an argument/scandal fades without lasting harm.",
+      "zh_gloss": "一阵风把乌云吹走（The storm will blow over soon）；职场或生活里有了小误会，也可安慰朋友“这事很快就会过去的”。",
+      "when_to_use": "短时雷雨很快吹散、安慰人小风波会平息。",
+      "when_awkward": "一场刚登陆、还要持续肆虐三天的强台风。",
+      "example": {
+        "en": "Let's wait in the boathouse until this quick squall blows over.",
+        "zh": "咱们在船屋里等这阵急风暴吹过去吧。"
+      }
+    },
+    {
+      "word": "cool down",
+      "phonetic": "/kuːl daʊn/",
+      "level": 2,
+      "zh": "降温转凉（暑气消退）",
+      "tag": "雨后或傍晚 · 终于凉快了",
+      "en_gloss": "To become pleasantly cooler after hot midday sun or a summer rain.",
+      "zh_gloss": "夏天傍晚太阳落山、或者下完一场雨后最舒服的感受：**It finally cooled down!**（终于凉快下来了！）。",
+      "when_to_use": "夏夜气温下降、运动后拉伸放松降心率（cool-down）。",
+      "when_awkward": "零下十度又来了一股寒潮（零下再冷不叫 cool down，叫 turn bitter cold）。",
+      "example": {
+        "en": "Even after ninety-degree afternoons, the desert cools down fast at night.",
+        "zh": "哪怕下午高达三十多度，沙漠一到夜晚也会迅速凉快下来。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "rain", "storm"],
+    "SD": ["forecast", "freeze"],
+    "FW": ["climate-prep", "climate-temp"],
+    "Others": ["under-the-weather"],
+    "notes_zh": "一天天气变脸全纪录：转阴叫 cloud over，下瓢泼大雨叫 pour，风暴吹散叫 blow over，放晴叫 clear up，暑气消退叫 cool down。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「转阴降雨 ↔ 放晴消散」与「舒缓温和 ↔ 急骤剧烈」坐标上，定位天气变化的 5 个地道短语动词。",
+    "prompt_en": "Map weather-change verbs across sky trend (worsening vs. clearing) and speed.",
+    "axes": {
+      "x_low_zh": "转阴 / 降雨 · Darken & Rain",
+      "x_high_zh": "放晴 / 舒爽 · Clear & Ease",
+      "y_low_zh": "渐进温和 · Gradual",
+      "y_high_zh": "急骤明显 · Sharp"
+    },
+    "template_en": "By mid-afternoon, the coastal sky started to {verb}.",
+    "template_zh": "到了下午三四点，海边的天空开始{zh_verb}。",
+    "points": [
+      { "word": "cloud over", "past": "cloud over", "zh_verb": "阴云聚拢暗下来", "x": 22, "y": 28, "tier": "micro", "note_zh": "变天序曲：阳光被灰云慢慢遮住。", "note_en": "Gradual arrival of gray cloud cover." },
+      { "word": "pour", "past": "pour", "zh_verb": "哗哗下起倾盆大雨", "x": 14, "y": 88, "tier": "micro", "note_zh": "降水最猛烈：像水桶倒下来一样。", "note_en": "Sudden, heavy drenching rain." },
+      { "word": "blow over", "past": "blow over", "zh_verb": "迅速把乌云吹散过去", "x": 70, "y": 82, "tier": "micro", "note_zh": "坏天气快速撤退：风把雨云吹走。", "note_en": "Storm moves away quickly." },
+      { "word": "clear up", "past": "clear up", "zh_verb": "放晴露出蓝天（通用）", "x": 86, "y": 54, "tier": "macro", "note_zh": "天气好转核心词：云开雾散见太阳。", "note_en": "Classic phrase for returning sunshine." },
+      { "word": "cool down", "past": "cool down", "zh_verb": "渐渐降温变得凉爽舒适", "x": 76, "y": 18, "tier": "micro", "note_zh": "体感最舒爽：暑气慢慢褪去。", "note_en": "Pleasant drop in heat toward evening." }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 203,
+  "total_clusters": 211,
   "total_rus": 25,
   "clusters": [
     {
@@ -481,6 +481,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "rain",
+      "file": "rain.json",
+      "category": "RU",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "rain",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "right",
       "file": "right.json",
       "category": "RU",
@@ -542,6 +551,15 @@
       "status": "evergreen",
       "macro": "soil",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "storm",
+      "file": "storm.json",
+      "category": "RU",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "storm",
+      "toy": "context-mixer"
     },
     {
       "id": "story",
@@ -631,6 +649,15 @@
       "ru": "environment",
       "status": "evergreen",
       "macro": "waste",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "wind",
+      "file": "wind.json",
+      "category": "RU",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "wind",
       "toy": "direction-compass"
     },
     {
@@ -730,6 +757,15 @@
       "ru": "daily-life",
       "status": "evergreen",
       "macro": "clean",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "clear-up",
+      "file": "clear-up.json",
+      "category": "SD",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "clear up",
       "toy": "direction-compass"
     },
     {
@@ -859,12 +895,30 @@
       "toy": "direction-compass"
     },
     {
+      "id": "forecast",
+      "file": "forecast.json",
+      "category": "SD",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "predict",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "forget",
       "file": "forget.json",
       "category": "SD",
       "ru": "mind",
       "status": "evergreen",
       "macro": "forget",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "freeze",
+      "file": "freeze.json",
+      "category": "SD",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "freeze",
       "toy": "direction-compass"
     },
     {
@@ -1324,6 +1378,24 @@
       "ru": "city",
       "status": "evergreen",
       "macro": "there is / there are",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "climate-prep",
+      "file": "climate-prep.json",
+      "category": "FW",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "in / under / below / above",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "climate-temp",
+      "file": "climate-temp.json",
+      "category": "FW",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "cold / hot",
       "toy": "logic-switch"
     },
     {
@@ -1804,6 +1876,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "under-the-weather",
+      "file": "under-the-weather.json",
+      "category": "Others",
+      "ru": "climate",
+      "status": "evergreen",
+      "macro": "bad weather",
+      "toy": "context-mixer"
+    },
+    {
       "id": "well",
       "file": "well.json",
       "category": "Others",
@@ -1820,15 +1901,6 @@
       "status": "evergreen",
       "macro": "yes",
       "toy": "context-mixer"
-    },
-    {
-      "id": "wind",
-      "file": "wind.json",
-      "category": "RU",
-      "ru": "climate",
-      "status": "sprout",
-      "macro": "wind",
-      "toy": "direction-compass"
     }
   ]
 }

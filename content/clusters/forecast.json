@@ -1,0 +1,123 @@
+{
+  "id": "forecast",
+  "category": "SD",
+  "ru": "climate",
+  "related_rus": ["science", "media"],
+  "status": "evergreen",
+  "macro": {
+    "word": "predict",
+    "phonetic": "/prɪˈdɪkt/",
+    "zh": "预测（大词 · 气象预判锚点）",
+    "en_gloss": "The broad verb for saying what will happen in the future — from weather models to sports scores.",
+    "zh_gloss": "泛指“预测未来”的通用大词；但气象台真正做的是观测当前（observe）、发布专业预报（forecast）以及在危险临近时拉响预警（warn）。",
+    "example": {
+      "en": "Supercomputers help meteorologists predict storm tracks days ahead.",
+      "zh": "超级计算机帮助气象学家提前几天预测风暴路径。"
+    }
+  },
+  "micros": [
+    {
+      "word": "observe",
+      "phonetic": "/əbˈzɜːrv/",
+      "level": 2,
+      "zh": "观测（记录当下气象实况）",
+      "tag": "第一步 · 卫星雷达实测",
+      "en_gloss": "To watch and measure current temperature, pressure, and cloud patterns systematically.",
+      "zh_gloss": "没有实况观测就没有预报：气象站、探空气球和卫星每小时记录风速、气压和湿度（weather observation）。",
+      "when_to_use": "说明气象站收集实时数据、观云识天。",
+      "when_awkward": "瞎猜下个月哪天会下雨（猜测用 guess / predict）。",
+      "example": {
+        "en": "Satellites observe ocean surface temperatures around the clock.",
+        "zh": "卫星全天候观测海洋表面温度。"
+      }
+    },
+    {
+      "word": "forecast",
+      "phonetic": "/ˈfɔːrkæst/",
+      "level": 2,
+      "zh": "气象预报 / 趋势预测",
+      "tag": "基于数据 · 专属天气与经济",
+      "en_gloss": "To calculate and announce expected weather (or economic trends) based on data models.",
+      "zh_gloss": "天气预报（weather forecast）的专属标准词：不是拍脑袋算命，而是基于气压、雷达和历史模型推算未来几天走势。",
+      "when_to_use": "查周末天气预报、报道下周降雨概率。",
+      "when_awkward": "朋友之间猜今天下午老板开心不开心（日常猜测用 guess）。",
+      "example": {
+        "en": "Forecasters expect clear skies through Saturday before coastal fog rolls back in.",
+        "zh": "气象预报员预计周六前都将保持晴朗，随后沿海大雾会再次袭来。"
+      }
+    },
+    {
+      "word": "warn",
+      "phonetic": "/wɔːrn/",
+      "level": 2,
+      "zh": "发布预警 / 紧急提醒避险",
+      "tag": "红橙黄预警 · 关乎人身安全",
+      "en_gloss": "To alert people urgently about approaching danger so they can take shelter or cancel travel.",
+      "zh_gloss": "不只是告诉你明天带伞，而是“山洪、冻雨或强风即将威胁安全，请立刻避险！”（weather warning 灾害预警）。",
+      "when_to_use": "气象台发布暴雪、山洪或高温红色预警。",
+      "when_awkward": "礼貌提醒“明天春光明媚适合野餐”（好天气不叫 warn）。",
+      "example": {
+        "en": "Officials warned hikers to stay off exposed ridges before noon.",
+        "zh": "官方预警提醒徒步者在正午前撤离裸露的山脊。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["wind", "rain", "storm"],
+    "SD": ["freeze", "clear-up"],
+    "FW": ["climate-prep", "climate-temp"],
+    "Others": ["under-the-weather"],
+    "notes_zh": "气象台工作链条四连拍：实况观测叫 observe，通用推演叫 predict，数据发布天气走势叫 forecast，危险避险拉响警报叫 warn。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，走完气象工作流：「实测当下（observe）」「推演可能（predict）」「正式预报（forecast）」与「灾害预警（warn）」。",
+    "prompt_en": "Slide through the weather workflow: 'observe', 'predict', 'forecast', and 'warn'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "observe",
+        "zh": "实况观测（收集当下数据）",
+        "zoom": "0.5× 实况起点",
+        "sentence_en": "Mountain stations observe barometric pressure dropping every fifteen minutes.",
+        "sentence_zh": "高山气象站每十五分钟观测记录一次气压下降。",
+        "zoom_note_zh": "立足此刻实测：一切预报的事实底座。",
+        "zoom_note_en": "Measures live conditions right now."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "predict",
+        "zh": "预测（通用大词）",
+        "zoom": "1× 通用推演",
+        "sentence_en": "New radar models predict sudden summer squalls far earlier than before.",
+        "sentence_zh": "新雷达模型比以往更早预测出突发的夏季狂风骤雨。",
+        "zoom_note_zh": "通用推演词：可指任何领域的未来判断。",
+        "zoom_note_en": "Broad verb for anticipating any future event."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "forecast",
+        "zh": "发布气象预报（模型推算）",
+        "zoom": "3× 专业预报",
+        "sentence_en": "Local stations forecast three inches of wet snow for Friday morning.",
+        "sentence_zh": "当地气象台预报周五早上将有三英寸湿雪。",
+        "zoom_note_zh": "气象与经济最标准用词：有模型、有定量预期。",
+        "zoom_note_en": "Data-driven projection for weather or trends."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "warn",
+        "zh": "紧急预警（立刻避险）",
+        "zoom": "10× 安全警报",
+        "sentence_en": "Emergency sirens warn coastal residents hours before high tides crest.",
+        "sentence_zh": "应急警报会在最高潮位到达前数小时提醒沿海居民避险。",
+        "zoom_note_zh": "最高紧迫度：从“告诉你天气”升级为“保护生命安全”。",
+        "zoom_note_en": "Urgent alert demanding immediate safety action."
+      }
+    ]
+  }
+}

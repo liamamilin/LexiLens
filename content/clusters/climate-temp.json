@@ -1,0 +1,146 @@
+{
+  "id": "climate-temp",
+  "category": "FW",
+  "ru": "climate",
+  "related_rus": ["daily-life", "body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cold / hot",
+    "phonetic": "/koʊld · hɑːt/",
+    "zh": "冷 / 热（大词 · 体感温度锚点）",
+    "en_gloss": "The two basic temperature words — accurate, though missing the huge difference between crisp cool air and sticky heat.",
+    "zh_gloss": "聊天气只会说 It's cold / It's hot 就像只有黑白两色；老外每天真正在说的，是“微凉”“干爽”“湿热黏腻”和“炙烤酷热”。",
+    "example": {
+      "en": "It's too hot to run at noon, though mornings still feel cool.",
+      "zh": "中午热得没法跑步，不过早上依然挺凉爽。"
+    }
+  },
+  "micros": [
+    {
+      "word": "chilly",
+      "phonetic": "/ˈtʃɪli/",
+      "level": 2,
+      "zh": "微冷的 / 凉飕飕的",
+      "tag": "秋夜风起 · 需要加件薄外套",
+      "en_gloss": "Noticeably cool enough to make you reach for a sweater or jacket — not bitterly freezing.",
+      "zh_gloss": "不到羽绒服那么冷，但穿短袖绝对会起鸡皮疙瘩的那种“凉飕飕”（a chilly autumn evening）。",
+      "when_to_use": "提醒朋友晚上出门带件薄外套、早秋清晨的微寒。",
+      "when_awkward": "形容零下三十度的南极冰原（那是 freezing / frigid）。",
+      "example": {
+        "en": "Bring a light cardigan — it gets chilly once the sun dips behind the bay.",
+        "zh": "带件薄开衫吧——太阳落到海湾后面后就会凉飕飕的。"
+      }
+    },
+    {
+      "word": "crisp",
+      "phonetic": "/krɪsp/",
+      "level": 2,
+      "zh": "干爽清冽的（秋高气爽）",
+      "tag": "褒义神词 · 空气透亮提神",
+      "en_gloss": "Cool, dry, bright, and wonderfully refreshing — like a clear October morning.",
+      "zh_gloss": "形容好天气最高级的词汇之一：**a crisp autumn morning**（秋高气爽、空气像刚洗过一样清冽透亮，也形容薯片和苹果“爽脆”）。",
+      "when_to_use": "夸奖晴朗干燥、神清气爽的秋冬早晨。",
+      "when_awkward": "形容又湿又黏、喘不过气的桑拿天。",
+      "example": {
+        "en": "We woke up to a crisp, sunny October morning with zero humidity.",
+        "zh": "我们在一个秋高气爽、毫无湿气的十月晴朗早晨醒来。"
+      }
+    },
+    {
+      "word": "muggy",
+      "phonetic": "/ˈmʌɡi/",
+      "level": 2,
+      "zh": "闷热潮湿的 / 桑拿天般的",
+      "tag": "高湿 + 无风 · 汗粘在身上",
+      "en_gloss": "Unpleasantly warm, damp, and sticky — the air feels heavy before a summer storm.",
+      "zh_gloss": "比 hot 更懂中国人南方的夏天！温度也许只有 30 度，但湿度 90% 还没风，衣服粘在后背上（sticky & muggy）。",
+      "when_to_use": "吐槽梅雨季或雷雨前又湿又闷的天气。",
+      "when_awkward": "形容干燥爽朗的高原晴天。",
+      "example": {
+        "en": "July afternoons turn unbearably muggy right before an evening thunderstorm.",
+        "zh": "七月的午后在傍晚雷暴到来前会变得闷热难耐。"
+      }
+    },
+    {
+      "word": "scorching",
+      "phonetic": "/ˈskɔːrtʃɪŋ/",
+      "level": 3,
+      "zh": "酷热炙烤的 / 火辣辣的",
+      "tag": "烈日当头 · 柏油路发烫",
+      "en_gloss": "Intensely, blazingly hot — strong enough to burn skin or dry grass brown.",
+      "zh_gloss": "从 hot 升级到极端酷暑：太阳像烤炉一样炙烤大地（a scorching heatwave 炙烤热浪）。",
+      "when_to_use": "夏季热浪预警、沙漠正午酷热。",
+      "when_awkward": "形容春天二十四度晒着很舒服的暖阳。",
+      "example": {
+        "en": "Street vendors set up canvas umbrellas during the scorching August heatwave.",
+        "zh": "八月酷热热浪期间，街边小贩纷纷支起了帆布遮阳伞。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["rain", "wind", "storm"],
+    "SD": ["forecast", "freeze", "clear-up"],
+    "FW": ["climate-prep"],
+    "Others": ["under-the-weather"],
+    "notes_zh": "告别干瘪的 cold / hot：秋高气爽叫 crisp，凉飕飕加外套叫 chilly，湿热桑拿天叫 muggy，烈日炙烤叫 scorching。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动体感温度开关，一秒锁定“秋高气爽（crisp）”“微凉加衣（chilly）”“闷热黏腻（muggy）”和“烈日炙烤（scorching）”。",
+    "prompt_en": "Flip between 'crisp', 'chilly', 'muggy', and 'scorching' to describe exact weather comfort.",
+    "scenarios": [
+      {
+        "ru": "climate",
+        "ru_zh": "体感温度 · 四种精准形容",
+        "clause_a_en": "Choose the adjective that matches how the air actually feels:",
+        "clause_a_zh": "按空气的干湿与冷暖体感，选出最地道的那一个词：",
+        "switches": [
+          {
+            "word": "chilly",
+            "tier": "micro",
+            "clause_b_en": "Early commuters zipped up their jackets in the chilly harbor breeze.",
+            "clause_b_zh": "早班通勤者在凉飕飕的海港微风里拉上了外套拉链。",
+            "tilt": -45,
+            "relation_zh": "微冷加衣（chilly）",
+            "relation_en": "Cool & Nippy",
+            "nuance_zh": "需要加一件薄外套，但远没到结冰的程度。",
+            "nuance_en": "Brisk enough for a sweater, not freezing."
+          },
+          {
+            "word": "crisp",
+            "tier": "micro",
+            "clause_b_en": "Nothing beats a crisp November walk under bright maple leaves.",
+            "clause_b_zh": "没有什么比在十一月清冽爽朗的早晨漫步红叶下更惬意了。",
+            "tilt": -15,
+            "relation_zh": "干爽清冽（crisp · 秋高气爽）",
+            "relation_en": "Fresh & Dry",
+            "nuance_zh": "微凉 + 干燥 + 空气透亮，满满正面好感。",
+            "nuance_en": "Cool, dry, and wonderfully invigorating."
+          },
+          {
+            "word": "muggy",
+            "tier": "micro",
+            "clause_b_en": "Even in the shade, muggy air made every short climb feel exhausting.",
+            "clause_b_zh": "即便走在树荫里，闷热潮湿的空气也让走几步台阶都喘不过气。",
+            "tilt": 25,
+            "relation_zh": "湿热黏腻（muggy）",
+            "relation_en": "Hot & Sticky",
+            "nuance_zh": "高湿度 + 闷热，专治“怎么形容桑拿天”。",
+            "nuance_en": "Heavy humidity paired with uncomfortable warmth."
+          },
+          {
+            "word": "scorching",
+            "tier": "micro",
+            "clause_b_en": "Sidewalk fountains ran nonstop through the scorching desert afternoon.",
+            "clause_b_zh": "在炙烤般的沙漠午后，街边喷泉一刻不停地喷水降温。",
+            "tilt": 58,
+            "relation_zh": "烈日炙烤（scorching）",
+            "relation_en": "Blazing Heat",
+            "nuance_zh": "极度高温：太阳火辣辣地烤着地面。",
+            "nuance_en": "Extreme, blazing summer heat."
+          }
+        ]
+      }
+    ]
+  }
+}
