@@ -1,0 +1,145 @@
+{
+  "id": "illness",
+  "category": "RU",
+  "ru": "health",
+  "related_rus": ["body", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "illness",
+    "phonetic": "/ˈɪlnəs/",
+    "zh": "生病 / 疾病（大词 · 健康锚点）",
+    "en_gloss": "A period or state of poor health — polite, natural, and broader than 'disease'.",
+    "zh_gloss": "健康领域最稳妥的兜底大词：比 disease 更温和有人情味，请病假或聊身体不适时先用 illness 最得体。",
+    "example": {
+      "en": "She missed three days of work due to a sudden illness.",
+      "zh": "她因为突发疾病请了三天病假。"
+    }
+  },
+  "micros": [
+    {
+      "word": "infection",
+      "phonetic": "/ɪnˈfekʃən/",
+      "level": 2,
+      "zh": "感染（细菌/病毒侵入）",
+      "tag": "明确病因 · 伤口/耳鼻喉高频",
+      "en_gloss": "Illness caused by bacteria or viruses multiplying in a specific part of the body.",
+      "zh_gloss": "指明“发炎了、被细菌或病毒感染了”（ear infection 耳部感染、skin infection），通常需要针对性用药。",
+      "when_to_use": "伤口红肿发炎、喉咙/耳朵感染、区分病毒与细菌感染。",
+      "when_awkward": "扭伤脚踝或长期失眠（没有病原体入侵）。",
+      "example": {
+        "en": "Clean the scrape right away to prevent a skin infection.",
+        "zh": "立刻清洗擦伤处，防止皮肤感染。"
+      }
+    },
+    {
+      "word": "chronic disease",
+      "phonetic": "/ˈkrɒnɪk dɪˈziːz/",
+      "level": 3,
+      "zh": "慢性病（长期管理型）",
+      "tag": "持续数月以上 · 需长期控制",
+      "en_gloss": "A long-lasting health condition managed over years rather than cured overnight.",
+      "zh_gloss": "和急性感冒发烧（acute）相对，指高血压、哮喘、糖尿病等需要长期生活管理与随访的慢性病。",
+      "when_to_use": "体检慢病管理、公共卫生新闻、保险与病史填写。",
+      "when_awkward": "昨天着凉流鼻涕的普通感冒。",
+      "example": {
+        "en": "Daily walking helps lower the risk of chronic disease.",
+        "zh": "每天散步有助于降低患慢性病的风险。"
+      }
+    },
+    {
+      "word": "syndrome",
+      "phonetic": "/ˈsɪndroʊm/",
+      "level": 3,
+      "zh": "综合征（一组并发症状）",
+      "tag": "医学与职场隐喻 · 如倦怠综合征",
+      "en_gloss": "A recognizable cluster of symptoms that consistently appear together.",
+      "zh_gloss": "不是单一病因，而是“好几个症状总捆绑出现”（如腕管综合征 carpal tunnel syndrome、冒名顶替综合征 impostor syndrome）。",
+      "when_to_use": "久坐手腕疼、亚健康群症、心理学隐喻。",
+      "when_awkward": "单纯磕破一块皮。",
+      "example": {
+        "en": "An ergonomic mouse eased her wrist pain from carpal tunnel syndrome.",
+        "zh": "人体工学鼠标缓解了她腕管综合征带来的手腕疼痛。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["pain", "medicine", "doctor"],
+    "SD": ["sick", "heal"],
+    "FW": ["health-prep", "med-time"],
+    "Others": ["get-well"],
+    "notes_zh": "英文里别把所有不舒服都叫 disease：日常泛指用 illness，病原体发炎用 infection，长期慢病用 chronic disease。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动病历焦距，从最温和宽泛的「身体状况」拉近到「生病」，再精准锁定「局部感染」与「慢性病」。",
+    "prompt_en": "Zoom the clinical lens from broad 'condition' to 'illness', 'infection', and 'chronic disease'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "condition",
+        "zh": "身体状况 / 病症（中性广角）",
+        "zoom": "0.5× 中性广角",
+        "naturalness": "broad",
+        "scene_zh": "病历表、保险询问或礼貌泛指任何健康问题",
+        "scene_en": "Polite medical catch-all",
+        "sentence_en": "Please list any existing health condition on the intake form.",
+        "sentence_zh": "请在登记表上填写任何现有的健康状况。",
+        "insight_zh": "最礼貌、最不带刺的医疗用语，涵盖过敏、哮喘到旧伤。",
+        "insight_en": "Respectful, neutral umbrella term on forms."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "illness",
+        "zh": "生病（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "请假说明、日常聊身体欠佳或康复",
+        "scene_en": "Everyday talk about being unwell",
+        "sentence_en": "He recovered quickly after a brief winter illness.",
+        "sentence_zh": "经历了一场短暂的冬季生病后，他很快就康复了。",
+        "insight_zh": "比 disease 柔和自然得多，日常沟通首选。",
+        "insight_en": "Warm, natural fallback — far gentler than 'disease'."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "infection",
+        "zh": "感染（病因精准小词）",
+        "zoom": "3× 病因特写",
+        "naturalness": "sharp",
+        "scene_zh": "明确是细菌/病毒引起发炎、需用消炎或抗感染药",
+        "scene_en": "Bacterial or viral inflammation",
+        "sentence_en": "A mild ear infection kept him awake last night.",
+        "sentence_zh": "轻微的耳部感染让他昨晚没睡好。",
+        "insight_zh": "一说出口就明确了病理机制：不是摔伤，而是微生物感染。",
+        "insight_en": "Pinpoints microbial cause — guides treatment right away."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "chronic disease",
+        "zh": "慢性病（长期管理级）",
+        "zoom": "10× 长程追踪",
+        "naturalness": "sharp",
+        "scene_zh": "高血压、糖尿病、长期生活方式干预",
+        "scene_en": "Long-term medical management",
+        "sentence_en": "Balanced sleep and diet help prevent chronic disease.",
+        "sentence_zh": "均衡的睡眠与饮食有助于预防慢性病。",
+        "insight_zh": "锁定“长期伴随、重在管理而非三天吃药根治”的类别。",
+        "insight_en": "Signals long-term management rather than quick cure."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：手指切菜划破后有点红肿发烫，你想跟医生说“担心伤口细菌感染了”。",
+        "scenario_en": "Scenario 1: A kitchen cut looks red and warm, and you worry bacteria got in.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准命中！细菌或病毒引起的局部发炎就用 infection。",
+        "feedback_ok_en": "Spot on! 'Infection' names the exact bacterial risk.",
+        "feedback_miss_zh": "再调调焦距：找专门指“细菌/病毒入侵引起发炎”的小词。"
+      }
+    ]
+  }
+}

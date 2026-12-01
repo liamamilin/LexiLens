@@ -1,0 +1,106 @@
+{
+  "id": "exercise",
+  "category": "SD",
+  "ru": "health",
+  "related_rus": ["body", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "exercise",
+    "phonetic": "/ˈeksərsaɪz/",
+    "zh": "锻炼（大词 · 运动方式原点）",
+    "en_gloss": "Physical activity done to improve health and fitness — neutral in intensity and style.",
+    "zh_gloss": "运动健身最通用的大词：规律锻炼（regular exercise）、在家练一会，日常先用 exercise 永远准确。",
+    "example": {
+      "en": "Even twenty minutes of daily exercise lifts your mood and sleep quality.",
+      "zh": "哪怕每天只锻炼二十分钟，也能明显改善情绪和睡眠质量。"
+    }
+  },
+  "micros": [
+    {
+      "word": "stretch",
+      "phonetic": "/stretʃ/",
+      "level": 2,
+      "zh": "拉伸 / 伸展筋骨",
+      "tag": "低强度 · 久坐唤醒与跑后放松",
+      "en_gloss": "Lengthen muscles gently to relieve stiffness and widen range of motion.",
+      "zh_gloss": "不用流大汗，只要伸个懒腰、拉开紧绷的肩颈和小腿，就叫 stretch。",
+      "when_to_use": "写代码久坐起身伸展、运动前动态热身、运动后拉伸。",
+      "when_awkward": "把跑十公里或举重叫做 stretch。",
+      "example": {
+        "en": "Take five minutes to stretch your calves and lower back after running.",
+        "zh": "跑完步花五分钟拉伸一下小腿和下背部。"
+      }
+    },
+    {
+      "word": "jog",
+      "phonetic": "/dʒɒɡ/",
+      "level": 2,
+      "zh": "慢跑（轻松有氧）",
+      "tag": "中低强度 · 还能边跑边聊天",
+      "en_gloss": "Run at a slow, steady, conversational pace for fitness rather than speed.",
+      "zh_gloss": "和比赛冲刺不同，穿双跑鞋在公园按能喘匀气的配速跑几公里，英文最地道是 go for a jog。",
+      "when_to_use": "公园晨跑、轻松有氧热身、减压慢跑。",
+      "when_awkward": "百米赛跑最后十米全力冲线。",
+      "example": {
+        "en": "We went for a slow morning jog along the quiet canal.",
+        "zh": "早上我们沿着安静的运河边慢跑了一圈。"
+      }
+    },
+    {
+      "word": "lift",
+      "phonetic": "/lɪft/",
+      "level": 2,
+      "zh": "撸铁 / 举重力量训练",
+      "tag": "抗阻增肌 · 哑铃杠铃高频",
+      "en_gloss": "Train with weights or resistance to build muscle strength and bone density.",
+      "zh_gloss": "健身房里问“你今天练有氧还是撸铁？”，撸铁最地道就用 lift（lift weights / lifting）。",
+      "when_to_use": "哑铃杠铃训练、增肌与骨密度强化。",
+      "when_awkward": "瑜伽拉伸或长距离慢跑。",
+      "example": {
+        "en": "She prefers to lift heavy weights twice a week and swim on Fridays.",
+        "zh": "她喜欢每周两次大重量力量训练，周五去游泳。"
+      }
+    },
+    {
+      "word": "sprint",
+      "phonetic": "/sprɪnt/",
+      "level": 2,
+      "zh": "全力冲刺（极高强度短跑）",
+      "tag": "极高强度 · 也是敏捷开发“冲刺周期”",
+      "en_gloss": "Run at full top speed over a short distance — or work in a focused short burst.",
+      "zh_gloss": "把心率拉到极限的全力冲刺（sprint to the finish）；在科技团队里也是两周一个迭代的“Sprint 冲刺”。",
+      "when_to_use": "HIIT 间歇冲刺跑、赶最后一班公交、两周研发冲刺。",
+      "when_awkward": "悠闲慢跑听播客。",
+      "example": {
+        "en": "He sprinted the final hundred meters to beat the closing gate.",
+        "zh": "他最后一百米全力冲刺，赶在闸门关闭前跑了过去。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["muscle", "bone", "heart", "injury"],
+    "SD": ["fit", "walk", "breathe"],
+    "FW": ["health-prep"],
+    "notes_zh": "和 muscle、heart 直接联动：用「强度高低」×「偏有氧心肺还是偏抗阻/柔韧」一画，stretch / jog / lift / sprint 一目了然。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「心肺强度（温和唤醒↔极限冲刺）」与「训练偏向（柔韧/抗阻塑形↔纯有氧奔跑）」，分清四种锻炼。",
+    "prompt_en": "Drag across Intensity (Gentle to All-Out) and Focus (Flexibility/Strength to Cardio/Speed) to pick the workout.",
+    "axes": {
+      "x_low_zh": "温和 / 低心率 · Gentle",
+      "x_high_zh": "高强度 / 极限 · Intense",
+      "y_low_zh": "柔韧 / 力量抗阻 · Mobility & Strength",
+      "y_high_zh": "有氧 / 速度心肺 · Cardio & Speed"
+    },
+    "template_en": "On Tuesday evenings, he likes to {verb} for half an hour.",
+    "template_zh": "周二晚上，他喜欢花半小时{zh_verb}。",
+    "points": [
+      { "word": "stretch", "past": "stretch gently", "zh_verb": "轻柔地拉伸放松筋骨", "x": 16, "y": 22, "tier": "micro", "note_zh": "低心率、拉开僵硬关节与肌肉，恢复必备。", "note_en": "Low-heart-rate mobility and muscle release." },
+      { "word": "jog", "past": "jog easily", "zh_verb": "轻松慢跑刷个有氧", "x": 38, "y": 76, "tier": "micro", "note_zh": "中等心肺有氧，呼吸平稳、适合减压。", "note_en": "Steady, conversational aerobic running." },
+      { "word": "exercise", "past": "exercise", "zh_verb": "锻炼身体（通用）", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：泛指任何锻炼，不挑形式。", "note_en": "Neutral macro anchor for working out." },
+      { "word": "lift", "past": "lift weights", "zh_verb": "举铁做力量抗阻训练", "x": 78, "y": 24, "tier": "micro", "note_zh": "高负荷抗阻，主攻肌肉力量与骨骼强韧。", "note_en": "High-resistance strength and bone-building work." },
+      { "word": "sprint", "past": "sprint intervals", "zh_verb": "高强度全力冲刺间歇跑", "x": 92, "y": 86, "tier": "micro", "note_zh": "心率飙到顶格的短时爆发，也指研发冲刺周期。", "note_en": "Maximum-effort bursts of speed." }
+    ]
+  }
+}

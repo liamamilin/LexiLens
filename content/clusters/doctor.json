@@ -1,0 +1,145 @@
+{
+  "id": "doctor",
+  "category": "RU",
+  "ru": "health",
+  "related_rus": ["work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "doctor",
+    "phonetic": "/ˈdɒktər/",
+    "zh": "医生（大词 · 医疗角色锚点）",
+    "en_gloss": "A licensed medical professional — the everyday anchor for anyone treating patients.",
+    "zh_gloss": "就医时最通用的大词：看医生（see a doctor）、家庭医生（family doctor），日常先用 doctor 永远没错。",
+    "example": {
+      "en": "If the fever lasts past three days, go see a doctor.",
+      "zh": "如果发烧超过三天还没退，就去看医生。"
+    }
+  },
+  "micros": [
+    {
+      "word": "specialist",
+      "phonetic": "/ˈspeʃəlɪst/",
+      "level": 2,
+      "zh": "专科医生（细分领域专家）",
+      "tag": "转诊后对接 · 皮肤/骨科/眼科",
+      "en_gloss": "A doctor trained deeply in one specific body system rather than general checkups.",
+      "zh_gloss": "和家庭全科医生（GP / primary care doctor）相对，专门看心脏、骨科、皮肤等单一学科的专科医生；在职场也指“专业顾问”。",
+      "when_to_use": "家庭医生转诊（refer to a specialist）、看疑难专科。",
+      "when_awkward": "普通量体温开退烧药的社区全科首诊。",
+      "example": {
+        "en": "Her primary doctor referred her to a knee specialist.",
+        "zh": "她的家庭医生把她转诊给了一位膝关节专科医生。"
+      }
+    },
+    {
+      "word": "surgeon",
+      "phonetic": "/ˈsɜːrdʒən/",
+      "level": 2,
+      "zh": "外科医生（拿手术刀的）",
+      "tag": "手术室 · 精准操作",
+      "en_gloss": "A medical doctor who performs operations inside the body.",
+      "zh_gloss": "专门进手术室动手术（surgery）的医生，和开药保守治疗的内科医生（physician）形成鲜明分工。",
+      "when_to_use": "骨折手术、微创手术、夸人动作“像外科医生般精准（surgical precision）”。",
+      "when_awkward": "看感冒发烧或开处方药。",
+      "example": {
+        "en": "The orthopedic surgeon walked us through the recovery timeline.",
+        "zh": "骨科外科医生带我们梳理了一遍术后康复时间表。"
+      }
+    },
+    {
+      "word": "therapist",
+      "phonetic": "/ˈθerəpɪst/",
+      "level": 2,
+      "zh": "治疗师（物理复健或心理咨询）",
+      "tag": "非开药 · 陪你长期恢复功能",
+      "en_gloss": "A trained professional guiding physical rehabilitation or mental health recovery.",
+      "zh_gloss": "不开刀不主攻开药，而是通过理疗复健（physical therapist 物理治疗师）或谈话疏导（psychotherapist 心理治疗师）帮你找回状态。",
+      "when_to_use": "崴脚后做关节复健、做心理咨询疏导焦虑。",
+      "when_awkward": "去急诊室缝合伤口或开抗生素。",
+      "example": {
+        "en": "Working with a physical therapist got him back to running pain-free.",
+        "zh": "配合一位物理治疗师复健，让他重新无痛跑了起来。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["illness", "injury", "medicine"],
+    "SD": ["heal"],
+    "FW": ["med-time"],
+    "Others": ["get-well"],
+    "notes_zh": "国外就医分诊链条很清晰：普通首诊找 doctor（全科）→ 细分转诊找 specialist（专科）→ 动手术找 surgeon（外科）→ 术后复健找 therapist（治疗师）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动分诊焦距，看清医疗团队的精准分工：从「全科医生」聚焦到「专科医生」「外科主刀」与「康复治疗师」。",
+    "prompt_en": "Zoom across the medical team — from general 'doctor' to 'specialist', 'surgeon', and 'therapist'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "caregiver",
+        "zh": "照护者（广义护理人）",
+        "zoom": "0.5× 全照护广角",
+        "naturalness": "broad",
+        "scene_zh": "泛指照顾病人或老人的医护与家人",
+        "scene_en": "Anyone providing daily care and support",
+        "sentence_en": "Every family caregiver deserves clear instructions and regular rest.",
+        "sentence_zh": "每一位家庭照护者都值得清晰的指引和规律的休息。",
+        "insight_zh": "不只指医生，也包含护士和在家照顾患者的亲友。",
+        "insight_en": "Covers nurses and family members, not just physicians."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "doctor",
+        "zh": "医生（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常挂号、头疼脑热首诊",
+        "scene_en": "Everyday clinic visits",
+        "sentence_en": "My doctor checked my pulse and recommended three days of rest.",
+        "sentence_zh": "医生给我量了脉搏，建议休息三天。",
+        "insight_zh": "最自然的生活锚点词，日常看病首选。",
+        "insight_en": "Natural everyday anchor for medical care."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "specialist",
+        "zh": "专科医生（细分转诊）",
+        "zoom": "3× 专科聚焦",
+        "naturalness": "sharp",
+        "scene_zh": "皮肤、眼科、骨科等需要深度专长的转诊",
+        "scene_en": "Focused referral for one body system",
+        "sentence_en": "We booked an appointment with an allergy specialist next Tuesday.",
+        "sentence_zh": "我们预约了下周二看一位过敏专科医生。",
+        "insight_zh": "英文就医高频词：区分“先看全科”还是“直接转专科”。",
+        "insight_en": "Pinpoints deep expertise in a single medical domain."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "surgeon",
+        "zh": "外科医生（手术主刀级）",
+        "zoom": "10× 手术室特写",
+        "naturalness": "sharp",
+        "scene_zh": "明确涉及开刀或微创手术操作",
+        "scene_en": "Operating-room procedures",
+        "sentence_en": "The surgeon repaired the torn ligament in under an hour.",
+        "sentence_zh": "外科医生在不到一小时内修复了撕裂的韧带。",
+        "insight_zh": "精确锁定“动手术的医生”，别拿来指开感冒药的内科医生。",
+        "insight_en": "Strictly for doctors who perform operations."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你的家庭医生看了你的膝盖后，决定把你转给专门看运动骨科的专家，他给你转给谁？",
+        "scenario_en": "Scenario 1: Your family doctor refers you to someone focused exclusively on knee joints.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！按单一学科深度细分出来的专家医生就叫 specialist。",
+        "feedback_ok_en": "Spot on! A focused referral doctor is a 'specialist'.",
+        "feedback_miss_zh": "再调调焦距：还没确定要开刀，只是转去“细分专科”。"
+      }
+    ]
+  }
+}

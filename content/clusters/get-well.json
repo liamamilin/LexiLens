@@ -1,0 +1,171 @@
+{
+  "id": "get-well",
+  "category": "Others",
+  "ru": "health",
+  "related_rus": ["relationships", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "take care",
+    "phonetic": "/teɪk ker/",
+    "zh": "保重身体（大词 · 探病关心兜底语）",
+    "en_gloss": "Warm, gentle farewell or concern — works whether someone is tired, sick, or traveling.",
+    "zh_gloss": "健康关心最万能的兜底短语：不管是普通告别、听说对方有点着凉，还是刚请假回家，说一句 Take care! 永远得体。",
+    "example": {
+      "en": "Get some rest tonight and take care!",
+      "zh": "今晚好好休息，保重身体！"
+    }
+  },
+  "micros": [
+    {
+      "word": "take it easy",
+      "phonetic": "/teɪk ɪt ˈiːzi/",
+      "level": 2,
+      "zh": "别硬撑 / 放轻松歇会儿",
+      "tag": "熟人 & 同事 · 劝人减压休息",
+      "en_gloss": "Relax, slow down, and don't push yourself while recovering or stressed.",
+      "zh_gloss": "比“多喝热水”好听一百倍的关心：劝感冒或扭伤的朋友别逞强加班，放慢节奏好好歇着。",
+      "when_to_use": "同事请病假、朋友刚加班累垮、扭伤恢复期。",
+      "when_awkward": "催促团队紧急上线。",
+      "example": {
+        "en": "Take it easy for the next few days — work can wait.",
+        "zh": "这几天先放轻松歇着——工作可以先放一放。"
+      }
+    },
+    {
+      "word": "get well soon",
+      "phonetic": "/ɡet wel suːn/",
+      "level": 2,
+      "zh": "早日康复",
+      "tag": "经典明确 · 病假卡/消息高频",
+      "en_gloss": "The classic, heartfelt wish for someone currently sick or injured.",
+      "zh_gloss": "英语世界祝人早日康复的标准金句（Get well soon!），亲切自然、老少咸宜。",
+      "when_to_use": "探病卡片、回复生病请假的朋友或同事。",
+      "when_awkward": "对方只是普通下班道别（没生病别说 get well soon！）。",
+      "example": {
+        "en": "Sorry to hear you caught the flu — hope you get well soon!",
+        "zh": "听说你得了流感真难受——祝你早日康复！"
+      }
+    },
+    {
+      "word": "no rush",
+      "phonetic": "/noʊ rʌʃ/",
+      "level": 2,
+      "zh": "不急，慢慢来（先顾好身体）",
+      "tag": "职场高情商 · 卸掉对方心理负担",
+      "en_gloss": "Reassures someone unwell that deadlines or replies can wait until they recover.",
+      "zh_gloss": "生病时最怕别人催进度，一句 No rush at all — focus on resting 能瞬间卸下对方的内疚感。",
+      "when_to_use": "同事带病还想回消息或交文档时。",
+      "when_awkward": "真正火烧眉毛的线上故障。",
+      "example": {
+        "en": "No rush on the slides — focus on getting your energy back first.",
+        "zh": "PPT 一点不急——先把精力养回来再说。"
+      }
+    },
+    {
+      "word": "wishing you a speedy recovery",
+      "phonetic": "/ˈwɪʃɪŋ juː ə ˈspiːdi rɪˈkʌvəri/",
+      "level": 3,
+      "zh": "祝您早日康复（正式得体邮件）",
+      "tag": "正式书面 · 客户/领导/长辈专属",
+      "en_gloss": "Polite, respectful recovery wish suited for clients, managers, or formal cards.",
+      "zh_gloss": "写给客户、高管或不太熟的合作伙伴的正式慰问金句，既有温度又保持专业分寸。",
+      "when_to_use": "商务邮件慰问、团队联名祝福卡。",
+      "when_awkward": "跟大学室友发微信（太像群发商务邮件了）。",
+      "example": {
+        "en": "Wishing you a speedy recovery — we'll keep everything covered here.",
+        "zh": "祝您早日康复——这边的工作我们都会照应好的。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["illness", "injury", "doctor"],
+    "SD": ["heal", "sick"],
+    "Others": ["yes", "excuse-me"],
+    "notes_zh": "别人请病假或生病时，按「亲近度」和「是否涉及工作交接」挑一句，比干巴巴说 Take care 温暖得多。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种探病与慰问关系，听听从熟人松弛的「别硬撑」到商务正式的「祝您早日康复」怎么选词。",
+    "prompt_en": "Flip through 5 social relationships to pick the warmest, best-calibrated recovery wish.",
+    "base_intent_zh": "核心意图：听说对方身体不适，表达关心与支持",
+    "base_intent_en": "Core Intent: Offering warmth when someone is unwell",
+    "meters": {
+      "a_zh": "亲近温度 Warmth",
+      "a_en": "Warmth",
+      "b_zh": "正式分寸 Formality",
+      "b_en": "Formality"
+    },
+    "channels": [
+      {
+        "id": "take-care",
+        "label_zh": "基准 · 万能保重",
+        "label_en": "Universal Warmth",
+        "word": "Take care",
+        "tier": "macro",
+        "warmth": 68,
+        "formality": 45,
+        "prompt_q_en": "\"Heading home early with a mild headache.\"",
+        "reply_en": "Get plenty of sleep tonight and take care!",
+        "reply_zh": "今晚多睡会儿，保重身体！",
+        "tip_zh": "安全万能大词，没生重病或普通道别都能用。",
+        "tip_en": "Safe all-purpose wish for mild fatigue or farewells."
+      },
+      {
+        "id": "take-it-easy",
+        "label_zh": "朋友 · 劝别硬撑",
+        "label_en": "Relaxed Friend",
+        "word": "Take it easy",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 18,
+        "prompt_q_en": "\"Sprained my ankle, still trying to tidy the house.\"",
+        "reply_en": "Sit down and take it easy — chores can wait till Sunday.",
+        "reply_zh": "快坐下歇着别硬撑——家务活留到周日再说。",
+        "tip_zh": "非常口语亲切，重点在“劝对方停下来休息”。",
+        "tip_en": "Warm, casual nudge to slow down and rest."
+      },
+      {
+        "id": "no-rush",
+        "label_zh": "同事 · 卸下工作压力",
+        "label_en": "Supportive Teammate",
+        "word": "No rush",
+        "tier": "micro",
+        "warmth": 82,
+        "formality": 42,
+        "prompt_q_en": "\"Sorry, I'm running a fever — I'll finish the doc tonight.\"",
+        "reply_en": "No rush at all! Close the laptop and focus on resting.",
+        "reply_zh": "一点都不急！合上电脑专心休息吧。",
+        "tip_zh": "职场高情商神句：先帮生病同事卸掉 deadline 焦虑。",
+        "tip_en": "Removes guilt and deadline stress for sick teammates."
+      },
+      {
+        "id": "get-well-soon",
+        "label_zh": "经典 · 祝早日康复",
+        "label_en": "Classic Recovery Wish",
+        "word": "Get well soon",
+        "tier": "micro",
+        "warmth": 84,
+        "formality": 58,
+        "prompt_q_en": "\"Out with the flu for a couple of days.\"",
+        "reply_en": "Sorry to hear that — drink warm tea and get well soon!",
+        "reply_zh": "听到这消息真难受——多喝热茶，祝你早日康复！",
+        "tip_zh": "最经典、无雷区的康复祝福，口头和卡片都适用。",
+        "tip_en": "The timeless, heartfelt recovery wish."
+      },
+      {
+        "id": "speedy-recovery",
+        "label_zh": "商务 · 正式慰问客户",
+        "label_en": "Formal / Client",
+        "word": "Wishing you a speedy recovery",
+        "tier": "micro",
+        "warmth": 64,
+        "formality": 94,
+        "prompt_q_en": "Email: Client postpones review due to surgery",
+        "reply_en": "Wishing you a speedy recovery — we'll reschedule whenever you're ready.",
+        "reply_zh": "祝您早日康复——等您完全准备好我们再改约时间。",
+        "tip_zh": "正式度拉满，写给客户、导师或领导最得体。",
+        "tip_en": "Polished and respectful for clients or leadership."
+      }
+    ]
+  }
+}

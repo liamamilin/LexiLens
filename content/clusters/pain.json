@@ -78,10 +78,11 @@
     }
   ],
   "links": {
-    "RU": ["thought"],
-    "SD": ["walk"],
-    "FW": ["but"],
-    "notes_zh": "看医生时把笼统的 pain 换成一个精准小词（ache / cramp / sting / throb），能让诊断效率翻倍。"
+    "RU": ["illness", "injury", "medicine", "bone", "muscle"],
+    "SD": ["heal", "sick", "tired"],
+    "FW": ["health-prep", "med-time"],
+    "Others": ["ouch", "get-well"],
+    "notes_zh": "看医生时把笼统的 pain 换成一个精准小词（ache / cramp / sting / throb），再配上 illness、injury 和健康时间介词，描述症状效率翻倍。"
   },
   "toy": {
     "type": "direction-compass",

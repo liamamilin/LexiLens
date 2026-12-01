@@ -1,0 +1,160 @@
+{
+  "id": "injury",
+  "category": "RU",
+  "ru": "health",
+  "related_rus": ["body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "injury",
+    "phonetic": "/ˈɪndʒəri/",
+    "zh": "损伤 / 外伤（大词 · 运动与急救锚点）",
+    "en_gloss": "Physical damage to the body from an accident or strain — the universal sports and ER anchor.",
+    "zh_gloss": "外伤与运动损伤最通用的大词：不管擦破皮、扭伤还是骨折，赛场播报和急诊分诊都先说 injury。",
+    "example": {
+      "en": "She wore a knee brace to prevent another sports injury.",
+      "zh": "她戴上护膝，防止再受一次运动损伤。"
+    }
+  },
+  "micros": [
+    {
+      "word": "scrape",
+      "phonetic": "/skreɪp/",
+      "level": 2,
+      "zh": "擦伤 / 蹭破皮",
+      "tag": "表皮轻微 · 跌倒蹭破膝盖",
+      "en_gloss": "A shallow surface wound where skin is rubbed raw against rough ground.",
+      "zh_gloss": "骑车或跑步摔倒时膝盖手掌蹭破的一层表皮擦伤，看着疼但通常不深。",
+      "when_to_use": "小孩摔破膝盖、手肘蹭破皮、贴创可贴。",
+      "when_awkward": "骨头断裂或深层内伤。",
+      "example": {
+        "en": "It was just a minor scrape on her elbow, nothing serious.",
+        "zh": "只是手肘蹭破了点皮，没什么大碍。"
+      }
+    },
+    {
+      "word": "sprain",
+      "phonetic": "/spreɪn/",
+      "level": 2,
+      "zh": "扭伤（韧带拉伤）",
+      "tag": "关节崴到 · 红肿但没骨折",
+      "en_gloss": "A stretched or torn ligament around a joint — usually the ankle or wrist.",
+      "zh_gloss": "直接联动 body 领域的 ligament：打球崴脚（ankle sprain）或撑地扭到手腕，骨头没断但韧带拉伤了。",
+      "when_to_use": "崴脚、扭伤手腕、冰敷抬高患处。",
+      "when_awkward": "肌肉拉伤（肌肉拉伤通常叫 strain，注意 p 和 t 一字之差！）。",
+      "example": {
+        "en": "An ankle sprain kept him off the basketball court for three weeks.",
+        "zh": "一次脚踝扭伤让他三周没法上篮球场。"
+      }
+    },
+    {
+      "word": "fracture",
+      "phonetic": "/ˈfræktʃər/",
+      "level": 2,
+      "zh": "骨折 / 骨裂",
+      "tag": "硬骨损伤 · 比 broken bone 更专业",
+      "en_gloss": "A crack or break in a bone — ranging from a hairline crack to a full break.",
+      "zh_gloss": "医生在 X 光片诊断里最常用的词：既包含轻微骨裂（hairline fracture），也指完全骨折。",
+      "when_to_use": "急诊 X 光报告、滑雪摔断手腕、专业医疗沟通。",
+      "when_awkward": "皮肤划伤或普通瘀青。",
+      "example": {
+        "en": "The X-ray revealed a hairline fracture in his collarbone.",
+        "zh": "X 光片显示他的锁骨有一处轻微骨裂。"
+      }
+    },
+    {
+      "word": "concussion",
+      "phonetic": "/kənˈkʌʃən/",
+      "level": 3,
+      "zh": "脑震荡",
+      "tag": "头部撞击 · 头晕恶心需观察",
+      "en_gloss": "A temporary brain injury caused by a hard blow or jolt to the head.",
+      "zh_gloss": "撞到头后哪怕没流血，如果出现头晕、犯恶心或记不清刚才发生的事，医生第一反应就是排查 concussion。",
+      "when_to_use": "头部撞击急救评估、橄榄球/滑雪安全防护。",
+      "when_awkward": "普通熬夜头疼。",
+      "example": {
+        "en": "Helmets cut the risk of a serious concussion if you fall.",
+        "zh": "摔倒时，头盔能大幅降低严重脑震荡的风险。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["pain", "bone", "muscle", "foot"],
+    "SD": ["heal"],
+    "FW": ["health-prep"],
+    "Others": ["ouch"],
+    "notes_zh": "和 body 里的 bone/muscle 完美接轨：皮外蹭破用 scrape，关节韧带崴了用 sprain，骨头裂了用 fracture，撞到头用 concussion。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动急诊分诊焦距，由浅入深看懂外伤层级：从表皮「擦伤」一路深入到「扭伤」「骨折」与「脑震荡」。",
+    "prompt_en": "Zoom the triage lens deeper — from surface 'scrape' to 'injury', joint 'sprain', and bone 'fracture'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "scrape",
+        "zh": "表皮擦伤（浅层小伤）",
+        "zoom": "0.5× 皮肤表层",
+        "naturalness": "sharp",
+        "scene_zh": "摔倒蹭破皮、擦拭消毒贴创可贴",
+        "scene_en": "Shallow surface skin rub",
+        "sentence_en": "Wash the knee scrape with clean water and mild soap.",
+        "sentence_zh": "用清水和温和肥皂清洗一下膝盖擦伤处。",
+        "insight_zh": "一眼让人放心：只是最外层皮肤蹭破，不伤筋动骨。",
+        "insight_en": "Reassuringly shallow — skin-deep only."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "injury",
+        "zh": "损伤 / 外伤（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "还不确定具体伤情时，统称“受伤了”",
+        "scene_en": "Universal anchor for physical harm",
+        "sentence_en": "Early stretching lowers the chance of a running injury.",
+        "sentence_zh": "跑前热身拉伸能降低跑步受伤的概率。",
+        "insight_zh": "最稳妥的兜底大词，涵盖轻重所有外伤。",
+        "insight_en": "Safe umbrella term before diagnosis."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "sprain",
+        "zh": "扭伤（关节韧带层）",
+        "zoom": "3× 关节韧带",
+        "naturalness": "sharp",
+        "scene_zh": "崴脚、扭腕，需要冰敷加压和固定",
+        "scene_en": "Stretched joint ligament",
+        "sentence_en": "Keep weight off a fresh ankle sprain for two days.",
+        "sentence_zh": "刚发生的脚踝扭伤前两天别用力踩地。",
+        "insight_zh": "精准锁定关节韧带损伤，和骨头断裂区分开。",
+        "insight_en": "Pinpoints ligament stretch — painful, yet bones are intact."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "fracture",
+        "zh": "骨折 / 骨裂（深层硬骨）",
+        "zoom": "10× X光骨科级",
+        "naturalness": "sharp",
+        "scene_zh": "拍 X 光片确认骨裂或骨折、需要打石膏",
+        "scene_en": "Cracked or broken bone on X-ray",
+        "sentence_en": "The doctor spotted a clean fracture on the wrist X-ray.",
+        "sentence_zh": "医生在手腕 X 光片上发现了一处清晰的骨折。",
+        "insight_zh": "直达骨骼层级的专业诊断词，涵盖轻微骨裂到完全断裂。",
+        "insight_en": "Clinical term for any crack or break in bone."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你打羽毛球起跳落地没踩稳崴了脚，X 光排除了骨折，只是韧带拉伤，这叫什么？",
+        "scenario_en": "Scenario 1: You twisted your ankle landing; X-rays show no broken bone, just stretched ligaments.",
+        "target_level": 2,
+        "feedback_ok_zh": "完全正确！骨头没事、韧带扭伤就是 sprain。",
+        "feedback_ok_en": "Spot on! Stretched joint ligaments without a break is a 'sprain'.",
+        "feedback_miss_zh": "再调调焦距：比擦伤深、比骨折轻一档，专指关节扭伤。"
+      }
+    ]
+  }
+}

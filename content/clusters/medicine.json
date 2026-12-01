@@ -1,0 +1,159 @@
+{
+  "id": "medicine",
+  "category": "RU",
+  "ru": "health",
+  "related_rus": ["science", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "medicine",
+    "phonetic": "/ˈmedɪsən/",
+    "zh": "药 / 医学（大词 · 治疗锚点）",
+    "en_gloss": "Any substance used to treat illness or pain — also the entire field of medical science.",
+    "zh_gloss": "吃药与治病最通用的大词：按时吃药（take your medicine）、止咳药（cough medicine）全靠它兜底。",
+    "example": {
+      "en": "Take this medicine after meals with a full glass of water.",
+      "zh": "饭后用一整杯水送服这种药。"
+    }
+  },
+  "micros": [
+    {
+      "word": "remedy",
+      "phonetic": "/ˈremədi/",
+      "level": 2,
+      "zh": "舒缓疗法 / 民间良方",
+      "tag": "温和居家 · 蜂蜜柠檬水/热敷",
+      "en_gloss": "A simple, often natural treatment that eases mild discomfort — or a fix for any problem.",
+      "zh_gloss": "不一定来自药房，比如生姜红糖水、盐水漱口（home remedy 居家良方）；在职场也高频指“补救办法”。",
+      "when_to_use": "居家小妙招、温和舒缓喉咙痛、讨论问题补救方案。",
+      "when_awkward": "指需要严格按毫克服用的处方靶向药。",
+      "example": {
+        "en": "Warm honey and lemon is a classic home remedy for a scratchy throat.",
+        "zh": "温蜂蜜柠檬水是缓解喉咙干痒的经典居家良方。"
+      }
+    },
+    {
+      "word": "prescription",
+      "phonetic": "/prɪˈskrɪpʃən/",
+      "level": 2,
+      "zh": "处方 / 处方药",
+      "tag": "必须医生开单 · 对应非处方药 OTC",
+      "en_gloss": "A doctor's written authorization required to buy regulated medication.",
+      "zh_gloss": "去药房买药最关键的分水岭：非处方药直接货架拿（over-the-counter / OTC），处方药必须凭医生开的 prescription。",
+      "when_to_use": "去药房配药（fill a prescription）、配隐形眼镜度数单。",
+      "when_awkward": "买普通的创可贴或维生素 C 泡腾片。",
+      "example": {
+        "en": "The pharmacist asked for my prescription before handing over the drops.",
+        "zh": "药剂师在把滴眼液交给我之前，先核对了我的处方。"
+      }
+    },
+    {
+      "word": "antibiotic",
+      "phonetic": "/ˌæntibaɪˈɒtɪk/",
+      "level": 3,
+      "zh": "抗生素（专杀细菌）",
+      "tag": "必须吃满疗程 · 对病毒无效",
+      "en_gloss": "Medication that specifically kills bacteria — useless against viral colds or flu.",
+      "zh_gloss": "现代医学的重要武器，但只对细菌感染（bacterial infection）有效，对病毒性感冒没用，且不能擅自提前停药。",
+      "when_to_use": "细菌性扁桃体炎/皮肤感染用药、讨论耐药性科普。",
+      "when_awkward": "把普通退烧止痛片（如布洛芬）当成抗生素。",
+      "example": {
+        "en": "Finish the entire antibiotic course even if you feel better on day three.",
+        "zh": "哪怕第三天觉得好多了，也要把整个抗生素疗程吃完。"
+      }
+    },
+    {
+      "word": "dose",
+      "phonetic": "/doʊs/",
+      "level": 2,
+      "zh": "单次剂量（一次吃多少）",
+      "tag": "精确计量 · 一剂/一针",
+      "en_gloss": "The exact measured amount of medicine or vaccine taken at one time.",
+      "zh_gloss": "不只是“药”，而是精确到每次吞几片、打几针的“单次用量”（two doses 两剂疫苗、a dose of reality 一剂清醒剂）。",
+      "when_to_use": "核对说明书每次几片、接种第一剂/加强针疫苗。",
+      "when_awkward": "泛指整瓶药水或整个药店。",
+      "example": {
+        "en": "Check the label so you don't accidentally take a double dose.",
+        "zh": "核对一下标签，免得不小心吃成双倍剂量。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["illness", "doctor", "pain"],
+    "SD": ["heal", "sick"],
+    "FW": ["med-time"],
+    "notes_zh": "海外看病买药必备缩放链：居家舒缓（remedy）→ 通用药物（medicine）→ 处方门槛（prescription）→ 精确药理与剂量（antibiotic / dose）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动药房焦距，从温和的「居家良方」拉近到「药物」，再锁定「处方药门槛」与「专杀细菌的抗生素」。",
+    "prompt_en": "Zoom the pharmacy lens from gentle 'remedy' to 'medicine', regulated 'prescription', and targeted 'antibiotic'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "remedy",
+        "zh": "居家良方（温和广角）",
+        "zoom": "0.5× 居家舒缓",
+        "naturalness": "sharp",
+        "scene_zh": "蜂蜜水、热敷、蒸汽熏鼻等温和缓解方式",
+        "scene_en": "Gentle home comfort and relief",
+        "sentence_en": "Saltwater gargling is an old remedy for a sore throat.",
+        "sentence_zh": "用淡盐水漱口是缓解喉咙痛的老办法。",
+        "insight_zh": "零门槛、重舒缓，不一定用到化学制药。",
+        "insight_en": "Natural, accessible relief without a pharmacy trip."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "medicine",
+        "zh": "药（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常吃药、退烧药、药箱储备",
+        "scene_en": "Everyday medication and pills",
+        "sentence_en": "Keep all medicine out of reach of small children.",
+        "sentence_zh": "请把所有药物放在小孩够不到的地方。",
+        "insight_zh": "最自然的生活锚点，涵盖药片、糖浆与外用药膏。",
+        "insight_en": "Universal anchor for any medication."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "prescription",
+        "zh": "处方 / 处方药（合规门槛）",
+        "zoom": "3× 药房柜台",
+        "naturalness": "sharp",
+        "scene_zh": "凭医生签字单才能取药的专业管制层级",
+        "scene_en": "Doctor-authorized pharmacy pickup",
+        "sentence_en": "You'll need a doctor's prescription for those allergy eye drops.",
+        "sentence_zh": "买那种抗过敏滴眼液需要医生开处方。",
+        "insight_zh": "国外买药最关键的门槛词：分清能不能直接开架买。",
+        "insight_en": "Key boundary between over-the-counter and doctor-signed."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "antibiotic",
+        "zh": "抗生素（靶向药理级）",
+        "zoom": "10× 药理靶向",
+        "naturalness": "sharp",
+        "scene_zh": "专治细菌感染、必须按疗程服完的靶向药物",
+        "scene_en": "Targeted bacteria-fighting medication",
+        "sentence_en": "An antibiotic clears bacterial strep throat, not viral colds.",
+        "sentence_zh": "抗生素治的是细菌性咽炎，对病毒性感冒无效。",
+        "insight_zh": "高度精准：只打细菌、不打病毒，且严守疗程。",
+        "insight_en": "Exact pharmacological target — bacteria only."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在国外药房柜台拿了一盒药，店员告诉你“这款不能直接买，得先找医生开单子”，她说的是什么？",
+        "scenario_en": "Scenario 1: At the pharmacy counter, you're told you need a doctor's written authorization before buying it.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准命中！医生开的取药单和受管制处方药都叫 prescription。",
+        "feedback_ok_en": "Spot on! That written authorization is a 'prescription'.",
+        "feedback_miss_zh": "再调调焦距：找专门指“医生开具的取药凭证/处方”的词。"
+      }
+    ]
+  }
+}

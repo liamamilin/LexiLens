@@ -1,0 +1,106 @@
+{
+  "id": "fit",
+  "category": "SD",
+  "ru": "health",
+  "related_rus": ["body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "fit",
+    "phonetic": "/fɪt/",
+    "zh": "健康硬朗 / 状态佳（大词 · 体魄状态原点）",
+    "en_gloss": "In good physical shape and ready for daily effort — the everyday wellness anchor.",
+    "zh_gloss": "衡量体能与健康底子最常用的大词：保持健康（stay fit）、状态好（keep fit），日常简单有力。",
+    "example": {
+      "en": "Cycling to work three days a week keeps him remarkably fit.",
+      "zh": "每周骑车上班三天让他的体能状态保持得非常好。"
+    }
+  },
+  "micros": [
+    {
+      "word": "frail",
+      "phonetic": "/freɪl/",
+      "level": 2,
+      "zh": "虚弱脆弱（一碰就累/易折）",
+      "tag": "极低体能 · 常见于大病初愈或高龄",
+      "en_gloss": "Physically weak, delicate, and easily fatigued or harmed.",
+      "zh_gloss": "比 weak 更带有“单薄易碎、经不起风吹”的画面感，常形容高龄老人或大病后消瘦虚弱的样子。",
+      "when_to_use": "大病后体虚、温柔扶着行动不便的老人。",
+      "when_awkward": "形容平时能跑马拉松的人偶尔熬夜发困。",
+      "example": {
+        "en": "Though his voice sounded frail after surgery, his spirits were high.",
+        "zh": "术后他的声音听起来虽有些虚弱，精神头却很足。"
+      }
+    },
+    {
+      "word": "sluggish",
+      "phonetic": "/ˈslʌɡɪʃ/",
+      "level": 2,
+      "zh": "迟缓沉重 / 提不起劲",
+      "tag": "像鼻涕虫一样慢 · 缺觉或久坐后",
+      "en_gloss": "Slow-moving, heavy, and lacking normal energy or sharpness.",
+      "zh_gloss": "不是生大病，而是睡眠不足、吃太饱或连阴天时身体和大脑都像灌了铅一样慢半拍。",
+      "when_to_use": "午后犯懒脑子转不动、冬日早晨起不来、电脑卡顿。",
+      "when_awkward": "赞美运动员敏捷反应。",
+      "example": {
+        "en": "Skipping morning water always leaves me feeling sluggish by noon.",
+        "zh": "早上不喝水，到了中午我总会觉得浑身沉重没精神。"
+      }
+    },
+    {
+      "word": "agile",
+      "phonetic": "/ˈædʒəl/",
+      "level": 2,
+      "zh": "敏捷灵巧（反应快、身手活）",
+      "tag": "高机动性 · 运动与软件开发双高频",
+      "en_gloss": "Able to move quickly, lightly, and adapt smoothly — physically or mentally.",
+      "zh_gloss": "身手矫健灵活、转身变向极快（如猫或羽毛球选手）；也是科技界“敏捷开发（Agile）”的同源词！",
+      "when_to_use": "球场灵巧变向、思维反应迅速、灵活小团队。",
+      "when_awkward": "形容单纯力气大能扛重物（那是 strong / muscular）。",
+      "example": {
+        "en": "Trail runners need agile footwork over loose rocks.",
+        "zh": "越野跑者在碎石路上需要敏捷灵活的脚步。"
+      }
+    },
+    {
+      "word": "resilient",
+      "phonetic": "/rɪˈzɪliənt/",
+      "level": 2,
+      "zh": "有韧性 / 抗压恢复力强",
+      "tag": "受压能回弹 · 免疫与心理双王牌",
+      "en_gloss": "Able to bounce back quickly after illness, stress, or hard training.",
+      "zh_gloss": "不是“刀枪不入”，而是哪怕淋雨、熬夜或受挫后，恢复得比别人快得多的“回弹力”（免疫力和心理通用）。",
+      "when_to_use": "夸人抗压恢复快、免疫系统强韧、系统容错回弹。",
+      "when_awkward": "形容一次性消耗品。",
+      "example": {
+        "en": "Consistent sleep builds a resilient immune system over winter.",
+        "zh": "规律睡眠能在整个冬天锻造出强韧的免疫系统。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["muscle", "bone", "illness"],
+    "SD": ["exercise", "heal", "tired"],
+    "FW": ["but"],
+    "notes_zh": "健康体魄不只看“壮不壮”：从虚弱（frail）、沉重迟缓（sluggish）到健康（fit），再分化出灵巧敏捷（agile）和抗压回弹（resilient）。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「体能基线（虚弱↔强健）」与「动态特质（沉稳耐受↔轻快敏捷）」，感受五种体魄状态。",
+    "prompt_en": "Drag across Strength Baseline (Weak to Strong) and Agility (Heavy/Steady to Quick/Lively) to feel fitness states.",
+    "axes": {
+      "x_low_zh": "虚弱 / 低能量 · Low",
+      "x_high_zh": "强健 / 高能量 · High",
+      "y_low_zh": "沉稳 / 迟缓 · Heavy / Steady",
+      "y_high_zh": "敏捷 / 轻快 · Nimble"
+    },
+    "template_en": "After two months of steady training, he felt remarkably {verb}.",
+    "template_zh": "规律训练两个月后，他感觉整个人状态{zh_verb}。",
+    "points": [
+      { "word": "frail", "past": "frail", "zh_verb": "单薄虚弱、经不起折腾", "x": 14, "y": 22, "tier": "micro", "note_zh": "体能极低且脆弱，常见于大病初愈或高龄。", "note_en": "Delicate, weak, and easily exhausted." },
+      { "word": "sluggish", "past": "sluggish", "zh_verb": "像灌了铅般迟缓没劲", "x": 24, "y": 72, "tier": "micro", "note_zh": "底子未必差，但当下代谢慢、提不起神。", "note_en": "Heavy, slow, and low on spark." },
+      { "word": "fit", "past": "fit", "zh_verb": "健康硬朗（通用）", "x": 54, "y": 52, "tier": "macro", "note_zh": "原点大词：体能在线、日常活动毫不费力。", "note_en": "Neutral macro anchor for good physical shape." },
+      { "word": "resilient", "past": "resilient", "zh_verb": "抗造有韧性、受累后回弹极快", "x": 88, "y": 28, "tier": "micro", "note_zh": "耐力与恢复力拉满，扛得住压力也抗得住换季。", "note_en": "Tough recovery power that bounces back fast." },
+      { "word": "agile", "past": "agile", "zh_verb": "身手敏捷、反应轻快灵活", "x": 82, "y": 84, "tier": "micro", "note_zh": "轻盈、灵活、变向与思维切换都极快。", "note_en": "Quick, light, and effortlessly adaptable." }
+    ]
+  }
+}

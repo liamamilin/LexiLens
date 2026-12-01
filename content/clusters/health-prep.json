@@ -1,0 +1,160 @@
+{
+  "id": "health-prep",
+  "category": "FW",
+  "ru": "health",
+  "related_rus": ["body", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "from / to / due to",
+    "phonetic": "/frʌm · tuː · djuː tuː/",
+    "zh": "健康因果与过敏介词骨架",
+    "en_gloss": "Three high-frequency prepositions that connect symptoms, triggers, and recovery cleanly.",
+    "zh_gloss": "看病最容易说错的三组介词搭配：从病中恢复（recover **from**）、对某物过敏（allergic **to**）、因伤取消（**due to** injury）。",
+    "example": {
+      "en": "She is allergic to peanuts and recovering slowly from a bad cold.",
+      "zh": "她对花生过敏，目前正从一场重感冒中慢慢恢复。"
+    }
+  },
+  "micros": [
+    {
+      "word": "from (suffer from / recover from)",
+      "phonetic": "/frʌm/",
+      "level": 2,
+      "zh": "from · 病痛来源或从中脱离",
+      "tag": "遭受 / 恢复 / 缓解自……",
+      "en_gloss": "Marks the illness or strain you are enduring (suffer from) or leaving behind (recover from).",
+      "zh_gloss": "记住一条极稳的规律：承受某种病痛（suffer from migraines）和摆脱病痛（recover from surgery）都用 from。",
+      "when_to_use": "suffer from、recover from、sore from running（因跑步而酸痛）。",
+      "when_awkward": "表达“对海鲜过敏”（过敏是对某种物质产生反应，用 to）。",
+      "example": {
+        "en": "My calves are still sore from yesterday's steep hike.",
+        "zh": "昨天爬了陡坡，我小腿今天还在酸痛。"
+      }
+    },
+    {
+      "word": "to (allergic to / sensitive to)",
+      "phonetic": "/tuː/",
+      "level": 2,
+      "zh": "to · 对过敏原/刺激物起反应",
+      "tag": "过敏 / 敏感 / 免疫反应",
+      "en_gloss": "Points to the specific trigger your immune system or body reacts against.",
+      "zh_gloss": "英文里“对花粉、花生、青霉素过敏”一律用 **allergic to**（绝不用 of 或 for！），敏感也是 **sensitive to**。",
+      "when_to_use": "填写医院过敏史、点餐避开过敏原、皮肤对香精敏感。",
+      "when_awkward": "说“从手术中恢复”（恢复是从状态走出来，用 from）。",
+      "example": {
+        "en": "Are you allergic to any antibiotics or seafood?",
+        "zh": "您对任何抗生素或海鲜过敏吗？"
+      }
+    },
+    {
+      "word": "due to (illness / injury)",
+      "phonetic": "/djuː tuː/",
+      "level": 2,
+      "zh": "due to · 因疾病/伤情导致（正式归因）",
+      "tag": "请假 / 退赛 / 航班医疗延误",
+      "en_gloss": "Formal, clear attribution explaining that a cancellation or delay was caused by a health issue.",
+      "zh_gloss": "职场请病假、赛事退赛公告（withdrew due to injury）最体面精准的因果骨架。",
+      "when_to_use": "书面请假条、比赛退赛说明、医学报告归因。",
+      "when_awkward": "搭配 suffer（不能说 suffer due to...，直接 suffer from）。",
+      "example": {
+        "en": "The player withdrew from the tournament due to a wrist injury.",
+        "zh": "这名选手因手腕受伤退出了本次锦标赛。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["illness", "injury", "medicine"],
+    "SD": ["sick", "heal", "exercise"],
+    "FW": ["med-time", "but"],
+    "notes_zh": "把这三组固定介词骨架记成肌肉记忆，海外填病历表和写病假邮件再也不会卡壳。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换不同就医与请假场景，拨动介词开关——一眼看懂 from（承受/脱离）、to（过敏反应）与 due to（正式归因）的分工。",
+    "prompt_en": "Pick a clinical or workplace scenario and flip the preposition hinge to lock in 'from', 'to', and 'due to'.",
+    "scenarios": [
+      {
+        "ru": "health",
+        "ru_zh": "就医沟通 · 病因与过敏",
+        "clause_a_en": "Pick the exact preposition for the clinical sentence:",
+        "clause_a_zh": "根据句意选择最准确的医疗介词：",
+        "switches": [
+          {
+            "word": "from",
+            "tier": "macro",
+            "clause_b_en": "She is recovering smoothly from knee surgery.",
+            "clause_b_zh": "她正从膝盖手术中顺利康复（从病痛脱离）。",
+            "tilt": -40,
+            "relation_zh": "来源 / 摆脱（recover from）",
+            "relation_en": "Source / Recovery From",
+            "nuance_zh": "无论承受（suffer from）还是走出（recover from），方向都是“自它而来/离开它”。",
+            "nuance_en": "Both enduring and leaving an illness behind use 'from'."
+          },
+          {
+            "word": "to",
+            "tier": "micro",
+            "clause_b_en": "He is severely allergic to shellfish and peanuts.",
+            "clause_b_zh": "他对贝类和花生严重过敏（朝向过敏原反应）。",
+            "tilt": 45,
+            "relation_zh": "免疫指向（allergic to）",
+            "relation_en": "Reaction To Trigger",
+            "nuance_zh": "过敏和敏感永远指向刺激物本身：allergic to / sensitive to。",
+            "nuance_en": "Allergies and sensitivities always point 'to' the trigger."
+          },
+          {
+            "word": "due to",
+            "tier": "micro",
+            "clause_b_en": "The clinic rescheduled visits due to a power outage.",
+            "clause_b_zh": "由于停电，诊所重新安排了就诊时间（客观归因）。",
+            "tilt": 0,
+            "relation_zh": "正式归因（due to + 名词）",
+            "relation_en": "Formal Attribution",
+            "nuance_zh": "后面接名词短语（due to illness / injury），请假和公告最体面。",
+            "nuance_en": "Takes a noun phrase for crisp formal attribution."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "职场与运动 · 请假与酸痛",
+        "clause_a_en": "Notice how each preposition frames the reason:",
+        "clause_a_zh": "留意每个介词如何交代前因后果：",
+        "switches": [
+          {
+            "word": "from",
+            "tier": "macro",
+            "clause_b_en": "My shoulders ache from sitting ten hours straight.",
+            "clause_b_zh": "连坐十小时，我肩膀酸痛得要命（因某事而痛）。",
+            "tilt": -36,
+            "relation_zh": "身体劳损来源（ache from）",
+            "relation_en": "Strain Source",
+            "nuance_zh": "运动后肌肉酸痛、久坐腰酸，直接用 sore / ache from + 动作！",
+            "nuance_en": "Soreness caused by an activity naturally pairs with 'from'."
+          },
+          {
+            "word": "due to",
+            "tier": "micro",
+            "clause_b_en": "I'm taking sick leave today due to a high fever.",
+            "clause_b_zh": "因发高烧，我今天请病假一天（正式说明）。",
+            "tilt": 36,
+            "relation_zh": "职场请假归因",
+            "relation_en": "Sick-Leave Notice",
+            "nuance_zh": "发给主管或 HR 的 Slack/邮件里，due to 简洁又专业。",
+            "nuance_en": "Clean, professional phrasing for time-off messages."
+          },
+          {
+            "word": "to",
+            "tier": "micro",
+            "clause_b_en": "My eyes are extra sensitive to bright screen glare.",
+            "clause_b_zh": "我的眼睛对刺眼的屏幕反光格外敏感。",
+            "tilt": 0,
+            "relation_zh": "感官敏感指向（sensitive to）",
+            "relation_en": "Sensitivity Target",
+            "nuance_zh": "不一定是严重过敏，轻度敏感也一样用 sensitive to。",
+            "nuance_en": "Even mild physical sensitivity pairs with 'to'."
+          }
+        ]
+      }
+    ]
+  }
+}

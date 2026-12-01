@@ -1,0 +1,106 @@
+{
+  "id": "sick",
+  "category": "SD",
+  "ru": "health",
+  "related_rus": ["body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "sick",
+    "phonetic": "/sɪk/",
+    "zh": "生病的 / 不舒服的（大词 · 症状感受原点）",
+    "en_gloss": "Feeling physically unwell — the universal fallback when you need to explain you're off.",
+    "zh_gloss": "描述身体不适最通用的大词：请病假（call in sick）、晕车想吐（car sick），日常永远可以先用 sick。",
+    "example": {
+      "en": "I woke up feeling a bit sick, so I'm working from home today.",
+      "zh": "早上醒来感觉有点不舒服，所以我今天在家办公。"
+    }
+  },
+  "micros": [
+    {
+      "word": "queasy",
+      "phonetic": "/ˈkwiːzi/",
+      "level": 2,
+      "zh": "反胃恶心 / 胃里翻江倒海",
+      "tag": "胃部不适 · 还没到真正呕吐",
+      "en_gloss": "Mildly nauseous, with an unsettled stomach as if you might throw up.",
+      "zh_gloss": "比 throw up 轻柔得多的口语词：坐船晃得有点反胃、闻到油烟胃里不舒服，精准传神。",
+      "when_to_use": "晕船晕车前兆、吃坏肚子胃里发沉反胃。",
+      "when_awkward": "单纯发烧头疼但胃口正常。",
+      "example": {
+        "en": "Reading on a winding mountain bus always makes me feel queasy.",
+        "zh": "在盘山公路的大巴上看书总会让我胃里犯恶心。"
+      }
+    },
+    {
+      "word": "dizzy",
+      "phonetic": "/ˈdɪzi/",
+      "level": 2,
+      "zh": "头晕目眩 / 天旋地转",
+      "tag": "平衡失调 · 低血糖/蹲久站起",
+      "en_gloss": "Feeling as though the room is spinning or you might lose your balance.",
+      "zh_gloss": "蹲久了猛一站起来眼前发黑、或者发烧站不稳的天旋地转感。",
+      "when_to_use": "低血糖头晕、站起来发晕、发烧站不稳。",
+      "when_awkward": "单纯胃胀或嗓子哑。",
+      "example": {
+        "en": "Stand up slowly if you've been sitting all day so you don't get dizzy.",
+        "zh": "坐了一整天站起来时慢一点，免得头晕。"
+      }
+    },
+    {
+      "word": "feverish",
+      "phonetic": "/ˈfiːvərɪʃ/",
+      "level": 2,
+      "zh": "发烧发烫 / 浑身燥热发冷",
+      "tag": "体温升高 · 额头滚烫打寒颤",
+      "en_gloss": "Having or feeling the hot, chilled, flushed symptoms of a fever.",
+      "zh_gloss": "哪怕手边还没体温计，只要额头滚烫、骨头缝发冷发汗，就叫 feel feverish；也比喻“狂热忙碌（feverish pace）”。",
+      "when_to_use": "感冒发烧前兆、半夜浑身发烫打哆嗦。",
+      "when_awkward": "普通擦伤流血。",
+      "example": {
+        "en": "He felt feverish and wrapped himself in two extra blankets.",
+        "zh": "他感觉有点发烧发冷，多裹了两床毯子。"
+      }
+    },
+    {
+      "word": "delirious",
+      "phonetic": "/dɪˈlɪriəs/",
+      "level": 3,
+      "zh": "烧糊涂了 / 神志不清说胡话",
+      "tag": "极高热重病 · 意识迷糊（也指狂喜）",
+      "en_gloss": "Confused and unable to think clearly due to high fever — or wildly overjoyed.",
+      "zh_gloss": "高烧烧到意识断片、分不清现实；在日常轻松语境下也可幽默形容“开心疯了（delirious with joy）”。",
+      "when_to_use": "高烧说胡话、极度缺水迷糊。",
+      "when_awkward": "普通流鼻涕打喷嚏。",
+      "example": {
+        "en": "With a 40-degree fever, he was nearly delirious by midnight.",
+        "zh": "高烧到四十度时，他半夜几乎烧得神志不清了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["illness", "pain", "medicine"],
+    "SD": ["heal", "tired"],
+    "FW": ["health-prep"],
+    "notes_zh": "和医生沟通别只会说 I feel sick：按「身体部位（胃部↔头脑/全身）」×「症状轻重」一分，queasy / dizzy / feverish / delirious 立刻精准定位。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「不适严重度（轻微↔失控）」与「症状偏向（胃部不适↔头部/全身发热晕眩）」，精准描述不舒服的感觉。",
+    "prompt_en": "Drag across Severity (Mild to Severe) and Focus (Stomach to Head/Fever) to pinpoint how unwell you feel.",
+    "axes": {
+      "x_low_zh": "轻微 · Mild",
+      "x_high_zh": "严重 / 失控 · Severe",
+      "y_low_zh": "胃部 / 消化 · Stomach",
+      "y_high_zh": "头部 / 体温 / 意识 · Head & Fever"
+    },
+    "template_en": "Halfway up the mountain trail, he started feeling {verb}.",
+    "template_zh": "爬到山路一半时，他开始觉得{zh_verb}。",
+    "points": [
+      { "word": "queasy", "past": "slightly queasy", "zh_verb": "胃里有点反胃犯恶心", "x": 20, "y": 16, "tier": "micro", "note_zh": "胃部翻腾、微恶心，常见于晕车或吃坏肚子。", "note_en": "Unsettled, mildly nauseous stomach." },
+      { "word": "dizzy", "past": "suddenly dizzy", "zh_verb": "一阵头晕目眩、天旋地转", "x": 32, "y": 82, "tier": "micro", "note_zh": "头部失衡发晕，眼前发黑或站不稳。", "note_en": "Lightheaded, spinning sense of balance." },
+      { "word": "sick", "past": "unwell and sick", "zh_verb": "浑身不舒服（泛指）", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：日常兜底，不细分具体症状部位。", "note_en": "Neutral macro fallback for feeling unwell." },
+      { "word": "feverish", "past": "hot and feverish", "zh_verb": "浑身发烫又打寒颤", "x": 76, "y": 64, "tier": "micro", "note_zh": "体温升高、潮热伴寒颤的典型发烧体感。", "note_en": "Hot, flushed, and chilled with fever." },
+      { "word": "delirious", "past": "almost delirious", "zh_verb": "意识迷糊、几乎快烧糊涂了", "x": 92, "y": 90, "tier": "micro", "note_zh": "高烧或极度脱水导致神志不清，急诊预警级。", "note_en": "Severe fever-driven confusion." }
+    ]
+  }
+}

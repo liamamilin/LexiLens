@@ -1,0 +1,106 @@
+{
+  "id": "heal",
+  "category": "SD",
+  "ru": "health",
+  "related_rus": ["body", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "heal",
+    "phonetic": "/hiːl/",
+    "zh": "愈合 / 治愈（大词 · 康复方向原点）",
+    "en_gloss": "Return to health or close a wound — works for skin, bones, and emotional hurt.",
+    "zh_gloss": "康复与好转最核心的大词：外伤愈合（heal quickly）、心里创伤修复（time heals）都靠它兜底。",
+    "example": {
+      "en": "Give the sprained ankle two weeks to heal properly.",
+      "zh": "给扭伤的脚踝两周时间好好愈合。"
+    }
+  },
+  "micros": [
+    {
+      "word": "soothe",
+      "phonetic": "/suːð/",
+      "level": 2,
+      "zh": "舒缓安抚（减轻灼痛/干痒）",
+      "tag": "当下安抚 · 润喉糖/芦荟胶高频",
+      "en_gloss": "Gently calm surface irritation, pain, or anxiety without claiming a full cure.",
+      "zh_gloss": "不是根治病因，而是立刻让红肿、干痒、晒伤或紧绷情绪安静舒服下来（soothe a sore throat 润喉）。",
+      "when_to_use": "芦荟胶镇静晒伤、温茶润喉、轻声安抚焦虑。",
+      "when_awkward": "彻底根除体内的细菌感染。",
+      "example": {
+        "en": "Cool aloe gel soothed her sunburned shoulders within minutes.",
+        "zh": "冰凉的芦荟胶几分钟内就舒缓了她晒伤的肩膀。"
+      }
+    },
+    {
+      "word": "relieve",
+      "phonetic": "/rɪˈliːv/",
+      "level": 2,
+      "zh": "缓解（暂时减轻疼痛或压力）",
+      "tag": "症状控制 · 止痛药/拉伸高频",
+      "en_gloss": "Reduce pain, pressure, or discomfort so it becomes bearable.",
+      "zh_gloss": "把原本 8 分痛压降到 2 分痛（pain relief 止痛）：承认病根可能还在，但症状明显减轻了。",
+      "when_to_use": "止痛药起效、热敷缓解腰酸、减轻压力。",
+      "when_awkward": "把断骨彻底长好叫做 relieve。",
+      "example": {
+        "en": "A warm compress can relieve tension in tight neck muscles.",
+        "zh": "热敷可以缓解紧绷颈部肌肉的压力。"
+      }
+    },
+    {
+      "word": "recover",
+      "phonetic": "/rɪˈkʌvər/",
+      "level": 2,
+      "zh": "康复 / 恢复元气",
+      "tag": "过程导向 · 从大病/疲劳/手术复原",
+      "en_gloss": "Regain normal strength and health after illness, surgery, or exhaustion.",
+      "zh_gloss": "主语通常是“人”（recover from flu），强调经历一场消耗后体力与机能慢慢回到正常水平。",
+      "when_to_use": "病后休养复原、运动后恢复体能、经济复苏。",
+      "when_awkward": "形容一小块皮肤擦伤结痂（伤口愈合用 heal）。",
+      "example": {
+        "en": "It took her a full month to recover from the winter flu.",
+        "zh": "她花了整整一个月才从冬季流感中完全恢复元气。"
+      }
+    },
+    {
+      "word": "cure",
+      "phonetic": "/kjʊr/",
+      "level": 2,
+      "zh": "根治 / 彻底治好",
+      "tag": "终点级 · 彻底消除病因",
+      "en_gloss": "Eliminate an illness completely so it is gone for good.",
+      "zh_gloss": "医疗语境里分量极重的词：不是暂时压住症状，而是彻底根除病根（对慢病不要轻易说 cure）。",
+      "when_to_use": "抗生素彻底治好细菌感染、寻找癌症/罕见病根治方案。",
+      "when_awkward": "形容润喉糖治感冒或止痛片治偏头痛（那些只能 relieve / soothe）。",
+      "example": {
+        "en": "A seven-day course of antibiotics cured the infection completely.",
+        "zh": "七天疗程的抗生素彻底根治了这次感染。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["medicine", "illness", "injury", "pain"],
+    "SD": ["sick", "fit"],
+    "FW": ["health-prep", "med-time"],
+    "notes_zh": "英文医疗写作最讲究分寸：舒缓表面用 soothe，减轻症状用 relieve，人恢复元气用 recover，只有彻底拔除病根才敢用 cure。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「彻底程度（暂时缓解↔彻底根除）」与「介入方式（温和自愈↔强力医疗干预）」，分清四个康复动词。",
+    "prompt_en": "Drag across Completeness (Temporary Relief to Full Cure) and Intervention (Gentle/Natural to Medical) to separate healing verbs.",
+    "axes": {
+      "x_low_zh": "暂时舒缓 · Temporary",
+      "x_high_zh": "彻底康复/根治 · Complete",
+      "y_low_zh": "温和 / 自然恢复 · Gentle",
+      "y_high_zh": "药物 / 医疗介入 · Medical"
+    },
+    "template_en": "The treatment was designed to {verb} the condition.",
+    "template_zh": "这套方案旨在{zh_verb}当前状况。",
+    "points": [
+      { "word": "soothe", "past": "soothe", "zh_verb": "温和舒缓表面不适", "x": 16, "y": 20, "tier": "micro", "note_zh": "轻柔镇静表层干痒、红肿或情绪，立竿见影但不治本。", "note_en": "Gentle surface calming without curing the root." },
+      { "word": "relieve", "past": "relieve", "zh_verb": "借助药物有效缓解痛感", "x": 28, "y": 78, "tier": "micro", "note_zh": "通过止痛药或理疗显著压低症状，让身体舒服下来。", "note_en": "Reduces pain or pressure measurably." },
+      { "word": "heal", "past": "heal", "zh_verb": "自然愈合修复（通用）", "x": 54, "y": 46, "tier": "macro", "note_zh": "原点大词：涵盖伤口长好与心理时间治愈。", "note_en": "Neutral macro anchor for mending and recovery." },
+      { "word": "recover", "past": "help recover", "zh_verb": "让人逐步恢复正常元气", "x": 80, "y": 28, "tier": "micro", "note_zh": "重在人体整体机能回到健康基线，需要时间和休息。", "note_en": "Gradual return to normal strength and health." },
+      { "word": "cure", "past": "cure", "zh_verb": "从根源上彻底治愈", "x": 92, "y": 88, "tier": "micro", "note_zh": "医学最高标准：病因被彻底清除，不再复发。", "note_en": "Complete medical eradication of the illness." }
+    ]
+  }
+}

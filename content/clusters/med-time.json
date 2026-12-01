@@ -1,0 +1,160 @@
+{
+  "id": "med-time",
+  "category": "FW",
+  "ru": "health",
+  "related_rus": ["work", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "for / since / until",
+    "phonetic": "/fɔːr · sɪns · ənˈtɪl/",
+    "zh": "病程与服药时间轴三剑客",
+    "en_gloss": "Three essential time hinges for telling a doctor how long symptoms lasted or when to stop.",
+    "zh_gloss": "看病必被问到的三大时间逻辑：持续了多久（**for**）、从哪天开始的（**since**）、要坚持到什么时候（**until**）。",
+    "example": {
+      "en": "I've had this cough since Monday, and the doctor told me to rest for five days.",
+      "zh": "我从周一就开始咳嗽，医生让我休息五天。"
+    }
+  },
+  "micros": [
+    {
+      "word": "for (three days / two weeks)",
+      "phonetic": "/fɔːr/",
+      "level": 2,
+      "zh": "for · 持续时长（一段长度）",
+      "tag": "后接“几天/几周” · 算总时长",
+      "en_gloss": "Measures the total duration of a symptom, rest, or prescription course.",
+      "zh_gloss": "只要后面跟的是“3 天、2 周、半小时”这种**时间长度**，一律用 for（Take this for seven days）。",
+      "when_to_use": "回答“疼了几天了”、按医嘱连吃几天药。",
+      "when_awkward": "后面接具体某一天或星期几（如“从周二开始”必须用 since）。",
+      "example": {
+        "en": "Ice the swollen ankle for fifteen minutes every two hours.",
+        "zh": "每隔两小时给肿胀的脚踝冰敷十五分钟。"
+      }
+    },
+    {
+      "word": "since (Tuesday / last night)",
+      "phonetic": "/sɪns/",
+      "level": 2,
+      "zh": "since · 起点至今（从某刻起一直持续）",
+      "tag": "后接“起点时间” · 配现在完成时",
+      "en_gloss": "Marks the exact starting point in the past when a symptom began and continues now.",
+      "zh_gloss": "只要后面跟的是“周二、昨晚、去年”这种**起点时刻**，一律用 since，且动词常用 have/has + 过去分词。",
+      "when_to_use": "告诉医生症状从哪天开始一直持续到现在。",
+      "when_awkward": "后面接“三天”（错误：since three days ❌ → 正确：for three days ✅）。",
+      "example": {
+        "en": "My throat has felt scratchy since Tuesday morning.",
+        "zh": "从周二早上起，我喉咙一直觉得干痒。"
+      }
+    },
+    {
+      "word": "until (the fever breaks / Friday)",
+      "phonetic": "/ənˈtɪl/",
+      "level": 2,
+      "zh": "until · 直到……为止（动作终点）",
+      "tag": "停药 / 复工 / 观察截止线",
+      "en_gloss": "Sets the clear endpoint or milestone when a treatment or rest period stops.",
+      "zh_gloss": "定下“什么时候可以停”的截止条件（Keep resting until the fever breaks 一直休息到退烧为止）。",
+      "when_to_use": "医嘱截止条件、隔离或静养到哪天为止。",
+      "when_awkward": "表达“截止到周五前必须交”（只做一次的截止时间用 by，持续状态用 until）。",
+      "example": {
+        "en": "Avoid heavy lifting until your back feels completely pain-free.",
+        "zh": "在背部完全不痛之前，不要提重物。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["doctor", "medicine", "illness"],
+    "SD": ["heal", "sick"],
+    "FW": ["health-prep", "if"],
+    "notes_zh": "2 分钟分清看病时间线：长度用 for，起点用 since，终点用 until；再也不把 since three days 说出口。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "在「门诊问诊」或「用药康复」场景下拨动时间开关——直观对比时长（for）、起点（since）与终点（until）。",
+    "prompt_en": "Flip between 'for' (duration), 'since' (start point), and 'until' (endpoint) in clinic and recovery timelines.",
+    "scenarios": [
+      {
+        "ru": "health",
+        "ru_zh": "门诊问诊 · 描述病程",
+        "clause_a_en": "Compare how each time word anchors the symptom:",
+        "clause_a_zh": "对比三个时间词如何锚定同一场不适：",
+        "switches": [
+          {
+            "word": "for",
+            "tier": "macro",
+            "clause_b_en": "I've had this dull headache for four days.",
+            "clause_b_zh": "我这种隐隐的头疼已经持续四天了（总时长）。",
+            "tilt": 0,
+            "relation_zh": "时间段长度（for + 几天）",
+            "relation_en": "Total Duration",
+            "nuance_zh": "回答“多久了？”时最常用，后面接数字+时间单位。",
+            "nuance_en": "Answers 'how long?' with a countable span."
+          },
+          {
+            "word": "since",
+            "tier": "micro",
+            "clause_b_en": "I've had this dull headache since Monday night.",
+            "clause_b_zh": "从周一晚上起，我就一直这样隐隐头疼（起点至今）。",
+            "tilt": -48,
+            "relation_zh": "起点锚定（since + 起始点）",
+            "relation_en": "Starting Point",
+            "nuance_zh": "把医生视线拉回“最初发病的那一刻”，后面跟具体日期/星期。",
+            "nuance_en": "Anchors when the symptom first started."
+          },
+          {
+            "word": "until",
+            "tier": "micro",
+            "clause_b_en": "Drink extra fluids until the headache fades away.",
+            "clause_b_zh": "多喝水，直到头疼完全消退为止（终点里程碑）。",
+            "tilt": 50,
+            "relation_zh": "终点截止（until + 结束条件）",
+            "relation_en": "Endpoint Milestone",
+            "nuance_zh": "把视线投向未来：一直坚持某个动作，直到终点条件触发。",
+            "nuance_en": "Looks forward to the exact moment you can stop."
+          }
+        ]
+      },
+      {
+        "ru": "medicine",
+        "ru_zh": "药房医嘱 · 服药与复出",
+        "clause_a_en": "Watch how the instruction changes with the hinge:",
+        "clause_a_zh": "看医嘱的起止条件如何随着功能词变化：",
+        "switches": [
+          {
+            "word": "for",
+            "tier": "macro",
+            "clause_b_en": "Take two tablets daily for five full days.",
+            "clause_b_zh": "每天两片，连续服用整整五天（固定疗程长度）。",
+            "tilt": 0,
+            "relation_zh": "固定疗程（for + 5 days）",
+            "relation_en": "Fixed Course",
+            "nuance_zh": "抗生素或疗程药最标准的用法：明确规定吃满几天。",
+            "nuance_en": "Standard prescription length."
+          },
+          {
+            "word": "until",
+            "tier": "micro",
+            "clause_b_en": "Keep taking the drops until the redness clears.",
+            "clause_b_zh": "继续滴眼药水，直到眼红消退为止（按症状停药）。",
+            "tilt": 52,
+            "relation_zh": "按状态停药（until + 消退）",
+            "relation_en": "Condition-Based Stop",
+            "nuance_zh": "不写死天数，而是用“症状消失”作为停止信号。",
+            "nuance_en": "Ties stopping directly to symptom recovery."
+          },
+          {
+            "word": "since",
+            "tier": "micro",
+            "clause_b_en": "The swelling has gone down steadily since yesterday.",
+            "clause_b_zh": "从昨天起，肿胀已经稳步消退了（好转起点）。",
+            "tilt": -46,
+            "relation_zh": "好转起点（since + 昨天）",
+            "relation_en": "Recovery Progress",
+            "nuance_zh": "复诊时向医生汇报“从某天开始好转”最地道。",
+            "nuance_en": "Great for reporting improvement since a follow-up point."
+          }
+        ]
+      }
+    ]
+  }
+}
