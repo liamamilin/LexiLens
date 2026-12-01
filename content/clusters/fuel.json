@@ -63,8 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["money", "waste"],
-    "FW": ["but"],
+    "RU": ["power", "water-res", "money", "waste"],
+    "SD": ["mine", "generate", "consume"],
+    "FW": ["res-prep", "res-how"],
+    "Others": ["run-out-of"],
     "notes_zh": "能源词汇按「供应链位置」缩放：energy（总能源）→ fuel（燃料）→ crude（原油）→ reserve（战略储量）。"
   },
   "toy": {

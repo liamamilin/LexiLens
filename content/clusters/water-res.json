@@ -1,0 +1,138 @@
+{
+  "id": "water-res",
+  "category": "RU",
+  "ru": "resources",
+  "related_rus": ["environment", "agriculture"],
+  "status": "evergreen",
+  "macro": {
+    "word": "water",
+    "phonetic": "/ˈwɔːtər/",
+    "zh": "水 / 水资源（大词 · 淡水锚点）",
+    "en_gloss": "The essential liquid resource — covers drinking water, rivers, irrigation, and household supply.",
+    "zh_gloss": "人类最离不开的“水”大词；但从水龙头流出的自来水、城市蓄水水库、地下水到深层岩石含水层，英文各有精准名称。",
+    "example": {
+      "en": "Clean fresh water is the foundation of every city and farm.",
+      "zh": "洁净的淡水是每座城市与农场的根基。"
+    }
+  },
+  "micros": [
+    {
+      "word": "tap water",
+      "phonetic": "/tæp ˈwɔːtər/",
+      "level": 2,
+      "zh": "自来水（水龙头直出）",
+      "tag": "生活终端 · 对比 bottled water",
+      "en_gloss": "Water piped straight to a kitchen or bathroom faucet, treated for household use.",
+      "zh_gloss": "餐厅里服务员常问 **Tap or sparkling?**（喝普通自来水还是气泡水？），就是指市政管网接进水龙头的平价饮用/生活水。",
+      "when_to_use": "餐厅点免费水、对比自来水与瓶装水、聊市政供水安全。",
+      "when_awkward": "形容高山冰川融水汇成的野生溪流。",
+      "example": {
+        "en": "Carrying a reusable bottle saves money when local tap water is safe to drink.",
+        "zh": "当当地自来水可以安全直饮时，自带水壶能省下不少钱。"
+      }
+    },
+    {
+      "word": "reservoir",
+      "phonetic": "/ˈrezərvwɑːr/",
+      "level": 2,
+      "zh": "水库 / 蓄水池",
+      "tag": "人工拦蓄 · 城市水缸",
+      "en_gloss": "A large artificial or natural lake used to store fresh water for a city or valley.",
+      "zh_gloss": "注意读音 **/ˈrezərvwɑːr/**！筑坝拦起来的整座城市“大水缸”，保证旱季也有水喝（也可比喻“知识的宝库”）。",
+      "when_to_use": "报道城市水库水位告急、周末去水库边徒步。",
+      "when_awkward": "指厨房水池里盛的一碗水。",
+      "example": {
+        "en": "Winter snowmelt refilled the mountain reservoir to ninety percent capacity.",
+        "zh": "冬季融雪把山区水库重新蓄满到了百分之九十的库容。"
+      }
+    },
+    {
+      "word": "groundwater",
+      "phonetic": "/ˈɡraʊndwɔːtər/",
+      "level": 2,
+      "zh": "地下水",
+      "tag": "埋在地下 · 井水与泉水来源",
+      "en_gloss": "Water held underground in soil pores and rock crevices, tapped by wells and springs.",
+      "zh_gloss": "看不见的地下隐形水库：农村打井抽的、庄稼根系喝的、地下渗漏污染担心的都是 groundwater。",
+      "when_to_use": "讨论打井灌溉、地下水超采或土壤防渗保护。",
+      "when_awkward": "形容雨水刚打湿的柏油马路表面积水。",
+      "example": {
+        "en": "Permeable sidewalks let rain soak back down to recharge groundwater.",
+        "zh": "透水人行道让雨水渗回地下，补充地下水。"
+      }
+    },
+    {
+      "word": "aquifer",
+      "phonetic": "/ˈækwɪfər/",
+      "level": 3,
+      "zh": "地下含水层（地质储水岩层）",
+      "tag": "深层地质 · 千年才蓄满",
+      "en_gloss": "A deep underground layer of water-bearing permeable rock or gravel that supplies wells.",
+      "zh_gloss": "比 groundwater 更偏地质学：储存在深层砂砾或多孔岩层里的巨大“地下海绵”，一旦抽干往往需要几百年才能重新渗满。",
+      "when_to_use": "阅读农业灌溉危机、深层水资源可持续性报道。",
+      "when_awkward": "日常口语问朋友“杯子里还有水吗”。",
+      "example": {
+        "en": "Farmers across the dry plains depend heavily on the ancient Ogallala aquifer.",
+        "zh": "干旱平原上的农民高度依赖古老的奥加拉拉含水层。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fuel", "power"],
+    "SD": ["consume", "generate", "mine"],
+    "FW": ["res-prep", "res-how"],
+    "Others": ["run-out-of"],
+    "notes_zh": "顺着水资源供应链往下潜：水龙头里叫 tap water，地上水缸叫 reservoir，浅层地下叫 groundwater，深层储水岩层叫 aquifer。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头顺着水龙头往下追踪水源：从「自来水（tap water）」「水（water）」一路下潜到「蓄水水库（reservoir）」与深层「含水层（aquifer）」。",
+    "prompt_en": "Slide from the kitchen faucet down to Earth's reserves: 'tap water', 'water', 'reservoir', and 'aquifer'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "tap water",
+        "zh": "自来水（厨房水龙头）",
+        "zoom": "0.5× 生活终端",
+        "sentence_en": "Filtering cold tap water at home eliminates hundreds of plastic bottles a year.",
+        "sentence_zh": "在家里过滤冰凉的自来水，每年能省下数百个塑料水瓶。",
+        "zoom_note_zh": "离人类最近的一端：拧开龙头就能用。",
+        "zoom_note_en": "Household endpoint — treated and piped to your sink."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "water",
+        "zh": "水（通用大词）",
+        "zoom": "1× 日常锚点",
+        "sentence_en": "Every community needs affordable access to clean drinking water.",
+        "sentence_zh": "每个社区都需要负担得起的洁净饮用水。",
+        "zoom_note_zh": "最通用的核心词，涵盖所有形态与用途。",
+        "zoom_note_en": "Universal anchor for life's essential liquid."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "reservoir",
+        "zh": "城市水库（地表蓄水）",
+        "zoom": "3× 流域水缸",
+        "sentence_en": "A single mountain reservoir supplies drinking water to two million residents.",
+        "sentence_zh": "一座高山水库就能为两百万居民供应饮用水。",
+        "zoom_note_zh": "放大到市政供水尺度：看得见的地表大水缸。",
+        "zoom_note_en": "Municipal surface storage behind a dam or basin."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "aquifer",
+        "zh": "深层含水层（地质储水层）",
+        "zoom": "10× 深地岩层",
+        "sentence_en": "Deep wells pump ancient water from a limestone aquifer three hundred feet down.",
+        "sentence_zh": "深水井从地下三百英尺深的石灰岩含水层中抽取远古地下水。",
+        "zoom_note_zh": "最深地质尺度：千年积攒下来的地下岩石储水海绵。",
+        "zoom_note_en": "Deep underground rock sponge holding ancient water."
+      }
+    ]
+  }
+}

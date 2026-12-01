@@ -1,0 +1,107 @@
+{
+  "id": "consume",
+  "category": "SD",
+  "ru": "resources",
+  "related_rus": ["economy", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "consume",
+    "phonetic": "/kənˈsuːm/",
+    "zh": "消耗 / 消费（大词 · 用能锚点）",
+    "en_gloss": "To use up fuel, electricity, water, or time — slightly more formal and quantitative than 'use'.",
+    "zh_gloss": "比普通 use 更精确的“消耗”大词（consumer 消费者）：算电表度数、汽车油耗、数据中心耗电量全都用 consume。",
+    "example": {
+      "en": "Older refrigerators can consume twice as much electricity as modern models.",
+      "zh": "老式冰箱消耗的电量可能是新款机型的一倍。"
+    }
+  },
+  "micros": [
+    {
+      "word": "burn",
+      "phonetic": "/bɜːrn/",
+      "level": 2,
+      "zh": "燃烧耗尽（燃料/卡路里）",
+      "tag": "直接烧掉 · 不可逆转",
+      "en_gloss": "To consume coal, gas, wood, or calories rapidly by combustion.",
+      "zh_gloss": "既指汽车“烧油”（burn fuel）、电厂“烧煤”（burn coal），也指运动时“燃烧卡路里”（burn calories）或烧钱烧跑道。",
+      "when_to_use": "讨论化石燃料燃烧排碳、发动机油耗。",
+      "when_awkward": "形容太阳能板或水电站发电（它们不烧东西，用 generate）。",
+      "example": {
+        "en": "Idling in traffic burns fuel without moving you an inch.",
+        "zh": "堵车时原地怠速光烧油，车却一英寸也没往前挪。"
+      }
+    },
+    {
+      "word": "waste",
+      "phonetic": "/weɪst/",
+      "level": 2,
+      "zh": "白白浪费（毫无产出地耗掉）",
+      "tag": "负面警醒 · 人走灯不灭",
+      "en_gloss": "To use up water, power, or food carelessly without getting real value in return.",
+      "zh_gloss": "不是正常使用，而是空开着暖气却开着窗、水龙头滴水一整晚——白白糟蹋资源。",
+      "when_to_use": "提醒关灯省电、批评低效漏损。",
+      "when_awkward": "形容医院手术室全天候开着照明灯保障安全（那是必要消耗，不是 waste）。",
+      "example": {
+        "en": "Poorly insulated attics waste up to a third of a home's winter heat.",
+        "zh": "隔热不良的阁楼会白白浪费掉家里高达三分之一的冬季暖气。"
+      }
+    },
+    {
+      "word": "conserve",
+      "phonetic": "/kənˈsɜːrv/",
+      "level": 2,
+      "zh": "节约省用（有意识控制）",
+      "tag": "细水长流 · 主动节流",
+      "en_gloss": "To cut unnecessary usage deliberately so water, battery, or fuel stretches further.",
+      "zh_gloss": "和 waste 正好相反：手机剩 10% 电开启省电模式（conserve battery）、旱季全城主动节水（conserve water）。",
+      "when_to_use": "省电模式、倡议全员节约水电。",
+      "when_awkward": "开着大排量越野车在空地原地轰油门。",
+      "example": {
+        "en": "Dimming your screen brightness helps conserve laptop battery on long flights.",
+        "zh": "调暗屏幕亮度有助于在长途飞行中节省笔记本电脑电量。"
+      }
+    },
+    {
+      "word": "ration",
+      "phonetic": "/ˈræʃən/",
+      "level": 3,
+      "zh": "定量配给 / 限额分配",
+      "tag": "紧缺管制 · 按人头划定上限",
+      "en_gloss": "To strictly limit each household or user to a fixed allowance during a severe shortage.",
+      "zh_gloss": "比主动节约（conserve）更硬核：当水库或燃料库存见底时，政府或探险队不得不下令“每人每天限领两升水”（water rationing）。",
+      "when_to_use": "严重干旱限水配给、战时或极地探险定量分配燃料与口粮。",
+      "when_awkward": "平时去超市随心所欲买十瓶矿泉水。",
+      "example": {
+        "en": "During the severe dry spell, towns had to ration lawn watering to once a week.",
+        "zh": "在严重干旱期，各城镇不得不限额配给草坪浇水，每周仅限一次。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["power", "fuel", "water-res"],
+    "SD": ["generate", "mine", "protect-env"],
+    "FW": ["res-prep", "res-how"],
+    "Others": ["run-out-of"],
+    "notes_zh": "用掉资源的五种姿势：白白糟蹋叫 waste，直接烧掉叫 burn，常规耗用叫 consume，主动省着用叫 conserve，见底硬性限额叫 ration。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「挥霍损耗 ↔ 节流配给」与「日常随性 ↔ 剧烈/硬性管制」坐标上，定位资源消耗的 5 个关键动词。",
+    "prompt_en": "Map consumption verbs across stewardship (waste vs. conserve/ration) and intensity.",
+    "axes": {
+      "x_low_zh": "挥霍 / 燃烧 · Waste & Burn",
+      "x_high_zh": "节约 / 配给 · Save & Ration",
+      "y_low_zh": "日常常规 · Routine",
+      "y_high_zh": "剧烈 / 硬性管制 · Extreme or Strict"
+    },
+    "template_en": "Depending on supply, cities either {verb} their fuel reserves.",
+    "template_zh": "视供应情况而定，城市要么会{zh_verb}它们的燃料储备。",
+    "points": [
+      { "word": "waste", "past": "waste", "zh_verb": "因为管网漏损而白白浪费", "x": 14, "y": 42, "tier": "micro", "note_zh": "零回报损耗：没有产生应有价值。", "note_en": "Careless loss with zero useful return." },
+      { "word": "burn", "past": "burn", "zh_verb": "快速燃烧耗尽", "x": 22, "y": 84, "tier": "micro", "note_zh": "猛烈消耗：直接点燃烧成热能与尾气。", "note_en": "Rapid, irreversible combustion." },
+      { "word": "consume", "past": "consume", "zh_verb": "按需正常消耗（通用）", "x": 52, "y": 48, "tier": "macro", "note_zh": "中性计量词：统计电表与油耗的标准动词。", "note_en": "Neutral quantitative term for usage." },
+      { "word": "conserve", "past": "conserve", "zh_verb": "主动节流省着用", "x": 82, "y": 24, "tier": "micro", "note_zh": "自觉省用：降低不必要消耗，延长使用时间。", "note_en": "Voluntary smart savings to stretch supply." },
+      { "word": "ration", "past": "ration", "zh_verb": "在紧缺时严格定量配给", "x": 90, "y": 88, "tier": "micro", "note_zh": "危机管制：硬性规定每户最高限额。", "note_en": "Strict emergency cap when supplies run dangerously low." }
+    ]
+  }
+}

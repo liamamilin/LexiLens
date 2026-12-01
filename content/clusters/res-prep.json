@@ -1,0 +1,131 @@
+{
+  "id": "res-prep",
+  "category": "FW",
+  "ru": "resources",
+  "related_rus": ["environment", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "from / by / off / out of",
+    "phonetic": "/frʌm · baɪ · ɔːf · aʊt əv/",
+    "zh": "能源与材料四大介词骨架",
+    "en_gloss": "Four key resource prepositions: made from oil, powered by solar, off the grid, run out of fuel.",
+    "zh_gloss": "写科普或聊新能源必用的四个介词：**from** 标材料来源（made from recycled aluminum），**by** 标驱动动力（powered by wind），**off** 表脱离电网（off the grid），**out of** 表耗尽（out of gas / water）。",
+    "example": {
+      "en": "Cabin lights powered by energy from rooftop panels stay bright even when you live off the grid and never run out of fuel.",
+      "zh": "由屋顶光伏板提供能源的小屋灯光，哪怕在脱离公共电网、绝不缺燃料的野外也能明亮如昼。"
+    }
+  },
+  "micros": [
+    {
+      "word": "from (raw source)",
+      "phonetic": "/frʌm/",
+      "level": 2,
+      "zh": "from · 由（原材料/能源）转化而来",
+      "tag": "made from · 看不出原样的化学变化",
+      "en_gloss": "Points to the raw source material when it is transformed ('plastic made from corn', 'power from tides').",
+      "zh_gloss": "经典语法区分：木头做桌子还能看见木纹用 **made of**；原油提炼成塑料、沙子炼成硅芯片已经彻底变身，必须用 **made from**！",
+      "when_to_use": "塑料由石油制成、纸由再生纸浆制成、电来自水力。",
+      "when_awkward": "指驱动机器运转的动力方式（用 powered by ✅）。",
+      "example": {
+        "en": "These running shoes feature soles made partly from recycled ocean rubber.",
+        "zh": "这双跑鞋的鞋底部分由回收海洋橡胶制成。"
+      }
+    },
+    {
+      "word": "powered by",
+      "phonetic": "/ˈpaʊərd baɪ/",
+      "level": 2,
+      "zh": "by · 由（某动力/能源）驱动",
+      "tag": "powered by · fueled by",
+      "en_gloss": "Names the energy source driving an engine, bus, or server ('powered by solar', 'driven by steam').",
+      "zh_gloss": "产品背面和电动车车身最酷的标签：**Powered by 100% renewable energy**（100% 由可再生能源驱动）。",
+      "when_to_use": "介绍电动车电池驱动、数据中心全绿电驱动。",
+      "when_awkward": "把“这瓶水没水了”说成 out by water ❌（耗尽用 out of ✅）。",
+      "example": {
+        "en": "Every ferry in the fjord is now powered by quiet lithium batteries.",
+        "zh": "峡湾里的每一艘渡轮如今都由安静的锂电池驱动。"
+      }
+    },
+    {
+      "word": "off / out of",
+      "phonetic": "/ɔːf · aʊt əv/",
+      "level": 2,
+      "zh": "off（脱离电网）& out of（耗尽见底）",
+      "tag": "off the grid · out of gas",
+      "en_gloss": "'Off' means disconnected from central supply ('off the grid'); 'out of' means empty ('out of fuel').",
+      "zh_gloss": "两个超实用状态块：**off the grid**（不接市政电网、靠自发太阳能自给自足），**out of gas / out of battery**（没油了/没电了）。",
+      "when_to_use": "露营木屋自给自足、手机或汽车电量耗尽。",
+      "when_awkward": "说“电灯正在开着”（开着是 on，断掉脱离才是 off）。",
+      "example": {
+        "en": "Don't drive past the last desert station if you're nearly out of fuel.",
+        "zh": "如果快没油了，千万别错过沙漠里最后一个加油站。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fuel", "power", "water-res"],
+    "SD": ["mine", "generate", "consume"],
+    "FW": ["res-how"],
+    "Others": ["run-out-of"],
+    "notes_zh": "资源介词不混淆：原料变身用 made from，动力驱动用 powered by，脱离电网用 off the grid，耗尽见底用 out of。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动资源介词开关，分清“原料来源（from）”“动力驱动（by）”“脱离电网（off）”和“耗尽见底（out of）”。",
+    "prompt_en": "Flip between 'from', 'by', 'off', and 'out of' to nail resource and energy collocations.",
+    "scenarios": [
+      {
+        "ru": "resources",
+        "ru_zh": "能源与材料 · 四大介词块",
+        "clause_a_en": "Pick the preposition that matches the energy link:",
+        "clause_a_zh": "看清句子表达的是材料来源、驱动方式、脱离还是耗尽：",
+        "switches": [
+          {
+            "word": "from",
+            "tier": "macro",
+            "clause_b_en": "Glass bottles can be melted and made from old jars again and again.",
+            "clause_b_zh": "玻璃瓶可以熔化后反复由旧罐子再造而成（变身原料用 made from）。",
+            "tilt": -40,
+            "relation_zh": "原料转化来源（made from）",
+            "relation_en": "Transformed Source",
+            "nuance_zh": "原材料经过加工已看不出原样时用 from。",
+            "nuance_en": "Raw material transformed into a new product."
+          },
+          {
+            "word": "by",
+            "tier": "micro",
+            "clause_b_en": "The mountain weather station is powered by two wind turbines and a battery bank.",
+            "clause_b_zh": "这座高山气象站由两台风力涡轮机和一组蓄电池驱动（powered by）。",
+            "tilt": -10,
+            "relation_zh": "动力驱动（powered by）",
+            "relation_en": "Energy Driver",
+            "nuance_zh": "被动语态标出能量来源：powered by / fueled by。",
+            "nuance_en": "Standard passive marker for what runs a machine."
+          },
+          {
+            "word": "off",
+            "tier": "micro",
+            "clause_b_en": "With rainwater barrels and roof panels, their cabin runs completely off the grid.",
+            "clause_b_zh": "靠着雨水收集桶和屋顶光伏板，他们的小木屋完全脱离公共电网独立运转。",
+            "tilt": 25,
+            "relation_zh": "脱离外部管网（off the grid）",
+            "relation_en": "Self-Reliant Disconnect",
+            "nuance_zh": "流行生活方式词：不接外部水电网，自给自足。",
+            "nuance_en": "Disconnected from public utilities by choice."
+          },
+          {
+            "word": "out of",
+            "tier": "micro",
+            "clause_b_en": "Keep a spare charger packed so your GPS never runs out of power on the trail.",
+            "clause_b_zh": "包里备个充电宝，这样导航在山路上才不会耗尽电量。",
+            "tilt": 55,
+            "relation_zh": "库存耗尽（out of power/fuel）",
+            "relation_en": "Empty Reserve",
+            "nuance_zh": "表示储备彻底归零，必须立刻补给。",
+            "nuance_en": "Zero supply left — tank or battery is empty."
+          }
+        ]
+      }
+    ]
+  }
+}

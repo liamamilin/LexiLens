@@ -1,0 +1,146 @@
+{
+  "id": "res-how",
+  "category": "FW",
+  "ru": "resources",
+  "related_rus": ["economy", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "limited",
+    "phonetic": "/ˈlɪmɪtɪd/",
+    "zh": "有限的（大词 · 资源约束锚点）",
+    "en_gloss": "Not endless — the basic word for supplies that have a ceiling.",
+    "zh_gloss": "谈资源约束最基础的大词；但经济与地质报告里，稀缺（scarce）、充裕（abundant）、终将耗尽（finite）和未经加工（raw）各有精确侧重。",
+    "example": {
+      "en": "Freshwater is a limited resource that every valley must share.",
+      "zh": "淡水是一种有限的资源，每座山谷都必须共同珍惜。"
+    }
+  },
+  "micros": [
+    {
+      "word": "scarce",
+      "phonetic": "/skers/",
+      "level": 2,
+      "zh": "稀缺的 / 供不应求的",
+      "tag": "经济学起点 · 想要的人多、货少",
+      "en_gloss": "Hard to find or not nearly enough to meet current demand.",
+      "zh_gloss": "不只是“有上限”，而是“眼前已经不够分了、抢不到”（名词 scarcity 稀缺性，是整个经济学的第一前提）。",
+      "when_to_use": "旱季淡水稀缺、芯片关键稀有金属紧缺。",
+      "when_awkward": "形容阳光和海风这种取之不竭的东西。",
+      "example": {
+        "en": "Clean drinking water grows scarce during long desert summers.",
+        "zh": "在漫长的沙漠夏季，洁净饮用水变得格外稀缺。"
+      }
+    },
+    {
+      "word": "abundant",
+      "phonetic": "/əˈbʌndənt/",
+      "level": 2,
+      "zh": "丰沛的 / 取之不尽的",
+      "tag": "scarce 的反义 · 绰绰有余",
+      "en_gloss": "Existing in large, generous quantities — more than enough for everyone.",
+      "zh_gloss": "阳光之于撒哈拉、水电之于多雨峡湾：数量极其充沛、完全不用抠着算（abundance 丰盛充裕）。",
+      "when_to_use": "夸赞某地太阳能或水力资源极其丰富。",
+      "when_awkward": "形容快要枯竭的稀缺矿产。",
+      "example": {
+        "en": "Iceland enjoys abundant geothermal heat right beneath its volcanic soil.",
+        "zh": "冰岛的火山土壤下方拥有极其丰沛的地热能。"
+      }
+    },
+    {
+      "word": "finite",
+      "phonetic": "/ˈfaɪnaɪt/",
+      "level": 3,
+      "zh": "有限终将耗尽的（地球物理上限）",
+      "tag": "不可无限再生 · 对比 infinite",
+      "en_gloss": "Strictly bounded in total quantity on Earth — once burned or used up, no more is made quickly.",
+      "zh_gloss": "比 limited 更具哲学和科学分量：地球上的石油、磷矿、铜矿总量是一个固定数字（finite planet 有限的星球），总有挖完的一天。",
+      "when_to_use": "讨论化石能源不可再生、地球资源承载力极限。",
+      "when_awkward": "形容一家餐厅今晚限量供应二十份蛋糕（小事用 limited ✅）。",
+      "example": {
+        "en": "Phosphorus used in farm fertilizer is a finite mineral mined from ancient rock.",
+        "zh": "农业化肥用的磷是从古老岩层中开采的有限矿物。"
+      }
+    },
+    {
+      "word": "raw",
+      "phonetic": "/rɔː/",
+      "level": 2,
+      "zh": "未经加工的 / 原始的（原材料）",
+      "tag": "raw materials · 刚出地底",
+      "en_gloss": "In its natural, unprocessed state before refining or manufacturing.",
+      "zh_gloss": "不止指“生肉生鱼片”！工业与经济里最常说 **raw materials**（原材料）和 **raw data**（原始数据）。",
+      "when_to_use": "供应链讨论原材料涨价、原木、原油、未清洗数据。",
+      "when_awkward": "形容已经精炼包装好摆在货架上的成品手机。",
+      "example": {
+        "en": "Recycling aluminum saves ninety-five percent of the energy needed to process raw ore.",
+        "zh": "回收铝材比冶炼原始铝矿石节省了百分之九十五的能源。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fuel", "power", "water-res"],
+    "SD": ["mine", "generate", "consume"],
+    "FW": ["res-prep"],
+    "Others": ["run-out-of"],
+    "notes_zh": "资源禀赋四大定调词：眼前不够分叫 scarce，绰绰有余叫 abundant，地球总量有尽头叫 finite，未加工初态叫 raw。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动资源禀赋开关，分清“眼前稀缺（scarce）”“充沛丰裕（abundant）”“总量有限（finite）”和“未加工原态（raw）”。",
+    "prompt_en": "Flip between 'scarce', 'abundant', 'finite', and 'raw' to describe resource supply accurately.",
+    "scenarios": [
+      {
+        "ru": "resources",
+        "ru_zh": "资源禀赋 · 四种状态定性",
+        "clause_a_en": "Select the adjective that matches the resource's real condition:",
+        "clause_a_zh": "看清你想描述的是供不应求、充沛富余、物理极限还是原始形态：",
+        "switches": [
+          {
+            "word": "scarce",
+            "tier": "micro",
+            "clause_b_en": "Rare-earth metals grow scarce whenever factory demand spikes suddenly.",
+            "clause_b_zh": "每当工厂需求突然飙升时，稀土金属就会变得供不应求（稀缺）。",
+            "tilt": -45,
+            "relation_zh": "供不应求（scarce）",
+            "relation_en": "Short Supply",
+            "nuance_zh": "强调当下的供需缺口：不够分、抢不到。",
+            "nuance_en": "Not enough available to meet immediate demand."
+          },
+          {
+            "word": "abundant",
+            "tier": "micro",
+            "clause_b_en": "Fast mountain rivers give Norway abundant, low-cost hydroelectric power.",
+            "clause_b_zh": "湍急的高山河流赋予了挪威丰沛且低廉的水力发电。",
+            "tilt": -12,
+            "relation_zh": "极度丰沛（abundant）",
+            "relation_en": "Plentiful",
+            "nuance_zh": "scarce 的直接反义词：富余到用不完。",
+            "nuance_en": "Generous supply — far more than needed."
+          },
+          {
+            "word": "finite",
+            "tier": "micro",
+            "clause_b_en": "Fossil fuels are finite reserves formed over millions of prehistoric years.",
+            "clause_b_zh": "化石燃料是历经数百万史前岁月形成的有限存量（不可再生）。",
+            "tilt": 25,
+            "relation_zh": "物理上限（finite）",
+            "relation_en": "Bounded Total",
+            "nuance_zh": "科学视角：哪怕现在够用，总存量终究有尽头。",
+            "nuance_en": "Strictly limited total supply on Earth."
+          },
+          {
+            "word": "raw",
+            "tier": "micro",
+            "clause_b_en": "Ships haul raw iron ore across the lake to steel mills on the south shore.",
+            "clause_b_zh": "货船把未经加工的原始铁矿石运过湖面，送到南岸的钢厂。",
+            "tilt": 55,
+            "relation_zh": "未加工原态（raw）",
+            "relation_en": "Unprocessed State",
+            "nuance_zh": "只描述“还没被提纯加工过”，高频搭配 raw materials。",
+            "nuance_en": "Natural state prior to refining or manufacturing."
+          }
+        ]
+      }
+    ]
+  }
+}

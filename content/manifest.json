@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 211,
+  "total_clusters": 219,
   "total_rus": 25,
   "clusters": [
     {
@@ -472,6 +472,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "power",
+      "file": "power.json",
+      "category": "RU",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "power",
+      "toy": "context-mixer"
+    },
+    {
       "id": "price",
       "file": "price.json",
       "category": "RU",
@@ -652,6 +661,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "water-res",
+      "file": "water-res.json",
+      "category": "RU",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "water",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "wind",
       "file": "wind.json",
       "category": "RU",
@@ -776,6 +794,15 @@
       "status": "evergreen",
       "macro": "commute",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "consume",
+      "file": "consume.json",
+      "category": "SD",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "consume",
+      "toy": "direction-compass"
     },
     {
       "id": "cook",
@@ -931,6 +958,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "generate",
+      "file": "generate.json",
+      "category": "SD",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "generate",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "grow-crop",
       "file": "grow-crop.json",
       "category": "SD",
@@ -1054,6 +1090,15 @@
       "ru": "relationships",
       "status": "evergreen",
       "macro": "meet",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "mine",
+      "file": "mine.json",
+      "category": "SD",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "mine",
       "toy": "direction-compass"
     },
     {
@@ -1624,6 +1669,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "res-how",
+      "file": "res-how.json",
+      "category": "FW",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "limited",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "res-prep",
+      "file": "res-prep.json",
+      "category": "FW",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "from / by / off / out of",
+      "toy": "logic-switch"
+    },
+    {
       "id": "say-tell",
       "file": "say-tell.json",
       "category": "FW",
@@ -1855,6 +1918,15 @@
       "ru": "city",
       "status": "evergreen",
       "macro": "near",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "run-out-of",
+      "file": "run-out-of.json",
+      "category": "Others",
+      "ru": "resources",
+      "status": "evergreen",
+      "macro": "shortage",
       "toy": "context-mixer"
     },
     {

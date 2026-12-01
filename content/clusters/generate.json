@@ -1,0 +1,123 @@
+{
+  "id": "generate",
+  "category": "SD",
+  "ru": "resources",
+  "related_rus": ["technology", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "generate",
+    "phonetic": "/ˈdʒenəreɪt/",
+    "zh": "发电 / 产生（能量）（大词 · 供能锚点）",
+    "en_gloss": "The standard verb for producing electricity, heat, or power (and metaphorically 'generate ideas').",
+    "zh_gloss": "能源和工程领域最标准的“发电/产热”动词（不用 make electricity ❌，要用 **generate electricity** ✅！发电机就叫 generator）。",
+    "example": {
+      "en": "One modern offshore turbine can generate enough power for a small town.",
+      "zh": "一台现代海上风力涡轮机就能为一个小镇发电供能。"
+    }
+  },
+  "micros": [
+    {
+      "word": "harness",
+      "phonetic": "/ˈhɑːrnɪs/",
+      "level": 3,
+      "zh": "驯服利用（自然能量）",
+      "tag": "给烈马套上缰绳 · 捕获风光电潮",
+      "en_gloss": "To capture and put a wild natural force — wind, sunlight, tides, or rivers — to useful work.",
+      "zh_gloss": "原意是“给马套上马具”，引申为人类用精巧工程把狂野的风、浪、阳光“驯服”并转化为可用能源（harness solar energy）。",
+      "when_to_use": "描述人类利用潮汐能、风能、地热能等自然伟力。",
+      "when_awkward": "把插上充电器给手机充电说成 harness electricity ❌。",
+      "example": {
+        "en": "Tidal dams harness powerful ocean currents twice every day.",
+        "zh": "潮汐大坝每天两次捕获并利用澎湃的海流发电。"
+      }
+    },
+    {
+      "word": "store",
+      "phonetic": "/stɔːr/",
+      "level": 2,
+      "zh": "储存（电能/备用能量）",
+      "tag": "削峰填谷 · 电池储能核心",
+      "en_gloss": "To hold excess electricity or heat in batteries, pumped water, or tanks for later use.",
+      "zh_gloss": "光伏中午发太多用不完怎么办？存进大型锂电池或抽水蓄能水库（energy storage 储能），晚上再放出来！",
+      "when_to_use": "讨论新能源配储、电池储能电站、夜间用电高峰调度。",
+      "when_awkward": "描述发电厂正在把煤烧成蒸汽的瞬间动作。",
+      "example": {
+        "en": "Grid-scale batteries store noon sunshine to light up evening kitchens.",
+        "zh": "电网级电池把正午的阳光储存起来，用来点亮夜晚的厨房。"
+      }
+    },
+    {
+      "word": "transmit",
+      "phonetic": "/trænzˈmɪt/",
+      "level": 2,
+      "zh": "远距离输送（高压输电）",
+      "tag": "特高压电网 · 西电东送",
+      "en_gloss": "To send electricity, signals, or heat over long distances through cables or lines.",
+      "zh_gloss": "戈壁滩上发出的绿电，怎么送到两千公里外的沿海城市？靠高压输电塔把电远距离“输送”过去（transmission line 输电线）。",
+      "when_to_use": "报道特高压跨区输电、无线电信号传输。",
+      "when_awkward": "拎着一桶汽油走路送给邻居（实体搬运用 carry / deliver）。",
+      "example": {
+        "en": "High-voltage lines transmit clean hydro power hundreds of miles to coastal cities.",
+        "zh": "高压输电线把清洁水电输送到数百英里外的沿海城市。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["power", "fuel", "water-res"],
+    "SD": ["consume", "mine"],
+    "FW": ["res-prep", "res-how"],
+    "Others": ["run-out-of"],
+    "notes_zh": "清洁电力从天上到插座的四步曲：捕获自然力叫 harness，转化出电能叫 generate，电池存起来叫 store，高压送到千家万户叫 transmit。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头走完一度电的旅程：「捕获自然力（harness）」「发电（generate）」「储能（store）」与「远距离输电（transmit）」。",
+    "prompt_en": "Slide through the clean-power chain: 'harness', 'generate', 'store', and 'transmit'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "harness",
+        "zh": "捕获自然力（风/光/潮汐）",
+        "zoom": "0.5× 源头捕获",
+        "sentence_en": "Curved mirrors harness fierce desert sunlight onto a central heat tower.",
+        "sentence_zh": "曲面定日镜把炽烈的沙漠阳光汇聚捕获到中央集热塔上。",
+        "zoom_note_zh": "第一环节：把狂野分散的自然能量收拢起来。",
+        "zoom_note_en": "Captures raw natural forces before conversion."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "generate",
+        "zh": "发电产生（能量转化）",
+        "zoom": "1× 核心产出",
+        "sentence_en": "Spinning steam turbines generate steady alternating current for the grid.",
+        "sentence_zh": "高速旋转的蒸汽涡轮机为电网稳定发电。",
+        "zoom_note_zh": "能量转化核心：把热能、风能或水势变成电能。",
+        "zoom_note_en": "Converts motion or heat into electrical power."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "store",
+        "zh": "电池储能（削峰填谷）",
+        "zoom": "3× 缓冲蓄水池",
+        "sentence_en": "Pumped-hydro stations store spare night wind by lifting water uphill.",
+        "sentence_zh": "抽水蓄能电站通过把水抽上山顶来储存夜间富余的风电。",
+        "zoom_note_zh": "时间搬运工：把用不完的电存着留给晚高峰。",
+        "zoom_note_en": "Saves surplus energy for peak evening demand."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "transmit",
+        "zh": "远距离输电（送到城市）",
+        "zoom": "10× 跨区电网",
+        "sentence_en": "Upgraded copper cables transmit power across mountain passes with minimal loss.",
+        "sentence_zh": "升级后的铜芯电缆以极低损耗跨过山口输送电力。",
+        "zoom_note_zh": "空间搬运工：把偏远电站的电送进城市插座。",
+        "zoom_note_en": "Delivers electricity across vast distances to users."
+      }
+    ]
+  }
+}

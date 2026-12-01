@@ -1,0 +1,172 @@
+{
+  "id": "run-out-of",
+  "category": "Others",
+  "ru": "resources",
+  "related_rus": ["daily-life", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "shortage",
+    "phonetic": "/ˈʃɔːrtɪdʒ/",
+    "zh": "短缺（大词 · 资源危机锚点）",
+    "en_gloss": "A situation where there is not enough of something needed (water shortage, chip shortage).",
+    "zh_gloss": "新闻里最标准的“短缺”大词；但在真实生活和工程对话里，快没电了、动用储备、大停电和靠自己自给自足都有更鲜活的短语。",
+    "example": {
+      "en": "A global copper shortage slowed down grid upgrades last year.",
+      "zh": "去年全球铜矿短缺放慢了电网升级的步伐。"
+    }
+  },
+  "micros": [
+    {
+      "word": "run out of",
+      "phonetic": "/rʌn aʊt əv/",
+      "level": 2,
+      "zh": "用光 / 耗尽（油/电/时间/耐心）",
+      "tag": "人作主语 · 极其高频",
+      "en_gloss": "To use up the entire supply of something until none is left ('We ran out of gas').",
+      "zh_gloss": "千万注意主语是谁：**We ran out of gas**（我们把油用光了）或 **Gas is running out**（油快耗尽了），比 say we have no gas 地道十倍！",
+      "when_to_use": "手机快没电、咖啡豆用光、时间快不够用。",
+      "when_awkward": "把“我们时间用完了”说成 our time ran out of ❌（正确是 we ran out of time ✅）。",
+      "example": {
+        "en": "My e-bike ran out of battery two blocks before home, so I pedaled uphill.",
+        "zh": "我的电动自行车离家还有两个街区时耗尽了电，只好自己蹬上坡。"
+      }
+    },
+    {
+      "word": "tap into",
+      "phonetic": "/tæp ˈɪntuː/",
+      "level": 2,
+      "zh": "开发利用 / 接入（潜藏资源或市场）",
+      "tag": "插上水龙头 · 唤醒沉睡资源",
+      "en_gloss": "To connect to and start drawing from an existing energy reserve, network, or hidden talent.",
+      "zh_gloss": "原意是“往桶或地下水管上接一个龙头把水引出来”，引申为“利用地热、动用储备、开发新市场或潜能”（tap into geothermal energy）。",
+      "when_to_use": "开发地下清洁地热能、借助社区网络或新需求。",
+      "when_awkward": "表示东西彻底用光没了。",
+      "example": {
+        "en": "Hot springs let town greenhouses tap into free geothermal warmth all winter.",
+        "zh": "温泉让小镇的温室整个冬天都能接入免费的地热暖气。"
+      }
+    },
+    {
+      "word": "off the grid",
+      "phonetic": "/ɔːf ðə ɡrɪd/",
+      "level": 2,
+      "zh": "脱离公共电网（自给自足 / 彻底隐居）",
+      "tag": "零依赖 · 自主供能",
+      "en_gloss": "Living without relying on public electricity, water, or gas networks — or temporarily unreachable online.",
+      "zh_gloss": "字面是“拔掉城市大电网的插头”，靠自家太阳能和蓄水箱生活；周末去山里不带手机彻底失联，老外也爱笑称 going off the grid！",
+      "when_to_use": "介绍零碳离网木屋、周末关机去深山徒步。",
+      "when_awkward": "待在市中心插着空调和 Wi-Fi 的酒店房间里。",
+      "example": {
+        "en": "With six solar panels and a deep well, their mountain cabin runs off the grid.",
+        "zh": "靠着六块太阳能板和一口深水井，他们的山间木屋实现了完全离网运行。"
+      }
+    },
+    {
+      "word": "blackout",
+      "phonetic": "/ˈblækaʊt/",
+      "level": 2,
+      "zh": "大停电 / 全城断电",
+      "tag": "瞬间漆黑 · 电网崩溃",
+      "en_gloss": "A sudden total loss of electrical power across a neighborhood or entire city.",
+      "zh_gloss": "整片街区或整座城市瞬间漆黑一片（citywide blackout，局部计划内轮流停电叫 rolling blackout；也指人喝断片或新闻封锁）。",
+      "when_to_use": "报道极端热浪或风暴引发的大面积停电。",
+      "when_awkward": "自己忘了交十块钱电费被单独断电（或只是关掉卧室台灯）。",
+      "example": {
+        "en": "Backup hospital generators kicked in within two seconds of the city blackout.",
+        "zh": "全城大停电后不到两秒，医院的备用发电机就启动了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["power", "fuel", "water-res"],
+    "SD": ["mine", "generate", "consume"],
+    "FW": ["res-prep", "res-how"],
+    "Others": ["yes", "in-the-wild"],
+    "notes_zh": "资源与电力场景四大高光短语：用光耗尽叫 run out of，接入潜能叫 tap into，自主离网叫 off the grid，突发全城断电叫 blackout。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同能源供给状态，把干巴巴的 shortage 换成老外日常与新闻里真正会说的短语。",
+    "prompt_en": "Switch supply scenarios to pick 'run out of', 'tap into', 'off the grid', or 'blackout'.",
+    "base_intent_zh": "核心意图：描述能源耗尽、接入或独立状态",
+    "base_intent_en": "Core Intent: Supply status, access, and outages",
+    "meters": {
+      "a_zh": "自主掌控度 Self-Reliance",
+      "a_en": "Self-Reliance",
+      "b_zh": "紧迫危机感 Urgency",
+      "b_en": "Urgency"
+    },
+    "channels": [
+      {
+        "id": "tap-into",
+        "label_zh": "开源 · 接入新潜能",
+        "label_en": "Tap Into",
+        "word": "tap into",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 20,
+        "prompt_q_en": "State: Unlocking unused supply",
+        "reply_en": "Old mines can tap into deep warm water to heat nearby neighborhoods.",
+        "reply_zh": "废弃矿井可以接入深层热水来为附近社区供暖。",
+        "tip_zh": "积极主动：找到新水源或新能量来源。",
+        "tip_en": "Proactive discovery — unlocks a previously idle resource."
+      },
+      {
+        "id": "off-grid",
+        "label_zh": "独立 · 自给自足",
+        "label_en": "Off the Grid",
+        "word": "off the grid",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 12,
+        "prompt_q_en": "State: Independent solar cabin",
+        "reply_en": "Living off the grid means watching battery levels and sunshine like a sailor.",
+        "reply_zh": "过离网生活意味着要像水手看风向一样留意电池电量和日照。",
+        "tip_zh": "自主掌控度满分：彻底不依赖外部市政电网。",
+        "tip_en": "Maximum autonomy — self-powered and independent."
+      },
+      {
+        "id": "shortage",
+        "label_zh": "基准 · 泛指短缺",
+        "label_en": "Plain Shortage",
+        "word": "shortage",
+        "tier": "macro",
+        "warmth": 40,
+        "formality": 62,
+        "prompt_q_en": "State: Macro supply gap",
+        "reply_en": "A winter transformer shortage slowed repairs across rural power lines.",
+        "reply_zh": "冬季变压器短缺放慢了乡村输电线路的抢修进度。",
+        "tip_zh": "新闻报告标准词：冷静陈述供不应求。",
+        "tip_en": "Neutral newsroom word for insufficient supply."
+      },
+      {
+        "id": "run-out",
+        "label_zh": "见底 · 用光耗尽",
+        "label_en": "Run Out Of",
+        "word": "run out of",
+        "tier": "micro",
+        "warmth": 25,
+        "formality": 82,
+        "prompt_q_en": "State: Empty tank or battery",
+        "reply_en": "If this storm lasts another day, we'll run out of firewood before morning.",
+        "reply_zh": "要是这场暴雪再下足一天，天亮前我们的柴火就要烧光了。",
+        "tip_zh": "日常最高频危机感：库存见底、必须立刻补给。",
+        "tip_en": "Immediate everyday urgency — down to zero."
+      },
+      {
+        "id": "blackout",
+        "label_zh": "危机 · 全城大停电",
+        "label_en": "Blackout",
+        "word": "blackout",
+        "tier": "micro",
+        "warmth": 8,
+        "formality": 96,
+        "prompt_q_en": "State: Sudden grid failure",
+        "reply_en": "An unexpected heatwave blackout left traffic lights dark for three hours.",
+        "reply_zh": "一场突如其来的热浪大停电让交通信号灯熄灭了三个小时。",
+        "tip_zh": "危机感最高、掌控度最低：电网瞬间瘫痪。",
+        "tip_en": "Peak grid emergency — sudden total loss of power."
+      }
+    ]
+  }
+}

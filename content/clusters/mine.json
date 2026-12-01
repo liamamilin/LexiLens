@@ -1,0 +1,107 @@
+{
+  "id": "mine",
+  "category": "SD",
+  "ru": "resources",
+  "related_rus": ["economy", "matter-space"],
+  "status": "evergreen",
+  "macro": {
+    "word": "mine",
+    "phonetic": "/maɪn/",
+    "zh": "采矿 / 开采（大词 · 取矿锚点）",
+    "en_gloss": "To dig coal, iron, gold, or lithium out of the earth (also used for 'data mining').",
+    "zh_gloss": "从地底取矿最核心的动词（作名词指“矿井”，也作数据挖掘 data mining）；但钻井找油、化学萃取、精炼提纯和高温冶炼各有专词。",
+    "example": {
+      "en": "Engineers mine copper from deep open pits in the desert.",
+      "zh": "工程师们从沙漠深处的露天矿坑中开采铜矿。"
+    }
+  },
+  "micros": [
+    {
+      "word": "drill for",
+      "phonetic": "/drɪl fɔːr/",
+      "level": 2,
+      "zh": "钻探开采（石油/天然气/地热）",
+      "tag": "打深井 · 液态或气态资源",
+      "en_gloss": "To bore a deep narrow hole into rock or the seabed to reach oil, gas, or geothermal heat.",
+      "zh_gloss": "拿铲子挖不出石油！石油、天然气和深层地热必须用钻机往地下打几千米深井（offshore drilling 海上钻井）。",
+      "when_to_use": "海上石油钻井平台、打深井找地热或地下水。",
+      "when_awkward": "把露天挖煤炭说成 drill for coal（挖固体矿用 mine）。",
+      "example": {
+        "en": "Crews stopped drilling for oil near the fragile coastal marsh.",
+        "zh": "施工队停止了在脆弱滨海沼泽附近的石油钻探。"
+      }
+    },
+    {
+      "word": "extract",
+      "phonetic": "/ɪkˈstrækt/",
+      "level": 2,
+      "zh": "提取 / 萃取（从矿石或盐湖中分离）",
+      "tag": "分离精华 · 采掘或提纯",
+      "en_gloss": "To pull out a valuable mineral, oil, or compound from surrounding rock, brine, or plants.",
+      "zh_gloss": "词根 ex-（出）+ tract（拉）：从一堆混合矿石、盐湖卤水甚至咖啡粉里把最想要的那部分“精准抽提出来”（extraction 采掘业）。",
+      "when_to_use": "盐湖提锂、从植物中萃取精油、牙医拔牙、浓缩咖啡萃取。",
+      "when_awkward": "随手从地上捡起一块石头。",
+      "example": {
+        "en": "New filters can extract lithium from salty geothermal brine with far less water.",
+        "zh": "新滤膜能用少得多的水从高盐地热卤水中提取锂。"
+      }
+    },
+    {
+      "word": "refine",
+      "phonetic": "/rɪˈfaɪn/",
+      "level": 2,
+      "zh": "精炼 / 提纯（原油变汽油、矿砂变高纯材料）",
+      "tag": "去杂提纯 · 工业加工核心",
+      "en_gloss": "To remove impurities from crude oil, sugar, or metals to produce clean, usable grades.",
+      "zh_gloss": "刚挖出来的原油或粗糖不能直接用，必须进炼油厂（oil refinery）或精炼厂去掉杂质、分成航空煤油、汽油和柴油（也喻指“打磨文章或品味”）。",
+      "when_to_use": "原油精炼成汽油、提纯电池级硅料或白糖。",
+      "when_awkward": "把地下刚挖出来的动作叫 refine。",
+      "example": {
+        "en": "Coastal refineries refine raw crude into jet fuel, diesel, and plastics.",
+        "zh": "沿海炼油厂把原油精炼成航空燃油、柴油和塑料原料。"
+      }
+    },
+    {
+      "word": "smelt",
+      "phonetic": "/smelt/",
+      "level": 3,
+      "zh": "熔炼（高温烧矿石出金属）",
+      "tag": "烈火高炉 · 铁矿变铁水",
+      "en_gloss": "To melt metallic ore at extreme heat in a furnace to separate pure metal from rock.",
+      "zh_gloss": "高炉里的烈火功夫：把含铁、铜、铝的矿石烧到上千度融化，倒出闪闪发光的纯金属（注意不要和 smell 的过去式 smelt 搞混，上下文一看便知！）。",
+      "when_to_use": "高炉炼铜炼铁、电解铝冶炼厂（smelter）。",
+      "when_awkward": "把冰块在室温下放化（那是 melt）。",
+      "example": {
+        "en": "Hydroelectric dams provide cheap power to smelt aluminum cleanly.",
+        "zh": "水电站提供廉价电力，用于更清洁地熔炼铝材。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fuel", "power", "water-res"],
+    "SD": ["generate", "consume"],
+    "FW": ["res-prep", "res-how"],
+    "Others": ["run-out-of"],
+    "notes_zh": "矿产与能源的五步工业链：打深井找油气叫 drill for，挖固体矿叫 mine，分离有效成分叫 extract，去杂提纯叫 refine，高炉融出纯金属叫 smelt。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「地底开采 ↔ 工厂提纯」与「固体/物理 ↔ 流体/高温化学」坐标上，定位资源采炼的 5 个核心动词。",
+    "prompt_en": "Map extraction and processing verbs across stage (excavation vs. refining) and method.",
+    "axes": {
+      "x_low_zh": "前端采掘 · Extract from Earth",
+      "x_high_zh": "后端精炼 · Process & Purify",
+      "y_low_zh": "固体机械 · Mechanical",
+      "y_high_zh": "深钻 / 高温化学 · Drill & Chemical"
+    },
+    "template_en": "To turn raw mountain ore into battery-grade metal, crews first had to {verb} it.",
+    "template_zh": "为了把山里的原矿变成电池级金属，团队需要将其{zh_verb}。",
+    "points": [
+      { "word": "mine", "past": "mine", "zh_verb": "从矿坑里开采挖出（通用）", "x": 16, "y": 20, "tier": "macro", "note_zh": "采矿通用大词：露天或井下挖出固体矿石。", "note_en": "Standard mechanical digging of solid ore." },
+      { "word": "drill for", "past": "drill for", "zh_verb": "打深井钻探寻找", "x": 20, "y": 84, "tier": "micro", "note_zh": "垂直钻孔：专攻地下油气、卤水与地热。", "note_en": "Bores deep wells for oil, gas, or brine." },
+      { "word": "extract", "past": "extract", "zh_verb": "从混合物中萃取分离", "x": 54, "y": 54, "tier": "micro", "note_zh": "桥梁动词：把目标成分从矿岩或盐水里分离出来。", "note_en": "Pulls target elements out of ore or liquid." },
+      { "word": "smelt", "past": "smelt", "zh_verb": "送入高炉高温熔炼", "x": 84, "y": 88, "tier": "micro", "note_zh": "烈火高炉：靠极端高温把金属从矿石里烧出来。", "note_en": "Melts metallic ore at extreme furnace heat." },
+      { "word": "refine", "past": "refine", "zh_verb": "精炼去杂提升纯度", "x": 90, "y": 32, "tier": "micro", "note_zh": "终端提纯：去掉最后杂质，变成工业成品原料。", "note_en": "Purifies raw oil or metal to exact commercial grade." }
+    ]
+  }
+}
