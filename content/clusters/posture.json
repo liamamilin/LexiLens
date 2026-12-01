@@ -1,0 +1,106 @@
+{
+  "id": "posture",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["health", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "posture",
+    "phonetic": "/ˈpɒstʃər/",
+    "zh": "体态 / 姿势（大词 · 躯干锚点）",
+    "en_gloss": "The way you hold your back, shoulders, and neck when sitting or standing.",
+    "zh_gloss": "身体体态最通用的大词：坐姿端正（good posture）、久坐伤体态，健身和日常都先用 posture。",
+    "example": {
+      "en": "Raising your monitor to eye level works wonders for your posture.",
+      "zh": "把显示器垫高到视线齐平，对改善体态大有帮助。"
+    }
+  },
+  "micros": [
+    {
+      "word": "slouch",
+      "phonetic": "/slaʊtʃ/",
+      "level": 2,
+      "zh": "懒洋洋瘫坐 / 含胸塌腰",
+      "tag": "松垮无精打采 · 沙发/工位高频",
+      "en_gloss": "Sit, stand, or walk with drooping shoulders and a curved, lazy spine.",
+      "zh_gloss": "半瘫在椅子里、塌着肩膀没精打采的样子（Don't slouch! 坐直别瘫着！）。",
+      "when_to_use": "提醒自己办公别瘫坐、描写疲惫懒散的坐姿。",
+      "when_awkward": "夸赞芭蕾舞演员或演讲者挺拔优雅的站姿。",
+      "example": {
+        "en": "Stop slouching over your laptop or your neck will ache by five.",
+        "zh": "别老含胸驼背趴在笔记本上了，不然五点钟脖子就该酸了。"
+      }
+    },
+    {
+      "word": "hunch",
+      "phonetic": "/hʌntʃ/",
+      "level": 2,
+      "zh": "弓背缩肩（前倾紧绷）",
+      "tag": "缩起肩膀 · 专心盯屏幕或顶风受冷",
+      "en_gloss": "Bend your upper back forward and pull your shoulders up tightly.",
+      "zh_gloss": "和 slouch 的懒散不同，hunch 是上半身紧张地往前拱起（寒风中缩脖子、紧盯代码屏幕）；作名词还是“直觉预感”！",
+      "when_to_use": "寒风中缩着肩膀走路、全神贯注弓着背修表/写代码。",
+      "when_awkward": "懒洋洋向后靠在躺椅上。",
+      "example": {
+        "en": "He sat hunched over the workbench soldering tiny wires.",
+        "zh": "他弓着背伏在工作台前焊接细小的电线。"
+      }
+    },
+    {
+      "word": "stance",
+      "phonetic": "/stæns/",
+      "level": 2,
+      "zh": "站姿 / 稳固架势（也指立场）",
+      "tag": "双脚发力 · 运动蓄势或公开立场",
+      "en_gloss": "The purposeful way you plant your feet — also used for a firm public position.",
+      "zh_gloss": "不是普通站着，而是拳击、高尔夫、演讲时双脚扎稳的“起手架势”；因此高频引申为“观点立场（take a stance）”。",
+      "when_to_use": "运动基础站位、稳住下盘、表达坚定公共立场。",
+      "when_awkward": "躺在床上或窝在沙发里。",
+      "example": {
+        "en": "Widen your stance slightly so you keep your balance on the swing.",
+        "zh": "站姿稍微站宽一点，挥杆时才能稳住重心。"
+      }
+    },
+    {
+      "word": "poise",
+      "phonetic": "/pɔɪz/",
+      "level": 3,
+      "zh": "从容优雅的仪态 / 沉着气场",
+      "tag": "挺拔 + 镇定自若（高阶褒义）",
+      "en_gloss": "Graceful, balanced physical carriage paired with calm self-assurance.",
+      "zh_gloss": "不止是背挺得直，而是肢体平衡舒展、遇事不慌的顶级仪态与气场。",
+      "when_to_use": "赞美舞者、外交官、大场面中镇定自若的演讲者。",
+      "when_awkward": "形容刚睡醒蓬头垢面去倒垃圾。",
+      "example": {
+        "en": "She handled the tough Q&A with remarkable calm and poise.",
+        "zh": "她在尖锐的问答环节中表现得格外沉着从容、仪态大方。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["hand", "face", "pain"],
+    "SD": ["walk", "breathe"],
+    "FW": ["but"],
+    "notes_zh": "体态的英文小词全靠「脊柱是塌还是挺」×「情绪是松垮还是蓄势」拉开差距：slouch（瘫坐）、hunch（紧绷弓背）、stance（稳健架势）、poise（从容气场）。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「脊柱舒展度（弯塌↔挺拔）」与「紧绷/松弛度（懒散放松↔蓄势专注）」，一眼分清四种体态。",
+    "prompt_en": "Drag across Spine Alignment (Curved to Upright) and Tension (Slack to Alert/Balanced) to distinguish body postures.",
+    "axes": {
+      "x_low_zh": "弯塌 / 前倾 · Curved",
+      "x_high_zh": "挺拔 / 稳健 · Upright",
+      "y_low_zh": "松弛 / 懒散 · Relaxed",
+      "y_high_zh": "紧绷 / 蓄势 · Alert"
+    },
+    "template_en": "Notice how quickly your mood shifts when you move into a {verb}.",
+    "template_zh": "留意一下，当你切换成{zh_verb}时，心情变化有多快。",
+    "points": [
+      { "word": "slouch", "past": "lazy slouch", "zh_verb": "懒洋洋含胸瘫坐", "x": 16, "y": 16, "tier": "micro", "note_zh": "塌腰垂肩、松垮无力，常见于长时间瘫坐沙发或工位。", "note_en": "Drooping, slack shoulders with zero energy." },
+      { "word": "hunch", "past": "tight hunch", "zh_verb": "紧绷前倾的弓背姿势", "x": 22, "y": 82, "tier": "micro", "note_zh": "背同样是弯的，但带着高度专注、紧张或怕冷缩肩。", "note_en": "Curved forward tightly from cold, stress, or intense focus." },
+      { "word": "posture", "past": "neutral posture", "zh_verb": "自然中性的体态", "x": 50, "y": 48, "tier": "macro", "note_zh": "兜底大词：客观指代一个人的站姿或坐姿习惯。", "note_en": "Neutral macro anchor for body alignment." },
+      { "word": "stance", "past": "grounded stance", "zh_verb": "双脚扎稳的蓄势站姿", "x": 82, "y": 84, "tier": "micro", "note_zh": "下盘稳、有准备发力的架势，运动和职场隐喻都高频。", "note_en": "Planted, ready-to-act athletic or rhetorical footing." },
+      { "word": "poise", "past": "calm poise", "zh_verb": "挺拔从容的优雅仪态", "x": 90, "y": 32, "tier": "micro", "note_zh": "既挺拔又松弛不僵硬，最高级的体态与气场赞美。", "note_en": "Upright, balanced grace without stiffness." }
+    ]
+  }
+}

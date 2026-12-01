@@ -1,0 +1,122 @@
+{
+  "id": "speak",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["language", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "speak",
+    "phonetic": "/spiːk/",
+    "zh": "说话 / 发声（大词 · 嗓音动作原点）",
+    "en_gloss": "Use your voice to say words — completely neutral in volume, clarity, and emotion.",
+    "zh_gloss": "发声与说话最中性的原点大词：不管轻声耳语、含糊嘟囔还是脱口而出，先用 speak 都能表达。",
+    "example": {
+      "en": "Please speak clearly so the microphone picks up every word.",
+      "zh": "请说清楚一点，好让麦克风录进每个词。"
+    }
+  },
+  "micros": [
+    {
+      "word": "whisper",
+      "phonetic": "/ˈwɪspər/",
+      "level": 2,
+      "zh": "耳语 / 压低气声悄悄说",
+      "tag": "极轻 + 清晰克制",
+      "en_gloss": "Speak softly using breath rather than full vocal cords, so only nearby ears hear.",
+      "zh_gloss": "用气声压低音量说悄悄话，清楚但不让第三个人听见（图书馆、电影院高频）。",
+      "when_to_use": "图书馆小声交谈、说秘密、怕吵醒熟睡的人。",
+      "when_awkward": "对着嘈杂马路对面喊朋友。",
+      "example": {
+        "en": "She leaned over and whispered the answer in his ear.",
+        "zh": "她凑过去在他耳边轻声说出了答案。"
+      }
+    },
+    {
+      "word": "mumble",
+      "phonetic": "/ˈmʌmbəl/",
+      "level": 2,
+      "zh": "含糊嘟囔（口齿不清）",
+      "tag": "轻 + 含混听不清",
+      "en_gloss": "Speak too quietly and indistinctly, making words blur together.",
+      "zh_gloss": "嘴没张开、声音含在嘴里糊成一团，别人忍不住想问“你说啥？（Don't mumble!）”。",
+      "when_to_use": "没睡醒迷迷糊糊回一句、害羞低头小声含糊应付。",
+      "when_awkward": "字正腔圆地公开演讲。",
+      "example": {
+        "en": "He mumbled an apology and hurried out the door.",
+        "zh": "他含含糊糊嘟囔了一句道歉，匆匆出了门。"
+      }
+    },
+    {
+      "word": "mutter",
+      "phonetic": "/ˈmʌtər/",
+      "level": 2,
+      "zh": "小声嘀咕抱怨",
+      "tag": "轻 + 带着不满/自言自语",
+      "en_gloss": "Speak in a low, irritated voice, usually complaining under your breath.",
+      "zh_gloss": "和 mumble 最大的区别：mutter 自带“烦躁抱怨或暗自吐槽”的情绪（mutter under one's breath）。",
+      "when_to_use": "排长队时小声吐槽、修 bug 修烦了自言自语。",
+      "when_awkward": "开开心心地讲甜言蜜语。",
+      "example": {
+        "en": "She muttered under her breath as the printer jammed again.",
+        "zh": "打印机又卡纸时，她压低声音小声嘀咕了一句。"
+      }
+    },
+    {
+      "word": "blurt",
+      "phonetic": "/blɜːrt/",
+      "level": 2,
+      "zh": "脱口而出（没过脑子冲出来）",
+      "tag": "突然 + 来不及刹车",
+      "en_gloss": "Say something suddenly and impulsively without thinking first (usually 'blurt out').",
+      "zh_gloss": "话还没经过大脑过滤就猛地蹦出来，常用来描写一不小心把秘密或大实话说漏嘴。",
+      "when_to_use": "不小心剧透、紧张时一秃噜嘴说出真话。",
+      "when_awkward": "深思熟虑、照着讲稿慢慢念。",
+      "example": {
+        "en": "He blurted out the surprise party date before anyone could stop him.",
+        "zh": "大家还没来得及拦住他，他就脱口把惊喜派对的日期说漏了。"
+      }
+    },
+    {
+      "word": "shout",
+      "phonetic": "/ʃaʊt/",
+      "level": 2,
+      "zh": "大声喊叫",
+      "tag": "极大音量 · 隔空喊话或情绪爆发",
+      "en_gloss": "Raise your voice as loudly as possible to be heard over distance or noise.",
+      "zh_gloss": "扯开嗓子大喊：可以是球场加油、隔街叫人，也可以是吵架提高音量。",
+      "when_to_use": "嘈杂工地/演唱会喊话、紧急提醒危险。",
+      "when_awkward": "安静咖啡馆里的正常面对面聊天。",
+      "example": {
+        "en": "We had to shout over the roaring wind on the ferry deck.",
+        "zh": "在渡轮甲板呼啸的大风里，我们不得不大声喊着说话。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["face", "word"],
+    "SD": ["breathe", "look"],
+    "Others": ["ouch", "well"],
+    "notes_zh": "和 face、breathe 紧密联动：按「音量大小」×「清晰/克制度」一分，whisper / mumble / mutter / blurt / shout 的声音立刻在耳边响起来。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「音量（极轻气声↔大声喊出）」与「克制与清晰度（含糊/冲动↔清晰/可控）」，感受五种发声方式。",
+    "prompt_en": "Drag across Volume (Soft to Loud) and Control (Unclear/Impulsive to Clear/Controlled) to feel each speaking verb.",
+    "axes": {
+      "x_low_zh": "极轻 · Quiet",
+      "x_high_zh": "大声 · Loud",
+      "y_low_zh": "含糊 / 抱怨 / 冲动 · Unfiltered",
+      "y_high_zh": "清晰 / 有意控制 · Clear"
+    },
+    "template_en": "He {verb} the reply across the desk.",
+    "template_zh": "他隔着桌子{zh_verb}那句回复。",
+    "points": [
+      { "word": "mumble", "past": "mumbled", "zh_verb": "含含糊糊嘟囔出了", "x": 18, "y": 16, "tier": "micro", "note_zh": "声音小且含在嘴里，听不清字句。", "note_en": "Too quiet and blurred to hear clearly." },
+      { "word": "mutter", "past": "muttered", "zh_verb": "带着不满小声嘀咕了", "x": 28, "y": 32, "tier": "micro", "note_zh": "压低声音暗自抱怨，自带烦躁情绪。", "note_en": "Low, irritated grumbling under the breath." },
+      { "word": "whisper", "past": "whispered", "zh_verb": "压低气声清晰耳语了", "x": 16, "y": 84, "tier": "micro", "note_zh": "音量极轻，但字字清楚、刻意保密。", "note_en": "Very soft yet crisp and deliberate." },
+      { "word": "speak", "past": "spoke", "zh_verb": "平常地说出了", "x": 50, "y": 54, "tier": "macro", "note_zh": "原点大词：中性正常音量，清晰无情绪偏向。", "note_en": "Neutral macro anchor for using your voice." },
+      { "word": "blurt", "past": "blurted out", "zh_verb": "没过脑子脱口说出了", "x": 76, "y": 22, "tier": "micro", "note_zh": "来不及刹车，突然冲出口的大实话或秘密。", "note_en": "Sudden, impulsive slip without a filter." },
+      { "word": "shout", "past": "shouted", "zh_verb": "扯开嗓子大声喊出了", "x": 92, "y": 82, "tier": "micro", "note_zh": "最大音量输出，穿透噪音或表达强烈情绪。", "note_en": "Maximum volume across distance or noise." }
+    ]
+  }
+}

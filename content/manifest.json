@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 36,
+  "total_clusters": 42,
   "total_rus": 25,
   "clusters": [
     {
@@ -157,6 +157,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "posture",
+      "file": "posture.json",
+      "category": "RU",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "posture",
+      "toy": "direction-compass"
+    },
+    {
       "id": "road",
       "file": "road.json",
       "category": "RU",
@@ -181,6 +190,15 @@
       "ru": "learning",
       "status": "evergreen",
       "macro": "skill",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "skin",
+      "file": "skin.json",
+      "category": "RU",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "skin",
       "toy": "zoom-lens"
     },
     {
@@ -238,6 +256,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "eat",
+      "file": "eat.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "eat",
+      "toy": "direction-compass"
+    },
+    {
       "id": "increase",
       "file": "increase.json",
       "category": "SD",
@@ -253,6 +280,24 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "look",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "sleep",
+      "file": "sleep.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "sleep",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "speak",
+      "file": "speak.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "speak",
       "toy": "direction-compass"
     },
     {
@@ -289,6 +334,15 @@
       "ru": "cross-ru",
       "status": "evergreen",
       "macro": "if",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "through",
+      "file": "through.json",
+      "category": "FW",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "through",
       "toy": "logic-switch"
     },
     {

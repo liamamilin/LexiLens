@@ -1,0 +1,106 @@
+{
+  "id": "sleep",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["health", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "sleep",
+    "phonetic": "/sliːp/",
+    "zh": "睡觉（大词 · 休息节律原点）",
+    "en_gloss": "Rest with closed eyes and lowered consciousness — the universal fallback for any rest.",
+    "zh_gloss": "人体作息最通用的大词：睡得好（sleep well）、熬夜没睡，日常永远先用 sleep 兜住。",
+    "example": {
+      "en": "Most adults focus far better after seven to eight hours of sleep.",
+      "zh": "大多数成年人睡足七到八小时后，专注力会好得多。"
+    }
+  },
+  "micros": [
+    {
+      "word": "doze",
+      "phonetic": "/doʊz/",
+      "level": 2,
+      "zh": "打盹 / 迷迷糊糊眯一会儿",
+      "tag": "极浅 + 不知不觉犯困",
+      "en_gloss": "Fall into a very light, half-awake sleep, often unintentionally (doze off).",
+      "zh_gloss": "本来没打算睡，结果听课、坐车或看电影时眼皮打架迷迷糊糊睡过去了（doze off）。",
+      "when_to_use": "坐高铁/开会犯困打盹、沙发上看剧不知不觉睡着。",
+      "when_awkward": "晚上十一点准时关灯睡满八小时。",
+      "example": {
+        "en": "I accidentally dozed off halfway through the documentary.",
+        "zh": "纪录片看到一半，我不小心迷迷糊糊打了个盹。"
+      }
+    },
+    {
+      "word": "nap",
+      "phonetic": "/næp/",
+      "level": 2,
+      "zh": "小憩 / 午睡",
+      "tag": "短时 + 主动安排充电",
+      "en_gloss": "A short, intentional daytime sleep designed to recharge (power nap).",
+      "zh_gloss": "专门在白天安排的 15–30 分钟充电小睡，和不知不觉的 doze 不同，nap 是主动的。",
+      "when_to_use": "午休小睡二十分钟、下午补觉充电。",
+      "when_awkward": "通宵后昏睡十二个小时。",
+      "example": {
+        "en": "A twenty-minute afternoon nap resets my focus better than coffee.",
+        "zh": "下午二十分钟的小憩比咖啡更能帮我重置专注力。"
+      }
+    },
+    {
+      "word": "snooze",
+      "phonetic": "/snuːz/",
+      "level": 2,
+      "zh": "贪睡赖床 / 眯个懒觉",
+      "tag": "轻松惬意 · 闹钟“稍后提醒”键",
+      "en_gloss": "A cozy, casual short sleep — famously the button that delays your morning alarm.",
+      "zh_gloss": "手机闹钟上的 Snooze 键就是它！指再赖床多眯五分钟，或者周末晒着太阳舒舒服服打个小盹。",
+      "when_to_use": "早上按掉闹钟再眯十分钟、周末阳光下小憩。",
+      "when_awkward": "医学睡眠报告里描述深度睡眠周期。",
+      "example": {
+        "en": "She hit snooze twice before finally rolling out of bed.",
+        "zh": "她按了两次贪睡键，才终于滚下床。"
+      }
+    },
+    {
+      "word": "pass out",
+      "phonetic": "/pæs aʊt/",
+      "level": 2,
+      "zh": "累瘫秒睡 / 昏倒",
+      "tag": "极深 + 彻底断电失去意识",
+      "en_gloss": "Collapse straight into deep unconsciousness from total exhaustion — or fainting.",
+      "zh_gloss": "口语高频表达“累到沾枕头瞬间断电睡死过去”；在医疗场景下也指中暑或低血糖“晕倒”。",
+      "when_to_use": "连轴转加班回家倒头秒睡、长途红眼航班累瘫。",
+      "when_awkward": "优雅轻松地午间小憩。",
+      "example": {
+        "en": "After the twelve-hour flight, he passed out the second his head hit the pillow.",
+        "zh": "十二小时飞行之后，他脑袋一沾枕头就彻底睡死过去了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["pain", "posture"],
+    "SD": ["breathe", "walk"],
+    "FW": ["but"],
+    "notes_zh": "睡眠小词的两个直觉轴：「睡得有多深」×「是主动安排还是扛不住断电」——瞬间分清 doze / nap / snooze / pass out。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「睡眠深度（浅浅迷糊↔彻底断电）」与「主动性（扛不住犯困↔刻意安排小睡）」，看睡眠状态怎么切换。",
+    "prompt_en": "Drag across Depth (Light to Deep) and Intent (Unplanned to Deliberate) to separate every sleep verb.",
+    "axes": {
+      "x_low_zh": "浅 / 短暂 · Light",
+      "x_high_zh": "极深 / 彻底 · Deep",
+      "y_low_zh": "不知不觉 / 扛不住 · Unplanned",
+      "y_high_zh": "主动安排 / 享受 · Deliberate"
+    },
+    "template_en": "Within ten minutes on the sofa, he {verb}.",
+    "template_zh": "在沙发上不到十分钟，他就{zh_verb}。",
+    "points": [
+      { "word": "doze", "past": "dozed off", "zh_verb": "不知不觉迷迷糊糊打起了盹", "x": 18, "y": 18, "tier": "micro", "note_zh": "本来没打算睡，眼皮一沉浅浅睡着了。", "note_en": "Light, unintentional drifting off." },
+      { "word": "snooze", "past": "snoozed happily", "zh_verb": "舒舒服服眯起了懒觉", "x": 24, "y": 62, "tier": "micro", "note_zh": "轻快惬意地再眯一会儿，自带赖床幸福感。", "note_en": "Cozy, casual short rest (like hitting alarm snooze)." },
+      { "word": "nap", "past": "took a quick nap", "zh_verb": "主动小憩充电了一会儿", "x": 36, "y": 86, "tier": "micro", "note_zh": "刻意安排的短时白天补觉，清醒高效。", "note_en": "Planned short daytime recharge." },
+      { "word": "sleep", "past": "slept peacefully", "zh_verb": "安稳地睡着了", "x": 58, "y": 54, "tier": "macro", "note_zh": "原点大词：中性通用，涵盖一切正常睡眠。", "note_en": "Neutral macro anchor for sleeping." },
+      { "word": "pass out", "past": "passed out cold", "zh_verb": "累瘫彻底断电睡死了", "x": 92, "y": 16, "tier": "micro", "note_zh": "精力耗尽瞬间秒睡，沉得叫都叫不醒。", "note_en": "Instant, heavy blackout from sheer exhaustion." }
+    ]
+  }
+}

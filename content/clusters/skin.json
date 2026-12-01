@@ -1,0 +1,159 @@
+{
+  "id": "skin",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["health", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "skin",
+    "phonetic": "/skɪn/",
+    "zh": "皮肤（大词 · 人体表层锚点）",
+    "en_gloss": "The outer layer covering the body — the universal anchor for touch, skincare, and healing.",
+    "zh_gloss": "人体表层最通用的兜底大词：干皮、晒黑、擦破皮、起鸡皮疙瘩，日常永远先用 skin。",
+    "example": {
+      "en": "Dry winter air can leave your skin feeling tight.",
+      "zh": "干燥的冬日空气会让皮肤发紧。"
+    }
+  },
+  "micros": [
+    {
+      "word": "freckle",
+      "phonetic": "/ˈfrekəl/",
+      "level": 2,
+      "zh": "雀斑",
+      "tag": "日晒小斑点 · 鼻梁脸颊高频",
+      "en_gloss": "A small, flat light-brown spot on the skin, often appearing after sun exposure.",
+      "zh_gloss": "英文文化里常带阳光、俏皮、自然感的小雀斑（和汉语里偏贬义的“长斑”语感很不同）。",
+      "when_to_use": "描写夏日晒出的小雀斑、人物外貌细节。",
+      "when_awkward": "指磕青的淤青（bruise）或外伤疤痕（scar）。",
+      "example": {
+        "en": "A dusting of freckles appeared across her nose every summer.",
+        "zh": "每年夏天她的鼻梁上都会冒出一层淡淡的小雀斑。"
+      }
+    },
+    {
+      "word": "scar",
+      "phonetic": "/skɑːr/",
+      "level": 2,
+      "zh": "疤痕（愈合后的印记）",
+      "tag": "受伤愈合 · 也指心理创伤",
+      "en_gloss": "A lasting mark left on the skin after a cut or burn heals — or an emotional wound.",
+      "zh_gloss": "伤口愈合后留下的永久印记，既指膝盖上的旧伤疤，也高频用于比喻“心理阴影（emotional scars）”。",
+      "when_to_use": "讲述旧伤故事、伤口防留疤、比喻深刻心理印记。",
+      "when_awkward": "刚擦破还在流血的新伤口（那是 cut / scrape / wound）。",
+      "example": {
+        "en": "He still has a faint scar above his eyebrow from a childhood bike fall.",
+        "zh": "他眉骨上方还留着小时候骑车摔跤的一道淡疤。"
+      }
+    },
+    {
+      "word": "blister",
+      "phonetic": "/ˈblɪstər/",
+      "level": 2,
+      "zh": "水泡（磨破或烫起）",
+      "tag": "新鞋磨脚 / 烫伤高频",
+      "en_gloss": "A small fluid-filled bubble under the skin caused by friction or a burn.",
+      "zh_gloss": "穿新鞋走远路脚后跟磨出的水泡、或者被热油烫起的小泡，旅行徒步必会词。",
+      "when_to_use": "新鞋磨脚、徒步起泡、轻微烫伤。",
+      "when_awkward": "过敏起的红疹（那是 rash）。",
+      "example": {
+        "en": "Breaking in stiff hiking boots gave me a blister on each heel.",
+        "zh": "穿硬邦邦的新徒步鞋磨合，把我的两个脚后跟都磨出了水泡。"
+      }
+    },
+    {
+      "word": "pore",
+      "phonetic": "/pɔːr/",
+      "level": 3,
+      "zh": "毛孔（微观表层）",
+      "tag": "显微镜级 · 护肤与出汗",
+      "en_gloss": "A tiny opening in the skin through which sweat and natural oils pass.",
+      "zh_gloss": "皮肤表面的微小孔洞，护肤品文案（clogged pores 堵塞毛孔）和生物学里最高频。",
+      "when_to_use": "护肤讨论、描写紧张到每个毛孔都在冒汗。",
+      "when_awkward": "泛指肤色暗沉或晒伤。",
+      "example": {
+        "en": "Warm steam helps open clogged pores before cleansing.",
+        "zh": "洁面前的温热蒸汽有助于打开堵塞的毛孔。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["face", "hand", "pain"],
+    "SD": ["touch"],
+    "Others": ["ouch"],
+    "notes_zh": "从整层 skin 一路放大到疤痕（scar）、水泡（blister）与微观毛孔（pore），护肤、看病和人物描写一下精准很多。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "滑动显微镜头，从宏观的「皮肤」一步步放大到「旧疤痕」「磨脚水泡」与微观「毛孔」。",
+    "prompt_en": "Zoom the lens from overall 'skin' down to a 'scar', a friction 'blister', and microscopic 'pores'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "complexion",
+        "zh": "肤色与气色（整体观感）",
+        "zoom": "0.5× 整体气色",
+        "naturalness": "broad",
+        "scene_zh": "夸人皮肤状态好、气色透亮红润",
+        "scene_en": "Overall facial tone and healthy glow",
+        "sentence_en": "Good sleep and hydration gave her a clear, bright complexion.",
+        "sentence_zh": "充足的睡眠和补水让她的气色清透又明亮。",
+        "insight_zh": "不是看某一块皮，而是看整张脸呈现出的健康质感与肤色。",
+        "insight_en": "Describes overall tone and radiance rather than a single spot."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "skin",
+        "zh": "皮肤（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "防晒、保湿、触感与日常皮肤护理",
+        "scene_en": "Everyday skincare, sun protection, and touch",
+        "sentence_en": "Always put sunscreen on exposed skin before noon.",
+        "sentence_zh": "中午前一定要给暴露在外的皮肤涂防晒。",
+        "insight_zh": "最百搭的生活大词，日常 90% 的皮肤话题都从它出发。",
+        "insight_en": "Universal everyday anchor."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "blister",
+        "zh": "水泡（具体损伤小词）",
+        "zoom": "3× 局部特写",
+        "naturalness": "sharp",
+        "scene_zh": "新鞋磨脚、划船磨手、轻度烫伤",
+        "scene_en": "Friction or burn bubble on the skin",
+        "sentence_en": "Put a bandage over that blister before it pops.",
+        "sentence_zh": "在水泡磨破之前赶紧贴个创可贴。",
+        "insight_zh": "精准指明“摩擦/烫伤起泡”，买药和徒步沟通超级实用。",
+        "insight_en": "Pinpoints exact friction or burn injury."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "pore",
+        "zh": "毛孔（微观表层小词）",
+        "zoom": "10× 显微视角",
+        "naturalness": "sharp",
+        "scene_zh": "护肤成分、出汗生理机制、超近景特写",
+        "scene_en": "Microscopic skin openings and skincare",
+        "sentence_en": "This lightweight gel moisturizes without clogging pores.",
+        "sentence_zh": "这款轻薄凝露既保湿又不堵塞毛孔。",
+        "insight_zh": "肉眼凑极近才看清的微尺度，护肤和医学场景专精。",
+        "insight_en": "Micro-level precision for skincare and biology."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你穿了一双新球鞋逛街，脚后跟磨起了一个透明小泡，想跟药店店员买贴片。",
+        "scenario_en": "Scenario 1: New sneakers rubbed a fluid-filled bubble on your heel and you need pharmacy pads.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准命中！说 blister pads，药店店员一秒就拿对产品。",
+        "feedback_ok_en": "Spot on! Asking for 'blister pads' gets you the exact fix.",
+        "feedback_miss_zh": "再调调焦距：找专门指“磨起的水泡”的那个小词。"
+      }
+    ]
+  }
+}

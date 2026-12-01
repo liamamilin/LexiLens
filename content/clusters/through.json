@@ -1,0 +1,182 @@
+{
+  "id": "through",
+  "category": "FW",
+  "ru": "body",
+  "related_rus": ["city", "matter-space"],
+  "status": "evergreen",
+  "macro": {
+    "word": "through",
+    "phonetic": "/θruː/",
+    "zh": "穿过 / 贯穿（大词 · 空间穿行骨架）",
+    "en_gloss": "Moving inside and out the other side of a three-dimensional volume — from veins to tunnels.",
+    "zh_gloss": "空间与身体感受里最核心的穿行功能词：寒意穿过脊椎、空气穿过肺部、走过森林，都靠 through 搭建 3D 穿透感。",
+    "example": {
+      "en": "Fresh mountain air rushed through his lungs.",
+      "zh": "清冽的山间空气涌入并贯穿他的肺腑。"
+    }
+  },
+  "micros": [
+    {
+      "word": "across",
+      "phonetic": "/əˈkrɒs/",
+      "level": 2,
+      "zh": "横跨 / 掠过表面（2D 平面）",
+      "tag": "表面横向跨越 · 不钻进内部",
+      "en_gloss": "Moving from one side to the other over a flat surface (skin, face, street).",
+      "zh_gloss": "和 through 最核心的区别：across 是贴着 2D 表面横过去（笑容掠过脸庞 a smile across her face、穿过马路）。",
+      "when_to_use": "笑容掠过脸颊、微风拂过皮肤、横穿马路或广场。",
+      "when_awkward": "钻进隧道、血液在血管内部流动（3D 内部必须用 through）。",
+      "example": {
+        "en": "A sudden chill ran across her bare shoulders.",
+        "zh": "一阵突如其来的寒意掠过她裸露的肩膀。"
+      }
+    },
+    {
+      "word": "along",
+      "phonetic": "/əˈlɒŋ/",
+      "level": 2,
+      "zh": "沿着（1D 线条路径）",
+      "tag": "顺着边缘或线条前进",
+      "en_gloss": "Following the length of a line, edge, spine, or path.",
+      "zh_gloss": "顺着一条 1D 线条往前走：沿着脊椎（along the spine）、沿着河岸、沿着走廊。",
+      "when_to_use": "沿着脊柱发凉、沿着手臂线条、沿着海滨大道散步。",
+      "when_awkward": "垂直横穿马路到对面（那是 across）。",
+      "example": {
+        "en": "He felt a dull ache running along his lower spine.",
+        "zh": "他感到一阵隐痛沿着下段脊柱蔓延。"
+      }
+    },
+    {
+      "word": "past",
+      "phonetic": "/pæst/",
+      "level": 2,
+      "zh": "擦过 / 经过旁边（不进入也不停留）",
+      "tag": "擦肩而过 · 越过某点继续向前",
+      "en_gloss": "Moving close by the side of something and continuing beyond it.",
+      "zh_gloss": "从旁边擦肩而过、不钻进去也不停下来（冷风呼啸着擦过耳畔、走过婴儿房门口）。",
+      "when_to_use": "风擦过耳边、踮脚走过门口、熬过极限（push past fatigue）。",
+      "when_awkward": "钻进肺部或房间内部。",
+      "example": {
+        "en": "Cold wind whistled past our ears as we biked downhill.",
+        "zh": "我们骑车冲下坡时，冷风呼啸着擦过耳畔。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skin", "face", "road"],
+    "SD": ["walk", "breathe"],
+    "FW": ["but", "if"],
+    "notes_zh": "2 分钟彻底分清英文空间介词的维度秘密：along 是 1D 线条，across 是 2D 表面，through 是 3D 穿透内部，past 是从旁擦过！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "先选「身体感受」或「城市出行」场景，再拨动空间功能词开关，体会 1D（along）、2D（across）、3D（through）与擦肩（past）的几何差别。",
+    "prompt_en": "Pick a Body or City scenario, then flip the spatial preposition to feel 1D (along), 2D (across), 3D (through), and bypass (past).",
+    "scenarios": [
+      {
+        "ru": "body",
+        "ru_zh": "身体感官 · body",
+        "clause_a_en": "A wave of warmth moved",
+        "clause_a_zh": "一股暖流涌动",
+        "switches": [
+          {
+            "word": "through",
+            "tier": "macro",
+            "clause_b_en": "her tired muscles and chest.",
+            "clause_b_zh": "贯穿她疲惫的肌肉与胸膛（3D 内部穿透）。",
+            "tilt": 0,
+            "relation_zh": "3D 内部穿透（立体）",
+            "relation_en": "3D Interior Passage",
+            "nuance_zh": "从身体内部透过去，最有“由内而外暖起来”的立体感。",
+            "nuance_en": "Moves deep inside a 3D volume — lungs, veins, or muscles."
+          },
+          {
+            "word": "across",
+            "tier": "micro",
+            "clause_b_en": "the surface of her face and cheeks.",
+            "clause_b_zh": "掠过她的脸庞与双颊表面（2D 平面）。",
+            "tilt": -40,
+            "relation_zh": "2D 表面横扫",
+            "relation_en": "2D Surface Sweep",
+            "nuance_zh": "停留在表层：像脸红、笑容或阳光扫过皮肤表面。",
+            "nuance_en": "Glides over a 2D surface like skin or a face."
+          },
+          {
+            "word": "along",
+            "tier": "micro",
+            "clause_b_en": "the length of her spine.",
+            "clause_b_zh": "顺着她的脊柱一线蔓延（1D 线条）。",
+            "tilt": 38,
+            "relation_zh": "1D 线条延展",
+            "relation_en": "1D Linear Path",
+            "nuance_zh": "严格贴着一条细长路径（脊柱、神经、手臂线条）推进。",
+            "nuance_en": "Follows a linear track like the spine or an arm."
+          },
+          {
+            "word": "past",
+            "tier": "micro",
+            "clause_b_en": "her fingertips into the cold air.",
+            "clause_b_zh": "掠过她的指尖散入冷空气中（擦过越界）。",
+            "tilt": 64,
+            "relation_zh": "从旁擦过 / 越过边界",
+            "relation_en": "Passing Beyond",
+            "nuance_zh": "强调经过某个边界点并继续向外越过去，不停留。",
+            "nuance_en": "Brushes by a point and keeps going."
+          }
+        ]
+      },
+      {
+        "ru": "city",
+        "ru_zh": "城市出行 · city",
+        "clause_a_en": "We walked steadily",
+        "clause_a_zh": "我们稳步前行",
+        "switches": [
+          {
+            "word": "through",
+            "tier": "macro",
+            "clause_b_en": "the crowded market tunnel.",
+            "clause_b_zh": "穿过熙熙攘攘的集市通道（置身其中）。",
+            "tilt": 0,
+            "relation_zh": "3D 穿行内部",
+            "relation_en": "3D Tunnel / Crowd",
+            "nuance_zh": "被人群、树林或隧道四面包围着穿过去。",
+            "nuance_en": "Surrounded on all sides while moving through."
+          },
+          {
+            "word": "across",
+            "tier": "micro",
+            "clause_b_en": "the sunlit avenue to the bakery.",
+            "clause_b_zh": "横穿阳光明媚的大街走向面包店（2D 跨越）。",
+            "tilt": -42,
+            "relation_zh": "2D 横跨马路/广场",
+            "relation_en": "2D Crossing",
+            "nuance_zh": "从一侧走到另一侧，把街道或广场当成一张平面。",
+            "nuance_en": "From one edge to the opposite side."
+          },
+          {
+            "word": "along",
+            "tier": "micro",
+            "clause_b_en": "the shaded river boulevard.",
+            "clause_b_zh": "沿着浓荫蔽日的滨河大道（1D 顺行）。",
+            "tilt": 35,
+            "relation_zh": "1D 顺路漫步",
+            "relation_en": "1D Following a Route",
+            "nuance_zh": "顺着河岸或大道的方向一直往前走。",
+            "nuance_en": "Moving parallel with a river or street."
+          },
+          {
+            "word": "past",
+            "tier": "micro",
+            "clause_b_en": "the old library without stopping.",
+            "clause_b_zh": "径直走过老图书馆门口没有停下（路过）。",
+            "tilt": 62,
+            "relation_zh": "路过不入",
+            "relation_en": "Walking By",
+            "nuance_zh": "只从门前经过，没有拐进去。",
+            "nuance_en": "Go right by a landmark without entering."
+          }
+        ]
+      }
+    ]
+  }
+}

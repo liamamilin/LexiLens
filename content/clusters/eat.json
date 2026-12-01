@@ -1,0 +1,106 @@
+{
+  "id": "eat",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["daily-life", "health"],
+  "status": "evergreen",
+  "macro": {
+    "word": "eat",
+    "phonetic": "/iːt/",
+    "zh": "吃（大词 · 进食动作原点）",
+    "en_gloss": "Consume food — completely neutral in speed, appetite, and enjoyment.",
+    "zh_gloss": "进食动作最基础的原点大词：吃早饭、吃鱼、吃零食，日常全都能先用 eat 表达。",
+    "example": {
+      "en": "Let's eat early tonight so we catch the evening film.",
+      "zh": "今晚我们早点吃，好赶上晚场电影。"
+    }
+  },
+  "micros": [
+    {
+      "word": "nibble",
+      "phonetic": "/ˈnɪbəl/",
+      "level": 2,
+      "zh": "一小口一小口地啃 / 轻咬",
+      "tag": "极慢 + 小口试探",
+      "en_gloss": "Take tiny, quick, gentle bites — like a rabbit or someone snacking lightly.",
+      "zh_gloss": "像小仓鼠或不太饿时一点点抿着吃饼干、奶酪（nibble on crackers），画面感极萌。",
+      "when_to_use": "边聊天边小口吃点心、试探着尝一口新菜。",
+      "when_awkward": "饿了一天大口狂炫一碗拉面。",
+      "example": {
+        "en": "She nibbled on toasted almonds while reading through the notes.",
+        "zh": "她一边看笔记，一边一小口一小口地嚼着烤杏仁。"
+      }
+    },
+    {
+      "word": "savor",
+      "phonetic": "/ˈseɪvər/",
+      "level": 2,
+      "zh": "细细品味 / 陶醉享受",
+      "tag": "慢 + 极高享受度",
+      "en_gloss": "Eat or drink slowly to appreciate every layer of flavor — or relish a moment.",
+      "zh_gloss": "舍不得咽太快、闭着眼细品每一口香气（savor every bite），也常引申为“细品美好时光（savor the moment）”。",
+      "when_to_use": "品尝顶级甜点、手冲咖啡、或珍惜难得的假期清晨。",
+      "when_awkward": "赶时间三分钟扒完冷盒饭。",
+      "example": {
+        "en": "We took our time to savor the freshly seared sea bass.",
+        "zh": "我们放慢节奏，细细品味刚煎好的海鲈鱼。"
+      }
+    },
+    {
+      "word": "gobble",
+      "phonetic": "/ˈɡɒbəl/",
+      "level": 2,
+      "zh": "狼吞虎咽 / 几口扒完",
+      "tag": "极快 + 顾不上细嚼",
+      "en_gloss": "Eat hastily and noisily in huge bites, often when rushed or starving.",
+      "zh_gloss": "来不及细品、呼噜呼噜三两口吞下去（常搭配 gobble down / gobble up）。",
+      "when_to_use": "开会前五分钟火速扒完三明治、孩子放学狂吃零食。",
+      "when_awkward": "在米其林餐厅优雅品酒。",
+      "example": {
+        "en": "He gobbled down a sandwich before sprinting to the station.",
+        "zh": "他在冲向车站前狼吞虎咽塞下了一个三明治。"
+      }
+    },
+    {
+      "word": "devour",
+      "phonetic": "/dɪˈvaʊər/",
+      "level": 2,
+      "zh": "大快朵颐 / 彻底扫光（也指如饥似渴阅读）",
+      "tag": "极快 + 极度渴望与满足",
+      "en_gloss": "Consume eagerly and completely — used for both hungry eating and absorbing books.",
+      "zh_gloss": "比 gobble 更有气势和文学张力：不只吃得快，而且充满激情地扫荡一空；极其高频用来形容“废寝忘食啃完一本书（devour a book）”。",
+      "when_to_use": "徒步十公里后风卷残云干完大餐、一口气刷完一本神作。",
+      "when_awkward": "没什么胃口勉强喝两口粥。",
+      "example": {
+        "en": "After a ten-mile hike, we devoured the entire platter of noodles.",
+        "zh": "徒步十英里后，我们风卷残云扫光了整盘面条。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "hand"],
+    "SD": ["breathe", "touch"],
+    "Others": ["ouch"],
+    "notes_zh": "和 fish 完美联动：只要调「吃的速度」和「享受/渴望度」两个轴，nibble / savor / gobble / devour 一下全活过来。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「进食速度（细嚼慢咽↔狼吞虎咽）」与「享受/投入度（随意应付↔极度沉醉渴望）」，看吃法动词如何切换。",
+    "prompt_en": "Drag across Speed (Slow to Fast) and Enjoyment/Eagerness (Casual to Intense) to pick the exact eating verb.",
+    "axes": {
+      "x_low_zh": "慢 / 小口 · Slow",
+      "x_high_zh": "快 / 大口 · Fast",
+      "y_low_zh": "随意 / 赶时间 · Casual",
+      "y_high_zh": "沉醉 / 极度渴望 · Eager"
+    },
+    "template_en": "She {verb} the warm croissant at the corner café.",
+    "template_zh": "她在街角咖啡馆{zh_verb}那个温热的可颂。",
+    "points": [
+      { "word": "nibble", "past": "nibbled on", "zh_verb": "一小口一小口轻轻啃着", "x": 16, "y": 24, "tier": "micro", "note_zh": "小口、轻快、不太饿或边聊边吃。", "note_en": "Tiny, light, casual bites." },
+      { "word": "savor", "past": "savored", "zh_verb": "闭眼细细品味着", "x": 20, "y": 86, "tier": "micro", "note_zh": "刻意放慢速度，把每一层黄油香气都享受透。", "note_en": "Slow, deeply appreciative enjoyment." },
+      { "word": "eat", "past": "ate", "zh_verb": "平常地吃了", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：中性通用，不透露快慢或心情。", "note_en": "Neutral macro anchor for eating." },
+      { "word": "gobble", "past": "gobbled down", "zh_verb": "急匆匆几口扒完了", "x": 86, "y": 26, "tier": "micro", "note_zh": "赶时间或太饿，顾不上品尝就飞快吞完。", "note_en": "Rushed, noisy, hasty swallowing." },
+      { "word": "devour", "past": "devoured", "zh_verb": "如饥似渴大快朵颐扫光了", "x": 90, "y": 88, "tier": "micro", "note_zh": "又快又酣畅淋漓，也常用来比喻一口气读完好书。", "note_en": "Eager, total consumption — great for food and books alike." }
+    ]
+  }
+}
