@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 163,
+  "total_clusters": 171,
   "total_rus": 25,
   "clusters": [
     {
@@ -56,6 +56,15 @@
       "status": "evergreen",
       "macro": "boss",
       "toy": "context-mixer"
+    },
+    {
+      "id": "building",
+      "file": "building.json",
+      "category": "RU",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "building",
+      "toy": "zoom-lens"
     },
     {
       "id": "clothes",
@@ -346,6 +355,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "neighborhood",
+      "file": "neighborhood.json",
+      "category": "RU",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "neighborhood",
+      "toy": "context-mixer"
+    },
+    {
       "id": "news",
       "file": "news.json",
       "category": "RU",
@@ -598,6 +616,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "build",
+      "file": "build.json",
+      "category": "SD",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "build on",
+      "toy": "direction-compass"
+    },
+    {
       "id": "buy",
       "file": "buy.json",
       "category": "SD",
@@ -614,6 +641,15 @@
       "status": "evergreen",
       "macro": "clean",
       "toy": "direction-compass"
+    },
+    {
+      "id": "commute",
+      "file": "commute.json",
+      "category": "SD",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "commute",
+      "toy": "zoom-lens"
     },
     {
       "id": "cook",
@@ -841,6 +877,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "move-in",
+      "file": "move-in.json",
+      "category": "SD",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "move",
+      "toy": "direction-compass"
+    },
+    {
       "id": "pass-law",
       "file": "pass-law.json",
       "category": "SD",
@@ -1063,6 +1108,24 @@
       "ru": "cross-ru",
       "status": "evergreen",
       "macro": "but",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "city-prep",
+      "file": "city-prep.json",
+      "category": "FW",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "on / at / in / across from",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "city-there",
+      "file": "city-there.json",
+      "category": "FW",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "there is / there are",
       "toy": "logic-switch"
     },
     {
@@ -1432,6 +1495,15 @@
       "ru": "society",
       "status": "evergreen",
       "macro": "welcome",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "right-around-the-corner",
+      "file": "right-around-the-corner.json",
+      "category": "Others",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "near",
       "toy": "context-mixer"
     },
     {

@@ -1,0 +1,172 @@
+{
+  "id": "neighborhood",
+  "category": "RU",
+  "ru": "city",
+  "related_rus": ["society", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "neighborhood",
+    "phonetic": "/ˈneɪbərhʊd/",
+    "zh": "街区 / 社区片区（大词 · 城市分区锚点）",
+    "en_gloss": "A distinct district or local area of a city where people live, shop, and know the streets.",
+    "zh_gloss": "聊城市生活最地道的词（不是死板的 district）：指有自己气质、咖啡馆和邻里烟火气的一片“街区”。",
+    "example": {
+      "en": "It's a walkable neighborhood with two bookstores and a Saturday market.",
+      "zh": "这是一片适合步行的街区，有两家书店和一个周六集市。"
+    }
+  },
+  "micros": [
+    {
+      "word": "downtown",
+      "phonetic": "/ˌdaʊnˈtaʊn/",
+      "level": 2,
+      "zh": "市中心 / 商业核心区",
+      "tag": "高楼密集 · 交通枢纽",
+      "en_gloss": "The dense commercial, financial, and civic heart of a city (often 'city center' in UK).",
+      "zh_gloss": "注意它本身就能当副词用（go downtown 去市中心，不加 to ❌！）：写字楼、市政厅和主干道扎堆的城市心脏。",
+      "when_to_use": "约人在市中心见面、聊 CBD 写字楼租金。",
+      "when_awkward": "去城外二十公里只有独栋别墅和草坪的郊区（那是 suburbs）。",
+      "example": {
+        "en": "Parking downtown on weekday mornings is almost impossible.",
+        "zh": "工作日早上在市中心找车位几乎是不可能的。"
+      }
+    },
+    {
+      "word": "midtown",
+      "phonetic": "/ˈmɪdtaʊn/",
+      "level": 2,
+      "zh": "城市中城区",
+      "tag": "核心与住宅之间 · 混合活力",
+      "en_gloss": "The central-middle district sitting between the old financial core and residential uptown.",
+      "zh_gloss": "大型城市常见分区（如纽约曼哈顿中城 Midtown）：既有写字楼和剧院，又比纯金融区多了一点生活便利。",
+      "when_to_use": "描述介于老金融中心与纯住宅区之间的中段繁华带。",
+      "when_awkward": "只有一条主街的小镇（小镇没有 midtown）。",
+      "example": {
+        "en": "They moved their studio to midtown so clients could reach it by train.",
+        "zh": "他们把工作室搬到了中城区，方便客户坐火车直达。"
+      }
+    },
+    {
+      "word": "suburb",
+      "phonetic": "/ˈsʌbɜːrb/",
+      "level": 2,
+      "zh": "近郊住宅区（常作复数 suburbs）",
+      "tag": "安静草坪 · 通勤进城",
+      "en_gloss": "A quieter residential area outside the city core with houses, yards, and commuter rail.",
+      "zh_gloss": "不是荒凉农村！而是城市外围成片的低密度住宅卫星城（live in the suburbs），有超市、学校和草坪。",
+      "when_to_use": "聊有孩子的家庭为了更大的房子搬去近郊。",
+      "when_awkward": "形容只有摩天大楼和地铁换乘站的市中心广场。",
+      "example": {
+        "en": "Many families move to the suburbs for a backyard and quieter streets.",
+        "zh": "许多家庭搬到近郊，是为了有个后院和更安静的街道。"
+      }
+    },
+    {
+      "word": "outskirts",
+      "phonetic": "/ˈaʊtskɜːrts/",
+      "level": 3,
+      "zh": "市郊边缘 / 城乡结合部",
+      "tag": "城市最外圈 · 紧邻田野高速",
+      "en_gloss": "The outer fringe where a city fades into open land, warehouses, or highways.",
+      "zh_gloss": "必须用复数！比 suburb 更靠外：工厂、大型物流仓、植物园或城边公路所在的最外缘地带（on the outskirts of）。",
+      "when_to_use": "指宜家仓储大店、机场或工业园位于“城市最外缘”。",
+      "when_awkward": "形容市中心步行街。",
+      "example": {
+        "en": "The wholesale flower market sits on the eastern outskirts of the city.",
+        "zh": "大型花卉批发市场位于城市东郊的最外缘。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["road", "building"],
+    "SD": ["commute", "move-in", "build"],
+    "FW": ["city-prep", "city-there"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "一张城市空间切片图：心脏地带是 downtown，中段过渡带是 midtown，外围宜居住宅带是 suburbs，最外圈边缘是 outskirts。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换城市空间同心圆，看「片区（neighborhood）」如何从热闹的市中心（downtown）一路过渡到近郊（suburb）与城市边缘（outskirts）。",
+    "prompt_en": "Slide outward from the city core to see how 'neighborhood' shifts into downtown, midtown, suburbs, and outskirts.",
+    "base_intent_zh": "核心对象：城市中的不同地理片区",
+    "base_intent_en": "Core Subject: Urban zones from core to edge",
+    "meters": {
+      "a_zh": "密度与热闹度 Urban Density",
+      "a_en": "Urban Density",
+      "b_zh": "离市中心距离 Distance from Core",
+      "b_en": "Distance from Core"
+    },
+    "channels": [
+      {
+        "id": "downtown",
+        "label_zh": "核心 · 市中心 CBD",
+        "label_en": "Downtown Core",
+        "word": "downtown",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 8,
+        "prompt_q_en": "Zone: Financial & civic heart",
+        "reply_en": "All four subway lines converge right in the middle of downtown.",
+        "reply_zh": "四条地铁线正好在市中心正中央交汇。",
+        "tip_zh": "密度最高、距离核心最近；记住 go downtown 不加 to。",
+        "tip_en": "Highest density at mile zero; 'downtown' works without 'to'."
+      },
+      {
+        "id": "midtown",
+        "label_zh": "中段 · 混合中城区",
+        "label_en": "Midtown",
+        "word": "midtown",
+        "tier": "micro",
+        "warmth": 84,
+        "formality": 28,
+        "prompt_q_en": "Zone: Commercial-residential belt",
+        "reply_en": "Our midtown office sits between two theaters and a leafy park.",
+        "reply_zh": "我们位于中城区的办公室夹在两家剧院和一座绿树成荫的公园之间。",
+        "tip_zh": "兼顾交通便利与生活配套的中间地带。",
+        "tip_en": "Blends office towers with dining and transit access."
+      },
+      {
+        "id": "neighborhood",
+        "label_zh": "基准 · 宜居街区",
+        "label_en": "Local Neighborhood",
+        "word": "neighborhood",
+        "tier": "macro",
+        "warmth": 65,
+        "formality": 45,
+        "prompt_q_en": "Zone: Walkable local district",
+        "reply_en": "Every Saturday morning, our neighborhood feels like a small village.",
+        "reply_zh": "每个周六早上，我们这片街区都像一个温暖的小村子。",
+        "tip_zh": "最有人情味的尺度词：有熟面孔、小店和步行生活圈。",
+        "tip_en": "Human-scale district with local shops and familiar faces."
+      },
+      {
+        "id": "suburb",
+        "label_zh": "外围 · 安静近郊",
+        "label_en": "Quiet Suburb",
+        "word": "suburb",
+        "tier": "micro",
+        "warmth": 32,
+        "formality": 74,
+        "prompt_q_en": "Zone: Residential commuter belt",
+        "reply_en": "A thirty-minute train connects this leafy suburb straight to the terminal.",
+        "reply_zh": "一趟三十分钟的列车把这片绿意盎然的近郊直连到终点站。",
+        "tip_zh": "密度降下来、绿化与居住空间放大，靠通勤线进城。",
+        "tip_en": "Quieter yards and schools outside the dense core."
+      },
+      {
+        "id": "outskirts",
+        "label_zh": "边缘 · 城乡结合部",
+        "label_en": "City Outskirts",
+        "word": "outskirts",
+        "tier": "micro",
+        "warmth": 14,
+        "formality": 95,
+        "prompt_q_en": "Zone: Outer edge near highways & fields",
+        "reply_en": "The solar farm and logistics hub sit on the outskirts of town.",
+        "reply_zh": "太阳能电站和物流枢纽位于城郊最外缘。",
+        "tip_zh": "离市中心最远：城市建筑逐渐让位给仓库与田野。",
+        "tip_en": "Farthest fringe where urban streets meet open land."
+      }
+    ]
+  }
+}

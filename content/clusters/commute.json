@@ -1,0 +1,123 @@
+{
+  "id": "commute",
+  "category": "SD",
+  "ru": "city",
+  "related_rus": ["work", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "commute",
+    "phonetic": "/kəˈmjuːt/",
+    "zh": "通勤 / 上下班往返（大词 · 城市移动锚点）",
+    "en_gloss": "The daily round-trip travel between your home and your workplace or school.",
+    "zh_gloss": "城市打工人最高频的动词和名词：专门指每天固定往返于“家与公司”之间的路程（morning commute 早高峰通勤）。",
+    "example": {
+      "en": "A direct train cut her daily commute from an hour to twenty minutes.",
+      "zh": "直达列车把她每天的通勤时间从一小时缩短到了二十分钟。"
+    }
+  },
+  "micros": [
+    {
+      "word": "walk",
+      "phonetic": "/wɔːk/",
+      "level": 2,
+      "zh": "步行上班（零碳短距）",
+      "tag": "15 分钟生活圈 · 最理想状态",
+      "en_gloss": "Traveling on foot — the healthiest, quietest form of urban commuting when home is close.",
+      "zh_gloss": "住得离公司近才能享受到的奢侈：walk to work（步行上班），不用挤地铁也不用找车位。",
+      "when_to_use": "介绍理想的宜居街区、短途步行通勤。",
+      "when_awkward": "公司离家三十公里，还要走高速公路（那不可能 walk）。",
+      "example": {
+        "en": "Moving two blocks from the studio lets him walk to work every morning.",
+        "zh": "搬到离工作室两个街区的地方后，他每天早上都能步行上班。"
+      }
+    },
+    {
+      "word": "carpool",
+      "phonetic": "/ˈkɑːrpuːl/",
+      "level": 2,
+      "zh": "拼车 / 顺风车通勤",
+      "tag": "多人共乘 · 省油走专用道",
+      "en_gloss": "Sharing one car with coworkers or neighbors traveling along the same route.",
+      "zh_gloss": "住在郊区的同事们轮流开车、一起拼车进城（还能走高速公路的 carpool lane 多乘员快车道！）。",
+      "when_to_use": "和顺路同事拼车上班、家长轮流拼车送孩子上学。",
+      "when_awkward": "自己一个人开着空车上路。",
+      "example": {
+        "en": "Three engineers from the same suburb carpool to cut bridge tolls.",
+        "zh": "住在同一片近郊的三位工程师每天拼车上班，分摊过桥费。"
+      }
+    },
+    {
+      "word": "transfer",
+      "phonetic": "/trænsˈfɜːr/",
+      "level": 2,
+      "zh": "换乘（地铁/公交接驳）",
+      "tag": "多段接驳 · 跨区出行",
+      "en_gloss": "To switch from one subway line, bus, or train to another mid-journey.",
+      "zh_gloss": "没有直达车时在中途站下车换另一条线（transfer to Line 2 换乘二号线；transfer station 换乘枢纽站）。",
+      "when_to_use": "地铁指路提醒在哪一站换乘、抱怨通勤要换乘三次。",
+      "when_awkward": "一脚油门直达目的地、中间根本没换车。",
+      "example": {
+        "en": "Take the Green Line to Central Station and transfer to the express bus.",
+        "zh": "坐绿线到中心站，然后换乘快线公交。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["road", "neighborhood", "building"],
+    "SD": ["build", "move-in"],
+    "FW": ["city-prep", "city-there"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "城市通勤方式随距离变化：家在隔壁用 walk，近郊同事拼车用 carpool，跨区多段地铁用 transfer，统称每日往返用 commute。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头放大通勤半径，看“去上班”如何从「步行（walk）」拉远到「常规通勤（commute）」「同事拼车（carpool）」与「跨区换乘（transfer）」。",
+    "prompt_en": "Zoom outward across commute distance: 'walk', 'commute', 'carpool', and 'transfer'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "walk",
+        "zh": "步行上班（极近生活圈）",
+        "zoom": "0.5× 步行可达",
+        "sentence_en": "She can walk through the botanical park on her way to the office.",
+        "sentence_zh": "她上班路上还能顺便步行穿过植物园。",
+        "zoom_note_zh": "半径最小：15 分钟内步行直达，幸福感最高。",
+        "zoom_note_en": "Shortest radius — zero traffic, zero tickets."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "commute",
+        "zh": "每日通勤（通用大词）",
+        "zoom": "1× 标准往返",
+        "sentence_en": "Listening to audiobooks makes a forty-minute commute fly by.",
+        "sentence_zh": "听有声书能让四十分钟的通勤时间飞快过去。",
+        "zoom_note_zh": "涵盖所有固定上下班往返，无论坐车还是骑行。",
+        "zoom_note_en": "Covers any regular home-to-work round trip."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "carpool",
+        "zh": "拼车顺风（近郊共享）",
+        "zoom": "3× 郊区共乘",
+        "sentence_en": "Neighbors who carpool split gas costs and use the fast express lane.",
+        "sentence_zh": "拼车上班的邻居们不仅平摊油费，还能走快速专用道。",
+        "zoom_note_zh": "郊区进城常见解：多人合乘一辆车提高效率。",
+        "zoom_note_en": "Suburban efficiency — shared rides and HOV lanes."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "transfer",
+        "zh": "多段换乘（跨城接驳）",
+        "zoom": "10× 复杂换乘",
+        "sentence_en": "Commuters transfer twice between regional rail and local buses.",
+        "sentence_zh": "通勤族要在市域铁路和本地公交之间换乘两次。",
+        "zoom_note_zh": "空间跨度最大：需要多条交通线接力才能到达。",
+        "zoom_note_en": "Longest, multi-leg journey switching transit lines."
+      }
+    ]
+  }
+}

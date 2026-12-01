@@ -1,0 +1,138 @@
+{
+  "id": "building",
+  "category": "RU",
+  "ru": "city",
+  "related_rus": ["daily-life", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "building",
+    "phonetic": "/ˈbɪldɪŋ/",
+    "zh": "建筑物 / 楼房（大词 · 建筑锚点）",
+    "en_gloss": "Any roofed structure with walls — from a tiny backyard shed to a hundred-story tower.",
+    "zh_gloss": "城市里最通用的“楼/建筑”大词：不知道是住宅、写字楼还是历史地标时，先用 building 兜住绝不出错。",
+    "example": {
+      "en": "The brick building across the street used to be an old printing press.",
+      "zh": "街对面那栋砖楼以前是一家老印刷厂。"
+    }
+  },
+  "micros": [
+    {
+      "word": "cottage",
+      "phonetic": "/ˈkɑːtɪdʒ/",
+      "level": 2,
+      "zh": "乡村小屋 / 精致小平房",
+      "tag": "低矮温馨 · 花园木屋感",
+      "en_gloss": "A small, cozy, traditional house — often in the countryside, by a lake, or in an older garden district.",
+      "zh_gloss": "自带童话和度假滤镜的小房子：石砌或木质、带院子、一两层高（cottagecore 田园美学就是从这词来的）。",
+      "when_to_use": "描述周末租的湖边小屋、英式乡村小平房。",
+      "when_awkward": "形容市中心三十层的玻璃幕墙写字楼。",
+      "example": {
+        "en": "We rented a stone cottage with a wood stove for the rainy weekend.",
+        "zh": "那个下雨的周末，我们租了一间带柴火炉的石头小屋。"
+      }
+    },
+    {
+      "word": "apartment",
+      "phonetic": "/əˈpɑːrtmənt/",
+      "level": 2,
+      "zh": "公寓单元（英式 flat）",
+      "tag": "城市居住单元 · 分租或独居",
+      "en_gloss": "A self-contained set of living rooms inside a larger multi-unit residential building.",
+      "zh_gloss": "城市打工人最常住的“单元套间”（美式 apartment / 英式 flat），一栋楼里住着几十上百户邻居。",
+      "when_to_use": "找租房（two-bedroom apartment）、聊搬进市区公寓。",
+      "when_awkward": "指整栋只住一家人的独栋别墅（那是 house）。",
+      "example": {
+        "en": "Their fourth-floor apartment overlooks a quiet row of ginkgo trees.",
+        "zh": "他们四楼的公寓正好俯瞰一排安静的银杏树。"
+      }
+    },
+    {
+      "word": "skyscraper",
+      "phonetic": "/ˈskaɪskreɪpər/",
+      "level": 2,
+      "zh": "摩天大楼",
+      "tag": "直插云霄 · 都市天际线",
+      "en_gloss": "An extremely tall, multi-story city tower that dominates the skyline.",
+      "zh_gloss": "字面就是“刮擦天空的东西”（sky + scraper）：曼哈顿、陆家嘴那种几十上百层的玻璃钢铁高塔。",
+      "when_to_use": "描述城市天际线、CBD 高楼群、登顶观景台。",
+      "when_awkward": "形容三层高的社区小学教学楼。",
+      "example": {
+        "en": "Glass skyscrapers reflect the orange sunset across the river.",
+        "zh": "玻璃摩天大楼把河对岸的橘色晚霞映得通亮。"
+      }
+    },
+    {
+      "word": "landmark",
+      "phonetic": "/ˈlændmɑːrk/",
+      "level": 2,
+      "zh": "地标建筑 / 历史名胜",
+      "tag": "认路锚点 · 城市记忆",
+      "en_gloss": "A famous, easily recognized building or monument that defines a city or guides travelers.",
+      "zh_gloss": "不按楼高算，而按“辨识度与城市记忆”算：老钟楼、大桥、歌剧院（也可比喻“里程碑事件” landmark ruling）。",
+      "when_to_use": "指路时说“看到那个地标钟楼左转”、介绍城市必打卡建筑。",
+      "when_awkward": "形容一栋毫无特色、和旁边一模一样的普通仓库。",
+      "example": {
+        "en": "The century-old clock tower remains the neighborhood's favorite landmark.",
+        "zh": "那座百年钟楼依然是这片街区最受喜爱的地标。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["road", "neighborhood"],
+    "SD": ["build", "move-in", "commute"],
+    "FW": ["city-prep", "city-there"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "建筑体量与意义四连跳：温馨小屋叫 cottage，城市套间叫 apartment，直插云霄叫 skyscraper，城市记忆符号叫 landmark。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看“房子/建筑（building）”如何从乡村小屋（cottage）、城市公寓（apartment）一路拔高到摩天大楼（skyscraper）与城市地标（landmark）。",
+    "prompt_en": "Slide the lens across architectural scale: 'cottage', 'apartment', 'building', 'skyscraper', and 'landmark'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "cottage",
+        "zh": "乡村小屋（低矮温馨）",
+        "zoom": "0.5× 独门小院",
+        "sentence_en": "Ivy climbed halfway up the front wall of the yellow cottage.",
+        "sentence_zh": "常春藤爬上了那座黄色小屋半面墙。",
+        "zoom_note_zh": "最小尺度：一两层高，自带草地、木门与慢生活气息。",
+        "zoom_note_en": "Smallest scale — cozy, low-rise, tucked in greenery."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "apartment",
+        "zh": "城市公寓（单元套间）",
+        "zoom": "1× 居住单元",
+        "sentence_en": "She painted the sunlit living room of her first apartment pale sage.",
+        "sentence_zh": "她把自己第一套公寓采光极好的客厅刷成了淡鼠尾草绿。",
+        "zoom_note_zh": "都市日常居住主力：共享同一栋楼，拥有独立门牌号。",
+        "zoom_note_en": "Urban living unit inside a shared residential block."
+      },
+      {
+        "level": 2,
+        "tier": "macro",
+        "word": "building",
+        "zh": "建筑物（通用大词）",
+        "zoom": "3× 整栋楼体",
+        "sentence_en": "The corner building houses a bakery downstairs and offices upstairs.",
+        "sentence_zh": "街角那栋楼楼下是面包店，楼上是办公室。",
+        "zoom_note_zh": "最稳妥的兜底词：只指建筑物本身，不限定用途或高度。",
+        "zoom_note_en": "Neutral umbrella for any walled, roofed structure."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "skyscraper",
+        "zh": "摩天大楼（天际线巨人）",
+        "zoom": "10× 云端高塔",
+        "sentence_en": "Construction cranes perched atop the rising skyscraper looked tiny from the street.",
+        "sentence_zh": "从街道仰望，停在在建摩天大楼顶端的塔吊显得格外渺小。",
+        "zoom_note_zh": "垂直尺度极值：几十上百层，重塑整座城市的天际线。",
+        "zoom_note_en": "Extreme vertical scale dominating the city skyline."
+      }
+    ]
+  }
+}

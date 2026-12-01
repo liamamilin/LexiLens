@@ -1,0 +1,107 @@
+{
+  "id": "move-in",
+  "category": "SD",
+  "ru": "city",
+  "related_rus": ["daily-life", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "move",
+    "phonetic": "/muːv/",
+    "zh": "搬家（大词 · 居住迁徙锚点）",
+    "en_gloss": "The universal verb for changing where you live — works whether you are arriving, leaving, or switching cities.",
+    "zh_gloss": "聊换房子、换城市时最顺口的大词（we're moving next month 我们下个月搬家）；但搬进、搬走、安顿和换小房各有精准说法。",
+    "example": {
+      "en": "We finally moved closer to the river last spring.",
+      "zh": "去年春天我们终于搬到了离河更近的地方。"
+    }
+  },
+  "micros": [
+    {
+      "word": "move in",
+      "phonetic": "/muːv ɪn/",
+      "level": 2,
+      "zh": "搬进来入住",
+      "tag": "起点 · 拎包进门",
+      "en_gloss": "To bring your furniture and belongings into a new apartment or house to start living there.",
+      "zh_gloss": "拿到钥匙、搬箱子进新家的那一刻（move-in day 入住日；如果要说“搬进某间屋”，加 to：move into）。",
+      "when_to_use": "新租客入住、朋友刚搬进新公寓第一天。",
+      "when_awkward": "租约到期打包退房离开（那是 move out）。",
+      "example": {
+        "en": "Our new neighbors moved in on Saturday with two trucks and a golden retriever.",
+        "zh": "我们的新邻居周六搬进来了，带着两辆货车和一只金毛。"
+      }
+    },
+    {
+      "word": "settle in",
+      "phonetic": "/ˈsetl ɪn/",
+      "level": 2,
+      "zh": "安顿下来 / 适应新环境",
+      "tag": "从纸箱到有家的感觉",
+      "en_gloss": "To unpack, get comfortable, and begin feeling at home in a new place.",
+      "zh_gloss": "不只是人搬进去了，而是把纸箱拆完、窗帘挂好、记住楼下面包店几点开门，“真正安顿下来”。",
+      "when_to_use": "搬家两周后问朋友“最近安顿得怎么样？（How are you settling in?）”。",
+      "when_awkward": "搬家公司刚把箱子卸在门口的混乱第一小时。",
+      "example": {
+        "en": "Give yourself a few weeks to settle in before judging a new city.",
+        "zh": "给自己几周时间安顿下来，再评价一座新城市。"
+      }
+    },
+    {
+      "word": "downsize",
+      "phonetic": "/ˈdaʊnsaɪz/",
+      "level": 2,
+      "zh": "换小房子 / 精简生活空间",
+      "tag": "做减法 · 轻装简行",
+      "en_gloss": "To move into a smaller, easier-to-maintain home after kids grow up or to cut living costs.",
+      "zh_gloss": "孩子上大学搬走后，或者不想被大房子房贷和打扫拖累时，主动卖大换小（也指公司“裁员瘦身”）。",
+      "when_to_use": "退休夫妇从四居室换到市区两居室电梯房。",
+      "when_awkward": "因为家里添了双胞胎而从一居室换到三居室（那是 upsize / upgrade）。",
+      "example": {
+        "en": "After the kids left for college, they downsized to a sunny two-bedroom condo.",
+        "zh": "孩子们去上大学后，他们换小了一套阳光充足的两居室公寓。"
+      }
+    },
+    {
+      "word": "relocate",
+      "phonetic": "/ˌriːloʊˈkeɪt/",
+      "level": 2,
+      "zh": "跨城搬迁 / 公司调动迁址",
+      "tag": "正式长途 · 换城市或换总部",
+      "en_gloss": "To move to a different city, region, or country — often for a job or company headquarters.",
+      "zh_gloss": "比普通搬家更正式、距离更远：常用于跨省跨国工作调动（relocation package 搬迁补贴）或企业迁址。",
+      "when_to_use": "入职拿到新城市工作邀约、公司把研发中心迁到另一座城市。",
+      "when_awkward": "从三楼 302 搬到隔壁 303。",
+      "example": {
+        "en": "The design studio relocated from Chicago to Portland for lower rent.",
+        "zh": "这家设计工作室为了降低租金，从芝加哥搬迁到了波特兰。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["building", "neighborhood", "road"],
+    "SD": ["build", "commute"],
+    "FW": ["city-prep", "city-there"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "居住迁徙的五种状态：泛指搬家叫 move，拎箱进门叫 move in，拆箱扎根叫 settle in，换小减负叫 downsize，跨城迁址叫 relocate。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「口语日常 ↔ 正式/跨城」与「即时进出动作 ↔ 长期安顿/格局变化」坐标上，定位居住迁徙的 5 种表达。",
+    "prompt_en": "Map moving verbs across scale (local vs. cross-city) and focus (immediate move vs. lifestyle shift).",
+    "axes": {
+      "x_low_zh": "本地 / 口语 · Local",
+      "x_high_zh": "跨城 / 正式 · Long-Range",
+      "y_low_zh": "搬运瞬间 · Arrival",
+      "y_high_zh": "安顿 / 格局变化 · Settling & Scale"
+    },
+    "template_en": "After signing the new lease, they were ready to {verb}.",
+    "template_zh": "签完新租约之后，他们准备{zh_verb}。",
+    "points": [
+      { "word": "move in", "past": "move in", "zh_verb": "周末拉着箱子正式搬进来", "x": 16, "y": 18, "tier": "micro", "note_zh": "最具体的入场动作：箱子搬进门，钥匙交到手。", "note_en": "Exact moment belongings cross the threshold." },
+      { "word": "move", "past": "move", "zh_verb": "搬家（通用）", "x": 46, "y": 46, "tier": "macro", "note_zh": "万能大词：搬进搬出换城都能用。", "note_en": "Universal fallback for any change of address." },
+      { "word": "settle in", "past": "settle in", "zh_verb": "慢慢拆箱并安顿下来", "x": 26, "y": 82, "tier": "micro", "note_zh": "从“住进来”到“像自己家”的心理与生活适应。", "note_en": "Unpacking and feeling truly at home." },
+      { "word": "relocate", "past": "relocate", "zh_verb": "跨城搬迁开启新生活", "x": 88, "y": 32, "tier": "micro", "note_zh": "跨城市或公司调动级别的正式迁址。", "note_en": "Formal move across cities or regions." },
+      { "word": "downsize", "past": "downsize", "zh_verb": "换小一点的房子轻装生活", "x": 78, "y": 86, "tier": "micro", "note_zh": "生活方式主动减法：住得更小、更轻、更省心。", "note_en": "Intentional shift to a smaller, simpler home." }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "city-there",
+  "category": "FW",
+  "ru": "city",
+  "related_rus": ["history", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "there is / there are",
+    "phonetic": "/ðer ɪz · ðer ɑːr/",
+    "zh": "这里有……（存在句骨架）",
+    "en_gloss": "The core sentence frame for describing what exists in a city or street — never 'have a park here' ❌.",
+    "zh_gloss": "中国学习者描述城市设施最常犯的错：说成 This street has a library ❌ 或 Here have many cafés ❌！英文描述“某地有什么”，标准骨架永远是 **There is / There are**！",
+    "example": {
+      "en": "There is a night market on Friday, and there are bike racks at every corner.",
+      "zh": "周五这里有个夜市，每个拐角都有自行车停放架。"
+    }
+  },
+  "micros": [
+    {
+      "word": "there is (singular / uncountable)",
+      "phonetic": "/ðer ɪz/",
+      "level": 2,
+      "zh": "there is · 存在单个或不可数事物",
+      "tag": "就近原则 · 单数或不可数",
+      "en_gloss": "Introduces one singular thing or uncountable noun ('There is a clinic and two pharmacies').",
+      "zh_gloss": "口语缩读成 **There's**：后面第一个名词是单数或不可数（There's plenty of shade / There's a café），即便后面还跟着复数，也按**就近原则**用 is！",
+      "when_to_use": "介绍街角有一家诊所、公园里有很多绿荫（shade 不可数）。",
+      "when_awkward": "把“公园里有一大群人”写成 There is many people ❌（people 是复数，要用 There are ✅）。",
+      "example": {
+        "en": "There is a shaded bench and two water fountains near the playground.",
+        "zh": "游乐场旁边有一张遮荫长椅和两个直饮水台。"
+      }
+    },
+    {
+      "word": "there used to be",
+      "phonetic": "/ðer juːst tuː biː/",
+      "level": 2,
+      "zh": "there used to be · 过去曾有（如今没了）",
+      "tag": "城市变迁 · 怀旧对比神器",
+      "en_gloss": "Describes a building, shop, or tram line that existed in the past but is gone now.",
+      "zh_gloss": "聊城市变化最动人的一句话：**There used to be** a cinema here（这里以前曾有家电影院，现在拆了/改了）。",
+      "when_to_use": "指着老街区跟朋友讲“十年前这里是个老火车站”。",
+      "when_awkward": "指现在还好好开着、每天都在营业的店。",
+      "example": {
+        "en": "There used to be an open-air bookstall right where the subway entrance stands.",
+        "zh": "现在地铁口的位置，以前曾有一个露天书摊。"
+      }
+    },
+    {
+      "word": "there will be",
+      "phonetic": "/ðer wɪl biː/",
+      "level": 2,
+      "zh": "there will be · 即将新建/将会有",
+      "tag": "城市规划 · 未来预告",
+      "en_gloss": "Announces upcoming public spaces, events, or transit lines ('There will be a new station').",
+      "zh_gloss": "看城市规划公示牌高频句：**There will be**（未来这里将会建起……；千万别写成 There will have ❌！）。",
+      "when_to_use": "介绍下个月的街头集市、明年通车的新公园。",
+      "when_awkward": "写成 There will have a new park ❌（绝对语法红线！）。",
+      "example": {
+        "en": "There will be a pedestrian-only plaza here once construction wraps up.",
+        "zh": "施工完成后，这里将会变成一座纯步行广场。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["building", "neighborhood", "road"],
+    "SD": ["build", "move-in", "commute"],
+    "FW": ["city-prep"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "彻底戒掉中式英文 Here have ❌ 和 There will have ❌：现在有=there is/are，以前曾有=there used to be，未来会有=there will be！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动时间轴开关，用最地道的 there be 句型串联一座街区的「过去曾有」「现在拥有」和「未来规划」。",
+    "prompt_en": "Flip across time with 'there is', 'there are', 'there used to be', and 'there will be' — zero 'have' mistakes.",
+    "scenarios": [
+      {
+        "ru": "city",
+        "ru_zh": "城市变迁 · there be 时间轴",
+        "clause_a_en": "Describe what exists on this corner across time:",
+        "clause_a_zh": "站在同一个街角，用地道存在句描述它的过去、现在与未来：",
+        "switches": [
+          {
+            "word": "there used to be",
+            "tier": "micro",
+            "clause_b_en": "Twenty years ago, there used to be a brick freight yard on this block.",
+            "clause_b_zh": "二十年前，这个街区曾有一个砖砌货运站（如今已不在）。",
+            "tilt": -45,
+            "relation_zh": "过去曾有（如今消失）",
+            "relation_en": "Vanished Past",
+            "nuance_zh": "自带怀旧对照感：一说 used to be，听众就知道现在没了。",
+            "nuance_en": "Signals something that existed before but is now gone."
+          },
+          {
+            "word": "there is",
+            "tier": "macro",
+            "clause_b_en": "Today there is a community greenhouse in the middle of the courtyard.",
+            "clause_b_zh": "如今，院子正中央有一座社区温室（单数用 is）。",
+            "tilt": -10,
+            "relation_zh": "现在有 · 单数/不可数",
+            "relation_en": "Present Singular",
+            "nuance_zh": "接单数名词或不可数名词，永远不用 have。",
+            "nuance_en": "Matches one item or uncountable noun."
+          },
+          {
+            "word": "there are",
+            "tier": "micro",
+            "clause_b_en": "Today there are shaded bike paths running along both sides of the canal.",
+            "clause_b_zh": "如今，运河两岸都有绿树遮荫的自行车道（复数用 are）。",
+            "tilt": 25,
+            "relation_zh": "现在有 · 复数事物",
+            "relation_en": "Present Plural",
+            "nuance_zh": "后面紧跟复数名词（paths / cafés / benches）时切换 are。",
+            "nuance_en": "Matches plural items in the neighborhood."
+          },
+          {
+            "word": "there will be",
+            "tier": "micro",
+            "clause_b_en": "Next spring, there will be a weekend ferry connecting both riverbanks.",
+            "clause_b_zh": "明年春天，这里将会开通连接两岸的周末渡轮（绝不说 will have ❌）。",
+            "tilt": 55,
+            "relation_zh": "未来将会有（there will be）",
+            "relation_en": "Planned Future",
+            "nuance_zh": "防错铁律：将要有什么是 there will be，不是 there will have！",
+            "nuance_en": "Never write 'there will have' — always 'there will be'."
+          }
+        ]
+      }
+    ]
+  }
+}

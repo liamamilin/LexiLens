@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "SD": ["walk"],
-    "RU": ["wind"],
-    "FW": ["but"],
+    "RU": ["building", "neighborhood", "wind"],
+    "SD": ["commute", "build", "move-in"],
+    "FW": ["city-prep", "city-there"],
+    "Others": ["right-around-the-corner"],
     "notes_zh": "城市街道尺度一目了然：alley（窄巷）→ road（通用路）→ avenue（宽街）→ boulevard（景观林荫大道）。"
   },
   "toy": {

@@ -1,0 +1,131 @@
+{
+  "id": "city-prep",
+  "category": "FW",
+  "ru": "city",
+  "related_rus": ["language", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "on / at / in / across from",
+    "phonetic": "/ɑːn · æt · ɪn/",
+    "zh": "城市地址与指路四大介词骨架",
+    "en_gloss": "Four exact prepositions for street names (on), door numbers (at), districts (in), and facing landmarks (across from).",
+    "zh_gloss": "英文报地址和指路绝不会错的黄金四阶：**on** 接街道名（on Oak Street），**at** 接具体门牌号（at 42 Oak Street），**in** 接城市/街区（in Portland），**across from** 接正对面地标。",
+    "example": {
+      "en": "The bakery is in Midtown, on Elm Street, at number 18, right across from the station.",
+      "zh": "那家面包店在中城区，在榆树街上，18 号门牌，就在车站正对面。"
+    }
+  },
+  "micros": [
+    {
+      "word": "on (a street)",
+      "phonetic": "/ɑːn/",
+      "level": 2,
+      "zh": "on · 在（某条街/路）上",
+      "tag": "只有路名、没有门牌号时用 on",
+      "en_gloss": "Used for street, road, or avenue names when no exact building number is given.",
+      "zh_gloss": "英文把街道看成一条线或平面，所以说“我在主街上住”用 **on Main Street**（英式有时用 in，美式全用 on）。",
+      "when_to_use": "指路说某家店在某条街上、在街角（on the corner）。",
+      "when_awkward": "前面加上了具体门牌号 42 号（有门牌号必须切到 at ✅！）。",
+      "example": {
+        "en": "There are three independent bookshops on Valencia Street.",
+        "zh": "瓦伦西亚街上有三家独立书店。"
+      }
+    },
+    {
+      "word": "at (an exact address)",
+      "phonetic": "/æt/",
+      "level": 2,
+      "zh": "at · 在（精确门牌号/路口点）",
+      "tag": "有门牌号必用 at · at 250 Pine St",
+      "en_gloss": "Pinpoints an exact street address number, intersection, or transit stop.",
+      "zh_gloss": "只要地址里出现了具体门牌号（at 250 Pine Street）或者精确路口/车站（at the corner / at the station），立刻用 **at**！",
+      "when_to_use": "约打车上车点、写带门牌号的完整英文地址。",
+      "when_awkward": "后面接一整座城市或国家（城市用 in）。",
+      "example": {
+        "en": "Meet me at 120 Harbor Road right next to the red mailbox.",
+        "zh": "在海港路 120 号红色邮箱旁边跟我碰头。"
+      }
+    },
+    {
+      "word": "across from",
+      "phonetic": "/əˈkrɔːs frʌm/",
+      "level": 2,
+      "zh": "across from · 在……正对面",
+      "tag": "指路神器 · 隔着马路相望",
+      "en_gloss": "Directly on the opposite side of a street, plaza, or river (often clearer than 'opposite').",
+      "zh_gloss": "指路比 opposite 更常用也更不易歧义：**across from the library**（就在图书馆马路正对面）。",
+      "when_to_use": "告诉朋友餐厅就在地铁出口马路对面。",
+      "when_awkward": "同一排紧挨着的两家店（紧挨着用 next to）。",
+      "example": {
+        "en": "You can't miss the flower kiosk — it's right across from the subway exit.",
+        "zh": "你不会错过那家花亭的——它就在地铁出口正对面。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["road", "building", "neighborhood"],
+    "SD": ["commute", "move-in", "build"],
+    "FW": ["city-there"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "地址精度由粗到细：城市街区用 in，只有路名用 on，精确到门牌号用 at，隔街相望用 across from！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动地址介词开关，一秒锁定“在整座城（in）”“在某条街（on）”“在具体门牌号（at）”和“在马路对面（across from）”。",
+    "prompt_en": "Flip between 'in', 'on', 'at', and 'across from' to nail every street address and direction.",
+    "scenarios": [
+      {
+        "ru": "city",
+        "ru_zh": "英文指路 · 地址四层精度",
+        "clause_a_en": "Match the preposition to how exact the location is:",
+        "clause_a_zh": "看清你给的位置有多精确，选对介词：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "Her architecture studio is in the historic waterfront district.",
+            "clause_b_zh": "她的建筑工作室位于历史悠久的滨水片区。",
+            "tilt": -40,
+            "relation_zh": "大区域 / 城市 / 街区（in）",
+            "relation_en": "District or City",
+            "nuance_zh": "城市、城区、街区这种“面状范围”，一律用 in。",
+            "nuance_en": "Broad area — cities, neighborhoods, and districts."
+          },
+          {
+            "word": "on",
+            "tier": "macro",
+            "clause_b_en": "The best noodle shop in town sits on Cedar Avenue.",
+            "clause_b_zh": "全城最好吃的面馆就在雪松大道上。",
+            "tilt": -10,
+            "relation_zh": "街道名称（on + 路名）",
+            "relation_en": "Street Name",
+            "nuance_zh": "只报路名不报门牌号时，记住用 on。",
+            "nuance_en": "Use 'on' for named streets without a house number."
+          },
+          {
+            "word": "at",
+            "tier": "micro",
+            "clause_b_en": "Drop the parcel at 48 Cedar Avenue, Suite 2B.",
+            "clause_b_zh": "请把包裹送到雪松大道 48 号 2B 室。",
+            "tilt": 25,
+            "relation_zh": "精确门牌号 / 路口点（at）",
+            "relation_en": "Exact Address",
+            "nuance_zh": "只要前面出现门牌数字，立刻切回 at！",
+            "nuance_en": "Switch to 'at' the moment a street number appears."
+          },
+          {
+            "word": "across from",
+            "tier": "micro",
+            "clause_b_en": "Our meeting spot is the café across from the central library.",
+            "clause_b_zh": "我们的碰头地点是中心图书馆正对面的咖啡馆。",
+            "tilt": 55,
+            "relation_zh": "马路正对面（across from）",
+            "relation_en": "Opposite Side",
+            "nuance_zh": "最直观的口语指路法：借对面大建筑帮你定位。",
+            "nuance_en": "Clear landmark anchor on the opposite side of the street."
+          }
+        ]
+      }
+    ]
+  }
+}

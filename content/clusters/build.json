@@ -1,0 +1,107 @@
+{
+  "id": "build",
+  "category": "SD",
+  "ru": "city",
+  "related_rus": ["work", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "build on",
+    "phonetic": "/bɪld ɑːn/",
+    "zh": "建造 / 盖楼（大词 · 营造动作锚点）",
+    "en_gloss": "The everyday verb for constructing houses, bridges, or neighborhoods.",
+    "zh_gloss": "建筑与规划最通用的大词：盖房子（build a house）、修桥（build a bridge）；但在城市更新里，保留修复、翻新、扩建和拆除截然不同。",
+    "example": {
+      "en": "They plan to build a wooden pedestrian bridge across the canal.",
+      "zh": "他们计划在运河上修建一座木质人行桥。"
+    }
+  },
+  "micros": [
+    {
+      "word": "renovate",
+      "phonetic": "/ˈrenəveɪt/",
+      "level": 2,
+      "zh": "翻新改造（老房换新颜）",
+      "tag": "保留骨架 · 内部现代化",
+      "en_gloss": "To repair, modernize, and refresh an old building so it feels new inside.",
+      "zh_gloss": "外墙和主体结构还在，但把老旧管道、厨房、地板全部拆掉重新装修升级（renovate an old loft）。",
+      "when_to_use": "老破小二手房翻新、老厂房改造成文创办公区。",
+      "when_awkward": "把一栋房子用推土机彻底推平（那是 demolish）。",
+      "example": {
+        "en": "We renovated the 1970s kitchen without knocking down any load-bearing walls.",
+        "zh": "我们翻新了那间七十年代的厨房，没拆任何承重墙。"
+      }
+    },
+    {
+      "word": "restore",
+      "phonetic": "/rɪˈstɔːr/",
+      "level": 2,
+      "zh": "修复如初（保护历史原貌）",
+      "tag": "修旧如旧 · 敬畏历史",
+      "en_gloss": "To carefully bring a historic building or artwork back to its original condition.",
+      "zh_gloss": "和 renovate 相反！renovate 是“改得更现代”，**restore** 是花大心思找老工匠把百年古建“原汁原味修回当年的样子”。",
+      "when_to_use": "修复百年教堂彩窗、修旧如旧保护历史街区。",
+      "when_awkward": "给老房子装上赛博朋克霓虹灯和全屋智能屏幕（那是 modernize / renovate）。",
+      "example": {
+        "en": "Craftspeople spent two years restoring the theater's original plaster ceiling.",
+        "zh": "工匠们花了两年时间把剧院原有的石膏穹顶修复如初。"
+      }
+    },
+    {
+      "word": "expand",
+      "phonetic": "/ɪkˈspænd/",
+      "level": 2,
+      "zh": "扩建 / 扩容",
+      "tag": "向外生长 · 增加面积",
+      "en_gloss": "To make a building, station, or park larger by adding new wings, floors, or space.",
+      "zh_gloss": "原有空间不够用了，往旁边加盖一翼、往上加两层，或把地铁站站台加长（expand the terminal）。",
+      "when_to_use": "图书馆扩建新馆、机场增加航站楼、公园扩充绿地。",
+      "when_awkward": "把原有建筑缩水拆小。",
+      "example": {
+        "en": "The museum will expand next year with a sunlit sculpture wing.",
+        "zh": "博物馆明年将扩建一座采光充足的雕塑新馆。"
+      }
+    },
+    {
+      "word": "demolish",
+      "phonetic": "/dɪˈmɑːlɪʃ/",
+      "level": 2,
+      "zh": "彻底拆除 / 推平",
+      "tag": "清零重建 · 推土机动作",
+      "en_gloss": "To tear down or knock apart a building completely so nothing remains standing.",
+      "zh_gloss": "彻底推倒拆平（也常比喻在辩论中“彻底驳倒对手论点”）。",
+      "when_to_use": "拆除危楼或废弃工厂腾出地块。",
+      "when_awkward": "只是给客厅墙面重新刷一遍白漆。",
+      "example": {
+        "en": "Crews demolished the abandoned warehouse to make room for a public plaza.",
+        "zh": "施工队拆除了废弃仓库，为公共广场腾出空间。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["building", "road", "neighborhood"],
+    "SD": ["move-in", "commute"],
+    "FW": ["city-prep", "city-there"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "城市更新五种动作：推平清零叫 demolish，修旧如旧叫 restore，换新升级叫 renovate，加盖扩容叫 expand，从零新建叫 build。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「拆除清零 ↔ 新建扩张」与「敬畏原貌 ↔ 彻底改新」两个维度上，定位城市施工的 5 种动作。",
+    "prompt_en": "Map construction verbs across preservation vs. transformation and demolition vs. expansion.",
+    "axes": {
+      "x_low_zh": "拆除 / 保留 · Tear Down or Keep",
+      "x_high_zh": "翻新 / 扩建 · Renew & Grow",
+      "y_low_zh": "尊重旧貌 · Preserve Past",
+      "y_high_zh": "推倒 / 焕新 · Transform"
+    },
+    "template_en": "Faced with the aging 1920s theater site, the city chose to {verb} it.",
+    "template_zh": "面对这座建于 1920 年代的老剧院地块，市政府决定{zh_verb}。",
+    "points": [
+      { "word": "restore", "past": "restore", "zh_verb": "请工匠修旧如旧地原貌修复", "x": 34, "y": 16, "tier": "micro", "note_zh": "最敬畏历史：按当年工艺恢复原汁原味。", "note_en": "Brings back original historic character intact." },
+      { "word": "demolish", "past": "demolish", "zh_verb": "彻底拆除推平腾出空地", "x": 14, "y": 82, "tier": "micro", "note_zh": "彻底清零：不留旧结构，推平重来。", "note_en": "Tears the old structure down completely." },
+      { "word": "build on", "past": "build on", "zh_verb": "在上面新建（通用）", "x": 58, "y": 54, "tier": "macro", "note_zh": "营造大词：泛指新建楼房或设施。", "note_en": "Neutral default for constructing new structures." },
+      { "word": "renovate", "past": "renovate", "zh_verb": "保留外壳做现代化翻新", "x": 82, "y": 84, "tier": "micro", "note_zh": "旧瓶装新酒：保留主体，内部彻底焕新。", "note_en": "Modernizes interiors while keeping the frame." },
+      { "word": "expand", "past": "expand", "zh_verb": "向旁加建新翼扩容", "x": 90, "y": 38, "tier": "micro", "note_zh": "体量生长：在原有基础上扩大面积与容量。", "note_en": "Adds new wings, floors, or capacity." }
+    ]
+  }
+}

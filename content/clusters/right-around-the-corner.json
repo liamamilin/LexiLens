@@ -1,0 +1,172 @@
+{
+  "id": "right-around-the-corner",
+  "category": "Others",
+  "ru": "city",
+  "related_rus": ["daily-life", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "near",
+    "phonetic": "/nɪr/",
+    "zh": "很近 / 在附近（大词 · 距离描述锚点）",
+    "en_gloss": "The basic word for close distance — accurate, though flat when you want to reassure a friend or describe a neighborhood.",
+    "zh_gloss": "指路或介绍房子地段时，光说 It's near 太干瘪；用上下面四个地道空间习语，瞬间让听众心里有底。",
+    "example": {
+      "en": "The subway station is near our apartment.",
+      "zh": "地铁站离我们公寓很近。"
+    }
+  },
+  "micros": [
+    {
+      "word": "right around the corner",
+      "phonetic": "/raɪt əˈraʊnd ðə ˈkɔːrnər/",
+      "level": 2,
+      "zh": "就在拐角那儿 / 近在咫尺",
+      "tag": "拐个弯就到 · 也可指时间临近",
+      "en_gloss": "Literally just past the next street turn — or metaphorically happening very soon.",
+      "zh_gloss": "指路最让人安心的一句话：“别急，拐个弯就到啦！”（也常用来形容“春天/假期马上就到了” Spring is right around the corner）。",
+      "when_to_use": "给走累的朋友打气说目的地就在前面拐角、预告某节日快到了。",
+      "when_awkward": "目的地还要坐四十分钟公交车。",
+      "example": {
+        "en": "Don't worry, the pharmacy is right around the corner on Maple Street.",
+        "zh": "别担心，药店就在枫树街拐角那儿。"
+      }
+    },
+    {
+      "word": "within walking distance",
+      "phonetic": "/wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns/",
+      "level": 2,
+      "zh": "在步行可达范围内",
+      "tag": "租房买房 · 黄金卖点",
+      "en_gloss": "Close enough to reach comfortably on foot (usually 5–15 minutes) without needing a car.",
+      "zh_gloss": "租房、订酒店和城市宜居度的金字招牌：地铁站、菜场和公园都在“走着就能到”的圈子里。",
+      "when_to_use": "评价租房地段好、推荐酒店交通便利。",
+      "when_awkward": "需要开车上高速才能到的远郊奥特莱斯。",
+      "example": {
+        "en": "Having a grocery store within walking distance saves us hours every week.",
+        "zh": "步行范围内就有生鲜超市，每周能帮我们省下好几个小时。"
+      }
+    },
+    {
+      "word": "a stone's throw away",
+      "phonetic": "/ə stoʊnz θroʊ əˈweɪ/",
+      "level": 3,
+      "zh": "一箭之遥 / 扔块石头就到",
+      "tag": "生动比喻 · 极近距离",
+      "en_gloss": "A vivid, charming idiom meaning extremely close — literally as far as you could toss a pebble.",
+      "zh_gloss": "特别有画面感的近距离表达：“离海边/公园就扔块石头的距离”（a stone's throw from the beach）。",
+      "when_to_use": "夸酒店离海滩极近、新家就在老公园旁边几步路。",
+      "when_awkward": "在严谨的工程测绘报告里标注精确距离（测绘写米/公里）。",
+      "example": {
+        "en": "The guesthouse sits just a stone's throw away from the quiet harbor.",
+        "zh": "这家民宿离安静的港口只有一步之遥。"
+      }
+    },
+    {
+      "word": "off the beaten path",
+      "phonetic": "/ɔːf ðə ˈbiːtən pæθ/",
+      "level": 2,
+      "zh": "小众冷门 / 远离游客人潮",
+      "tag": "宝藏去处 · 城市探索",
+      "en_gloss": "In a quiet, less-visited spot away from crowded tourist streets.",
+      "zh_gloss": "旅行者和本地老饕最爱的标签：不在网红主街上，需要稍微多走两步才能发现的宝藏小店或安静街区。",
+      "when_to_use": "推荐游客很少但特别有味道的小巷咖啡馆或山间步道。",
+      "when_awkward": "形容每天挤满十万游客的市中心大广场。",
+      "example": {
+        "en": "The ceramic studio is a bit off the beaten path, yet worth the walk.",
+        "zh": "这家陶艺工作室有点偏在冷门小巷里，但绝对值得走一趟。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["road", "building", "neighborhood"],
+    "SD": ["commute", "move-in"],
+    "FW": ["city-prep", "city-there"],
+    "Others": ["yes"],
+    "notes_zh": "城市距离与宝藏地段四大话术：拐角就到用 right around the corner，步行可达用 within walking distance，极近比喻用 a stone's throw away，冷门宝藏用 off the beaten path。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换指路与推荐地段的场合，把干瘪的 near 换成自带画面感和生活气息的地道短语。",
+    "prompt_en": "Switch city-navigation moments to replace plain 'near' with vivid spatial idioms.",
+    "base_intent_zh": "核心意图：描述地点距离或街区位置感",
+    "base_intent_en": "Core Intent: Describing proximity and neighborhood vibe",
+    "meters": {
+      "a_zh": "距离极近度 Closeness",
+      "a_en": "Closeness",
+      "b_zh": "画面/生活质感 Flavor",
+      "b_en": "Flavor"
+    },
+    "channels": [
+      {
+        "id": "near",
+        "label_zh": "基准 · 笼统很近",
+        "label_en": "Plain Near",
+        "word": "near",
+        "tier": "macro",
+        "warmth": 65,
+        "formality": 20,
+        "prompt_q_en": "Moment: Quick map check",
+        "reply_en": "There's a quiet library near the train station.",
+        "reply_zh": "火车站附近有一家安静的图书馆。",
+        "tip_zh": "信息清晰但平淡，听不出要不要打车还是走两步就到。",
+        "tip_en": "Clear baseline, though vague on walking time."
+      },
+      {
+        "id": "corner",
+        "label_zh": "指路 · 拐角就到",
+        "label_en": "Around the Corner",
+        "word": "right around the corner",
+        "tier": "micro",
+        "warmth": 94,
+        "formality": 65,
+        "prompt_q_en": "Moment: Guiding a tired friend on foot",
+        "reply_en": "Hang in there — the noodle shop is right around the corner.",
+        "reply_zh": "再走两步——面馆就在拐角那儿了。",
+        "tip_zh": "距离极近又暖心：立刻给人“马上到了”的确定感。",
+        "tip_en": "Reassuringly close — literally one turn away."
+      },
+      {
+        "id": "stone",
+        "label_zh": "比喻 · 一步之遥",
+        "label_en": "Stone's Throw",
+        "word": "a stone's throw away",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 90,
+        "prompt_q_en": "Moment: Describing an apartment by the park",
+        "reply_en": "Their loft is a stone's throw away from the riverside bike trail.",
+        "reply_zh": "他们的阁楼离河滨自行车道只有一步之遥。",
+        "tip_zh": "画面感极强：比 very close 更地道、更有文采。",
+        "tip_en": "Charming, vivid idiom for ultra-close proximity."
+      },
+      {
+        "id": "walking",
+        "label_zh": "租房 · 步行可达",
+        "label_en": "Walking Distance",
+        "word": "within walking distance",
+        "tier": "micro",
+        "warmth": 78,
+        "formality": 58,
+        "prompt_q_en": "Moment: Reviewing a hotel or apartment",
+        "reply_en": "Three bakeries and a subway stop are within walking distance of the flat.",
+        "reply_zh": "公寓步行范围内就有三家面包店和一个地铁站。",
+        "tip_zh": "地产、旅游评价里最实用、最让人心动的卖点词。",
+        "tip_en": "Gold-standard phrase for livable neighborhoods."
+      },
+      {
+        "id": "beaten-path",
+        "label_zh": "探店 · 小众冷门",
+        "label_en": "Off the Beaten Path",
+        "word": "off the beaten path",
+        "tier": "micro",
+        "warmth": 30,
+        "formality": 95,
+        "prompt_q_en": "Moment: Sharing a hidden local spot",
+        "reply_en": "That garden teahouse is off the beaten path, far from tour buses.",
+        "reply_zh": "那家花园茶室藏在冷门小巷里，远离观光大巴人潮。",
+        "tip_zh": "反其道而行之：刻意远离闹市主街，主打安静宝藏感。",
+        "tip_en": "Celebrates quiet discovery away from crowded main drags."
+      }
+    ]
+  }
+}
