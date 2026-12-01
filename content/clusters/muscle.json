@@ -1,0 +1,144 @@
+{
+  "id": "muscle",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["health", "learning"],
+  "status": "evergreen",
+  "macro": {
+    "word": "muscle",
+    "phonetic": "/ˈmʌsəl/",
+    "zh": "肌肉（大词 · 发力与体能锚点）",
+    "en_gloss": "Contractile body tissue that produces movement and strength — literal or metaphorical.",
+    "zh_gloss": "健身、运动与日常发力最通用的大词：肌肉酸痛（sore muscles）、肌肉记忆（muscle memory）全靠它兜底。",
+    "example": {
+      "en": "Consistent practice turns awkward syntax into effortless muscle memory.",
+      "zh": "持续练习会把生硬的句法变成毫不费力的肌肉记忆。"
+    }
+  },
+  "micros": [
+    {
+      "word": "core",
+      "phonetic": "/kɔːr/",
+      "level": 2,
+      "zh": "核心肌群（躯干稳定中心）",
+      "tag": "健身与体态高频 · 腹背深层发力",
+      "en_gloss": "The central band of abdominal and lower-back muscles that stabilizes your whole body.",
+      "zh_gloss": "不是单指六块腹肌，而是像天然腰带一样护住脊柱的整个躯干深层肌群（engage your core 收紧核心）。",
+      "when_to_use": "平板支撑、跑步稳姿、引申指任何事物的“核心（core idea）”。",
+      "when_awkward": "指手臂二头肌或小腿肚。",
+      "example": {
+        "en": "Keep your core engaged while holding the plank for sixty seconds.",
+        "zh": "做六十秒平板支撑时，全程收紧你的核心肌群。"
+      }
+    },
+    {
+      "word": "tendon",
+      "phonetic": "/ˈtendən/",
+      "level": 2,
+      "zh": "肌腱 / 筋（肌肉连骨头）",
+      "tag": "传力钢索 · 跟腱（Achilles tendon）高频",
+      "en_gloss": "A tough fibrous cord that anchors muscle to bone so force can pull the skeleton.",
+      "zh_gloss": "把肌肉绑在骨头上的坚韧白筋（阿喀琉斯之踵就是 Achilles tendon 跟腱）；记住：**肌肉→骨头 = tendon**。",
+      "when_to_use": "聊跑步跟腱发炎、运动热身拉伸、比喻致命弱点。",
+      "when_awkward": "混淆为骨头连骨头的韧带（那是 ligament）。",
+      "example": {
+        "en": "Warming up your calves protects your Achilles tendon during sprints.",
+        "zh": "冲刺前把小腿热身充分，能有效保护跟腱。"
+      }
+    },
+    {
+      "word": "ligament",
+      "phonetic": "/ˈlɪɡəmənt/",
+      "level": 3,
+      "zh": "韧带（骨头连骨头）",
+      "tag": "关节稳定绑带 · 崴脚/膝盖伤高频",
+      "en_gloss": "A strong elastic band connecting bone to bone across a joint to prevent over-twisting.",
+      "zh_gloss": "把两块骨头绑在一起稳住关节的弹性带（如膝盖十字韧带 ACL）；记住：**骨头→骨头 = ligament**，崴脚拉伤的就是它！",
+      "when_to_use": "聊篮球/足球膝盖韧带伤、崴脚扭伤（sprain）。",
+      "when_awkward": "普通练完腿第二天的肌肉酸痛。",
+      "example": {
+        "en": "A sharp twist on the court tore a ligament in his right knee.",
+        "zh": "球场上一次急转扭伤撕裂了他右膝的一条韧带。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["bone", "posture", "pain"],
+    "SD": ["walk", "touch"],
+    "Others": ["ouch"],
+    "notes_zh": "健身和看运动医学最容易混的两个词，一句话秒分：连着「肌肉和骨头」传力的是 tendon（肌腱），绑住「骨头和骨头」稳关节的是 ligament（韧带）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动运动解剖焦距：从宏观的「体能力量」拉近到「肌肉」，再精准分清「核心肌群」「肌腱」与「韧带」。",
+    "prompt_en": "Zoom from overall 'strength' to 'muscle', then distinguish 'core', 'tendon', and 'ligament'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "strength",
+        "zh": "力量 / 体能（宏观能力）",
+        "zoom": "0.5× 整体体能",
+        "naturalness": "broad",
+        "scene_zh": "力量训练、耐力表现或引申指个人优势",
+        "scene_en": "Overall physical power or personal advantage",
+        "sentence_en": "Two sessions of strength training a week pay off for decades.",
+        "sentence_zh": "每周两次力量训练，能带来几十年的健康回报。",
+        "insight_zh": "看的是整体输出能力，而不指明具体哪块组织。",
+        "insight_en": "Focuses on overall output rather than anatomy."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "muscle",
+        "zh": "肌肉（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "增肌、酸痛、拉伸与肌肉记忆",
+        "scene_en": "Workouts, soreness, and muscle memory",
+        "sentence_en": "Gentle stretching helps tight muscles recover faster.",
+        "sentence_zh": "轻柔拉伸能帮紧绷的肌肉更快恢复。",
+        "insight_zh": "最通用的发力组织大词，健身与学习隐喻通吃。",
+        "insight_en": "Universal anchor for workouts and 'muscle memory'."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "tendon",
+        "zh": "肌腱（肌肉↔骨头连接索）",
+        "zoom": "3× 传力连接",
+        "naturalness": "sharp",
+        "scene_zh": "跑步跟腱保护、肌腱炎、发力传导",
+        "scene_en": "Muscle-to-bone force cable (e.g., Achilles tendon)",
+        "sentence_en": "Jumping cold without a warmup puts heavy strain on your tendons.",
+        "sentence_zh": "不热身直接猛跳会给肌腱带来极大负担。",
+        "insight_zh": "精准定位“肌肉连骨头”的那根韧筋，跑者必会。",
+        "insight_en": "Links muscle to bone — critical in running and jumping."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "ligament",
+        "zh": "韧带（骨头↔骨头稳定带）",
+        "zoom": "10× 关节深层",
+        "naturalness": "sharp",
+        "scene_zh": "崴脚扭伤、膝盖护具与运动医学诊断",
+        "scene_en": "Bone-to-bone joint stabilizer (e.g., ankle or knee)",
+        "sentence_en": "An ankle sprain happens when a ligament stretches past its limit.",
+        "sentence_zh": "崴脚扭伤本质上是韧带被拉过了承受极限。",
+        "insight_zh": "精准定位“骨头连骨头”的关节绑带，看运动伤病一眼秒懂。",
+        "insight_en": "Stabilizes bone-to-bone joints — the key word for sprains."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你打球急停时不小心崴了脚，医生解释说是“连接脚踝两块骨头的稳定组织拉伤了”，这是哪个词？",
+        "scenario_en": "Scenario 1: You twisted your ankle playing ball, stretching the tissue that connects bone to bone.",
+        "target_level": 3,
+        "feedback_ok_zh": "太准了！记住口诀：骨连骨稳关节 = ligament（韧带），肌连骨传力 = tendon（肌腱）。",
+        "feedback_ok_en": "Spot on! Bone-to-bone joint stabilizer is 'ligament'.",
+        "feedback_miss_zh": "再拉近一点：找专门连接“骨头与骨头”的那个组织。"
+      }
+    ]
+  }
+}

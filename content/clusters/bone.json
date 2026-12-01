@@ -1,0 +1,144 @@
+{
+  "id": "bone",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["health"],
+  "status": "evergreen",
+  "macro": {
+    "word": "bone",
+    "phonetic": "/boʊn/",
+    "zh": "骨头（大词 · 人体支架锚点）",
+    "en_gloss": "The hard calcified tissue forming the body's frame — universal in daily and medical talk.",
+    "zh_gloss": "人体内部支架最通用的兜底大词：骨折（broken bone）、剔鱼刺（fish bone）、冻透骨髓（chilled to the bone）全靠它。",
+    "example": {
+      "en": "The icy harbor wind chilled us straight to the bone.",
+      "zh": "港口刺骨的寒风把我们冻透到了骨子里。"
+    }
+  },
+  "micros": [
+    {
+      "word": "spine",
+      "phonetic": "/spaɪn/",
+      "level": 2,
+      "zh": "脊柱 / 脊椎（也指骨气与书脊）",
+      "tag": "人体中轴 · 高频隐喻词",
+      "en_gloss": "The central column of bones supporting the back — also used for courage or a book's edge.",
+      "zh_gloss": "既是撑起整个体态的脊柱（straighten your spine），也指“书脊”，还比喻“有骨气、有担当（have a spine）”。",
+      "when_to_use": "体态训练、背痛看医生、书架上看书脊、夸人有原则。",
+      "when_awkward": "指手臂或大腿上的长骨。",
+      "example": {
+        "en": "Good chair support keeps your spine aligned during long coding sessions.",
+        "zh": "好的座椅支撑能在长时间写代码时让脊柱保持笔直。"
+      }
+    },
+    {
+      "word": "rib",
+      "phonetic": "/rɪb/",
+      "level": 2,
+      "zh": "肋骨（也指烤排骨）",
+      "tag": "胸腔护甲 · 医学与美食双高频",
+      "en_gloss": "One of the curved bones arching around the chest to shield the heart and lungs.",
+      "zh_gloss": "围成胸腔护住心肺的弧形骨头（rib cage 胸廓）；在餐厅菜单上复数 ribs 就是“烤肋排”！",
+      "when_to_use": "跑步岔气/胸侧撞痛、餐厅点烤排骨。",
+      "when_awkward": "指头骨或腿骨。",
+      "example": {
+        "en": "He bruised a rib after sliding on the wet basketball court.",
+        "zh": "他在湿滑的篮球场上滑倒后撞伤了一根肋骨。"
+      }
+    },
+    {
+      "word": "vertebra",
+      "phonetic": "/ˈvɜːrtɪbrə/",
+      "level": 3,
+      "zh": "单节椎骨",
+      "tag": "医疗解剖级 · 脊柱的单个积木块",
+      "en_gloss": "One individual small bone segment stacked together to form the spine.",
+      "zh_gloss": "脊柱（spine）是由 33 块单独的 vertebra（复数 vertebrae）像积木一样叠起来的，骨科核磁共振报告常客。",
+      "when_to_use": "骨科片子解读、瑜伽教练精准指令“一节一节卷起脊柱（vertebra by vertebra）”。",
+      "when_awkward": "日常随口说“我背有点酸”。",
+      "example": {
+        "en": "Roll back up slowly, stacking one vertebra at a time.",
+        "zh": "慢慢卷身坐直，像叠积木一样一节一节把椎骨立起来。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["muscle", "posture", "pain"],
+    "FW": ["through"],
+    "Others": ["ouch"],
+    "notes_zh": "从整副骨架（skeleton）一路缩放到骨头（bone）、脊柱（spine）和单节椎骨（vertebra），体态、健身和看医生一下精准到位。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动 X 光焦距滑块，从整副「骨架」拉近到「骨头」，再聚焦到「脊柱」和单块「椎骨」。",
+    "prompt_en": "Zoom the X-ray lens from the whole 'skeleton' to 'bone', 'spine', and a single 'vertebra'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "skeleton",
+        "zh": "整副骨架（系统广角）",
+        "zoom": "0.5× 全身支架",
+        "naturalness": "broad",
+        "scene_zh": "宏观人体结构、也常比喻文章或代码的“骨架框架”",
+        "scene_en": "Full structural frame (literal or metaphorical)",
+        "sentence_en": "Write the rough skeleton of the essay before polishing sentences.",
+        "sentence_zh": "先搭出文章的粗略骨架，再去打磨句子。",
+        "insight_zh": "强在“整体支撑框架”视角，软件开发里的 skeleton code 也是它。",
+        "insight_en": "Zooms out to the whole structural framework."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "bone",
+        "zh": "骨头（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常谈骨折、补钙、鱼刺或冻透骨髓",
+        "scene_en": "Everyday talk about bones and fractures",
+        "sentence_en": "Luckily the X-ray showed no broken bones.",
+        "sentence_zh": "幸好 X 光片显示没有骨折。",
+        "insight_zh": "最自然的生活大词，看急诊和日常聊天首选。",
+        "insight_en": "Universal everyday anchor."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "spine",
+        "zh": "脊柱（中轴结构小词）",
+        "zoom": "3× 中轴特写",
+        "naturalness": "sharp",
+        "scene_zh": "久坐护腰、体态校准、书脊与“骨气”隐喻",
+        "scene_en": "Back alignment, posture, and backbone",
+        "sentence_en": "A chill ran straight down my spine when the lights went out.",
+        "sentence_zh": "灯突然灭了，一股寒意直冲我的脊梁骨。",
+        "insight_zh": "画面感和隐喻力双高：人体中轴线，连接体态与情绪。",
+        "insight_en": "High-impact word linking posture, nerves, and courage."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "vertebra",
+        "zh": "单节椎骨（骨科显微级）",
+        "zoom": "10× 医学特写",
+        "naturalness": "overkill",
+        "scene_zh": "核磁共振报告、物理治疗或瑜伽逐节伸展指令",
+        "scene_en": "Clinical orthopedics or mindful spinal roll-ups",
+        "sentence_en": "The physical therapist checked each lower vertebra carefully.",
+        "sentence_zh": "物理治疗师仔细检查了每一节腰椎骨。",
+        "insight_zh": "精准到单块骨节：医疗和专业训练极佳，日常闲聊说 back 或 spine 就够了。",
+        "insight_en": "Clinical precision — swap back to 'spine' in casual chat."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想用英语说“先搭出整个项目的结构骨架，再往里填细节”。",
+        "scenario_en": "Scenario 1: You want to say 'build the structural outline of the project before adding details.'",
+        "target_level": 0,
+        "feedback_ok_zh": "漂亮！skeleton 不仅指人体骨架，也是工程和写作里“框架结构”的地道大词。",
+        "feedback_ok_en": "Spot on! 'Skeleton' is the classic metaphor for a structural framework.",
+        "feedback_miss_zh": "往最广角拉一拉，找代表“整副支架结构”的词。"
+      }
+    ]
+  }
+}

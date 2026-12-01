@@ -1,0 +1,122 @@
+{
+  "id": "smell",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["daily-life", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "smell",
+    "phonetic": "/smel/",
+    "zh": "气味 / 闻（大词 · 嗅觉锚点）",
+    "en_gloss": "Any scent, fragrance, or odor detected by the nose — completely neutral.",
+    "zh_gloss": "嗅觉领域最通用的大词：既可以形容咖啡香（good smell），也可以指怪味（weird smell），名词动词通吃。",
+    "example": {
+      "en": "The warm smell of freshly baked bread drifted down the street.",
+      "zh": "刚出炉面包的暖香飘满了整条街。"
+    }
+  },
+  "micros": [
+    {
+      "word": "scent",
+      "phonetic": "/sent/",
+      "level": 2,
+      "zh": "清香 / 淡雅气味（也指动物追踪的气味）",
+      "tag": "轻柔好闻 · 花草/香水/雨后",
+      "en_gloss": "A light, pleasant, natural fragrance — or the faint trail an animal tracks.",
+      "zh_gloss": "比 smell 优雅得多，专指松林、花朵、雨后泥土或淡香水那种清爽宜人的清香。",
+      "when_to_use": "雨后松林、花香、蜡烛与香水前调。",
+      "when_awkward": "垃圾桶或变质鱼虾发出的恶臭。",
+      "example": {
+        "en": "A faint scent of pine needles lingered after the rain.",
+        "zh": "雨后空气里萦绕着一缕淡淡的松针清香。"
+      }
+    },
+    {
+      "word": "aroma",
+      "phonetic": "/əˈroʊmə/",
+      "level": 2,
+      "zh": "浓郁香气（食物/咖啡/茶专属）",
+      "tag": "浓醇诱人 · 让人瞬间流口水",
+      "en_gloss": "A rich, appetizing smell rising from food, coffee, tea, or spices.",
+      "zh_gloss": "几乎专供美食与饮品：现磨手冲咖啡、慢炖高汤、刚烤好的肉桂卷那种扑鼻的醇香。",
+      "when_to_use": "咖啡馆、面包房、炖菜、茶叶和葡萄酒香气。",
+      "when_awkward": "形容洗发水或刚涂完的油漆味。",
+      "example": {
+        "en": "The rich aroma of roasted coffee beans filled the tiny café.",
+        "zh": "烘焙咖啡豆的浓郁醇香盈满了整间小咖啡馆。"
+      }
+    },
+    {
+      "word": "whiff",
+      "phonetic": "/wɪf/",
+      "level": 2,
+      "zh": "一缕掠过的气味（转瞬即逝）",
+      "tag": "极淡 + 一闪而过",
+      "en_gloss": "A brief, faint puff of smell carried past your nose by a breeze.",
+      "zh_gloss": "微风吹过时鼻子猛地捕捉到的一丝气味（catch a whiff of），好闻难闻都能用，重点是“一闪而过”。",
+      "when_to_use": "路过面包店闻到一缕香气、空气里隐约一丝海风咸味或煤气味。",
+      "when_awkward": "整个房间里久久不散的浓烈气味。",
+      "example": {
+        "en": "We caught a brief whiff of ocean salt as the bus neared the coast.",
+        "zh": "公交车靠近海岸时，我们闻到了一缕掠过的海风咸味。"
+      }
+    },
+    {
+      "word": "odor",
+      "phonetic": "/ˈoʊdər/",
+      "level": 2,
+      "zh": "异味 / 气味（偏中性或微贬）",
+      "tag": "偏负面 · 体味/冰箱/化学味",
+      "en_gloss": "A distinct, usually unwelcome smell — common in hygiene and science.",
+      "zh_gloss": "虽然词典里偏中性，但日常英文里几乎总指让人想除掉的味道（body odor 体味、odor-free 无异味）。",
+      "when_to_use": "冰箱除味、运动鞋异味、实验室化学气味。",
+      "when_awkward": "夸赞朋友煮的拿铁或喷的香水（说 odor 会很冒犯！）。",
+      "example": {
+        "en": "Baking soda absorbs stubborn odors inside the fridge.",
+        "zh": "小苏打能吸附冰箱里顽固的异味。"
+      }
+    },
+    {
+      "word": "stench",
+      "phonetic": "/stentʃ/",
+      "level": 2,
+      "zh": "刺鼻恶臭",
+      "tag": "极浓 + 令人作呕",
+      "en_gloss": "A powerful, disgusting, overwhelming foul smell.",
+      "zh_gloss": "嗅觉负面天花板：腐烂垃圾、下水道污水那种熏得人捂鼻退后三步的剧烈恶臭。",
+      "when_to_use": "烈日下的腐臭垃圾、泄露的污水沟。",
+      "when_awkward": "形容微微有点蒜味或淡淡的汗味。",
+      "example": {
+        "en": "An unbearable stench rose from the stagnant drainage ditch.",
+        "zh": "发臭的死水沟里升起一股令人窒息的恶臭。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "waste", "skin"],
+    "SD": ["breathe", "taste"],
+    "Others": ["ouch"],
+    "notes_zh": "英文嗅觉词自带鲜明感情色彩：好闻分清淡（scent）与美食浓香（aroma），难闻分一般异味（odor）与剧烈恶臭（stench）。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「愉悦度（刺鼻恶臭↔迷人香气）」与「浓度（一缕掠过↔浓郁扑鼻）」，2 分钟彻底分清五个气味词。",
+    "prompt_en": "Drag across Pleasantness (Foul to Delightful) and Strength (Faint to Intense) to pick the exact smell word.",
+    "axes": {
+      "x_low_zh": "难闻 / 刺鼻 · Foul",
+      "x_high_zh": "好闻 / 迷人 · Pleasant",
+      "y_low_zh": "淡雅 / 一闪而过 · Faint",
+      "y_high_zh": "浓郁扑鼻 · Intense"
+    },
+    "template_en": "Opening the door, we were met with a distinct {verb}.",
+    "template_zh": "推开门那一刻，迎面飘来一股明显的{zh_verb}。",
+    "points": [
+      { "word": "stench", "past": "horrible stench", "zh_verb": "熏得人捂鼻的刺鼻恶臭", "x": 12, "y": 90, "tier": "micro", "note_zh": "最难闻、最浓烈的恶臭，几乎让人作呕。", "note_en": "Overwhelming, disgusting foul smell." },
+      { "word": "odor", "past": "stale odor", "zh_verb": "让人想除掉的陈旧异味", "x": 24, "y": 42, "tier": "micro", "note_zh": "偏负面的明显气味（体味、冰箱味、潮湿霉味）。", "note_en": "Noticeable unwelcome smell." },
+      { "word": "smell", "past": "familiar smell", "zh_verb": "熟悉的气味（中性）", "x": 50, "y": 50, "tier": "macro", "note_zh": "原点大词：好闻难闻都能先用它兜底。", "note_en": "Neutral macro anchor for any smell." },
+      { "word": "whiff", "past": "passing whiff", "zh_verb": "一闪而过的淡淡一缕气味", "x": 56, "y": 14, "tier": "micro", "note_zh": "极轻、随风掠过的一丝气味，转瞬即逝。", "note_en": "Brief, fleeting hint of a smell on the air." },
+      { "word": "scent", "past": "fresh scent", "zh_verb": "清爽淡雅的自然花木香", "x": 82, "y": 36, "tier": "micro", "note_zh": "轻柔宜人，常用于花草、雨后松林或淡香水。", "note_en": "Light, natural, pleasant fragrance." },
+      { "word": "aroma", "past": "warm aroma", "zh_verb": "扑鼻诱人的咖啡与食物醇香", "x": 90, "y": 86, "tier": "micro", "note_zh": "浓郁且勾起食欲，专攻烘焙、咖啡、茶与炖菜。", "note_en": "Rich, appetizing smell of food or coffee." }
+    ]
+  }
+}

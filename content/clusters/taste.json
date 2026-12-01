@@ -1,0 +1,122 @@
+{
+  "id": "taste",
+  "category": "SD",
+  "ru": "body",
+  "related_rus": ["daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "taste",
+    "phonetic": "/teɪst/",
+    "zh": "味道 / 尝（大词 · 味觉原点）",
+    "en_gloss": "Sense flavor on the tongue — also used for aesthetic preference ('good taste').",
+    "zh_gloss": "味觉最通用的大词：尝一口（have a taste）、味道不错（tastes great），还能引申为“审美品位”。",
+    "example": {
+      "en": "Taste the broth first before adding any extra salt.",
+      "zh": "再加盐之前，先尝一口汤底的味道。"
+    }
+  },
+  "micros": [
+    {
+      "word": "bland",
+      "phonetic": "/blænd/",
+      "level": 2,
+      "zh": "寡淡无味（缺少层次）",
+      "tag": "平淡乏味 · 菜或内容都适用",
+      "en_gloss": "Lacking strong flavor, seasoning, or character — dull on the tongue.",
+      "zh_gloss": "不是“清爽”，而是没放够调料、吃起来索然无味的“寡淡”；也高频用来吐槽文章/设计平庸无趣。",
+      "when_to_use": "吐槽水煮鸡胸肉没味道、平淡无奇的演讲。",
+      "when_awkward": "夸赞清蒸海鲈鱼鲜嫩清甜（夸清淡要用 light / delicate，别用 bland！）。",
+      "example": {
+        "en": "Without ginger and scallions, the soup tasted a bit bland.",
+        "zh": "没放姜葱，这碗汤喝起来有点寡淡。"
+      }
+    },
+    {
+      "word": "savory",
+      "phonetic": "/ˈseɪvəri/",
+      "level": 2,
+      "zh": "咸鲜醇厚（非甜食的鲜美）",
+      "tag": "鲜香浓郁 · 炖菜/高汤/烤肉灵魂词",
+      "en_gloss": "Rich, salty, umami-forward, and deeply satisfying — the counterpart to sweet.",
+      "zh_gloss": "中餐和西餐美食家最爱的词！和 sweet（甜口）相对，指鲜美、咸香、有锅气和回味的醇厚口感。",
+      "when_to_use": "区分咸口点心和甜口点心、夸拉面汤底或煎鱼鲜香。",
+      "when_awkward": "形容冰淇淋、蛋糕或糖果。",
+      "example": {
+        "en": "I usually prefer savory breakfasts like eggs and broth over sweet pastries.",
+        "zh": "相比甜点，我通常更偏爱鸡蛋和热汤这种咸鲜口早餐。"
+      }
+    },
+    {
+      "word": "tangy",
+      "phonetic": "/ˈtæŋi/",
+      "level": 2,
+      "zh": "酸爽带劲 / 酸甜开胃",
+      "tag": "明亮果酸 · 刺激唾液分泌",
+      "en_gloss": "Pleasantly sharp, bright, and slightly tart — like citrus, yogurt, or barbecue glaze.",
+      "zh_gloss": "不是坏掉发酸（sour），而是像柠檬汁、百香果、酸奶或酸辣酱那种令人精神一振的明快酸爽。",
+      "when_to_use": "柠檬酱、酸面包（sourdough）、酸奶、酸甜沙拉汁。",
+      "when_awkward": "变质发馊的牛奶（那是 sour / spoiled）。",
+      "example": {
+        "en": "A squeeze of lime gave the grilled fish a bright, tangy finish.",
+        "zh": "挤上几滴青柠汁，给烤鱼收尾添了一抹明亮的酸爽。"
+      }
+    },
+    {
+      "word": "zesty",
+      "phonetic": "/ˈzesti/",
+      "level": 2,
+      "zh": "清爽辛香提神（柑橘皮/香料感）",
+      "tag": "明快清新 + 微微辛辣刺激",
+      "en_gloss": "Lively, fresh, and briskly spiced — evoking grated citrus zest or fresh ginger.",
+      "zh_gloss": "词根 zest 本意是擦碎的柠檬/橙子皮：自带清新、跳跃、略带辛香提神的鲜活口感。",
+      "when_to_use": "柑橘味调味、鲜姜柠茶、清爽墨西哥莎莎酱。",
+      "when_awkward": "厚重油腻的奶油浓汤。",
+      "example": {
+        "en": "The zesty ginger dressing woke up the whole noodle salad.",
+        "zh": "清爽提神的鲜姜油醋汁把整盘凉面沙拉都激活了。"
+      }
+    },
+    {
+      "word": "bitter",
+      "phonetic": "/ˈbɪtər/",
+      "level": 2,
+      "zh": "苦涩（黑巧/浓缩咖啡）",
+      "tag": "强烈微苦 · 也指心酸怨恨",
+      "en_gloss": "Sharp, unsweetened taste like dark chocolate or espresso — or deep resentment.",
+      "zh_gloss": "味觉上指黑巧克力、苦瓜、意式浓缩的苦味（可褒可贬）；情绪上高频引申为“刻薄心酸、冷风刺骨（bitter wind）”。",
+      "when_to_use": "黑巧克力、抹茶、手冲过萃发苦、刺骨寒风。",
+      "when_awkward": "形容甜瓜或清甜鲈鱼。",
+      "example": {
+        "en": "If you steep green tea in boiling water, it turns sharply bitter.",
+        "zh": "用滚水泡绿茶，茶汤会变得又涩又苦。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["fish", "smell"],
+    "SD": ["eat"],
+    "FW": ["but"],
+    "notes_zh": "点菜和写食评告别只会说 delicious：用「风味浓郁度（寡淡↔浓烈）」×「口感走向（醇厚暖香↔明亮酸苦刺激）」瞬间精准描述味道。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「风味浓度（寡淡↔浓烈）」与「味觉刺激度（温润醇厚↔明亮酸爽/苦涩冲击）」，解锁地道英文食评词。",
+    "prompt_en": "Drag across Intensity (Mild to Bold) and Sharpness (Warm/Rich to Bright/Sharp) to pinpoint flavor words.",
+    "axes": {
+      "x_low_zh": "淡 / 弱 · Mild",
+      "x_high_zh": "浓 / 强 · Bold",
+      "y_low_zh": "温润 / 醇厚 · Warm & Rich",
+      "y_high_zh": "明快 / 酸爽 / 苦涩 · Sharp"
+    },
+    "template_en": "The chef balanced the dish so it tasted {verb}.",
+    "template_zh": "主厨把这道菜调校得尝起来{zh_verb}。",
+    "points": [
+      { "word": "bland", "past": "noticeably bland", "zh_verb": "明显寡淡无味", "x": 14, "y": 24, "tier": "micro", "note_zh": "缺少调味和记忆点，偏贬义，夸清淡别用它。", "note_en": "Flat and under-seasoned — not a compliment." },
+      { "word": "taste", "past": "good in taste", "zh_verb": "味道不错（中性）", "x": 48, "y": 46, "tier": "macro", "note_zh": "原点大词：日常泛指味道，但画面感不如具体风味小词。", "note_en": "Neutral macro anchor for flavor." },
+      { "word": "savory", "past": "deeply savory", "zh_verb": "咸鲜醇厚、满口留香", "x": 82, "y": 20, "tier": "micro", "note_zh": "鲜美、咸香、饱满的锅气与高汤回味。", "note_en": "Rich, umami-forward, deeply satisfying." },
+      { "word": "zesty", "past": "bright and zesty", "zh_verb": "带着柑橘香料般清爽提神", "x": 66, "y": 76, "tier": "micro", "note_zh": "轻快清新、带一丝柠檬皮或鲜姜的跳跃辛香。", "note_en": "Fresh, lively citrus-or-spice lift." },
+      { "word": "tangy", "past": "pleasantly tangy", "zh_verb": "酸爽开胃、明亮带劲", "x": 80, "y": 86, "tier": "micro", "note_zh": "令人愉悦的果酸/酸甜张力，越吃越开胃。", "note_en": "Crisp, tart, mouth-watering sharpness." },
+      { "word": "bitter", "past": "sharply bitter", "zh_verb": "浓烈微苦（如黑巧与浓缩）", "x": 92, "y": 64, "tier": "micro", "note_zh": "不加糖的强烈苦感，黑巧、浓缩咖啡与苦瓜的典型味道。", "note_en": "Strong, sharp bitterness like dark roast or cocoa." }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 42,
+  "total_clusters": 47,
   "total_rus": 25,
   "clusters": [
     {
@@ -19,6 +19,15 @@
       "ru": "life",
       "status": "evergreen",
       "macro": "bird",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "bone",
+      "file": "bone.json",
+      "category": "RU",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "bone",
       "toy": "zoom-lens"
     },
     {
@@ -112,6 +121,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "muscle",
+      "file": "muscle.json",
+      "category": "RU",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "muscle",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "music",
       "file": "music.json",
       "category": "RU",
@@ -202,6 +220,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "smell",
+      "file": "smell.json",
+      "category": "RU",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "smell",
+      "toy": "direction-compass"
+    },
+    {
       "id": "test",
       "file": "test.json",
       "category": "RU",
@@ -265,6 +292,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "hear",
+      "file": "hear.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "hear",
+      "toy": "direction-compass"
+    },
+    {
       "id": "increase",
       "file": "increase.json",
       "category": "SD",
@@ -298,6 +334,15 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "speak",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "taste",
+      "file": "taste.json",
+      "category": "SD",
+      "ru": "body",
+      "status": "evergreen",
+      "macro": "taste",
       "toy": "direction-compass"
     },
     {
