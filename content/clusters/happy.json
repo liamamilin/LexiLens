@@ -1,0 +1,107 @@
+{
+  "id": "happy",
+  "category": "SD",
+  "ru": "psychology",
+  "related_rus": ["relationships", "body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "happy",
+    "phonetic": "/ˈhæpi/",
+    "zh": "开心 / 快乐（大词 · 正向情绪原点）",
+    "en_gloss": "Feeling pleased, joyful, or satisfied — the universal everyday anchor.",
+    "zh_gloss": "正向情绪最通用的大词：但凡觉得开心、满意、乐意帮忙（happy to help），日常永远可以先用 happy。",
+    "example": {
+      "en": "I'm really happy with how clean the new page looks.",
+      "zh": "新页面看起来这么清爽，我真的很开心。"
+    }
+  },
+  "micros": [
+    {
+      "word": "content",
+      "phonetic": "/kənˈtent/",
+      "level": 2,
+      "zh": "心满意足 / 安宁惬意",
+      "tag": "低唤醒 · 不急不躁的知足",
+      "en_gloss": "Peacefully satisfied with what you have right now — no craving for more.",
+      "zh_gloss": "重音在第二音节（con-TENT）：不是蹦起来的兴奋，而是晒着冬日暖阳、喝着热茶那种安稳知足的快乐。",
+      "when_to_use": "周末安静宅家、对现状由衷知足、猫在膝上打呼噜。",
+      "when_awkward": "中了彩票或球队绝杀夺冠（那太安静了）。",
+      "example": {
+        "en": "Sitting by the window with warm tea, she felt quietly content.",
+        "zh": "端着热茶坐在窗边，她感到一种安静的满足。"
+      }
+    },
+    {
+      "word": "relieved",
+      "phonetic": "/rɪˈliːvd/",
+      "level": 2,
+      "zh": "如释重负 / 松了一大口气",
+      "tag": "先抑后扬 · 悬着的心终于落地",
+      "en_gloss": "Glad because a worry, danger, or heavy burden has just lifted.",
+      "zh_gloss": "先有担心后有放松的快乐：体检报告没事、手机失而复得、代码终于跑通那一刻（phew 的情感形容词版）。",
+      "when_to_use": "虚惊一场、考完最难的一门试、危机解除。",
+      "when_awkward": "毫无担忧前提下的纯粹惊喜。",
+      "example": {
+        "en": "I was so relieved to find my passport still inside the coat pocket.",
+        "zh": "发现护照还在大衣口袋里时，我简直如释重负。"
+      }
+    },
+    {
+      "word": "grateful",
+      "phonetic": "/ˈɡreɪtfəl/",
+      "level": 2,
+      "zh": "心怀感激 / 觉得很幸运",
+      "tag": "指向他人或生活 · 温暖有深度",
+      "en_gloss": "Warmly appreciative of someone's kindness or a good turn in life.",
+      "zh_gloss": "不只是自己开心，而是带着“多亏了你/好珍惜这一切”的感恩之心（grateful for... / grateful to...）。",
+      "when_to_use": "真心感谢朋友帮忙、感恩节卡片、珍惜健康与陪伴。",
+      "when_awkward": "单纯为自己买到打折球鞋开心。",
+      "example": {
+        "en": "I'm deeply grateful for your patience while we polished every detail.",
+        "zh": "我们打磨每个细节时，非常感谢你的耐心。"
+      }
+    },
+    {
+      "word": "thrilled",
+      "phonetic": "/θrɪld/",
+      "level": 2,
+      "zh": "激动万分 / 兴奋炸了",
+      "tag": "极高兴奋 · 心跳加速的惊喜",
+      "en_gloss": "Bursting with excitement and delight over wonderful news.",
+      "zh_gloss": "开心到眼冒星星、想跳起来分享的高能量兴奋（I'm thrilled to join the team! 职场入职官宣金句）。",
+      "when_to_use": "拿到理想 offer、准备出发去梦想城市旅行。",
+      "when_awkward": "形容平淡安稳的睡前阅读体验。",
+      "example": {
+        "en": "They were thrilled to see their tiny prototype go live worldwide.",
+        "zh": "看到自己的小原型在全球上线，他们激动万分。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["mood", "heart"],
+    "SD": ["laugh", "sad", "cope"],
+    "FW": ["feel-prep", "ed-ing"],
+    "Others": ["yes"],
+    "notes_zh": "英文里别只会说 very happy：安静知足用 content，悬心落地用 relieved，感恩他人用 grateful，兴奋炸裂用 thrilled。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「情绪能量（安静知足↔激动炸裂）」与「来源方向（内在释然/感恩↔外部惊喜冲击）」，分清五种快乐。",
+    "prompt_en": "Drag across Energy (Calm to Excited) and Source (Inner Peace/Gratitude to External Thrill) to pick the right joy word.",
+    "axes": {
+      "x_low_zh": "安静 / 低能量 · Calm",
+      "x_high_zh": "热烈 / 高能量 · Excited",
+      "y_low_zh": "知足 / 感恩 · Inner Warmth",
+      "y_high_zh": "释然 / 惊喜冲击 · Relief & Spark"
+    },
+    "template_en": "Hearing the news, she felt genuinely {verb}.",
+    "template_zh": "听到这个消息，她感到由衷的{zh_verb}。",
+    "points": [
+      { "word": "content", "past": "content", "zh_verb": "心满意足与安宁", "x": 16, "y": 20, "tier": "micro", "note_zh": "不争不抢、知足安稳的温和快乐。", "note_en": "Quiet, settled satisfaction without craving." },
+      { "word": "relieved", "past": "relieved", "zh_verb": "如释重负、松了一大口气", "x": 26, "y": 80, "tier": "micro", "note_zh": "压在心头的石头终于落地的放松感。", "note_en": "Happy because a heavy worry just vanished." },
+      { "word": "happy", "past": "happy", "zh_verb": "开心快乐（通用）", "x": 52, "y": 50, "tier": "macro", "note_zh": "原点大词：日常万能，不挑能量高低。", "note_en": "Neutral macro anchor for positive mood." },
+      { "word": "grateful", "past": "grateful", "zh_verb": "心怀感激与珍惜", "x": 76, "y": 22, "tier": "micro", "note_zh": "带着对他人的感谢与对生活的珍视，温暖厚重。", "note_en": "Warm appreciation directed outward." },
+      { "word": "thrilled", "past": "thrilled", "zh_verb": "激动万分、兴奋不已", "x": 90, "y": 84, "tier": "micro", "note_zh": "高唤醒度的惊喜兴奋，恨不得立刻分享。", "note_en": "High-energy excitement over great news." }
+    ]
+  }
+}

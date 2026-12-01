@@ -1,0 +1,107 @@
+{
+  "id": "sad",
+  "category": "SD",
+  "ru": "psychology",
+  "related_rus": ["relationships", "body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "sad",
+    "phonetic": "/sæd/",
+    "zh": "难过的（大词 · 低落情绪原点）",
+    "en_gloss": "Feeling unhappy or sorrowful — the universal everyday anchor.",
+    "zh_gloss": "表达低落伤心最通用的大词：听完觉得难过（feel sad）、让人惋惜的结局（sad ending），日常永远先用 sad。",
+    "example": {
+      "en": "I felt sad to see our favorite corner bookstore close down.",
+      "zh": "看到我们最喜欢的街角书店关门了，我心里很难过。"
+    }
+  },
+  "micros": [
+    {
+      "word": "down",
+      "phonetic": "/daʊn/",
+      "level": 2,
+      "zh": "情绪低落 / 有点丧",
+      "tag": "轻度 · 阴天没精神的日常口语",
+      "en_gloss": "Mildly low in spirits, lacking your usual bounce (feeling a bit down).",
+      "zh_gloss": "美剧里最常用的轻量化说法：不用沉重地说 I am sad，随口一句 I'm feeling a bit down today 就很自然。",
+      "when_to_use": "连阴天提不起劲、周一有点小情绪、轻微低落。",
+      "when_awkward": "遭遇亲人离世等重大悲痛。",
+      "example": {
+        "en": "He's been feeling a little down since moving to a new city alone.",
+        "zh": "独自搬到新城市后，他最近情绪一直有点低落。"
+      }
+    },
+    {
+      "word": "lonely",
+      "phonetic": "/ˈloʊnli/",
+      "level": 2,
+      "zh": "孤单寂寞（渴望连接而不得）",
+      "tag": "缺乏陪伴 · 区分于享受独处 alone",
+      "en_gloss": "Sad because you lack meaningful human connection — even inside a crowd.",
+      "zh_gloss": "黄金对比：**alone** 是客观的“一个人待着”（可以很享受），**lonely** 才是心理上渴望陪伴却觉得孤立无援。",
+      "when_to_use": "异乡漂泊想家、人群中感到不被理解。",
+      "when_awkward": "夸赞自己很享受一个人的安静周末（用 alone / solitude）。",
+      "example": {
+        "en": "You can live completely alone without feeling lonely, or feel lonely in a crowd.",
+        "zh": "人可以一个人住却不觉得孤单，也可能身处人群中却倍感孤独。"
+      }
+    },
+    {
+      "word": "disappointed",
+      "phonetic": "/ˌdɪsəˈpɔɪntɪd/",
+      "level": 2,
+      "zh": "失望（期待落空）",
+      "tag": "有明确期待 · 结果不如预期",
+      "en_gloss": "Let down because reality fell short of what you hoped for.",
+      "zh_gloss": "不是莫名其妙伤心，而是“本来期待很高，结果扑了个空”（disappointed in / with / by）。",
+      "when_to_use": "期待已久的电影不好看、面试落选、朋友爽约。",
+      "when_awkward": "没有任何预期时的纯粹悲伤。",
+      "example": {
+        "en": "We were disappointed that rain canceled the outdoor concert.",
+        "zh": "大雨取消了户外音乐会，我们挺失望的。"
+      }
+    },
+    {
+      "word": "heartbroken",
+      "phonetic": "/ˈhɑːrtbroʊkən/",
+      "level": 2,
+      "zh": "心碎 / 痛彻心扉",
+      "tag": "极度悲伤 · 失恋或失去挚爱",
+      "en_gloss": "Crushed with overwhelming grief, especially after losing someone or something deeply loved.",
+      "zh_gloss": "悲伤程度天花板：仿佛心脏裂开一样疼，常用于失恋、告别陪伴十年的宠物或挚爱。",
+      "when_to_use": "深层失落、告别珍爱之人或地方。",
+      "when_awkward": "最喜欢的酸奶卖完了（太夸张，用 disappointed 就够了）。",
+      "example": {
+        "en": "She was heartbroken when her rescue dog passed away at fifteen.",
+        "zh": "她收养的狗狗在十五岁那年离开时，她心碎不已。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["mood", "heart", "friend"],
+    "SD": ["cry", "happy", "angry"],
+    "FW": ["feel-prep", "ed-ing"],
+    "Others": ["hang-in-there"],
+    "notes_zh": "悲伤情绪按「程度深浅」和「是否指向具体原因」展开：莫名有点丧是 down，期待落空是 disappointed，缺陪伴是 lonely，痛彻心扉是 heartbroken。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「悲伤深度（微丧↔心碎）」与「触发原因（弥漫孤寂↔具体事件落空）」，精准表达低落情绪。",
+    "prompt_en": "Drag across Depth (Mild to Crushing) and Trigger (Diffuse/Alone to Specific Event) to distinguish sadness words.",
+    "axes": {
+      "x_low_zh": "轻微 / 温和 · Mild",
+      "x_high_zh": "深重 / 心碎 · Crushing",
+      "y_low_zh": "弥漫 / 缺少连接 · Diffuse",
+      "y_high_zh": "具体事件 / 期待落空 · Specific"
+    },
+    "template_en": "By evening, he felt quietly {verb}.",
+    "template_zh": "到了傍晚，他心里感到一阵{zh_verb}。",
+    "points": [
+      { "word": "down", "past": "a bit down", "zh_verb": "轻微有点低落没精神", "x": 16, "y": 24, "tier": "micro", "note_zh": "日常轻度“有点丧”，口语最常用。", "note_en": "Mild, everyday low spirits." },
+      { "word": "lonely", "past": "lonely", "zh_verb": "渴望陪伴的孤单感", "x": 40, "y": 16, "tier": "micro", "note_zh": "因缺少心灵连接而产生的孤独，不同于享受独处。", "note_en": "Longing for connection, not merely being alone." },
+      { "word": "disappointed", "past": "disappointed", "zh_verb": "期待落空后的失望", "x": 38, "y": 82, "tier": "micro", "note_zh": "指向明确事件：结果没达到心里盼望的水平。", "note_en": "Triggered by a specific unmet hope." },
+      { "word": "sad", "past": "sad", "zh_verb": "难过（通用）", "x": 58, "y": 50, "tier": "macro", "note_zh": "原点大词：通用直白，适用于各类伤心场景。", "note_en": "Neutral macro anchor for sorrow." },
+      { "word": "heartbroken", "past": "heartbroken", "zh_verb": "心碎欲绝、痛彻心扉", "x": 92, "y": 86, "tier": "micro", "note_zh": "最深重的失落与心碎，留给真正珍视的失去。", "note_en": "Overwhelming grief over deep loss." }
+    ]
+  }
+}

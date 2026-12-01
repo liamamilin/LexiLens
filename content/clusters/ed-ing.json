@@ -1,0 +1,149 @@
+{
+  "id": "ed-ing",
+  "category": "FW",
+  "ru": "psychology",
+  "related_rus": ["language", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "-ed vs -ing",
+    "phonetic": "/-d · -ɪŋ/",
+    "zh": "心理感受被动 (-ed) vs 令人产生感受 (-ing)",
+    "en_gloss": "The #1 grammar trap in emotion words: '-ed' describes how someone feels inside; '-ing' describes what causes that feeling.",
+    "zh_gloss": "中国学习者最容易社死的语法坑：**-ed** 是“人感受到……”，**-ing** 是“这件事/这个人让别人觉得……”（千万别把“我好无聊 I'm bored”说成“我这人很无趣 I'm boring”！）。",
+    "example": {
+      "en": "The long lecture was boring, so half the room felt bored.",
+      "zh": "冗长的讲座很枯燥（boring），所以半屋子的人都觉得无聊（bored）。"
+    }
+  },
+  "micros": [
+    {
+      "word": "-ed (bored / frustrated / relieved)",
+      "phonetic": "/-d/",
+      "level": 2,
+      "zh": "-ed · 接收端（心里觉得……）",
+      "tag": "主语是人或动物 · 内部感受",
+      "en_gloss": "Describes the person experiencing the emotion on the receiving end.",
+      "zh_gloss": "记住箭头方向：**情绪射向你**。你觉得无聊（bored）、受挫（frustrated）、精疲力竭（exhausted）、松口气（relieved），全用 -ed。",
+      "when_to_use": "表达“我此刻觉得开心/累/惊喜/沮丧”。",
+      "when_awkward": "形容一部电影或一份工作（电影不会有情绪，不能说 the movie is bored ❌）。",
+      "example": {
+        "en": "I was amazed by how fast the new prototype loaded.",
+        "zh": "新原型加载速度之快让我惊叹不已。"
+      }
+    },
+    {
+      "word": "-ing (boring / frustrating / exhausting)",
+      "phonetic": "/-ɪŋ/",
+      "level": 2,
+      "zh": "-ing · 发射源（令人感到……）",
+      "tag": "主语通常是事/物/过程 · 发射情绪源头",
+      "en_gloss": "Describes the thing, event, or person that triggers that emotion in others.",
+      "zh_gloss": "记住箭头方向：**它向外发射情绪**。堵车很磨人（frustrating）、爬山很累人（exhausting）、消息很振奋（encouraging），全用 -ing。",
+      "when_to_use": "评价电影、会议、天气、任务带来的感受。",
+      "when_awkward": "随口说 I am boring / I am exhausting（等于承认“我这人很让人烦/很累人”❌）。",
+      "example": {
+        "en": "Chasing silent bugs for hours can be deeply frustrating.",
+        "zh": "连续几小时追踪无声报错的 bug 真的非常令人抓狂。"
+      }
+    },
+    {
+      "word": "exciting vs excited",
+      "phonetic": "/ɪkˈsaɪtɪŋ · ɪkˈsaɪtɪd/",
+      "level": 2,
+      "zh": "令人兴奋 vs 感到兴奋（高频示范组）",
+      "tag": "新消息令人兴奋 · 我很期待",
+      "en_gloss": "Classic pair: the launch is exciting; the team is excited.",
+      "zh_gloss": "发布新功能这件事本身很 **exciting**，而我们每个人都感到很 **excited**。",
+      "when_to_use": "区分“计划令人激动”和“我本人很激动”。",
+      "when_awkward": "在面试结尾说 I am very exciting to join your company ❌。",
+      "example": {
+        "en": "It's an exciting milestone, and everyone feels genuinely excited.",
+        "zh": "这是一个令人振奋的里程碑，每个人都由衷感到兴奋。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["mood", "stress"],
+    "SD": ["happy", "angry", "sad", "tired"],
+    "FW": ["feel-prep"],
+    "notes_zh": "2 秒检查法：问自己“我是接收情绪的人，还是制造情绪的源头？”——接收用 -ed，源头用 -ing！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动 -ed（接收感受）与 -ing（情绪源头）开关，亲眼看天平如何把“主语是谁”反转得一清二楚。",
+    "prompt_en": "Flip between '-ed' (receiver) and '-ing' (source) to lock in the subject-emotion direction.",
+    "scenarios": [
+      {
+        "ru": "psychology",
+        "ru_zh": "日常防社死 · 累与无聊",
+        "clause_a_en": "Flip the ending to match whether the subject feels it or causes it:",
+        "clause_a_zh": "根据主语是“感受到情绪的人”还是“制造情绪的事”，拨动词尾：",
+        "switches": [
+          {
+            "word": "exhausted",
+            "tier": "macro",
+            "clause_b_en": "After six meetings, I felt completely exhausted.",
+            "clause_b_zh": "连开六场会后，我感到精疲力竭（-ed：我是感受方）。",
+            "tilt": -48,
+            "relation_zh": "接收端 -ed（我累了）",
+            "relation_en": "Receiver (-ed)",
+            "nuance_zh": "情绪落在我身上：我快累瘫了，主语是人。",
+            "nuance_en": "The person is on the receiving end of fatigue."
+          },
+          {
+            "word": "exhausting",
+            "tier": "micro",
+            "clause_b_en": "Six back-to-back meetings were truly exhausting.",
+            "clause_b_zh": "连着六场背靠背会议真是太磨人了（-ing：会议是源头）。",
+            "tilt": 48,
+            "relation_zh": "发射源 -ing（会议很累人）",
+            "relation_en": "Cause (-ing)",
+            "nuance_zh": "会议向外发射疲劳感：把主语换成“会议/过程”，词尾立刻切 -ing！",
+            "nuance_en": "The meetings radiate fatigue toward everyone in the room."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "面试与职场 · 兴奋与挫折",
+        "clause_a_en": "Avoid the #1 non-native slip in interviews and standups:",
+        "clause_a_zh": "避开面试和站会里最高频的词尾误区：",
+        "switches": [
+          {
+            "word": "excited",
+            "tier": "macro",
+            "clause_b_en": "I'm genuinely excited to build interactive tools with this team.",
+            "clause_b_zh": "能和这个团队一起做交互工具，我由衷感到兴奋（-ed：我很期待）。",
+            "tilt": -45,
+            "relation_zh": "个人感受 -ed（我很期待）",
+            "relation_en": "Personal Feeling (-ed)",
+            "nuance_zh": "面试官想听的是你内心的热情：永远说 I'm excited，别说 I'm exciting！",
+            "nuance_en": "Expresses your genuine enthusiasm cleanly."
+          },
+          {
+            "word": "exciting",
+            "tier": "micro",
+            "clause_b_en": "Building interactive tools from scratch is an exciting challenge.",
+            "clause_b_zh": "从零打造交互工具是一个令人振奋的挑战（-ing：挑战很棒）。",
+            "tilt": 45,
+            "relation_zh": "事件特质 -ing（令人振奋）",
+            "relation_en": "Triggering Spark (-ing)",
+            "nuance_zh": "形容项目、挑战、消息本身让人跃跃欲试，用 -ing。",
+            "nuance_en": "Describes the project or challenge sparking excitement."
+          },
+          {
+            "word": "frustrating",
+            "tier": "micro",
+            "clause_b_en": "Silent errors are frustrating, so clear logs save everyone.",
+            "clause_b_zh": "无声报错最让人抓狂，所以清晰的日志能救所有人（-ing：报错源头）。",
+            "tilt": 52,
+            "relation_zh": "源头吐槽 -ing（真让人抓狂）",
+            "relation_en": "Source of Friction (-ing)",
+            "nuance_zh": "指责问题不指责人：说 “this bug is frustrating” 比 “I'm angry with you” 专业十倍。",
+            "nuance_en": "Critiques the technical snag cleanly without blaming people."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "angry",
+  "category": "SD",
+  "ru": "psychology",
+  "related_rus": ["relationships", "body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "angry",
+    "phonetic": "/ˈæŋɡri/",
+    "zh": "生气的（大词 · 负面情绪原点）",
+    "en_gloss": "Feeling strong displeasure or hostility — the universal everyday anchor.",
+    "zh_gloss": "表达不满与发火最通用的大词：生气（get angry）、对某事发火（angry about），日常永远可以先用 angry。",
+    "example": {
+      "en": "Pause for a breath before replying when you feel angry.",
+      "zh": "生气的时候，回复之前先深呼吸停一停。"
+    }
+  },
+  "micros": [
+    {
+      "word": "annoyed",
+      "phonetic": "/əˈnɔɪd/",
+      "level": 2,
+      "zh": "有点烦躁 / 恼火",
+      "tag": "轻度 · 像蚊子嗡嗡叫一样烦人",
+      "en_gloss": "Mildly irritated by small, repeated disturbances.",
+      "zh_gloss": "还没到翻脸发脾气的程度，就是被小事弄得心烦（排队插队、弹窗广告关不掉、楼上电钻响）。",
+      "when_to_use": "日常小摩擦、软件卡顿、别人反复打断你。",
+      "when_awkward": "遭遇重大背叛或人身伤害（说 annoyed 太轻了）。",
+      "example": {
+        "en": "She felt mildly annoyed when the app asked her to log in a fourth time.",
+        "zh": "应用第四次弹出登录框时，她有点烦躁了。"
+      }
+    },
+    {
+      "word": "frustrated",
+      "phonetic": "/ˈfrʌstreɪtɪd/",
+      "level": 2,
+      "zh": "挫败烦躁 / 卡住使不上劲",
+      "tag": "目标受阻 · 努力半天没进展",
+      "en_gloss": "Upset and tense because an obstacle keeps blocking your progress.",
+      "zh_gloss": "最精准的职场与学习情绪词！不是针对某个人发火，而是“我明明很努力了，但卡在原地动不了”的憋屈烦躁。",
+      "when_to_use": "修 bug 修两小时没头绪、流程卡审批、学英语卡瓶颈。",
+      "when_awkward": "单纯被路人踩了一脚。",
+      "example": {
+        "en": "He got frustrated after chasing the same layout bug all morning.",
+        "zh": "追着同一个布局 bug 查了一整个上午，他挫败烦躁极了。"
+      }
+    },
+    {
+      "word": "bitter",
+      "phonetic": "/ˈbɪtər/",
+      "level": 2,
+      "zh": "心怀怨恨 / 耿耿于怀（闷在心里）",
+      "tag": "长期内化 · 像吞了苦药咽不下去",
+      "en_gloss": "Harboring lingering anger and resentment over perceived unfairness.",
+      "zh_gloss": "表面未必大喊大叫，但心里像结了块冰一样长期酸楚、不甘和记恨（don't let it make you bitter）。",
+      "when_to_use": "多年未释怀的委屈、遭遇不公后的冷嘲热讽。",
+      "when_awkward": "五分钟前刚因为外卖送慢了一点有点不爽。",
+      "example": {
+        "en": "Try not to grow bitter over a single unfair review.",
+        "zh": "尽量别因为一次不公平的评价就耿耿于怀。"
+      }
+    },
+    {
+      "word": "furious",
+      "phonetic": "/ˈfjʊriəs/",
+      "level": 2,
+      "zh": "暴怒 / 气炸了",
+      "tag": "极高强度 · 火山爆发级",
+      "en_gloss": "Explosively, intensely angry — far beyond ordinary irritation.",
+      "zh_gloss": "怒气值直接爆表（相当于 very angry 的精准升级版，同样别加 very）：拍案而起、气得发抖。",
+      "when_to_use": "底线被严重践踏、发现遭到蓄意欺骗。",
+      "when_awkward": "咖啡洒了半滴在桌子上。",
+      "example": {
+        "en": "Customers were furious after discovering the hidden cancellation fee.",
+        "zh": "发现隐藏的取消费用后，顾客们气炸了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["mood", "stress", "face"],
+    "SD": ["happy", "sad", "cope"],
+    "FW": ["feel-prep", "ed-ing"],
+    "Others": ["ouch", "hang-in-there"],
+    "notes_zh": "把笼统的 angry 拆开：小事烦人是 annoyed，卡住受阻是 frustrated，长期耿耿于怀是 bitter，彻底爆发是 furious。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「火气强度（微烦↔暴怒）」与「发泄方向（闷在心里/卡住受挫↔直接外泄爆发）」，精准定位愤怒微差。",
+    "prompt_en": "Drag across Intensity (Mild to Explosive) and Direction (Inward/Blocked to Outward) to pinpoint anger words.",
+    "axes": {
+      "x_low_zh": "轻微 · Mild",
+      "x_high_zh": "极强 · Intense",
+      "y_low_zh": "内化 / 闷在心里 · Inward",
+      "y_high_zh": "外露 / 爆发 · Outward"
+    },
+    "template_en": "After reading the reply, he felt deeply {verb}.",
+    "template_zh": "读完那条回复后，他感到十分{zh_verb}。",
+    "points": [
+      { "word": "annoyed", "past": "annoyed", "zh_verb": "烦躁恼火（小事拌嘴级）", "x": 18, "y": 64, "tier": "micro", "note_zh": "轻度不爽，摆在脸上但很快能翻篇。", "note_en": "Mild, visible irritation over small nuisances." },
+      { "word": "frustrated", "past": "frustrated", "zh_verb": "憋屈挫败、使不上劲", "x": 42, "y": 24, "tier": "micro", "note_zh": "目标受阻、反复卡壳时的无力烦躁，不一定冲人发火。", "note_en": "Blocked effort and rising tension." },
+      { "word": "angry", "past": "angry", "zh_verb": "生气（通用）", "x": 58, "y": 54, "tier": "macro", "note_zh": "原点大词：清楚直白，日常通用。", "note_en": "Neutral macro anchor for anger." },
+      { "word": "bitter", "past": "bitter", "zh_verb": "长期耿耿于怀、心生怨怼", "x": 78, "y": 18, "tier": "micro", "note_zh": "冷冰冰地咽不下这口气，往往持续很久。", "note_en": "Lingering, inward resentment over unfairness." },
+      { "word": "furious", "past": "furious", "zh_verb": "勃然大怒、气炸了", "x": 92, "y": 88, "tier": "micro", "note_zh": "怒气值满格且外放爆发。", "note_en": "Explosive, boiling-over rage." }
+    ]
+  }
+}

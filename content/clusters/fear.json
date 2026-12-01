@@ -78,9 +78,10 @@
     }
   ],
   "links": {
-    "RU": ["thought", "pain"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["mood", "stress", "thought", "pain"],
+    "SD": ["cope", "sad", "angry"],
+    "FW": ["feel-prep", "ed-ing"],
+    "Others": ["hang-in-there", "yes"],
     "notes_zh": "区分情绪小词的关键是「强度」与「紧迫感」：远处的隐忧叫 apprehension，眼前失控叫 panic。"
   },
   "toy": {

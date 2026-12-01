@@ -1,0 +1,145 @@
+{
+  "id": "stress",
+  "category": "RU",
+  "ru": "psychology",
+  "related_rus": ["health", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "stress",
+    "phonetic": "/stres/",
+    "zh": "压力 / 精神紧张（大词 · 心理负荷锚点）",
+    "en_gloss": "Mental or emotional strain caused by demanding circumstances — the universal anchor.",
+    "zh_gloss": "心理负荷最通用的兜底大词：工作压力大（under stress）、减压（relieve stress），日常永远先用 stress。",
+    "example": {
+      "en": "Chronic stress makes even small decisions feel exhausting.",
+      "zh": "长期的精神压力会让哪怕很小的一个决定也显得疲惫不堪。"
+    }
+  },
+  "micros": [
+    {
+      "word": "anxiety",
+      "phonetic": "/æŋˈzaɪəti/",
+      "level": 2,
+      "zh": "焦虑（对未来的悬心不安）",
+      "tag": "面向未来不确定 · 哪怕眼下安全",
+      "en_gloss": "Persistent, uneasy worry about future uncertainties or worst-case outcomes.",
+      "zh_gloss": "和有明确眼前任务的 stress 不同，anxiety 常没有具体开关，哪怕事情还没发生，脑子也停不下来地预设坏结果。",
+      "when_to_use": "等结果睡不着、社交焦虑、对未来不确定的担忧。",
+      "when_awkward": "单纯指桥梁或材料承受的物理力学压强（物理压强多用 stress / pressure）。",
+      "example": {
+        "en": "Stepping away from the news for a week eased his morning anxiety.",
+        "zh": "停看新闻一周后，他早晨的焦虑感减轻了不少。"
+      }
+    },
+    {
+      "word": "overwhelm",
+      "phonetic": "/ˌoʊvərˈwelm/",
+      "level": 2,
+      "zh": "不堪重负 / 被淹没感",
+      "tag": "事情多到溢出来 · 脑子当机",
+      "en_gloss": "The paralyzed feeling of having far too much hitting you at once (often 'feel overwhelmed').",
+      "zh_gloss": "原意是“大水漫过头顶”：十件事同时砸过来，不知道先抓哪一件，干脆原地卡住（I feel overwhelmed）。",
+      "when_to_use": "待办清单爆满、信息过载、情绪激动到快撑不住。",
+      "when_awkward": "轻松应对一件小事。",
+      "example": {
+        "en": "Breaking a giant goal into tiny steps stops overwhelm before it starts.",
+        "zh": "把大目标拆成小步骤，就能从源头止住那种不堪重负感。"
+      }
+    },
+    {
+      "word": "trauma",
+      "phonetic": "/ˈtrɔːmə/",
+      "level": 3,
+      "zh": "心理创伤（深层冲击印记）",
+      "tag": "重大打击 · 长期影响安全感",
+      "en_gloss": "A deeply distressing emotional wound left by a shocking or threatening event.",
+      "zh_gloss": "医学上也指严重身体外伤，心理学里专指车祸、暴力、重大丧失等留下的深层心理伤痕，不能随便拿来开普通小玩笑。",
+      "when_to_use": "严肃心理健康讨论、创伤修复、战争或灾后心理支持。",
+      "when_awkward": "开玩笑说“早上没买到冰美式给我留下了 trauma”（过度夸张会显得轻佻）。",
+      "example": {
+        "en": "Steady support from trusted friends helps people heal from past trauma.",
+        "zh": "来自信任好友的稳定支持，有助于人们从过往心理创伤中走出。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["mood", "fear", "pain"],
+    "SD": ["cope", "angry", "sad"],
+    "FW": ["feel-prep", "ed-ing"],
+    "Others": ["hang-in-there"],
+    "notes_zh": "区分现代人最常说的三种压迫感：外部推力叫 pressure，内部绷紧叫 stress，停不下来的未来担忧叫 anxiety，事情堆爆卡机叫 overwhelm。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动压力焦距，看清「外部推力（pressure）」「心理紧张（stress）」「未来焦虑（anxiety）」与「被淹没卡机（overwhelm）」。",
+    "prompt_en": "Zoom from external 'pressure' to internal 'stress', lingering 'anxiety', and flooding 'overwhelm'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "pressure",
+        "zh": "外部压力（环境推力）",
+        "zoom": "0.5× 外部环境",
+        "naturalness": "broad",
+        "scene_zh": "死线、KPI、比赛关键球等来自外界的要求",
+        "scene_en": "External demands and deadlines",
+        "sentence_en": "She stays remarkably calm even under intense deadline pressure.",
+        "sentence_zh": "哪怕在紧迫的截稿压力下，她依然保持着惊人的冷静。",
+        "insight_zh": "pressure 是外部给的推力，有时甚至是好事（促成发挥）；变成内部难受才叫 stress。",
+        "insight_en": "External force — can motivate you, unlike internal stress."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "stress",
+        "zh": "精神压力（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常抱怨压力大、运动或睡眠减压",
+        "scene_en": "Everyday mental and bodily strain",
+        "sentence_en": "Too much stress quietly ruins both sleep and focus.",
+        "sentence_zh": "过大的压力会悄悄毁掉睡眠和专注力。",
+        "insight_zh": "最常用的心理负荷大词，连结身体反应与心理感受。",
+        "insight_en": "Universal anchor for mental and physical strain."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "anxiety",
+        "zh": "焦虑（悬心未来）",
+        "zoom": "3× 内耗循环",
+        "naturalness": "sharp",
+        "scene_zh": "脑子反复预演“万一搞砸了怎么办”，停不下来",
+        "scene_en": "Persistent worry about uncertain futures",
+        "sentence_en": "Writing down concrete next steps helps quiet late-night anxiety.",
+        "sentence_zh": "写下具体的下一步行动，有助于平息深夜的焦虑。",
+        "insight_zh": "精准锁定“面向未发生之事”的精神内耗。",
+        "insight_en": "Pinpoints future-facing worry rather than present workload."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "overwhelm",
+        "zh": "不堪重负（彻底超载）",
+        "zoom": "10× 过载当机",
+        "naturalness": "sharp",
+        "scene_zh": "同时涌来太多事，情绪和大脑瞬间被淹没",
+        "scene_en": "Total overload where you freeze up",
+        "sentence_en": "When overwhelm hits, pick just one small task and ignore the rest.",
+        "sentence_zh": "被淹没感袭来时，只挑一件最小的事做，其余先全忽略。",
+        "insight_zh": "精准形容“不是懒，而是输入量超过大脑带宽”的瘫痪瞬间。",
+        "insight_en": "Captures cognitive flooding when too much hits at once."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想对朋友说“别因为同时要学一百个词而觉得被淹没当机，咱们一个一个来”，用哪个词最准？",
+        "scenario_en": "Scenario 1: You want to name the paralyzed feeling of too many demands hitting at once.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准命中！多件事同时涌来让人动弹不得的感觉就是 overwhelm。",
+        "feedback_ok_en": "Spot on! That flooding, overloaded feeling is 'overwhelm'.",
+        "feedback_miss_zh": "再拉近到最过载那一档：找像洪水漫过头顶的那个词。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "cope",
+  "category": "SD",
+  "ru": "psychology",
+  "related_rus": ["health", "body"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cope",
+    "phonetic": "/koʊp/",
+    "zh": "应对 / 扛过去（大词 · 心理调节原点）",
+    "en_gloss": "Deal with difficult stress or emotions well enough to keep going.",
+    "zh_gloss": "面对压力与坏情绪时最通用的大词：勉强扛住（cope with stress）、应对变化，中性实用。",
+    "example": {
+      "en": "Walking every evening helped him cope with the busy launch month.",
+      "zh": "每天晚上散步帮他扛过了忙碌的上线月。"
+    }
+  },
+  "micros": [
+    {
+      "word": "bottle up",
+      "phonetic": "/ˈbɒtəl ʌp/",
+      "level": 2,
+      "zh": "憋在心里 / 强行压住情绪",
+      "tag": "零释放 · 迟早会炸",
+      "en_gloss": "Hide anger or hurt inside like sealing pressure inside a bottle.",
+      "zh_gloss": "形象极了：把委屈和火气全塞进瓶子里拧紧盖子（Don't bottle it up 别全憋在心里）。",
+      "when_to_use": "提醒朋友别独自硬扛、分析隐忍带来的爆发。",
+      "when_awkward": "夸赞健康的冥想或运动减压。",
+      "example": {
+        "en": "If you bottle up frustration all week, it spills out over tiny things.",
+        "zh": "如果把挫败感憋满一整周，最后会因为一点鸡毛蒜皮彻底爆发。"
+      }
+    },
+    {
+      "word": "vent",
+      "phonetic": "/vent/",
+      "level": 2,
+      "zh": "吐槽发泄 / 倒倒苦水",
+      "tag": "高释放 · 只想找人听，不一定求给建议",
+      "en_gloss": "Let out pent-up frustration openly to someone safe — like opening a steam valve.",
+      "zh_gloss": "职场和朋友间极好用的沟通暗号：“I just need to vent for two minutes（我就想吐槽发泄两分钟，不用帮我想办法）”。",
+      "when_to_use": "找闺蜜/同事倒苦水、提前说清自己只想倾诉。",
+      "when_awkward": "对着客户或正式汇报大倒苦水。",
+      "example": {
+        "en": "Do you want advice right now, or do you just need to vent?",
+        "zh": "你现在是想听建议，还是单纯想找人吐槽发泄一下？"
+      }
+    },
+    {
+      "word": "decompress",
+      "phonetic": "/ˌdiːkəmˈpres/",
+      "level": 2,
+      "zh": "放空减压 / 给大脑泄压",
+      "tag": "高健康度 · 下班后平稳降档",
+      "en_gloss": "Unwind deliberately after intense focus or pressure so your nervous system resets.",
+      "zh_gloss": "原意是潜水员慢慢减压上浮，现在特指下班或高强度工作后不刷刺激信息、安静散步泡澡让神经系统降档恢复。",
+      "when_to_use": "下班过渡仪式、项目发布后休整。",
+      "when_awkward": "找人激烈吵架发泄。",
+      "example": {
+        "en": "He takes a quiet bike ride along the river to decompress after work.",
+        "zh": "下班后他会沿着河边安静骑会儿车，给紧绷的神经泄压。"
+      }
+    },
+    {
+      "word": "bounce back",
+      "phonetic": "/baʊns bæk/",
+      "level": 2,
+      "zh": "迅速回弹 / 满血复活",
+      "tag": "高韧性 · 跌倒后很快恢复节奏",
+      "en_gloss": "Recover energy, optimism, and momentum quickly after a setback.",
+      "zh_gloss": "像弹性极好的皮球一样，哪怕被打击或失败砸到地上，很快就能重新弹起来继续往前。",
+      "when_to_use": "夸人抗压能力强、失败后迅速调整重新出发。",
+      "when_awkward": "刚刚发生重大悲剧还在哀悼期时催促对方立刻“弹回来”。",
+      "example": {
+        "en": "Kids and resilient teams both know how to bounce back fast from mistakes.",
+        "zh": "小孩子和有韧性的团队都懂得犯错后如何快速恢复状态。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["stress", "mood", "fear"],
+    "SD": ["angry", "sad", "happy", "heal"],
+    "Others": ["hang-in-there"],
+    "notes_zh": "应对压力的四种真实策略：死憋着（bottle up）、找人吐槽（vent）、安静降档（decompress）、快速回弹（bounce back）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种“面对压力时的处理方式”，对比每种做法的「情绪释放度」与「长期心理健康度」。",
+    "prompt_en": "Flip through 5 ways of handling pressure to compare immediate Release against long-term Sustainability.",
+    "base_intent_zh": "核心场景：高压一周之后，你如何处理心里的紧绷感",
+    "base_intent_en": "Core Trigger: Handling a high-stress week",
+    "meters": {
+      "a_zh": "即时释放度 Release",
+      "a_en": "Release",
+      "b_zh": "长期健康度 Sustainability",
+      "b_en": "Sustainability"
+    },
+    "channels": [
+      {
+        "id": "bottle-up",
+        "label_zh": "死扛 · 憋在心里",
+        "label_en": "Bottle Up",
+        "word": "bottle up",
+        "tier": "micro",
+        "warmth": 8,
+        "formality": 15,
+        "prompt_q_en": "Strategy: Smile and pretend nothing bothers you",
+        "reply_en": "I tend to bottle up stress until I snap over something small.",
+        "reply_zh": "我老习惯把压力憋在心里，直到因为一件小事突然爆发。",
+        "tip_zh": "释放度最低、长期最伤身，迟早会在别处溢出来。",
+        "tip_en": "Zero release — builds hidden pressure over time."
+      },
+      {
+        "id": "cope",
+        "label_zh": "基准 · 勉强应对",
+        "label_en": "Basic Coping",
+        "word": "cope",
+        "tier": "macro",
+        "warmth": 50,
+        "formality": 58,
+        "prompt_q_en": "Strategy: Stick to basic routines and get through the week",
+        "reply_en": "Short walks and early sleep help me cope with heavy weeks.",
+        "reply_zh": "短途散步和早睡能帮我扛过忙碌的几周。",
+        "tip_zh": "中性大词：说明你能稳住局面、正常运转。",
+        "tip_en": "Neutral macro anchor for staying steady under strain."
+      },
+      {
+        "id": "vent",
+        "label_zh": "倾诉 · 吐槽倒苦水",
+        "label_en": "Safe Venting",
+        "word": "vent",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 62,
+        "prompt_q_en": "Strategy: Call a trusted friend for a five-minute rant",
+        "reply_en": "Thanks for letting me vent — I feel ten pounds lighter already.",
+        "reply_zh": "谢谢听我吐槽发泄——我现在感觉瞬间轻松十斤。",
+        "tip_zh": "即时释放度极高！提前问一句“要建议还是只听我吐槽？”最体贴。",
+        "tip_en": "Huge instant steam-valve release when shared with someone safe."
+      },
+      {
+        "id": "decompress",
+        "label_zh": "降档 · 放空泄压",
+        "label_en": "Quiet Decompress",
+        "word": "decompress",
+        "tier": "micro",
+        "warmth": 74,
+        "formality": 92,
+        "prompt_q_en": "Strategy: Turn off screens and cook or walk without headphones",
+        "reply_en": "I need thirty screen-free minutes to decompress after work.",
+        "reply_zh": "下班后我需要三十分钟不看屏幕来给大脑泄压。",
+        "tip_zh": "长期健康度拉满：让神经系统真正从高频切换回平静基线。",
+        "tip_en": "Highest sustainability — resets your nervous system gently."
+      },
+      {
+        "id": "bounce-back",
+        "label_zh": "韧性 · 迅速满血回弹",
+        "label_en": "Bounce Back",
+        "word": "bounce back",
+        "tier": "micro",
+        "warmth": 80,
+        "formality": 95,
+        "prompt_q_en": "Strategy: Learn from the setback and reset fast",
+        "reply_en": "A good night's sleep helps most people bounce back quickly.",
+        "reply_zh": "好好睡一觉能帮大多数人迅速满血回弹。",
+        "tip_zh": "最理想的结果态：既有修复力，又能带着经验重新出发。",
+        "tip_en": "Peak resilience — turning recovery into forward momentum."
+      }
+    ]
+  }
+}

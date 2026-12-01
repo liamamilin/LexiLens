@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 74,
+  "total_clusters": 83,
   "total_rus": 25,
   "clusters": [
     {
@@ -193,6 +193,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "mood",
+      "file": "mood.json",
+      "category": "RU",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "mood",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "muscle",
       "file": "muscle.json",
       "category": "RU",
@@ -301,6 +310,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "stress",
+      "file": "stress.json",
+      "category": "RU",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "stress",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "test",
       "file": "test.json",
       "category": "RU",
@@ -346,6 +364,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "angry",
+      "file": "angry.json",
+      "category": "SD",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "angry",
+      "toy": "direction-compass"
+    },
+    {
       "id": "breathe",
       "file": "breathe.json",
       "category": "SD",
@@ -353,6 +380,15 @@
       "status": "evergreen",
       "macro": "breathe",
       "toy": "direction-compass"
+    },
+    {
+      "id": "cope",
+      "file": "cope.json",
+      "category": "SD",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "cope",
+      "toy": "context-mixer"
     },
     {
       "id": "cry",
@@ -409,6 +445,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "happy",
+      "file": "happy.json",
+      "category": "SD",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "happy",
+      "toy": "direction-compass"
+    },
+    {
       "id": "heal",
       "file": "heal.json",
       "category": "SD",
@@ -460,6 +505,15 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "look",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "sad",
+      "file": "sad.json",
+      "category": "SD",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "sad",
       "toy": "direction-compass"
     },
     {
@@ -553,6 +607,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "ed-ing",
+      "file": "ed-ing.json",
+      "category": "FW",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "-ed vs -ing",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "feel-prep",
+      "file": "feel-prep.json",
+      "category": "FW",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "of / about / with",
+      "toy": "logic-switch"
+    },
+    {
       "id": "health-prep",
       "file": "health-prep.json",
       "category": "FW",
@@ -622,6 +694,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "take care",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "hang-in-there",
+      "file": "hang-in-there.json",
+      "category": "Others",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "I'm sorry",
       "toy": "context-mixer"
     },
     {

@@ -1,0 +1,171 @@
+{
+  "id": "hang-in-there",
+  "category": "Others",
+  "ru": "psychology",
+  "related_rus": ["relationships", "health"],
+  "status": "evergreen",
+  "macro": {
+    "word": "I'm sorry",
+    "phonetic": "/aɪm ˈsɒri/",
+    "zh": "听到这真难受（大词 · 安慰共情兜底语）",
+    "en_gloss": "Expresses genuine sympathy when someone shares bad news — not an apology for your own fault.",
+    "zh_gloss": "注意：**I'm sorry to hear that** 不是“对不起我做错了”，而是英语里听到坏消息时最基础的“听到这消息我替你难受”。",
+    "example": {
+      "en": "I'm sorry to hear this week has been so heavy for you.",
+      "zh": "听说你这周过得这么沉重，我真替你难受。"
+    }
+  },
+  "micros": [
+    {
+      "word": "I hear you",
+      "phonetic": "/aɪ hɪr juː/",
+      "level": 2,
+      "zh": "我懂你的感受 / 我完全理解",
+      "tag": "纯共情 · 不急着给人生大道理",
+      "en_gloss": "Validates someone's feelings warmly without jumping straight into unsolicited advice.",
+      "zh_gloss": "心理支持里最高情商的一句话：对方吐槽委屈时，先别急着当导师教他怎么做，一句 I hear you 胜过十句说教。",
+      "when_to_use": "朋友倾诉挫败、同事吐槽难搞的流程。",
+      "when_awkward": "别人问具体操作步骤时光回“我懂你”却不回答问题。",
+      "example": {
+        "en": "I hear you — dealing with constant delays is exhausting.",
+        "zh": "我完全懂你——老是遇上延误确实太磨人了。"
+      }
+    },
+    {
+      "word": "that's rough",
+      "phonetic": "/ðæts rʌf/",
+      "level": 2,
+      "zh": "这也太难了 / 听着就糟心",
+      "tag": "轻松口语 · 站到朋友同一边",
+      "en_gloss": "Casual, natural validation acknowledging that a situation really stinks.",
+      "zh_gloss": "美剧里朋友倒苦水时脱口而出的接地气回应：不端着、不假大空，自然接住对方的情绪。",
+      "when_to_use": "朋友丢了东西、赶错火车、加班到半夜。",
+      "when_awkward": "极其沉重的丧亲等重大悲痛（太口语了，用 I'm so sorry）。",
+      "example": {
+        "en": "Oof, that's rough — losing unsaved work right before lunch hurts.",
+        "zh": "哎，这也太糟心了——午饭前丢掉没保存的进度真的痛。"
+      }
+    },
+    {
+      "word": "hang in there",
+      "phonetic": "/hæŋ ɪn ðer/",
+      "level": 2,
+      "zh": "再坚持一下 / 稳住挺过去",
+      "tag": "温和打气 · 陪对方度过低谷",
+      "en_gloss": "Warm encouragement telling someone to stay strong through a tough stretch.",
+      "zh_gloss": "原意是“抓紧别松手”，比干瘪的加油（cheer up）更有温度，传达“我知道现在很难，稳住，很快会好起来的”。",
+      "when_to_use": "考前冲刺、项目上线前最后一天、低谷期打气。",
+      "when_awkward": "对方刚经历重大丧失，正需要哭出来的时候别急着喊“坚持住”。",
+      "example": {
+        "en": "Hang in there — only two days left until your break starts.",
+        "zh": "再撑一下——再过两天你的假期就开始了。"
+      }
+    },
+    {
+      "word": "take all the time you need",
+      "phonetic": "/teɪk ɔːl ðə taɪm juː niːd/",
+      "level": 3,
+      "zh": "慢慢来，你需要多久都可以",
+      "tag": "极高安全感 · 彻底撤掉时间压迫",
+      "en_gloss": "Gives full emotional permission to pause, grieve, or recover without rushing.",
+      "zh_gloss": "深层安慰的最高级：不催对方快点开心起来，也不催进度，而是给他一张没有截止日期的安全垫。",
+      "when_to_use": "亲友遭遇重大变故、同伴情绪崩溃需要空间。",
+      "when_awkward": "快赶不上飞机时。",
+      "example": {
+        "en": "There's zero pressure to reply today — take all the time you need.",
+        "zh": "今天完全不用急着回复——你需要多久慢慢缓都可以。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["mood", "stress", "fear"],
+    "SD": ["sad", "cope"],
+    "Others": ["get-well", "yes"],
+    "notes_zh": "别人难过或崩溃时，比干说 cheer up 更有共情力：先接住情绪（I hear you / that's rough），再给空间或轻鼓励（take all the time you need / hang in there）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种“接住对方坏情绪”的回应通道，体会「先共情不讲理」和「温和打气」的社交分寸。",
+    "prompt_en": "Flip through 5 supportive responses to calibrate Empathy vs. Encouragement when someone is struggling.",
+    "base_intent_zh": "核心意图：朋友或同事向你倾诉低落与压力时的回应",
+    "base_intent_en": "Core Intent: Supporting someone going through a hard moment",
+    "meters": {
+      "a_zh": "共情接纳度 Empathy",
+      "a_en": "Empathy",
+      "b_zh": "打气推进度 Encouragement",
+      "b_en": "Encouragement"
+    },
+    "channels": [
+      {
+        "id": "im-sorry",
+        "label_zh": "基准 · 替你难受",
+        "label_en": "Sympathy Anchor",
+        "word": "I'm sorry",
+        "tier": "macro",
+        "warmth": 78,
+        "formality": 40,
+        "prompt_q_en": "\"It's been a really draining week at home.\"",
+        "reply_en": "I'm sorry things have been so heavy lately.",
+        "reply_zh": "听说最近家里事情这么沉重，我真替你难受。",
+        "tip_zh": "万能安全大词：记住 I'm sorry 此时表示同情而非道歉。",
+        "tip_en": "Universal expression of care, not a personal apology."
+      },
+      {
+        "id": "that-s-rough",
+        "label_zh": "熟人 · 听着就糟心",
+        "label_en": "Casual Validation",
+        "word": "That's rough",
+        "tier": "micro",
+        "warmth": 80,
+        "formality": 30,
+        "prompt_q_en": "\"My laptop crashed and ate an hour of edits.\"",
+        "reply_en": "Ugh, that's rough — losing work right at the end is the worst.",
+        "reply_zh": "呃，这也太糟心了——快写完时丢进度最崩溃。",
+        "tip_zh": "接地气站在朋友这一边吐槽，不装腔作势。",
+        "tip_en": "Natural peer empathy for everyday bad luck."
+      },
+      {
+        "id": "i-hear-you",
+        "label_zh": "共情 · 我完全懂你",
+        "label_en": "Pure Empathy",
+        "word": "I hear you",
+        "tier": "micro",
+        "warmth": 95,
+        "formality": 45,
+        "prompt_q_en": "\"Everyone keeps giving advice, and I just feel overwhelmed.\"",
+        "reply_en": "I hear you — sometimes you just need space, not more fixes.",
+        "reply_zh": "我完全懂你——有时候人需要的只是喘口气，而不是更多建议。",
+        "tip_zh": "共情度拉满：先把“讲道理”收起来，让对方感到被真正听见。",
+        "tip_en": "Maximum empathy — validates feelings without lecturing."
+      },
+      {
+        "id": "hang-in-there",
+        "label_zh": "打气 · 稳住挺过去",
+        "label_en": "Gentle Boost",
+        "word": "Hang in there",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 92,
+        "prompt_q_en": "\"One more late night before the launch wraps up.\"",
+        "reply_en": "Hang in there — you're almost across the finish line.",
+        "reply_zh": "稳住再撑一下——你马上就要冲过终点线了。",
+        "tip_zh": "打气度拉满：适合看得到尽头的冲刺期鼓励。",
+        "tip_en": "Best when the finish line is already in sight."
+      },
+      {
+        "id": "all-the-time",
+        "label_zh": "深层 · 慢慢来不催你",
+        "label_en": "Zero-Pressure Space",
+        "word": "Take all the time you need",
+        "tier": "micro",
+        "warmth": 98,
+        "formality": 20,
+        "prompt_q_en": "\"Going through a tough loss — might be quiet for a while.\"",
+        "reply_en": "Take all the time you need — I'm right here whenever you want to talk.",
+        "reply_zh": "你需要多久慢慢缓都可以——随时想聊我都在。",
+        "tip_zh": "重大悲伤时的最高级温柔：给对方完全不受催促的安全空间。",
+        "tip_en": "Deepest comfort when someone needs unhurried recovery."
+      }
+    ]
+  }
+}
