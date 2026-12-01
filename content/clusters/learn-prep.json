@@ -1,0 +1,160 @@
+{
+  "id": "learn-prep",
+  "category": "FW",
+  "ru": "learning",
+  "related_rus": ["work", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "by / through / with",
+    "phonetic": "/baɪ · θruː · wɪð/",
+    "zh": "学习手段介词三剑客（怎么学成）",
+    "en_gloss": "Three essential hinges showing *how* a skill grows: action (by), process (through), or struggle/tool (with).",
+    "zh_gloss": "描述“靠什么学会、在什么上面卡住”的三组核心介词：**by** 接具体动作（by doing）、**through** 接过程沉淀（through feedback）、**with** 接工具或卡点（struggle with）。",
+    "example": {
+      "en": "You learn by doing, improve through feedback, and get comfortable with nuance.",
+      "zh": "你在做中学（by），在反馈中精进（through），最终对微差游刃有余（with）。"
+    }
+  },
+  "micros": [
+    {
+      "word": "by (doing / playing)",
+      "phonetic": "/baɪ/",
+      "level": 2,
+      "zh": "by · 靠亲手做某动作（by + -ing）",
+      "tag": "直接手段 · learn by doing",
+      "en_gloss": "Points to the direct action or method that produces a result (always takes -ing).",
+      "zh_gloss": "中文说“通过做实验学会”，英文最地道永远是 **learn by + 动名词**（learn by doing / learn by teaching）。",
+      "when_to_use": "说明“靠什么具体做法学会/记住”。",
+      "when_awkward": "后面直接跟名词说“靠一位好老师”（人或工具要用 with / through）。",
+      "example": {
+        "en": "You remember boundaries twice as fast by testing them yourself.",
+        "zh": "通过自己亲手测试边界，你记住它的速度会翻倍。"
+      }
+    },
+    {
+      "word": "through (practice / trial and error)",
+      "phonetic": "/θruː/",
+      "level": 2,
+      "zh": "through · 经历一段过程沉淀",
+      "tag": "长期通道 · 经历试错与反馈",
+      "en_gloss": "Highlights a sustained process, experience, or channel over time.",
+      "zh_gloss": "带有“穿过一段时间、历经一番过程后终于沉淀下来”的纵深感（improve through practice / grow through mistakes）。",
+      "when_to_use": "经历反复练习、通过反馈迭代、历经试错成长。",
+      "when_awkward": "表示用一把物理工具（如“用铅笔写”用 with a pencil）。",
+      "example": {
+        "en": "Real fluency grows slowly through consistent daily reading.",
+        "zh": "真正的流利度是通过每天持续阅读慢慢沉淀出来的。"
+      }
+    },
+    {
+      "word": "with (struggle with / help with)",
+      "phonetic": "/wɪð/",
+      "level": 2,
+      "zh": "with · 面对某个难点或借助工具",
+      "tag": "struggle with / fluent with / start with",
+      "en_gloss": "Pairs with tools you use or specific difficulties you wrestle with.",
+      "zh_gloss": "学习场景两大王牌搭配：`struggle with`（在……上吃力卡壳）与 `start with`（从……入手）。",
+      "when_to_use": "说出自己哪里卡住了（struggle with prepositions）、使用某种工具。",
+      "when_awkward": "后面接 -ing 动作表示“靠做某事”（用 by + -ing）。",
+      "example": {
+        "en": "Many learners struggle with English prepositions at first.",
+        "zh": "许多学习者一开始都会在英文介词上卡壳。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "method", "mistake"],
+    "SD": ["learn", "practice", "understand"],
+    "FW": ["until-learn", "through"],
+    "notes_zh": "一句话口诀：动作方法用 by (-ing)，长期过程用 through，工具和卡壳难点用 with！"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换不同学习情境，拨动手段介词开关——彻底分清 by（具体动作）、through（经历过程）与 with（难点/工具）。",
+    "prompt_en": "Flip between 'by' (direct action), 'through' (sustained process), and 'with' (tool or hurdle) in learning contexts.",
+    "scenarios": [
+      {
+        "ru": "learning",
+        "ru_zh": "学习路径 · 怎么学成",
+        "clause_a_en": "Notice how each preposition matches the noun or -ing form after it:",
+        "clause_a_zh": "观察三个介词后面分别接什么词性、传达什么纵深感：",
+        "switches": [
+          {
+            "word": "by",
+            "tier": "macro",
+            "clause_b_en": "You build intuition fast by playing with real contrasts.",
+            "clause_b_zh": "通过亲自把玩真实对比，你能快速建立直觉（by + 动名词）。",
+            "tilt": -42,
+            "relation_zh": "直接动作（by + -ing）",
+            "relation_en": "Direct Action (-ing)",
+            "nuance_zh": "最立竿见影的“具体怎么干”：后面几乎总跟 -ing 动词。",
+            "nuance_en": "Spotlights the concrete action (-ing) driving the result."
+          },
+          {
+            "word": "through",
+            "tier": "micro",
+            "clause_b_en": "Accuracy matures slowly through steady trial and error.",
+            "clause_b_zh": "准确度是在持续试错的过程中慢慢成熟的（through + 过程）。",
+            "tilt": 0,
+            "relation_zh": "经历过程沉淀（through）",
+            "relation_en": "Sustained Process",
+            "nuance_zh": "强调时间跨度与过程磨砺，很有耐心和厚度。",
+            "nuance_en": "Emphasizes growth across a sustained journey."
+          },
+          {
+            "word": "with",
+            "tier": "micro",
+            "clause_b_en": "Even advanced speakers sometimes struggle with subtle tone.",
+            "clause_b_zh": "哪怕高阶学习者有时也会在微妙语气上卡壳（struggle with）。",
+            "tilt": 44,
+            "relation_zh": "面对难点/工具（with）",
+            "relation_en": "Hurdle or Tool",
+            "nuance_zh": "表达“在某块内容上犯难”时，固定用 struggle with + 名词。",
+            "nuance_en": "Fixed pairing for wrestling with a specific difficulty."
+          }
+        ]
+      },
+      {
+        "ru": "work",
+        "ru_zh": "技能打磨 · 工具与反馈",
+        "clause_a_en": "Watch how the hinge shifts the spotlight:",
+        "clause_a_zh": "看介词如何切换句子聚焦的工具或过程：",
+        "switches": [
+          {
+            "word": "with",
+            "tier": "micro",
+            "clause_b_en": "Start with twenty high-frequency macro words first.",
+            "clause_b_zh": "先从二十个高频兜底大词入手（start with）。",
+            "tilt": -35,
+            "relation_zh": "起点工具（start with）",
+            "relation_en": "Starting Material",
+            "nuance_zh": "定起点、挑工具，一律配 with。",
+            "nuance_en": "Cleanly sets your starting kit."
+          },
+          {
+            "word": "through",
+            "tier": "micro",
+            "clause_b_en": "Every prototype got sharper through honest user feedback.",
+            "clause_b_zh": "经过真实用户反馈的打磨，每个原型都更锋利了。",
+            "tilt": 38,
+            "relation_zh": "经由反馈迭代（through）",
+            "relation_en": "Refined Through Feedback",
+            "nuance_zh": "说明反馈不是一秒钟的事，而是反复迭代的通道。",
+            "nuance_en": "Shows feedback acting as an iterative channel."
+          },
+          {
+            "word": "by",
+            "tier": "macro",
+            "clause_b_en": "Verify your grasp by explaining the rule out loud.",
+            "clause_b_zh": "用大声把规则讲出来的方式，检验自己是否真懂了。",
+            "tilt": 0,
+            "relation_zh": "费曼检验动作（by + -ing）",
+            "relation_en": "Action Verification",
+            "nuance_zh": "费曼学习法的标准英文句式：learn / test by explaining。",
+            "nuance_en": "The classic Feynman test: prove understanding by teaching."
+          }
+        ]
+      }
+    ]
+  }
+}

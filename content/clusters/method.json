@@ -1,0 +1,144 @@
+{
+  "id": "method",
+  "category": "RU",
+  "ru": "learning",
+  "related_rus": ["science", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "method",
+    "phonetic": "/ˈmeθəd/",
+    "zh": "方法（大词 · 学习路径锚点）",
+    "en_gloss": "An organized, repeatable way of doing or learning something — the universal anchor.",
+    "zh_gloss": "学习与做事方法论最通用的大词：有条理的步骤、科学方法（scientific method），日常永远先用 method。",
+    "example": {
+      "en": "Finding a study method that fits your energy beats copying anyone else's schedule.",
+      "zh": "找到适合自己精力的学习方法，胜过照抄任何人的作息表。"
+    }
+  },
+  "micros": [
+    {
+      "word": "trick",
+      "phonetic": "/trɪk/",
+      "level": 2,
+      "zh": "小窍门 / 捷径妙招",
+      "tag": "立竿见影 · 解决单点痛点",
+      "en_gloss": "A clever, quick shortcut or memory aid that solves one specific snag fast.",
+      "zh_gloss": "不讲大道理、两秒就能记住的小妙招（memory trick 记忆小窍门，比如“肌连骨是 tendon，骨连骨是 ligament”）。",
+      "when_to_use": "分享速记口诀、键盘快捷键、生活小妙招。",
+      "when_awkward": "把一整套四年制大学课程体系叫 trick。",
+      "example": {
+        "en": "Here is a two-second trick for telling 'bored' and 'boring' apart.",
+        "zh": "这里有个两秒钟分清 bored 和 boring 的小窍门。"
+      }
+    },
+    {
+      "word": "strategy",
+      "phonetic": "/ˈstrætədʒi/",
+      "level": 2,
+      "zh": "策略（全局取舍与路线规划）",
+      "tag": "先做什么后做什么 · 应对有限时间",
+      "en_gloss": "A thoughtful overall plan for allocating limited time and effort to win a goal.",
+      "zh_gloss": "比 method 更看重“取舍和优先级”：考试先拿基础分再啃难题、词汇先保大词再学小词，这叫 strategy。",
+      "when_to_use": "备考时间分配、项目分阶段推进策略。",
+      "when_awkward": "指系鞋带的动作步骤。",
+      "example": {
+        "en": "Mastering fallback macro words first is a smart speaking strategy.",
+        "zh": "先掌握兜底大词，是一个非常聪明的口语策略。"
+      }
+    },
+    {
+      "word": "principle",
+      "phonetic": "/ˈprɪnsəpəl/",
+      "level": 3,
+      "zh": "底层原则（不变的规律）",
+      "tag": "跨场景通用 · 指导所有具体方法",
+      "en_gloss": "A fundamental truth or guiding rule that holds across many different situations.",
+      "zh_gloss": "小窍门会过时，底层原则不会变（例如“输出提取胜过被动输入”就是学习原则；注意拼写结尾是 -le，校长才是 -al）。",
+      "when_to_use": "提炼第一性原理、设计规范原则、做人底线。",
+      "when_awkward": "指某个具体软件按钮的点法。",
+      "example": {
+        "en": "Active recall is a core learning principle behind every toy on this site.",
+        "zh": "主动提取，是这个网站每一个玩具背后的核心学习原则。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "mistake", "focus"],
+    "SD": ["learn", "practice", "understand"],
+    "FW": ["learn-prep", "until-learn"],
+    "notes_zh": "高手学习把四层分得很清：单点救急用 trick（窍门），日常执行靠 method（方法），资源取舍靠 strategy（策略），长期不变的是 principle（原则）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动抽象焦距，从立竿见影的「小窍门」拉远到「方法」「全局策略」与永恒不变的「底层原则」。",
+    "prompt_en": "Zoom out from a quick 'trick' to an organized 'method', a broader 'strategy', and a timeless 'principle'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "trick",
+        "zh": "小窍门（单点妙招）",
+        "zoom": "0.5× 单点技巧",
+        "naturalness": "sharp",
+        "scene_zh": "速记口诀、一眼分清两个易混词",
+        "scene_en": "Clever two-second shortcut",
+        "sentence_en": "That finger trick makes telling left from right effortless.",
+        "sentence_zh": "那个手指小窍门让人毫不费力就能分清左右。",
+        "insight_zh": "最快见效、最小颗粒度，专为解决一个具体卡点而生。",
+        "insight_en": "Fastest payoff for one specific hurdle."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "method",
+        "zh": "方法（大词锚点）",
+        "zoom": "1× 标准流程",
+        "naturalness": "natural",
+        "scene_zh": "可重复执行的日常学习步骤与习惯",
+        "scene_en": "Repeatable step-by-step routine",
+        "sentence_en": "Spaced repetition is a reliable method for keeping words fresh.",
+        "sentence_zh": "间隔重复是一种让词汇保持鲜活的可靠方法。",
+        "insight_zh": "稳妥可复制的“标准操作步骤”。",
+        "insight_en": "Steady, repeatable how-to system."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "strategy",
+        "zh": "策略（优先级与全局取舍）",
+        "zoom": "3× 全局棋盘",
+        "naturalness": "sharp",
+        "scene_zh": "时间有限时决定先攻哪块、先舍哪块",
+        "scene_en": "Choosing priorities under constraints",
+        "sentence_en": "Our content strategy focuses on polishing one domain at a time.",
+        "sentence_zh": "我们的内容策略是一次专注打磨好一个领域。",
+        "insight_zh": "核心不在步骤，而在资源分配与先后顺序的取舍。",
+        "insight_en": "Focuses on trade-offs, sequencing, and leverage."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "principle",
+        "zh": "底层原则（跨场景规律）",
+        "zoom": "10× 第一性原理",
+        "naturalness": "sharp",
+        "scene_zh": "不管换什么工具或语言都始终成立的根本规律",
+        "scene_en": "Timeless foundational rule",
+        "sentence_en": "One design principle guides everything here: intuition before memorization.",
+        "sentence_zh": "这里一切设计遵循同一条原则：直觉先于死记。",
+        "insight_zh": "最深层的指南针：方法会迭代，原则管十年。",
+        "insight_en": "Enduring compass that outlives any single tool."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想总结“不管用什么 App，主动输出永远比被动看更有效”这条不变的根本规律，该用哪个词？",
+        "scenario_en": "Scenario 1: You want to name a timeless truth that holds true regardless of which app you use.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！跨工具、跨时代始终成立的底层规律就是 principle。",
+        "feedback_ok_en": "Spot on! A timeless, foundational truth is a 'principle'.",
+        "feedback_miss_zh": "往最深层那一档拉：找不受具体工具影响的底层规律。"
+      }
+    ]
+  }
+}

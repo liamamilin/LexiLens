@@ -1,0 +1,106 @@
+{
+  "id": "practice",
+  "category": "SD",
+  "ru": "learning",
+  "related_rus": ["body", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "practice",
+    "phonetic": "/ˈpræktɪs/",
+    "zh": "练习（大词 · 训练动作原点）",
+    "en_gloss": "Repeat an activity to get better at it — the universal anchor for skill building.",
+    "zh_gloss": "训练与巩固最通用的大词：练习口语（practice speaking）、熟能生巧（Practice makes perfect），日常永远先用 practice。",
+    "example": {
+      "en": "Ten minutes of daily practice beats two hours crammed on Sunday.",
+      "zh": "每天练习十分钟，胜过周日一口气突击两小时。"
+    }
+  },
+  "micros": [
+    {
+      "word": "dabble",
+      "phonetic": "/ˈdæbəl/",
+      "level": 2,
+      "zh": "浅尝辄止 / 随便玩票",
+      "tag": "零压力好奇 · 还没认真入坑",
+      "en_gloss": "Try a hobby or subject casually without serious commitment (dabble in).",
+      "zh_gloss": "周末偶尔画两笔水彩、下个多邻国随便点两下，不图专业只图好玩（dabble in photography）。",
+      "when_to_use": "谦虚或轻松地说自己“略微涉猎过一点点”。",
+      "when_awkward": "形容每天苦练六小时备战奥运会。",
+      "example": {
+        "en": "I dabble in watercolor painting on quiet Sunday afternoons.",
+        "zh": "我偶尔在安静的周日下午随便玩两笔水彩画。"
+      }
+    },
+    {
+      "word": "review",
+      "phonetic": "/rɪˈvjuː/",
+      "level": 2,
+      "zh": "复习回顾 / 复盘审视",
+      "tag": "回头再看一遍 · 防止遗忘",
+      "en_gloss": "Go back over material or work you already covered to reinforce or inspect it.",
+      "zh_gloss": "不只是考前复习笔记，也是写完代码找同事“代码审查（code review）”或复盘昨天错题。",
+      "when_to_use": "睡前复习错词、项目复盘、代码评审。",
+      "when_awkward": "第一次接触全新未知领域。",
+      "example": {
+        "en": "Take three minutes to review yesterday's mistakes before starting new ones.",
+        "zh": "开始新内容前，花三分钟回顾一下昨天的错题。"
+      }
+    },
+    {
+      "word": "drill",
+      "phonetic": "/drɪl/",
+      "level": 2,
+      "zh": "高强度专项操练 / 反复锤炼",
+      "tag": "像军训或球场折返跑 · 练成条件反射",
+      "en_gloss": "Repeat one specific micro-skill intensely until it becomes automatic.",
+      "zh_gloss": "不练大而全，而是把一个动作或一组介词拉出来高频重复几十遍，直到形成肌肉记忆（fire drill 消防演练也用它）。",
+      "when_to_use": "篮球队练罚球、集中攻克 -ed/-ing 盲测、紧急演练。",
+      "when_awkward": "悠闲惬意地翻一本小说。",
+      "example": {
+        "en": "Flipping those preposition switches for two minutes drills the rule right in.",
+        "zh": "拨动两分钟介词开关，就能把这条规则练成条件反射。"
+      }
+    },
+    {
+      "word": "refine",
+      "phonetic": "/rɪˈfaɪn/",
+      "level": 2,
+      "zh": "精炼打磨 / 调优细节",
+      "tag": "已有雏形 · 去粗取精追求质感",
+      "en_gloss": "Polish and improve an existing skill or draft by removing flaws and sharpening edges.",
+      "zh_gloss": "原意是“提炼精钢/提纯”，指已经会做之后，去掉多余毛刺、反复打磨分寸和质感（我们打磨 LexiLens 就是 refine！）。",
+      "when_to_use": "修改文章二稿、微调语音语调、打磨产品交互细节。",
+      "when_awkward": "连基本字母都还没认全的新手阶段。",
+      "example": {
+        "en": "Great writers spend half their time refining word choice and rhythm.",
+        "zh": "优秀作者会花一半时间精炼用词与句子节奏。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "method", "mistake"],
+    "SD": ["learn", "understand"],
+    "FW": ["until-learn", "learn-prep"],
+    "notes_zh": "不同阶段的练法完全不同：入门玩票是 dabble，回头巩固是 review，死磕弱项成反射是 drill，高阶抛光是 refine。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「训练强度（轻松玩票↔硬核打磨）」与「训练重心（回顾巩固↔主动突破精进）」，分清五种“练”。",
+    "prompt_en": "Drag across Intensity (Casual to Rigorous) and Focus (Consolidate to Sharpen/Push) to pick the right practice verb.",
+    "axes": {
+      "x_low_zh": "轻松 / 低门槛 · Light",
+      "x_high_zh": "硬核 / 高强度 · Rigorous",
+      "y_low_zh": "玩票 / 重复巩固 · Repeat",
+      "y_high_zh": "拆解 / 精雕细琢 · Sharpen"
+    },
+    "template_en": "Every weekend, she sets aside an hour to {verb} her craft.",
+    "template_zh": "每个周末，她都会留出一小时来{zh_verb}这门手艺。",
+    "points": [
+      { "word": "dabble", "past": "dabble in", "zh_verb": "轻松玩票、浅尝两下", "x": 16, "y": 20, "tier": "micro", "note_zh": "零压力涉猎，纯图好玩不求精通。", "note_en": "Playful, zero-pressure experimenting." },
+      { "word": "review", "past": "review", "zh_verb": "回头复习复盘", "x": 28, "y": 76, "tier": "micro", "note_zh": "轻量但有针对性地回头查漏、对抗遗忘。", "note_en": "Calm, deliberate revisiting to prevent fade." },
+      { "word": "practice", "past": "practice", "zh_verb": "常规练习（通用）", "x": 52, "y": 48, "tier": "macro", "note_zh": "原点大词：日常常规训练，中性通用。", "note_en": "Neutral macro anchor for regular repetition." },
+      { "word": "drill", "past": "drill", "zh_verb": "高频专项死磕操练", "x": 86, "y": 24, "tier": "micro", "note_zh": "瞄准单一弱项高频重复，直到变成条件反射。", "note_en": "High-rep focused training to build reflexes." },
+      { "word": "refine", "past": "refine", "zh_verb": "去粗取精地打磨细节", "x": 88, "y": 86, "tier": "micro", "note_zh": "高阶精修：去掉冗余和瑕疵，追求精准质感。", "note_en": "Polishing nuances on an already solid skill." }
+    ]
+  }
+}

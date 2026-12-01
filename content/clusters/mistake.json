@@ -1,0 +1,145 @@
+{
+  "id": "mistake",
+  "category": "RU",
+  "ru": "learning",
+  "related_rus": ["mind", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "mistake",
+    "phonetic": "/mɪˈsteɪk/",
+    "zh": "错误（大词 · 试错与复盘锚点）",
+    "en_gloss": "Something done or understood wrongly — the everyday anchor for learning through trial and error.",
+    "zh_gloss": "学习复盘最通用的大词：犯错（make a mistake）、从错误中学习，中性不带羞耻感，日常永远先用 mistake。",
+    "example": {
+      "en": "Making a small mistake early saves you from repeating it later.",
+      "zh": "早点犯个小错，能帮你避免以后一再重犯。"
+    }
+  },
+  "micros": [
+    {
+      "word": "slip",
+      "phonetic": "/slɪp/",
+      "level": 2,
+      "zh": "口误 / 手滑小笔误",
+      "tag": "粗心走神 · 其实心里明明会",
+      "en_gloss": "A tiny, accidental error when you actually know the rule (a slip of the tongue/pen).",
+      "zh_gloss": "不是不会，而是嘴瓢或打字手滑（a slip of the tongue 口误、Freudian slip 弗洛伊德式口误），自己一听就能改过来。",
+      "when_to_use": "拼写手滑、口误说反词、轻微走神。",
+      "when_awkward": "把根本原理理解反了的深层错误。",
+      "example": {
+        "en": "Saying 'he' instead of 'she' was just a quick slip of the tongue.",
+        "zh": "把她误说成他，只是嘴瓢口误了一下。"
+      }
+    },
+    {
+      "word": "gap",
+      "phonetic": "/ɡæp/",
+      "level": 2,
+      "zh": "知识盲区 / 缺口",
+      "tag": "没学到那一块 · 非理解错了",
+      "en_gloss": "A missing piece of knowledge you simply haven't covered or practiced yet.",
+      "zh_gloss": "不是脑子记错了，而是知识版图里刚好缺了这一块（knowledge gap 知识缺口），补上就行。",
+      "when_to_use": "查漏补缺、发现某领域基础没打牢。",
+      "when_awkward": "把明明学过却粗心算错的题叫 gap。",
+      "example": {
+        "en": "Diagnostic quizzes quickly reveal any hidden gap in your foundation.",
+        "zh": "摸底小测能很快暴露你基础里隐藏的知识缺口。"
+      }
+    },
+    {
+      "word": "misconception",
+      "phonetic": "/ˌmɪskənˈsepʃən/",
+      "level": 3,
+      "zh": "根深蒂固的误解（认知偏差）",
+      "tag": "以为自己懂了 · 实则底层逻辑全反",
+      "en_gloss": "A false mental model you firmly believe is true until shown otherwise.",
+      "zh_gloss": "学习里最难改的错误：不是忘了，而是脑子里装了一套听起来很顺、实际完全跑偏的错误规律（common misconception 常见误区）。",
+      "when_to_use": "打破“学英语靠死背词表”等普遍误区、科普纠偏。",
+      "when_awkward": "打字少敲一个字母。",
+      "example": {
+        "en": "Thinking 'boring' means 'bored' is a classic grammar misconception.",
+        "zh": "以为 boring 就是“感到无聊”，是一个经典的语法误区。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "method", "memory"],
+    "SD": ["learn", "practice", "understand"],
+    "FW": ["learn-prep"],
+    "Others": ["got-it"],
+    "notes_zh": "学习复盘最怕把所有错都统称为 mistake：手滑口误是 slip，没学过是 gap，底层理解反了才是 misconception。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动诊断焦距，从最轻的「手滑口误」拉近到「一般错误」，再深挖到「知识缺口」与「底层误解」。",
+    "prompt_en": "Zoom the diagnostic lens from a quick 'slip' to 'mistake', knowledge 'gap', and deep 'misconception'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "slip",
+        "zh": "手滑口误（表层走神）",
+        "zoom": "0.5× 瞬间手滑",
+        "naturalness": "sharp",
+        "scene_zh": "拼写漏字母、说话嘴瓢，自己立刻能发现",
+        "scene_en": "Accidental typo or tongue slip",
+        "sentence_en": "That missing comma was a minor slip, not a logic error.",
+        "sentence_zh": "漏掉那个逗号只是手滑小失误，不是逻辑错误。",
+        "insight_zh": "零焦虑定位：说明你其实懂规则，只是手快了一点。",
+        "insight_en": "Zero panic — you know the rule, your hand just slipped."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "mistake",
+        "zh": "错误（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "日常改错、练习复盘与坦然认错",
+        "scene_en": "Everyday error and correction",
+        "sentence_en": "Every honest mistake points straight to what to practice next.",
+        "sentence_zh": "每一次坦诚的犯错，都直接指明了下一步该练什么。",
+        "insight_zh": "最常用的学习锚点，中性接纳试错过程。",
+        "insight_en": "Neutral everyday anchor for trial and error."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "gap",
+        "zh": "知识缺口（版图盲区）",
+        "zoom": "3× 盲区扫描",
+        "naturalness": "sharp",
+        "scene_zh": "发现某个前置概念压根没学过或跳过了",
+        "scene_en": "Missing piece in your mental map",
+        "sentence_en": "Reviewing past errors helped her spot a clear gap in prepositions.",
+        "sentence_zh": "复盘错题帮她发现自己在介词这一块有明显缺口。",
+        "insight_zh": "把“我好笨”转化成客观的“这块拼图还没放上去”。",
+        "insight_en": "Reframes struggle as a missing puzzle piece to fill."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "misconception",
+        "zh": "底层误解（认知纠偏级）",
+        "zoom": "10× 底层重塑",
+        "naturalness": "sharp",
+        "scene_zh": "纠正长期信以为真的错误规律或思维定势",
+        "scene_en": "Deeply held false mental model",
+        "sentence_en": "Clearing up one core misconception unlocks ten sentences at once.",
+        "sentence_zh": "理清一个核心误解，能一下打通十个句子。",
+        "insight_zh": "最深层的诊断词：需要拆掉旧模型、重建新直觉。",
+        "insight_en": "Deepest level — requires unlearning a false rule."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想安慰刚写错一个拼写的朋友“别放在心上，你明明会这个词，只是打字手滑了一下”。",
+        "scenario_en": "Scenario 1: A friend knows the word well and just made a quick accidental typo.",
+        "target_level": 0,
+        "feedback_ok_zh": "太准了！明明懂规则却不小心手滑或嘴瓢，就用 slip。",
+        "feedback_ok_en": "Spot on! An accidental glitch when you know better is a 'slip'.",
+        "feedback_miss_zh": "往最轻的那一档拉：不是不懂，也不是深层误解，只是手滑。"
+      }
+    ]
+  }
+}

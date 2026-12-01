@@ -1,0 +1,171 @@
+{
+  "id": "got-it",
+  "category": "Others",
+  "ru": "learning",
+  "related_rus": ["language", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "got it",
+    "phonetic": "/ɡɒt ɪt/",
+    "zh": "明白了 / 收到（大词 · 理解反馈兜底语）",
+    "en_gloss": "Quick, friendly confirmation that you understood an explanation or instruction.",
+    "zh_gloss": "别人刚讲完一个道理或安排完任务时最万能的回应：简洁利落说一句 Got it! 比生硬的 I see 更有行动感。",
+    "example": {
+      "en": "Got it — I'll start with the macro word and zoom in from there.",
+      "zh": "明白了——我先从大词入手，再往里聚焦。"
+    }
+  },
+  "micros": [
+    {
+      "word": "makes sense",
+      "phonetic": "/meɪks sens/",
+      "level": 2,
+      "zh": "有道理 / 这下说得通了",
+      "tag": "逻辑信服 · 肯定对方的解释",
+      "en_gloss": "Confirms not just that you heard the words, but that the reasoning feels logical and clear.",
+      "zh_gloss": "不止是“我记下了”，而是赞赏对方的逻辑真通顺（Oh, that makes total sense! 哦，这下完全说得通了！）。",
+      "when_to_use": "听懂了一个好解释、认同对方的设计原因。",
+      "when_awkward": "单纯收到一个快递取件码。",
+      "example": {
+        "en": "Ah, that makes total sense — 'by' is for actions and 'with' is for tools.",
+        "zh": "啊，这下完全说得通了——by 配动作，with 配工具。"
+      }
+    },
+    {
+      "word": "rings a bell",
+      "phonetic": "/rɪŋz ə bel/",
+      "level": 2,
+      "zh": "听着耳熟（好像在哪见过）",
+      "tag": "半生不熟 · 记忆被轻轻敲响",
+      "en_gloss": "Sounds vaguely familiar, even if you can't recall every detail right away.",
+      "zh_gloss": "像记忆深处的小铃铛被轻轻敲响了一下：这个词好像见过，但一时还没彻底想透（That name rings a bell）。",
+      "when_to_use": "遇到半熟不熟的单词、人名或电影桥段。",
+      "when_awkward": "面对自己滚瓜烂熟的母语日常词。",
+      "example": {
+        "en": "The word 'euphemism' rings a bell, though I forget its exact meaning.",
+        "zh": "euphemism 这个词听着挺耳熟的，不过我忘了具体什么意思。"
+      }
+    },
+    {
+      "word": "you lost me",
+      "phonetic": "/juː lɒst miː/",
+      "level": 2,
+      "zh": "等等，我这儿没跟上（礼貌叫停）",
+      "tag": "高情商打断 · 把责任温和揽过来",
+      "en_gloss": "Polite, zero-blame way to signal you missed a step and need a quick rewind.",
+      "zh_gloss": "课堂和会议里超级好用的“没听懂请重讲”：不怪对方讲得烂（不说 You are confusing），而是幽默地说 Wait, you lost me at step two。",
+      "when_to_use": "别人讲太快没跟上、需要对方退回一步再讲一遍。",
+      "when_awkward": "完全听懂了准备开始干活。",
+      "example": {
+        "en": "Wait, you lost me at the third example — could we back up a second?",
+        "zh": "等等，第三个例子那儿我没跟上——能往回退一步吗？"
+      }
+    },
+    {
+      "word": "run that by me again",
+      "phonetic": "/rʌn ðæt baɪ miː əˈɡen/",
+      "level": 2,
+      "zh": "能再给我顺一遍吗？",
+      "tag": "职场/学习请教 · 礼貌请求复述",
+      "en_gloss": "Friendly, confident request for someone to repeat or re-explain a key point.",
+      "zh_gloss": "比干巴巴的 Say it again 礼貌十倍！自然、自信地请同事或老师再快速过一遍细节。",
+      "when_to_use": "没听清数字、需要再确认一遍复杂规则。",
+      "when_awkward": "极度正式的法庭质询。",
+      "example": {
+        "en": "Could you run that by me again? I want to make sure I got the nuance right.",
+        "zh": "能再给我顺一遍吗？我想确认自己把那个微差拿捏准了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "mistake", "method"],
+    "SD": ["understand", "learn"],
+    "Others": ["yes", "well", "i-think"],
+    "notes_zh": "学习与请教最高频的五句实时反馈：完全懂了（got it / makes sense）、有点耳熟（rings a bell）、没跟上礼貌叫停（you lost me / run that by me again）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种「听课/听讲解」时的真实反应通道，学会既自信又礼貌地表达“懂了”“耳熟”和“没跟上”。",
+    "prompt_en": "Flip through 5 real-time comprehension signals — from 'it makes sense' to politely hitting pause.",
+    "base_intent_zh": "核心场景：别人给你讲一个新概念时的实时反馈",
+    "base_intent_en": "Core Moment: Reacting to an explanation in real time",
+    "meters": {
+      "a_zh": "理解清晰度 Clarity",
+      "a_en": "Clarity",
+      "b_zh": "沟通自信度 Confidence",
+      "b_en": "Confidence"
+    },
+    "channels": [
+      {
+        "id": "lost-me",
+        "label_zh": "卡住 · 没跟上请暂停",
+        "label_en": "Need a Rewind",
+        "word": "you lost me",
+        "tier": "micro",
+        "warmth": 15,
+        "formality": 78,
+        "prompt_q_en": "Moment: Step 3 jumped too fast",
+        "reply_en": "Hold on, you lost me right after the second step.",
+        "reply_zh": "等等，第二步之后我就没跟上。",
+        "tip_zh": "不要硬装懂！礼貌叫停是学得最快的方式。",
+        "tip_en": "Polite, zero-blame pause button when a jump is too big."
+      },
+      {
+        "id": "run-again",
+        "label_zh": "确认 · 请再顺一遍",
+        "label_en": "Polite Repeat",
+        "word": "run that by me again",
+        "tier": "micro",
+        "warmth": 35,
+        "formality": 88,
+        "prompt_q_en": "Moment: Almost got it, just missed one detail",
+        "reply_en": "Could you run that by me again so I catch the exact distinction?",
+        "reply_zh": "能再给我顺一遍吗？我想把这个准确区别听清楚。",
+        "tip_zh": "极其体面自信的请教句，职场和课堂都好用。",
+        "tip_en": "Smooth, confident request for a quick recap."
+      },
+      {
+        "id": "rings-bell",
+        "label_zh": "半熟 · 好像在哪见过",
+        "label_en": "Vaguely Familiar",
+        "word": "rings a bell",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 72,
+        "prompt_q_en": "Moment: Recognizing a word you learned last month",
+        "reply_en": "That phrase definitely rings a bell — give me a second to recall it.",
+        "reply_zh": "这个短语听着肯定耳熟——给我一秒钟我想想。",
+        "tip_zh": "诚实标出“在脑海边缘，还没完全想起来”。",
+        "tip_en": "Signals partial recognition before full recall kicks in."
+      },
+      {
+        "id": "got-it",
+        "label_zh": "基准 · 明白收到",
+        "label_en": "Quick Confirm",
+        "word": "got it",
+        "tier": "macro",
+        "warmth": 88,
+        "formality": 84,
+        "prompt_q_en": "Moment: Clear instruction you're ready to act on",
+        "reply_en": "Got it! Let's run the blind test right now.",
+        "reply_zh": "明白！我们现在就来跑一遍盲测。",
+        "tip_zh": "简洁利落、充满行动感。",
+        "tip_en": "Crisp, ready-to-act confirmation."
+      },
+      {
+        "id": "makes-sense",
+        "label_zh": "信服 · 逻辑真通顺",
+        "label_en": "Total Clarity",
+        "word": "makes sense",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 94,
+        "prompt_q_en": "Moment: Suddenly seeing why a rule works",
+        "reply_en": "Oh, that makes sense now — thank you for breaking it down!",
+        "reply_zh": "哦，这下彻底说得通了——谢谢你把它拆解得这么明白！",
+        "tip_zh": "最高赞赏反馈：不止听懂了，而且觉得逻辑无懈可击。",
+        "tip_en": "Validates both clarity and sound reasoning."
+      }
+    ]
+  }
+}

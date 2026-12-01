@@ -1,0 +1,160 @@
+{
+  "id": "until-learn",
+  "category": "FW",
+  "ru": "learning",
+  "related_rus": ["mind", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "before / until / once",
+    "phonetic": "/bɪˈfɔːr · ənˈtɪl · wʌns/",
+    "zh": "学习节奏先后三剑客",
+    "en_gloss": "Three timing hinges that sequence practice cleanly: prep first (before), repeat to threshold (until), and unlock next step (once).",
+    "zh_gloss": "安排学习顺序最精准的三个连词：先打底再进阶（**before**）、练到门槛才停（**until**）、一旦打通就自动解锁下一关（**once**）。",
+    "example": {
+      "en": "Check the macro word before zooming in, drill until it clicks, and move on once it sticks.",
+      "zh": "放大之前先看大词，练到顿悟为止，一旦记牢就进入下一关。"
+    }
+  },
+  "micros": [
+    {
+      "word": "before",
+      "phonetic": "/bɪˈfɔːr/",
+      "level": 2,
+      "zh": "before · 在……之前（先打前置基础）",
+      "tag": "防跳步 · 先 A 后 B",
+      "en_gloss": "Enforces a strict prerequisite order so you don't skip foundational steps.",
+      "zh_gloss": "专门用来防止初学者心急跳步：先把大词稳住再学小词，先跑通校验再推送。",
+      "when_to_use": "设定学习前置顺序、提醒先做检查再行动。",
+      "when_awkward": "表示“一旦达成条件就立刻触发”（用 once）。",
+      "example": {
+        "en": "Nail pronunciation before worrying about rare formal idioms.",
+        "zh": "先咬准基础发音，再去操心生僻的正式习语。"
+      }
+    },
+    {
+      "word": "until",
+      "phonetic": "/ənˈtɪl/",
+      "level": 2,
+      "zh": "until · 一直练到……为止（门槛线）",
+      "tag": "持续重复 · 达标才停",
+      "en_gloss": "Keeps a practice loop running continuously right up to a clear mastery threshold.",
+      "zh_gloss": "设定一个清晰的熟练门槛：不要死记“背十遍”，而是“一直练到不看提示也能答对为止（practice until it feels effortless）”。",
+      "when_to_use": "定义熟练度门槛、设定坚持底线。",
+      "when_awkward": "只做一次的瞬时动作（例如“直到五点钟提交一次”用 by five）。",
+      "example": {
+        "en": "Keep drilling the blind test until you hit five in a row.",
+        "zh": "继续刷盲测，直到连续答对五题为止。"
+      }
+    },
+    {
+      "word": "once",
+      "phonetic": "/wʌns/",
+      "level": 2,
+      "zh": "once · 一旦……就……（解锁下一关）",
+      "tag": "条件达成即刻触发 · 比 as soon as 更优雅",
+      "en_gloss": "Marks the exact turning point when a prerequisite is done and the next stage unlocks.",
+      "zh_gloss": "极好用的进阶连词：比 when 更有“通关解锁”的明确因果感（Once it clicks, you never forget it）。",
+      "when_to_use": "说明掌握前置技能后自然发生的好结果。",
+      "when_awkward": "描述还没发生的纯反面阻碍（用 unless）。",
+      "example": {
+        "en": "Once the core pattern clicks, new words slot in effortlessly.",
+        "zh": "一旦核心规律通了，新词就会毫不费力地自动归位。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "method", "focus"],
+    "SD": ["learn", "practice", "understand"],
+    "FW": ["learn-prep", "if"],
+    "notes_zh": "学习闭环的三步节奏：before（先打底）→ until（练到门槛）→ once（一旦打通即解锁）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动三个时间节奏开关，看学习路径如何在「前置打底（before）」「门槛坚持（until）」与「通关解锁（once）」之间切换。",
+    "prompt_en": "Flip between 'before' (prerequisite), 'until' (threshold loop), and 'once' (unlock trigger) in study sequencing.",
+    "scenarios": [
+      {
+        "ru": "learning",
+        "ru_zh": "学习顺序 · 防跳步与解锁",
+        "clause_a_en": "Notice how each hinge organizes your study sequence:",
+        "clause_a_zh": "观察三个词如何排布学习动作的先后顺序：",
+        "switches": [
+          {
+            "word": "before",
+            "tier": "macro",
+            "clause_b_en": "Lock down macro anchors before memorizing rare micro words.",
+            "clause_b_zh": "在背生僻小词之前，先把兜底大词锁稳（前置防跳步）。",
+            "tilt": -42,
+            "relation_zh": "先决顺序（before）",
+            "relation_en": "Prerequisite First",
+            "nuance_zh": "拦住心急乱跳步：把主干站稳，枝叶才挂得住。",
+            "nuance_en": "Prevents skipping foundational anchors."
+          },
+          {
+            "word": "until",
+            "tier": "micro",
+            "clause_b_en": "Repeat the blind test until your hands find the spot automatically.",
+            "clause_b_zh": "反复玩盲测，直到手不用想就能点对位置为止（门槛线）。",
+            "tilt": 0,
+            "relation_zh": "持续达标线（until）",
+            "relation_en": "Threshold Loop",
+            "nuance_zh": "用“是否达到某个状态”代替机械计数，练透为止。",
+            "nuance_en": "Ties practice length to mastery, not a clock."
+          },
+          {
+            "word": "once",
+            "tier": "micro",
+            "clause_b_en": "Once a cluster clicks, move straight to its linked neighbors.",
+            "clause_b_zh": "一旦这个词簇豁然开朗，直接顺着联动跳去下一个（通关解锁）。",
+            "tilt": 46,
+            "relation_zh": "通关解锁触发（once）",
+            "relation_en": "Unlock Next Stage",
+            "nuance_zh": "带有明显的“门打开了”的畅快推进感。",
+            "nuance_en": "Signals readiness to advance immediately."
+          }
+        ]
+      },
+      {
+        "ru": "technology",
+        "ru_zh": "工程上线 · 检查与部署",
+        "clause_a_en": "The exact same timing hinges run clean engineering workflows:",
+        "clause_a_zh": "完全相同的节奏开关也适用于严谨的工程发布流：",
+        "switches": [
+          {
+            "word": "before",
+            "tier": "macro",
+            "clause_b_en": "Run the validator script before committing new clusters.",
+            "clause_b_zh": "提交新词簇之前，先跑一遍校验脚本。",
+            "tilt": -40,
+            "relation_zh": "上线前必检（before）",
+            "relation_en": "Pre-Commit Check",
+            "nuance_zh": "把检查卡在提交之前，省掉后续返工。",
+            "nuance_en": "Catches mistakes prior to commit."
+          },
+          {
+            "word": "until",
+            "tier": "micro",
+            "clause_b_en": "Wait until the Actions badge turns green before sharing the link.",
+            "clause_b_zh": "等到 Actions 徽章变绿再把链接发出去。",
+            "tilt": 0,
+            "relation_zh": "等待就绪信号（until）",
+            "relation_en": "Wait For Green",
+            "nuance_zh": "以实际构建变绿为终点，不凭猜测。",
+            "nuance_en": "Holds action until verified deployment."
+          },
+          {
+            "word": "once",
+            "tier": "micro",
+            "clause_b_en": "Once the workflow finishes, your new domain appears live.",
+            "clause_b_zh": "工作流一跑完，你的新领域就立刻在线上生效了。",
+            "tilt": 45,
+            "relation_zh": "自动生效（once）",
+            "relation_en": "Instant Live Unlock",
+            "nuance_zh": "条件达成即刻自动生效，流畅收尾。",
+            "nuance_en": "Smooth transition once the pipeline succeeds."
+          }
+        ]
+      }
+    ]
+  }
+}

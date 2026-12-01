@@ -1,0 +1,171 @@
+{
+  "id": "understand",
+  "category": "SD",
+  "ru": "learning",
+  "related_rus": ["mind", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "understand",
+    "phonetic": "/ˌʌndərˈstænd/",
+    "zh": "理解 / 听懂（大词 · 领悟原点）",
+    "en_gloss": "Know what something means or how it works — the universal everyday anchor.",
+    "zh_gloss": "表达“懂了/理解”最通用的大词：听懂意思、理解对方处境，日常永远先用 understand。",
+    "example": {
+      "en": "Once you understand the core rule, exceptions become easy to spot.",
+      "zh": "一旦理解了核心规则，例外情况就很容易看出来了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "catch on",
+      "phonetic": "/kætʃ ɒn/",
+      "level": 2,
+      "zh": "摸到门道 / 渐渐反应过来",
+      "tag": "从懵到懂 · 刚开窍",
+      "en_gloss": "Begin to understand a pattern or trend after being puzzled at first.",
+      "zh_gloss": "一开始有点迷糊，玩了两分钟突然接上线、摸到门道了（catch on fast 上手极快）。",
+      "when_to_use": "夸新手上手快、发现大家终于听懂了你的梗。",
+      "when_awkward": "形容深入研究二十年的专业学术掌控。",
+      "example": {
+        "en": "New players catch on within thirty seconds of dragging the compass.",
+        "zh": "新玩家拖动罗盘三十秒内就能摸到门道。"
+      }
+    },
+    {
+      "word": "click",
+      "phonetic": "/klɪk/",
+      "level": 2,
+      "zh": "豁然开朗 / 咔哒一下通了",
+      "tag": "顿悟瞬间 · 拼图严丝合缝咬合",
+      "en_gloss": "Suddenly fall into place with crisp clarity (something clicks).",
+      "zh_gloss": "极传神的口语词！主语通常是“那个道理（it clicked）”，像两块齿轮“咔哒”一声完美咬合，瞬间悟懂。",
+      "when_to_use": "苦思冥想后突然开窍、玩懂大词小词那一瞬间。",
+      "when_awkward": "慢慢花三年磨出来的肌肉熟练度。",
+      "example": {
+        "en": "The moment she flipped 'whereas', the whole difference finally clicked.",
+        "zh": "她拨动 whereas 的那一刻，全部差别终于咔哒一下彻底通了。"
+      }
+    },
+    {
+      "word": "grasp",
+      "phonetic": "/ɡræsp/",
+      "level": 2,
+      "zh": "牢牢把握住（抓住本质）",
+      "tag": "稳稳抓在手里 · 经得起追问",
+      "en_gloss": "Get a firm, solid hold on a complex idea or structure.",
+      "zh_gloss": "原意是“一把抓紧”，引申为稳稳拿捏住抽象概念的核心骨架（grasp the main idea 抓住主旨）。",
+      "when_to_use": "抓住复杂文章主旨、拿捏核心原理。",
+      "when_awkward": "听懂一个再简单不过的笑话。",
+      "example": {
+        "en": "Visual models help learners grasp abstract grammar rules quickly.",
+        "zh": "可视化模型能帮学习者快速抓住抽象的语法规律。"
+      }
+    },
+    {
+      "word": "internalize",
+      "phonetic": "/ɪnˈtɜːrnəlaɪz/",
+      "level": 3,
+      "zh": "彻底内化（变成不用想的本能）",
+      "tag": "最高境界 · 化为自身直觉",
+      "en_gloss": "Make a rule or habit so deeply yours that you apply it automatically without translating.",
+      "zh_gloss": "不仅脑子懂了，而且不用先翻译成中文再倒腾，张嘴就能自然用出来的终极内化。",
+      "when_to_use": "语言习得、价值观认同、肌肉反射式习惯。",
+      "when_awkward": "刚查完词典看懂一个生词。",
+      "example": {
+        "en": "You truly own a word only after you internalize when not to use it.",
+        "zh": "只有当你把“什么时候不该用它”也彻底内化了，才算真正拥有这个词。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["skill", "method", "mistake"],
+    "SD": ["learn", "practice", "know"],
+    "Others": ["got-it"],
+    "notes_zh": "领悟的四个台阶：刚开窍（catch on）→ 咔哒顿悟（click）→ 抓牢本质（grasp）→ 化作本能（internalize）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 个「从初懂到内化」的领悟阶段，看看“我懂了”在不同深度下怎么表达。",
+    "prompt_en": "Flip through 5 stages of comprehension — from first 'catching on' to full internalization.",
+    "base_intent_zh": "核心状态：领悟一个新概念或新用法的深度变化",
+    "base_intent_en": "Core State: How deeply an idea has landed",
+    "meters": {
+      "a_zh": "理解深度 Depth",
+      "a_en": "Depth",
+      "b_zh": "直觉流畅度 Fluency",
+      "b_en": "Fluency"
+    },
+    "channels": [
+      {
+        "id": "catch-on",
+        "label_zh": "初识 · 刚摸到门道",
+        "label_en": "Catching On",
+        "word": "catch on",
+        "tier": "micro",
+        "warmth": 38,
+        "formality": 45,
+        "prompt_q_en": "Stage 1: Trying the zoom slider for the first time",
+        "reply_en": "Give it thirty seconds — most people catch on fast.",
+        "reply_zh": "给它三十秒——大多数人很快就能摸到门道。",
+        "tip_zh": "从迷惑到刚接上线，起步期最鼓励人的说法。",
+        "tip_en": "First spark of getting the hang of a pattern."
+      },
+      {
+        "id": "click",
+        "label_zh": "顿悟 · 咔哒一下通了",
+        "label_en": "Aha Moment",
+        "word": "click",
+        "tier": "micro",
+        "warmth": 64,
+        "formality": 62,
+        "prompt_q_en": "Stage 2: Seeing why 'whereas' levels the scale",
+        "reply_en": "Oh, now the difference between 'but' and 'whereas' finally clicks!",
+        "reply_zh": "哦，现在 but 和 whereas 的差别终于咔哒一下彻底通了！",
+        "tip_zh": "极传神的瞬间顿悟感：拼图严丝合缝咬合了。",
+        "tip_en": "Crisp 'aha!' moment when pieces snap together."
+      },
+      {
+        "id": "understand",
+        "label_zh": "基准 · 清楚理解",
+        "label_en": "Clear Grasp",
+        "word": "understand",
+        "tier": "macro",
+        "warmth": 72,
+        "formality": 70,
+        "prompt_q_en": "Stage 3: Able to explain the rule to a friend",
+        "reply_en": "Now I understand why anchor words come before micro words.",
+        "reply_zh": "现在我明白为什么要先学兜底大词再学精准小词了。",
+        "tip_zh": "稳妥大词：理智清楚、可向别人复述。",
+        "tip_en": "Solid intellectual comprehension."
+      },
+      {
+        "id": "grasp",
+        "label_zh": "拿捏 · 牢牢抓住核心",
+        "label_en": "Firm Hold",
+        "word": "grasp",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 82,
+        "prompt_q_en": "Stage 4: Handling tricky variations without guessing",
+        "reply_en": "Once you grasp the geometry, English prepositions stop feeling random.",
+        "reply_zh": "一旦抓住这套几何直觉，英文介词就不再像随机乱蒙的了。",
+        "tip_zh": "强调牢牢抓住了底层结构，不容易被考题绕晕。",
+        "tip_en": "Firm, reliable hold on the underlying structure."
+      },
+      {
+        "id": "internalize",
+        "label_zh": "本能 · 彻底内化成直觉",
+        "label_en": "Automatic Instinct",
+        "word": "internalize",
+        "tier": "micro",
+        "warmth": 98,
+        "formality": 98,
+        "prompt_q_en": "Stage 5: Using the right word naturally in live conversation",
+        "reply_en": "Blind tests help you internalize the boundary until it feels automatic.",
+        "reply_zh": "盲测能帮你把边界彻底内化，直到张口就成为本能。",
+        "tip_zh": "最高境界：不再需要脑内翻译，直觉直接出词。",
+        "tip_en": "Deepest mastery — zero conscious translation needed."
+      }
+    ]
+  }
+}

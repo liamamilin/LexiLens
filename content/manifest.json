@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 83,
+  "total_clusters": 91,
   "total_rus": 25,
   "clusters": [
     {
@@ -181,6 +181,24 @@
       "ru": "mind",
       "status": "evergreen",
       "macro": "memory",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "method",
+      "file": "method.json",
+      "category": "RU",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "method",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "mistake",
+      "file": "mistake.json",
+      "category": "RU",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "mistake",
       "toy": "zoom-lens"
     },
     {
@@ -499,12 +517,30 @@
       "toy": "direction-compass"
     },
     {
+      "id": "learn",
+      "file": "learn.json",
+      "category": "SD",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "learn",
+      "toy": "direction-compass"
+    },
+    {
       "id": "look",
       "file": "look.json",
       "category": "SD",
       "ru": "body",
       "status": "evergreen",
       "macro": "look",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "practice",
+      "file": "practice.json",
+      "category": "SD",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "practice",
       "toy": "direction-compass"
     },
     {
@@ -580,6 +616,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "understand",
+      "file": "understand.json",
+      "category": "SD",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "understand",
+      "toy": "context-mixer"
+    },
+    {
       "id": "walk",
       "file": "walk.json",
       "category": "SD",
@@ -643,6 +688,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "learn-prep",
+      "file": "learn-prep.json",
+      "category": "FW",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "by / through / with",
+      "toy": "logic-switch"
+    },
+    {
       "id": "med-time",
       "file": "med-time.json",
       "category": "FW",
@@ -670,6 +724,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "until-learn",
+      "file": "until-learn.json",
+      "category": "FW",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "before / until / once",
+      "toy": "logic-switch"
+    },
+    {
       "id": "why-mind",
       "file": "why-mind.json",
       "category": "FW",
@@ -694,6 +757,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "take care",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "got-it",
+      "file": "got-it.json",
+      "category": "Others",
+      "ru": "learning",
+      "status": "evergreen",
+      "macro": "got it",
       "toy": "context-mixer"
     },
     {

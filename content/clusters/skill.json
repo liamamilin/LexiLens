@@ -63,10 +63,11 @@
     }
   ],
   "links": {
-    "RU": ["thought"],
-    "FW": ["but"],
-    "Others": ["yes"],
-    "notes_zh": "从入门到登顶，学习能力的英文层级非常分明：ability → skill → craft → mastery。"
+    "RU": ["method", "mistake", "thought", "focus"],
+    "SD": ["learn", "practice", "understand"],
+    "FW": ["learn-prep", "until-learn"],
+    "Others": ["got-it", "yes"],
+    "notes_zh": "从入门到登顶，学习能力的英文层级非常分明：ability → skill → craft → mastery；搭配 practice 与 learn-prep 立刻串成完整学习闭环。"
   },
   "toy": {
     "type": "zoom-lens",
