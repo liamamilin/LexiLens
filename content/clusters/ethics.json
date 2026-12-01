@@ -1,0 +1,160 @@
+{
+  "id": "ethics",
+  "category": "RU",
+  "ru": "values",
+  "related_rus": ["governance-law", "society", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "ethics",
+    "phonetic": "/ˈeθɪks/",
+    "zh": "伦理 / 道德准则（大词 · 价值锚点）",
+    "en_gloss": "Shared moral principles that govern how people or professions ought to act.",
+    "zh_gloss": "讨论是非、行业规范与社会责任时最稳妥的大词：医学伦理（medical ethics）、AI 伦理（AI ethics）、职业操守（work ethics）都用它。",
+    "example": {
+      "en": "Engineering ethics requires putting user safety ahead of launch speed.",
+      "zh": "工程伦理要求把用户安全放在上线速度之前。"
+    }
+  },
+  "micros": [
+    {
+      "word": "morals",
+      "phonetic": "/ˈmɒrəlz/",
+      "level": 2,
+      "zh": "个人是非观 / 私德",
+      "tag": "日常私德 · 个人良心边界",
+      "en_gloss": "Personal standards of right and wrong that guide everyday behavior.",
+      "zh_gloss": "更偏个人生活与私德层面的是非观（good morals），不像 ethics 那样偏制度或职业规范。",
+      "when_to_use": "评价一个人在无人监督时的是非观与私德底线。",
+      "when_awkward": "起草公司合规手册或科研审查标准时，一般用 ethics 而不是 morals。",
+      "example": {
+        "en": "His personal morals kept him from taking credit for a teammate's work.",
+        "zh": "他的个人道德底线让他绝不会抢占队友的功劳。"
+      }
+    },
+    {
+      "word": "principle",
+      "phonetic": "/ˈprɪnsəpəl/",
+      "level": 2,
+      "zh": "原则 / 做事底线",
+      "tag": "可陈述的准则 · 行动准绳",
+      "en_gloss": "A fundamental truth or rule of conduct you refuse to bend for convenience.",
+      "zh_gloss": "比泛泛的“道德”更具体：一条可以清晰写出来、关键时刻用来做决断的铁律（a matter of principle 原则问题）。",
+      "when_to_use": "表明底线、团队第一原则、不因短期利益妥协的准则。",
+      "when_awkward": "形容无伤大雅的小习惯（如早起喝咖啡）。",
+      "example": {
+        "en": "She turned down the sponsorship on principle.",
+        "zh": "出于原则，她拒绝了那笔赞助。"
+      }
+    },
+    {
+      "word": "virtue",
+      "phonetic": "/ˈvɜːtʃuː/",
+      "level": 3,
+      "zh": "美德 / 品行修养",
+      "tag": "长期修养 · 古典褒义",
+      "en_gloss": "A commendable moral quality practiced consistently as a habit of character.",
+      "zh_gloss": "不只是不作恶，而是长期修养出来的正向品格（patience, courage, humility 都是 virtue）。",
+      "when_to_use": "称赞耐心、节制、诚实等值得效仿的品格，或讨论美德伦理。",
+      "when_awkward": "把一条技术规范或公司报销制度叫做 virtue。",
+      "example": {
+        "en": "Intellectual humility is a rare virtue in heated debates.",
+        "zh": "在激烈争论中，智识上的谦逊是一种难得的美德。"
+      }
+    },
+    {
+      "word": "integrity",
+      "phonetic": "/ɪnˈteɡrəti/",
+      "level": 3,
+      "zh": "正直操守 / 表里如一",
+      "tag": "最高褒义 · 言行完整不裂",
+      "en_gloss": "Unbroken alignment between your stated values and your actual actions, especially under pressure.",
+      "zh_gloss": "词根来自 integer（完整）：在诱惑与压力面前依然表里如一、不碎裂的操守（scientific integrity 科研诚信）。",
+      "when_to_use": "评价领导力、学术诚信、商业信誉或一个人最硬核的品格。",
+      "when_awkward": "形容一件小事做得挺礼貌，用 integrity 就显得太重了。",
+      "example": {
+        "en": "Journalists protect their integrity by verifying sources before publishing.",
+        "zh": "记者通过在发表前核实信源来守护自己的职业操守。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["belief", "meaning"],
+    "SD": ["choose", "judge", "justify"],
+    "FW": ["values-prep", "moral-adj"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "从个人私德（morals）→ 公共伦理（ethics）→ 可执行的底线（principle）→ 压力下不裂变的完整品格（integrity）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，从「个人私德」一路聚焦到「行业伦理」「行事原则」与「言行合一的操守」。",
+    "prompt_en": "Zoom from personal 'morals' to shared 'ethics', clear 'principle', and unbroken 'integrity'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "morals",
+        "zh": "个人是非观（私德底线）",
+        "zoom": "0.5× 个人私德",
+        "naturalness": "sharp",
+        "scene_zh": "日常生活中的良心与个人是非判断",
+        "scene_en": "Personal everyday sense of right and wrong",
+        "sentence_en": "Strong morals guide how you treat people when nobody is watching.",
+        "sentence_zh": "坚实的个人是非观决定你在没人看着时如何待人。",
+        "insight_zh": "偏重个人私德，很少用来命名行业制度。",
+        "insight_en": "Intimate and personal rather than institutional."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "ethics",
+        "zh": "伦理准则（公共与职业锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "医学、科研、商业与技术领域的共同规范",
+        "scene_en": "Shared rules for professions and communities",
+        "sentence_en": "Every AI lab needs clear ethics around data consent.",
+        "sentence_zh": "每家 AI 实验室都需要在数据授权方面确立清晰的伦理规范。",
+        "insight_zh": "最通用的专业与公共讨论锚点。",
+        "insight_en": "The go-to macro word for public and professional standards."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "principle",
+        "zh": "核心原则（可执行的铁律）",
+        "zoom": "3× 行动准绳",
+        "naturalness": "sharp",
+        "scene_zh": "做重大取舍时绝不退让的具体准则",
+        "scene_en": "A concrete rule you refuse to compromise",
+        "sentence_en": "Transparency is the first principle of our privacy policy.",
+        "sentence_zh": "透明是我们隐私政策的第一原则。",
+        "insight_zh": "把抽象道德落成一条条可检视的准则。",
+        "insight_en": "Turns abstract values into a crisp decision rule."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "integrity",
+        "zh": "正直操守（压力下表里如一）",
+        "zoom": "10× 完整品格",
+        "naturalness": "overkill",
+        "scene_zh": "面对诱惑或风险时依然保持言行完整不割裂",
+        "scene_en": "Wholeness of character under pressure",
+        "sentence_en": "Even under budget pressure, she refused to compromise the study's integrity.",
+        "sentence_zh": "即便面临预算压力，她也拒绝损害这项研究的严谨操守。",
+        "insight_zh": "极高评价：不仅懂规矩，而且在关键时刻绝不裂变。",
+        "insight_en": "High praise for staying undivided between word and deed."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在学术报告中强调“即便赶进度，也不能篡改实验数据以破坏科研诚信”，选哪个词最精准？",
+        "scenario_en": "Scenario 1: Emphasizing that rushing a paper must never compromise scientific honesty.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！科研诚信、职业操守在英文里最地道的词就是 integrity。",
+        "feedback_ok_en": "Spot on! 'Integrity' is the exact term for unbroken scientific honesty.",
+        "feedback_miss_zh": "再往深处推一格：这里强调的不只是个人私德，而是整个研究不容破坏的完整操守。"
+      }
+    ]
+  }
+}

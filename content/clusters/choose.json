@@ -1,0 +1,146 @@
+{
+  "id": "choose",
+  "category": "SD",
+  "ru": "values",
+  "related_rus": ["work", "mind", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "choose",
+    "phonetic": "/tʃuːz/",
+    "zh": "选择 / 取舍（大词 · 价值动词锚点）",
+    "en_gloss": "To pick one path or value over another when you cannot keep both.",
+    "zh_gloss": "价值冲突最终都会落到“怎么选”：choose 是最中性、最通用的核心动作词。",
+    "example": {
+      "en": "We choose our priorities every time we say yes or no.",
+      "zh": "每次我们说“好”或“不”的时候，其实都在选择自己的优先级。"
+    }
+  },
+  "micros": [
+    {
+      "word": "weigh",
+      "phonetic": "/weɪ/",
+      "level": 2,
+      "zh": "冷静权衡（利弊/分量）",
+      "tag": "决断前奏 · 天平两端",
+      "en_gloss": "To carefully compare the merits, risks, and moral costs before deciding.",
+      "zh_gloss": "还没拍板，而是把两个选项放在心里的天平上掂量轻重（weigh the pros and cons 权衡利弊）。",
+      "when_to_use": "在重大决定前表现冷静、审慎的思考过程。",
+      "when_awkward": "已经彻底拍板签约了，就不能只用 weigh。",
+      "example": {
+        "en": "The board had to weigh short-term profit against long-term trust.",
+        "zh": "董事会不得不在短期利润和长期信任之间反复权衡。"
+      }
+    },
+    {
+      "word": "commit",
+      "phonetic": "/kəˈmɪt/",
+      "level": 2,
+      "zh": "郑重承诺 / 全情投入",
+      "tag": "锁定立场 · 承担后果",
+      "en_gloss": "To bind yourself wholeheartedly to a cause, person, or course of action.",
+      "zh_gloss": "不只是口头选一下，而是把退路收起来、愿意为这个选择承担长期责任（commit to a principle）。",
+      "when_to_use": "公开表态支持某项原则、决定长期深耕某条路。",
+      "when_awkward": "随手挑一件今天穿的T恤。",
+      "example": {
+        "en": "The team committed to publishing every safety audit in full.",
+        "zh": "团队承诺将完整公布每一份安全审计报告。"
+      }
+    },
+    {
+      "word": "compromise",
+      "phonetic": "/ˈkɒmprəmaɪz/",
+      "level": 2,
+      "zh": "让步妥协 / 损害底线",
+      "tag": "双刃剑 · 协商折中或失守",
+      "en_gloss": "To settle a disagreement by mutual concession — or, negatively, to weaken your standards.",
+      "zh_gloss": "语境决定褒贬：和人协商叫“各退一步达成折中”（reach a compromise）；和原则连用则指“拿底线做交易”（compromise integrity）。",
+      "when_to_use": "谈判求同存异，或警示不要为了方便而牺牲底线。",
+      "when_awkward": "描述双方毫发无损的纯赢局面，不要用 compromise。",
+      "example": {
+        "en": "We can adjust the schedule, but we will not compromise on accuracy.",
+        "zh": "我们可以调整排期，但绝不在准确性上妥协。"
+      }
+    },
+    {
+      "word": "betray",
+      "phonetic": "/bɪˈtreɪ/",
+      "level": 3,
+      "zh": "背弃 / 出卖（信任或原则）",
+      "tag": "极强痛感 · 违背所信",
+      "en_gloss": "To break faith with a person, promise, or principle you once claimed to uphold.",
+      "zh_gloss": "比 change your mind 严重得多：背叛自己曾经立下的誓言、信任或核心价值观。",
+      "when_to_use": "批评严重违背初心、出卖盟友或背弃伦理底线的行为。",
+      "when_awkward": "朋友临时改约喝咖啡，千万别说 you betrayed me（除非开玩笑）。",
+      "example": {
+        "en": "Cutting that safety check would betray the trust users placed in us.",
+        "zh": "砍掉那项安全检查，等于辜负并背弃用户对我们的信任。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["belief", "ethics", "meaning"],
+    "SD": ["judge", "justify"],
+    "FW": ["values-prep", "moral-adj"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "面临两难时的动词光谱：weigh（先掂量轻重）→ choose（做出选择）→ compromise（折中让步）→ commit（锁定承诺）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "面对艰难取舍，切换不同沟通场景，看看「选择（choose）」怎样变成「权衡」「折中」或「坚定承诺」。",
+    "prompt_en": "Switch decision contexts to see how 'choose' shifts into 'weigh', 'compromise', or 'commit'.",
+    "meters": [
+      { "id": "resolve", "label_zh": "决断力", "label_en": "Resolve" },
+      { "id": "formality", "label_zh": "庄重度", "label_en": "Formality" }
+    ],
+    "channels": [
+      {
+        "id": "casual",
+        "label_zh": "日常表达",
+        "label_en": "Everyday",
+        "icon": "💬",
+        "word": "choose",
+        "register": "Neutral · 中性通用",
+        "meters": { "resolve": 55, "formality": 40 },
+        "reply_en": "When two good options clash, we have to choose what matters most.",
+        "reply_zh": "当两个好选项冲突时，我们必须选出最看重的那一个。",
+        "note_zh": "最自然直接的入口词，不刻意拔高。"
+      },
+      {
+        "id": "analytical",
+        "label_zh": "审慎分析",
+        "label_en": "Deliberation",
+        "icon": "⚖️",
+        "word": "weigh",
+        "register": "Thoughtful · 理性掂量",
+        "meters": { "resolve": 45, "formality": 72 },
+        "reply_en": "Before voting, let's weigh the privacy risks against the convenience.",
+        "reply_zh": "投票前，我们先权衡一下隐私风险和便利性。",
+        "note_zh": "把情绪降温，体现决策前的审慎感。"
+      },
+      {
+        "id": "negotiation",
+        "label_zh": "谈判折中",
+        "label_en": "Negotiation",
+        "icon": "🤝",
+        "word": "compromise",
+        "register": "Pragmatic · 务实求同",
+        "meters": { "resolve": 60, "formality": 68 },
+        "reply_en": "Neither side got everything, so we agreed to compromise on the timeline.",
+        "reply_zh": "双方都没法全拿，于是我们同意在时间线上各自退让折中。",
+        "note_zh": "在非原则细节上各退一步，体现合作诚意。"
+      },
+      {
+        "id": "resolute",
+        "label_zh": "公开承诺",
+        "label_en": "Commitment",
+        "icon": "🏛️",
+        "word": "commit",
+        "register": "Formal · 坚定担当",
+        "meters": { "resolve": 95, "formality": 86 },
+        "reply_en": "Starting today, we commit to open standards across every release.",
+        "reply_zh": "从今天起，我们承诺在每次发布中都坚守开放标准。",
+        "note_zh": "锁死立场、公开担责，力度远强于普通 choose。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "moral-adj",
+  "category": "FW",
+  "ru": "values",
+  "related_rus": ["society", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "good / right",
+    "phonetic": "/ɡʊd / raɪt/",
+    "zh": "好 / 正当（大词 · 价值形容词锚点）",
+    "en_gloss": "Basic adjectives for praising behavior as moral, fair, or proper.",
+    "zh_gloss": "评价人和决定时最容易一直重复 good / right；换成精准的价值形容词，褒贬分寸与语体立刻拉满。",
+    "example": {
+      "en": "Doing the right thing is rarely the easiest option.",
+      "zh": "做正确的事往往不是最省事的选项。"
+    }
+  },
+  "micros": [
+    {
+      "word": "ethical",
+      "phonetic": "/ˈeθɪkəl/",
+      "level": 2,
+      "zh": "合乎伦理的 / 负责任的",
+      "tag": "现代专业 · 制度与良知并重",
+      "en_gloss": "Following accepted moral standards, especially in business, science, or public life.",
+      "zh_gloss": "比 good 更具体：不仅人好，而且符合行业伦理与社会责任（ethical sourcing 道德采购、ethical AI）。",
+      "when_to_use": "评价商业实践、科研方法、消费选择或职业判断。",
+      "when_awkward": "夸朋友烤的饼干很好吃，别用 ethical（除非在夸原料来源公正）。",
+      "example": {
+        "en": "Consumers are asking harder questions about ethical supply chains.",
+        "zh": "消费者正在对合乎伦理的供应链提出更尖锐的问题。"
+      }
+    },
+    {
+      "word": "scrupulous",
+      "phonetic": "/ˈskruːpjələs/",
+      "level": 3,
+      "zh": "一丝不苟、绝不越界的",
+      "tag": "极度洁癖式严谨 · 高阶褒义",
+      "en_gloss": "Extremely careful to act fairly, honestly, and accurately down to tiny details.",
+      "zh_gloss": "词源是天平上极小的砝码：哪怕在没人注意的细枝末节上也绝不占便宜、绝不越界。",
+      "when_to_use": "赞美财务审计、学术引用、公平对待他人的极致严谨。",
+      "when_awkward": "形容一个人平时性格随和好相处。",
+      "example": {
+        "en": "The editor was scrupulous about crediting every original researcher.",
+        "zh": "这位编辑在为每位原创研究者署名时都一丝不苟、绝不含糊。"
+      }
+    },
+    {
+      "word": "virtuous",
+      "phonetic": "/ˈvɜːrtʃuəs/",
+      "level": 3,
+      "zh": "品德高尚的 / 良性循环的",
+      "tag": "书面雅正 · 兼具良性循环义",
+      "en_gloss": "Showing high moral character — or forming a self-reinforcing positive cycle.",
+      "zh_gloss": "形容人时带古典庄重感（品德高尚），在经济与系统里也高频用于 virtuous cycle（良性循环）。",
+      "when_to_use": "书面赞美高尚品行，或讨论“信任带来合作”的良性循环。",
+      "when_awkward": "日常口语夸同事“你人真好”，说 You're so virtuous 会显得有点戏谑或老派。",
+      "example": {
+        "en": "Open feedback creates a virtuous cycle of trust and better work.",
+        "zh": "坦诚的反馈能催生信任与更佳成果的良性循环。"
+      }
+    },
+    {
+      "word": "righteous",
+      "phonetic": "/ˈraɪtʃəs/",
+      "level": 3,
+      "zh": "义正词严的 / 正义凛然的",
+      "tag": "双刃剑 · 正气或自以为是",
+      "en_gloss": "Morally justified — though often carrying a hint of self-importance when overdone.",
+      "zh_gloss": "既能指真正的义愤（righteous anger），也常用来微妙吐槽别人“站在道德制高点上自以为是”（self-righteous）。",
+      "when_to_use": "描写强烈的道义愤慨，或讽刺居高临下的道德说教。",
+      "when_awkward": "诚恳夸一位低调踏实的同行时，用 ethical 或 scrupulous 更稳。",
+      "example": {
+        "en": "There is a fine line between righteous anger and self-righteous lecturing.",
+        "zh": "正义的愤怒与自以为是的道德说教之间只有一线之隔。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["ethics", "meaning"],
+    "SD": ["judge", "justify"],
+    "FW": ["values-prep"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "同样在夸“对 / 好”：right（日常锚点）→ ethical（合乎公共伦理）→ scrupulous（细节绝不越界）→ righteous（语气极强甚至带道德俯视感）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「道德形容词开关」，体会从中性「right」切换到「ethical」「scrupulous」与「righteous」的褒贬温差。",
+    "prompt_en": "Flip moral adjectives to feel the tonal shift from 'right' to 'ethical', 'scrupulous', and 'righteous'.",
+    "scenarios": [
+      {
+        "ru": "评价职业做法",
+        "ru_zh": "形容一家公司或编辑处理数据与署名的方式",
+        "clause_a_en": "The newsroom's approach to sources was",
+        "clause_a_zh": "这家新闻编辑部对待信源的方式",
+        "switches": [
+          {
+            "word": "right",
+            "zh_word": "正确的（大词）",
+            "tag": "中性兜底 · 朴素直白",
+            "clause_b_en": "right, even when it slowed down the scoop.",
+            "clause_b_zh": "是正确的，哪怕这拖慢了抢发独家新闻的速度。",
+            "insight_zh": "简单清楚，但看不出专业维度和精细度。"
+          },
+          {
+            "word": "ethical",
+            "zh_word": "合乎伦理的",
+            "tag": "专业准则 · 社会担当",
+            "clause_b_en": "ethical, protecting vulnerable witnesses from exposure.",
+            "clause_b_zh": "是合乎新闻伦理的，保护了脆弱的目击者免于暴露。",
+            "insight_zh": "立刻把话题拉到职业伦理与社会责任维度。"
+          },
+          {
+            "word": "scrupulous",
+            "zh_word": "一丝不苟、绝不越界的",
+            "tag": "极致严谨 · 细节零瑕疵",
+            "clause_b_en": "scrupulous, checking every quote against primary recordings.",
+            "clause_b_zh": "是一丝不苟、绝不含糊的，每句引语都核对了原始录音。",
+            "insight_zh": "最高规格的严谨赞美：连最微小的细节都不越界。"
+          }
+        ]
+      },
+      {
+        "ru": "语气分寸预警",
+        "ru_zh": "同样在表达“站在正义一边”，一词之差可能变成讽刺",
+        "clause_a_en": "His tone during the debate sounded",
+        "clause_a_zh": "他在辩论中的语气听起来",
+        "switches": [
+          {
+            "word": "ethical",
+            "zh_word": "讲伦理的",
+            "tag": "理性稳重 · 就事论事",
+            "clause_b_en": "ethical and grounded in shared evidence.",
+            "clause_b_zh": "克制而讲伦理，立足于共同认可的证据。",
+            "insight_zh": "让人信服，不让人觉得被说教。"
+          },
+          {
+            "word": "righteous",
+            "zh_word": "义正词严（带压迫感）",
+            "tag": "高调警告 · 易显说教",
+            "clause_b_en": "righteous, as if anyone disagreeing were morally blind.",
+            "clause_b_zh": "义正词严得仿佛任何持异议的人都是道德盲人。",
+            "insight_zh": "righteous 常暗示“把自己的立场当成唯一正义”。"
+          }
+        ]
+      }
+    ]
+  }
+}

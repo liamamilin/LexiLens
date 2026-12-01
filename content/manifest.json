@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 243,
+  "total_clusters": 251,
   "total_rus": 25,
   "clusters": [
     {
@@ -136,6 +136,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "doctor",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "ethics",
+      "file": "ethics.json",
+      "category": "RU",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "ethics",
       "toy": "zoom-lens"
     },
     {
@@ -325,6 +334,15 @@
       "ru": "daily-life",
       "status": "evergreen",
       "macro": "meal",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "meaning",
+      "file": "meaning.json",
+      "category": "RU",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "meaning",
       "toy": "zoom-lens"
     },
     {
@@ -832,6 +850,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "choose",
+      "file": "choose.json",
+      "category": "SD",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "choose",
+      "toy": "context-mixer"
+    },
+    {
       "id": "clean",
       "file": "clean.json",
       "category": "SD",
@@ -1127,6 +1154,24 @@
       "status": "evergreen",
       "macro": "invest",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "judge",
+      "file": "judge.json",
+      "category": "SD",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "judge",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "justify",
+      "file": "justify.json",
+      "category": "SD",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "justify",
+      "toy": "context-mixer"
     },
     {
       "id": "know",
@@ -1786,6 +1831,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "moral-adj",
+      "file": "moral-adj.json",
+      "category": "FW",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "good / right",
+      "toy": "logic-switch"
+    },
+    {
       "id": "ms-prep",
       "file": "ms-prep.json",
       "category": "FW",
@@ -1927,6 +1981,15 @@
       "ru": "learning",
       "status": "evergreen",
       "macro": "before / until / once",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "values-prep",
+      "file": "values-prep.json",
+      "category": "FW",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "for / against / by",
       "toy": "logic-switch"
     },
     {
@@ -2170,6 +2233,15 @@
       "ru": "climate",
       "status": "evergreen",
       "macro": "bad weather",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "walk-the-talk",
+      "file": "walk-the-talk.json",
+      "category": "Others",
+      "ru": "values",
+      "status": "evergreen",
+      "macro": "honest",
       "toy": "context-mixer"
     },
     {

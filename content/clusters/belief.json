@@ -2,7 +2,10 @@
   "id": "belief",
   "category": "RU",
   "ru": "values",
-  "related_rus": ["mind", "society"],
+  "related_rus": [
+    "mind",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "belief",
@@ -78,8 +81,26 @@
     }
   ],
   "links": {
-    "RU": ["thought", "rule", "group"],
-    "FW": ["but"],
+    "RU": [
+      "ethics",
+      "meaning",
+      "thought",
+      "rule",
+      "group"
+    ],
+    "SD": [
+      "choose",
+      "judge",
+      "justify"
+    ],
+    "FW": [
+      "values-prep",
+      "moral-adj",
+      "but"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "同样是“相信一件事”，按「坚定程度」和「对质疑的开放度」一画，conviction（笃信）与 dogma（教条）的天壤之别瞬间立现。"
   },
   "toy": {
@@ -95,11 +116,56 @@
     "template_en": "Over time, that idea hardened into a {verb}.",
     "template_zh": "久而久之，那个想法沉淀成了一种{zh_verb}。",
     "points": [
-      { "word": "opinion", "past": "casual opinion", "zh_verb": "轻松开放的个人看法", "x": 18, "y": 18, "tier": "micro", "note_zh": "最轻量、随时欢迎讨论和修正。", "note_en": "Light personal view, happily open to debate." },
-      { "word": "belief", "past": "core belief", "zh_verb": "基本信念（中性）", "x": 50, "y": 46, "tier": "macro", "note_zh": "兜底大词：不带褒贬，覆盖一切价值观与信念。", "note_en": "Neutral macro anchor for held truths." },
-      { "word": "conviction", "past": "quiet conviction", "zh_verb": "深思熟虑后的坚定笃信", "x": 84, "y": 24, "tier": "micro", "note_zh": "极其坚定，但建立在思考与勇气之上，而非盲从。", "note_en": "Deeply grounded certainty that stays honest and earned." },
-      { "word": "creed", "past": "shared creed", "zh_verb": "群体奉行的成文信条", "x": 74, "y": 68, "tier": "micro", "note_zh": "明确写出来的行为纲领或共同宣言。", "note_en": "Articulated set of shared guiding principles." },
-      { "word": "dogma", "past": "rigid dogma", "zh_verb": "不容质疑的僵化教条", "x": 90, "y": 90, "tier": "micro", "note_zh": "拒绝新证据与反驳的死规矩，自带批判意味。", "note_en": "Unquestioned doctrine that resists evidence." }
+      {
+        "word": "opinion",
+        "past": "casual opinion",
+        "zh_verb": "轻松开放的个人看法",
+        "x": 18,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "最轻量、随时欢迎讨论和修正。",
+        "note_en": "Light personal view, happily open to debate."
+      },
+      {
+        "word": "belief",
+        "past": "core belief",
+        "zh_verb": "基本信念（中性）",
+        "x": 50,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "兜底大词：不带褒贬，覆盖一切价值观与信念。",
+        "note_en": "Neutral macro anchor for held truths."
+      },
+      {
+        "word": "conviction",
+        "past": "quiet conviction",
+        "zh_verb": "深思熟虑后的坚定笃信",
+        "x": 84,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "极其坚定，但建立在思考与勇气之上，而非盲从。",
+        "note_en": "Deeply grounded certainty that stays honest and earned."
+      },
+      {
+        "word": "creed",
+        "past": "shared creed",
+        "zh_verb": "群体奉行的成文信条",
+        "x": 74,
+        "y": 68,
+        "tier": "micro",
+        "note_zh": "明确写出来的行为纲领或共同宣言。",
+        "note_en": "Articulated set of shared guiding principles."
+      },
+      {
+        "word": "dogma",
+        "past": "rigid dogma",
+        "zh_verb": "不容质疑的僵化教条",
+        "x": 90,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "拒绝新证据与反驳的死规矩，自带批判意味。",
+        "note_en": "Unquestioned doctrine that resists evidence."
+      }
     ]
   }
 }

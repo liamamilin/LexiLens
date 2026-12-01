@@ -1,0 +1,160 @@
+{
+  "id": "judge",
+  "category": "SD",
+  "ru": "values",
+  "related_rus": ["governance-law", "mind", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "judge",
+    "phonetic": "/dʒʌdʒ/",
+    "zh": "评判 / 判断（大词 · 价值动词锚点）",
+    "en_gloss": "To form a conclusion about whether something is good, fair, or right.",
+    "zh_gloss": "评价对错与好坏的兜底大词：既可以客观判断局面（judge a situation），也可以指带着偏见苛责别人（Don't judge）。",
+    "example": {
+      "en": "It is easy to judge a tough decision from the sidelines.",
+      "zh": "站在场边对别人的艰难决定指手画脚总是很容易的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "reflect",
+      "phonetic": "/rɪˈflekt/",
+      "level": 2,
+      "zh": "自省 / 深度反思",
+      "tag": "向内看 · 不急着贴标签",
+      "en_gloss": "To look inward thoughtfully and examine your own motives or past actions.",
+      "zh_gloss": "把评判的箭头转回自己身上：沉淀下来诚实复盘（reflect on one's choices）。",
+      "when_to_use": "复盘经验教训、自我剖析动机、写年度回顾或哲学随笔。",
+      "when_awkward": "法官在法庭上宣判有罪，不能说 reflect。",
+      "example": {
+        "en": "Taking a quiet walk helped him reflect on what he actually valued.",
+        "zh": "安静散步帮他反思了自己真正看重的是什么。"
+      }
+    },
+    {
+      "word": "evaluate",
+      "phonetic": "/ɪˈvæljueɪt/",
+      "level": 2,
+      "zh": "客观评估（按标准衡量）",
+      "tag": "冷静中性 · 有依据有尺度",
+      "en_gloss": "To assess the value or fairness of something systematically using clear criteria.",
+      "zh_gloss": "把“个人好恶”换成“按标准打分”：去掉情绪化的评判感，常用于项目复盘与政策评估。",
+      "when_to_use": "评估方案优劣、公正复核证据、衡量社会影响。",
+      "when_awkward": "和朋友八卦某人穿衣品味时用 evaluate，像在写绩效考核。",
+      "example": {
+        "en": "Let's evaluate the policy by its real-world outcomes, not its slogans.",
+        "zh": "让我们用现实结果而不是口号来评估这项政策。"
+      }
+    },
+    {
+      "word": "condemn",
+      "phonetic": "/kənˈdem/",
+      "level": 3,
+      "zh": "严厉谴责（道义批判）",
+      "tag": "极强立场 · 明确划清是非",
+      "en_gloss": "To express strong moral disapproval of an act viewed as clearly wrong.",
+      "zh_gloss": "不是温和不赞同，而是公开、严正地宣布某件事突破了道德底线（strongly condemn）。",
+      "when_to_use": "公开谴责欺诈、暴行、侵权或不公行为。",
+      "when_awkward": "同事忘了关灯或迟到五分钟，千万别用 condemn。",
+      "example": {
+        "en": "Community leaders came together to condemn the falsified report.",
+        "zh": "社区领袖一致谴责那份造假报告。"
+      }
+    },
+    {
+      "word": "reconcile",
+      "phonetic": "/ˈrekənsaɪl/",
+      "level": 3,
+      "zh": "调和 / 达成和解",
+      "tag": "修复裂痕 · 兼容冲突价值",
+      "en_gloss": "To find a way for two conflicting values, stories, or people to coexist fairly.",
+      "zh_gloss": "既能指人与人重归于好，也常指在两个看似矛盾的原则之间找到自洽的平衡点（reconcile freedom with safety）。",
+      "when_to_use": "讨论如何兼顾效率与公平、自由与秩序，或修补破裂关系。",
+      "when_awkward": "形容单方面彻底碾压对方，不能用 reconcile。",
+      "example": {
+        "en": "Every growing city must reconcile rapid development with heritage preservation.",
+        "zh": "每座成长中的城市都必须调和快速发展与遗产保护之间的张力。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["belief", "ethics", "meaning"],
+    "SD": ["choose", "justify"],
+    "FW": ["values-prep", "moral-adj"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "价值判断的四种姿态：向内看（reflect）→ 中性评判（judge）→ 按标准冷静打分（evaluate）→ 严正划清底线（condemn）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，感受「评判（judge）」怎样在「向内自省」「客观评估」与「严正谴责」之间切换力度。",
+    "prompt_en": "Zoom across moral assessment — from inward 'reflect' and neutral 'judge' to systematic 'evaluate' and fierce 'condemn'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "reflect",
+        "zh": "向内自省（不急着下判）",
+        "zoom": "0.5× 向内沉思",
+        "naturalness": "sharp",
+        "scene_zh": "在评价别人之前先诚实审视自己",
+        "scene_en": "Inward examination without haste",
+        "sentence_en": "We need space to reflect on our own blind spots first.",
+        "sentence_zh": "我们需要先留出空间，反思我们自己的盲区。",
+        "insight_zh": "把镜头对准自己，温柔但诚实。",
+        "insight_en": "Turns the lens inward rather than pointing fingers."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "judge",
+        "zh": "评判（通用大词）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "一切对好坏、对错、公允与否的判断",
+        "scene_en": "General anchor for forming moral or practical judgment",
+        "sentence_en": "Judge a person by how they treat those who have no power.",
+        "sentence_zh": "看一个人，要看他如何对待那些没有权力的人。",
+        "insight_zh": "可褒可贬，是最自然的价值判断核心词。",
+        "insight_en": "Direct everyday anchor for moral judgment."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "evaluate",
+        "zh": "客观评估（按尺度检验）",
+        "zoom": "3× 冷静尺度",
+        "naturalness": "sharp",
+        "scene_zh": "依据证据和标准，理性衡量一件事的价值",
+        "scene_en": "Criteria-based, dispassionate assessment",
+        "sentence_en": "An independent panel will evaluate the ethical impact of the trial.",
+        "sentence_zh": "一个独立评审组将评估这项试验的伦理影响。",
+        "insight_zh": "剥离情绪化的指责，显得专业而公允。",
+        "insight_en": "Replaces gut reaction with structured criteria."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "condemn",
+        "zh": "严正谴责（道义亮剑）",
+        "zoom": "10× 底线批判",
+        "naturalness": "overkill",
+        "scene_zh": "针对明确突破底线的不义之举公开发声",
+        "scene_en": "Unmistakable moral denunciation",
+        "sentence_en": "The statement did not hesitate to condemn the deliberate cover-up.",
+        "sentence_zh": "这份声明毫不犹豫地谴责了蓄意隐瞒的行为。",
+        "insight_zh": "语气极重，专用于大是大非的道义表态。",
+        "insight_en": "Strong moral force — reserve for clear wrongdoing."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：写伦理审查报告时，你想把“拍脑袋评判”升级成“按透明标准客观评估”，该用哪个词？",
+        "scenario_en": "Scenario 1: Upgrading casual judging to criteria-based assessment in an ethics review.",
+        "target_level": 2,
+        "feedback_ok_zh": "没错！evaluate 自带“依据明确标准进行客观评估”的专业质感。",
+        "feedback_ok_en": "Right! 'Evaluate' signals structured, evidence-based assessment.",
+        "feedback_miss_zh": "再看一眼：这里既不是向内自省，也不是道德谴责，而是按标准冷静打分。"
+      }
+    ]
+  }
+}

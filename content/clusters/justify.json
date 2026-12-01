@@ -1,0 +1,146 @@
+{
+  "id": "justify",
+  "category": "SD",
+  "ru": "values",
+  "related_rus": ["governance-law", "language", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "justify",
+    "phonetic": "/ˈdʒʌstɪfaɪ/",
+    "zh": "证明正当 / 辩护（大词 · 价值动词锚点）",
+    "en_gloss": "To show that a decision, action, or belief is reasonable and morally defensible.",
+    "zh_gloss": "解释“为什么这么做是对的/站得住脚”的兜底大词：既可以指拿出正当理由，有时也带一点“找理由开脱”的意味。",
+    "example": {
+      "en": "Good intentions alone cannot justify ignoring user consent.",
+      "zh": "光有好意并不足以证明忽视用户同意是正当的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "defend",
+      "phonetic": "/dɪˈfend/",
+      "level": 2,
+      "zh": "坚定捍卫（立场/价值）",
+      "tag": "正面迎战 · 守护所信",
+      "en_gloss": "To speak or act openly to protect a principle, right, or vulnerable person.",
+      "zh_gloss": "比 justify 更有担当和正气：在质疑或攻击面前站出来守护某条原则（defend free expression）。",
+      "when_to_use": "在辩论中维护核心立场，或保护弱势方权益。",
+      "when_awkward": "只是在心里偷偷给自己偷懒找理由时，不要用 defend。",
+      "example": {
+        "en": "She stood up to defend the whistleblower's right to speak.",
+        "zh": "她站出来捍卫吹哨人发声的权利。"
+      }
+    },
+    {
+      "word": "rationalize",
+      "phonetic": "/ˈræʃənəlaɪz/",
+      "level": 3,
+      "zh": "强行合理化（自欺找补）",
+      "tag": "贬义预警 · 事后找借口",
+      "en_gloss": "To invent plausible-sounding excuses for behavior you deep down know is questionable.",
+      "zh_gloss": "心理学与伦理高频词：先做了亏心或偷懒的事，再编一套听起来很理性的借口来安慰自己。",
+      "when_to_use": "剖析人性弱点、消费冲动或企业违规后的托词。",
+      "when_awkward": "夸赞一位科学家论证严谨时千万别说 rationalize，那等于在骂他强词夺理！",
+      "example": {
+        "en": "It is easy to rationalize cutting corners when deadlines loom.",
+        "zh": "截止日期逼近时，人很容易为偷工减料找借口合理化。"
+      }
+    },
+    {
+      "word": "uphold",
+      "phonetic": "/ʌpˈhoʊld/",
+      "level": 3,
+      "zh": "维护 / 坚守（规范与正义）",
+      "tag": "制度庄重 · 托住底线",
+      "en_gloss": "To confirm, support, and keep alive a standard, law, or moral promise.",
+      "zh_gloss": "非常庄重的动词：像双手把一块牌匾或底线稳稳托举住（uphold justice, uphold high standards）。",
+      "when_to_use": "机构宣言、司法裁决、行业协会维护准则。",
+      "when_awkward": "日常聊天说“我维护我喜欢喝冰美式的权利”会像在念法庭判词。",
+      "example": {
+        "en": "Independent editors work to uphold standards even when stories are unpopular.",
+        "zh": "独立编辑即使在报道不受欢迎时也努力坚守专业标准。"
+      }
+    },
+    {
+      "word": "advocate",
+      "phonetic": "/ˈædvəkeɪt/",
+      "level": 2,
+      "zh": "公开倡导 / 鼓与呼",
+      "tag": "主动发声 · 推动改变",
+      "en_gloss": "To publicly argue for and champion a policy, value, or reform.",
+      "zh_gloss": "不是被动防守，而是主动走上前台，为自己相信的公共价值拉票和推动落地（advocate for transparency）。",
+      "when_to_use": "公益倡议、政策建议、在会议上主动推动某项好机制。",
+      "when_awkward": "被动解释为什么昨天迟到了。",
+      "example": {
+        "en": "She has long advocated for open-access educational materials.",
+        "zh": "她长期以来一直倡导开放获取的教育资源。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["belief", "ethics"],
+    "SD": ["choose", "judge"],
+    "FW": ["values-prep", "moral-adj"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "为观点辩护的四种含金量：rationalize（自欺找补）→ justify（证明合理）→ defend（正面捍卫）→ uphold（庄严托举底线）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "同样是在“解释或维护一个立场”，切换不同语境，区分「事后找补」「中性证明」「正面捍卫」与「庄严坚守」。",
+    "prompt_en": "Mix sincerity and formality to feel the line between 'rationalize', 'justify', 'defend', and 'uphold'.",
+    "meters": [
+      { "id": "sincerity", "label_zh": "诚恳度", "label_en": "Sincerity" },
+      { "id": "formality", "label_zh": "庄重度", "label_en": "Formality" }
+    ],
+    "channels": [
+      {
+        "id": "excuse",
+        "label_zh": "事后找补",
+        "label_en": "Self-Excuse",
+        "icon": "🎭",
+        "word": "rationalize",
+        "register": "Critical · 心理剖析",
+        "meters": { "sincerity": 22, "formality": 58 },
+        "reply_en": "Stop trying to rationalize the delay—we simply underestimated the work.",
+        "reply_zh": "别再试图把延期合理化了——我们就是低估了工作量。",
+        "note_zh": "戳破“听起来很合理、其实是找借口”的心理防线。"
+      },
+      {
+        "id": "neutral",
+        "label_zh": "摆明理由",
+        "label_en": "Reasoned",
+        "icon": "💬",
+        "word": "justify",
+        "register": "Neutral · 中性论证",
+        "meters": { "sincerity": 65, "formality": 55 },
+        "reply_en": "Can you justify the extra cost with clear user benefits?",
+        "reply_zh": "你能用明确的用户收益来证明这笔额外开销是合理的吗？",
+        "note_zh": "最通用的“拿理由证明站得住脚”。"
+      },
+      {
+        "id": "firm",
+        "label_zh": "坚定捍卫",
+        "label_en": "Stand Firm",
+        "icon": "🛡️",
+        "word": "defend",
+        "register": "Principled · 勇敢发声",
+        "meters": { "sincerity": 88, "formality": 72 },
+        "reply_en": "We will always defend our users' right to inspect their own data.",
+        "reply_zh": "我们将始终捍卫用户查看自己数据的权利。",
+        "note_zh": "面对质疑正面护盘，自带守护感与力量。"
+      },
+      {
+        "id": "institutional",
+        "label_zh": "庄严维护",
+        "label_en": "Charter",
+        "icon": "🏛️",
+        "word": "uphold",
+        "register": "Formal · 制度级守护",
+        "meters": { "sincerity": 92, "formality": 94 },
+        "reply_en": "Every reviewer pledges to uphold the committee's fairness standards.",
+        "reply_zh": "每位评审员都承诺维护委员会的公正标准。",
+        "note_zh": "极正式的公共承诺，适合宪章、准则与制度场合。"
+      }
+    ]
+  }
+}

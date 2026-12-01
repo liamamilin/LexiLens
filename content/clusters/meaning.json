@@ -1,0 +1,160 @@
+{
+  "id": "meaning",
+  "category": "RU",
+  "ru": "values",
+  "related_rus": ["mind", "psychology", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "meaning",
+    "phonetic": "/ˈmiːnɪŋ/",
+    "zh": "意义 / 含义（大词 · 价值锚点）",
+    "en_gloss": "The value, purpose, or significance that makes something matter to you.",
+    "zh_gloss": "谈人生价值或事物分量时最常用的兜底大词：既能指字面意思，也能指让人愿意投入心血的人生意义。",
+    "example": {
+      "en": "People look for meaning in work that helps others.",
+      "zh": "人们会在能帮助他人的工作中寻找意义。"
+    }
+  },
+  "micros": [
+    {
+      "word": "worth",
+      "phonetic": "/wɜːrθ/",
+      "level": 2,
+      "zh": "内在价值 / 分量",
+      "tag": "质地分量 · 不只算钱",
+      "en_gloss": "The inherent value or merit of a person, effort, or idea.",
+      "zh_gloss": "比 price 更强调内在分量与尊严（self-worth 自我价值感，prove one's worth 证明实力）。",
+      "when_to_use": "讨论自我价值感、作品含金量或某项努力值不值得。",
+      "when_awkward": "追问“活着终极意义是什么”这类哲学命题时，用 meaning 或 purpose 更自然。",
+      "example": {
+        "en": "Never measure your self-worth solely by weekly metrics.",
+        "zh": "永远不要只用每周的数据指标来衡量自己的价值。"
+      }
+    },
+    {
+      "word": "purpose",
+      "phonetic": "/ˈpɜːrpəs/",
+      "level": 2,
+      "zh": "使命感 / 目标方向",
+      "tag": "向前的矢量 · 为何出发",
+      "en_gloss": "A guiding aim or reason for existing that gives direction to your choices.",
+      "zh_gloss": "自带“方向箭头”的意义：不是事后回味，而是告诉你早晨为什么起床、往哪儿走（a sense of purpose 使命感）。",
+      "when_to_use": "谈职业方向、项目初心、人生目标或团队使命。",
+      "when_awkward": "问一个生僻单词的词典释义（那要用 meaning）。",
+      "example": {
+        "en": "Teaching gave her daily routine a clear sense of purpose.",
+        "zh": "教书让她每天的日常有了清晰的目标感。"
+      }
+    },
+    {
+      "word": "significance",
+      "phonetic": "/sɪɡˈnɪfɪkəns/",
+      "level": 3,
+      "zh": "深远重要性 / 历史意义",
+      "tag": "宏观影响 · 经久分量",
+      "en_gloss": "The importance or lasting impact of an event, gesture, or discovery.",
+      "zh_gloss": "比 importance 更庄重：强调某件事在更广阔时间或关系网里留下的印记。",
+      "when_to_use": "分析历史事件、科研突破或某次选择的长远意义。",
+      "when_awkward": "日常闲聊“今天午饭吃什么有什么意义”，用 significance 就太重了。",
+      "example": {
+        "en": "They only grasped the significance of the archive years later.",
+        "zh": "他们直到多年后才真正理解那批档案的深远意义。"
+      }
+    },
+    {
+      "word": "fulfillment",
+      "phonetic": "/fʊlˈfɪlmənt/",
+      "level": 3,
+      "zh": "精神充实与圆满感",
+      "tag": "内在丰盈 · 长久满足",
+      "en_gloss": "Deep, lasting satisfaction that comes from realizing your potential or living by your values.",
+      "zh_gloss": "不是买杯奶茶的短暂快乐（pleasure），而是全力以赴活出所信价值后的深层充盈感。",
+      "when_to_use": "对比短暂爽感与长期精神满足、职业成就感。",
+      "when_awkward": "吃完一顿好吃的火锅说 I feel fulfillment，会显得像在写哲学论文。",
+      "example": {
+        "en": "Crafting something useful brings a quiet fulfillment that applause cannot match.",
+        "zh": "做出真正有用的东西会带来一种掌声无法替代的沉静满足。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["belief", "ethics"],
+    "SD": ["choose", "judge"],
+    "FW": ["values-prep", "moral-adj"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "意义的不同维度：meaning（通用意义）→ worth（内在分量）→ purpose（向前的使命感）→ fulfillment（活出价值后的深层充实）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，把「意义（meaning）」拆成「内在分量」「前行方向」「深远影响」与「深层圆满感」。",
+    "prompt_en": "Zoom through 'meaning' — from inherent 'worth' and guiding 'purpose' to lasting 'significance' and deep 'fulfillment'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "macro",
+        "word": "meaning",
+        "zh": "意义（通用兜底大词）",
+        "zoom": "1× 通用",
+        "naturalness": "natural",
+        "scene_zh": "日常讨论工作、生活或语言里“有没有意义”",
+        "scene_en": "Everyday anchor for value and significance",
+        "sentence_en": "Shared rituals give ordinary weekends a quiet meaning.",
+        "sentence_zh": "共同的小仪式让寻常的周末多了一层安静的意义。",
+        "insight_zh": "最不费力的入口词，语义宽广。",
+        "insight_en": "Warm, broad anchor for why things matter."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "worth",
+        "zh": "内在价值（质地与尊严）",
+        "zoom": "2× 内在分量",
+        "naturalness": "sharp",
+        "scene_zh": "肯定人或事物的真实含金量，而非外在标价",
+        "scene_en": "Inherent value beyond price tags",
+        "sentence_en": "A mentor helps you see your own worth before you do.",
+        "sentence_zh": "好导师总能在你自己看见之前，先看见你的价值。",
+        "insight_zh": "质朴有力，专治用外在标签衡量一切。",
+        "insight_en": "Grounded and human — speaks to inherent merit."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "purpose",
+        "zh": "使命方向（向前的灯塔）",
+        "zoom": "5× 使命方向",
+        "naturalness": "sharp",
+        "scene_zh": "决定行动方向、支撑长期投入的核心初心",
+        "scene_en": "Directional aim that pulls you forward",
+        "sentence_en": "Even small tasks feel lighter when you know their purpose.",
+        "sentence_zh": "当你知道一件事为什么而做时，哪怕小事也会变轻。",
+        "insight_zh": "把“有没有意义”变成“往哪里去”。",
+        "insight_en": "Gives meaning a forward vector."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "fulfillment",
+        "zh": "深层圆满感（活出价值的回响）",
+        "zoom": "10× 精神丰盈",
+        "naturalness": "overkill",
+        "scene_zh": "长期投入与价值观对齐后获得的厚重满足",
+        "scene_en": "Deep satisfaction from meaningful living",
+        "sentence_en": "Volunteering at the clinic gave him a lasting sense of fulfillment.",
+        "sentence_zh": "在社区诊所做志愿者给了他一种长久的充实感。",
+        "insight_zh": "分量极重，区分了短暂刺激与长久丰盈。",
+        "insight_en": "Deep, earned satisfaction — far richer than mere fun."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想表达“做这件事让我感到了长久而踏实的精神充实，而不是一时的热闹”，选哪个词？",
+        "scenario_en": "Scenario 1: Expressing deep, lasting satisfaction rather than fleeting excitement.",
+        "target_level": 3,
+        "feedback_ok_zh": "很准！fulfillment 专指价值实现带来的深层充实感。",
+        "feedback_ok_en": "Yes! 'Fulfillment' captures deep, lasting satisfaction from meaningful work.",
+        "feedback_miss_zh": "再放大一级：这里说的不是“目的”或“价值”，而是活出意义后的那份圆满感。"
+      }
+    ]
+  }
+}

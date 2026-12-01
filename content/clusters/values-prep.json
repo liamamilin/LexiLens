@@ -1,0 +1,150 @@
+{
+  "id": "values-prep",
+  "category": "FW",
+  "ru": "values",
+  "related_rus": ["governance-law", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "for / against / by",
+    "phonetic": "/fɔːr / əˈɡenst / baɪ/",
+    "zh": "立场与准则介词（大词 · 价值关系锚点）",
+    "en_gloss": "Basic prepositions for taking a side or naming a guiding rule.",
+    "zh_gloss": "平时表态只会说 for / against / by；换成精准的介词短语，才能把“支持、遵循、牺牲代价、出于良知”说得毫厘不差。",
+    "example": {
+      "en": "She spoke out against the shortcut and stood by her team.",
+      "zh": "她公开反对走捷径，并坚定站在团队一边。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in favor of",
+      "phonetic": "/ɪn ˈfeɪvər əv/",
+      "level": 2,
+      "zh": "赞成 / 倾向于支持",
+      "tag": "立场表态 · 正式投票",
+      "en_gloss": "Supporting or choosing one principle, policy, or option over another.",
+      "zh_gloss": "比简单的 for 更清楚体面，常用于辩论表态或放弃旧方案转向新方案（scrap A in favor of B）。",
+      "when_to_use": "会议表决赞成票，或说明放弃某个做法转而支持更优原则。",
+      "when_awkward": "口语极简回答“你支持吗？”直接说 I'm for it 就够了。",
+      "example": {
+        "en": "Most residents voted in favor of preserving the neighborhood park.",
+        "zh": "多数居民投票赞成保留这片社区公园。"
+      }
+    },
+    {
+      "word": "in accordance with",
+      "phonetic": "/ɪn əˈkɔːrdəns wɪð/",
+      "level": 3,
+      "zh": "严格遵循 / 依照（准则）",
+      "tag": "合规对齐 · 正式书面",
+      "en_gloss": "In full agreement with a rule, principle, or ethical standard.",
+      "zh_gloss": "比 follow 或 by 更正式严谨，强调动作与明文准则之间“严丝合缝地对齐”。",
+      "when_to_use": "伦理声明、合规审查、合同与制度报告。",
+      "when_awkward": "日常说“我依照妈妈的建议多穿了件外套”，太像发公文。",
+      "example": {
+        "en": "The review was conducted in accordance with strict privacy guidelines.",
+        "zh": "此次审查严格遵循了隐私保护准则。"
+      }
+    },
+    {
+      "word": "at the expense of",
+      "phonetic": "/æt ði ɪkˈspens əv/",
+      "level": 2,
+      "zh": "以牺牲……为代价",
+      "tag": "价值权衡 · 锋利警示",
+      "en_gloss": "Achieving one goal while harming or sacrificing another important value.",
+      "zh_gloss": "伦理辩论最锋利的骨架短语：瞬间点破“得到 A，其实是拿 B 去换的”。",
+      "when_to_use": "批评唯速度论、短期主义或损害公平的效率优化。",
+      "when_awkward": "两件事完全双赢、毫无代价时不要用它。",
+      "example": {
+        "en": "Fast growth should never come at the expense of worker safety.",
+        "zh": "高速增长绝不应以牺牲工人安全为代价。"
+      }
+    },
+    {
+      "word": "out of",
+      "phonetic": "/aʊt əv/",
+      "level": 2,
+      "zh": "出于（某种动机/良知）",
+      "tag": "追溯初心 · 动机介词",
+      "en_gloss": "Motivated by a specific feeling, duty, or moral conviction.",
+      "zh_gloss": "把动作背后的真实动机揪出来：out of respect（出于尊重）、out of conscience（出于良知）、out of fear（出于恐惧）。",
+      "when_to_use": "解释某人做善举或拒绝妥协的内在动因。",
+      "when_awkward": "单纯指物理来源（如“从盒子里拿出来”）时是字面义，不是价值动机。",
+      "example": {
+        "en": "He returned the extra payment out of sheer honesty.",
+        "zh": "他完全出于诚实退还了多付的那笔钱。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["belief", "ethics", "meaning"],
+    "SD": ["choose", "judge", "justify"],
+    "FW": ["moral-adj"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "用介词骨架把价值句子立起来：in accordance with（对齐准则）、out of（追溯良知动机）、at the expense of（点破牺牲代价）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「价值立场介词开关」，看同一句决定怎样在“正当对齐”与“牺牲代价”之间彻底翻转。",
+    "prompt_en": "Flip value-framing prepositions to switch between principled alignment and moral trade-offs.",
+    "scenarios": [
+      {
+        "ru": "制度与取舍",
+        "ru_zh": "同样是推进项目，介词一换，道德含金量完全不同",
+        "clause_a_en": "The team shipped the update",
+        "clause_a_zh": "团队按时发布了这次更新，",
+        "switches": [
+          {
+            "word": "in accordance with",
+            "zh_word": "严格遵循……",
+            "tag": "合规对齐 · 坚守底线",
+            "clause_b_en": "in accordance with every accessibility standard.",
+            "clause_b_zh": "并且严格遵循了每一项无障碍标准。",
+            "insight_zh": "说明快并没有牺牲质量，每一步都与准则严丝合缝。"
+          },
+          {
+            "word": "at the expense of",
+            "zh_word": "以牺牲……为代价",
+            "tag": "价值警示 · 指出代价",
+            "clause_b_en": "at the expense of basic user privacy.",
+            "clause_b_zh": "却是以牺牲基本的用户隐私为代价。",
+            "insight_zh": "一针见血地指出“成果背后被牺牲掉的底线”。"
+          },
+          {
+            "word": "in favor of",
+            "zh_word": "转而支持……",
+            "tag": "公开取舍 · 明确倾向",
+            "clause_b_en": "after dropping dark patterns in favor of clear consent.",
+            "clause_b_zh": "在砍掉诱导设计、转而支持清晰授权之后。",
+            "insight_zh": "清楚交代“放弃了什么、站到了哪一边”。"
+          }
+        ]
+      },
+      {
+        "ru": "动机溯源",
+        "ru_zh": "追问一个人为什么拒绝那笔交易",
+        "clause_a_en": "She declined the generous offer",
+        "clause_a_zh": "她婉拒了那份优厚的邀约，",
+        "switches": [
+          {
+            "word": "out of",
+            "zh_word": "出于（良知/原则）",
+            "tag": "内在动因 · 初心清晰",
+            "clause_b_en": "out of loyalty to her long-time collaborators.",
+            "clause_b_zh": "完全是出于对长期合作伙伴的道义忠诚。",
+            "insight_zh": "out of 直接点明驱动决定的道德情感或原则。"
+          },
+          {
+            "word": "for",
+            "zh_word": "为了……（兜底）",
+            "tag": "中性大词 · 宽泛原因",
+            "clause_b_en": "for personal reasons she chose to keep private.",
+            "clause_b_zh": "出于一些她选择保密的个人原因。",
+            "insight_zh": "最省力的兜底介词，不点破具体道德动因。"
+          }
+        ]
+      }
+    ]
+  }
+}

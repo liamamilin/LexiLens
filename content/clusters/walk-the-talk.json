@@ -1,0 +1,145 @@
+{
+  "id": "walk-the-talk",
+  "category": "Others",
+  "ru": "values",
+  "related_rus": ["work", "relationships", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "honest",
+    "phonetic": "/ˈɒnɪst/",
+    "zh": "诚实 / 坦荡（大词 · 价值习惯表达锚点）",
+    "en_gloss": "Truthful and sincere in what you say and do.",
+    "zh_gloss": "谈言行一致、坚守底线时，如果只会说 honest 或 keep promises，表达会偏平；英文母语者极高频使用一批生动习惯表达。",
+    "example": {
+      "en": "Teams trust leaders who stay honest about hard trade-offs.",
+      "zh": "团队会信任那些对艰难取舍保持坦诚的领导者。"
+    }
+  },
+  "micros": [
+    {
+      "word": "walk the talk",
+      "phonetic": "/wɔːk ðə tɔːk/",
+      "level": 2,
+      "zh": "言行一致 / 说到做到",
+      "tag": "团队高频 · 行动兑现口号",
+      "en_gloss": "To back up your stated values with visible daily actions.",
+      "zh_gloss": "职场与生活里最地道的夸赞或鞭策：不能光嘴上说漂亮话（talk the talk），要真正迈步做到（walk the talk）。",
+      "when_to_use": "赞美领导者、品牌或朋友真的把价值观落到日常行动里。",
+      "when_awkward": "写极正式的法律判决书时，还是用 uphold 或 honor 更好。",
+      "example": {
+        "en": "A founder who walks the talk on work-life balance takes real time off too.",
+        "zh": "真正言行一致倡导工作生活平衡的创始人，自己也会踏实休假。"
+      }
+    },
+    {
+      "word": "practice what you preach",
+      "phonetic": "/ˈpræktɪs wʌt juː priːtʃ/",
+      "level": 2,
+      "zh": "以身作则 / 别光说不练",
+      "tag": "带点锐度 · 检验说教者",
+      "en_gloss": "To live by the same moral advice you urge other people to follow.",
+      "zh_gloss": "既能用于自我要求，也常用来犀利提醒爱讲道理的人：你劝别人怎么活，自己先做到。",
+      "when_to_use": "鼓励家长、老师、管理者以身作则，或指出言行不一。",
+      "when_awkward": "对方从没发表过任何主张，只是单纯履行合约。",
+      "example": {
+        "en": "If we tell users to protect their focus, we should practice what we preach.",
+        "zh": "如果我们呼吁用户保护专注力，自己就该先以身作则。"
+      }
+    },
+    {
+      "word": "stick to one's guns",
+      "phonetic": "/stɪk tuː wʌnz ɡʌnz/",
+      "level": 2,
+      "zh": "坚守立场不动摇",
+      "tag": "顶住压力 · 绝不退缩",
+      "en_gloss": "To stand firm on your principles despite criticism or pressure to back down.",
+      "zh_gloss": "源于战舰炮手死守炮位：哪怕四面反对、压力山大，依然寸步不让守住自己的信念。",
+      "when_to_use": "称赞某人在争议中顶住压力、不轻易改口妥协。",
+      "when_awkward": "明明自己理亏还死不认错时用它夸自己，会显得很固执。",
+      "example": {
+        "en": "She stuck to her guns and refused to ship the feature without consent.",
+        "zh": "她顶住压力坚守立场，拒绝在未获授权的情况下上线该功能。"
+      }
+    },
+    {
+      "word": "sell out",
+      "phonetic": "/sel aʊt/",
+      "level": 2,
+      "zh": "为利益出卖原则",
+      "tag": "犀利批评 · 背弃初心",
+      "en_gloss": "To abandon your ideals or integrity in exchange for money, status, or convenience.",
+      "zh_gloss": "文化、创作与伦理圈最尖锐的吐槽短语：为了流量、钱或短期红利，把当初信奉的原则卖掉了。",
+      "when_to_use": "批判创作者或机构为短期商业利益丢掉初心。",
+      "when_awkward": "正常商业融资或合理收费并不一定叫 sell out，慎用以免伤人。",
+      "example": {
+        "en": "Long-time readers worried the indie magazine would sell out after the buyout.",
+        "zh": "老读者们担心这家独立杂志在被收购后会出卖原本的初心。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["belief", "ethics", "meaning"],
+    "SD": ["choose", "judge", "justify"],
+    "FW": ["values-prep", "moral-adj"],
+    "notes_zh": "把抽象价值观变成有血有肉的句子：honest（朴素锚点）→ walk the talk（行动兑现）→ stick to one's guns（顶住压力）→ sell out（出卖底线）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换沟通氛围，把抽象的「诚实有原则（honest）」换成母语者脱口而出的地道短语。",
+    "prompt_en": "Switch social channels to turn abstract 'honest' into vivid idioms like 'walk the talk' and 'stick to your guns'.",
+    "meters": [
+      { "id": "warmth", "label_zh": "亲和度", "label_en": "Warmth" },
+      { "id": "sharpness", "label_zh": "锋利度", "label_en": "Sharpness" }
+    ],
+    "channels": [
+      {
+        "id": "direct",
+        "label_zh": "朴素直白",
+        "label_en": "Direct",
+        "icon": "💬",
+        "word": "honest",
+        "register": "Plain · 平实坦诚",
+        "meters": { "warmth": 72, "sharpness": 35 },
+        "reply_en": "We just want an honest conversation about what we owe our users.",
+        "reply_zh": "我们只是想坦诚聊聊，我们对用户究竟负有哪些责任。",
+        "note_zh": "不绕弯子，最温和自然的起步。"
+      },
+      {
+        "id": "team",
+        "label_zh": "团队鼓舞",
+        "label_en": "Leadership",
+        "icon": "🧭",
+        "word": "walk the talk",
+        "register": "Grounded · 言出必行",
+        "meters": { "warmth": 80, "sharpness": 65 },
+        "reply_en": "Values on a poster mean nothing unless we walk the talk every week.",
+        "reply_zh": "墙上的价值观海报毫无意义，除非我们每周都言行一致地做到。",
+        "note_zh": "职场文化沟通神句：把口号拉回日常行动。"
+      },
+      {
+        "id": "debate",
+        "label_zh": "顶住压力",
+        "label_en": "Under Pressure",
+        "icon": "⚓",
+        "word": "stick to her guns",
+        "register": "Resolute · 寸步不让",
+        "meters": { "warmth": 55, "sharpness": 82 },
+        "reply_en": "Even when the room pushed back, I admired how she chose to stick to her guns.",
+        "reply_zh": "哪怕全场都在反对，我依然佩服她选择坚守自己的立场。",
+        "note_zh": "自带画面感与骨气，比坚持原则更生动。"
+      },
+      {
+        "id": "blunt",
+        "label_zh": "犀利敲打",
+        "label_en": "Blunt Critique",
+        "icon": "⚡",
+        "word": "sell out",
+        "register": "Sharp · 直戳痛处",
+        "meters": { "warmth": 20, "sharpness": 95 },
+        "reply_en": "If we hide those warnings for ad revenue, we basically sell out our core promise.",
+        "reply_zh": "如果我们为了广告收入藏起那些警示，本质上就是出卖了核心承诺。",
+        "note_zh": "锋利有力，直指“为了利益背弃初心”。"
+      }
+    ]
+  }
+}
