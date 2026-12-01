@@ -1,4 +1,4 @@
-export function renderZoomLens(container, cluster, langMode) {
+export function renderZoomLens(container, cluster, langMode, opts = {}) {
   const toy = cluster.toy;
   const steps = toy.steps || [];
   let activeIdx = Math.min(1, steps.length - 1);
@@ -6,6 +6,7 @@ export function renderZoomLens(container, cluster, langMode) {
   let challengeFeedback = null;
 
   const isEnOnly = langMode === 'en';
+  const onWord = typeof opts.onSelectWord === 'function' ? opts.onSelectWord : () => {};
 
   function highlightWord(sentence, word) {
     const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -109,6 +110,7 @@ export function renderZoomLens(container, cluster, langMode) {
       slider.addEventListener('input', (e) => {
         activeIdx = Number(e.target.value);
         challengeFeedback = null;
+        onWord(steps[activeIdx].word);
         render();
       });
     }
@@ -117,6 +119,7 @@ export function renderZoomLens(container, cluster, langMode) {
       btn.addEventListener('click', () => {
         activeIdx = Number(btn.dataset.step);
         challengeFeedback = null;
+        onWord(steps[activeIdx].word);
         render();
       });
     });

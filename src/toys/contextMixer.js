@@ -1,9 +1,10 @@
-export function renderContextMixer(container, cluster, langMode) {
+export function renderContextMixer(container, cluster, langMode, opts = {}) {
   const toy = cluster.toy;
   const channels = toy.channels || [];
   let activeIdx = 0;
 
   const isEnOnly = langMode === 'en';
+  const onWord = typeof opts.onSelectWord === 'function' ? opts.onSelectWord : () => {};
   const meters = toy.meters || {
     a_zh: '语气温度 Warmth',
     a_en: 'Warmth',
@@ -77,6 +78,7 @@ export function renderContextMixer(container, cluster, langMode) {
     container.querySelectorAll('.channel-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         activeIdx = Number(btn.dataset.ch);
+        onWord(channels[activeIdx].reply_en);
         render();
       });
     });

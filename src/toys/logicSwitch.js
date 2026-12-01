@@ -1,10 +1,11 @@
-export function renderLogicSwitch(container, cluster, langMode) {
+export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
   const toy = cluster.toy;
   const scenarios = toy.scenarios || [];
   let scenarioIdx = 0;
   let switchIdx = 0;
 
   const isEnOnly = langMode === 'en';
+  const onWord = typeof opts.onSelectWord === 'function' ? opts.onSelectWord : () => {};
 
   function render() {
     const sc = scenarios[scenarioIdx];
@@ -98,6 +99,7 @@ export function renderLogicSwitch(container, cluster, langMode) {
     container.querySelectorAll('.switch-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         switchIdx = Number(btn.dataset.sw);
+        onWord(sc.switches[switchIdx].word);
         render();
       });
     });
