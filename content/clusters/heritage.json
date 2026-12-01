@@ -1,0 +1,172 @@
+{
+  "id": "heritage",
+  "category": "RU",
+  "ru": "history",
+  "related_rus": ["culture-arts", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "heritage",
+    "phonetic": "/ˈherɪtɪdʒ/",
+    "zh": "历史遗产 / 文化传承（大词 · 遗存锚点）",
+    "en_gloss": "Valued traditions, buildings, and stories handed down from past generations (cultural heritage).",
+    "zh_gloss": "联合国教科文组织（UNESCO）和博物馆最常用的“遗产”大词；既能指老建筑、老手艺，也能指家族血脉文化传承。",
+    "example": {
+      "en": "Preserving wooden bridges protects the town's maritime heritage.",
+      "zh": "保护木桥就是在守护这座小镇的航海历史遗产。"
+    }
+  },
+  "micros": [
+    {
+      "word": "artifact",
+      "phonetic": "/ˈɑːrtɪfækt/",
+      "level": 2,
+      "zh": "出土文物 / 人工器物",
+      "tag": "考古实物 · 拿在手里的历史",
+      "en_gloss": "An object made by human hands in the past — tools, pottery, or coins studied by archaeologists.",
+      "zh_gloss": "博物馆玻璃柜里摆着的陶罐、青铜剑、古钱币——只要是古人亲手制造留下的实物，都叫 artifact。",
+      "when_to_use": "参观考古展柜、聊古代生活器物。",
+      "when_awkward": "把一首口头传唱的民歌叫 artifact（民歌用 heritage / tradition）。",
+      "example": {
+        "en": "Archaeologists uncovered bronze cooking artifacts dating back three thousand years.",
+        "zh": "考古学家发掘出了三千年前的青铜炊具文物。"
+      }
+    },
+    {
+      "word": "monument",
+      "phonetic": "/ˈmɑːnjumənt/",
+      "level": 2,
+      "zh": "纪念碑 / 宏伟古迹",
+      "tag": "石砌高大 · 刻意立下以铭记",
+      "en_gloss": "A large statue, pillar, or structure built to honor a person or historic event.",
+      "zh_gloss": "站在广场中央的石碑、凯旋门、历史纪念堂——专门造得很大很醒目，让后人走过时抬头铭记。",
+      "when_to_use": "介绍城市中心广场的纪念碑、国家历史纪念建筑。",
+      "when_awkward": "指抽屉里一枚小小的古罗马铜币（那是 artifact）。",
+      "example": {
+        "en": "Wreaths are laid at the stone monument every November morning.",
+        "zh": "每年十一月的清晨，人们都会向这座石砌纪念碑敬献花圈。"
+      }
+    },
+    {
+      "word": "archive",
+      "phonetic": "/ˈɑːrkaɪv/",
+      "level": 2,
+      "zh": "档案馆 / 历史文献库",
+      "tag": "纸质或数字记录 · 查证原始史料",
+      "en_gloss": "A collection of historical documents, letters, photos, or recordings preserved for research.",
+      "zh_gloss": "不是器物也不是石碑，而是信件、日记、报纸剪报、老录音带整齐归档的“档案库”（也可作动词“归档”）。",
+      "when_to_use": "查家族老照片、去国家档案馆翻阅百年前报纸。",
+      "when_awkward": "指露天广场上的大理石雕像。",
+      "example": {
+        "en": "She spent three weeks reading ship logs in the harbor archive.",
+        "zh": "她在海港档案馆里花了三周时间翻阅航海日志。"
+      }
+    },
+    {
+      "word": "legacy",
+      "phonetic": "/ˈleɡəsi/",
+      "level": 2,
+      "zh": "精神遗产 / 历史遗泽（或遗留问题）",
+      "tag": "无形深远 · 人走后留下的印记",
+      "en_gloss": "The lasting impact, ideas, or consequences left behind by a person, era, or event.",
+      "zh_gloss": "既可以是非常美好的精神/制度财富（a lasting legacy），也可以是前任或旧时代留下的包袱（legacy code 老旧历史代码）。",
+      "when_to_use": "评价一位科学家/市长的历史功过、讨论旧系统遗留问题。",
+      "when_awkward": "指考古挖出来的那只陶瓷碗（陶瓷碗是 artifact）。",
+      "example": {
+        "en": "Free neighborhood libraries remain the mayor's most enduring legacy.",
+        "zh": "免费的社区图书馆依然是那位市长留下的最持久的遗产。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "event"],
+    "SD": ["record-past", "evolve", "remember-past"],
+    "FW": ["hist-prep", "hist-when"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "过去留给今天的四种载体：手造小实物叫 artifact，宏伟纪念建筑叫 monument，纸质文献库叫 archive，无形深远影响叫 legacy。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同历史遗存载体，看笼统的「遗产（heritage）」如何落到出土文物、纪念碑、档案馆或无形影响上。",
+    "prompt_en": "Switch preservation channels to separate 'artifact', 'monument', 'archive', 'heritage', and 'legacy'.",
+    "base_intent_zh": "核心对象：历史留给当下的印记",
+    "base_intent_en": "Core Subject: What the past leaves behind",
+    "meters": {
+      "a_zh": "物质实体感 Tangibility",
+      "a_en": "Tangibility",
+      "b_zh": "象征/思想高度 Symbolic Reach",
+      "b_en": "Symbolic Reach"
+    },
+    "channels": [
+      {
+        "id": "artifact",
+        "label_zh": "文物 · 手造器物",
+        "label_en": "Artifact",
+        "word": "artifact",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 25,
+        "prompt_q_en": "Form: Physical object in a museum case",
+        "reply_en": "This carved bone needle is the oldest artifact found in the cave.",
+        "reply_zh": "这根雕刻骨针是洞穴里发现的最古老文物。",
+        "tip_zh": "实体感最强：能放进掌心或展柜的古代人造物。",
+        "tip_en": "Most tangible — a physical object shaped by ancient hands."
+      },
+      {
+        "id": "monument",
+        "label_zh": "地标 · 宏伟纪念碑",
+        "label_en": "Monument",
+        "word": "monument",
+        "tier": "micro",
+        "warmth": 90,
+        "formality": 78,
+        "prompt_q_en": "Form: Stone plaza structure",
+        "reply_en": "The granite monument honors the engineers who built the mountain rail.",
+        "reply_zh": "这座花岗岩纪念碑致敬了当年修建山区铁路的工程师们。",
+        "tip_zh": "实体 + 公共仪式感：专门为了提醒后人而建造。",
+        "tip_en": "Physical landmark built explicitly to anchor public memory."
+      },
+      {
+        "id": "archive",
+        "label_zh": "文献 · 档案记录库",
+        "label_en": "Archive",
+        "word": "archive",
+        "tier": "micro",
+        "warmth": 60,
+        "formality": 58,
+        "prompt_q_en": "Form: Letters, maps, & recordings",
+        "reply_en": "Digitizing the town's photo archive saved a century of street scenes.",
+        "reply_zh": "把小镇的照片档案数字化，挽救了一个世纪的街景记忆。",
+        "tip_zh": "信息载体：靠文字、照片、音频留住第一手史料。",
+        "tip_en": "Documentary memory — letters, logs, photos, and maps."
+      },
+      {
+        "id": "heritage",
+        "label_zh": "基准 · 文化传承",
+        "label_en": "Heritage",
+        "word": "heritage",
+        "tier": "macro",
+        "warmth": 45,
+        "formality": 82,
+        "prompt_q_en": "Form: Living culture & sites",
+        "reply_en": "Traditional woodblock printing is a cherished part of local heritage.",
+        "reply_zh": "传统木版印刷是当地珍视的文化遗产之一。",
+        "tip_zh": "涵盖有形古迹与无形技艺、语言和风俗。",
+        "tip_en": "Umbrella for cultural traditions, sites, and identity."
+      },
+      {
+        "id": "legacy",
+        "label_zh": "精神 · 历史遗泽",
+        "label_en": "Legacy",
+        "word": "legacy",
+        "tier": "micro",
+        "warmth": 12,
+        "formality": 95,
+        "prompt_q_en": "Form: Lasting ideas & consequences",
+        "reply_en": "Universal primary schooling proved to be the reform's greatest legacy.",
+        "reply_zh": "普及小学教育被证明是那场改革最伟大的历史遗产。",
+        "tip_zh": "完全无形却影响最深远：人或时代走后留下的余波。",
+        "tip_en": "Purely intangible impact that outlives its creator."
+      }
+    ]
+  }
+}

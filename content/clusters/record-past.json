@@ -1,0 +1,123 @@
+{
+  "id": "record-past",
+  "category": "SD",
+  "ru": "history",
+  "related_rus": ["media", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "record",
+    "phonetic": "/rɪˈkɔːrd/",
+    "zh": "记录（大词 · 存史动作锚点）",
+    "en_gloss": "The everyday verb for writing down, filming, or saving facts so they aren't forgotten.",
+    "zh_gloss": "把正在发生的事留存下来最通用的动词（注意重音：名词 /ˈrekərd/，动词 /rɪˈkɔːrd/）；但存档、编年和纪念各有不同使命。",
+    "example": {
+      "en": "Oral historians record elders' stories before they fade.",
+      "zh": "口述史学者在长辈们的故事消逝前将其记录下来。"
+    }
+  },
+  "micros": [
+    {
+      "word": "document",
+      "phonetic": "/ˈdɑːkjument/",
+      "level": 2,
+      "zh": "用证据详实记录 / 留档",
+      "tag": "佐证查实 · 照片数据档案",
+      "en_gloss": "To record facts carefully with evidence such as photos, dates, and official papers.",
+      "zh_gloss": "不只是随手记一笔，而是带着日期、照片和原始凭证“扎实留证”（纪录片 documentary 就从这词来）。",
+      "when_to_use": "用照片记录古建变迁、详实记录科研或调查证据。",
+      "when_awkward": "随口在脑子里记一下明天买牛奶。",
+      "example": {
+        "en": "Photographers spent a decade documenting the disappearing fishing villages.",
+        "zh": "摄影师花了十年时间用影像详实记录正在消失的渔村。"
+      }
+    },
+    {
+      "word": "chronicle",
+      "phonetic": "/ˈkrɑːnɪkəl/",
+      "level": 3,
+      "zh": "按时间顺序编年记述",
+      "tag": "长线叙事 · 从头到尾铺开",
+      "en_gloss": "To narrate a series of events faithfully in the exact order they happened over time.",
+      "zh_gloss": "词根 chron- 就是“时间”：像编年史一样把一个家族、一支乐队或一座城市几十年的兴衰按时间线讲清楚。",
+      "when_to_use": "写传记、行业三十年编年史、长篇纪实作品。",
+      "when_awkward": "在便签纸上写下今天下午三点开会。",
+      "example": {
+        "en": "The three-volume book chronicles the rise and fall of the Silk Road oasis.",
+        "zh": "这部三卷本著作按编年顺序记述了这座丝绸之路绿洲的兴衰。"
+      }
+    },
+    {
+      "word": "commemorate",
+      "phonetic": "/kəˈmeməreɪt/",
+      "level": 3,
+      "zh": "庄重纪念（立碑/设纪念日）",
+      "tag": "集体致敬 · 铭记重大牺牲或成就",
+      "en_gloss": "To honor and keep alive the memory of a person or historic event through a ceremony or monument.",
+      "zh_gloss": "目的不是查账或写流水账，而是通过发行纪念邮票、建纪念碑、举行仪式来“共同铭记”（不能用 celebrate 庆祝一场灾难或牺牲，要用 commemorate ✅！）。",
+      "when_to_use": "纪念抗战胜利、发行百年校庆纪念币、举行追思仪式。",
+      "when_awkward": "把纪念惨痛灾难说成 celebrate ❌（必须用 commemorate ✅）。",
+      "example": {
+        "en": "A brass plaque on the station wall commemorates the volunteers of 1953.",
+        "zh": "车站墙上的一块铜牌纪念着 1953 年的那批志愿者。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "event", "heritage"],
+    "SD": ["evolve", "remember-past"],
+    "FW": ["hist-prep", "hist-when"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "留住历史的四重焦距：通用记录是 record，带证据留档是 document，按时间线长篇叙事是 chronicle，立碑设日庄重致敬是 commemorate。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看“留住过去（record）”如何从日常记录升级为「证据留档（document）」「编年长叙事（chronicle）」与「庄重纪念（commemorate）」。",
+    "prompt_en": "Slide the lens from plain 'record' to evidence-backed 'document', timeline 'chronicle', and solemn 'commemorate'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "macro",
+        "word": "record",
+        "zh": "记录（通用大词）",
+        "zoom": "0.5× 基础留存",
+        "sentence_en": "Clerks used to record every ship's arrival by hand in leather ledgers.",
+        "sentence_zh": "过去的书记员会用手工在皮面账簿里记下每艘船的抵达时间。",
+        "zoom_note_zh": "最基础的留存动作：把发生的事写下来或录下来。",
+        "zoom_note_en": "Basic act of capturing facts or audio."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "document",
+        "zh": "详实留证（有图有据）",
+        "zoom": "1× 证据档案",
+        "sentence_en": "Field notes and sketches document how the glacier shrank each summer.",
+        "sentence_zh": "实地笔记和素描详实记录了冰川每年夏天是如何退缩的。",
+        "zoom_note_zh": "强调客观证据链：照片、数据、原始材料齐全。",
+        "zoom_note_en": "Evidence-based recording for future verification."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "chronicle",
+        "zh": "编年叙事（时间纵深）",
+        "zoom": "3× 编年长卷",
+        "sentence_en": "Her sweeping novel chronicles four generations of bakers in Lyon.",
+        "sentence_zh": "她那部气势恢宏的小说按时间顺序记述了里昂四代面包师的故事。",
+        "zoom_note_zh": "拉开时间长卷：把零散事件串成有因果的时代故事。",
+        "zoom_note_en": "Weaves events into a continuous chronological narrative."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "commemorate",
+        "zh": "庄重纪念（集体铭记）",
+        "zoom": "10× 仪式致敬",
+        "sentence_en": "The city planted three hundred cherry trees to commemorate the treaty.",
+        "sentence_zh": "市政府种下三百棵樱花树来纪念那份条约的签署。",
+        "zoom_note_zh": "超越文字档案：用仪式与公共空间把记忆刻进集体情感里。",
+        "zoom_note_en": "Elevates memory into shared public honor."
+      }
+    ]
+  }
+}

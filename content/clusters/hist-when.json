@@ -1,0 +1,131 @@
+{
+  "id": "hist-when",
+  "category": "FW",
+  "ru": "history",
+  "related_rus": ["culture-arts", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "ancient / medieval / modern / contemporary",
+    "phonetic": "/ˈeɪnʃənt · ˌmediˈiːvəl · ˈmɑːdərn/",
+    "zh": "历史断代四大形容词骨架",
+    "en_gloss": "Four era adjectives that slice history into antiquity, the Middle Ages, the modern industrial era, and our own living time.",
+    "zh_gloss": "别把所有“古代的”都叫 old ❌！英文把历史清楚切成四层：**ancient**（远古/上古）、**medieval**（中世纪）、**modern**（近现代，1500 年后至今）、**contemporary**（当代/同时代的）。",
+    "example": {
+      "en": "The museum traces pottery from ancient kilns through medieval guilds to contemporary studios.",
+      "zh": "这座博物馆追溯了从远古窑炉、中世纪行会到当代工作室的制陶史。"
+    }
+  },
+  "micros": [
+    {
+      "word": "ancient",
+      "phonetic": "/ˈeɪnʃənt/",
+      "level": 2,
+      "zh": "远古的 / 古代文明的",
+      "tag": "数千年前 · 古希腊/古埃及/先秦",
+      "en_gloss": "Belonging to the very distant past, especially early civilizations thousands of years ago.",
+      "zh_gloss": "专指数千年前的古老文明（ancient Rome / ancient China），口语里也可夸张吐槽“我这台电脑太古老了（ancient laptop）”。",
+      "when_to_use": "聊金字塔、古希腊哲学、几千年的红杉古树。",
+      "when_awkward": "把 1980 年代的磁带随身听正经八百称为 ancient（那叫 vintage / retro）。",
+      "example": {
+        "en": "Ancient astronomers mapped star movements without a single glass lens.",
+        "zh": "古代天文学家在没有任何玻璃透镜的情况下绘制出了星象运行图。"
+      }
+    },
+    {
+      "word": "medieval",
+      "phonetic": "/ˌmediˈiːvəl/",
+      "level": 2,
+      "zh": "中世纪的（约 5–15 世纪）",
+      "tag": "城堡骑士 · 石砌修道院",
+      "en_gloss": "Relating to the Middle Ages (roughly 500–1500 CE) — castles, guilds, and manuscripts.",
+      "zh_gloss": "注意拼写和读音 **/ˌmediˈiːvəl/**！专指公元 500 到 1500 年左右的城堡、骑士、手抄本时代，口语偶尔喻指“极其落后野蛮”。",
+      "when_to_use": "逛欧洲中世纪古城墙、聊活字印刷术之前的羊皮纸手抄本。",
+      "when_awkward": "形容古埃及法老金字塔（金字塔比中世纪早几千年，用 ancient ✅）。",
+      "example": {
+        "en": "Stone walls still circle the narrow lanes of the medieval town.",
+        "zh": "石砌城墙至今仍环绕着这座中世纪小镇的狭窄巷道。"
+      }
+    },
+    {
+      "word": "contemporary",
+      "phonetic": "/kənˈtempəreri/",
+      "level": 3,
+      "zh": "当代的 / 同时代的",
+      "tag": "就在今天 · 或与某人同一时代",
+      "en_gloss": "Happening or living right now in our own time — or living in the same era as another person.",
+      "zh_gloss": "双面神词！在美术馆里 **contemporary art** 指“此时此刻活着的人创作的当代艺术”（比 20 世纪初的 modern art 更新）；在史书里作“同时代人”讲（Shakespeare and his contemporaries）。",
+      "when_to_use": "区分现代艺术（19–20 世纪初 modern）与当代艺术（当下 contemporary）。",
+      "when_awkward": "把五百年前的文艺复兴画作叫 contemporary art。",
+      "example": {
+        "en": "Contemporary designers often blend recycled plastics with traditional weaving.",
+        "zh": "当代设计师常常把再生塑料与传统编织工艺结合起来。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "event", "heritage"],
+    "SD": ["record-past", "evolve", "remember-past"],
+    "FW": ["hist-prep"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "历史四断代一秒分清：数千年前文明用 ancient，城堡手抄本时代用 medieval，近现代工业以后用 modern，当下此时此刻或同代人用 contemporary。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动历史断代开关，把笼统的 old / new 精准切分成 ancient、medieval、modern 与 contemporary。",
+    "prompt_en": "Flip across historical eras: 'ancient', 'medieval', 'modern', and 'contemporary'.",
+    "scenarios": [
+      {
+        "ru": "history",
+        "ru_zh": "历史断代 · 四大时代形容词",
+        "clause_a_en": "Select the era label that matches the historical layer:",
+        "clause_a_zh": "看清眼前的作品或制度属于哪一个历史切片：",
+        "switches": [
+          {
+            "word": "ancient",
+            "tier": "micro",
+            "clause_b_en": "Ancient irrigation canals watered desert valleys three millennia ago.",
+            "clause_b_zh": "三千年前，远古灌溉水渠就曾滋润过荒漠山谷。",
+            "tilt": -45,
+            "relation_zh": "远古文明（数千年前）",
+            "relation_en": "Distant Antiquity",
+            "nuance_zh": "对应历史最深处：古埃及、古希腊、先秦时代。",
+            "nuance_en": "Deepest antiquity — thousands of years ago."
+          },
+          {
+            "word": "medieval",
+            "tier": "micro",
+            "clause_b_en": "Medieval craft guilds set strict rules on apprenticeship and pricing.",
+            "clause_b_zh": "中世纪手工业行会对学徒制和定价制定了严格规矩。",
+            "tilt": -15,
+            "relation_zh": "中世纪（约 500–1500 年）",
+            "relation_en": "Middle Ages",
+            "nuance_zh": "城堡、行会、修道院手抄本的典型年代。",
+            "nuance_en": "Roughly 5th to 15th century history."
+          },
+          {
+            "word": "modern",
+            "tier": "macro",
+            "clause_b_en": "Modern medicine relies on clinical trials and sterile instruments.",
+            "clause_b_zh": "现代医学依赖临床试验与无菌器械。",
+            "tilt": 20,
+            "relation_zh": "近现代（工业/科学之后）",
+            "relation_en": "Modern Era",
+            "nuance_zh": "不仅指“现在”，在历史上也涵盖近几百年的近现代体系。",
+            "nuance_en": "Post-medieval industrial, scientific, and urban era."
+          },
+          {
+            "word": "contemporary",
+            "tier": "micro",
+            "clause_b_en": "Contemporary architecture prioritizes daylight and low-carbon timber.",
+            "clause_b_zh": "当代建筑优先考虑自然采光与低碳木材。",
+            "tilt": 55,
+            "relation_zh": "当下当代 / 同时代（contemporary）",
+            "relation_en": "Right Now / Same Era",
+            "nuance_zh": "美术与建筑中特指“正在发生的当下”，比 modern 更新一步。",
+            "nuance_en": "Current living generation — or sharing the same era."
+          }
+        ]
+      }
+    ]
+  }
+}

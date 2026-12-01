@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["group", "rule"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["event", "heritage", "group", "rule"],
+    "SD": ["record-past", "evolve", "remember-past"],
+    "FW": ["hist-prep", "hist-when"],
+    "Others": ["stand-the-test-of-time"],
     "notes_zh": "历史时间尺度逐级放大：phase（阶段）→ period（时期）→ era（时代）→ epoch（文明/地质纪元）。"
   },
   "toy": {

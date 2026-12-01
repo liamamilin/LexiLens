@@ -1,0 +1,138 @@
+{
+  "id": "event",
+  "category": "RU",
+  "ru": "history",
+  "related_rus": ["society", "media"],
+  "status": "evergreen",
+  "macro": {
+    "word": "event",
+    "phonetic": "/ɪˈvent/",
+    "zh": "事件（大词 · 历史节点锚点）",
+    "en_gloss": "Any notable occurrence — from a neighborhood concert to a treaty signing.",
+    "zh_gloss": "时间线里最中性的“事件”大词：小型摩擦、重要里程碑还是改写历史的大转折，都可以先用 event 兜住。",
+    "example": {
+      "en": "Several key events shaped how the port city grew in the 1920s.",
+      "zh": "几件关键事件塑造了这座港口城市在二十世纪二十年代的发展。"
+    }
+  },
+  "micros": [
+    {
+      "word": "incident",
+      "phonetic": "/ˈɪnsɪdənt/",
+      "level": 2,
+      "zh": "突发小插曲 / 冲突事端",
+      "tag": "局部偶发 · 常带摩擦或意外",
+      "en_gloss": "A single, often unpleasant or unexpected occurrence — smaller and sharper than a major event.",
+      "zh_gloss": "不是喜庆的庆典（庆典用 event），而是突然冒出来的停电、口角、边境摩擦或安全小事故（without incident 平安无事）。",
+      "when_to_use": "报道外交摩擦、航班上的小冲突、强调“全程平安无事”（without incident）。",
+      "when_awkward": "把朋友的婚礼或奥运会开幕式称为 incident ❌。",
+      "example": {
+        "en": "Thanks to clear signage, the marathon finished without a single incident.",
+        "zh": "多亏了清晰的指引牌，马拉松全程平安完赛，未发生任何意外事端。"
+      }
+    },
+    {
+      "word": "milestone",
+      "phonetic": "/ˈmaɪlstoʊn/",
+      "level": 2,
+      "zh": "里程碑",
+      "tag": "正向节点 · 标志阶段跨越",
+      "en_gloss": "A major positive achievement or marker showing how far something has progressed.",
+      "zh_gloss": "原指路边每隔一英里立的石头路标，引申为个人成长、科研或工程里值得庆祝的“阶段性大跨步”。",
+      "when_to_use": "项目上线、孩子学会走路、公司成立十周年。",
+      "when_awkward": "形容一场突发的地震或财务丑闻（负面事件不叫 milestone）。",
+      "example": {
+        "en": "Opening the hundredth public library branch was a proud milestone.",
+        "zh": "第一百座公立图书馆分馆落成是一个值得自豪的里程碑。"
+      }
+    },
+    {
+      "word": "turning point",
+      "phonetic": "/ˈtɜːrnɪŋ pɔɪnt/",
+      "level": 2,
+      "zh": "历史转折点",
+      "tag": "方向剧变 · 从此走上另一条路",
+      "en_gloss": "A decisive moment when a situation permanently shifts direction for better or worse.",
+      "zh_gloss": "不止是往前走了一步（milestone），而是整个历史或人生轨迹在这一个点彻底拐弯，再也回不到从前。",
+      "when_to_use": "历史战役转折点、人生决定搬去另一座城市的瞬间。",
+      "when_awkward": "每天按部就班重复的普通例会。",
+      "example": {
+        "en": "The invention of movable type marked a turning point in literacy.",
+        "zh": "活字印刷术的发明标志着人类识字率的历史性转折点。"
+      }
+    },
+    {
+      "word": "revolution",
+      "phonetic": "/ˌrevəˈluːʃən/",
+      "level": 2,
+      "zh": "革命 / 彻底颠覆",
+      "tag": "改朝换代或范式重写",
+      "en_gloss": "A rapid, fundamental overthrow of a political order or way of working (Industrial Revolution).",
+      "zh_gloss": "原指天体“旋转一周”，引申为政治体制、科技或生产方式的彻底洗牌重构（工业革命、数字革命）。",
+      "when_to_use": "历史政治革命、蒸汽机或电力带来的技术范式革命。",
+      "when_awkward": "把手机 App 换了个按钮颜色叫 UI revolution。",
+      "example": {
+        "en": "The agricultural revolution reshaped where and how humans settled.",
+        "zh": "农业革命重塑了人类的定居地点与生活方式。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "heritage"],
+    "SD": ["record-past", "evolve", "remember-past"],
+    "FW": ["hist-prep", "hist-when"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "历史节点的分量阶梯：突发插曲叫 incident，中性事件叫 event，阶段跨越叫 milestone，改向拐点叫 turning point，彻底洗牌叫 revolution。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看一个「发生的事（event）」如何从局部意外（incident）放大到阶段「里程碑（milestone）」「转折点（turning point）」与颠覆性「革命（revolution）」。",
+    "prompt_en": "Slide the lens from a single 'incident' to 'event', 'milestone', 'turning point', and 'revolution'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "incident",
+        "zh": "局部插曲 / 意外事端",
+        "zoom": "0.5× 局部瞬间",
+        "sentence_en": "A minor ticketing incident delayed the ferry by ten minutes.",
+        "sentence_zh": "一次小小的售票系统插曲让渡轮延误了十分钟。",
+        "zoom_note_zh": "最小颗粒度：往往带点意外或小摩擦，很快过去。",
+        "zoom_note_en": "Small, localized occurrence — often unexpected or tense."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "event",
+        "zh": "事件（中性大词）",
+        "zoom": "1× 标准",
+        "sentence_en": "Every major historical event leaves traces in local newspapers.",
+        "sentence_zh": "每一桩重大历史事件都会在当地报纸上留下痕迹。",
+        "zoom_note_zh": "最稳妥的锚点：不预设方向或颠覆程度。",
+        "zoom_note_en": "Neutral umbrella for any notable happening."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "milestone",
+        "zh": "里程碑（正向跨越）",
+        "zoom": "3× 阶段路标",
+        "sentence_en": "Connecting the two halves of the tunnel was an engineering milestone.",
+        "sentence_zh": "贯通隧道两端的时刻是一个工程里程碑。",
+        "zoom_note_zh": "清晰标志着“往前迈出了一大步”。",
+        "zoom_note_en": "Celebrates clear progress along a long path."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "revolution",
+        "zh": "彻底革命（重写规则）",
+        "zoom": "10× 范式颠覆",
+        "sentence_en": "Cheap electric lighting sparked a quiet revolution in city nightlife.",
+        "sentence_zh": "廉价电灯的普及悄然引发了城市夜生活的彻底革命。",
+        "zoom_note_zh": "历史级颠覆：彻底改写旧有秩序与生活方式。",
+        "zoom_note_en": "Fundamental transformation of an entire system."
+      }
+    ]
+  }
+}

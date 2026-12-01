@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 179,
+  "total_clusters": 187,
   "total_rus": 25,
   "clusters": [
     {
@@ -121,6 +121,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "event",
+      "file": "event.json",
+      "category": "RU",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "event",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "face",
       "file": "face.json",
       "category": "RU",
@@ -218,6 +227,15 @@
       "status": "evergreen",
       "macro": "heart",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "heritage",
+      "file": "heritage.json",
+      "category": "RU",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "heritage",
+      "toy": "context-mixer"
     },
     {
       "id": "illness",
@@ -751,6 +769,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "evolve",
+      "file": "evolve.json",
+      "category": "SD",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "change",
+      "toy": "direction-compass"
+    },
+    {
       "id": "exercise",
       "file": "exercise.json",
       "category": "SD",
@@ -973,6 +1000,24 @@
       "ru": "work",
       "status": "evergreen",
       "macro": "quit",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "record-past",
+      "file": "record-past.json",
+      "category": "SD",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "record",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "remember-past",
+      "file": "remember-past.json",
+      "category": "SD",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "remember",
       "toy": "direction-compass"
     },
     {
@@ -1282,6 +1327,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "hist-prep",
+      "file": "hist-prep.json",
+      "category": "FW",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "in / during / by / since",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "hist-when",
+      "file": "hist-when.json",
+      "category": "FW",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "ancient / medieval / modern / contemporary",
+      "toy": "logic-switch"
+    },
+    {
       "id": "if",
       "file": "if.json",
       "category": "FW",
@@ -1585,6 +1648,15 @@
       "ru": "media",
       "status": "evergreen",
       "macro": "watch out",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "stand-the-test-of-time",
+      "file": "stand-the-test-of-time.json",
+      "category": "Others",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "in the past",
       "toy": "context-mixer"
     },
     {

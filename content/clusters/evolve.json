@@ -1,0 +1,107 @@
+{
+  "id": "evolve",
+  "category": "SD",
+  "ru": "history",
+  "related_rus": ["society", "life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "change",
+    "phonetic": "/tʃeɪndʒ/",
+    "zh": "变化（大词 · 历史演变锚点）",
+    "en_gloss": "The universal verb for becoming different — works for anything, though history demands sharper precision.",
+    "zh_gloss": "历史课本里最泛泛的“变化”大词；但一个制度到底是悄然演化、主动改良、脱胎换骨、顽强延续还是彻底崩塌，英文分得极细。",
+    "example": {
+      "en": "Trade routes changed dramatically after the canal opened.",
+      "zh": "运河开通后，贸易路线发生了巨大变化。"
+    }
+  },
+  "micros": [
+    {
+      "word": "evolve",
+      "phonetic": "/ɪˈvɑːlv/",
+      "level": 2,
+      "zh": "渐进演化 / 逐步演变",
+      "tag": "慢火微调 · 顺应环境",
+      "en_gloss": "To develop gradually over a long time from simple beginnings into a more complex form.",
+      "zh_gloss": "没有一夜推翻，而是在几十年甚至几百年里一点点适应、微调、长成新模样（evolution 进化/演变）。",
+      "when_to_use": "描述语言演变、城市制度顺应时代慢慢进化。",
+      "when_awkward": "昨晚地震三分钟把房子震塌（那是 collapse，不是 evolve）。",
+      "example": {
+        "en": "Over three centuries, the medieval market evolved into a financial hub.",
+        "zh": "历经三个世纪，那座中世纪集市逐步演变成了一座金融枢纽。"
+      }
+    },
+    {
+      "word": "reform",
+      "phonetic": "/rɪˈfɔːrm/",
+      "level": 2,
+      "zh": "改良 / 改革制度",
+      "tag": "人为修正 · 保留根基治积弊",
+      "en_gloss": "To deliberately improve a flawed law, institution, or system from within.",
+      "zh_gloss": "不是等它自然进化，也不是炸掉重来，而是政治家或改革派主动修补漏洞、改掉旧弊端（economic reform 经济改革）。",
+      "when_to_use": "税制改革、教育改革、议会制度改良。",
+      "when_awkward": "指一条河因为洪水自然改道。",
+      "example": {
+        "en": "City leaders moved to reform the outdated housing inspection system.",
+        "zh": "市政领导着手改革那套过时的房屋验收制度。"
+      }
+    },
+    {
+      "word": "transform",
+      "phonetic": "/trænsˈfɔːrm/",
+      "level": 2,
+      "zh": "彻底蜕变 / 脱胎换骨",
+      "tag": "剧烈重塑 · 面目一新",
+      "en_gloss": "To change completely in form, appearance, or character — unrecognizable from before.",
+      "zh_gloss": "变化幅度最大、最震撼的词：破旧的工业码头变成绿意盎然的滨水公园，蒸汽机彻底改写人类生产方式。",
+      "when_to_use": "强调“前后判若两物”的颠覆性改造或时代巨变。",
+      "when_awkward": "把办公室沙发往左边挪了半米。",
+      "example": {
+        "en": "High-speed rail transformed sleepy coastal towns within a single decade.",
+        "zh": "高铁在短短十年间让沉睡的海滨小镇彻底脱胎换骨。"
+      }
+    },
+    {
+      "word": "collapse",
+      "phonetic": "/kəˈlæps/",
+      "level": 2,
+      "zh": "崩塌 / 瓦解",
+      "tag": "系统失灵 · 轰然倒塌",
+      "en_gloss": "To break down suddenly and completely — whether a bridge, a dynasty, or a currency.",
+      "zh_gloss": "既指物理建筑物轰然倒塌，也是历史书里形容王朝、帝国或金融体系彻底瓦解的高频词。",
+      "when_to_use": "帝国瓦解、泡沫破灭崩盘、老桥坍塌。",
+      "when_awkward": "形容一场有序平稳的退休交接。",
+      "example": {
+        "en": "When silver prices plunged, the regional banking network collapsed.",
+        "zh": "当白银价格暴跌时，该地区的银行网络随之崩盘瓦解。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "event", "heritage"],
+    "SD": ["record-past", "remember-past"],
+    "FW": ["hist-prep", "hist-when"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "历史变迁的五种轨迹：轰然瓦解叫 collapse，稳固延续叫 endure，慢火演变叫 evolve，主动修补叫 reform，脱胎换骨叫 transform。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「瓦解衰退 ↔ 升级重塑」与「渐进自然 ↔ 剧烈/人为冲击」两个维度上，定位历史变迁的 5 个核心动词。",
+    "prompt_en": "Map historical change verbs across trajectory (collapse vs. transform) and pace/agency.",
+    "axes": {
+      "x_low_zh": "衰退 / 守旧 · Decline or Hold",
+      "x_high_zh": "升级 / 重塑 · Evolve & Renew",
+      "y_low_zh": "渐进顺应 · Gradual",
+      "y_high_zh": "剧烈 / 主动冲击 · Sharp Shift"
+    },
+    "template_en": "Over the next half-century, the old guild system began to {verb}.",
+    "template_zh": "在接下来的半个世纪里，古老的行会制度开始{zh_verb}。",
+    "points": [
+      { "word": "collapse", "past": "collapse", "zh_verb": "轰然瓦解崩塌", "x": 14, "y": 86, "tier": "micro", "note_zh": "系统性失灵：短时间内彻底垮掉。", "note_en": "Sudden, total breakdown of an order." },
+      { "word": "change", "past": "change", "zh_verb": "发生变化（通用）", "x": 46, "y": 46, "tier": "macro", "note_zh": "中性大词：可好可坏、可快可慢。", "note_en": "Neutral baseline for becoming different." },
+      { "word": "evolve", "past": "evolve", "zh_verb": "随着时代渐进演化", "x": 76, "y": 18, "tier": "micro", "note_zh": "慢工微调：顺应环境自然长出新形态。", "note_en": "Slow, organic adaptation over decades." },
+      { "word": "reform", "past": "reform", "zh_verb": "在内部主动推动改良", "x": 74, "y": 62, "tier": "micro", "note_zh": "人为修补：保留根基、主动改掉弊端。", "note_en": "Deliberate internal improvement of rules." },
+      { "word": "transform", "past": "transform", "zh_verb": "彻底蜕变重塑格局", "x": 92, "y": 88, "tier": "micro", "note_zh": "最大正向蜕变：从里到外焕然一新。", "note_en": "Complete, dramatic reinvention." }
+    ]
+  }
+}

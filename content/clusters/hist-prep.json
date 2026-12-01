@@ -1,0 +1,131 @@
+{
+  "id": "hist-prep",
+  "category": "FW",
+  "ru": "history",
+  "related_rus": ["language", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "in / during / by / since",
+    "phonetic": "/ɪn · ˈdʊrɪŋ · baɪ · sɪns/",
+    "zh": "历史时间轴四大介词骨架",
+    "en_gloss": "Four essential time prepositions in history: in the 1990s, during the war, by 1950, since 1980.",
+    "zh_gloss": "写历史背景或简历时间线最常混的四个词：**in** 接年份/世纪/年代（in the 1920s），**during** 接某场事件或时期名词（during the war），**by** 表示“最晚到某年为止已经……”，**since** 表示“从过去某点一直持续到今天”（配现在完成时！）。",
+    "example": {
+      "en": "Built in 1890, expanded during the 1930s, electrified by 1950, the station has served commuters since 1891.",
+      "zh": "这座车站建于 1890 年，三十年代扩建，到 1950 年已完成电气化，自 1891 年起一直服务着通勤者。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in (a year / decade / century)",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "in · 在某年/某年代/某世纪",
+      "tag": "in 1998 · in the 18th century",
+      "en_gloss": "Used for years, decades, centuries, and broad eras ('in 1969', 'in the Middle Ages').",
+      "zh_gloss": "只要时间大于“一天”（月、季、年、十年、世纪、朝代），一律用 **in**：in the 1980s（二十世纪八十年代）、in the Tang Dynasty。",
+      "when_to_use": "交代历史事件发生的具体年份或世纪。",
+      "when_awkward": "接具体某一天（具体日期如 May 4, 1919 必须用 on ✅）。",
+      "example": {
+        "en": "Public streetlamps powered by gas appeared in London in the early 1800s.",
+        "zh": "由煤气驱动的公共路灯于十九世纪初出现在伦敦。"
+      }
+    },
+    {
+      "word": "during",
+      "phonetic": "/ˈdʊrɪŋ/",
+      "level": 2,
+      "zh": "during · 在（某事件/时期）期间",
+      "tag": "必须接名词 · 绝不接句子",
+      "en_gloss": "Points to what happened within the span of a named period or event ('during the Renaissance').",
+      "zh_gloss": "后面必须接名词或名词短语（during the storm / during her tenure）；如果后面是一个完整句子（主语+动词），请切回 **while** ✅！",
+      "when_to_use": "说明某项发明诞生于某场战争或某个朝代期间。",
+      "when_awkward": "写成 during they were living there ❌（接句子要用 while ✅）。",
+      "example": {
+        "en": "Paper money circulated widely during the Song Dynasty.",
+        "zh": "纸币在宋代期间得到了广泛流通。"
+      }
+    },
+    {
+      "word": "by vs. since",
+      "phonetic": "/baɪ · sɪns/",
+      "level": 2,
+      "zh": "by（到某年为止已完成）vs since（自某年起持续至今）",
+      "tag": "历史时态分水岭 · 截止点 vs 起点",
+      "en_gloss": "'By 1950' marks a deadline already completed before 1950; 'since 1950' tracks an unbroken stretch up to now.",
+      "zh_gloss": "极易混：**by 1920** 指“到 1920 年底为止，这件事**已经**完成了”（常配过去完成时 had）；**since 1920** 指“从 1920 年**一直延续到今天**”（必须配现在完成时 has/have！）。",
+      "when_to_use": "总结某技术到某年已普及（by）、某传统延续至今（since）。",
+      "when_awkward": "用 since 接一段长度（持续十年用 for ten years ✅，不用 since ten years ❌）。",
+      "example": {
+        "en": "By 1970 most homes had radios, and the station has broadcast nonstop since 1925.",
+        "zh": "到 1970 年大多数家庭都有了收音机，而这家电台自 1925 年起就一直不间断广播至今。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "event", "heritage"],
+    "SD": ["record-past", "evolve", "remember-past"],
+    "FW": ["hist-when"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "历史时间轴四把尺：某年某世纪用 in，某事件期间用 during（不接句子），截止某年已完成用 by，从过去延续至今用 since。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动历史时间介词开关，看同一个历史节点在「年份定位（in）」「时期之中（during）」「截止完成（by）」和「延续至今（since）」之间如何切换时态与画面。",
+    "prompt_en": "Flip between 'in', 'during', 'by', and 'since' to lock in historical timelines and verb tenses.",
+    "scenarios": [
+      {
+        "ru": "history",
+        "ru_zh": "历史时间轴 · 四大介词与时态",
+        "clause_a_en": "Choose the time preposition that matches the historical claim:",
+        "clause_a_zh": "看清你要表达的是哪一种时间坐标，选对介词与时态：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "macro",
+            "clause_b_en": "The city's first public subway line opened in 1904.",
+            "clause_b_zh": "这座城市的第一条公共地铁线路于 1904 年开通（年份用 in）。",
+            "tilt": -40,
+            "relation_zh": "时间坐标点（in + 年份/世纪）",
+            "relation_en": "Year or Century",
+            "nuance_zh": "定位大时间块（月、年、年代、世纪）的首选。",
+            "nuance_en": "Standard marker for years, decades, and centuries."
+          },
+          {
+            "word": "during",
+            "tier": "micro",
+            "clause_b_en": "Thousands of bridges were rebuilt during the post-war decade.",
+            "clause_b_zh": "战后十年期间，成千上万座桥梁得以重建（接名词短语）。",
+            "tilt": -10,
+            "relation_zh": "历史时期之中（during + 名词）",
+            "relation_en": "Inside a Named Era",
+            "nuance_zh": "记住铁律：during 后面只接名词，绝不接主谓句子。",
+            "nuance_en": "Always takes a noun phrase — use 'while' before a clause."
+          },
+          {
+            "word": "by",
+            "tier": "micro",
+            "clause_b_en": "By 1960, electric streetcars had replaced horse-drawn wagons.",
+            "clause_b_zh": "到 1960 年为止，电动有轨电车已经取代了马拉货车（截止完成）。",
+            "tilt": 25,
+            "relation_zh": "截止节点已达成（by + 过去年份）",
+            "relation_en": "Completed Before",
+            "nuance_zh": "强调“不晚于那个时间点，变化已经发生完毕”。",
+            "nuance_en": "Marks a milestone already achieved by that year."
+          },
+          {
+            "word": "since",
+            "tier": "micro",
+            "clause_b_en": "The clock tower has chimed every hour without fail since 1885.",
+            "clause_b_zh": "这座钟楼自 1885 年以来每小时都会准时敲响至今（配现在完成时）。",
+            "tilt": 55,
+            "relation_zh": "过去起点延续至今（since + 现在完成时）",
+            "relation_en": "Unbroken to Present",
+            "nuance_zh": "看到 since + 过去时间点，主句立刻切到 has/have done。",
+            "nuance_en": "Anchors an unbroken timeline straight into today."
+          }
+        ]
+      }
+    ]
+  }
+}

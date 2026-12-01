@@ -1,0 +1,107 @@
+{
+  "id": "remember-past",
+  "category": "SD",
+  "ru": "history",
+  "related_rus": ["mind", "media"],
+  "status": "evergreen",
+  "macro": {
+    "word": "remember",
+    "phonetic": "/rɪˈmembər/",
+    "zh": "记住 / 铭记（大词 · 历史记忆锚点）",
+    "en_gloss": "The everyday verb for keeping past events or people in mind — neutral in tone.",
+    "zh_gloss": "谈论历史记忆最通用的“记住”大词；但在史书和公共讨论中，人们还会重新审视（revisit）、致敬（honor）、歪曲（distort）甚至抹去（erase）过去。",
+    "example": {
+      "en": "Older residents still remember the night the wooden bridge caught fire.",
+      "zh": "老居民们至今仍记得木桥起火的那一晚。"
+    }
+  },
+  "micros": [
+    {
+      "word": "revisit",
+      "phonetic": "/ˌriːˈvɪzɪt/",
+      "level": 2,
+      "zh": "重访 / 重新审视（历史旧案）",
+      "tag": "带着新视角 · 再次翻看",
+      "en_gloss": "To return to a past event, law, or topic with fresh evidence or a new perspective.",
+      "zh_gloss": "不只是实地重游老地方，在史学和新闻里常指“多年后带着新档案重新翻出来审视一遍”（revisit history）。",
+      "when_to_use": "史学家根据新解密档案重估历史人物、团队复盘旧决策。",
+      "when_awkward": "把昨天刚发生还没过去的新闻说成 revisit。",
+      "example": {
+        "en": "A new biography revisits the forgotten role of female codebreakers.",
+        "zh": "一部新传记重新审视了女性密码破译员被遗忘的贡献。"
+      }
+    },
+    {
+      "word": "honor",
+      "phonetic": "/ˈɑːnər/",
+      "level": 2,
+      "zh": "致敬 / 缅怀礼赞",
+      "tag": "带着敬意 · 公开表彰铭记",
+      "en_gloss": "To show deep public respect for someone's courage, sacrifice, or lasting contribution.",
+      "zh_gloss": "用广场命名、纪念日或勋章公开表达对先辈或英雄的敬意（honor the pioneers 向开拓者致敬）。",
+      "when_to_use": "街道以科学家名字命名致敬、节日缅怀先烈。",
+      "when_awkward": "用 honor 形容记住某个反派的恶行（反派不能 honor）。",
+      "example": {
+        "en": "The botanical garden named its new glasshouse to honor the chief botanist.",
+        "zh": "植物园以首席植物学家的名字命名新建的玻璃温室，以示致敬。"
+      }
+    },
+    {
+      "word": "distort",
+      "phonetic": "/dɪˈstɔːrt/",
+      "level": 3,
+      "zh": "歪曲 / 篡改（历史事实）",
+      "tag": "添油加醋 · 扭曲真相",
+      "en_gloss": "To twist facts, quotes, or historical accounts out of shape to serve a biased story.",
+      "zh_gloss": "不是彻底忘掉，而是为了特定立场故意把本来面貌拧歪、断章取义（distort the truth 歪曲真相）。",
+      "when_to_use": "批评片面教材或宣传片歪曲历史细节、声音失真（audio distortion）。",
+      "when_awkward": "自己因为年纪大了不小心记错了一个年份（那是 misremember）。",
+      "example": {
+        "en": "Selective editing can easily distort what witnesses actually said.",
+        "zh": "选择性剪辑很容易歪曲目击者当时真正说过的话。"
+      }
+    },
+    {
+      "word": "erase",
+      "phonetic": "/ɪˈreɪs/",
+      "level": 2,
+      "zh": "抹去 / 从记录中清除",
+      "tag": "彻底消音 · 历史失忆",
+      "en_gloss": "To wipe out all trace or mention of a person, culture, or event from official memory.",
+      "zh_gloss": "像拿橡皮擦把名字和照片从档案里硬生生擦掉，让后代以为那段历史从未存在过。",
+      "when_to_use": "警示拆除古迹或删改档案会抹去城市记忆。",
+      "when_awkward": "仅仅是礼貌地删掉邮件草稿里多余的一句话。",
+      "example": {
+        "en": "Tearing down every old street sign risks erasing the neighborhood's past.",
+        "zh": "拆掉所有老路牌可能会抹去这片街区的过往记忆。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "event", "heritage"],
+    "SD": ["record-past", "evolve"],
+    "FW": ["hist-prep", "hist-when"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "对待历史记忆的五种态度：庄重致敬是 honor，客观重新审视是 revisit，普通记住是 remember，故意拧歪是 distort，彻底抹掉是 erase。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「抹杀/歪曲 ↔ 忠实/致敬」与「平淡/局部 ↔ 刻意重塑/庄重」坐标上，定位对待历史记忆的 5 个动词。",
+    "prompt_en": "Map historical-memory verbs across fidelity (erase/distort vs. honor) and intensity.",
+    "axes": {
+      "x_low_zh": "抹除 / 歪曲 · Erase & Twist",
+      "x_high_zh": "审视 / 致敬 · Revisit & Honor",
+      "y_low_zh": "日常 / 中性 · Everyday",
+      "y_high_zh": "刻意 / 庄重 · Deliberate"
+    },
+    "template_en": "Decades later, textbooks and speeches would {verb} that winter.",
+    "template_zh": "几十年后，教科书和演讲会{zh_verb}那个冬天。",
+    "points": [
+      { "word": "erase", "past": "erase", "zh_verb": "把关于它的记录彻底抹去", "x": 12, "y": 86, "tier": "micro", "note_zh": "归零消音：假装那段历史从未发生。", "note_en": "Wipes out all official trace of the past." },
+      { "word": "distort", "past": "distort", "zh_verb": "为了立场刻意歪曲真相", "x": 24, "y": 46, "tier": "micro", "note_zh": "扭曲变形：保留外壳却改写因果与细节。", "note_en": "Twists real facts into a biased shape." },
+      { "word": "remember", "past": "remember", "zh_verb": "平实地记住（通用）", "x": 54, "y": 24, "tier": "macro", "note_zh": "中性基准：只是没忘掉。", "note_en": "Neutral baseline for keeping something in mind." },
+      { "word": "revisit", "past": "revisit", "zh_verb": "带着新史料重新审视", "x": 78, "y": 58, "tier": "micro", "note_zh": "求真复盘：用新视角再次打量过去。", "note_en": "Re-examines the past with fresh perspective." },
+      { "word": "honor", "past": "honor", "zh_verb": "以敬意庄重纪念致敬", "x": 90, "y": 90, "tier": "micro", "note_zh": "最高敬意：公开铭记与礼赞先辈贡献。", "note_en": "Deep public respect and solemn tribute." }
+    ]
+  }
+}

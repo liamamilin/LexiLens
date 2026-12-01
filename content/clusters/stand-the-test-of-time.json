@@ -1,0 +1,172 @@
+{
+  "id": "stand-the-test-of-time",
+  "category": "Others",
+  "ru": "history",
+  "related_rus": ["culture-arts", "values"],
+  "status": "evergreen",
+  "macro": {
+    "word": "in the past",
+    "phonetic": "/ɪn ðə pæst/",
+    "zh": "在过去（大词 · 历史评判锚点）",
+    "en_gloss": "The simple fallback phrase for talking about earlier times — neutral, though plain in essays or discussions.",
+    "zh_gloss": "聊历史规律、事后诸葛亮、超前发明或经典作品时，光说 in the past 太干；下面四个金句习语在阅读和写作里极有分量。",
+    "example": {
+      "en": "In the past, letters took weeks to cross the ocean.",
+      "zh": "在过去，一封信跨越大洋需要几周时间。"
+    }
+  },
+  "micros": [
+    {
+      "word": "stand the test of time",
+      "phonetic": "/stænd ðə test əv taɪm/",
+      "level": 2,
+      "zh": "经受住时间的考验",
+      "tag": "最高赞誉 · 大浪淘沙留下来",
+      "en_gloss": "To remain useful, admired, or true across decades or centuries without going out of style.",
+      "zh_gloss": "夸一座石桥、一本书、一套软件架构或一句格言“历经几十年依然不过时、越看越经典”的满分金句！",
+      "when_to_use": "赞美经久不衰的经典作品、百年老建筑或历久弥新的好设计。",
+      "when_awkward": "夸一款昨天刚上线、还没经过任何用户验证的新产品。",
+      "example": {
+        "en": "Clear, simple design principles always stand the test of time.",
+        "zh": "清晰简洁的设计原则总能经受住时间的考验。"
+      }
+    },
+    {
+      "word": "in hindsight",
+      "phonetic": "/ɪn ˈhaɪndsaɪt/",
+      "level": 2,
+      "zh": "事后看来 / 回头看",
+      "tag": "复盘金句 · 事后诸葛亮",
+      "en_gloss": "Understanding what you should have done only after an event has already happened.",
+      "zh_gloss": "做项目复盘或读历史时最常用的一句叹息：**In hindsight, the warning signs were obvious**（事后回头看，当时的预警信号其实很明显）。",
+      "when_to_use": "复盘失误原因、反思当年没看清的趋势（hindsight is 20/20 事后诸葛亮总是看得最清）。",
+      "when_awkward": "预测明年还没发生的事情（预测未来用 looking ahead）。",
+      "example": {
+        "en": "In hindsight, tearing down the downtown tramway in the 1950s was a mistake.",
+        "zh": "事后看来，上世纪五十年代拆除市中心有轨电车是个错误。"
+      }
+    },
+    {
+      "word": "ahead of its time",
+      "phonetic": "/əˈhed əv ɪts taɪm/",
+      "level": 2,
+      "zh": "超越时代 / 生得太早",
+      "tag": "先锋先驱 · 当年被低估",
+      "en_gloss": "Too advanced or visionary for people of its own era to appreciate right away.",
+      "zh_gloss": "形容某位发明家、电影或城市规划“太超前了，当年大家没看懂，二十年后才发现他是对的”。",
+      "when_to_use": "评价当年票房惨败后来封神的科幻片、超前时代的发明家。",
+      "when_awkward": "形容一套已经落后于行业十年的老旧流程。",
+      "example": {
+        "en": "Her 1972 electric-bike prototype was twenty years ahead of its time.",
+        "zh": "她 1972 年设计的电动自行车原型领先了整整二十年。"
+      }
+    },
+    {
+      "word": "a thing of the past",
+      "phonetic": "/ə θɪŋ əv ðə pæst/",
+      "level": 2,
+      "zh": "成为历史 / 早已过时淘汰",
+      "tag": "旧事物谢幕 · 告别昨天",
+      "en_gloss": "Something that no longer happens or exists because newer ways have replaced it.",
+      "zh_gloss": "软盘、公用电话亭、排长队手写挂号单——如今已经彻底退出舞台，“成为过去式了”（become a thing of the past）。",
+      "when_to_use": "感叹某项旧技术或繁琐旧规矩终于成为历史。",
+      "when_awkward": "形容今天依然每天都在发生的新热点。",
+      "example": {
+        "en": "Paper bus punch cards are nearly a thing of the past in most cities.",
+        "zh": "在大多数城市，纸质公交打孔票几乎已经成为历史。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "event", "heritage"],
+    "SD": ["record-past", "evolve", "remember-past"],
+    "FW": ["hist-prep", "hist-when"],
+    "Others": ["yes", "by-the-book"],
+    "notes_zh": "历史视角的四大点睛习语：历久弥新叫 stand the test of time，事后复盘叫 in hindsight，超前领先叫 ahead of its time，彻底淘汰叫 a thing of the past。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同历史评价视角，把平淡的 in the past 换成画龙点睛的英文金句。",
+    "prompt_en": "Switch historical perspectives to replace plain 'in the past' with vivid idioms about time.",
+    "base_intent_zh": "核心意图：从时间纵深评价事物或决策",
+    "base_intent_en": "Core Intent: Judging things across time",
+    "meters": {
+      "a_zh": "历久弥新度 Enduring Value",
+      "a_en": "Enduring Value",
+      "b_zh": "时间张力 Temporal Contrast",
+      "b_en": "Temporal Contrast"
+    },
+    "channels": [
+      {
+        "id": "past",
+        "label_zh": "基准 · 泛指过去",
+        "label_en": "In the Past",
+        "word": "in the past",
+        "tier": "macro",
+        "warmth": 45,
+        "formality": 20,
+        "prompt_q_en": "Angle: Plain historical contrast",
+        "reply_en": "In the past, travelers relied on paper fold-out maps on every road trip.",
+        "reply_zh": "在过去，自驾旅行的人每次出门都得靠纸质折叠地图。",
+        "tip_zh": "平稳客观，适合引出简单的古今对比。",
+        "tip_en": "Plain, neutral contrast with earlier times."
+      },
+      {
+        "id": "thing-past",
+        "label_zh": "谢幕 · 成为历史",
+        "label_en": "Thing of the Past",
+        "word": "a thing of the past",
+        "tier": "micro",
+        "warmth": 15,
+        "formality": 75,
+        "prompt_q_en": "Angle: Outdated tech retiring",
+        "reply_en": "Coin-operated payphones on street corners have become a thing of the past.",
+        "reply_zh": "街角投币公用电话亭已经成为历史。",
+        "tip_zh": "宣告某事物已经完成使命、退出历史舞台。",
+        "tip_en": "Marks an old habit or tool as completely replaced."
+      },
+      {
+        "id": "hindsight",
+        "label_zh": "复盘 · 事后看来",
+        "label_en": "In Hindsight",
+        "word": "in hindsight",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 88,
+        "prompt_q_en": "Angle: Post-mortem reflection",
+        "reply_en": "In hindsight, keeping the narrow stone canal open would have prevented flooding.",
+        "reply_zh": "事后看来，当年保留那条窄石渠原本可以避免内涝。",
+        "tip_zh": "最强复盘视角：站在今天回头看清当年的盲区。",
+        "tip_en": "Reflective wisdom looking back with full clarity."
+      },
+      {
+        "id": "ahead",
+        "label_zh": "超前 · 领先时代",
+        "label_en": "Ahead of Its Time",
+        "word": "ahead of its time",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 92,
+        "prompt_q_en": "Angle: Underrated pioneer",
+        "reply_en": "That 1968 solar house design was decades ahead of its time.",
+        "reply_zh": "那座 1968 年的太阳能住宅设计领先了那个时代几十年。",
+        "tip_zh": "致敬超前眼光：当年小众，后来成为主流。",
+        "tip_en": "Celebrates visionary ideas born too early for their era."
+      },
+      {
+        "id": "test-time",
+        "label_zh": "经典 · 经受时间考验",
+        "label_en": "Test of Time",
+        "word": "stand the test of time",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 85,
+        "prompt_q_en": "Angle: Timeless classic",
+        "reply_en": "Well-proportioned brick libraries stand the test of time across centuries.",
+        "reply_zh": "比例匀称的砖砌图书馆历经数个世纪依然经受住了时间的考验。",
+        "tip_zh": "最高历史赞誉：大浪淘沙后依然熠熠生辉。",
+        "tip_en": "Highest praise — enduring relevance across generations."
+      }
+    ]
+  }
+}
