@@ -94,7 +94,7 @@
   ],
   "links": {
     "RU": ["face", "word"],
-    "SD": ["breathe", "look"],
+    "SD": ["hear", "breathe", "look"],
     "Others": ["ouch", "well"],
     "notes_zh": "和 face、breathe 紧密联动：按「音量大小」×「清晰/克制度」一分，whisper / mumble / mutter / blurt / shout 的声音立刻在耳边响起来。"
   },

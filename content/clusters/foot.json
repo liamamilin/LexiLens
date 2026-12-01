@@ -111,8 +111,8 @@
         "naturalness": "natural",
         "scene_zh": "步行、站立、鞋码与日常移动",
         "scene_en": "Everyday walking, standing, and footwear",
-        "sentence_en": "My feet were sore after walking twenty thousand steps.",
-        "sentence_zh": "走了两万步之后，我的脚酸得不行。",
+        "sentence_en": "My right foot was sore after walking twenty thousand steps.",
+        "sentence_zh": "走了两万步之后，我的右脚酸得不行。",
         "insight_zh": "最自然的生活锚点词，记住复数是不规则的 feet。",
         "insight_en": "Natural everyday anchor (irregular plural: feet)."
       },

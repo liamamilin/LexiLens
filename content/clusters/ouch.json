@@ -79,8 +79,8 @@
   ],
   "links": {
     "RU": ["hand", "face", "pain"],
-    "SD": ["touch", "breathe"],
-    "Others": ["yes", "well"],
+    "SD": ["touch", "breathe", "hear"],
+    "Others": ["excuse-me", "yes", "well"],
     "notes_zh": "美剧和日常口语最地道的“身体本能拟声词”：痛喊 ouch、好险喊 phew、惊呼喊 whoa、嫌弃喊 ugh、替人捏汗喊 yikes。"
   },
   "toy": {

@@ -10,6 +10,23 @@ export function renderLogicSwitch(container, cluster, langMode) {
     const sc = scenarios[scenarioIdx];
     const sw = sc.switches[switchIdx] || sc.switches[0];
     const angle = Math.max(-16, Math.min(16, (sw.tilt / 100) * 18));
+    const isStandalone = sc.clause_a_en.trim().endsWith(':');
+    const joiner = sc.join !== undefined ? sc.join : cluster.id === 'but' ? ', ' : ' ';
+
+    const highlightHinge = (sentence, word) => {
+      const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp(`\\b(${escaped})\\b`, 'i');
+      return re.test(sentence)
+        ? sentence.replace(re, '<span class="scale-hinge">$1</span>')
+        : `<span class="scale-hinge">${word}</span> ${sentence}`;
+    };
+
+    const sentenceHtml = isStandalone
+      ? `<p class="zoom-sentence-zh" style="margin:0 0 8px;">${isEnOnly ? sc.clause_a_en : sc.clause_a_zh}</p>
+         <p class="scale-sentence">${highlightHinge(sw.clause_b_en, sw.word)}</p>`
+      : `<p class="scale-sentence">
+           <span>${sc.clause_a_en}${joiner}</span><span class="scale-hinge">${sw.word}</span> <span>${sw.clause_b_en}</span>
+         </p>`;
 
     container.innerHTML = `
       <div class="toy-panel-head">
@@ -31,12 +48,8 @@ export function renderLogicSwitch(container, cluster, langMode) {
       </div>
 
       <div class="scale-stage">
-        <p class="scale-sentence">
-          <span>${sc.clause_a_en},</span>
-          <span class="scale-hinge">${sw.word}</span>
-          <span>${sw.clause_b_en}</span>
-        </p>
-        ${isEnOnly ? '' : `<p class="scale-zh">${sc.clause_a_zh}，${sw.clause_b_zh}</p>`}
+        ${sentenceHtml}
+        ${isEnOnly ? '' : `<p class="scale-zh">${isStandalone ? sw.clause_b_zh : `${sc.clause_a_zh}${cluster.id === 'but' ? '，' : ''}${sw.clause_b_zh}`}</p>`}
 
         <div class="scale-svg-wrap">
           <svg viewBox="0 0 360 110" width="320" height="98" aria-label="逻辑重心天平">

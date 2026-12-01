@@ -99,8 +99,8 @@
       { "word": "tune out", "past": "tuned out", "zh_verb": "自动屏蔽过滤掉了", "x": 76, "y": 14, "tier": "micro", "note_zh": "主动把大脑频道切走，任凭声音当背景音。", "note_en": "Actively blocking out noise or chatter." },
       { "word": "hear", "past": "heard", "zh_verb": "自然听见了", "x": 38, "y": 44, "tier": "macro", "note_zh": "原点大词：声音传进耳朵，不强调是否刻意。", "note_en": "Neutral macro anchor for sound reaching your ears." },
       { "word": "overhear", "past": "overheard", "zh_verb": "无意间恰好听到了", "x": 16, "y": 72, "tier": "micro", "note_zh": "被动撞见别人的私下对话，毫无偷听意图。", "note_en": "Accidental catch of a nearby private chat." },
-      { "word": "listen", "past": "listened closely to", "zh_verb": "全神贯注倾听了", "x": 82, "y": 78, "tier": "micro", "note_zh": "光明正大、主动投入注意力的认真倾听。", "note_en": "Open, deliberate, attentive listening." },
-      { "word": "eavesdrop", "past": "eavesdropped on", "zh_verb": "偷偷摸摸竖耳偷听了", "x": 90, "y": 92, "tier": "micro", "note_zh": "刻意且隐蔽地偷听不该自己听的私密对话。", "note_en": "Secret, intentional spying on a private talk." }
+      { "word": "listen", "past": "listened closely to", "zh_verb": "全神贯注倾听了", "x": 76, "y": 72, "tier": "micro", "note_zh": "光明正大、主动投入注意力的认真倾听。", "note_en": "Open, deliberate, attentive listening." },
+      { "word": "eavesdrop", "past": "eavesdropped on", "zh_verb": "偷偷摸摸竖耳偷听了", "x": 92, "y": 92, "tier": "micro", "note_zh": "刻意且隐蔽地偷听不该自己听的私密对话。", "note_en": "Secret, intentional spying on a private talk." }
     ]
   }
 }

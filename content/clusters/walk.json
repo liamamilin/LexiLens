@@ -108,10 +108,10 @@
     }
   ],
   "links": {
-    "RU": ["hand", "face", "road"],
+    "RU": ["hand", "face", "foot", "road"],
     "SD": ["look", "touch", "breathe"],
-    "FW": ["but"],
-    "Others": ["ouch"],
+    "FW": ["but", "through"],
+    "Others": ["ouch", "excuse-me"],
     "notes_zh": "所有步行小词都以 walk 为原点，同时联动视觉（look）、触碰（touch）和呼吸节奏（breathe）。"
   },
   "toy": {
@@ -131,8 +131,8 @@
       { "word": "stroll", "past": "strolled", "zh_verb": "慢悠悠地散步", "x": 24, "y": 38, "tier": "micro", "note_zh": "放松、不赶时间，享受当下的节奏。", "note_en": "Unhurried, relaxed, soaking in the moment." },
       { "word": "tiptoe", "past": "tiptoed", "zh_verb": "踮着脚悄悄地", "x": 22, "y": 82, "tier": "micro", "note_zh": "速度很慢，但每一步都高度刻意、生怕出声。", "note_en": "Very slow, yet hyper-controlled and quiet." },
       { "word": "walk", "past": "walked", "zh_verb": "平常地走", "x": 50, "y": 50, "tier": "macro", "note_zh": "原点大词：中性、无额外色彩，兜底首选。", "note_en": "The neutral macro origin — zero extra spin." },
-      { "word": "stride", "past": "strode", "zh_verb": "迈着大步自信地", "x": 76, "y": 72, "tier": "micro", "note_zh": "步幅大、节奏快、气场舒展自信。", "note_en": "Long, brisk, confident steps." },
-      { "word": "march", "past": "marched", "zh_verb": "大步流星、气势十足地", "x": 82, "y": 88, "tier": "micro", "note_zh": "最快且最具压迫感或决心，常带情绪。", "note_en": "Fast, rigid, and loaded with determination or anger." },
+      { "word": "stride", "past": "strode", "zh_verb": "迈着大步自信地", "x": 72, "y": 68, "tier": "micro", "note_zh": "步幅大、节奏快、气场舒展自信。", "note_en": "Long, brisk, confident steps." },
+      { "word": "march", "past": "marched", "zh_verb": "大步流星、气势十足地", "x": 86, "y": 90, "tier": "micro", "note_zh": "最快且最具压迫感或决心，常带情绪。", "note_en": "Fast, rigid, and loaded with determination or anger." },
       { "word": "dash", "past": "dashed", "zh_verb": "急匆匆猛冲着", "x": 90, "y": 32, "tier": "micro", "note_zh": "极快但有点仓促慌张，像在赶时间或躲雨。", "note_en": "Sudden burst of speed, slightly frantic." }
     ]
   }

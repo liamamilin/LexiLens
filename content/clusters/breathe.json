@@ -78,7 +78,7 @@
     }
   ],
   "links": {
-    "RU": ["face", "pain"],
+    "RU": ["face", "heart", "pain"],
     "SD": ["walk", "look"],
     "Others": ["ouch"],
     "notes_zh": "呼吸动作和情绪、体能强绑定：用「吸/呼速度」×「放松还是应激」就能 2 分钟把 sigh / exhale / gasp / pant 全装进直觉。"
