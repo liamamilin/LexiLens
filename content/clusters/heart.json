@@ -1,0 +1,144 @@
+{
+  "id": "heart",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["health", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "heart",
+    "phonetic": "/hɑːrt/",
+    "zh": "心脏（大词 · 生命与情感锚点）",
+    "en_gloss": "The muscular organ pumping blood through the body — also the universal metaphor for courage and feeling.",
+    "zh_gloss": "人体内脏与情感表达双重高频大词：心跳加速、心率（heart rate）、由衷感谢（from the bottom of my heart）全靠它兜住。",
+    "example": {
+      "en": "My heart started racing right before I stepped onto the stage.",
+      "zh": "走上舞台前那一刻，我的心跳瞬间加速。"
+    }
+  },
+  "micros": [
+    {
+      "word": "pulse",
+      "phonetic": "/pʌls/",
+      "level": 2,
+      "zh": "脉搏 / 跳动节律",
+      "tag": "手腕颈侧可摸到 · 也指时代脉搏",
+      "en_gloss": "The rhythmic throb of blood felt at the wrist or neck with every heartbeat.",
+      "zh_gloss": "医生搭在手腕上数的“脉搏”（check one's pulse），也常引申为“把握行业/城市脉搏（keep a finger on the pulse）”。",
+      "when_to_use": "运动测脉搏、紧张感描写、比喻紧跟趋势。",
+      "when_awkward": "指胸腔里的整个心脏器官本身。",
+      "example": {
+        "en": "She pressed two fingers to her wrist to check her pulse after the sprint.",
+        "zh": "冲刺跑完后，她用两根手指按在手腕上测了测脉搏。"
+      }
+    },
+    {
+      "word": "heartbeat",
+      "phonetic": "/ˈhɑːrtbiːt/",
+      "level": 2,
+      "zh": "一次心跳（也指“一瞬间”）",
+      "tag": "单次搏动 · in a heartbeat 毫不犹豫",
+      "en_gloss": "One single contraction of the heart — and a favorite idiom for 'instantly'.",
+      "zh_gloss": "不仅指听诊器里的噗通一声，英语口语里超高频习语 in a heartbeat 表示“毫不犹豫、一秒答应”。",
+      "when_to_use": "听见自己剧烈心跳、表达“我会毫不犹豫答应（I'd do it again in a heartbeat）”。",
+      "when_awkward": "指血管或血液本身。",
+      "example": {
+        "en": "If they offered me that studio role again, I'd say yes in a heartbeat.",
+        "zh": "如果他们再给我一次那个工作室的机会，我会毫不犹豫立刻答应。"
+      }
+    },
+    {
+      "word": "artery",
+      "phonetic": "/ˈɑːrtəri/",
+      "level": 3,
+      "zh": "动脉（也指城市交通大动脉）",
+      "tag": "医学解剖 + 城市基建高频隐喻",
+      "en_gloss": "A major blood vessel carrying oxygen-rich blood away from the heart — or a main transit route.",
+      "zh_gloss": "把含氧血从心脏泵向全身的主血管（对应回流血管 vein 静脉）；在城市规划里也常比喻“交通大动脉（main traffic artery）”。",
+      "when_to_use": "心血管健康科普、城市主干道隐喻。",
+      "when_awkward": "日常说“抽血打针找血管”（抽血扎的通常是静脉 vein）。",
+      "example": {
+        "en": "Regular brisk walking helps keep your arteries healthy and flexible.",
+        "zh": "规律快走有助于保持动脉健康有弹性。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["bone", "muscle", "pain"],
+    "SD": ["breathe", "tired"],
+    "FW": ["through"],
+    "notes_zh": "补齐身体内部循环系统：从胸腔（chest）→ 心脏（heart）→ 脉搏（pulse）→ 动脉血管（artery），兼顾医学与高频习语。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "滑动听诊器焦距，从整个「胸腔」拉近到「心脏」，再精准锁定「脉搏」与「动脉血管」。",
+    "prompt_en": "Zoom the stethoscope lens from 'chest' to 'heart', then sharpen onto 'pulse' and 'artery'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "chest",
+        "zh": "胸腔 / 胸口（外部广角）",
+        "zoom": "0.5× 胸廓广角",
+        "naturalness": "broad",
+        "scene_zh": "胸闷、深吸一口气、抱在胸前",
+        "scene_en": "Overall upper torso and breathing space",
+        "sentence_en": "He took a deep breath as the tightness in his chest eased.",
+        "sentence_zh": "随着胸口发紧的感觉缓解，他深深吸了一口气。",
+        "insight_zh": "外部和整体胸廓视角，涵盖心肺共同区域。",
+        "insight_en": "External upper-torso view covering heart and lungs together."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "heart",
+        "zh": "心脏（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "心率、紧张心跳、以及所有真情与勇气隐喻",
+        "scene_en": "Everyday anchor for both physiology and emotion",
+        "sentence_en": "My heart pounded as we waited for the final score.",
+        "sentence_zh": "等最终分数揭晓时，我的心怦怦直跳。",
+        "insight_zh": "最自然、最有力量的核心锚点词。",
+        "insight_en": "Universal anchor for life and feeling."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "pulse",
+        "zh": "脉搏（可触摸节律小词）",
+        "zoom": "3× 节律特写",
+        "naturalness": "sharp",
+        "scene_zh": "搭手腕测心率、紧张到太阳穴突突跳、紧跟时代脉搏",
+        "scene_en": "Measurable rhythmic beat at wrist or neck",
+        "sentence_en": "Her pulse steadied after two minutes of slow exhaling.",
+        "sentence_zh": "缓缓呼气两分钟后，她的脉搏平稳了下来。",
+        "insight_zh": "聚焦到“一下一下可测量的节律感”，写紧张和运动恢复极传神。",
+        "insight_en": "Focuses on the tangible, countable rhythm."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "artery",
+        "zh": "动脉（血管显微级）",
+        "zoom": "10× 血管特写",
+        "naturalness": "sharp",
+        "scene_zh": "心血管医学、以及比喻城市交通大动脉",
+        "scene_en": "Major outbound blood vessel or city transit spine",
+        "sentence_en": "The coastal highway serves as the region's main economic artery.",
+        "sentence_zh": "这条滨海高速是该地区最主要的经济大动脉。",
+        "insight_zh": "专业解剖词，但“大动脉”这个隐喻在新闻和商业里极其好用。",
+        "insight_en": "Clinical in medicine, vivid metaphor in urban and economic writing."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：跑完步后你把手指按在手腕上，感受一跳一跳的节律有没有慢下来，用哪个词最准？",
+        "scenario_en": "Scenario 1: After a run, you press two fingers to your wrist to feel if your beat is slowing down.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准命中！手腕和颈侧摸到的跳动节律就是 pulse。",
+        "feedback_ok_en": "Spot on! What you feel at the wrist is your 'pulse'.",
+        "feedback_miss_zh": "再调调焦距：找专门指“手腕上能摸到的跳动节律”的小词。"
+      }
+    ]
+  }
+}

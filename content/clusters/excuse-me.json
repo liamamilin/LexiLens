@@ -1,0 +1,171 @@
+{
+  "id": "excuse-me",
+  "category": "Others",
+  "ru": "body",
+  "related_rus": ["relationships", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "excuse me",
+    "phonetic": "/ɪkˈskjuːz miː/",
+    "zh": "借过 / 不好意思（大词 · 身体社交缓冲）",
+    "en_gloss": "The polite all-purpose social cushion when navigating physical space, coughing, or interrupting.",
+    "zh_gloss": "在拥挤人群里借过、不小心轻碰到别人、或者忍不住咳嗽/打嗝时最万能的礼貌兜底表达。",
+    "example": {
+      "en": "Excuse me, could I squeeze past to get off at the next stop?",
+      "zh": "不好意思借过一下，我下一站要下车。"
+    }
+  },
+  "micros": [
+    {
+      "word": "my bad",
+      "phonetic": "/maɪ bæd/",
+      "level": 2,
+      "zh": "我的错 / 不好意思撞到你了",
+      "tag": "轻松口语 · 不小心轻撞或踩脚",
+      "en_gloss": "Casual, friendly way to own a small clumsy mistake right away.",
+      "zh_gloss": "比 I apologize 轻快自然得多：转身不小心碰洒水、电梯里轻踩到别人鞋尖，笑着一句 Oh, my bad! 瞬间化解尴尬。",
+      "when_to_use": "熟人或同龄人之间小磕小碰、递错东西。",
+      "when_awkward": "造成严重伤害或非常正式严肃的道歉场合。",
+      "example": {
+        "en": "Oh, my bad! I didn't see your backpack on the floor.",
+        "zh": "哎呀我的错！我没看见你放在地上的背包。"
+      }
+    },
+    {
+      "word": "coming through",
+      "phonetic": "/ˈkʌmɪŋ θruː/",
+      "level": 2,
+      "zh": "借过借过 / 端着热汤请让让",
+      "tag": "行动中预警 · 搬重物或端热饮",
+      "en_gloss": "Brisk, practical heads-up when carrying something bulky or hot through a crowd.",
+      "zh_gloss": "手里端着滚烫咖啡、推着行李车或搬大箱子穿过人群时，比 excuse me 更有紧迫预警感！",
+      "when_to_use": "端热汤、推机场行李车、骑车或搬箱子穿过窄道。",
+      "when_awkward": "在安静走廊礼貌请一位长辈让一下路。",
+      "example": {
+        "en": "Hot soup, coming through — watch your elbows!",
+        "zh": "热汤来啦，借过一下——小心胳膊肘！"
+      }
+    },
+    {
+      "word": "pardon me",
+      "phonetic": "/ˈpɑːrdən miː/",
+      "level": 2,
+      "zh": "失礼了 / 请原谅（更雅致礼貌）",
+      "tag": "体面正式 · 打嗝/咳嗽或轻撞长辈",
+      "en_gloss": "A slightly more formal, courteous cousin of 'excuse me' for bodily slips or polite exits.",
+      "zh_gloss": "比 excuse me 更斯文优雅一点：餐桌上不小心咳嗽、轻碰到陌生人，或者没听清请对方重复一遍。",
+      "when_to_use": "正式晚宴、面对陌生长辈、体面化解身体小尴尬。",
+      "when_awkward": "球场上撞到哥们（太文绉绉了）。",
+      "example": {
+        "en": "Pardon me — I didn't mean to bump your chair.",
+        "zh": "失礼了——我不是有意撞到您椅子的。"
+      }
+    },
+    {
+      "word": "bless you",
+      "phonetic": "/bles juː/",
+      "level": 2,
+      "zh": "保佑你（别人打喷嚏时的条件反射）",
+      "tag": "文化必备 · 听到阿嚏立刻回一句",
+      "en_gloss": "The automatic warm response whenever someone nearby sneezes.",
+      "zh_gloss": "英语世界最可爱的身体礼仪条件反射：不管认不认识，旁边有人打了个喷嚏（sneeze），顺口说一句 Bless you! 会让人觉得你特别有礼貌。",
+      "when_to_use": "任何人在你附近打喷嚏时。",
+      "when_awkward": "别人只是咳嗽（cough）或打哈欠（yawn）时通常不说 bless you。",
+      "example": {
+        "en": "\"Achoo!\" — \"Bless you! Here's a tissue.\"",
+        "zh": "“阿嚏！”——“保佑你！给你张纸巾。”"
+      }
+    }
+  ],
+  "links": {
+    "Others": ["ouch", "yes", "well"],
+    "RU": ["hand", "foot", "face"],
+    "FW": ["through", "body-prep"],
+    "notes_zh": "和 ouch 互补：ouch 是身体疼时的本能发声，excuse me 家族是身体进入别人社交空间时的润滑剂。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换 5 种日常“身体社交瞬间”（地铁借过、端热汤、轻撞、打喷嚏），听听最自然得体的缓冲词。",
+    "prompt_en": "Flip through 5 everyday physical-space moments to hear the exact social cushion native speakers use.",
+    "base_intent_zh": "核心场景：身体动作触碰他人空间时的礼貌润滑",
+    "base_intent_en": "Core Trigger: Navigating shared physical space politely",
+    "meters": {
+      "a_zh": "正式礼貌度 Politeness",
+      "a_en": "Politeness",
+      "b_zh": "动作紧迫度 Urgency",
+      "b_en": "Urgency"
+    },
+    "channels": [
+      {
+        "id": "excuse-me",
+        "label_zh": "基准 · 礼貌借过",
+        "label_en": "Everyday Cushion",
+        "word": "Excuse me,",
+        "tier": "macro",
+        "warmth": 72,
+        "formality": 45,
+        "prompt_q_en": "Moment: Stepping past someone in a crowded subway aisle",
+        "reply_en": "Excuse me, could I get past to the door?",
+        "reply_zh": "不好意思借过一下，我想挪到车门边。",
+        "tip_zh": "万能兜底大词：礼貌、清晰、几乎所有公共场合都适用。",
+        "tip_en": "The safe, polite universal default in public space."
+      },
+      {
+        "id": "coming-through",
+        "label_zh": "预警 · 端热汤搬重物",
+        "label_en": "Heads-Up Moving",
+        "word": "Coming through!",
+        "tier": "micro",
+        "warmth": 42,
+        "formality": 95,
+        "prompt_q_en": "Moment: Carrying a steaming pot or heavy box through a narrow hallway",
+        "reply_en": "Hot coffee, coming through — thank you!",
+        "reply_zh": "端着热咖啡借过一下——谢谢让路！",
+        "tip_zh": "紧迫度拉满：先让对方一秒反应过来侧身，安全第一。",
+        "tip_en": "High urgency — clears the path fast when your hands are full."
+      },
+      {
+        "id": "my-bad",
+        "label_zh": "轻松 · 轻撞认错",
+        "label_en": "Casual Slip",
+        "word": "My bad!",
+        "tier": "micro",
+        "warmth": 35,
+        "formality": 50,
+        "prompt_q_en": "Moment: Accidentally brushing a teammate's elbow in the café",
+        "reply_en": "Oops, my bad! Hope I didn't spill your latte.",
+        "reply_zh": "哎呀我的错！希望没把你拿铁碰洒。",
+        "tip_zh": "自然松弛、快速担责，同龄人和朋友之间最好用。",
+        "tip_en": "Breezy, friendly ownership for minor clumsy bumps."
+      },
+      {
+        "id": "pardon-me",
+        "label_zh": "雅致 · 正式失礼",
+        "label_en": "Formal Courtesy",
+        "word": "Pardon me,",
+        "tier": "micro",
+        "warmth": 94,
+        "formality": 30,
+        "prompt_q_en": "Moment: Lightly bumping a stranger's chair at a quiet restaurant",
+        "reply_en": "Pardon me, I didn't mean to nudge your chair.",
+        "reply_zh": "失礼了，我不是有意碰到您椅子的。",
+        "tip_zh": "正式礼貌度拉满，面对陌生人、客户或长辈格外显教养。",
+        "tip_en": "Extra polish and courtesy for formal settings."
+      },
+      {
+        "id": "bless-you",
+        "label_zh": "温暖 · 听到打喷嚏",
+        "label_en": "Sneeze Reflex",
+        "word": "Bless you!",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 60,
+        "prompt_q_en": "Moment: A coworker next to you sneezes loudly",
+        "reply_en": "Bless you! Must be all that spring pollen outside.",
+        "reply_zh": "保佑你！肯定是外面春天的花粉闹的。",
+        "tip_zh": "英语社交里极其温暖的条件反射，专治“阿嚏”瞬间。",
+        "tip_en": "Warm cultural reflex reserved specifically for sneezes."
+      }
+    ]
+  }
+}

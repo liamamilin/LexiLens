@@ -1,0 +1,159 @@
+{
+  "id": "foot",
+  "category": "RU",
+  "ru": "body",
+  "related_rus": ["health", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "foot",
+    "phonetic": "/fʊt/",
+    "zh": "脚（大词 · 下肢与行走锚点）",
+    "en_gloss": "The lower extremity we stand and walk on — also a unit of length and base of a hill.",
+    "zh_gloss": "与 hand 对称的下肢兜底大词：步行（on foot）、站稳脚跟（find one's footing）、山脚（foot of the hill），复数是 feet。",
+    "example": {
+      "en": "We explored the entire old town on foot in one afternoon.",
+      "zh": "我们一个下午靠步行逛遍了整座老城。"
+    }
+  },
+  "micros": [
+    {
+      "word": "heel",
+      "phonetic": "/hiːl/",
+      "level": 2,
+      "zh": "脚后跟（也指鞋跟）",
+      "tag": "落地承重处 · 新鞋磨脚高频",
+      "en_gloss": "The rounded back part of the foot — and the raised back of a shoe.",
+      "zh_gloss": "新鞋最容易磨出水泡的位置（blister on the heel），也是高跟鞋（high heels）和“阿喀琉斯之踵（Achilles heel 致命弱点）”的词根。",
+      "when_to_use": "买鞋试鞋跟、聊致命弱点、跑步脚跟着地。",
+      "when_awkward": "指脚底板中间或脚趾头。",
+      "example": {
+        "en": "New leather shoes always rub against my right heel at first.",
+        "zh": "新皮鞋一开始总磨我的右脚后跟。"
+      }
+    },
+    {
+      "word": "ankle",
+      "phonetic": "/ˈæŋkəl/",
+      "level": 2,
+      "zh": "脚踝",
+      "tag": "最易扭伤关节 · sprain one's ankle",
+      "en_gloss": "The flexible joint connecting the lower leg to the foot.",
+      "zh_gloss": "打球、踩空台阶最容易崴到的关节（twist / sprain one's ankle），也是短袜（ankle socks）的长度标尺。",
+      "when_to_use": "崴脚扭伤、描述水深没过脚踝（ankle-deep）。",
+      "when_awkward": "指脚底或脚趾。",
+      "example": {
+        "en": "He rolled his ankle stepping off the uneven curb.",
+        "zh": "他在不平的路沿踩空，把脚踝崴了一下。"
+      }
+    },
+    {
+      "word": "sole",
+      "phonetic": "/soʊl/",
+      "level": 2,
+      "zh": "脚底板 / 鞋底",
+      "tag": "踩地接触面 · 耐磨防滑高频",
+      "en_gloss": "The flat underside of the foot or the bottom gripping layer of a shoe.",
+      "zh_gloss": "脚掌着地的那一面（也是跑鞋的鞋底 rubber sole）；注意同音词 soul 是“灵魂”，别拼混！",
+      "when_to_use": "买徒步鞋看防滑鞋底、赤脚踩沙滩感受脚底温热。",
+      "when_awkward": "指脚背或脚踝。",
+      "example": {
+        "en": "Thick rubber soles kept our feet dry on the rainy trail.",
+        "zh": "厚实的橡胶鞋底让我们在雨天步道上双脚保持干爽。"
+      }
+    },
+    {
+      "word": "arch",
+      "phonetic": "/ɑːrtʃ/",
+      "level": 3,
+      "zh": "足弓",
+      "tag": "跑鞋选款核心词 · 扁平足/足弓支撑",
+      "en_gloss": "The curved inner bridge along the bottom of the foot that absorbs impact.",
+      "zh_gloss": "脚底内侧天然拱起的减震桥（arch support 足弓支撑、high arch 高足弓、flat feet 扁平足），买运动鞋必懂词。",
+      "when_to_use": "挑选跑鞋和鞋垫、看足部理疗师。",
+      "when_awkward": "日常泛指“把脚抬起来”。",
+      "example": {
+        "en": "Good arch support makes standing all day much easier on your knees.",
+        "zh": "好的足弓支撑能让你站一整天时膝盖轻松得多。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["hand", "bone", "muscle", "skin"],
+    "SD": ["walk", "tired"],
+    "Others": ["ouch"],
+    "notes_zh": "和 hand 完美对称：从整条腿（leg）→ 脚（foot）→ 脚踝/脚跟/鞋底（ankle/heel/sole）→ 跑鞋选款核心足弓（arch）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，从整条「腿」拉近到「脚」，再精准定位到「脚踝」与买跑鞋必看的「足弓」。",
+    "prompt_en": "Zoom from the whole 'leg' to 'foot', then focus on 'ankle' and 'arch'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "super",
+        "word": "leg",
+        "zh": "腿（下肢广角）",
+        "zoom": "0.5× 下肢广角",
+        "naturalness": "broad",
+        "scene_zh": "盘腿、伸腿空间（legroom）、爬山腿酸",
+        "scene_en": "Full lower limb and seating legroom",
+        "sentence_en": "This aisle seat has plenty of legroom for a long flight.",
+        "sentence_zh": "这个过道座位腿部空间很宽敞，适合长途飞行。",
+        "insight_zh": "看整条下肢与空间感，飞机选座 legroom 高频。",
+        "insight_en": "Broad lower-limb view — great for legroom and hiking soreness."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "foot",
+        "zh": "脚（大词锚点）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "步行、站立、鞋码与日常移动",
+        "scene_en": "Everyday walking, standing, and footwear",
+        "sentence_en": "My feet were sore after walking twenty thousand steps.",
+        "sentence_zh": "走了两万步之后，我的脚酸得不行。",
+        "insight_zh": "最自然的生活锚点词，记住复数是不规则的 feet。",
+        "insight_en": "Natural everyday anchor (irregular plural: feet)."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "ankle",
+        "zh": "脚踝（关节特写小词）",
+        "zoom": "3× 关节特写",
+        "naturalness": "sharp",
+        "scene_zh": "崴脚扭伤、涉水深度、护踝与短袜",
+        "scene_en": "Sprains, shallow water depth, and socks",
+        "sentence_en": "Ice your ankle right away if it starts to swell.",
+        "sentence_zh": "如果脚踝开始肿起来，立刻冰敷。",
+        "insight_zh": "看医生和买运动装备时精准锁定脚踝关节。",
+        "insight_en": "Exact joint name for sports injuries and footwear."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "arch",
+        "zh": "足弓（步态解剖小词）",
+        "zoom": "10× 足底构造",
+        "naturalness": "sharp",
+        "scene_zh": "挑跑鞋、定制鞋垫、久站减震",
+        "scene_en": "Running shoes, insoles, and impact support",
+        "sentence_en": "These running shoes are built specifically for high arches.",
+        "sentence_zh": "这双跑鞋是专门为高足弓设计的。",
+        "insight_zh": "买鞋和足部理疗的高级精准词，一说出来店员立刻懂行。",
+        "insight_en": "Pro-level footwear and gait precision."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在运动鞋店里想问店员“有没有适合高足弓、足底支撑好一点的跑鞋？”",
+        "scenario_en": "Scenario 1: At a running store, you want shoes with extra support under the curved middle of your foot.",
+        "target_level": 3,
+        "feedback_ok_zh": "行家！说 arch support（足弓支撑），店员马上就知道你要哪类跑鞋。",
+        "feedback_ok_en": "Pro move! Asking for 'arch support' gets you the exact fit.",
+        "feedback_miss_zh": "再拉近到最精细那一档：找专门指“脚底弓形结构”的词。"
+      }
+    ]
+  }
+}
