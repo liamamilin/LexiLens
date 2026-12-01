@@ -1,8 +1,17 @@
 {
   "version": "1.0",
-  "total_clusters": 115,
+  "total_clusters": 123,
   "total_rus": 25,
   "clusters": [
+    {
+      "id": "ad",
+      "file": "ad.json",
+      "category": "RU",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "ad",
+      "toy": "context-mixer"
+    },
     {
       "id": "belief",
       "file": "belief.json",
@@ -310,6 +319,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "post",
+      "file": "post.json",
+      "category": "RU",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "post",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "posture",
       "file": "posture.json",
       "category": "RU",
@@ -535,6 +553,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "edit",
+      "file": "edit.json",
+      "category": "SD",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "edit",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "exercise",
       "file": "exercise.json",
       "category": "SD",
@@ -670,12 +697,30 @@
       "toy": "direction-compass"
     },
     {
+      "id": "report",
+      "file": "report.json",
+      "category": "SD",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "report",
+      "toy": "direction-compass"
+    },
+    {
       "id": "sad",
       "file": "sad.json",
       "category": "SD",
       "ru": "psychology",
       "status": "evergreen",
       "macro": "sad",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "share",
+      "file": "share.json",
+      "category": "SD",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "share",
       "toy": "direction-compass"
     },
     {
@@ -877,6 +922,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "media-prep",
+      "file": "media-prep.json",
+      "category": "FW",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "on",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "media-source",
+      "file": "media-source.json",
+      "category": "FW",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "according to",
+      "toy": "logic-switch"
+    },
+    {
       "id": "rel-prep",
       "file": "rel-prep.json",
       "category": "FW",
@@ -1009,6 +1072,15 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "ouch",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "spoiler-alert",
+      "file": "spoiler-alert.json",
+      "category": "Others",
+      "ru": "media",
+      "status": "evergreen",
+      "macro": "watch out",
       "toy": "context-mixer"
     },
     {

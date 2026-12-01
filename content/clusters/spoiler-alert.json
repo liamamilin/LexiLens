@@ -1,0 +1,172 @@
+{
+  "id": "spoiler-alert",
+  "category": "Others",
+  "ru": "media",
+  "related_rus": ["culture-arts", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "watch out",
+    "phonetic": "/wɑːtʃ aʊt/",
+    "zh": "小心 / 注意（大词 · 信息提示锚点）",
+    "en_gloss": "A general heads-up warning — works for physical hazards, though too blunt for media etiquette.",
+    "zh_gloss": "最直白的“小心/注意”提醒，但在聊影视剧、新闻背景或采访保密时，远不如专门的媒体话术贴心。",
+    "example": {
+      "en": "Watch out — the ending of that series has a huge twist.",
+      "zh": "注意了——那部剧的结局有个大反转。"
+    }
+  },
+  "micros": [
+    {
+      "word": "spoiler alert",
+      "phonetic": "/ˈspɔɪlər əˈlɜːrt/",
+      "level": 2,
+      "zh": "剧透预警",
+      "tag": "影视/书评礼仪 · 贴心挡板",
+      "en_gloss": "A friendly warning before revealing a key plot twist or ending.",
+      "zh_gloss": "看剧、看书、聊比赛结果前最体贴的口头或文字预警：“接下来要剧透了，没看的人快划走！”",
+      "when_to_use": "写影评、在群里讨论最新一集剧情、聊球赛结果前。",
+      "when_awkward": "聊人人皆知的日常天气或公司放假通知。",
+      "example": {
+        "en": "Spoiler alert: the detective was working with the suspect all along.",
+        "zh": "剧透预警：那位侦探从头到尾都在和嫌疑人联手。"
+      }
+    },
+    {
+      "word": "for context",
+      "phonetic": "/fɔːr ˈkɑːntekst/",
+      "level": 2,
+      "zh": "补充个背景",
+      "tag": "防断章取义 · 理性铺垫",
+      "en_gloss": "Introduces background facts so readers do not misread a quote or screenshot.",
+      "zh_gloss": "信息爆炸时代最防误解的一句话：先把前因后果铺出来，避免大家只看一张截图就吵起来。",
+      "when_to_use": "转发争议片段时补全前情、在讨论帖里冷静补充数据背景。",
+      "when_awkward": "纯属闲聊笑话、根本不需要任何背景说明的时刻。",
+      "example": {
+        "en": "For context, that policy was drafted three years before the merger.",
+        "zh": "补充个背景，那项政策其实是在合并前三年前就起草好的。"
+      }
+    },
+    {
+      "word": "take it with a grain of salt",
+      "phonetic": "/teɪk ɪt wɪð ə ɡreɪn əv sɔːlt/",
+      "level": 3,
+      "zh": "姑且听之 / 别全信",
+      "tag": "媒体素养 · 温和提醒存疑",
+      "en_gloss": "Advice to stay skeptical of an unverified rumor or flashy claim.",
+      "zh_gloss": "字面是“撒一粒盐再吃”，地道意思就是提醒对方“这消息先打个折听，别急着全信”。",
+      "when_to_use": "转发小道消息、评价网红夸张评测或未证实传闻。",
+      "when_awkward": "转述经过严格科学验证的官方安全警示。",
+      "example": {
+        "en": "I'd take that leak with a grain of salt until the specs go official.",
+        "zh": "在参数正式公布之前，那份泄密先姑且听之就好。"
+      }
+    },
+    {
+      "word": "no comment",
+      "phonetic": "/noʊ ˈkɑːment/",
+      "level": 2,
+      "zh": "无可奉告",
+      "tag": "公关防线 · 礼貌拒答",
+      "en_gloss": "A brief refusal to answer a reporter's or outsider's question.",
+      "zh_gloss": "面对记者追问或敏感八卦时最经典的公关/自保挡箭牌：“无可奉告”（注意有时会显得像默认）。",
+      "when_to_use": "媒体追问未公开交易、保护隐私或法律团队要求封口时。",
+      "when_awkward": "朋友热情问你“周末想去哪吃”时说 no comment 会显得怪怪的。",
+      "example": {
+        "en": "Asked about the rumored layoffs, the spokesperson had no comment.",
+        "zh": "当被问及裁员传闻时，发言人表示无可奉告。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["news", "post", "ad"],
+    "SD": ["share", "report"],
+    "FW": ["media-source", "media-prep"],
+    "Others": ["yes"],
+    "notes_zh": "信息交流中的四大“保护色”话术：防剧透用 spoiler alert，防断章取义用 for context，防轻信用 take it with a grain of salt，拒答用 no comment。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换信息交流中的不同“防护场景”，看看地道英文怎么在开口前先立好边界。",
+    "prompt_en": "Switch conversation scenarios to see how native speakers frame spoilers, context, skepticism, or silence.",
+    "base_intent_zh": "核心意图：管理信息预期与沟通边界",
+    "base_intent_en": "Core Intent: Framing info before or after sharing",
+    "meters": {
+      "a_zh": "防误解力度 Clarity Shield",
+      "a_en": "Clarity Shield",
+      "b_zh": "防备距离 Guardedness",
+      "b_en": "Guardedness"
+    },
+    "channels": [
+      {
+        "id": "watch-out",
+        "label_zh": "基准 · 直白提醒",
+        "label_en": "Plain Heads-Up",
+        "word": "watch out",
+        "tier": "macro",
+        "warmth": 40,
+        "formality": 25,
+        "prompt_q_en": "Situation: Quick casual warning",
+        "reply_en": "Watch out if you haven't finished the finale yet — everyone's posting clips.",
+        "reply_zh": "还没看完大结局的话小心点，大家都在发片段。",
+        "tip_zh": "能听懂，但缺乏媒体场景的精准礼仪感。",
+        "tip_en": "Clear general warning, less tailored to media etiquette."
+      },
+      {
+        "id": "spoiler",
+        "label_zh": "影评 · 剧透预警",
+        "label_en": "Spoiler Warning",
+        "word": "Spoiler alert",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 18,
+        "prompt_q_en": "Situation: Posting about last night's episode",
+        "reply_en": "Spoiler alert: the final scene completely flips the first season.",
+        "reply_zh": "剧透预警：最后一幕彻底反转了第一季。",
+        "tip_zh": "最贴心的社交信号：让还没看的人自己决定要不要往下读。",
+        "tip_en": "High courtesy, low guardedness — protects friends from plot leaks."
+      },
+      {
+        "id": "context",
+        "label_zh": "讨论 · 补全前情",
+        "label_en": "Add Context",
+        "word": "For context",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 35,
+        "prompt_q_en": "Situation: Sharing a cropped screenshot",
+        "reply_en": "For context, that quote came from a joke at the start of the talk.",
+        "reply_zh": "补充个背景，那句话其实是演讲开头的一句玩笑。",
+        "tip_zh": "防断章取义神器：把缺失的前因后果补齐。",
+        "tip_en": "Highest clarity shield — prevents out-of-context outrage."
+      },
+      {
+        "id": "salt",
+        "label_zh": "传闻 · 留个心眼",
+        "label_en": "Stay Skeptical",
+        "word": "take it with a grain of salt",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 65,
+        "prompt_q_en": "Situation: Forwarding an unverified rumor",
+        "reply_en": "The forum post sounds exciting, though I'd take it with a grain of salt.",
+        "reply_zh": "论坛那篇帖子听着挺劲爆，不过我建议先别全信。",
+        "tip_zh": "既分享了有意思的信息，又优雅地划清“我不担保真假”。",
+        "tip_en": "Shares the buzz while signaling healthy skepticism."
+      },
+      {
+        "id": "no-comment",
+        "label_zh": "公关 · 礼貌封口",
+        "label_en": "Decline Comment",
+        "word": "No comment",
+        "tier": "micro",
+        "warmth": 25,
+        "formality": 95,
+        "prompt_q_en": "Situation: Pressed by a reporter",
+        "reply_en": "No comment on the merger talks while legal review is still underway.",
+        "reply_zh": "法律审查仍在进行中，对并购传闻无可奉告。",
+        "tip_zh": "最高防备距离：直接关上话匣子，不给对方任何可引用的句子。",
+        "tip_en": "Maximum guardedness — shuts down follow-up quotes."
+      }
+    ]
+  }
+}

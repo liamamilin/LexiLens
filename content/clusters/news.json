@@ -78,9 +78,10 @@
     }
   ],
   "links": {
-    "RU": ["thought", "friend"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["post", "ad", "word"],
+    "SD": ["report", "share", "edit"],
+    "FW": ["media-source", "media-prep"],
+    "Others": ["spoiler-alert"],
     "notes_zh": "看懂英文媒体，关键是辨别消息的「可信度」与「公开程度」：rumor → leak → scoop → headline。"
   },
   "toy": {

@@ -1,0 +1,131 @@
+{
+  "id": "media-prep",
+  "category": "FW",
+  "ru": "media",
+  "related_rus": ["language", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "on",
+    "phonetic": "/ɑːn/",
+    "zh": "在……（广播/屏幕/社交平台）上",
+    "en_gloss": "The default preposition for broadcast, screens, and social platforms (on TV, on the radio, on TikTok).",
+    "zh_gloss": "媒体场景第一高频介词：凡是“带屏幕、播出来、挂在社交平台”的渠道，几乎全用 on。",
+    "example": {
+      "en": "I first saw that interview on YouTube.",
+      "zh": "我最初是在 YouTube 上看到那段采访的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "在（纸媒 / 报刊正文）里",
+      "tag": "印刷文字 · 报纸杂志",
+      "en_gloss": "Used for printed publications and articles (in the newspaper, in a magazine, in print).",
+      "zh_gloss": "一旦变成“印在纸上的文章/报刊”（in the newspaper / in the press / in print），英文习惯用 in 而不是 on。",
+      "when_to_use": "读到报纸上的一篇文章、出现在某本杂志里。",
+      "when_awkward": "说自己在“电视里”看到（英文说 on TV，不说 in TV）。",
+      "example": {
+        "en": "The full transcript was published in Sunday's newspaper.",
+        "zh": "完整文字实录刊登在周日的报纸上。"
+      }
+    },
+    {
+      "word": "via",
+      "phonetic": "/ˈvaɪə/",
+      "level": 2,
+      "zh": "通过（特定传输渠道）",
+      "tag": "技术路径 · 正式传达",
+      "en_gloss": "Indicates the exact technical channel or medium used to deliver something (via email, via livestream).",
+      "zh_gloss": "强调“经由哪条通道送达”，如通过邮件、卫星连线或网络直播（via livestream）。",
+      "when_to_use": "说明参会方式、通知送达渠道、直播连线。",
+      "when_awkward": "闲聊时说“我通过椅子坐着”（它专指路线或传输媒介）。",
+      "example": {
+        "en": "Viewers around the world tuned in via the official livestream.",
+        "zh": "全球观众通过官方网络直播收看了这场活动。"
+      }
+    },
+    {
+      "word": "across",
+      "phonetic": "/əˈkrɔːs/",
+      "level": 2,
+      "zh": "横跨（全平台 / 各大媒体）",
+      "tag": "矩阵铺开 · 全面覆盖",
+      "en_gloss": "Shows content or reactions spreading simultaneously over multiple platforms or outlets.",
+      "zh_gloss": "不止一个平台，而是“横跨各大社交平台/所有主流媒体”同时发酵（across all platforms）。",
+      "when_to_use": "多平台同步宣发、全网同时刷屏。",
+      "when_awkward": "只指定唯一一个具体电视频道（那用 on）。",
+      "example": {
+        "en": "The campaign launched across five platforms on the same morning.",
+        "zh": "这场宣发同一天早上在五个平台上同步上线。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["post", "news", "ad"],
+    "SD": ["share", "report"],
+    "FW": ["media-source"],
+    "Others": ["spoiler-alert"],
+    "notes_zh": "中文都说“在……上”，英文按介质分家：屏幕/电波/社媒用 on，纸媒正文用 in，传输通道用 via，多平台矩阵用 across。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换媒体介质，马上看清为什么“电视上”用 on，“报纸上”却要用 in。",
+    "prompt_en": "Flip between media channels to lock in the right preposition: on, in, via, or across.",
+    "scenarios": [
+      {
+        "ru": "media",
+        "ru_zh": "媒体渠道 · 介词精准配对",
+        "clause_a_en": "Match the preposition to the exact medium:",
+        "clause_a_zh": "看清内容落在哪种介质上，选对介词：",
+        "switches": [
+          {
+            "word": "on",
+            "tier": "macro",
+            "clause_b_en": "The debate went live on national radio and three social feeds.",
+            "clause_b_zh": "这场辩论在全国广播和三个社交信息流上同步直播。",
+            "tilt": -40,
+            "relation_zh": "屏幕 / 电波 / 社媒",
+            "relation_en": "Screens & Social",
+            "nuance_zh": "只要有屏幕、有信号流、有 App 信息流，首选 on（on TV / on TikTok）。",
+            "nuance_en": "Default choice for TV, radio, podcasts, and social apps."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "Her column appeared in the weekend edition of the paper.",
+            "clause_b_zh": "她的专栏刊登在报纸的周末版里。",
+            "tilt": 0,
+            "relation_zh": "纸媒 / 报刊正文",
+            "relation_en": "Print & Press",
+            "nuance_zh": "记住“报纸是翻开看里面的”，所以用 in the newspaper / in print。",
+            "nuance_en": "Print stories live inside pages — use 'in'."
+          },
+          {
+            "word": "via",
+            "tier": "micro",
+            "clause_b_en": "Subscribers received the breaking alert via email within two minutes.",
+            "clause_b_zh": "订阅者在两分钟内通过电子邮件收到了这条突发提醒。",
+            "tilt": 35,
+            "relation_zh": "经由 · 传输通道",
+            "relation_en": "Delivery Channel",
+            "nuance_zh": "比 by 更书面、更聚焦“传输媒介”（via email / via livestream）。",
+            "nuance_en": "Crisper and more specific than 'by' for digital delivery."
+          },
+          {
+            "word": "across",
+            "tier": "micro",
+            "clause_b_en": "The short clip spread across every major platform before noon.",
+            "clause_b_zh": "那段短视频在中午前就刷遍了所有主流平台。",
+            "tilt": 58,
+            "relation_zh": "全网 · 多平台铺开",
+            "relation_en": "Multi-Platform",
+            "nuance_zh": "想表达“到处都是、全网铺开”时，across 最有画面感。",
+            "nuance_en": "Captures simultaneous spread over multiple networks."
+          }
+        ]
+      }
+    ]
+  }
+}

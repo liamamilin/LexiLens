@@ -1,0 +1,107 @@
+{
+  "id": "report",
+  "category": "SD",
+  "ru": "media",
+  "related_rus": ["language", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "report",
+    "phonetic": "/rɪˈpɔːrt/",
+    "zh": "报道 / 汇报（大词 · 事实转述锚点）",
+    "en_gloss": "The neutral default verb for giving an account of what happened.",
+    "zh_gloss": "新闻和职场通用的“报道/汇报”大词：只表示把发生的事说出来，不体现调查深浅或是否添油加醋。",
+    "example": {
+      "en": "Local outlets reported heavy delays across the rail network.",
+      "zh": "当地媒体报道铁路网出现了大面积延误。"
+    }
+  },
+  "micros": [
+    {
+      "word": "cover",
+      "phonetic": "/ˈkʌvər/",
+      "level": 2,
+      "zh": "跟踪报道 / 现场采写",
+      "tag": "记者在场 · 全程跟进",
+      "en_gloss": "To follow and report on an ongoing event, beat, or topic as a journalist.",
+      "zh_gloss": "媒体专业高频词：派记者蹲点、跟踪报道一场大会、赛事或突发事件。",
+      "when_to_use": "记者跑某个条线（cover tech）、媒体现场报道奥运会或选举。",
+      "when_awkward": "普通人给朋友发微信转述“我今天迟到了”。",
+      "example": {
+        "en": "She spent three years covering climate policy in Brussels.",
+        "zh": "她在布鲁塞尔跟踪报道了三年气候政策。"
+      }
+    },
+    {
+      "word": "investigate",
+      "phonetic": "/ɪnˈvestɪɡeɪt/",
+      "level": 2,
+      "zh": "深入调查 / 追查真相",
+      "tag": "挖出隐藏事实 · 高核实度",
+      "en_gloss": "To dig systematically into records, sources, and evidence to uncover hidden facts.",
+      "zh_gloss": "不止于照念通稿，而是翻档案、找证人、查账本，把藏在水面下的真相挖出来。",
+      "when_to_use": "深度调查新闻、安全事故溯源、拆穿数据造假。",
+      "when_awkward": "只是把官方刚发的天气预报转发一遍。",
+      "example": {
+        "en": "Reporters spent six months investigating the toxic spill.",
+        "zh": "记者花了六个月深入调查那起有毒物质泄漏事件。"
+      }
+    },
+    {
+      "word": "exaggerate",
+      "phonetic": "/ɪɡˈzædʒəreɪt/",
+      "level": 2,
+      "zh": "夸大 / 渲染",
+      "tag": "底子是真的 · 尺度吹大了",
+      "en_gloss": "To blow a real fact out of proportion so it sounds bigger or worse than it is.",
+      "zh_gloss": "事情本身可能确有其事，但为了博眼球把数字、危机或功劳放大了好几倍。",
+      "when_to_use": "指出某篇报道把小波动渲染成“行业崩盘”，或朋友吹牛把十人说成一百人。",
+      "when_awkward": "指整件事从头到尾完全是无中生有（那是 fabricate）。",
+      "example": {
+        "en": "Tabloids often exaggerate minor setbacks into full-blown scandals.",
+        "zh": "小报常常把小风波渲染成惊天丑闻。"
+      }
+    },
+    {
+      "word": "fabricate",
+      "phonetic": "/ˈfæbrɪkeɪt/",
+      "level": 3,
+      "zh": "捏造 / 凭空编造",
+      "tag": "彻底造假 · 零事实基础",
+      "en_gloss": "To invent fake quotes, data, or events completely out of thin air.",
+      "zh_gloss": "最严重的媒体失格：连底子都没有，假采访、假照片、假数据全凭空捏造。",
+      "when_to_use": "揭露假新闻、伪造证据、学术或简历造假。",
+      "when_awkward": "形容只是不小心算错了一个小数点（那叫 miscalculate 或 get wrong）。",
+      "example": {
+        "en": "The outlet retracted the story after discovering the writer fabricated quotes.",
+        "zh": "发现作者捏造引语后，该媒体撤回了整篇报道。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["news", "ad", "story"],
+    "SD": ["edit", "explain", "share"],
+    "FW": ["media-source", "say-tell"],
+    "Others": ["spoiler-alert"],
+    "notes_zh": "报道动作决定可信度：现场跟进叫 cover，深挖真相叫 investigate，把小事吹大叫 exaggerate，彻底编假叫 fabricate。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「事实核实 ↔ 歪曲渲染」与「常规速报 ↔ 深度/极端程度」，分清 report 的 4 个精准小词。",
+    "prompt_en": "Drag across Factual Fidelity and Depth to pick the right reporting verb.",
+    "axes": {
+      "x_low_zh": "歪曲渲染 · Distort",
+      "x_high_zh": "忠于事实 · Verify",
+      "y_low_zh": "常规速报 · Routine",
+      "y_high_zh": "深度/极致 · Extreme"
+    },
+    "template_en": "In the feature piece, the newsroom chose to {verb} the whole incident.",
+    "template_zh": "在那篇报道里，编辑部决定把整件事{zh_verb}。",
+    "points": [
+      { "word": "fabricate", "past": "fabricate", "zh_verb": "凭空捏造出来", "x": 12, "y": 84, "tier": "micro", "note_zh": "彻底造假：从零编造引语、数据和事件。", "note_en": "Zero truth — completely invents facts from scratch." },
+      { "word": "exaggerate", "past": "exaggerate", "zh_verb": "夸大渲染了一番", "x": 28, "y": 52, "tier": "micro", "note_zh": "真底假壳：有一分事实吹成十分惊悚。", "note_en": "Stretches a real grain of truth way out of proportion." },
+      { "word": "report", "past": "report", "zh_verb": "客观报道了出来（通用）", "x": 54, "y": 42, "tier": "macro", "note_zh": "中心基准：把听到的事写出来，不标明核实深度。", "note_en": "Neutral baseline — states what happened without signaling depth." },
+      { "word": "cover", "past": "cover", "zh_verb": "派出记者现场跟踪采写", "x": 76, "y": 54, "tier": "micro", "note_zh": "专业跟进：在现场持续追踪一条新闻线。", "note_en": "Active beat journalism on the ground." },
+      { "word": "investigate", "past": "investigate", "zh_verb": "顺藤摸瓜深入调查到底", "x": 88, "y": 86, "tier": "micro", "note_zh": "最高核实度：翻证掘底，把隐藏真相挖出来。", "note_en": "Deepest verification — uncovers hidden records and motives." }
+    ]
+  }
+}

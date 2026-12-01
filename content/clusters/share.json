@@ -1,0 +1,107 @@
+{
+  "id": "share",
+  "category": "SD",
+  "ru": "media",
+  "related_rus": ["relationships", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "share",
+    "phonetic": "/ʃer/",
+    "zh": "分享 / 转发（大词 · 传播动作锚点）",
+    "en_gloss": "The universal verb for passing content along — works for a private link or a public post.",
+    "zh_gloss": "日常与网络通用的“分享”大词：私发给一个人、发朋友圈、上台分享经验，全都能用 share。",
+    "example": {
+      "en": "Feel free to share this checklist with your teammates.",
+      "zh": "欢迎把这份清单分享给你的团队成员。"
+    }
+  },
+  "micros": [
+    {
+      "word": "forward",
+      "phonetic": "/ˈfɔːrwərd/",
+      "level": 2,
+      "zh": "转发（私信 / 邮件）",
+      "tag": "点对点 · 邮箱与聊天窗",
+      "en_gloss": "To pass a specific email or chat message directly to another person.",
+      "zh_gloss": "把一封邮件或一条聊天记录原封不动转给指定的人，而不是发到公开主页。",
+      "when_to_use": "把客户邮件转给同事（forward the email）、微信聊天里把通知转给家人。",
+      "when_awkward": "把一条公开微博转发到自己的公开主页（那叫 repost）。",
+      "example": {
+        "en": "Could you forward me the confirmation email when you get a chance?",
+        "zh": "方便的时候能把确认邮件转发给我吗？"
+      }
+    },
+    {
+      "word": "repost",
+      "phonetic": "/ˌriːˈpoʊst/",
+      "level": 2,
+      "zh": "公开转发 / 转载",
+      "tag": "社交主页 · 二次扩散",
+      "en_gloss": "To publish someone else's public post onto your own social feed.",
+      "zh_gloss": "在社交平台上点击“转发”或“转载”，让你的关注者也能看到原作者的内容。",
+      "when_to_use": "在 X、Instagram、小红书或微博上转发别人的图文或视频。",
+      "when_awkward": "在公司邮箱里把老板的邮件转给财务（那叫 forward）。",
+      "example": {
+        "en": "Thousands of designers reposted the typography guide.",
+        "zh": "成千上万名设计师转发了那份字体排版指南。"
+      }
+    },
+    {
+      "word": "broadcast",
+      "phonetic": "/ˈbrɔːdkæst/",
+      "level": 2,
+      "zh": "广播 / 全网直播传播",
+      "tag": "一对多 · 同步推送",
+      "en_gloss": "To transmit audio, video, or a message simultaneously to a wide audience.",
+      "zh_gloss": "电视电台广播、全球同步直播，或像大喇叭一样向所有人同步广播某个消息。",
+      "when_to_use": "央视/BBC 直播体育赛事、群发广播通知。",
+      "when_awkward": "只悄悄发给好朋友的一条私信。",
+      "example": {
+        "en": "The final match will be broadcast live in forty countries.",
+        "zh": "决赛将在四十个国家同步直播。"
+      }
+    },
+    {
+      "word": "circulate",
+      "phonetic": "/ˈsɜːrkjəleɪt/",
+      "level": 3,
+      "zh": "流传 / 传阅扩散",
+      "tag": "人传人 · 悄悄蔓延",
+      "en_gloss": "To move continuously from person to person through a group or network.",
+      "zh_gloss": "像空气或传单一样在圈子里一传十、十传百地流动，常用于备忘录、谣言或截图。",
+      "when_to_use": "内部草案在部门间传阅、某张截图在微信群里疯传。",
+      "when_awkward": "自己按了一下“发送邮件”按钮的瞬间动作。",
+      "example": {
+        "en": "Screenshots of the leaked memo began circulating within minutes.",
+        "zh": "泄密备忘录的截图几分钟内就开始在群里流传。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["post", "news", "ad"],
+    "SD": ["report", "edit", "ask"],
+    "FW": ["media-prep", "media-source"],
+    "Others": ["spoiler-alert"],
+    "notes_zh": "按传播路径分清“转发”：点对点转邮件叫 forward，公开转动态叫 repost，一对多直播叫 broadcast，圈内传阅蔓延叫 circulate。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「私密点对点 ↔ 公开大众」和「自然蔓延 ↔ 一键推送」两个维度上，定位 share 的 4 个精准小词。",
+    "prompt_en": "Map sharing verbs across audience reach (private vs. mass) and transmission mode.",
+    "axes": {
+      "x_low_zh": "私密 · 定向转交",
+      "x_high_zh": "公开 · 大众广场",
+      "y_low_zh": "自然流传 · 渐进",
+      "y_high_zh": "一键主动 · 直接"
+    },
+    "template_en": "Within an hour, people started to {verb} the announcement.",
+    "template_zh": "不到一小时，大家就开始把这条公告{zh_verb}。",
+    "points": [
+      { "word": "forward", "past": "forward", "zh_verb": "点对点转发给同事", "x": 16, "y": 76, "tier": "micro", "note_zh": "私信/邮件专词：明确转给下一个人。", "note_en": "Direct 1-on-1 or small-group email/chat pass-along." },
+      { "word": "circulate", "past": "circulate", "zh_verb": "在圈子里悄悄传阅开了", "x": 38, "y": 18, "tier": "micro", "note_zh": "人传人蔓延：截图、传闻或草案在圈内流动。", "note_en": "Spreads organically from hand to hand across a network." },
+      { "word": "share", "past": "share", "zh_verb": "分享出去（通用）", "x": 52, "y": 54, "tier": "macro", "note_zh": "中心基准：私发或公开发都可以用它兜底。", "note_en": "Neutral default for both private and public sharing." },
+      { "word": "repost", "past": "repost", "zh_verb": "公开转载到自己的主页", "x": 76, "y": 78, "tier": "micro", "note_zh": "社交平台专词：转到自己的公开时间线上。", "note_en": "Re-publishes someone else's post onto a public feed." },
+      { "word": "broadcast", "past": "broadcast", "zh_verb": "向全网同步广播出去", "x": 90, "y": 38, "tier": "micro", "note_zh": "最大覆盖面：一对多同步发射信号。", "note_en": "One-to-many simultaneous transmission to a broad audience." }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "edit",
+  "category": "SD",
+  "ru": "media",
+  "related_rus": ["language", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "edit",
+    "phonetic": "/ˈedɪt/",
+    "zh": "编辑 / 修改（大词 · 内容把关锚点）",
+    "en_gloss": "The broad verb for revising text, audio, or video before or after publication.",
+    "zh_gloss": "出版、自媒体与剪辑通用的“修改/编辑”大词：改文字、剪视频、修照片都能叫 edit。",
+    "example": {
+      "en": "Let's edit the interview down to five minutes.",
+      "zh": "我们把这段采访剪辑压缩到五分钟吧。"
+    }
+  },
+  "micros": [
+    {
+      "word": "trim",
+      "phonetic": "/trɪm/",
+      "level": 2,
+      "zh": "修剪 / 精简冗余",
+      "tag": "瘦身提纯 · 保留精华",
+      "en_gloss": "To cut out unnecessary words, footage, or seconds to make a piece tighter.",
+      "zh_gloss": "像剪树枝一样把多余的废话、拖沓的片头剪掉，让节奏更紧凑。",
+      "when_to_use": "把 800 字稿子精简到 500 字，或剪掉视频开头的空白两秒。",
+      "when_awkward": "把一篇文章从头重写成完全相反的观点。",
+      "example": {
+        "en": "Trimming the first two paragraphs gave the article a much faster hook.",
+        "zh": "删掉前两段冗余后，文章开头的抓人感强多了。"
+      }
+    },
+    {
+      "word": "proofread",
+      "phonetic": "/ˈpruːfriːd/",
+      "level": 2,
+      "zh": "校对（错别字 / 标点）",
+      "tag": "只查表层硬伤 · 不动结构",
+      "en_gloss": "To read carefully for spelling, grammar, and formatting errors before publishing.",
+      "zh_gloss": "发稿前的最后一道“扫雷”：专门抓错别字、漏掉的逗号和排版错误，不改核心观点。",
+      "when_to_use": "论文提交前、公众号推送前最后检查一遍错别字。",
+      "when_awkward": "大刀阔斧删掉一半章节、重构整篇文章逻辑（那叫 rewrite 或 restructure）。",
+      "example": {
+        "en": "Always proofread the headline twice — typos there are the hardest to miss.",
+        "zh": "标题一定要校对两遍，那里的错别字最显眼。"
+      }
+    },
+    {
+      "word": "censor",
+      "phonetic": "/ˈsensər/",
+      "level": 2,
+      "zh": "审查删减 / 封锁",
+      "tag": "权力介入 · 敏感删除",
+      "en_gloss": "To suppress or remove parts of media deemed politically, legally, or morally unacceptable.",
+      "zh_gloss": "不是为了文章更好看，而是出于合规、敏感或控制目的，强行删改、消音或屏蔽内容。",
+      "when_to_use": "新闻审查、电影敏感镜头被剪、平台屏蔽特定话题。",
+      "when_awkward": "编辑礼貌地帮你把一个病句改顺（那是 edit 或 polish，不是 censor）。",
+      "example": {
+        "en": "The documentary was heavily censored before its theatrical release.",
+        "zh": "那部纪录片在院线上映前遭到了大幅删减审查。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["post", "news", "ad"],
+    "SD": ["report", "share", "explain"],
+    "FW": ["media-source"],
+    "Others": ["yes"],
+    "notes_zh": "同样是“动手改稿”：精简篇幅叫 trim，扫除错别字叫 proofread，出于敏感或控制强行删掉叫 censor。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头，看同一个「改稿（edit）」动作如何从表层校对、精简瘦身，一路切到敏感审查。",
+    "prompt_en": "Slide the lens to see what kind of change 'edit' really means — from fixing typos to trimming fat or censoring facts.",
+    "steps": [
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "edit",
+        "zh": "编辑修改（泛指）",
+        "tag": "万能兜底",
+        "sentence_en": "The producer asked us to edit the segment before tonight's broadcast.",
+        "sentence_zh": "制片人让我们在今晚播出前修改一下这段内容。",
+        "zoom_note_zh": "只知道要改，不知道是查错字、剪节奏，还是被砍掉敏感部分。",
+        "zoom_note_en": "Broad umbrella — could mean polishing, cutting, or suppressing."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "proofread",
+        "zh": "校对扫雷",
+        "tag": "表层纠错",
+        "sentence_en": "Please proofread the subtitles for spelling mistakes before exporting.",
+        "sentence_zh": "导出前请先校对一遍字幕里的拼写错误。",
+        "zoom_note_zh": "不动内容与结构，只抓错字和标点。",
+        "zoom_note_en": "Surface pass — catches typos and punctuation without altering meaning."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "trim",
+        "zh": "修剪精简",
+        "tag": "节奏瘦身",
+        "sentence_en": "We can trim ten minutes of filler without losing the main argument.",
+        "sentence_zh": "我们可以剪掉十分钟废话，完全不损核心论点。",
+        "zoom_note_zh": "为了表达更锐利而主动删繁就简。",
+        "zoom_note_en": "Intentional tightening — cuts excess to sharpen impact."
+      },
+      {
+        "level": 4,
+        "tier": "micro",
+        "word": "censor",
+        "zh": "审查删改",
+        "tag": "外部压制",
+        "sentence_en": "Officials moved to censor the investigative report overnight.",
+        "sentence_zh": "有关方面连夜出手审查封锁了那篇调查报道。",
+        "zoom_note_zh": "动机截然不同：不是为了作品更好，而是为了不让受众看见。",
+        "zoom_note_en": "Gatekeeping by authority — removes information rather than polishing it."
+      }
+    ]
+  }
+}

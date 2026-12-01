@@ -1,0 +1,172 @@
+{
+  "id": "ad",
+  "category": "RU",
+  "ru": "media",
+  "related_rus": ["economy", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "ad",
+    "phonetic": "/æd/",
+    "zh": "广告（大词 · 商业推广锚点）",
+    "en_gloss": "The everyday umbrella word for any paid promotional message — print, digital, or broadcast.",
+    "zh_gloss": "最通用的“广告”大词（advertisement 的简称）：弹窗、海报、电视插播统统都能叫 ad。",
+    "example": {
+      "en": "I skipped the ad after five seconds.",
+      "zh": "五秒一到我就把广告跳过了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "commercial",
+      "phonetic": "/kəˈmɜːrʃəl/",
+      "level": 2,
+      "zh": "电视 / 广播插播广告",
+      "tag": "音视频插播 · 时段固定",
+      "en_gloss": "A paid advertisement broadcast on television, radio, or streaming video.",
+      "zh_gloss": "专门指电视、广播或视频节目中间插播的那一段商业短片。",
+      "when_to_use": "聊超级碗广告大片、看剧时中间插播的广告时段（commercial break）。",
+      "when_awkward": "指杂志上印的一整页平面海报（那叫 print ad，不叫 commercial）。",
+      "example": {
+        "en": "The Super Bowl commercial cost millions for thirty seconds.",
+        "zh": "那支三十秒的超级碗插播广告烧掉了数百万美元。"
+      }
+    },
+    {
+      "word": "sponsor",
+      "phonetic": "/ˈspɑːnsər/",
+      "level": 2,
+      "zh": "赞助商 / 冠名合作",
+      "tag": "原生植入 · 借船出海",
+      "en_gloss": "A brand that pays to support a show, podcast, or event in exchange for prominent mention.",
+      "zh_gloss": "既可指掏钱支持播客/赛事的金主，也指节目开头主播口播的那段“本期赞助商”。",
+      "when_to_use": "播客主念口播、活动冠名、UP 主接洽品牌赞助。",
+      "when_awkward": "指网页角落里随机弹出的垃圾横幅广告。",
+      "example": {
+        "en": "This episode is brought to you by our longtime sponsor.",
+        "zh": "本期节目由我们的长期赞助商呈献。"
+      }
+    },
+    {
+      "word": "clickbait",
+      "phonetic": "/ˈklɪkbeɪt/",
+      "level": 2,
+      "zh": "标题党 / 诱饵链接",
+      "tag": "情绪钩子 · 名不副实",
+      "en_gloss": "Sensationalized headlines designed purely to trick users into clicking.",
+      "zh_gloss": "靠惊悚、悬念或极端情绪骗点击，点进去却货不对板的“标题党”（不可数）。",
+      "when_to_use": "吐槽“震惊！99% 的人都不知道……”这类骗点击的封面和标题。",
+      "when_awkward": "夸赞一篇客观扎实、数据详尽的新闻特稿。",
+      "example": {
+        "en": "Don't fall for that clickbait — the article says nothing new.",
+        "zh": "别上那个标题党的当了，点进去根本没新东西。"
+      }
+    },
+    {
+      "word": "propaganda",
+      "phonetic": "/ˌprɑːpəˈɡændə/",
+      "level": 3,
+      "zh": "政治/意识形态宣传",
+      "tag": "单向灌输 · 强贬义警惕",
+      "en_gloss": "Biased or misleading messaging spread systematically to shape public opinion.",
+      "zh_gloss": "为了政治、意识形态或特定议程而系统性散播的单向洗脑式宣传（带强贬义，不可数）。",
+      "when_to_use": "分析战时海报、片面舆论引导或刻意隐瞒反方声音的宣传机器。",
+      "when_awkward": "形容一家咖啡店在门口贴的“新品半价”促销海报。",
+      "example": {
+        "en": "Critical readers learn to separate verified reporting from propaganda.",
+        "zh": "有判断力的读者会学会把核实报道和洗脑宣传区分开。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["news", "post", "word"],
+    "SD": ["report", "share", "praise"],
+    "FW": ["media-source"],
+    "Others": ["spoiler-alert"],
+    "notes_zh": "同样是“想说服你”的信息，按商业插播、原生赞助、骗点击、系统洗脑四层拆开，瞬间看穿媒体背后的意图。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同传播推子，看一条普通的「广告（ad）」如何暴露出插播、赞助、骗点击或宣传灌输的真实面目。",
+    "prompt_en": "Switch channels to see how a plain 'ad' reveals whether it is a broadcast spot, a sponsor, clickbait, or propaganda.",
+    "base_intent_zh": "核心对象：带有说服/引流目的的信息",
+    "base_intent_en": "Core Subject: Persuasive or promotional media",
+    "meters": {
+      "a_zh": "商业透明度 Transparency",
+      "a_en": "Transparency",
+      "b_zh": "操纵感 Manipulation",
+      "b_en": "Manipulation"
+    },
+    "channels": [
+      {
+        "id": "ad",
+        "label_zh": "基准 · 通用广告",
+        "label_en": "Plain Ad",
+        "word": "ad",
+        "tier": "macro",
+        "warmth": 75,
+        "formality": 35,
+        "prompt_q_en": "Format: Any paid placement",
+        "reply_en": "That sidebar ad reminded me to renew my transit pass.",
+        "reply_zh": "侧边栏那条广告提醒我该续费交通卡了。",
+        "tip_zh": "明码标价的普通广告：你知道它在卖东西，它也直说。",
+        "tip_en": "Transparently paid placement — no disguise."
+      },
+      {
+        "id": "commercial",
+        "label_zh": "电视 · 时段插播",
+        "label_en": "TV Commercial",
+        "word": "commercial",
+        "tier": "micro",
+        "warmth": 85,
+        "formality": 40,
+        "prompt_q_en": "Format: 30-second broadcast break",
+        "reply_en": "The halftime commercial turned a serious drama into a comedy.",
+        "reply_zh": "中场插播的那支广告把严肃剧情拍成了喜剧。",
+        "tip_zh": "专指音视频节目中间打断正片的广告短片。",
+        "tip_en": "Specifically an audio/video spot aired during a broadcast break."
+      },
+      {
+        "id": "sponsor",
+        "label_zh": "播客 · 冠名赞助",
+        "label_en": "Show Sponsor",
+        "word": "sponsor",
+        "tier": "micro",
+        "warmth": 65,
+        "formality": 45,
+        "prompt_q_en": "Format: Host-read partnership",
+        "reply_en": "Our sponsor helped keep this independent podcast free all year.",
+        "reply_zh": "多亏了赞助商，这档独立播客全年才能保持免费。",
+        "tip_zh": "借助创作者信任背书，形式更柔和、往往明说合作关系。",
+        "tip_en": "Supports content directly while borrowing the creator's voice."
+      },
+      {
+        "id": "clickbait",
+        "label_zh": "信息流 · 标题党",
+        "label_en": "Clickbait Trap",
+        "word": "clickbait",
+        "tier": "micro",
+        "warmth": 20,
+        "formality": 82,
+        "prompt_q_en": "Format: Shocking thumbnail & title",
+        "reply_en": "Pure clickbait — ten minutes of fluff for a one-line answer.",
+        "reply_zh": "纯粹的标题党——一句能说完的答案硬水了十分钟。",
+        "tip_zh": "靠悬念和焦虑收割点击，透明度低、操纵感强。",
+        "tip_en": "Weaponizes curiosity to farm clicks without delivering value."
+      },
+      {
+        "id": "propaganda",
+        "label_zh": "舆论 · 单向宣传",
+        "label_en": "Propaganda",
+        "word": "propaganda",
+        "tier": "micro",
+        "warmth": 8,
+        "formality": 96,
+        "prompt_q_en": "Format: One-sided state or faction campaign",
+        "reply_en": "State-backed propaganda repeated the same slogan across every channel.",
+        "reply_zh": "官方主导的舆论宣传在所有渠道反复刷屏同一句口号。",
+        "tip_zh": "最高操纵感：假装成新闻或共识，实则服务于单向议程。",
+        "tip_en": "Maximum manipulation — disguises one-sided agenda as truth."
+      }
+    ]
+  }
+}

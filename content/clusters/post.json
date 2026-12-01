@@ -1,0 +1,123 @@
+{
+  "id": "post",
+  "category": "RU",
+  "ru": "media",
+  "related_rus": ["language", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "post",
+    "phonetic": "/poʊst/",
+    "zh": "帖子 / 发布的内容（大词 · 网络信息锚点）",
+    "en_gloss": "Any piece of text, photo, or video published online — fast, generic, and format-blind.",
+    "zh_gloss": "社交媒体时代的万能兜底大词：朋友圈、微博、博客、视频动态，统统都能叫 post。",
+    "example": {
+      "en": "Her latest post sparked hundreds of thoughtful replies.",
+      "zh": "她最新发的那条帖子引发了数百条认真的回复。"
+    }
+  },
+  "micros": [
+    {
+      "word": "caption",
+      "phonetic": "/ˈkæpʃən/",
+      "level": 2,
+      "zh": "配文 / 图注",
+      "tag": "依附画面 · 短小点睛",
+      "en_gloss": "A brief line of text accompanying a photo, video, or illustration.",
+      "zh_gloss": "专门跟在照片、海报或视频下面的那一两行解释或吐槽文字。",
+      "when_to_use": "发 Instagram / 小红书配图时写的那段文字，或新闻图片底下的说明。",
+      "when_awkward": "指一篇两千字的纯文字深度长文。",
+      "example": {
+        "en": "The photo is great, and the witty caption makes it even better.",
+        "zh": "照片很棒，机智的配文更是点睛之笔。"
+      }
+    },
+    {
+      "word": "thread",
+      "phonetic": "/θred/",
+      "level": 2,
+      "zh": "串推 / 连续讨论帖",
+      "tag": "多条串联 · 展开拆解",
+      "en_gloss": "A connected series of short posts or replies unfolding one topic step by step.",
+      "zh_gloss": "把一个复杂话题拆成 1/N、2/N 连续发出来的长串，或论坛里层层叠叠的讨论楼。",
+      "when_to_use": "在 X / 论坛里连发七八条拆解一个行业事件，或顺着某条讨论往下盖楼。",
+      "when_awkward": "指孤零零只有一句话的单条动态。",
+      "example": {
+        "en": "He broke down the entire policy change in a ten-part thread.",
+        "zh": "他用一条十连发的串推把整个政策变动拆解得清清楚楚。"
+      }
+    },
+    {
+      "word": "newsletter",
+      "phonetic": "/ˈnuːzletər/",
+      "level": 2,
+      "zh": "订阅通讯 / 专栏简报",
+      "tag": "定期直达邮箱 · 深度策展",
+      "en_gloss": "A regular curated digest or essay sent directly to subscribers' inboxes.",
+      "zh_gloss": "不靠算法推荐、由作者每周或每月定期发进读者邮箱的深度专栏与精选通讯。",
+      "when_to_use": "订阅独立作者、行业观察者或产品团队的定期邮件简报。",
+      "when_awkward": "随手发在朋友圈里的一句碎碎念。",
+      "example": {
+        "en": "I read her Sunday newsletter with my morning coffee every week.",
+        "zh": "我每周都会配着早咖啡读她的周日订阅通讯。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["news", "ad", "story"],
+    "SD": ["share", "edit", "report"],
+    "FW": ["media-prep", "media-source"],
+    "Others": ["spoiler-alert"],
+    "notes_zh": "从万能的 post 出发：给图配字叫 caption，连发拆解叫 thread，直达邮箱的定期深度写作叫 newsletter。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头缩放，看同一个「发出来的内容（post）」如何精确变身为图注、连载串推或订阅通讯。",
+    "prompt_en": "Slide the zoom lens to see a generic 'post' sharpen into a caption, a thread, or a newsletter.",
+    "steps": [
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "post",
+        "zh": "帖子 / 动态（泛指）",
+        "tag": "万能兜底",
+        "sentence_en": "She published a quick post about the design conference.",
+        "sentence_zh": "她发了一条关于设计大会的简短动态。",
+        "zoom_note_zh": "只说“发了个东西”，看不出是配图、连发还是邮件专栏。",
+        "zoom_note_en": "Generic online update — reveals nothing about format or depth."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "caption",
+        "zh": "配文 / 图注",
+        "tag": "依附视觉",
+        "sentence_en": "She wrote a clever caption under the backstage photo.",
+        "sentence_zh": "她在后台照下面写了一句巧妙的配文。",
+        "zoom_note_zh": "聚焦到“图下文字”，离开画面就不成立。",
+        "zoom_note_en": "Zooms onto the short line anchored to a visual frame."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "thread",
+        "zh": "串推 / 连续拆解",
+        "tag": "多条展开",
+        "sentence_en": "She turned her conference notes into a clear twelve-part thread.",
+        "sentence_zh": "她把参会笔记写成了一条清晰的十二连发串推。",
+        "zoom_note_zh": "从单条变成“一条接一条的逻辑链”，适合信息密度高的拆解。",
+        "zoom_note_en": "Expands into a linked chain of posts walking through one idea."
+      },
+      {
+        "level": 4,
+        "tier": "micro",
+        "word": "newsletter",
+        "zh": "订阅通讯",
+        "tag": "邮箱直达",
+        "sentence_en": "Her weekly newsletter delivers curated links straight to four thousand readers.",
+        "sentence_zh": "她的周刊通讯每周把精选链接直接送到四千位读者的邮箱里。",
+        "zoom_note_zh": "最高沉淀度：摆脱信息流刷屏，建立长期订阅关系。",
+        "zoom_note_en": "Highest permanence — curated long-form delivered directly to subscribers."
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "media-source",
+  "category": "FW",
+  "ru": "media",
+  "related_rus": ["language", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "according to",
+    "phonetic": "/əˈkɔːrdɪŋ tuː/",
+    "zh": "据……所说（大词 · 归因骨架）",
+    "en_gloss": "The standard neutral attribution phrase — points to a source without doubting or endorsing it.",
+    "zh_gloss": "新闻里最标准的归因骨架：把“谁说的”亮出来，保持中立不站队。",
+    "example": {
+      "en": "According to the latest survey, remote work remains popular.",
+      "zh": "据最新调查显示，远程办公依然很受欢迎。"
+    }
+  },
+  "micros": [
+    {
+      "word": "reportedly",
+      "phonetic": "/rɪˈpɔːrtɪdli/",
+      "level": 2,
+      "zh": "据报道 / 传闻称",
+      "tag": "副词 · 留出核实余地",
+      "en_gloss": "Used when a claim comes from media reports you have not personally verified.",
+      "zh_gloss": "放在动词前面，意思相当于“有报道这么说，但我自己还没亲自核实”，是英文新闻的标准免责盾牌。",
+      "when_to_use": "转述尚未官宣或自己没亲眼看到的新闻消息。",
+      "when_awkward": "说自己刚亲手做完的事（如 I reportedly drank coffee 会像在自嘲失忆）。",
+      "example": {
+        "en": "The two studios are reportedly discussing a joint project.",
+        "zh": "据报道，两家工作室正在商谈一个联合项目。"
+      }
+    },
+    {
+      "word": "allegedly",
+      "phonetic": "/əˈledʒɪdli/",
+      "level": 3,
+      "zh": "据称 / 涉嫌（尚未定案）",
+      "tag": "法律与争议防线 · 防诽谤",
+      "en_gloss": "Signals an accusation or disputed claim that has not been proven in court.",
+      "zh_gloss": "涉案、爆料或争议报道里的核心防线词：意思是“有人这么指控，但法院还没判/还没实锤”。",
+      "when_to_use": "报道未决诉讼、涉嫌违规、争议性指控。",
+      "when_awkward": "转述毫无争议的好消息（如“她涉嫌考了满分”）。",
+      "example": {
+        "en": "He allegedly shared confidential files with a competitor.",
+        "zh": "他涉嫌向竞争对手泄露机密文件。"
+      }
+    },
+    {
+      "word": "off the record",
+      "phonetic": "/ˌɔːf ðə ˈrekərd/",
+      "level": 2,
+      "zh": "私下不作记录地",
+      "tag": "采访契约 · 不得公开署名",
+      "en_gloss": "Shared privately with a reporter on the condition that it will not be published or attributed.",
+      "zh_gloss": "记者采访时的行规暗号：这话只告诉你帮理解背景，不能写进报道里点我的名。",
+      "when_to_use": "知情人士私下吹风、会议上想说几句不留纪要的实话。",
+      "when_awkward": "对着几百人的公开新闻发布会讲开场白。",
+      "example": {
+        "en": "Off the record, most insiders expect the deal to close next month.",
+        "zh": "私下不作记录地说，大多数圈内人预计这笔交易下个月就能敲定。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["news", "ad", "word"],
+    "SD": ["report", "share", "edit"],
+    "FW": ["media-prep", "say-tell"],
+    "Others": ["spoiler-alert"],
+    "notes_zh": "英文媒体最讲究“责任边界”：中性引述用 according to，留余地用 reportedly，涉争议防诽谤用 allegedly，私下吹风用 off the record。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "切换 4 种“消息归因”骨架，感受记者和说话人如何划清“谁负责、信几分”的边界。",
+    "prompt_en": "Flip between attribution frames to see how speakers signal source distance and legal caution.",
+    "scenarios": [
+      {
+        "ru": "media",
+        "ru_zh": "新闻转述 · 责任与核实边界",
+        "clause_a_en": "Pick the attribution frame that matches how sure you are:",
+        "clause_a_zh": "根据你对消息核实程度与责任边界的把握，拨动开关：",
+        "switches": [
+          {
+            "word": "according to",
+            "tier": "macro",
+            "clause_b_en": "According to the city's annual report, bike commuting rose eighteen percent.",
+            "clause_b_zh": "根据市政府的年度报告，骑行通勤率上升了 18%。",
+            "tilt": -40,
+            "relation_zh": "中性 · 明确点名来源",
+            "relation_en": "Neutral Attribution",
+            "nuance_zh": "最稳妥的通用骨架：记得接名词/机构，别接 according to me（说自己用 in my view）。",
+            "nuance_en": "Point to an external source — never say 'according to me'."
+          },
+          {
+            "word": "reportedly",
+            "tier": "micro",
+            "clause_b_en": "The flagship store is reportedly planning a major remodel this summer.",
+            "clause_b_zh": "据报道，那家旗舰店正计划今年夏天进行大规模翻新。",
+            "tilt": 0,
+            "relation_zh": "转述 · 保留核实余地",
+            "relation_en": "Unverified Report",
+            "nuance_zh": "插在 be 动词后或实义动词前，一句话立刻带上“消息有待进一步证实”的分寸感。",
+            "nuance_en": "Signals secondhand reporting without sounding accusatory."
+          },
+          {
+            "word": "allegedly",
+            "tier": "micro",
+            "clause_b_en": "The contractor allegedly billed the agency for hours never worked.",
+            "clause_b_zh": "该承包商涉嫌向机构虚报了从未实际工作的工时。",
+            "tilt": 35,
+            "relation_zh": "争议 · 涉嫌未定案",
+            "relation_en": "Unproven Claim",
+            "nuance_zh": "只用于负面指控或争议行为，正面好消息绝对不要用 allegedly。",
+            "nuance_en": "Reserved for disputed accusations — never used for praise."
+          },
+          {
+            "word": "off the record",
+            "tier": "micro",
+            "clause_b_en": "Speaking off the record: even the engineers doubt the launch date will hold.",
+            "clause_b_zh": "私下说句不作记录的话：连工程师自己都怀疑发布日期保不住。",
+            "tilt": 58,
+            "relation_zh": "私下 · 不写进纪要",
+            "relation_en": "Confidential",
+            "nuance_zh": "和它成对的是 on the record（可公开记录引用）。",
+            "nuance_en": "Pair it with 'on the record' when someone agrees to be quoted."
+          }
+        ]
+      }
+    ]
+  }
+}
