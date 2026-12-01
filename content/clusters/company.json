@@ -1,0 +1,138 @@
+{
+  "id": "company",
+  "category": "RU",
+  "ru": "economy",
+  "related_rus": ["work", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "company",
+    "phonetic": "/ˈkʌmpəni/",
+    "zh": "公司（大词 · 商业主体锚点）",
+    "en_gloss": "The everyday umbrella word for any business organization — small shop or global giant.",
+    "zh_gloss": "商业组织最通用的“公司”大词：5 人小工作室和 50 万人的跨国巨头都能叫 company。",
+    "example": {
+      "en": "She joined a logistics company right after graduation.",
+      "zh": "她毕业后直接加入了一家物流公司。"
+    }
+  },
+  "micros": [
+    {
+      "word": "startup",
+      "phonetic": "/ˈstɑːrtʌp/",
+      "level": 2,
+      "zh": "初创公司",
+      "tag": "早期高速试错 · 追求增长",
+      "en_gloss": "A young, fast-moving company built around a new product or scalable business model.",
+      "zh_gloss": "刚起步、还在快速迭代产品和找商业模式的创业公司（注意：街边刚开张的夫妻面包店通常叫 small business，不叫 startup）。",
+      "when_to_use": "科技/设计创业公司、拿风投融资的早期团队。",
+      "when_awkward": "把一家成立于 1890 年的百年银行叫 startup。",
+      "example": {
+        "en": "Working at a twelve-person startup means wearing three hats at once.",
+        "zh": "在十二人的初创公司工作，意味着一个人得同时顶三个角色。"
+      }
+    },
+    {
+      "word": "agency",
+      "phonetic": "/ˈeɪdʒənsi/",
+      "level": 2,
+      "zh": "代理/专业服务机构（乙方）",
+      "tag": "承接客户项目 · 广告/设计/公关",
+      "en_gloss": "A specialized firm hired by clients to handle creative, marketing, travel, or talent services.",
+      "zh_gloss": "专门帮甲方干活的专业服务公司：广告公司（ad agency）、设计工作室、公关公司、猎头中介（也指政府机构）。",
+      "when_to_use": "区分“在甲方品牌方工作（in-house）”还是“在乙方代理商工作（at an agency）”。",
+      "when_awkward": "指自己造汽车卖给消费者的制造业巨头。",
+      "example": {
+        "en": "The beverage brand hired a boutique design agency for its rebrand.",
+        "zh": "那家饮料品牌聘请了一家精品设计机构来做品牌重塑。"
+      }
+    },
+    {
+      "word": "corporation",
+      "phonetic": "/ˌkɔːrpəˈreɪʃən/",
+      "level": 2,
+      "zh": "大型企业 / 股份公司",
+      "tag": "体量庞大 · 层级制度严明",
+      "en_gloss": "A large, legally structured company — often with thousands of employees and shareholders.",
+      "zh_gloss": "规模庞大、架构严谨的大型企业或跨国集团（形容词 corporate 自带“大厂/大企业官僚感”）。",
+      "when_to_use": "讨论跨国巨头、企业社会责任、大公司制度文化。",
+      "when_awkward": "称呼三个人合伙开的街角咖啡店。",
+      "example": {
+        "en": "Multinational corporations face growing pressure to cut carbon emissions.",
+        "zh": "跨国大企业正面临越来越大的减碳压力。"
+      }
+    },
+    {
+      "word": "monopoly",
+      "phonetic": "/məˈnɑːpəli/",
+      "level": 3,
+      "zh": "垄断企业 / 市场独占",
+      "tag": "一家独大 · 缺乏竞争",
+      "en_gloss": "A company or entity with exclusive control over a market and no real competition.",
+      "zh_gloss": "彻底把市场吃干抹净、别家进不来的“垄断者”（如反垄断法 antitrust 就专门治它）。",
+      "when_to_use": "经济课或新闻里讨论公用事业垄断、平台反垄断调查。",
+      "when_awkward": "形容一条街上有十家竞争对手的普通奶茶店。",
+      "example": {
+        "en": "Regulators stepped in to break up the rail monopoly.",
+        "zh": "监管机构介入打破了铁路行业的垄断局面。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["money", "price", "job"],
+    "SD": ["invest", "buy", "manage"],
+    "FW": ["econ-prep", "econ-scale"],
+    "Others": ["on-the-house"],
+    "notes_zh": "商业主体的体量与角色阶梯：早期试错叫 startup，服务甲方叫 agency，大型规范集团叫 corporation，独占市场叫 monopoly。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看同一个「商业组织（company）」如何从 10 人初创、专业乙方一路放大到大型集团与市场垄断。",
+    "prompt_en": "Slide the lens from a scrappy 'startup' to 'company', 'corporation', and market 'monopoly'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "startup",
+        "zh": "初创公司（灵活试错）",
+        "zoom": "0.5× 早期小队",
+        "sentence_en": "Their five-person startup shipped its first app in six weeks.",
+        "sentence_zh": "他们五个人的初创团队六周就上线了第一款应用。",
+        "zoom_note_zh": "最小最灵活：拼速度与创新，制度还在摸索中。",
+        "zoom_note_en": "Small, fast, and experimental."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "company",
+        "zh": "公司（通用大词）",
+        "zoom": "1× 标准",
+        "sentence_en": "She has worked at the same software company for four years.",
+        "sentence_zh": "她在同一家软件公司工作了四年。",
+        "zoom_note_zh": "最百搭的日常锚点，不透露规模和结构。",
+        "zoom_note_en": "Everyday umbrella for any business."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "corporation",
+        "zh": "大型股份企业（制度庞大）",
+        "zoom": "3× 大型集团",
+        "sentence_en": "A global corporation employs tens of thousands across thirty countries.",
+        "sentence_zh": "一家跨国大企业在三十个国家雇佣了数万名员工。",
+        "zoom_note_zh": "体量与层级明显放大，自带严谨治理结构。",
+        "zoom_note_en": "Large-scale enterprise with formal governance."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "monopoly",
+        "zh": "市场垄断者（一家独大）",
+        "zoom": "10× 独占市场",
+        "sentence_en": "Without rivals, a monopoly can raise prices with little pushback.",
+        "sentence_zh": "没有竞争对手时，垄断企业几乎可以毫无阻力地涨价。",
+        "zoom_note_zh": "市场力量极值：不仅公司大，而且把整条赛道占满了。",
+        "zoom_note_en": "Total market dominance with no real competitors."
+      }
+    ]
+  }
+}

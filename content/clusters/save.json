@@ -1,0 +1,107 @@
+{
+  "id": "save",
+  "category": "SD",
+  "ru": "economy",
+  "related_rus": ["daily-life", "psychology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "save",
+    "phonetic": "/seɪv/",
+    "zh": "存钱 / 省钱（大词 · 留存锚点）",
+    "en_gloss": "The everyday verb for keeping money aside or avoiding unnecessary spending.",
+    "zh_gloss": "最通用的“存钱/省钱”大词：既可指少花钱（save money），也可指把钱攒起来（save up），但看不出存在银行、偷偷藏起还是彻底挥霍的对比。",
+    "example": {
+      "en": "Cooking at home helped us save three hundred dollars a month.",
+      "zh": "在家做饭帮我们每个月省下了三百美元。"
+    }
+  },
+  "micros": [
+    {
+      "word": "deposit",
+      "phonetic": "/dɪˈpɑːzɪt/",
+      "level": 2,
+      "zh": "存入（银行账户）",
+      "tag": "正规金融 · 落袋入账",
+      "en_gloss": "To place money safely into a bank account or hand over a security sum.",
+      "zh_gloss": "去银行或手机银行把钱正规“存进账户”（名词也指租房“押金”或买房“定金”）。",
+      "when_to_use": "去柜台存现金、把支票存入银行账户、交租房押金。",
+      "when_awkward": "把十块钱零钱塞进家里牛仔裤口袋。",
+      "example": {
+        "en": "She deposited half of her freelance check straight into savings.",
+        "zh": "她把自由职业支票的一半直接存进了储蓄账户。"
+      }
+    },
+    {
+      "word": "stash",
+      "phonetic": "/stæʃ/",
+      "level": 2,
+      "zh": "悄悄藏起 / 留私房钱",
+      "tag": "非正式 · 备急小金库",
+      "en_gloss": "To tuck money or valuables away in a secret or safe spot for later.",
+      "zh_gloss": "带点可爱或神秘感：把应急现金塞进书本夹层、旅行背包夹袋或单独开个不看的小金库。",
+      "when_to_use": "旅行时在鞋垫或内袋藏一百美元备用金、攒一笔应急小金库。",
+      "when_awkward": "上市公司年报里写“把 5000 万美元 stash 进国债”。",
+      "example": {
+        "en": "He always stashes an extra twenty-dollar bill inside his passport cover.",
+        "zh": "他总是在护照夹里藏一张二十美元的备用钞票。"
+      }
+    },
+    {
+      "word": "cut back",
+      "phonetic": "/kʌt bæk/",
+      "level": 2,
+      "zh": "削减开支 / 节流",
+      "tag": "主动做减法 · 砍掉非必要消费",
+      "en_gloss": "To deliberately reduce spending on non-essentials.",
+      "zh_gloss": "不是被动没钱，而是有意识地勒紧腰带：少点外卖、退掉不看的视频会员（cut back on takeout）。",
+      "when_to_use": "做年度省钱计划、公司压缩差旅预算。",
+      "when_awkward": "已经把钱稳稳存进定期存款后的动作。",
+      "example": {
+        "en": "We cut back on impulse delivery orders and noticed the difference immediately.",
+        "zh": "我们削减了冲动点的外卖，效果立竿见影。"
+      }
+    },
+    {
+      "word": "squander",
+      "phonetic": "/ˈskwɑːndər/",
+      "level": 3,
+      "zh": "挥霍 / 糟蹋（钱财或机会）",
+      "tag": "强反义对比 · 败光积蓄",
+      "en_gloss": "To waste money, time, or a rare opportunity foolishly and carelessly.",
+      "zh_gloss": "save 的极致反面教材：把辛苦攒下的积蓄、遗产或大好优势糊里糊涂挥霍一空（带强惋惜贬义）。",
+      "when_to_use": "警示中彩票后乱花钱很快败光、浪费大好领先优势。",
+      "when_awkward": "正常花钱买刚需日用品。",
+      "example": {
+        "en": "He squandered his entire inheritance in less than two years.",
+        "zh": "他在不到两年时间里把继承的遗产挥霍一空。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["money", "price", "company"],
+    "SD": ["invest", "buy"],
+    "FW": ["econ-prep", "econ-scale"],
+    "Others": ["on-the-house"],
+    "notes_zh": "守住现金流的四种姿态：主动节流叫 cut back，藏进私房小金库叫 stash，正规存银行叫 deposit，反面败光叫 squander。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「肆意挥霍 ↔ 谨慎留存」和「口语/私下 ↔ 正式/金融」两个维度上，定位 save 的 4 个精准小词。",
+    "prompt_en": "Map money-keeping verbs across prudence (waste vs. preserve) and formality.",
+    "axes": {
+      "x_low_zh": "挥霍流失 · Waste",
+      "x_high_zh": "谨慎留存 · Preserve",
+      "y_low_zh": "私下 / 日常 · Informal",
+      "y_high_zh": "正规 / 制度化 · Formal"
+    },
+    "template_en": "With her year-end bonus, she chose to {verb}.",
+    "template_zh": "拿到年终奖后，她决定{zh_verb}。",
+    "points": [
+      { "word": "squander", "past": "squander it", "zh_verb": "肆意挥霍一空", "x": 12, "y": 64, "tier": "micro", "note_zh": "极致反义：把钱和机会白白糟蹋掉。", "note_en": "Foolishly wastes a valuable sum or windfall." },
+      { "word": "cut back", "past": "cut back on extras", "zh_verb": "趁机削减日常多余开支", "x": 66, "y": 24, "tier": "micro", "note_zh": "从支出端节流：砍掉不必要的消费习惯。", "note_en": "Trims non-essential spending from the budget." },
+      { "word": "save", "past": "save it", "zh_verb": "存起来（通用）", "x": 68, "y": 54, "tier": "macro", "note_zh": "日常大词：最顺口的“省钱/攒钱”。", "note_en": "Everyday anchor for keeping or economizing money." },
+      { "word": "stash", "past": "stash it away", "zh_verb": "悄悄藏进应急小金库", "x": 86, "y": 16, "tier": "micro", "note_zh": "私密带画面感：塞进安全角落以备不时之需。", "note_en": "Tucks cash away in a private emergency spot." },
+      { "word": "deposit", "past": "deposit it", "zh_verb": "正规存进银行账户", "x": 90, "y": 86, "tier": "micro", "note_zh": "正式金融动作：资金落入银行账户。", "note_en": "Formal banking action placing funds in an account." }
+    ]
+  }
+}

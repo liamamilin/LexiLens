@@ -1,0 +1,146 @@
+{
+  "id": "econ-scale",
+  "category": "FW",
+  "ru": "economy",
+  "related_rus": ["daily-life", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "cheap",
+    "phonetic": "/tʃiːp/",
+    "zh": "便宜的（大词 · 易踩雷评价词）",
+    "en_gloss": "Low in price — but often implies shoddy quality or stinginess when used without care.",
+    "zh_gloss": "中文想夸“物美价廉”常顺嘴说 cheap，但在英文里 cheap 极易带出“廉价劣质、小气抠门”的贬义！",
+    "example": {
+      "en": "The plastic tripod felt cheap and wobbled in light wind.",
+      "zh": "那个塑料三脚架质感很廉价，微风一吹就晃。"
+    }
+  },
+  "micros": [
+    {
+      "word": "affordable",
+      "phonetic": "/əˈfɔːrdəbl/",
+      "level": 2,
+      "zh": "负担得起的 / 亲民高性价比",
+      "tag": "正面夸赞 · 普通人买得起",
+      "en_gloss": "Reasonably priced so ordinary people can comfortably pay for it without sacrificing dignity.",
+      "zh_gloss": "代替 cheap 夸产品或房价“价格亲民、负担得起”的最佳正面词（affordable housing 保障性住房、affordable luxury 轻奢）。",
+      "when_to_use": "夸一家餐厅定价实在、夸某款入门相机性价比高。",
+      "when_awkward": "吐槽一件线头乱飞、一洗就缩水的劣质衣服（那才用 cheap）。",
+      "example": {
+        "en": "Reliable public transit keeps city life affordable for young families.",
+        "zh": "可靠的公共交通让年轻家庭在城市里的生活成本负担得起。"
+      }
+    },
+    {
+      "word": "inexpensive",
+      "phonetic": "/ˌɪnɪkˈspensɪv/",
+      "level": 2,
+      "zh": "价格不贵的 / 实惠的",
+      "tag": "中性客观 · 不掉价",
+      "en_gloss": "Low in cost without suggesting poor quality.",
+      "zh_gloss": "比 cheap 礼貌得多：客观说明“这东西花钱不多，但质量完全在线”（an inexpensive gift 一份不贵但贴心的小礼物）。",
+      "when_to_use": "送朋友不贵重但用心的伴手礼、推荐平价好物。",
+      "when_awkward": "买一件售价五位数的奢侈品大衣。",
+      "example": {
+        "en": "A handwritten card is an inexpensive gesture people keep for years.",
+        "zh": "一张手写贺卡是花钱不多、却能让人珍藏多年的心意。"
+      }
+    },
+    {
+      "word": "overpriced",
+      "phonetic": "/ˌoʊvərˈpraɪst/",
+      "level": 2,
+      "zh": "虚高溢价的 / 不值这个价",
+      "tag": "精准吐槽 · 智商税",
+      "en_gloss": "Costing far more than its actual quality or usefulness is worth.",
+      "zh_gloss": "比单纯说 expensive 更精准的吐槽：不是绝对数字大，而是“东西就值二十，它敢卖两百”！",
+      "when_to_use": "吐槽机场瓶装水、景区纪念品或华而不实的网红店。",
+      "when_awkward": "形容一件手工耗费半年、货真价实昂贵的艺术品。",
+      "example": {
+        "en": "Skip the airport cafés — the sandwiches are tiny and wildly overpriced.",
+        "zh": "别去机场咖啡馆了——三明治小得可怜，价格还虚高得离谱。"
+      }
+    },
+    {
+      "word": "priceless",
+      "phonetic": "/ˈpraɪsləs/",
+      "level": 2,
+      "zh": "无价的 / 钱买不到的",
+      "tag": "注意词根陷阱 · 不是“一文不值”！",
+      "en_gloss": "So precious or irreplaceable that no amount of money could ever buy it.",
+      "zh_gloss": "超级经典陷阱词：看到 -less 千万别当成“没价值”！恰恰相反，它指“珍贵到无法用钱标价”（无价之宝；也形容极其搞笑的表情 priceless reaction）。",
+      "when_to_use": "形容全家老照片、传世文物或朋友听到惊喜时的无价表情。",
+      "when_awkward": "用来形容超市里免费试吃的小饼干。",
+      "example": {
+        "en": "The look on her face when she opened the letter was priceless.",
+        "zh": "她拆开信封时脸上的表情真是无价。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["price", "money"],
+    "SD": ["buy", "save"],
+    "FW": ["econ-prep"],
+    "Others": ["on-the-house"],
+    "notes_zh": "告别容易得罪人的 cheap：夸性价比用 affordable，礼貌说不贵用 inexpensive，吐槽智商税用 overpriced，珍贵到买不到用 priceless。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动性价比评价开关，避开 cheap 的“廉价贬义坑”，并记住 priceless 是“无价之宝”而不是“没价值”。",
+    "prompt_en": "Flip between price-value adjectives to avoid calling a great bargain 'cheap'.",
+    "scenarios": [
+      {
+        "ru": "economy",
+        "ru_zh": "性价比评价 · 四档精准定调",
+        "clause_a_en": "Choose the adjective that matches both price and quality:",
+        "clause_a_zh": "看清东西是“性价比高”“不贵”“智商税”还是“钱买不到”：",
+        "switches": [
+          {
+            "word": "affordable",
+            "tier": "micro",
+            "clause_b_en": "The neighborhood bakery keeps fresh sourdough affordable for students.",
+            "clause_b_zh": "这家社区面包店把新鲜酸面包的定价维持在学生也负担得起的水平。",
+            "tilt": -40,
+            "relation_zh": "亲民买得起（正面夸赞）",
+            "relation_en": "Fair & Accessible",
+            "nuance_zh": "夸餐厅、住房、软件定价良心，首选 affordable。",
+            "nuance_en": "Warm, respectful praise for fair pricing."
+          },
+          {
+            "word": "inexpensive",
+            "tier": "micro",
+            "clause_b_en": "Swap in an inexpensive stainless kettle that will still last ten years.",
+            "clause_b_zh": "换一个价格不贵、但同样能用十年的不锈钢水壶。",
+            "tilt": -12,
+            "relation_zh": "实惠不掉价（中性客观）",
+            "relation_en": "Low Cost, Solid Quality",
+            "nuance_zh": "剥掉了 cheap 的贬义壳，只陈述“花钱少、东西不差”。",
+            "nuance_en": "Polite, neutral alternative to 'cheap'."
+          },
+          {
+            "word": "overpriced",
+            "tier": "micro",
+            "clause_b_en": "Five dollars for lukewarm tap water in a souvenir cup feels overpriced.",
+            "clause_b_zh": "纪念杯装的温吞自来水卖五美元，实在太溢价了。",
+            "tilt": 25,
+            "relation_zh": "虚高不值（吐槽溢价）",
+            "relation_en": "Poor Value",
+            "nuance_zh": "比 expensive 更有说服力：直指“价格配不上质量”。",
+            "nuance_en": "Critiques the gap between price and real worth."
+          },
+          {
+            "word": "priceless",
+            "tier": "micro",
+            "clause_b_en": "Grandma's handwritten recipe notebook is completely priceless to our family.",
+            "clause_b_zh": "外婆手写的菜谱笔记本对我们家来说是完全无价的珍宝。",
+            "tilt": 58,
+            "relation_zh": "无价之宝（无法标价）",
+            "relation_en": "Beyond Any Price",
+            "nuance_zh": "注意：worthless 才是“一文不值”，priceless 是“珍贵到买不到”！",
+            "nuance_en": "Means invaluable — never confuse with 'worthless'."
+          }
+        ]
+      }
+    ]
+  }
+}

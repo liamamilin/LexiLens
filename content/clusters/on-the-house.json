@@ -1,0 +1,172 @@
+{
+  "id": "on-the-house",
+  "category": "Others",
+  "ru": "economy",
+  "related_rus": ["daily-life", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "free",
+    "phonetic": "/friː/",
+    "zh": "免费的（大词 · 买单与花销锚点）",
+    "en_gloss": "The basic word for costing zero money — clear, though flat in social dining or money talk.",
+    "zh_gloss": "日常聊买单、请客、吐槽太贵时，光会说 free 或 expensive 远远不够；下面四个地道习惯用语能救活无数餐桌与账单对话。",
+    "example": {
+      "en": "The refills here are free.",
+      "zh": "这里的续杯是免费的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "on the house",
+      "phonetic": "/ɑːn ðə haʊs/",
+      "level": 2,
+      "zh": "店家请客 / 免单赠送",
+      "tag": "餐厅酒吧礼遇 · 人情味",
+      "en_gloss": "Provided free of charge by the restaurant, café, or bar as a goodwill gesture.",
+      "zh_gloss": "服务员端上一盘甜点或咖啡微笑着说 It's on the house——意思就是“这盘算店里请您的，不收钱！”。",
+      "when_to_use": "餐厅上菜慢送的小甜品、熟客光顾老板免单的一杯酒。",
+      "when_awkward": "朋友之间在家里分摊外卖钱（只有商家请客才叫 on the house）。",
+      "example": {
+        "en": "Because we waited twenty minutes for a table, dessert was on the house.",
+        "zh": "因为我们等位等了二十分钟，甜点算店家请客免单。"
+      }
+    },
+    {
+      "word": "my treat",
+      "phonetic": "/maɪ triːt/",
+      "level": 2,
+      "zh": "我请客 / 这顿算我的",
+      "tag": "朋友间抢买单 · 温暖大方",
+      "en_gloss": "A warm, natural way to insist on paying the bill for a friend or colleague.",
+      "zh_gloss": "比硬邦邦的 I will pay for you 地道一万倍：微笑着说一声 It's my treat! 或 Coffee's on me!。",
+      "when_to_use": "请朋友喝咖啡、庆祝同事升职主动买单。",
+      "when_awkward": "跟公司财务报销差旅费的时候。",
+      "example": {
+        "en": "Put your wallet away — lunch is my treat today.",
+        "zh": "把钱包收起来吧——今天午饭我请客。"
+      }
+    },
+    {
+      "word": "split the bill",
+      "phonetic": "/splɪt ðə bɪl/",
+      "level": 2,
+      "zh": "平摊账单 / AA 制",
+      "tag": "注意：老外不说 AA ❌！",
+      "en_gloss": "To divide a restaurant or group check evenly among everyone at the table.",
+      "zh_gloss": "必改中式英语第一名！英文里没有 \"let's AA\" ❌，地道说法就是 **split the bill** 或 **go Dutch**。",
+      "when_to_use": "一群朋友聚餐结束，大家平摊账单。",
+      "when_awkward": "自己一个人点一杯外带咖啡（没人和你分）。",
+      "example": {
+        "en": "There are six of us, so let's just split the bill evenly.",
+        "zh": "我们一共六个人，直接平摊账单吧。"
+      }
+    },
+    {
+      "word": "cost an arm and a leg",
+      "phonetic": "/kɔːst æn ɑːrm ænd ə leɡ/",
+      "level": 2,
+      "zh": "贵得离谱 / 割肉大出血",
+      "tag": "口语神级比喻 · 肉疼感",
+      "en_gloss": "To be outrageously expensive — feels like paying with your own limbs.",
+      "zh_gloss": "比 very expensive 形象十倍的口语吐槽：“修一次车/租市区公寓简直贵掉一只胳膊一条腿！”。",
+      "when_to_use": "和朋友吐槽天价房租、修车账单或演唱会黄牛票。",
+      "when_awkward": "在严谨的银行财务审计报告里写这句话。",
+      "example": {
+        "en": "Renting a two-bedroom near the park costs an arm and a leg.",
+        "zh": "在公园附近租套两居室简直贵得肉疼。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["price", "money", "company"],
+    "SD": ["buy", "save"],
+    "FW": ["econ-prep", "econ-scale"],
+    "Others": ["help-yourself", "yes"],
+    "notes_zh": "餐桌与买单四大地道习惯语：店家送叫 on the house，我请客叫 my treat，AA 叫 split the bill，贵得肉疼叫 cost an arm and a leg。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同买单与消费对话场景，把干巴巴的 free / expensive 换成地道餐桌话术。",
+    "prompt_en": "Switch dining and spending moments to pick the most natural bill-paying phrase.",
+    "base_intent_zh": "核心意图：聊谁来买单或价格感受",
+    "base_intent_en": "Core Intent: Handling bills, treats, and steep prices",
+    "meters": {
+      "a_zh": "社交温度 Social Warmth",
+      "a_en": "Social Warmth",
+      "b_zh": "口袋压力 Wallet Pain",
+      "b_en": "Wallet Pain"
+    },
+    "channels": [
+      {
+        "id": "free",
+        "label_zh": "基准 · 直白免费",
+        "label_en": "Plain Free",
+        "word": "free",
+        "tier": "macro",
+        "warmth": 60,
+        "formality": 5,
+        "prompt_q_en": "Moment: Checking ticket perks",
+        "reply_en": "Museum entry is free on the first Sunday of every month.",
+        "reply_zh": "每月第一个周日博物馆免费入场。",
+        "tip_zh": "客观说明零费用没问题，但餐桌请客场景太干巴。",
+        "tip_en": "Factual baseline for zero cost."
+      },
+      {
+        "id": "on-house",
+        "label_zh": "店家 · 免单赠送",
+        "label_en": "On the House",
+        "word": "on the house",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 8,
+        "prompt_q_en": "Moment: Waiter brings extra tea",
+        "reply_en": "The chef sent out warm ginger tea — it's on the house tonight.",
+        "reply_zh": "主厨送来一壶热姜茶——今晚算店里请客。",
+        "tip_zh": "专属于商家的好意：客人零花销还倍感温暖。",
+        "tip_en": "Restaurant hospitality — zero cost, big smile."
+      },
+      {
+        "id": "my-treat",
+        "label_zh": "好友 · 我来请客",
+        "label_en": "My Treat",
+        "word": "my treat",
+        "tier": "micro",
+        "warmth": 95,
+        "formality": 35,
+        "prompt_q_en": "Moment: Celebrating a friend's news",
+        "reply_en": "Congrats on the new apartment — dinner tonight is my treat!",
+        "reply_zh": "恭喜搬新家——今晚这顿我请客！",
+        "tip_zh": "比 I'll pay 自然得多，既大方又不让对方局促。",
+        "tip_en": "Warm, effortless way to pick up the check."
+      },
+      {
+        "id": "split-bill",
+        "label_zh": "聚餐 · AA 平摊",
+        "label_en": "Split the Bill",
+        "word": "split the bill",
+        "tier": "micro",
+        "warmth": 65,
+        "formality": 45,
+        "prompt_q_en": "Moment: Group dinner wraps up",
+        "reply_en": "The server can split the bill four ways by card.",
+        "reply_zh": "服务员可以帮我们按四张卡平摊结账。",
+        "tip_zh": "彻底戒掉中式英文 AA，全英语世界通用 split the bill。",
+        "tip_en": "Standard English for dividing a group check."
+      },
+      {
+        "id": "arm-leg",
+        "label_zh": "吐槽 · 贵得肉疼",
+        "label_en": "Arm and a Leg",
+        "word": "cost an arm and a leg",
+        "tier": "micro",
+        "warmth": 40,
+        "formality": 96,
+        "prompt_q_en": "Moment: Seeing a repair quote",
+        "reply_en": "Fixing the vintage camera shutter will cost an arm and a leg.",
+        "reply_zh": "修好这台老相机快门简直贵得掉块肉。",
+        "tip_zh": "极高“钱包痛感”：熟人之间吐槽天价账单最解气。",
+        "tip_en": "Maximum wallet pain — vivid idiom for steep bills."
+      }
+    ]
+  }
+}

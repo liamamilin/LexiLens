@@ -1,0 +1,138 @@
+{
+  "id": "invest",
+  "category": "SD",
+  "ru": "economy",
+  "related_rus": ["work", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "invest",
+    "phonetic": "/ɪnˈvest/",
+    "zh": "投资 / 投入（大词 · 资本增值锚点）",
+    "en_gloss": "The broad verb for putting money, time, or energy into something expecting future return.",
+    "zh_gloss": "既能投钱买指数基金（invest in index funds），也能投时间和心血（invest time in learning），是“用今天换明天回报”的核心大词。",
+    "example": {
+      "en": "She started investing a small share of her paycheck in broad index funds.",
+      "zh": "她开始把薪水的一小部分定投进宽基指数基金。"
+    }
+  },
+  "micros": [
+    {
+      "word": "fund",
+      "phonetic": "/fʌnd/",
+      "level": 2,
+      "zh": "出资赞助 / 拨款支持",
+      "tag": "直接给钱 · 让项目跑起来",
+      "en_gloss": "To supply the money needed for a project, research lab, or new venture.",
+      "zh_gloss": "不一定图股票分红，而是“掏出真金白银让一件事能启动”（crowdfund 众筹、fund a scholarship 资助奖学金）。",
+      "when_to_use": "风投给创业公司打钱、政府拨款资助科研项目。",
+      "when_awkward": "自己在股市软件里买两股苹果股票。",
+      "example": {
+        "en": "Three local foundations teamed up to fund the community clinic.",
+        "zh": "三家当地基金会联合出资资助了这家社区诊所。"
+      }
+    },
+    {
+      "word": "diversify",
+      "phonetic": "/daɪˈvɜːrsɪfaɪ/",
+      "level": 2,
+      "zh": "分散配置 / 多元化",
+      "tag": "不把鸡蛋放一个篮子",
+      "en_gloss": "To spread investments or income streams across different assets so one crash won't wipe you out.",
+      "zh_gloss": "金融防雷第一铁律：别全押一只股票或单一业务，把资金分散到股票、债券、现金或不同市场。",
+      "when_to_use": "优化投资组合、公司拓展新业务线降低单一客户风险。",
+      "when_awkward": "把全部身家孤注一掷买同一只彩票。",
+      "example": {
+        "en": "A balanced portfolio diversifies across stocks, bonds, and cash.",
+        "zh": "均衡的投资组合会把资金分散配置在股票、债券和现金中。"
+      }
+    },
+    {
+      "word": "hedge",
+      "phonetic": "/hedʒ/",
+      "level": 3,
+      "zh": "对冲风险 / 留一手保护",
+      "tag": "防极端下跌 · 对冲基金由来",
+      "en_gloss": "To take an offsetting position or backup step to limit potential financial loss.",
+      "zh_gloss": "原意是“在田边种一圈树篱挡风”，金融里指买一份反向保险来对冲汇率、通胀或股价暴跌风险（hedge against inflation）。",
+      "when_to_use": "抗通胀配置、外贸企业锁定汇率风险、说话留余地（hedge your bets）。",
+      "when_awkward": "闭眼全仓追高一只热门妖股。",
+      "example": {
+        "en": "Airlines often hedge fuel costs months ahead to stabilize ticket pricing.",
+        "zh": "航空公司常会提前数月对冲燃油成本，以稳定票价。"
+      }
+    },
+    {
+      "word": "speculate",
+      "phonetic": "/ˈspekjəleɪt/",
+      "level": 3,
+      "zh": "短线投机 / 赌波动",
+      "tag": "高风险博弈 · 非长期价值",
+      "en_gloss": "To buy and sell risky assets hoping for quick short-term price swings rather than steady value.",
+      "zh_gloss": "不是看重长期复利，而是靠猜明天涨跌赚快钱（房产投机、币圈短炒），常带高风险警示意味。",
+      "when_to_use": "区分稳健长期投资（invest）和短线押注波动（speculate）。",
+      "when_awkward": "给刚毕业的年轻人建议“把养老金拿去 speculate” ❌。",
+      "example": {
+        "en": "Never speculate with emergency cash you might need next month.",
+        "zh": "千万别拿你下个月可能要用的应急现金去短线投机。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["money", "company", "price"],
+    "SD": ["save", "buy"],
+    "FW": ["econ-prep", "econ-scale"],
+    "Others": ["on-the-house"],
+    "notes_zh": "同样是“把钱投出去”：直接出钱支持项目叫 fund，分散防雷叫 diversify，买保险防暴跌叫 hedge，赌短线波动叫 speculate。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看“把钱投出去（invest）”如何在出资支持、稳健分散、风险对冲与高风险投机之间精确切换。",
+    "prompt_en": "Slide the lens from funding projects to 'invest', 'diversify', 'hedge', and high-risk 'speculate'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "fund",
+        "zh": "出资支持（启动项目）",
+        "zoom": "0.5× 直接输血",
+        "sentence_en": "Alumni donations helped fund the new robotics lab.",
+        "sentence_zh": "校友捐赠出资支持了新建的机器人实验室。",
+        "zoom_note_zh": "聚焦“让事情落地”：提供项目运转所需的启动资金。",
+        "zoom_note_en": "Provides capital to make a specific initiative happen."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "invest",
+        "zh": "投资（长期增值大词）",
+        "zoom": "1× 长期复利",
+        "sentence_en": "Index funds let beginners invest steadily without picking single stocks.",
+        "sentence_zh": "指数基金让新手不必挑选个股也能稳健投资。",
+        "zoom_note_zh": "核心锚点：着眼长期回报与复利增长。",
+        "zoom_note_en": "Classic anchor for long-term capital growth."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "diversify",
+        "zh": "分散配置（降低单点风险）",
+        "zoom": "3× 组合风控",
+        "sentence_en": "Smart savers diversify across regions instead of betting on one market.",
+        "sentence_zh": "精明的储蓄者会跨地区分散配置，而不是单押一个市场。",
+        "zoom_note_zh": "进入组合思维：不把所有鸡蛋放进同一个篮子。",
+        "zoom_note_en": "Spreads exposure across uncorrelated assets."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "speculate",
+        "zh": "短线投机（高波动博弈）",
+        "zoom": "10× 高危博弈",
+        "sentence_en": "Day traders often speculate on tiny currency swings within hours.",
+        "sentence_zh": "日内交易员常常在几小时内博弈微小的汇率波动。",
+        "zoom_note_zh": "风险与心态彻底翻转：从长期建设变成押注短期价格波动。",
+        "zoom_note_en": "High-risk short-term bet on price swings, not fundamentals."
+      }
+    ]
+  }
+}

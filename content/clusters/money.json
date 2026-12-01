@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["job"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["price", "company", "job"],
+    "SD": ["buy", "save", "invest"],
+    "FW": ["econ-prep", "econ-scale"],
+    "Others": ["on-the-house"],
     "notes_zh": "商业新闻里几乎不用笼统的 money，而是精确区分 budget（预算）、revenue（营收）、profit（利润）和 subsidy（补贴）。"
   },
   "toy": {

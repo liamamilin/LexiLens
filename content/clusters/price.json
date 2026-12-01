@@ -1,0 +1,172 @@
+{
+  "id": "price",
+  "category": "RU",
+  "ru": "economy",
+  "related_rus": ["daily-life", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "price",
+    "phonetic": "/praɪs/",
+    "zh": "价格（大词 · 交易标价锚点）",
+    "en_gloss": "The everyday word for what a product costs — works for goods in a store, but sounds off for tickets, fines, or services.",
+    "zh_gloss": "买商品时最通用的“价格”大词；但英文对“服务费、车票钱、罚款、关税”分得极细，全用 price 立刻露怯。",
+    "example": {
+      "en": "The price of fresh berries drops sharply in late summer.",
+      "zh": "夏末时新鲜浆果的价格会大幅下降。"
+    }
+  },
+  "micros": [
+    {
+      "word": "fee",
+      "phonetic": "/fiː/",
+      "level": 2,
+      "zh": "服务费 / 手续费 / 学费",
+      "tag": "为专业服务或准入付费",
+      "en_gloss": "A fixed charge paid for professional services, memberships, or administrative access.",
+      "zh_gloss": "看不见摸不着的专业服务或入场资格收费：律师费（legal fee）、学费（tuition fee）、手续费（service fee）。",
+      "when_to_use": "银行转账手续费、咨询费、报名费、景区门票费（admission fee）。",
+      "when_awkward": "买超市里一颗苹果的标价（那是 price）。",
+      "example": {
+        "en": "The credit card charges no foreign transaction fee abroad.",
+        "zh": "这张信用卡在境外刷卡不收货币转换手续费。"
+      }
+    },
+    {
+      "word": "fare",
+      "phonetic": "/fer/",
+      "level": 2,
+      "zh": "车票钱 / 交通费",
+      "tag": "专指公交地铁出租车与机票",
+      "en_gloss": "The money you pay to ride a bus, subway, train, taxi, or airplane.",
+      "zh_gloss": "专门用来乘车的“路费/票价”（bus fare / taxi fare / airfare），一听就知道在坐交通工具。",
+      "when_to_use": "聊地铁涨价、打车费、特价机票。",
+      "when_awkward": "买演唱会门票（那是 ticket price，不用 fare）。",
+      "example": {
+        "en": "Subway fares stayed frozen at two dollars for five years.",
+        "zh": "地铁票价连续五年维持在两美元没涨。"
+      }
+    },
+    {
+      "word": "fine",
+      "phonetic": "/faɪn/",
+      "level": 2,
+      "zh": "罚款 / 违章罚金",
+      "tag": "违规代价 · 惩罚性缴费",
+      "en_gloss": "A sum of money you must pay as a legal or rule-breaking penalty.",
+      "zh_gloss": "超速、违停、图书馆还书逾期被开的那张“罚单钱”（parking fine / late fine）。",
+      "when_to_use": "交违章停车罚款、企业环保违规罚金。",
+      "when_awkward": "正常买一杯咖啡付的钱。",
+      "example": {
+        "en": "Leaving your car in a fire lane carries a steep fine.",
+        "zh": "把车停在消防通道上会面临高额罚款。"
+      }
+    },
+    {
+      "word": "tariff",
+      "phonetic": "/ˈtærɪf/",
+      "level": 3,
+      "zh": "关税",
+      "tag": "跨境贸易 · 进出口税",
+      "en_gloss": "A government tax imposed on goods imported from or exported to another country.",
+      "zh_gloss": "财经新闻高频词：专门指一国政府对进口商品征收的边境关税。",
+      "when_to_use": "读国际贸易新闻、讨论跨境电商进口成本。",
+      "when_awkward": "餐厅账单上的服务费或小费。",
+      "example": {
+        "en": "New tariffs on imported steel pushed manufacturing costs higher.",
+        "zh": "对进口钢材加征的新关税推高了制造成本。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["money", "company"],
+    "SD": ["buy", "save", "invest"],
+    "FW": ["econ-prep", "econ-scale"],
+    "Others": ["on-the-house"],
+    "notes_zh": "英文里“钱的叫法”跟场景强绑定：商品标价用 price，专业服务用 fee，坐车乘机用 fare，违规惩罚用 fine，跨境贸易用 tariff。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同付费场景，看为什么英语里买货叫 price，坐车叫 fare，办事叫 fee，违规叫 fine，进口叫 tariff。",
+    "prompt_en": "Switch payment contexts to see how plain 'price' splits into fee, fare, fine, and tariff.",
+    "base_intent_zh": "核心对象：你需要掏钱支付的费用名称",
+    "base_intent_en": "Core Subject: Exact word for what you pay",
+    "meters": {
+      "a_zh": "自愿消费度 Voluntary",
+      "a_en": "Voluntary",
+      "b_zh": "制度/专业属性 Institutional",
+      "b_en": "Institutional"
+    },
+    "channels": [
+      {
+        "id": "price",
+        "label_zh": "商店 · 商品标价",
+        "label_en": "Retail Price",
+        "word": "price",
+        "tier": "macro",
+        "warmth": 92,
+        "formality": 20,
+        "prompt_q_en": "Paying for: Physical goods in a shop",
+        "reply_en": "The sticker price includes a two-year warranty on the headphones.",
+        "reply_zh": "标价里已经包含了耳机的两年质保。",
+        "tip_zh": "买实体商品最自然的选择，自愿消费、规则简单。",
+        "tip_en": "Default choice for retail goods on a shelf."
+      },
+      {
+        "id": "fare",
+        "label_zh": "出行 · 车船机票",
+        "label_en": "Transit Fare",
+        "word": "fare",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 45,
+        "prompt_q_en": "Paying for: Bus, train, taxi, or flight",
+        "reply_en": "Booking three weeks early cut our round-trip air fare in half.",
+        "reply_zh": "提前三周预订让我们的往返机票费用直接减半。",
+        "tip_zh": "专指“把你从 A 地运到 B 地”的交通票价。",
+        "tip_en": "Strictly for passenger transport tickets and rides."
+      },
+      {
+        "id": "fee",
+        "label_zh": "服务 · 手续/学费",
+        "label_en": "Service Fee",
+        "word": "fee",
+        "tier": "micro",
+        "warmth": 70,
+        "formality": 68,
+        "prompt_q_en": "Paying for: Professional service or access",
+        "reply_en": "The university waived the application fee for first-generation students.",
+        "reply_zh": "这所大学免除了第一代大学生的申请手续费。",
+        "tip_zh": "用于专业服务、账户管理、考试报名等无形服务。",
+        "tip_en": "Standard term for services, tuition, and processing charges."
+      },
+      {
+        "id": "fine",
+        "label_zh": "违章 · 惩罚罚款",
+        "label_en": "Penalty Fine",
+        "word": "fine",
+        "tier": "micro",
+        "warmth": 12,
+        "formality": 88,
+        "prompt_q_en": "Paying for: Breaking a rule or law",
+        "reply_en": "Returning the library books three weeks late triggered a ten-dollar fine.",
+        "reply_zh": "图书馆的书晚还了三周，被罚了十美元滞纳金。",
+        "tip_zh": "非自愿支出：违反规则后的强制经济惩罚。",
+        "tip_en": "Involuntary penalty for breaking a rule."
+      },
+      {
+        "id": "tariff",
+        "label_zh": "海关 · 进口关税",
+        "label_en": "Import Tariff",
+        "word": "tariff",
+        "tier": "micro",
+        "warmth": 18,
+        "formality": 96,
+        "prompt_q_en": "Paying for: Cross-border trade tax",
+        "reply_en": "A higher tariff on imported parts forced factories to rethink supply chains.",
+        "reply_zh": "进口零部件关税上调迫使工厂重新规划供应链。",
+        "tip_zh": "宏观贸易政策词：只出现在国家之间的进出口税则里。",
+        "tip_en": "Macro trade policy levy on cross-border goods."
+      }
+    ]
+  }
+}

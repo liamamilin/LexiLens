@@ -1,0 +1,131 @@
+{
+  "id": "econ-prep",
+  "category": "FW",
+  "ru": "economy",
+  "related_rus": ["work", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "on sale / in stock / in debt / at a discount",
+    "phonetic": "/ɑːn · ɪn · æt/",
+    "zh": "消费与财务四大介词短语骨架",
+    "en_gloss": "Four essential prepositional frames for shopping deals, inventory, debt, and budget limits.",
+    "zh_gloss": "逛街和看财报最常卡壳的介词固定块：**on** sale（打折/在售）、**in** stock（有现货）、**in** debt（负债）、**on** a tight budget（预算紧张）。",
+    "example": {
+      "en": "The winter coats are on sale and still in stock in every size.",
+      "zh": "这批冬装正在打折，而且所有尺码都有现货。"
+    }
+  },
+  "micros": [
+    {
+      "word": "on sale / on a budget",
+      "phonetic": "/ɑːn seɪl/",
+      "level": 2,
+      "zh": "on · 处于打折 / 预算模式",
+      "tag": "on sale（打折）· on a budget（精打细算）",
+      "en_gloss": "Marks promotional pricing ('on sale') or living within a strict spending cap ('on a budget').",
+      "zh_gloss": "两个超级高频块：**on sale**（特价促销中）和 **on a budget**（预算有限、精打细算），注意英美都用 on。",
+      "when_to_use": "商场打折季、跟朋友说“我这个月预算紧张”。",
+      "when_awkward": "写成 in sale ❌ 或 in a budget ❌。",
+      "example": {
+        "en": "Traveling on a budget taught us to cook amazing meals in hostel kitchens.",
+        "zh": "穷游让我们学会了在青旅厨房里做出超棒的饭菜。"
+      }
+    },
+    {
+      "word": "in stock / in debt",
+      "phonetic": "/ɪn stɑːk · ɪn det/",
+      "level": 2,
+      "zh": "in · 处于有货 / 负债状态",
+      "tag": "in stock（有现货）· in debt（欠债）",
+      "en_gloss": "Describes inventory availability ('in stock') or owing money ('in debt').",
+      "zh_gloss": "库存与财务状态多用 in：**in stock**（有货，反义 out of stock 断货）、**in debt**（欠债，注意 b 不发音 /det/！）。",
+      "when_to_use": "网购查有没有现货、讨论个人或企业债务状态。",
+      "when_awkward": "把“断货”说成 no stock ❌（地道说法是 out of stock ✅）。",
+      "example": {
+        "en": "Graduating without heavy student debt gave him room to take risks.",
+        "zh": "毕业时没有背负沉重助学贷款，让他更有底气去闯一闯。"
+      }
+    },
+    {
+      "word": "at a discount / at cost",
+      "phonetic": "/æt ə ˈdɪskaʊnt/",
+      "level": 2,
+      "zh": "at · 按折扣价 / 成本价",
+      "tag": "价格基准点 · at a discount",
+      "en_gloss": "Pinpoints the exact price level of a deal ('at a 20% discount', 'at cost', 'at full price').",
+      "zh_gloss": "只要后面跟具体的“价格水平/折扣点”，介词用 **at**：at a discount（打折）、at full price（原价）、at cost（按成本价）。",
+      "when_to_use": "员工内购按成本价、早鸟票打八折。",
+      "when_awkward": "用 for 代替 at 说成 for full price ❌。",
+      "example": {
+        "en": "Early subscribers can renew for a full year at a thirty percent discount.",
+        "zh": "早期订阅者可以七折优惠续订一整年。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["price", "money", "company"],
+    "SD": ["buy", "save"],
+    "FW": ["econ-scale"],
+    "Others": ["on-the-house"],
+    "notes_zh": "购物与财务介词不迷路：打折/限预算用 on，有货/欠债用 in，按某折扣或成本价用 at。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动财经介词开关，一秒锁定“打折（on）”“有货/负债（in）”“按折扣价（at）”和“免费/换取（for）”。",
+    "prompt_en": "Flip between 'on', 'in', 'at', and 'for' to lock in the most common shopping and finance phrases.",
+    "scenarios": [
+      {
+        "ru": "economy",
+        "ru_zh": "消费与财务 · 四大介词块",
+        "clause_a_en": "Pick the preposition that matches the financial frame:",
+        "clause_a_zh": "看清你要表达的是促销、库存负债、折扣点还是交换代价：",
+        "switches": [
+          {
+            "word": "on",
+            "tier": "macro",
+            "clause_b_en": "Good running shoes rarely stay on sale for more than a weekend.",
+            "clause_b_zh": "好穿的跑鞋打折促销很少超过一个周末。",
+            "tilt": -40,
+            "relation_zh": "促销 / 预算模式（on sale / on a budget）",
+            "relation_en": "Sale & Budget Mode",
+            "nuance_zh": "记住高频搭配：on sale（特价中）、on a budget（精打细算）。",
+            "nuance_en": "Fixed frames: on sale, on a tight budget."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "Only three walnut desks are left in stock before next month.",
+            "clause_b_zh": "下个月之前，胡桃木书桌只剩三张现货了。",
+            "tilt": -10,
+            "relation_zh": "库存 / 财务状态（in stock / in debt）",
+            "relation_en": "Inventory & Debt",
+            "nuance_zh": "反义分别是 out of stock（售罄）和 out of debt（无债一身轻）。",
+            "nuance_en": "Pairs with 'stock', 'debt', and 'cash'."
+          },
+          {
+            "word": "at",
+            "tier": "micro",
+            "clause_b_en": "Employees can buy refurbished laptops at a forty percent discount.",
+            "clause_b_zh": "员工可以六折价格购买官翻笔记本电脑。",
+            "tilt": 25,
+            "relation_zh": "价格基准点（at a discount / at cost）",
+            "relation_en": "Price Point",
+            "nuance_zh": "接“原价/折扣价/成本价”时，永远用 at。",
+            "nuance_en": "Marks the exact price tier: at cost, at full price."
+          },
+          {
+            "word": "for",
+            "tier": "micro",
+            "clause_b_en": "You can test the full design suite free for fourteen days.",
+            "clause_b_zh": "你可以免费试用整套设计软件十四天。",
+            "tilt": 55,
+            "relation_zh": "免费 / 标价交换（for free / for $20）",
+            "relation_en": "Exchange & Free",
+            "nuance_zh": "表示“以……代价换取”或“持续多久”，用 for。",
+            "nuance_en": "Used for price tags (for $10), 'for free', or duration."
+          }
+        ]
+      }
+    ]
+  }
+}
