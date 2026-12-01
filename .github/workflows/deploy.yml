@@ -1,4 +1,4 @@
-name: Deploy Vocab Garden to GitHub Pages
+name: Deploy LexiLens to GitHub Pages
 
 on:
   push:
