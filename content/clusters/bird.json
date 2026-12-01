@@ -63,8 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["fish", "plant", "wind"],
-    "FW": ["but"],
+    "RU": ["animal", "tree", "fish", "plant", "wind"],
+    "SD": ["adapt", "hunt", "breed"],
+    "FW": ["life-prep", "life-where"],
+    "Others": ["in-the-wild"],
     "notes_zh": "就像 fish → bass 一样，从 wildlife → bird → hawk → red-tailed hawk，2 分钟就能看清自然物种词汇的缩放层级。"
   },
   "toy": {

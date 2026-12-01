@@ -1,0 +1,131 @@
+{
+  "id": "life-where",
+  "category": "FW",
+  "ru": "life",
+  "related_rus": ["environment", "agriculture"],
+  "status": "evergreen",
+  "macro": {
+    "word": "wild",
+    "phonetic": "/waɪld/",
+    "zh": "野生的 / 未驯化的（大词 · 物种状态锚点）",
+    "en_gloss": "Living naturally in freedom without human control or farming — the baseline opposite of tame.",
+    "zh_gloss": "自然界动物和植物最基础的状态词：**wild**（野生的，wild strawberries 野草莓、wild horses 野马）；但驯顺、濒危和彻底灭绝是四级完全不同的命运。",
+    "example": {
+      "en": "Wild salmon swim hundreds of miles upstream to reach their birth rivers.",
+      "zh": "野生鲑鱼会逆流而上游行数百英里回到出生的河流。"
+    }
+  },
+  "micros": [
+    {
+      "word": "tame",
+      "phonetic": "/teɪm/",
+      "level": 2,
+      "zh": "驯顺的 / 温顺亲人的",
+      "tag": "不怕人 · 已被驯服",
+      "en_gloss": "Used to humans, gentle, and no longer afraid or fierce (opposite of 'wild').",
+      "zh_gloss": "wild 的直接反义词：公园里敢从你手心吃坚果的松鼠、驯顺的马匹（也可作动词“驯服脾气或野马”）。",
+      "when_to_use": "形容习惯人类喂食的温顺鹿群、驯化动物。",
+      "when_awkward": "形容深山里见人就跑或凶猛护崽的野熊。",
+      "example": {
+        "en": "The island deer are surprisingly tame and walk right up to hikers.",
+        "zh": "这座岛上的鹿群出奇地温顺，会径直走到徒步者身边。"
+      }
+    },
+    {
+      "word": "endangered",
+      "phonetic": "/ɪnˈdeɪndʒərd/",
+      "level": 2,
+      "zh": "濒危的（灭绝边缘）",
+      "tag": "红色预警 · 亟待保护",
+      "en_gloss": "At serious risk of disappearing forever if habitats or numbers keep shrinking.",
+      "zh_gloss": "环保领域核心词：**endangered species**（濒危物种）——数量已经跌到危险线，但只要立刻保护还有救！",
+      "when_to_use": "雪豹、绿海龟等保护动物分级、呼吁设立自然保护区。",
+      "when_awkward": "形容地球上数量高达几十亿的普通麻雀或蚂蚁。",
+      "example": {
+        "en": "Strict fishing bans helped the endangered sea turtle population slowly rebound.",
+        "zh": "严格的禁渔令帮助濒危海龟种群数量缓缓回升。"
+      }
+    },
+    {
+      "word": "extinct",
+      "phonetic": "/ɪkˈstɪŋkt/",
+      "level": 2,
+      "zh": "已灭绝的（永远消失）",
+      "tag": "不可逆转 · 彻底清零",
+      "en_gloss": "No longer existing anywhere on Earth — every last individual has died (also dormant/dead volcanoes).",
+      "zh_gloss": "比 endangered 更残酷的终局：地球上再也找不到哪怕一只活体（go extinct 灭绝；也指死火山 extinct volcano）。",
+      "when_to_use": "恐龙灭绝、渡渡鸟灭绝、警示保护行动刻不容缓。",
+      "when_awkward": "形容数量只是偏少、但保护区里还有几千只的物种（那是 endangered，还没 extinct）。",
+      "example": {
+        "en": "The flightless dodo went extinct less than a century after sailors arrived.",
+        "zh": "不会飞的渡渡鸟在海员抵达后不到一个世纪就彻底灭绝了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["animal", "bird", "tree"],
+    "SD": ["adapt", "hunt", "breed"],
+    "FW": ["life-prep"],
+    "Others": ["in-the-wild"],
+    "notes_zh": "物种命运四档状态：亲人温顺叫 tame，自由野生叫 wild，危在旦夕叫 endangered，彻底清零叫 extinct。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动物种命运开关，分清“温顺亲人（tame）”“自由野生（wild）”“濒危警报（endangered）”和“永远消失（extinct）”。",
+    "prompt_en": "Flip across species status: 'tame', 'wild', 'endangered', and 'extinct'.",
+    "scenarios": [
+      {
+        "ru": "life",
+        "ru_zh": "物种状态 · 四级生存预警",
+        "clause_a_en": "Notice how one adjective defines a species' fate:",
+        "clause_a_zh": "只换一个形容词，立刻看清一种生物当下的处境：",
+        "switches": [
+          {
+            "word": "tame",
+            "tier": "micro",
+            "clause_b_en": "Park ducks grow tame where children toss oats every afternoon.",
+            "clause_b_zh": "公园的鸭子因为每天下午都有孩子撒燕麦，变得非常温顺亲人。",
+            "tilt": -40,
+            "relation_zh": "驯顺亲人（tame）",
+            "relation_en": "Gentle & Habituated",
+            "nuance_zh": "不再怕人，甚至主动靠近讨食。",
+            "nuance_en": "Comfortable around people — opposite of wild."
+          },
+          {
+            "word": "wild",
+            "tier": "macro",
+            "clause_b_en": "Wild cranes still nest across the untouched northern marshes.",
+            "clause_b_zh": "野生鹤群依然在无人打扰的北方沼泽筑巢。",
+            "tilt": -10,
+            "relation_zh": "自由野生（wild）",
+            "relation_en": "Free & Untamed",
+            "nuance_zh": "保持自然天性，不受人类圈养或驯化。",
+            "nuance_en": "Living naturally in freedom."
+          },
+          {
+            "word": "endangered",
+            "tier": "micro",
+            "clause_b_en": "Expanding coastal roads pushed the small fox onto the endangered list.",
+            "clause_b_zh": "沿海公路的扩建把这种小狐狸推上了濒危名单。",
+            "tilt": 25,
+            "relation_zh": "濒危预警（endangered）",
+            "relation_en": "At High Risk",
+            "nuance_zh": "拉响红色警报：数量锐减，但现在保护还来得及。",
+            "nuance_en": "On the brink — urgent protection can still save it."
+          },
+          {
+            "word": "extinct",
+            "tier": "micro",
+            "clause_b_en": "Once a unique island bird goes extinct, no technology can bring its song back.",
+            "clause_b_zh": "一旦一种独特的海岛鸟灭绝，任何技术都无法找回它的歌声。",
+            "tilt": 55,
+            "relation_zh": "彻底灭绝（extinct）",
+            "relation_en": "Gone Forever",
+            "nuance_zh": "不可逆的终点：地球上最后一个个体已消失。",
+            "nuance_en": "Permanent disappearance — zero living individuals left."
+          }
+        ]
+      }
+    ]
+  }
+}

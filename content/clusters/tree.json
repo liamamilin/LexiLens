@@ -1,0 +1,172 @@
+{
+  "id": "tree",
+  "category": "RU",
+  "ru": "life",
+  "related_rus": ["environment", "agriculture"],
+  "status": "evergreen",
+  "macro": {
+    "word": "tree",
+    "phonetic": "/triː/",
+    "zh": "树（大词 · 植物形态锚点）",
+    "en_gloss": "Any tall woody plant with a single main trunk and branches — the universal everyday word.",
+    "zh_gloss": "公园散步、看山林风景最常用的“树”大词；但松柏常青、橡树落叶、河边垂柳和低矮灌木各有鲜明画面。",
+    "example": {
+      "en": "Old street trees keep the sidewalk ten degrees cooler in July.",
+      "zh": "七月里，老行道树让人行道凉快十度。"
+    }
+  },
+  "micros": [
+    {
+      "word": "pine",
+      "phonetic": "/paɪn/",
+      "level": 2,
+      "zh": "松树",
+      "tag": "针叶常青 · 松果清香",
+      "en_gloss": "An evergreen tree with long thin needles, woody cones, and a crisp forest scent.",
+      "zh_gloss": "冬天也不掉叶子的针叶大树（pinecone 松果、pine needles 松针），自带清冽松香与高山画面。",
+      "when_to_use": "描写山林松涛、圣诞冬景、实木松木家具。",
+      "when_awkward": "把秋天满地黄叶的银杏或枫树叫 pine。",
+      "example": {
+        "en": "Fresh pine needles carpeted the mountain trail after the wind.",
+        "zh": "大风过后，新鲜的松针铺满了山间小径。"
+      }
+    },
+    {
+      "word": "oak",
+      "phonetic": "/oʊk/",
+      "level": 2,
+      "zh": "橡树 / 栎树",
+      "tag": "粗壮硬木 · 结橡子",
+      "en_gloss": "A sturdy, long-lived hardwood tree famous for broad branches and acorns.",
+      "zh_gloss": "欧美文学与家居里象征“坚固、长寿与力量”的树王：结橡子（acorn），木头用来做地板和橡木桶（oak barrel）。",
+      "when_to_use": "公园草坪中心的大树、红酒橡木桶、硬木家具。",
+      "when_awkward": "形容细软低矮的爬藤植物。",
+      "example": {
+        "en": "Squirrels buried acorns beneath the two-hundred-year-old oak.",
+        "zh": "松鼠们把橡子埋在了那棵两百岁的老橡树底下。"
+      }
+    },
+    {
+      "word": "willow",
+      "phonetic": "/ˈwɪloʊ/",
+      "level": 2,
+      "zh": "柳树",
+      "tag": "临水而生 · 枝条低垂",
+      "en_gloss": "A graceful tree with long, slender, drooping branches that loves riverbanks.",
+      "zh_gloss": "枝条像绿色帘子一样垂向水面的优雅树木（weeping willow 垂柳），风一吹就轻轻摇摆。",
+      "when_to_use": "描写湖畔、运河边、江南春色或柔韧随风弯曲的姿态。",
+      "when_awkward": "描写干旱沙漠里扎满刺的仙人掌。",
+      "example": {
+        "en": "A weeping willow dipped its pale green branches over the quiet pond.",
+        "zh": "一棵垂柳把淡绿色的枝条轻拂过宁静的池塘。"
+      }
+    },
+    {
+      "word": "shrub",
+      "phonetic": "/ʃrʌb/",
+      "level": 2,
+      "zh": "灌木（矮丛植物）",
+      "tag": "无主干 · 多枝贴地生长",
+      "en_gloss": "A woody plant smaller than a tree, branching near the ground into several stems.",
+      "zh_gloss": "记住它和 tree 的根本区别：tree 有一根明显主干（trunk），而 **shrub**（也叫 bush）贴近地面分出好多枝杈，只到人腰或胸口高。",
+      "when_to_use": "园艺剪修小区绿篱、介绍林下灌木丛。",
+      "when_awkward": "把三十米高的红杉大树叫 shrub ❌。",
+      "example": {
+        "en": "Flowering shrubs along the fence drew dozens of bumblebees.",
+        "zh": "篱笆旁开花的灌木丛引来了几十只大黄蜂。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["animal", "bird", "plant"],
+    "SD": ["adapt", "breed", "hunt"],
+    "FW": ["life-prep", "life-where"],
+    "Others": ["in-the-wild"],
+    "notes_zh": "认出风景里的四类木本植物：低矮分枝叫 shrub，针叶常青叫 pine，粗壮硬木叫 oak，临水垂枝叫 willow。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同自然生境，看泛指的「树（tree）」如何变成贴地灌木、高山常青松、百年橡树或临水垂柳。",
+    "prompt_en": "Switch habitats to see how generic 'tree' sharpens into shrub, pine, oak, and willow.",
+    "base_intent_zh": "核心对象：不同形态与生境的木本植物",
+    "base_intent_en": "Core Subject: Woody plants across habitats",
+    "meters": {
+      "a_zh": "树冠高度 Canopy Height",
+      "a_en": "Canopy Height",
+      "b_zh": "柔韧/常青度 Flexibility & Evergreen",
+      "b_en": "Flexibility & Evergreen"
+    },
+    "channels": [
+      {
+        "id": "shrub",
+        "label_zh": "低矮 · 贴地灌木",
+        "label_en": "Low Shrub",
+        "word": "shrub",
+        "tier": "micro",
+        "warmth": 18,
+        "formality": 45,
+        "prompt_q_en": "Habitat: Garden border or forest floor",
+        "reply_en": "Trim the rosemary shrub after it finishes blooming in May.",
+        "reply_zh": "迷迭香灌木在五月开完花后修剪一下枝条。",
+        "tip_zh": "高度最低、无单一粗主干：贴地分枝成丛。",
+        "tip_en": "Low, multi-stemmed woody plant — not a full tree."
+      },
+      {
+        "id": "willow",
+        "label_zh": "水畔 · 柔韧垂柳",
+        "label_en": "Riverside Willow",
+        "word": "willow",
+        "tier": "micro",
+        "warmth": 64,
+        "formality": 78,
+        "prompt_q_en": "Habitat: Riverbanks & ponds",
+        "reply_en": "The old willow bends smoothly in strong river gusts without snapping.",
+        "reply_zh": "河边那棵老柳树在强风中顺势弯腰而不会折断。",
+        "tip_zh": "柔韧度极高：临水而生，枝条随风垂拂。",
+        "tip_en": "Graceful, flexible branches rooted beside water."
+      },
+      {
+        "id": "tree",
+        "label_zh": "基准 · 通用大树",
+        "label_en": "Plain Tree",
+        "word": "tree",
+        "tier": "macro",
+        "warmth": 72,
+        "formality": 50,
+        "prompt_q_en": "Habitat: Park or street",
+        "reply_en": "Each spring, birds nest high in the courtyard tree.",
+        "reply_zh": "每年春天，小鸟都会在院子的大树高处筑巢。",
+        "tip_zh": "万能大词：有一根主干和树冠就能用。",
+        "tip_en": "Universal anchor for any tall trunked plant."
+      },
+      {
+        "id": "oak",
+        "label_zh": "硬木 · 百年橡树",
+        "label_en": "Sturdy Oak",
+        "word": "oak",
+        "tier": "micro",
+        "warmth": 90,
+        "formality": 22,
+        "prompt_q_en": "Habitat: Broad meadows & woodlands",
+        "reply_en": "The massive oak spread a wide ring of shade across the picnic lawn.",
+        "reply_zh": "那棵巨大的橡树在野餐草坪上撑起了一大片阴凉。",
+        "tip_zh": "树冠宽厚、木质极硬、秋天落叶结橡子。",
+        "tip_en": "Broad hardwood canopy — symbol of strength and longevity."
+      },
+      {
+        "id": "pine",
+        "label_zh": "高山 · 常青松树",
+        "label_en": "Evergreen Pine",
+        "word": "pine",
+        "tier": "micro",
+        "warmth": 95,
+        "formality": 96,
+        "prompt_q_en": "Habitat: Northern ridges & cold slopes",
+        "reply_en": "Tall pine trunks stood dark green against the fresh January snow.",
+        "reply_zh": "高大的松树树干在一月新雪的映衬下显得深绿挺拔。",
+        "tip_zh": "耐寒常青度满分：四季挂着松针，不随严冬落叶。",
+        "tip_en": "Evergreen conifer — keeps its needles through winter."
+      }
+    ]
+  }
+}

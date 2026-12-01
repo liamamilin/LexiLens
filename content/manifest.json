@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 187,
+  "total_clusters": 195,
   "total_rus": 25,
   "clusters": [
     {
@@ -11,6 +11,15 @@
       "status": "evergreen",
       "macro": "ad",
       "toy": "context-mixer"
+    },
+    {
+      "id": "animal",
+      "file": "animal.json",
+      "category": "RU",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "animal",
+      "toy": "zoom-lens"
     },
     {
       "id": "art",
@@ -580,6 +589,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "tree",
+      "file": "tree.json",
+      "category": "RU",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "tree",
+      "toy": "context-mixer"
+    },
+    {
       "id": "trust",
       "file": "trust.json",
       "category": "RU",
@@ -605,6 +623,15 @@
       "status": "evergreen",
       "macro": "word",
       "toy": "context-mixer"
+    },
+    {
+      "id": "adapt",
+      "file": "adapt.json",
+      "category": "SD",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "adapt",
+      "toy": "direction-compass"
     },
     {
       "id": "angry",
@@ -650,6 +677,15 @@
       "status": "evergreen",
       "macro": "breathe",
       "toy": "direction-compass"
+    },
+    {
+      "id": "breed",
+      "file": "breed.json",
+      "category": "SD",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "reproduce",
+      "toy": "zoom-lens"
     },
     {
       "id": "build",
@@ -865,6 +901,15 @@
       "ru": "body",
       "status": "evergreen",
       "macro": "hear",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "hunt",
+      "file": "hunt.json",
+      "category": "SD",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "hunt",
       "toy": "direction-compass"
     },
     {
@@ -1381,6 +1426,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "life-prep",
+      "file": "life-prep.json",
+      "category": "FW",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "in / on / under / among",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "life-where",
+      "file": "life-where.json",
+      "category": "FW",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "wild",
+      "toy": "logic-switch"
+    },
+    {
       "id": "med-time",
       "file": "med-time.json",
       "category": "FW",
@@ -1585,6 +1648,15 @@
       "ru": "agriculture",
       "status": "evergreen",
       "macro": "fresh",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "in-the-wild",
+      "file": "in-the-wild.json",
+      "category": "Others",
+      "ru": "life",
+      "status": "evergreen",
+      "macro": "nature",
       "toy": "context-mixer"
     },
     {

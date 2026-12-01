@@ -1,0 +1,138 @@
+{
+  "id": "breed",
+  "category": "SD",
+  "ru": "life",
+  "related_rus": ["agriculture", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "reproduce",
+    "phonetic": "/ˌriːprəˈduːs/",
+    "zh": "繁衍 / 繁殖（大词 · 生命延续锚点）",
+    "en_gloss": "The biological umbrella verb for how plants and animals produce offspring to continue a species.",
+    "zh_gloss": "生物学最标准的“繁殖/繁衍”大词；但在真实自然场景里，蜜蜂传粉、小鸟筑巢、雏鸟破壳、花朵绽放各有生动画面词。",
+    "example": {
+      "en": "Clean wetlands give frogs a safe place to reproduce each spring.",
+      "zh": "洁净的湿地为青蛙每年春天的繁殖提供了安全场所。"
+    }
+  },
+  "micros": [
+    {
+      "word": "pollinate",
+      "phonetic": "/ˈpɑːlɪneɪt/",
+      "level": 2,
+      "zh": "授粉 / 传粉",
+      "tag": "蜜蜂蝴蝶 · 植物结果的前提",
+      "en_gloss": "To transfer fine pollen from flower to flower so plants can form seeds and fruit.",
+      "zh_gloss": "没有蜜蜂、熊蜂和风帮忙 pollinate（授粉），果园里的苹果树和杏树就结不出果子（pollinator 传粉昆虫）。",
+      "when_to_use": "科普蜜蜂对农业生态的关键作用、园艺种花引蜂。",
+      "when_awkward": "形容鸟类或哺乳动物生宝宝。",
+      "example": {
+        "en": "Wild bees pollinate nearly three-quarters of our orchard blossoms.",
+        "zh": "野生蜜蜂为果园近四分之三的花朵完成了授粉。"
+      }
+    },
+    {
+      "word": "nest",
+      "phonetic": "/nest/",
+      "level": 2,
+      "zh": "筑巢 / 孵卵育雏",
+      "tag": "搭好小家 · 准备迎接新生命",
+      "en_gloss": "To build a sheltered nest and settle there to lay eggs and raise young.",
+      "zh_gloss": "做动词超地道！春天鸟儿衔树枝苔藓在屋檐或高枝上筑巢孵蛋（海龟上沙滩产卵也叫 nest）。",
+      "when_to_use": "春分前后看到鸟儿衔草搭窝、保护海龟产卵沙滩。",
+      "when_awkward": "形容花朵开放。",
+      "example": {
+        "en": "Ospreys return to the exact same riverside platform to nest every April.",
+        "zh": "每年四月，鹗都会回到河边同一座平台上筑巢。"
+      }
+    },
+    {
+      "word": "hatch",
+      "phonetic": "/hætʃ/",
+      "level": 2,
+      "zh": "孵化 / 破壳而出",
+      "tag": "咔嚓一声 · 新生命破壳瞬间",
+      "en_gloss": "To break out of an egg — or for warm incubation to bring an egg to life.",
+      "zh_gloss": "小鸡、小海龟、小鳄鱼用嘴顶破蛋壳钻出来的那一瞬（也常比喻“酝酿出绝妙主意” hatch a plan）。",
+      "when_to_use": "观察鸟蛋孵化、小海龟破壳爬向大海。",
+      "when_awkward": "形容胎生的小猫或人类婴儿出生（胎生用 be born）。",
+      "example": {
+        "en": "Baby sea turtles hatch at night and follow moonlight toward the surf.",
+        "zh": "小海龟在夜里破壳而出，循着月光爬向海浪。"
+      }
+    },
+    {
+      "word": "bloom",
+      "phonetic": "/bluːm/",
+      "level": 2,
+      "zh": "开花 / 盛放",
+      "tag": "植物高光 · 满树繁花",
+      "en_gloss": "To open into full flowers — also used for healthy skin or talents flourishing ('in full bloom').",
+      "zh_gloss": "樱花、郁金香、睡莲集中绽放的绚烂时刻（in full bloom 盛开怒放，比 flower 更具文学画面感）。",
+      "when_to_use": "春天赏樱花、沙漠雨后一夜野花盛放（super bloom）。",
+      "when_awkward": "形容一只小鸟从蛋壳里孵出来。",
+      "example": {
+        "en": "Desert wildflowers bloom overnight after rare March rainstorms.",
+        "zh": "三月难得的暴雨过后，沙漠野花一夜之间竞相盛放。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["bird", "animal", "tree"],
+    "SD": ["adapt", "hunt"],
+    "FW": ["life-prep", "life-where"],
+    "Others": ["in-the-wild"],
+    "notes_zh": "生命延续的四个诗意瞬间：繁花盛放叫 bloom，蜂蝶传粉叫 pollinate，衔枝筑巢叫 nest，破壳而出叫 hatch。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头，走完春季生命延续的四个瞬间：「繁衍（reproduce）」「传粉（pollinate）」「筑巢（nest）」与「破壳（hatch）」。",
+    "prompt_en": "Slide through spring renewal: 'reproduce', 'pollinate', 'nest', and 'hatch'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "macro",
+        "word": "reproduce",
+        "zh": "繁衍（生物学大词）",
+        "zoom": "0.5× 宏观规律",
+        "sentence_en": "Coral reefs need calm, cool waters to reproduce successfully each summer.",
+        "sentence_zh": "珊瑚礁需要平静清凉的海水才能在每年夏天成功繁殖。",
+        "zoom_note_zh": "客观科学大词：涵盖植物、动物与微生物的繁衍。",
+        "zoom_note_en": "Broad biological umbrella for all species."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "pollinate",
+        "zh": "蜂蝶传粉（植物起点）",
+        "zoom": "1× 花蕊微观",
+        "sentence_en": "Hoverflies and moths help pollinate wildflowers long after bees go home.",
+        "sentence_zh": "蜜蜂回巢很久之后，食蚜蝇和飞蛾仍在帮忙给野花传粉。",
+        "zoom_note_zh": "跨物种协作：昆虫与花朵的春天契约。",
+        "zoom_note_en": "Cross-species teamwork between insects and blossoms."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "nest",
+        "zh": "筑巢育雏（搭建小窝）",
+        "zoom": "3× 枝头小窝",
+        "sentence_en": "Robins gather dry moss to nest safely inside thick garden hedges.",
+        "sentence_zh": "知更鸟收集干苔藓，在茂密的花园树篱里安全筑巢。",
+        "zoom_note_zh": "从个体变成家庭：打造遮风挡雨的育雏港湾。",
+        "zoom_note_en": "Building a safe shelter for eggs and chicks."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "hatch",
+        "zh": "破壳而出（诞生瞬间）",
+        "zoom": "10× 蛋壳特写",
+        "sentence_en": "Three speckled duck eggs began to hatch just before sunrise.",
+        "sentence_zh": "三枚带斑点的鸭蛋在日出前开始破壳孵化。",
+        "zoom_note_zh": "最小时间窗口：新生命顶破蛋壳的那一刻。",
+        "zoom_note_en": "Exact moment a chick breaks out into the world."
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "id": "in-the-wild",
+  "category": "Others",
+  "ru": "life",
+  "related_rus": ["environment", "mind"],
+  "status": "evergreen",
+  "macro": {
+    "word": "nature",
+    "phonetic": "/ˈneɪtʃər/",
+    "zh": "大自然 / 天性（大词 · 生态感悟锚点）",
+    "en_gloss": "The physical world of plants, animals, and landscapes — also someone's innate character.",
+    "zh_gloss": "聊自然与生命法则时最常用的大词；用上下面四个地道习惯用语，瞬间把“热爱大自然”和“人如鱼得水”说活。",
+    "example": {
+      "en": "Spending an hour in nature resets a tired mind.",
+      "zh": "在大自然里待上一小时能让疲惫的大脑重启。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in the wild",
+      "phonetic": "/ɪn ðə waɪld/",
+      "level": 2,
+      "zh": "在野外 / 在真实自然界中",
+      "tag": "非圈养 · 也指产品真实上线环境",
+      "en_gloss": "Out in natural habitats rather than a zoo — or software/products spotted in everyday real life.",
+      "zh_gloss": "既指“动物在自然界真实生存”（in the wild），也常被设计师和程序员借用，指“在真实用户手里跑起来了”（spotted in the wild 活捉野生真机！）。",
+      "when_to_use": "区分动物园里和野外生存状态、说自己在地铁上“活捉”某款新产品。",
+      "when_awkward": "形容一个人待在自家客厅沙发上。",
+      "example": {
+        "en": "Seeing a snow leopard in the wild is a once-in-a-lifetime thrill.",
+        "zh": "在野外亲眼看到一只雪豹是一生难遇的震撼。"
+      }
+    },
+    {
+      "word": "in its element",
+      "phonetic": "/ɪn ɪts ˈelɪmənt/",
+      "level": 2,
+      "zh": "如鱼得水 / 在最擅长的状态里",
+      "tag": "天性契合 · 光芒四射",
+      "en_gloss": "Happy, confident, and thriving in the exact environment you were built for (also 'in one's element').",
+      "zh_gloss": "鱼回到水里、海鸥回到海风里——比喻一个人或动物待在最契合天性的地方，整个人自在又发光（in her element）。",
+      "when_to_use": "夸摄影师到了山野就两眼放光、海獭在水里自在游弋。",
+      "when_awkward": "形容一个人被硬拉去干最讨厌的枯燥活（那是 out of one's element）。",
+      "example": {
+        "en": "Once the otter slipped into the cold stream, it was completely in its element.",
+        "zh": "水獭一滑进冰凉的溪水里，就完全如鱼得水了。"
+      }
+    },
+    {
+      "word": "a breath of fresh air",
+      "phonetic": "/ə breθ əv freʃ er/",
+      "level": 2,
+      "zh": "一股清流 / 令人耳目一新",
+      "tag": "自然隐喻 · 夸人或新作品清爽",
+      "en_gloss": "Something or someone refreshingly new, honest, and energizing after dull routine.",
+      "zh_gloss": "就像在闷热屋子里推开窗呼吸到山林清风：专门用来夸一位坦诚的新同事、一部不落俗套的电影“像一股清流，让人神清气爽”。",
+      "when_to_use": "夸赞充满新意的好设计、率真不油腻的新伙伴。",
+      "when_awkward": "真的在医院测量肺活量吹气指标。",
+      "example": {
+        "en": "Her candid, jargon-free talk was a breath of fresh air at the conference.",
+        "zh": "她坦诚又没有黑话的演讲在大会上简直是一股清流。"
+      }
+    },
+    {
+      "word": "survival of the fittest",
+      "phonetic": "/sərˈvaɪvəl əv ðə ˈfɪtɪst/",
+      "level": 3,
+      "zh": "适者生存",
+      "tag": "达尔文法则 · 注意 fittest ≠ 最强壮",
+      "en_gloss": "The evolutionary rule that organisms best matched to their environment survive and pass on traits.",
+      "zh_gloss": "达尔文演化论最著名的金句！注意这里的 **fittest** 不是“肌肉最强壮”，而是“**最契合（fit）当前环境变化**”。",
+      "when_to_use": "讨论自然选择、商业生态里小而灵活的公司跑赢巨头。",
+      "when_awkward": "在邻里互助社区活动里冷冰冰地念这句词。",
+      "example": {
+        "en": "In desert ecosystems, survival of the fittest often favors creatures that need the least water.",
+        "zh": "在沙漠生态中，适者生存往往偏爱最省水的生物。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["animal", "bird", "tree"],
+    "SD": ["adapt", "hunt", "breed"],
+    "FW": ["life-prep", "life-where"],
+    "Others": ["yes"],
+    "notes_zh": "从大自然借来的四大高光表达：真实野外叫 in the wild，如鱼得水叫 in its element，令人耳目一新叫 a breath of fresh air，适者生存叫 survival of the fittest。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换自然观察与生活隐喻场景，把平淡的 nature 换成地道又有生命力的英文表达。",
+    "prompt_en": "Switch nature and metaphor contexts to pick 'in the wild', 'in its element', 'a breath of fresh air', or 'survival of the fittest'.",
+    "base_intent_zh": "核心意图：表达自然状态或借用生命隐喻",
+    "base_intent_en": "Core Intent: Natural habitats and living metaphors",
+    "meters": {
+      "a_zh": "画面鲜活度 Vividness",
+      "a_en": "Vividness",
+      "b_zh": "哲理/隐喻深度 Metaphor Depth",
+      "b_en": "Metaphor Depth"
+    },
+    "channels": [
+      {
+        "id": "nature",
+        "label_zh": "基准 · 泛指自然",
+        "label_en": "Plain Nature",
+        "word": "nature",
+        "tier": "macro",
+        "warmth": 55,
+        "formality": 20,
+        "prompt_q_en": "Context: Weekend park walk",
+        "reply_en": "Walking under old pines reminds me how restorative nature feels.",
+        "reply_zh": "走在老松树下让我再次感受到大自然多么治愈。",
+        "tip_zh": "平稳大词：适合泛指一切自然风景与生态。",
+        "tip_en": "Warm baseline for the outdoor natural world."
+      },
+      {
+        "id": "wild",
+        "label_zh": "实景 · 真实野外",
+        "label_en": "In the Wild",
+        "word": "in the wild",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 45,
+        "prompt_q_en": "Context: Spotting wildlife or real-world use",
+        "reply_en": "Seeing wild orchids bloom in the wild beats any greenhouse display.",
+        "reply_zh": "在野外亲眼看到野生兰花盛开胜过任何温室展览。",
+        "tip_zh": "强调未经人工干预的真实原生状态。",
+        "tip_en": "Authentic, untamed, unscripted reality."
+      },
+      {
+        "id": "element",
+        "label_zh": "契合 · 如鱼得水",
+        "label_en": "In Its Element",
+        "word": "in its element",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 74,
+        "prompt_q_en": "Context: Creature or person thriving",
+        "reply_en": "A mountain goat climbing sheer granite cliffs is completely in its element.",
+        "reply_zh": "攀登陡峭花岗岩悬崖的山羊完全处于如鱼得水的状态。",
+        "tip_zh": "画面极美：天赋与环境严丝合缝。",
+        "tip_en": "Perfect match between natural gift and environment."
+      },
+      {
+        "id": "fresh-air",
+        "label_zh": "隐喻 · 一股清流",
+        "label_en": "Breath of Fresh Air",
+        "word": "a breath of fresh air",
+        "tier": "micro",
+        "warmth": 90,
+        "formality": 86,
+        "prompt_q_en": "Context: Refreshing person or idea",
+        "reply_en": "This neighborhood pocket garden feels like a breath of fresh air amid concrete.",
+        "reply_zh": "这座街角口袋花园在钢筋水泥之间宛如一股清流。",
+        "tip_zh": "日常夸人夸作品高频金句，清爽不油腻。",
+        "tip_en": "Energizing, welcome contrast to dull surroundings."
+      },
+      {
+        "id": "fittest",
+        "label_zh": "法则 · 适者生存",
+        "label_en": "Survival of the Fittest",
+        "word": "survival of the fittest",
+        "tier": "micro",
+        "warmth": 70,
+        "formality": 96,
+        "prompt_q_en": "Context: Evolutionary adaptation",
+        "reply_en": "Evolution isn't about brute force — survival of the fittest rewards adaptability.",
+        "reply_zh": "演化不是比蛮力——适者生存奖赏的是适应变化的能力。",
+        "tip_zh": "哲学与科学分量最重：点破 fit 的真正含义是“契合环境”。",
+        "tip_en": "Classic evolutionary principle — 'fit' means well-adapted."
+      }
+    ]
+  }
+}

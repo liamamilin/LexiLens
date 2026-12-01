@@ -1,0 +1,107 @@
+{
+  "id": "adapt",
+  "category": "SD",
+  "ru": "life",
+  "related_rus": ["climate", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "adapt",
+    "phonetic": "/əˈdæpt/",
+    "zh": "适应（大词 · 生存策略锚点）",
+    "en_gloss": "To adjust body, behavior, or habits to survive changing surroundings.",
+    "zh_gloss": "生物与职场通用的“适应”大词（注意拼写：adapt 适应，adopt 收养/采纳）；动物过冬则有迁徙、冬眠、伪装等硬核绝招。",
+    "example": {
+      "en": "Urban foxes quickly adapt to city parks and quiet alleys.",
+      "zh": "城市狐狸很快就能适应城市公园和安静的小巷。"
+    }
+  },
+  "micros": [
+    {
+      "word": "migrate",
+      "phonetic": "/ˈmaɪɡreɪt/",
+      "level": 2,
+      "zh": "迁徙 / 候鸟南飞",
+      "tag": "换地方躲避严寒 · 季节往返",
+      "en_gloss": "To travel long distances seasonally to warmer feeding or breeding grounds.",
+      "zh_gloss": "既然原地太冷或没吃的，干脆成群结队飞几千公里去南方过冬（也指“数据迁移”或“人口跨区迁移”）。",
+      "when_to_use": "大雁南飞、帝王蝶越冬迁徙、软件系统数据迁移。",
+      "when_awkward": "一只熊在山洞里睡整个冬天（熊不迁徙，熊是 hibernate）。",
+      "example": {
+        "en": "Arctic terns migrate from pole to pole every year.",
+        "zh": "北极燕鸥每年都会在南北极之间长途迁徙。"
+      }
+    },
+    {
+      "word": "hibernate",
+      "phonetic": "/ˈhaɪbərneɪt/",
+      "level": 2,
+      "zh": "冬眠（降耗休眠）",
+      "tag": "原地关机 · 心跳降到极慢",
+      "en_gloss": "To spend winter in a deep sleep-like state with slowed breathing and heart rate.",
+      "zh_gloss": "不飞去南方，而是吃饱攒够脂肪后钻进树洞或地穴“超低功耗待机”过冬（电脑“休眠模式”也叫 hibernate！）。",
+      "when_to_use": "熊、刺猬、土拨鼠过冬；电脑进入深度休眠。",
+      "when_awkward": "形容人类周末多睡了两小时懒觉（除非夸张开玩笑）。",
+      "example": {
+        "en": "Groundhogs hibernate underground until warmer March soil wakes them.",
+        "zh": "土拨鼠在地下冬眠，直到三月暖和起来的泥土唤醒它们。"
+      }
+    },
+    {
+      "word": "camouflage",
+      "phonetic": "/ˈkæməflɑːʒ/",
+      "level": 3,
+      "zh": "伪装 / 保护色隐身",
+      "tag": "融入背景 · 躲天敌或埋伏",
+      "en_gloss": "To blend colors or patterns into the background so predators or prey cannot spot you.",
+      "zh_gloss": "北极狐冬天换白毛、枯叶蝶长成枯叶样、章鱼秒变珊瑚色——靠伪装色把自己藏进环境里。",
+      "when_to_use": "动物保护色科普、户外迷彩装备。",
+      "when_awkward": "大声张扬地穿上荧光粉外套引人注目。",
+      "example": {
+        "en": "Snowshoe hares turn pure white in winter to camouflage against snowdrifts.",
+        "zh": "雪鞋兔一到冬天就会换成纯白毛色，在雪堆里完美伪装隐身。"
+      }
+    },
+    {
+      "word": "perish",
+      "phonetic": "/ˈperɪʃ/",
+      "level": 3,
+      "zh": "消亡 / 死去（恶劣环境）",
+      "tag": "未能熬过严酷考验 · 书面沉重",
+      "en_gloss": "To die or disappear, especially suddenly under harsh weather, famine, or disaster.",
+      "zh_gloss": "比普通 die 更书面、更突出“在极端天灾或残酷竞争中没能挺过来”（perishable food 指易腐败变质的生鲜食品）。",
+      "when_to_use": "自然纪录片讲极端寒潮下没能过冬的生物、生鲜易腐标签。",
+      "when_awkward": "日常跟朋友说“我手机没电死机了”。",
+      "example": {
+        "en": "Without enough autumn berries, weak cubs can perish during deep freezes.",
+        "zh": "如果秋天没有吃到足够的浆果，体弱的幼崽可能在严寒中夭折。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["animal", "bird", "tree"],
+    "SD": ["hunt", "breed"],
+    "FW": ["life-prep", "life-where"],
+    "Others": ["in-the-wild"],
+    "notes_zh": "严冬生存的五种结局：扛不住叫 perish，原地低功耗待机叫 hibernate，换保护色硬扛叫 camouflage，灵活调整叫 adapt，千里南飞叫 migrate。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「消亡/停机 ↔ 主动适应」与「原地不动 ↔ 长途/高机动」坐标上，定位生物应对环境的 5 个动词。",
+    "prompt_en": "Map survival verbs across adaptation outcome (perish vs. thrive) and movement/activity.",
+    "axes": {
+      "x_low_zh": "停机 / 消亡 · Shut Down or Perish",
+      "x_high_zh": "主动适应 · Active Adapt",
+      "y_low_zh": "原地蛰伏 · Stay Put",
+      "y_high_zh": "变化 / 迁徙 · Shift or Travel"
+    },
+    "template_en": "When harsh winter freezes the northern marsh, small creatures either {verb}.",
+    "template_zh": "当严冬冰封北方沼泽时，小生物们要么{zh_verb}。",
+    "points": [
+      { "word": "perish", "past": "perish", "zh_verb": "因熬不过严寒而消亡", "x": 14, "y": 78, "tier": "micro", "note_zh": "适应失败的沉重结局：未能挺过极端环境。", "note_en": "Fails to survive harsh conditions." },
+      { "word": "hibernate", "past": "hibernate", "zh_verb": "钻进洞穴原地冬眠", "x": 28, "y": 16, "tier": "micro", "note_zh": "主动关机降耗：原地不动睡过冬天。", "note_en": "Sleeps through winter in place at minimal energy." },
+      { "word": "adapt", "past": "adapt", "zh_verb": "慢慢适应变化（通用）", "x": 62, "y": 46, "tier": "macro", "note_zh": "通用大词：涵盖生理与行为各种调整。", "note_en": "Universal anchor for adjusting to new conditions." },
+      { "word": "camouflage", "past": "camouflage", "zh_verb": "换上白色保护色隐身", "x": 78, "y": 24, "tier": "micro", "note_zh": "留在原地但改变外表，融入冰雪背景。", "note_en": "Stays local while matching the winter background." },
+      { "word": "migrate", "past": "migrate", "zh_verb": "成群结队向南长途迁徙", "x": 92, "y": 88, "tier": "micro", "note_zh": "最高机动性：用空间换春天。", "note_en": "Travels thousands of miles to warmer habitats." }
+    ]
+  }
+}

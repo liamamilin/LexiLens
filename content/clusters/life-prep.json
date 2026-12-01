@@ -1,0 +1,131 @@
+{
+  "id": "life-prep",
+  "category": "FW",
+  "ru": "life",
+  "related_rus": ["environment", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "in / on / under / among",
+    "phonetic": "/ɪn · ɑːn · ˈʌndər · əˈmʌŋ/",
+    "zh": "自然生境四大空间介词骨架",
+    "en_gloss": "Four habitat prepositions: in the wild / in the canopy, on land / on the reef, under the bark, among the reeds.",
+    "zh_gloss": "读《国家地理》或逛自然博物馆最常见的生境定位：**in** the wild / in the ocean（野外/海里）、**on** land / on a branch（陆地上/树枝上）、**under** the bark / underwater（树皮下/水下）、**among** the reeds（芦苇丛中）。",
+    "example": {
+      "en": "Crabs hide under rocks on the shore, while herons stand among reeds in the marsh.",
+      "zh": "螃蟹藏在海岸岩石下，而苍鹭站在沼泽的芦苇丛中。"
+    }
+  },
+  "micros": [
+    {
+      "word": "in (the wild / forest / water)",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "in · 在野外/森林/水体之中",
+      "tag": "立体生境 · in the wild / in captivity",
+      "en_gloss": "Used for 3D habitats like forests, oceans, or wild nature ('live in the wild', 'swim in shallow water').",
+      "zh_gloss": "被整个自然环境包裹住时用 **in**：in the wild（在野生状态下，反义 in captivity 圈养）、in the forest（在森林里）。",
+      "when_to_use": "对比动物在野生状态和动物园圈养下的寿命。",
+      "when_awkward": "表达“在陆地上”（陆地平面用 on land ✅，不说 in land ❌）。",
+      "example": {
+        "en": "Giant pandas live far longer in protected reserves than in fragmented woods.",
+        "zh": "大熊猫在受保护的保护区里比在破碎林地里活得长久得多。"
+      }
+    },
+    {
+      "word": "on (land / a branch / the reef)",
+      "phonetic": "/ɑːn/",
+      "level": 2,
+      "zh": "on · 在陆地/树枝/珊瑚礁表面",
+      "tag": "接触表面 · on land / on earth",
+      "en_gloss": "Used for solid surfaces or habitats animals stand or perch upon ('walk on land', 'perch on a twig').",
+      "zh_gloss": "注意这个高频对比：在水里用 **in water**，但一爬上岸说“在陆地上”就必须用 **on land**！小鸟停在枝头也是 **on a branch**。",
+      "when_to_use": "海龟爬上岸产卵（on land）、翠鸟停在芦苇杆上。",
+      "when_awkward": "把“在树林里”说成 on the forest ❌（树林立体空间用 in）。",
+      "example": {
+        "en": "Two kingfishers perched quietly on an overhanging willow branch.",
+        "zh": "两只翠鸟安静地停在垂向水面的柳枝上。"
+      }
+    },
+    {
+      "word": "under / among",
+      "phonetic": "/ˈʌndər · əˈmʌŋ/",
+      "level": 2,
+      "zh": "under（遮蔽之下）& among（草木丛中）",
+      "tag": "微生境隐蔽 · 石底与草丛",
+      "en_gloss": "'Under' hides beneath stones, bark, or snow; 'among' weaves inside dense reeds, leaves, or flocks.",
+      "zh_gloss": "自然观察最细腻的两个空间词：**under** 翻开石头或树皮找虫子，**among** 藏在密密的芦苇或花丛当中。",
+      "when_to_use": "描写昆虫躲在树皮下、鹿群隐身在蕨类植物丛中。",
+      "when_awkward": "用 among 接单个物体（单数物体用 beside / near）。",
+      "example": {
+        "en": "Salamanders stay cool under damp logs, while fireflies blink among tall ferns.",
+        "zh": "蝾螈躲在潮湿的枯木下乘凉，而萤火虫在茂密的蕨类丛中闪烁。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["bird", "animal", "tree"],
+    "SD": ["adapt", "hunt", "breed"],
+    "FW": ["life-where"],
+    "Others": ["in-the-wild"],
+    "notes_zh": "自然生境介词一眼定位：野外与水中用 in，陆地与枝头用 on，石底树皮用 under，草丛鸟群用 among。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动生境介词开关，分清“在野外水里（in）”“爬上陆地枝头（on）”“躲在石下（under）”和“藏进草丛（among）”。",
+    "prompt_en": "Flip between 'in', 'on', 'under', and 'among' to pinpoint where wildlife lives.",
+    "scenarios": [
+      {
+        "ru": "life",
+        "ru_zh": "自然观察 · 四大生境介词",
+        "clause_a_en": "Locate the creature in its exact micro-habitat:",
+        "clause_a_zh": "用四个介词把生物精确放回它所在的自然角落：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "macro",
+            "clause_b_en": "Snow leopards thrive in rugged high-altitude valleys.",
+            "clause_b_zh": "雪豹在崎岖的高海拔山谷中顽强繁衍生息。",
+            "tilt": -40,
+            "relation_zh": "立体生态空间（in + 山谷/森林/野外）",
+            "relation_en": "3D Habitat",
+            "nuance_zh": "被森林、山谷或海水环绕时用 in。",
+            "nuance_en": "Surrounded inside water, woods, or the wild."
+          },
+          {
+            "word": "on",
+            "tier": "micro",
+            "clause_b_en": "Penguins look clumsy on land yet glide like arrows underwater.",
+            "clause_b_zh": "企鹅在陆地上看着笨拙，水下却像箭一样滑翔（陆地用 on land）。",
+            "tilt": -10,
+            "relation_zh": "陆地/枝头表面（on land / on a branch）",
+            "relation_en": "Surface & Land",
+            "nuance_zh": "记住固定铁律：in the sea（海里）vs on land（陆地上）。",
+            "nuance_en": "Always 'on land' and 'on a branch'."
+          },
+          {
+            "word": "under",
+            "tier": "micro",
+            "clause_b_en": "Beetles shelter under loose pine bark through freezing nights.",
+            "clause_b_zh": "甲虫躲在松动的松树皮底下度过冰冷的夜晚。",
+            "tilt": 25,
+            "relation_zh": "遮蔽物之下（under + 树皮/岩石）",
+            "relation_en": "Sheltered Beneath",
+            "nuance_zh": "躲避天敌或晒太阳时常用的微生境位置。",
+            "nuance_en": "Tucked underneath cover like rocks, logs, or snow."
+          },
+          {
+            "word": "among",
+            "tier": "micro",
+            "clause_b_en": "Dragonflies dart among swaying cattails along the pond edge.",
+            "clause_b_zh": "蜻蜓在池塘边摇曳的香蒲丛中穿梭。",
+            "tilt": 55,
+            "relation_zh": "置身草木或群体之中（among）",
+            "relation_en": "Woven Within",
+            "nuance_zh": "穿行于芦苇、花丛或同类群落之间，画面感极强。",
+            "nuance_en": "Moving inside dense reeds, leaves, or a flock."
+          }
+        ]
+      }
+    ]
+  }
+}

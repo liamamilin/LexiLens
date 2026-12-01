@@ -1,0 +1,138 @@
+{
+  "id": "animal",
+  "category": "RU",
+  "ru": "life",
+  "related_rus": ["environment", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "animal",
+    "phonetic": "/ˈænɪməl/",
+    "zh": "动物（大词 · 生物锚点）",
+    "en_gloss": "The everyday umbrella word for any living creature that moves and eats — from an ant to a whale.",
+    "zh_gloss": "生物界最通用的“动物”大词；但看懂自然纪录片或动物园标牌，必须分清哺乳、爬行、两栖动物和“物种”。",
+    "example": {
+      "en": "Nocturnal animals come out to feed once the desert cools down.",
+      "zh": "等沙漠凉下来后，夜行动物就会出来觅食。"
+    }
+  },
+  "micros": [
+    {
+      "word": "mammal",
+      "phonetic": "/ˈmæməl/",
+      "level": 2,
+      "zh": "哺乳动物",
+      "tag": "恒温胎生 · 鲸鱼蝙蝠也是它",
+      "en_gloss": "A warm-blooded animal with hair or fur that feeds its young with milk.",
+      "zh_gloss": "别以为哺乳动物只在陆地上跑！蓝鲸（最大哺乳动物）和蝙蝠（唯一会飞的哺乳动物）全都是 mammal。",
+      "when_to_use": "科普阅读、动物园分类馆、区分鲸鱼和鱼类。",
+      "when_awkward": "把鳄鱼、青蛙或海龟称为 mammal ❌。",
+      "example": {
+        "en": "Whales and dolphins are ocean-dwelling mammals, not fish.",
+        "zh": "鲸鱼和海豚是生活在海洋里的哺乳动物，而不是鱼。"
+      }
+    },
+    {
+      "word": "reptile",
+      "phonetic": "/ˈreptaɪl/",
+      "level": 2,
+      "zh": "爬行动物",
+      "tag": "冷血覆鳞 · 蛇龟蜥蜴鳄鱼",
+      "en_gloss": "A cold-blooded animal covered in dry scales or plates that usually lays eggs on land.",
+      "zh_gloss": "晒太阳取暖、身上长着干燥鳞片或硬甲的冷血动物：蛇、壁虎、海龟、鳄鱼都属于 reptile。",
+      "when_to_use": "参观爬行动物馆（reptile house）、沙漠生态科普。",
+      "when_awkward": "把皮肤湿润光滑的青蛙或蝾螈归进 reptile（它们是 amphibian）。",
+      "example": {
+        "en": "Desert reptiles bask on warm rocks at dawn before hiding from midday heat.",
+        "zh": "沙漠爬行动物黎明时会在暖石上晒太阳，正午前再躲避酷暑。"
+      }
+    },
+    {
+      "word": "amphibian",
+      "phonetic": "/æmˈfɪbiən/",
+      "level": 3,
+      "zh": "两栖动物",
+      "tag": "水陆双栖 · 皮肤湿润呼吸",
+      "en_gloss": "A cold-blooded animal like a frog or salamander that starts life in water and breathes air as an adult.",
+      "zh_gloss": "词根 amphi- 就是“两边/双栖”（两栖登陆车也叫 amphibious vehicle）：小时候在水里用鳃，长大上岸用肺和湿润皮肤呼吸。",
+      "when_to_use": "生态湿地科普、讨论环境污染对青蛙和蝾螈的敏感影响。",
+      "when_awkward": "把海豹、企鹅或鸭子叫 amphibian（它们只是会游泳的哺乳动物或鸟）。",
+      "example": {
+        "en": "Because amphibians absorb moisture through thin skin, they react first to polluted streams.",
+        "zh": "因为两栖动物靠薄薄的皮肤吸收水分，它们最先对受污染的溪流做出反应。"
+      }
+    },
+    {
+      "word": "species",
+      "phonetic": "/ˈspiːʃiːz/",
+      "level": 2,
+      "zh": "物种（单复数同形！）",
+      "tag": "生物分类底线 · 极高频陷阱",
+      "en_gloss": "A distinct biological group of living things that can breed together — singular and plural look identical!",
+      "zh_gloss": "生物与环保文章第一高频词：注意它**单复数长得一模一样**（one species / ten species），绝没有 specy 这个词 ❌！",
+      "when_to_use": "濒危物种（endangered species）、生物多样性（biodiversity）。",
+      "when_awkward": "把 species 去掉 s 写成 a rare specy ❌。",
+      "example": {
+        "en": "Scientists cataloged fourteen new frog species in the cloud forest.",
+        "zh": "科学家在云雾林里编目了十四个新的青蛙物种。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["bird", "tree"],
+    "SD": ["adapt", "hunt", "breed"],
+    "FW": ["life-prep", "life-where"],
+    "Others": ["in-the-wild"],
+    "notes_zh": "生物课四张核心名片：胎生哺乳叫 mammal，干燥鳞片叫 reptile，水陆双栖叫 amphibian，物种统称叫 species（单复同形）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头，看笼统的「动物（animal）」如何在生物学视角下精准分流到「哺乳」「爬行」「两栖」与「物种」层级。",
+    "prompt_en": "Slide the lens from everyday 'animal' to 'mammal', 'reptile', 'amphibian', and 'species'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "macro",
+        "word": "animal",
+        "zh": "动物（日常大词）",
+        "zoom": "0.5× 生活入口",
+        "sentence_en": "Every animal in the valley relies on the clean spring river.",
+        "sentence_zh": "山谷里的每一种动物都依赖这条清澈的春河。",
+        "zoom_note_zh": "最自然的日常锚点，涵盖一切动物界成员。",
+        "zoom_note_en": "Universal everyday umbrella for all fauna."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "mammal",
+        "zh": "哺乳动物（恒温有毛）",
+        "zoom": "1× 恒温门类",
+        "sentence_en": "A sea otter is a marine mammal that cracks shells with rocks.",
+        "sentence_zh": "海獭是一种会用石头敲开贝壳的海洋哺乳动物。",
+        "zoom_note_zh": "恒温、毛发、乳汁哺育幼崽。",
+        "zoom_note_en": "Warm-blooded, fur-bearing, and milk-feeding."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "amphibian",
+        "zh": "两栖动物（水陆双栖）",
+        "zoom": "3× 湿地敏感者",
+        "sentence_en": "Every spring, each local amphibian species returns to the vernal pond to lay eggs.",
+        "sentence_zh": "每年春天，当地每一种两栖动物都会回到春季水塘产卵。",
+        "zoom_note_zh": "水陆双栖，对水质变化极其敏感的生态哨兵。",
+        "zoom_note_en": "Dual-habitat life cycle — water larvae to land adults."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "species",
+        "zh": "物种（精确分类单元）",
+        "zoom": "10× 分类学底线",
+        "sentence_en": "Protecting one keystone species can stabilize an entire forest food web.",
+        "sentence_zh": "保护一个关键物种就能稳住整片森林的食物网。",
+        "zoom_note_zh": "最高科学精度（单复数同形：one species / many species）。",
+        "zoom_note_en": "Exact biological unit — identical singular and plural form."
+      }
+    ]
+  }
+}
