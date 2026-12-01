@@ -2,7 +2,10 @@
   "id": "tool",
   "category": "RU",
   "ru": "technology",
-  "related_rus": ["work", "science"],
+  "related_rus": [
+    "work",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "tool",
@@ -63,9 +66,24 @@
     }
   ],
   "links": {
-    "RU": ["test", "skill"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": [
+      "system",
+      "bug",
+      "test",
+      "skill"
+    ],
+    "SD": [
+      "design-tech",
+      "fix-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-prep",
+      "tech-adj"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
     "notes_zh": "技术造物的英文层次：tool（万能工具）→ gadget（精巧小玩意）→ rig（硬核定制套件）→ apparatus（实验室成套装置）。"
   },
   "toy": {

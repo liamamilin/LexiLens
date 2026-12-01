@@ -1,0 +1,107 @@
+{
+  "id": "fix-tech",
+  "category": "SD",
+  "ru": "technology",
+  "related_rus": ["work", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "fix",
+    "phonetic": "/fɪks/",
+    "zh": "修理 / 修复（大词 · 维护锚点）",
+    "en_gloss": "The everyday verb for repairing anything broken — from a bicycle chain to a broken link.",
+    "zh_gloss": "修电脑、修漏洞最顺口的“修”大词；但在科技与工程团队里，微调参数、打热补丁、定位除虫、版本升级和彻底重构各有各的尺度。",
+    "example": {
+      "en": "Let's fix that broken checkout button before tonight's sale starts.",
+      "zh": "在今晚促销开始前，咱们先把那个坏掉的结账按钮修好。"
+    }
+  },
+  "micros": [
+    {
+      "word": "tweak",
+      "phonetic": "/twiːk/",
+      "level": 2,
+      "zh": "微调（轻轻拧一下）",
+      "tag": "改动极小 · 精益求精",
+      "en_gloss": "To make a tiny, careful adjustment to settings, colors, or wording to make something work slightly better.",
+      "zh_gloss": "东西本来没坏，只是字体间距差 2 个像素、音响低音稍微多了一点，动手“微调一下”（tweak the settings）。",
+      "when_to_use": "微调颜色对比度、优化两行文案、调一下麦克风增益。",
+      "when_awkward": "把整栋楼推倒重建或彻底重写整套系统（那是 overhaul）。",
+      "example": {
+        "en": "Tweaking the margin by four pixels made the mobile layout click into place.",
+        "zh": "把边距微调了四个像素后，手机端排版瞬间顺眼多了。"
+      }
+    },
+    {
+      "word": "patch",
+      "phonetic": "/pætʃ/",
+      "level": 2,
+      "zh": "打补丁（紧急封堵漏洞）",
+      "tag": "救火封口 · security patch 安全补丁",
+      "en_gloss": "To apply a quick, targeted fix — especially to seal a security hole or urgent bug without rebuilding everything.",
+      "zh_gloss": "原意是给牛仔裤缝补丁，软件里专指发布一个“安全补丁/热修复”（security patch / hotfix）先把漏水口堵住。",
+      "when_to_use": "紧急修复安全漏洞、给旧系统打兼容补丁。",
+      "when_awkward": "从零设计一套全新的下一代架构。",
+      "example": {
+        "en": "Admins rushed to patch the login server within hours of the alert.",
+        "zh": "收到警报几小时内，管理员就火速给登录服务器打上了补丁。"
+      }
+    },
+    {
+      "word": "debug",
+      "phonetic": "/ˌdiːˈbʌɡ/",
+      "level": 2,
+      "zh": "排查除虫（找根因 + 消 Bug）",
+      "tag": "剥茧抽丝 · 定位为什么错",
+      "en_gloss": "To hunt down, isolate, and remove hidden errors in code or hardware.",
+      "zh_gloss": "不是盲目乱改，而是打断点、看日志、一步步把藏在代码深处的虫子揪出来消灭（de- + bug）。",
+      "when_to_use": "排查程序为什么偶尔报错、硬件电路板排障。",
+      "when_awkward": "给手机换个更好看的新壁纸。",
+      "example": {
+        "en": "She spent the afternoon helping a junior engineer debug the sync script.",
+        "zh": "她花了一下午帮一位初级工程师排查同步脚本的漏洞。"
+      }
+    },
+    {
+      "word": "overhaul",
+      "phonetic": "/ˈoʊvərhɔːl/",
+      "level": 3,
+      "zh": "彻底大修 / 推翻重构",
+      "tag": "伤筋动骨 · 全面翻新引擎",
+      "en_gloss": "To take a system completely apart, replace worn parts, and rebuild it thoroughly.",
+      "zh_gloss": "小修小补已经救不了的老旧系统或老飞机发动机，必须全面拆解、大刀阔斧翻新重构（complete overhaul）。",
+      "when_to_use": "重构十年老代码库、全面改版网站、飞机大修。",
+      "when_awkward": "改一个单词的拼写错误。",
+      "example": {
+        "en": "After ten years of quick fixes, the transit agency overhauled its ticketing core.",
+        "zh": "经历了十年零敲碎打的修补后，交通局彻底重构了票务核心系统。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["bug", "system", "tool"],
+    "SD": ["design-tech", "automate"],
+    "FW": ["tech-prep", "tech-adj"],
+    "Others": ["cutting-edge"],
+    "notes_zh": "科技维护五档动作：轻轻拧一下叫 tweak，紧急堵漏洞叫 patch，抽丝剥茧除虫叫 debug，通用修好叫 fix，彻底大修重构叫 overhaul。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「救火除错 ↔ 调优重构」与「微创局部 ↔ 伤筋动骨大改」坐标上，定位技术维护的 5 个核心动词。",
+    "prompt_en": "Map maintenance verbs across scope (tiny vs. total rebuild) and intent (reactive fix vs. proactive polish).",
+    "axes": {
+      "x_low_zh": "急救修错 · Fix & Hunt",
+      "x_high_zh": "调优 / 重构 · Tune & Rebuild",
+      "y_low_zh": "微创局部 · Small Scope",
+      "y_high_zh": "深度 / 全局 · Deep & Full"
+    },
+    "template_en": "To keep the aging checkout service running smoothly, engineers decided to {verb} it.",
+    "template_zh": "为了让老化的结账服务顺畅运行，工程师们决定将其{zh_verb}。",
+    "points": [
+      { "word": "patch", "past": "patch", "zh_verb": "紧急打上安全补丁封住漏洞", "x": 16, "y": 24, "tier": "micro", "note_zh": "快准狠堵漏：改动小、优先止血。", "note_en": "Fast targeted seal for an urgent flaw." },
+      { "word": "debug", "past": "debug", "zh_verb": "顺着日志彻底排查除虫", "x": 20, "y": 78, "tier": "micro", "note_zh": "深度排障：找到藏在深处的根本原因。", "note_en": "Deep root-cause hunt and elimination." },
+      { "word": "fix", "past": "fix", "zh_verb": "修好故障（通用）", "x": 50, "y": 46, "tier": "macro", "note_zh": "万能大词：不管小修大修都能用。", "note_en": "Everyday anchor for repairing anything broken." },
+      { "word": "tweak", "past": "tweak", "zh_verb": "微调几个参数让体验更顺滑", "x": 80, "y": 18, "tier": "micro", "note_zh": "最轻量打磨：不改骨架，只调精细手感。", "note_en": "Tiny, careful adjustment for better polish." },
+      { "word": "overhaul", "past": "overhaul", "zh_verb": "大刀阔斧全面拆解重构", "x": 88, "y": 90, "tier": "micro", "note_zh": "最大手术：彻底推翻旧结构重新来过。", "note_en": "Complete teardown and modern rebuild." }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "tech-prep",
+  "category": "FW",
+  "ru": "technology",
+  "related_rus": ["language", "media"],
+  "status": "evergreen",
+  "macro": {
+    "word": "on / in / via / through",
+    "phonetic": "/ɑːn · ɪn · ˈvaɪə · θruː/",
+    "zh": "数字世界四大介词骨架",
+    "en_gloss": "Four everyday tech prepositions: on your phone, in the cloud / in code, via API, through a cable.",
+    "zh_gloss": "聊数码产品与软件每天都在用的四个介词：**on** 接屏幕与设备（on your phone / click on），**in** 接云端、代码与数据库（in the cloud / in Python），**via** 接数字接口（via Bluetooth / via API），**through** 接物理线缆或步骤（through a USB cable）。",
+    "example": {
+      "en": "Photos taken on your phone back up in the cloud via Wi-Fi or through a fast cable.",
+      "zh": "手机上拍的照片通过 Wi-Fi 或高速数据线备份在云端。"
+    }
+  },
+  "micros": [
+    {
+      "word": "on (a device / screen / website)",
+      "phonetic": "/ɑːn/",
+      "level": 2,
+      "zh": "on · 在（设备/屏幕/网页/系统）上",
+      "tag": "on my phone · on Mac · on the web",
+      "en_gloss": "Used for devices, operating systems, screens, and websites ('run on Linux', 'click on the icon').",
+      "zh_gloss": "只要落在硬件屏幕、操作系统或网站上，永远用 **on**：on my laptop（在笔记本上）、runs on iOS（运行在 iOS 上）、on the website（在网页上）。",
+      "when_to_use": "软件兼容哪个系统、在手机上查看消息、点击链接。",
+      "when_awkward": "说“把文件存在云端里”（在云端里通常用 **in the cloud** ✅，不说 on the cloud ❌）。",
+      "example": {
+        "en": "The lightweight app runs smoothly on five-year-old phones.",
+        "zh": "这款轻量级应用在五年前的旧手机上依然运行流畅。"
+      }
+    },
+    {
+      "word": "in (the cloud / code / settings)",
+      "phonetic": "/ɪn/",
+      "level": 2,
+      "zh": "in · 在（云端/代码/设置菜单）里",
+      "tag": "in the cloud · in settings · in Python",
+      "en_gloss": "Used for virtual storage spaces, programming languages, and inside menus ('save in the cloud', 'written in Rust').",
+      "zh_gloss": "注意这个高频对比：软件运行在设备**上**（on your laptop），但备份在云**里**（**in the cloud**）、改在设置**里**（**in settings**）、用某种语言**写成**（written **in** Python）。",
+      "when_to_use": "云存储、告诉朋友在“设置”里打开开关、说明编程语言。",
+      "when_awkward": "把“在手机上玩游戏”写成 in my phone ❌（在手机上用 on my phone ✅）。",
+      "example": {
+        "en": "You can toggle dark mode right in the display settings menu.",
+        "zh": "你可以直接在显示设置菜单里切换深色模式。"
+      }
+    },
+    {
+      "word": "via / through",
+      "phonetic": "/ˈvaɪə · θruː/",
+      "level": 2,
+      "zh": "via（数字协议/链接）& through（线缆/流程通道）",
+      "tag": "via Bluetooth · through a cable",
+      "en_gloss": "'Via' names a digital protocol or route ('via Bluetooth', 'via QR code'); 'through' traces a physical wire or step-by-step flow.",
+      "zh_gloss": "无线连接、扫码或接口调用首选简洁的 **via**（connect via Bluetooth / log in via SSO）；物理插线或穿过防火墙/步骤管道常用 **through**。",
+      "when_to_use": "配对蓝牙耳机、通过扫码登录、数据通过光纤传输。",
+      "when_awkward": "把“在网页上看到”写成 via the screen ❌（屏幕上用 on ✅）。",
+      "example": {
+        "en": "Speakers pair via Bluetooth in seconds, or charge through a single USB-C cable.",
+        "zh": "音箱几秒就能通过蓝牙配对，或者经由一根 USB-C 线充电。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["tool", "system", "bug"],
+    "SD": ["design-tech", "fix-tech", "automate"],
+    "FW": ["tech-adj"],
+    "Others": ["cutting-edge"],
+    "notes_zh": "数字世界介词口诀：设备屏幕系统用 on，云端代码菜单用 in，无线接口协议用 via，物理线缆流程用 through。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动数字介词开关，彻底分清“在手机上（on）”“在云端/设置里（in）”“通过蓝牙（via）”和“经由数据线（through）”。",
+    "prompt_en": "Flip between 'on', 'in', 'via', and 'through' to nail everyday tech prepositions.",
+    "scenarios": [
+      {
+        "ru": "technology",
+        "ru_zh": "数码与软件 · 四大介词配对",
+        "clause_a_en": "Choose the preposition that fits the tech layer:",
+        "clause_a_zh": "看清你在指设备屏幕、云端菜单、协议还是线缆：",
+        "switches": [
+          {
+            "word": "on",
+            "tier": "macro",
+            "clause_b_en": "Keep important boarding passes saved offline on your phone.",
+            "clause_b_zh": "把重要的登机牌离线保存在你的手机上（设备用 on）。",
+            "tilt": -40,
+            "relation_zh": "设备 / 屏幕 / 操作系统（on）",
+            "relation_en": "Device & OS",
+            "nuance_zh": "on my phone / on macOS / on the web 一律用 on。",
+            "nuance_en": "Standard preposition for devices, screens, and platforms."
+          },
+          {
+            "word": "in",
+            "tier": "micro",
+            "clause_b_en": "Encrypted copies stay backed up safely in the cloud.",
+            "clause_b_zh": "加密副本会安全地备份在云端里（云端/代码/菜单用 in）。",
+            "tilt": -10,
+            "relation_zh": "云端 / 菜单 / 编程语言（in）",
+            "relation_en": "Cloud & Code",
+            "nuance_zh": "in the cloud, in settings, written in Python 全用 in。",
+            "nuance_en": "Used for cloud storage, menus, and codebases."
+          },
+          {
+            "word": "via",
+            "tier": "micro",
+            "clause_b_en": "Two laptops can share huge video files wirelessly via AirDrop.",
+            "clause_b_zh": "两台笔记本可以通过隔空投送无线共享超大视频文件（协议用 via）。",
+            "tilt": 25,
+            "relation_zh": "无线协议 / 接口（via）",
+            "relation_en": "Digital Conduit",
+            "nuance_zh": "via Wi-Fi / via API / via link 最干净利落。",
+            "nuance_en": "Crisp marker for digital channels and protocols."
+          },
+          {
+            "word": "through",
+            "tier": "micro",
+            "clause_b_en": "Fast fiber pushes gigabits of video straight through glass strands.",
+            "clause_b_zh": "高速光纤把千兆视频数据直接穿过玻璃纤维束传送过去（物理穿透）。",
+            "tilt": 55,
+            "relation_zh": "线缆 / 管道穿过（through）",
+            "relation_en": "Physical Channel",
+            "nuance_zh": "强调信号或数据沿着物理通道或流程穿过。",
+            "nuance_en": "Follows data physically moving through cables or pipes."
+          }
+        ]
+      }
+    ]
+  }
+}

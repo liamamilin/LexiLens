@@ -1,0 +1,172 @@
+{
+  "id": "cutting-edge",
+  "category": "Others",
+  "ru": "technology",
+  "related_rus": ["science", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "modern",
+    "phonetic": "/ˈmɑːdərn/",
+    "zh": "现代的 / 先进的（大词 · 科技口碑锚点）",
+    "en_gloss": "Up-to-date and current — clear, though flat compared to the idioms tech reviewers and users actually say.",
+    "zh_gloss": "看科技评测、买数码产品或写产品文案时，只说 modern 或 easy 远远不够；下面四个地道短语精准点破“尖端前沿”“傻瓜易用”“插上就能用”和“花哨噱头”。",
+    "example": {
+      "en": "The lab uses modern sensors to track battery health.",
+      "zh": "实验室使用现代传感器来追踪电池健康度。"
+    }
+  },
+  "micros": [
+    {
+      "word": "cutting-edge",
+      "phonetic": "/ˌkʌtɪŋ ˈedʒ/",
+      "level": 2,
+      "zh": "尖端前沿的 / 行业最领先的",
+      "tag": "站在刀锋最前端 · 突破极限",
+      "en_gloss": "At the absolute newest, most advanced stage of technology or research.",
+      "zh_gloss": "比 modern 锋利十倍：站在整条技术浪潮最前沿（cutting-edge AI / cutting-edge surgery 尖端外科手术；注意过头太激进可能变 bleeding-edge！）。",
+      "when_to_use": "介绍最新一代芯片制程、突破性医疗或 AI 技术。",
+      "when_awkward": "夸一款十年没改过设计的普通保温杯。",
+      "example": {
+        "en": "The clinic pairs cutting-edge imaging with warm, unhurried patient care.",
+        "zh": "这家诊所把尖端前沿的影像技术与温暖从容的患者照护结合起来。"
+      }
+    },
+    {
+      "word": "user-friendly",
+      "phonetic": "/ˌjuːzər ˈfrendli/",
+      "level": 2,
+      "zh": "对用户友好的 / 贴心好用的",
+      "tag": "不折腾普通人 · 人性化",
+      "en_gloss": "Easy for ordinary, non-technical people to learn and use comfortably.",
+      "zh_gloss": "软件和硬件口碑第一金字招牌：字少、按钮大、报错说人话，绝不把普通人当成程序员折腾。",
+      "when_to_use": "夸一款软件界面贴心、给长辈挑好上手的平板电脑。",
+      "when_awkward": "形容一份只有一行行报错代码的黑底终端屏幕。",
+      "example": {
+        "en": "A user-friendly tax form explains every line in plain, everyday English.",
+        "zh": "一份对用户友好的报税表会用平实日常的英语解释每一行。"
+      }
+    },
+    {
+      "word": "plug-and-play",
+      "phonetic": "/ˌplʌɡ ænd ˈpleɪ/",
+      "level": 2,
+      "zh": "即插即用的（零配置省心）",
+      "tag": "插上就能跑 · 不用装驱动",
+      "en_gloss": "Ready to work the instant you connect it — zero complicated setup or driver hunting.",
+      "zh_gloss": "数码产品最让人松一口气的标签：买回来插上电源或 USB 口立刻就能用，不用折腾安装十个驱动（也喻指“拿来就能用的人才或模板”）。",
+      "when_to_use": "推荐免驱麦克风、极简路由器、开箱即用的工具模板。",
+      "when_awkward": "形容需要请三名工程师调试两周的工业生产线。",
+      "example": {
+        "en": "This USB microphone is truly plug-and-play — no drivers required on Mac or PC.",
+        "zh": "这支 USB 麦克风真正做到了即插即用——在 Mac 和 PC 上都不需要装驱动。"
+      }
+    },
+    {
+      "word": "bells and whistles",
+      "phonetic": "/belz ænd ˈwɪsəlz/",
+      "level": 3,
+      "zh": "花哨附加功能 / 锦上添花的小玩意",
+      "tag": "非核心噱头 · 可有可无的炫技",
+      "en_gloss": "Attractive extra features added to a product mainly for show rather than core necessity.",
+      "zh_gloss": "源自老式蒸汽机车上的铃铛和汽笛：指咖啡机上的彩屏动画、手机上炫酷但一年用不到一次的附加功能（all the bells and whistles 各种花哨配置一应俱全）。",
+      "when_to_use": "说“我只要核心稳定，不需要那些花哨附加功能（no bells and whistles）”。",
+      "when_awkward": "形容汽车刹车或安全气囊这种性命攸关的核心安全件。",
+      "example": {
+        "en": "I want a sturdy toaster without unnecessary bells and whistles that break in a year.",
+        "zh": "我想要一台结实的烤面包机，别带那些一年就坏的多余花哨功能。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["tool", "system", "bug"],
+    "SD": ["design-tech", "fix-tech", "automate"],
+    "FW": ["tech-prep", "tech-adj"],
+    "Others": ["back-to-the-drawing-board", "yes"],
+    "notes_zh": "科技产品评价四大口语金句：最前沿叫 cutting-edge，贴心好上手叫 user-friendly，插上就能用叫 plug-and-play，花哨附加功能叫 bells and whistles。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换科技评测与选购场景，把平淡的 modern 换成最地道的数码口碑表达。",
+    "prompt_en": "Switch product-review moments to pick 'cutting-edge', 'user-friendly', 'plug-and-play', or 'bells and whistles'.",
+    "base_intent_zh": "核心意图：评价科技产品的前沿度、易用性或复杂度",
+    "base_intent_en": "Core Intent: Evaluating tech novelty vs. practical usability",
+    "meters": {
+      "a_zh": "前沿技术感 Tech Novelty",
+      "a_en": "Tech Novelty",
+      "b_zh": "省心易用度 Ease of Use",
+      "b_en": "Ease of Use"
+    },
+    "channels": [
+      {
+        "id": "modern",
+        "label_zh": "基准 · 普通现代",
+        "label_en": "Plain Modern",
+        "word": "modern",
+        "tier": "macro",
+        "warmth": 45,
+        "formality": 45,
+        "prompt_q_en": "Angle: General overview",
+        "reply_en": "Modern laptops hold a battery charge through a full transatlantic flight.",
+        "reply_zh": "现代笔记本电脑的电池续航足够撑完一趟跨大西洋航班。",
+        "tip_zh": "平实客观，适合泛泛对比过去与现在。",
+        "tip_en": "Neutral baseline contrasting today with earlier eras."
+      },
+      {
+        "id": "cutting-edge",
+        "label_zh": "前沿 · 行业最尖端",
+        "label_en": "Cutting-Edge",
+        "word": "cutting-edge",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 58,
+        "prompt_q_en": "Angle: Latest breakthrough hardware",
+        "reply_en": "The research telescope relies on cutting-edge mirror actuators.",
+        "reply_zh": "这座科研望远镜依靠最尖端前沿的镜面致动器工作。",
+        "tip_zh": "前沿创新度满分：站在技术最前线。",
+        "tip_en": "Peak innovation — latest frontier tech."
+      },
+      {
+        "id": "user-friendly",
+        "label_zh": "贴心 · 用户友好",
+        "label_en": "User-Friendly",
+        "word": "user-friendly",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 90,
+        "prompt_q_en": "Angle: Accessible everyday software",
+        "reply_en": "Large clear labels make the transit ticket kiosk surprisingly user-friendly.",
+        "reply_zh": "大号清晰的标签让这台交通售票机用起来出奇地友好顺手。",
+        "tip_zh": "省心易用度高：照顾普通人的真实体验。",
+        "tip_en": "Warm, approachable design for everyday people."
+      },
+      {
+        "id": "plug-play",
+        "label_zh": "极简 · 即插即用",
+        "label_en": "Plug-and-Play",
+        "word": "plug-and-play",
+        "tier": "micro",
+        "warmth": 50,
+        "formality": 96,
+        "prompt_q_en": "Angle: Zero-setup hardware",
+        "reply_en": "Give presenters a plug-and-play HDMI adapter so talks start on time.",
+        "reply_zh": "给演讲者备一个即插即用的 HDMI 转接头，演讲才能准时开场。",
+        "tip_zh": "省心满分：零配置、插上就能干活。",
+        "tip_en": "Maximum convenience — works immediately out of the box."
+      },
+      {
+        "id": "bells",
+        "label_zh": "吐槽 · 花哨噱头",
+        "label_en": "Bells & Whistles",
+        "word": "bells and whistles",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 18,
+        "prompt_q_en": "Angle: Overbuilt extras you don't need",
+        "reply_en": "Skip the Wi-Fi screen — a kettle doesn't need extra bells and whistles.",
+        "reply_zh": "别买带 Wi-Fi 屏幕的那款了——烧水壶根本不需要那些花哨附加功能。",
+        "tip_zh": "提醒理性消费：别为用不上的炫技功能多花钱。",
+        "tip_en": "Calls out flashy extras that add cost or clutter."
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "id": "tech-adj",
+  "category": "FW",
+  "ru": "technology",
+  "related_rus": [
+    "science",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "smart / fast",
+    "phonetic": "/smɑːrt · fæst/",
+    "zh": "智能的 / 快的（大词 · 科技评测锚点）",
+    "en_gloss": "Everyday catch-alls for good tech — fine in passing, yet vague compared to UX and engineering terms.",
+    "zh_gloss": "评一款软件或硬件好不好用，只会说 smart / fast / good 太普通；内行人真正看重的是“不用教就会（intuitive）”“无缝衔接（seamless）”“扛得住并发（scalable）”还是“已经过时淘汰（obsolete）”。",
+    "example": {
+      "en": "The new keyboard feels fast, though the pairing menu isn't very smart.",
+      "zh": "这把新键盘打字响应很快，不过配对菜单不太聪明。"
+    }
+  },
+  "micros": [
+    {
+      "word": "intuitive",
+      "phonetic": "/ɪnˈtuːɪtɪv/",
+      "level": 2,
+      "zh": "直观易上手的（符合直觉）",
+      "tag": "不用看说明书 · 第一眼就会用",
+      "en_gloss": "So clear and natural to use that you understand it immediately without reading a manual.",
+      "zh_gloss": "夸软件 UI 或家电设计最高级的赞美词！意思不是“简单简陋”，而是“顺应人的直觉，拿起来就会用”。",
+      "when_to_use": "夸奖交互设计丝滑、新软件零学习门槛。",
+      "when_awkward": "夸一台需要背三十个快捷键才能开机的专业设备。",
+      "example": {
+        "en": "Drag-and-drop folders make the photo organizer immediately intuitive.",
+        "zh": "拖拽文件夹让这款相册整理工具一上手就极其直观。"
+      }
+    },
+    {
+      "word": "seamless",
+      "phonetic": "/ˈsiːmləs/",
+      "level": 2,
+      "zh": "无缝衔接的 / 毫无割裂感的",
+      "tag": "没有接缝（seam + less） · 丝滑切换",
+      "en_gloss": "Smooth and continuous with no awkward gaps, loading hiccups, or manual handoffs.",
+      "zh_gloss": "字面是“没有针脚接缝”：耳机从电脑自动切到手机、线下扫码直接连到线上会员——中间毫无卡顿和割裂感（seamless transition）。",
+      "when_to_use": "跨设备切换体验、支付流程丝滑不断档。",
+      "when_awkward": "形容需要手动导出 CSV 再上传到另一个网页的繁琐流程。",
+      "example": {
+        "en": "Handoff between earbuds and laptop feels completely seamless now.",
+        "zh": "耳机在电脑和手机之间的切换现在感觉完全无缝衔接。"
+      }
+    },
+    {
+      "word": "scalable",
+      "phonetic": "/ˈskeɪləbl/",
+      "level": 3,
+      "zh": "可扩展的（从小到大都扛得住）",
+      "tag": "架构硬实力 · 流量翻十倍不崩",
+      "en_gloss": "Able to grow smoothly in users, data, or workload without needing a total redesign.",
+      "zh_gloss": "技术架构和商业模式评审必考词：十个人用不卡、一百万个人同时用依然稳如泰山，这就叫 scalable。",
+      "when_to_use": "评估云架构、团队工作流能否撑起未来十倍增长。",
+      "when_awkward": "形容一把只能手工雕花、一年只产三把的小提琴（手工艺品不追求 scalable）。",
+      "example": {
+        "en": "Stateless workers keep the image pipeline cleanly scalable during peak traffic.",
+        "zh": "无状态工作节点让图像处理流水线在流量高峰期依然具备良好的扩展性。"
+      }
+    },
+    {
+      "word": "obsolete",
+      "phonetic": "/ˌɑːbsəˈliːt/",
+      "level": 2,
+      "zh": "过时淘汰的（被新技术取代）",
+      "tag": "不再适用 · 软盘与传真机",
+      "en_gloss": "Out of date and no longer used because something far better replaced it.",
+      "zh_gloss": "不只是“有点旧”（old），而是因为技术迭代而被彻底淘汰（render obsolete 使……过时）：软盘、拨号上网猫、老式胶卷暗房计时器。",
+      "when_to_use": "说明某项旧接口或硬件已被新一代标准彻底淘汰。",
+      "when_awkward": "形容昨天刚发布但外观复古的新款机械键盘（那是 retro，不是 obsolete）。",
+      "example": {
+        "en": "Solid-state drives quickly made spinning laptop hard disks obsolete.",
+        "zh": "固态硬盘很快让笔记本里的机械硬盘彻底过时淘汰。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "tool",
+      "system",
+      "bug"
+    ],
+    "SD": [
+      "design-tech",
+      "fix-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-prep"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
+    "notes_zh": "产品与架构评价四维词：不用教就会叫 intuitive，切换无断档叫 seamless，流量翻倍不崩叫 scalable，被时代淘汰叫 obsolete。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动科技评价开关，用母语工程师和产品经理的四大高频形容词精准定调。",
+    "prompt_en": "Flip between 'intuitive', 'seamless', 'scalable', and 'obsolete' to sharpen tech reviews.",
+    "scenarios": [
+      {
+        "ru": "technology",
+        "ru_zh": "科技评测 · 四大专业定调",
+        "clause_a_en": "Pick the adjective that pinpoints what makes the tech shine (or fail):",
+        "clause_a_zh": "看清你想夸的是易上手、无割裂、扛并发，还是已经淘汰：",
+        "switches": [
+          {
+            "word": "intuitive",
+            "tier": "micro",
+            "clause_b_en": "The map gestures feel so intuitive that first-time visitors need zero tutorial.",
+            "clause_b_zh": "地图手势设计得极其符合直觉，首次使用的访客完全不需要看教程。",
+            "tilt": -45,
+            "relation_zh": "直觉易上手（intuitive）",
+            "relation_en": "Zero Learning Curve",
+            "nuance_zh": "夸人机交互界面（UI/UX）自然好懂的首选。",
+            "nuance_en": "Praise for effortless, self-explanatory design."
+          },
+          {
+            "word": "seamless",
+            "tier": "micro",
+            "clause_b_en": "Single sign-on creates a seamless jump from email straight into the dashboard.",
+            "clause_b_zh": "单点登录实现了从邮件直达仪表盘的无缝丝滑跳转。",
+            "tilt": -12,
+            "relation_zh": "无缝无断档（seamless）",
+            "relation_en": "Zero Friction Handoff",
+            "nuance_zh": "强调多个环节或设备之间衔接得看不见接缝。",
+            "nuance_en": "Smooth transition across steps or devices."
+          },
+          {
+            "word": "scalable",
+            "tier": "micro",
+            "clause_b_en": "Modular databases keep the ticketing app scalable from hundreds to millions of fans.",
+            "clause_b_zh": "模块化数据库让购票应用能从几百人平滑扩展到数百万歌迷。",
+            "tilt": 25,
+            "relation_zh": "可扩展抗压（scalable）",
+            "relation_en": "Ready for Growth",
+            "nuance_zh": "工程硬实力评价：量级放大十倍百倍依然稳得住。",
+            "nuance_en": "Handles 10× or 100× growth without breaking."
+          },
+          {
+            "word": "obsolete",
+            "tier": "micro",
+            "clause_b_en": "Cloud sharing made mailing heavy USB sticks between offices completely obsolete.",
+            "clause_b_zh": "云端共享让在办公室之间邮寄笨重 U 盘彻底成了过时淘汰的做法。",
+            "tilt": 58,
+            "relation_zh": "过时淘汰（obsolete）",
+            "relation_en": "Replaced by Better Tech",
+            "nuance_zh": "因为更优解出现而退场，比 old 更精准。",
+            "nuance_en": "Outdated and replaced by superior modern tools."
+          }
+        ]
+      }
+    ]
+  }
+}

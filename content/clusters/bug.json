@@ -1,0 +1,143 @@
+{
+  "id": "bug",
+  "category": "RU",
+  "ru": "technology",
+  "related_rus": ["work", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "bug",
+    "phonetic": "/bʌɡ/",
+    "zh": "程序缺陷 / 漏洞（大词 · 故障锚点）",
+    "en_gloss": "A flaw in software code or hardware logic that causes unexpected behavior (first named after a real moth in a 1947 relay!).",
+    "zh_gloss": "工程师最挂在嘴边的“虫子”：代码写错了逻辑导致算错数或按钮没反应；但偶发小卡顿、程序闪退和全网大宕机各有精准词。",
+    "example": {
+      "en": "A tiny rounding bug caused invoice totals to be off by one cent.",
+      "zh": "一个微小的四舍五入代码缺陷导致发票总额差了一美分。"
+    }
+  },
+  "micros": [
+    {
+      "word": "glitch",
+      "phonetic": "/ɡlɪtʃ/",
+      "level": 2,
+      "zh": "偶发小故障 / 画面闪烁卡顿",
+      "tag": "轻微短暂 · 刷新一下就好了",
+      "en_gloss": "A minor, sudden, temporary hiccup in a screen, audio stream, or system that usually clears up.",
+      "zh_gloss": "视频突然卡一帧、电梯按钮闪了一下、声音短暂沙哑——不一定需要改代码，通常过两秒或重启就恢复了（minor glitch）。",
+      "when_to_use": "直播画面短暂卡顿、游戏贴图偶发闪烁。",
+      "when_awkward": "银行核心数据库彻底瘫痪三天（那不是小 glitch，是 outage）。",
+      "example": {
+        "en": "A brief audio glitch muted the first five seconds of the livestream.",
+        "zh": "一次短暂的音频小故障让直播前五秒没有声音。"
+      }
+    },
+    {
+      "word": "crash",
+      "phonetic": "/kræʃ/",
+      "level": 2,
+      "zh": "崩溃 / 闪退死机",
+      "tag": "突然彻底卡死 · 必须重启",
+      "en_gloss": "When an app, browser tab, or computer suddenly freezes or shuts down completely.",
+      "zh_gloss": "写了一小时文档还没保存，软件突然自己关掉或电脑蓝屏——这就叫 **crash**（比 glitch 严重得多，直接中断当前工作）。",
+      "when_to_use": "剪辑软件渲染到一半闪退、电脑死机重启。",
+      "when_awkward": "形容网页字体颜色有点难看（丑是设计问题，不是 crash）。",
+      "example": {
+        "en": "Opening forty high-res photos at once made the editor crash.",
+        "zh": "同时打开四十张高清照片直接让编辑器崩溃闪退了。"
+      }
+    },
+    {
+      "word": "outage",
+      "phonetic": "/ˈaʊtɪdʒ/",
+      "level": 2,
+      "zh": "全网宕机 / 服务大面积中断",
+      "tag": "波及所有用户 · 事故级故障",
+      "en_gloss": "A period when an entire online service, network, or power grid goes offline for many users.",
+      "zh_gloss": "不是你一台电脑闪退，而是云服务商挂了，导致全国几百万人同时打不开 App（major service outage 重大服务中断）。",
+      "when_to_use": "报道云服务器宕机、大面积断网停电事故。",
+      "when_awkward": "自己手机忘交话费上不了网。",
+      "example": {
+        "en": "A misconfigured router triggered a two-hour cloud outage across three continents.",
+        "zh": "一台配置错误的路由器引发了横跨三大洲的两小时云服务宕机。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["tool", "system"],
+    "SD": ["fix-tech", "design-tech", "automate"],
+    "FW": ["tech-prep", "tech-adj"],
+    "Others": ["cutting-edge"],
+    "notes_zh": "技术故障的四级警报：偶发小闪烁叫 glitch，代码逻辑错叫 bug，单机闪退死机叫 crash，全网大面积掉线叫 outage。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换故障现场推子，看同一个「技术毛病（bug）」如何按破坏烈度与波及范围分成小闪烁、代码缺陷、闪退与全网宕机。",
+    "prompt_en": "Switch failure channels to separate 'glitch', 'bug', 'crash', and 'outage'.",
+    "base_intent_zh": "核心对象：软硬件运行中出现的异常",
+    "base_intent_en": "Core Subject: Technical malfunctions by severity",
+    "meters": {
+      "a_zh": "波及范围 Blast Radius",
+      "a_en": "Blast Radius",
+      "b_zh": "修复紧迫度 Urgency",
+      "b_en": "Urgency"
+    },
+    "channels": [
+      {
+        "id": "glitch",
+        "label_zh": "轻微 · 偶发小闪烁",
+        "label_en": "Minor Glitch",
+        "word": "glitch",
+        "tier": "micro",
+        "warmth": 12,
+        "formality": 20,
+        "prompt_q_en": "Impact: Flickers once, self-recovers",
+        "reply_en": "A minor screen glitch cleared right away as soon as I refreshed the tab.",
+        "reply_zh": "我一刷新标签页，那个小小的屏幕闪烁故障立刻就好了。",
+        "tip_zh": "影响最小、通常可自愈：刷新或重启即好。",
+        "tip_en": "Smallest hiccup — often vanishes on refresh."
+      },
+      {
+        "id": "bug",
+        "label_zh": "缺陷 · 可复现代码错",
+        "label_en": "Code Bug",
+        "word": "bug",
+        "tier": "macro",
+        "warmth": 42,
+        "formality": 58,
+        "prompt_q_en": "Impact: Repeatable wrong behavior",
+        "reply_en": "We traced the date-picker bug to a timezone offset line.",
+        "reply_zh": "我们顺着排查，把日期选择器的缺陷定位到了一行时区偏移代码。",
+        "tip_zh": "明确是代码或逻辑错误：不修就会一直复现。",
+        "tip_en": "Reproducible flaw in logic that needs a code fix."
+      },
+      {
+        "id": "crash",
+        "label_zh": "死机 · 应用突然闪退",
+        "label_en": "App Crash",
+        "word": "crash",
+        "tier": "micro",
+        "warmth": 55,
+        "formality": 82,
+        "prompt_q_en": "Impact: Single device freezes/exits",
+        "reply_en": "Auto-save rescued my slides right before the laptop crash.",
+        "reply_zh": "就在笔记本死机崩溃前，自动保存救下了我的幻灯片。",
+        "tip_zh": "当前进程彻底挂掉：必须重新启动应用或机器。",
+        "tip_en": "Abrupt stop on one app or machine."
+      },
+      {
+        "id": "outage",
+        "label_zh": "事故 · 全网服务宕机",
+        "label_en": "Major Outage",
+        "word": "outage",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 98,
+        "prompt_q_en": "Impact: Millions offline simultaneously",
+        "reply_en": "Engineers posted live updates every ten minutes throughout the outage.",
+        "reply_zh": "在全网宕机期间，工程师每十分钟就发布一次抢修进展。",
+        "tip_zh": "最大爆炸半径与最高紧迫度：整片网络或服务停摆。",
+        "tip_en": "Maximum blast radius — whole service offline for everyone."
+      }
+    ]
+  }
+}

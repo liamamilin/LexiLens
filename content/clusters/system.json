@@ -1,0 +1,138 @@
+{
+  "id": "system",
+  "category": "RU",
+  "ru": "technology",
+  "related_rus": ["work", "science"],
+  "status": "evergreen",
+  "macro": {
+    "word": "system",
+    "phonetic": "/ˈsɪstəm/",
+    "zh": "系统（大词 · 架构锚点）",
+    "en_gloss": "A connected set of hardware, software, or rules working together toward one goal.",
+    "zh_gloss": "工程与产品里最通用的“系统”大词：操作系统、订票系统、交通系统都能叫 system；但从单个功能点到底层基础设施，层级差得极远。",
+    "example": {
+      "en": "A reliable backup system saves your work before a drive fails.",
+      "zh": "可靠的备份系统能在硬盘故障前保住你的心血。"
+    }
+  },
+  "micros": [
+    {
+      "word": "feature",
+      "phonetic": "/ˈfiːtʃər/",
+      "level": 2,
+      "zh": "功能特性 / 产品亮点",
+      "tag": "用户看得见 · 单个卖点",
+      "en_gloss": "A specific capability or function visible to the user (search feature, dark-mode feature).",
+      "zh_gloss": "用户打开 App 能直接点到的那个具体功能（注意不是 function！产品功能永远叫 **feature**，写代码里的函数才叫 function ✅）。",
+      "when_to_use": "产品发布会介绍新功能、写需求文档拆解功能点。",
+      "when_awkward": "把“深色模式”说成 dark-mode function ❌（用 feature ✅）。",
+      "example": {
+        "en": "Offline sync was the most requested feature in last year's user survey.",
+        "zh": "离线同步是去年用户调研中呼声最高的功能特性。"
+      }
+    },
+    {
+      "word": "module",
+      "phonetic": "/ˈmɑːdʒuːl/",
+      "level": 2,
+      "zh": "模块 / 可插拔组件",
+      "tag": "可拆可换 · 独立单元",
+      "en_gloss": "A self-contained hardware or software unit that plugs cleanly into a larger system.",
+      "zh_gloss": "像乐高积木一样边界清晰、可单独升级替换的“模块”（auth module 鉴权模块、camera module 摄像头模组）。",
+      "when_to_use": "代码架构拆分、模块化手机/家具、课程学习单元。",
+      "when_awkward": "形容一整个庞大复杂的国家电网。",
+      "example": {
+        "en": "Keeping the payment module separate lets us swap providers in an hour.",
+        "zh": "把支付模块独立出来后，我们一小时就能切换服务商。"
+      }
+    },
+    {
+      "word": "platform",
+      "phonetic": "/ˈplætfɔːrm/",
+      "level": 2,
+      "zh": "平台（承载多方生态的底座）",
+      "tag": "连接供需 · 可在上面二次开发",
+      "en_gloss": "A foundational digital or hardware environment on which other apps, creators, or businesses run.",
+      "zh_gloss": "不是只干一件事的小工具，而是像操作系统、云服务或内容生态那样，让无数第三方能在上面跑起来的“底座舞台”。",
+      "when_to_use": "云计算平台、开发者平台、多边交易平台。",
+      "when_awkward": "把一个只有单机计时功能的番茄钟小网页吹成 platform。",
+      "example": {
+        "en": "An open plugin platform lets small teams extend the editor on their own.",
+        "zh": "开放插件平台让小团队可以自己扩展编辑器能力。"
+      }
+    },
+    {
+      "word": "infrastructure",
+      "phonetic": "/ˈɪnfrəstrʌktʃər/",
+      "level": 3,
+      "zh": "基础设施（底层底座基建）",
+      "tag": "平时看不见 · 坏了全瘫痪",
+      "en_gloss": "The fundamental underlying pipes — servers, cables, networks, or bridges — everything else depends on.",
+      "zh_gloss": "水电网、海底光缆、云服务器集群——用户平时根本感觉不到它的存在，可一旦出事整个上层平台全得停摆。",
+      "when_to_use": "讨论云基建、数据中心、城市交通与通信底层设施。",
+      "when_awkward": "形容手机屏幕上的一个点赞按钮图标。",
+      "example": {
+        "en": "Quiet investments in cloud infrastructure cut latency across every region.",
+        "zh": "对云基础设施的持续投入降低了所有区域的访问延迟。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["tool", "bug"],
+    "SD": ["design-tech", "fix-tech", "automate"],
+    "FW": ["tech-prep", "tech-adj"],
+    "Others": ["cutting-edge"],
+    "notes_zh": "软件与工程架构四层缩放：用户点得到的 feature → 独立拼装的 module → 通用 system → 生态底座 platform → 最底层基建 infrastructure。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动架构望远镜，从用户眼前的一个「功能点（feature）」一路下潜到底层的「模块（module）」「平台（platform）」与「基础设施（infrastructure）」。",
+    "prompt_en": "Zoom downward through tech architecture: 'feature', 'module', 'platform', and 'infrastructure'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "feature",
+        "zh": "功能特性（用户可见层）",
+        "zoom": "0.5× 界面亮点",
+        "sentence_en": "Keyboard shortcuts are a tiny feature that power users adore.",
+        "sentence_zh": "快捷键是个微小却让重度用户爱不释手的功能特性。",
+        "zoom_note_zh": "最贴近用户眼睛的一层：看得见、点得着。",
+        "zoom_note_en": "Top user-facing layer — visible capability."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "module",
+        "zh": "独立模块（可插拔单元）",
+        "zoom": "1× 组件边界",
+        "sentence_en": "Each sensor module snaps onto the drone frame with two screws.",
+        "sentence_zh": "每个传感器模块只需两颗螺丝就能装到无人机机架上。",
+        "zoom_note_zh": "工程内部边界：独立封装、方便替换维修。",
+        "zoom_note_en": "Self-contained unit inside a larger system."
+      },
+      {
+        "level": 2,
+        "tier": "macro",
+        "word": "system",
+        "zh": "系统（协同整体）",
+        "zoom": "3× 完整协同",
+        "sentence_en": "A smart irrigation system links soil sensors directly to water valves.",
+        "sentence_zh": "智能灌溉系统把土壤传感器直接连到了水阀上。",
+        "zoom_note_zh": "多个模块协同跑通一个完整闭环。",
+        "zoom_note_en": "Connected whole working smoothly together."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "infrastructure",
+        "zh": "基础设施（底层基建）",
+        "zoom": "10× 底层底座",
+        "sentence_en": "Undersea fiber-optic cables form the hidden infrastructure of global chat.",
+        "sentence_zh": "海底光缆构成了全球即时通讯背后隐形的基础设施。",
+        "zoom_note_zh": "最深底座：支撑上层所有应用与平台的物理和网络基石。",
+        "zoom_note_en": "Deepest foundation keeping everything else running."
+      }
+    ]
+  }
+}

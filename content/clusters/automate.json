@@ -1,0 +1,107 @@
+{
+  "id": "automate",
+  "category": "SD",
+  "ru": "technology",
+  "related_rus": ["work", "economy"],
+  "status": "evergreen",
+  "macro": {
+    "word": "automate",
+    "phonetic": "/ˈɔːtəmeɪt/",
+    "zh": "自动化（大词 · 提效锚点）",
+    "en_gloss": "To set machines or software to run repetitive steps on their own without manual clicking.",
+    "zh_gloss": "现代技术最核心的动词之一：把人工重复点按、复制粘贴的苦活交给脚本或机器人自动跑完；周边还有重启、同步、调优和急停。",
+    "example": {
+      "en": "A ten-line script can automate our weekly backup in seconds.",
+      "zh": "一个十行的小脚本就能在几秒内自动完成我们的每周备份。"
+    }
+  },
+  "micros": [
+    {
+      "word": "restart",
+      "phonetic": "/ˌriːˈstɑːrt/",
+      "level": 2,
+      "zh": "重启（万能救场动作）",
+      "tag": "关掉再开 · 清空卡死状态",
+      "en_gloss": "To shut down a device or program and start it fresh again to clear stuck states.",
+      "zh_gloss": "IT 支持第一金句：**Have you tried turning it off and on again?** 也就是 **restart / reboot**（重启设备或服务）。",
+      "when_to_use": "电脑卡死重启、路由器重启、更新后重新启动服务。",
+      "when_awkward": "把彻底删除卸载软件说成 restart。",
+      "example": {
+        "en": "Restarting the Wi-Fi router cleared the dropped connection in thirty seconds.",
+        "zh": "重启 Wi-Fi 路由器三十秒就治好了断连问题。"
+      }
+    },
+    {
+      "word": "sync",
+      "phonetic": "/sɪŋk/",
+      "level": 2,
+      "zh": "同步（多端数据保持一致）",
+      "tag": "synchronize 简写 · 手机电脑一致",
+      "en_gloss": "To keep files, calendars, or devices automatically updated so every screen matches.",
+      "zh_gloss": "你在手机上改了一条日程，一秒后电脑上也跟着变了——这就是 **sync**（in sync 保持同步、out of sync 没对上）。",
+      "when_to_use": "云盘文件同步、蓝牙手表与手机同步步数、团队会议对齐（quick sync）。",
+      "when_awkward": "把彻底关机断电说成 sync。",
+      "example": {
+        "en": "Notes sync across my phone and laptop the moment Wi-Fi reconnects.",
+        "zh": "只要一连上 Wi-Fi，笔记就会在我的手机和笔记本之间同步。"
+      }
+    },
+    {
+      "word": "optimize",
+      "phonetic": "/ˈɑːptɪmaɪz/",
+      "level": 2,
+      "zh": "优化提效（榨出最佳性能）",
+      "tag": "更快更省 · 追求极致效率",
+      "en_gloss": "To tune code, routes, or images so a system runs as fast and efficiently as possible.",
+      "zh_gloss": "不只求“能跑”，而是把图片体积压缩一半、让查询速度从 2 秒降到 0.1 秒（search engine optimization 搜索引擎优化 SEO）。",
+      "when_to_use": "优化网页加载速度、压缩安装包大小、路线调度优化。",
+      "when_awkward": "形容按一下开关让一台坏机器直接停机。",
+      "example": {
+        "en": "Compressing large icons optimized the landing page to load under one second.",
+        "zh": "压缩大图后，首页被优化到一秒内即可加载完毕。"
+      }
+    },
+    {
+      "word": "shut down",
+      "phonetic": "/ʃʌt daʊn/",
+      "level": 2,
+      "zh": "关机 / 紧急停机下线",
+      "tag": "彻底切断 · 停机保护或关停",
+      "en_gloss": "To power off a computer or deliberately take a server or service offline.",
+      "zh_gloss": "既指下班把电脑彻底关机（shut down your laptop），也指发现严重安全漏洞时果断把服务器“停机下线”止损。",
+      "when_to_use": "电脑关机、紧急停掉被攻击的服务器、老服务永久下线。",
+      "when_awkward": "想表达把两个设备的数据连起来同步。",
+      "example": {
+        "en": "Security teams shut down the compromised server before data could leak.",
+        "zh": "安全团队在数据可能泄露前果断关停了被入侵的服务器。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["system", "tool", "bug"],
+    "SD": ["design-tech", "fix-tech"],
+    "FW": ["tech-prep", "tech-adj"],
+    "Others": ["cutting-edge"],
+    "notes_zh": "运维与运行的五种动作：停机止损叫 shut down，重启救场叫 restart，多端对齐叫 sync，无人值守叫 automate，榨出极限性能叫 optimize。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「停机/复位 ↔ 提效/智能」与「基础运维 ↔ 高阶架构优化」坐标上，定位系统运行的 5 个核心动词。",
+    "prompt_en": "Map tech-operation verbs across control mode (halt/reset vs. boost) and sophistication.",
+    "axes": {
+      "x_low_zh": "停机 / 复位 · Halt & Reset",
+      "x_high_zh": "协同 / 提效 · Sync & Boost",
+      "y_low_zh": "基础操作 · Basic Ops",
+      "y_high_zh": "高阶自动化 · Advanced"
+    },
+    "template_en": "When traffic tripled overnight, the engineering team had to {verb} the system.",
+    "template_zh": "当流量一夜之间翻了三倍时，工程团队必须将系统{zh_verb}。",
+    "points": [
+      { "word": "shut down", "past": "shut down", "zh_verb": "紧急停机下线以防雪崩", "x": 14, "y": 82, "tier": "micro", "note_zh": "最果断刹车：直接断电或下线止损。", "note_en": "Hard stop — takes the service offline safely." },
+      { "word": "restart", "past": "restart", "zh_verb": "快速重启清空卡死状态", "x": 22, "y": 20, "tier": "micro", "note_zh": "基础急救：关掉再开，重置内存与连接。", "note_en": "Basic reset to clear stuck processes." },
+      { "word": "sync", "past": "sync", "zh_verb": "跨节点同步对齐状态", "x": 64, "y": 24, "tier": "micro", "note_zh": "多端一致：让所有副本保持同一份最新真相。", "note_en": "Keeps distributed nodes aligned." },
+      { "word": "automate", "past": "automate", "zh_verb": "配置自动扩容（通用）", "x": 82, "y": 60, "tier": "macro", "note_zh": "告别手工盯屏：让规则自动响应流量。", "note_en": "Lets software handle scaling automatically." },
+      { "word": "optimize", "past": "optimize", "zh_verb": "深度调优压榨每一毫秒", "x": 92, "y": 90, "tier": "micro", "note_zh": "最高工程精度：降低延迟、省下算力成本。", "note_en": "Peak efficiency — fastest response at lowest cost." }
+    ]
+  }
+}

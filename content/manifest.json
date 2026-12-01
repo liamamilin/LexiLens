@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 235,
+  "total_clusters": 243,
   "total_rus": 25,
   "clusters": [
     {
@@ -64,6 +64,15 @@
       "ru": "work",
       "status": "evergreen",
       "macro": "boss",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "bug",
+      "file": "bug.json",
+      "category": "RU",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "bug",
       "toy": "context-mixer"
     },
     {
@@ -616,6 +625,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "system",
+      "file": "system.json",
+      "category": "RU",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "system",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "test",
       "file": "test.json",
       "category": "RU",
@@ -760,6 +778,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "automate",
+      "file": "automate.json",
+      "category": "SD",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "automate",
+      "toy": "direction-compass"
+    },
+    {
       "id": "ban",
       "file": "ban.json",
       "category": "SD",
@@ -895,6 +922,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "design-tech",
+      "file": "design-tech.json",
+      "category": "SD",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "design",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "discover",
       "file": "discover.json",
       "category": "SD",
@@ -964,6 +1000,15 @@
       "ru": "health",
       "status": "evergreen",
       "macro": "fit",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "fix-tech",
+      "file": "fix-tech.json",
+      "category": "SD",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "fix",
       "toy": "direction-compass"
     },
     {
@@ -1840,6 +1885,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "tech-adj",
+      "file": "tech-adj.json",
+      "category": "FW",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "smart / fast",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "tech-prep",
+      "file": "tech-prep.json",
+      "category": "FW",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "on / in / via / through",
+      "toy": "logic-switch"
+    },
+    {
       "id": "though-mind",
       "file": "though-mind.json",
       "category": "FW",
@@ -1909,6 +1972,15 @@
       "ru": "governance-law",
       "status": "evergreen",
       "macro": "follow the rules",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "cutting-edge",
+      "file": "cutting-edge.json",
+      "category": "Others",
+      "ru": "technology",
+      "status": "evergreen",
+      "macro": "modern",
       "toy": "context-mixer"
     },
     {
