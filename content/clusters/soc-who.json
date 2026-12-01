@@ -1,0 +1,131 @@
+{
+  "id": "soc-who",
+  "category": "FW",
+  "ru": "society",
+  "related_rus": ["language", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "everyone",
+    "phonetic": "/ˈevriwʌn/",
+    "zh": "每个人 / 大家（大词 · 集体代词陷阱）",
+    "en_gloss": "Refers to every person in a group — grammatically singular, even though it feels plural!",
+    "zh_gloss": "中国学习者最容易在主谓一致上栽跟头的词：中文说“大家都在等”，英文 **everyone** 必须配**单数动词**（everyone **is**，绝不是 everyone are ❌！）。",
+    "example": {
+      "en": "Everyone in the hall is ready for the town meeting to begin.",
+      "zh": "大厅里的每个人都准备好迎接社区大会开始了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "nobody",
+      "phonetic": "/ˈnoʊbɑːdi/",
+      "level": 2,
+      "zh": "没有人（同样配单数动词）",
+      "tag": "全盘否定 · 不可再加 not",
+      "en_gloss": "Means 'not a single person' and always takes a singular verb (nobody knows).",
+      "zh_gloss": "和 everyone 一样是**语法单数**（nobody **knows**），而且自身已含否定，不要写成 nobody doesn't ❌！",
+      "when_to_use": "表达“街上空无一人”“谁也不知道为什么”。",
+      "when_awkward": "把“所有人都没来”说成 all people didn't come ❌（地道英文直接说 nobody came ✅）。",
+      "example": {
+        "en": "Nobody wants another noisy highway cutting through the neighborhood.",
+        "zh": "没有哪个人希望再有一条吵闹的高速公路穿过社区。"
+      }
+    },
+    {
+      "word": "the public",
+      "phonetic": "/ðə ˈpʌblɪk/",
+      "level": 2,
+      "zh": "公众 / 广大民众",
+      "tag": "公共语境 · 必须带 the",
+      "en_gloss": "Ordinary people in society as a whole — always paired with 'the' when meaning citizens generally.",
+      "zh_gloss": "新闻和公共政策里的标准词：**the public** 整体作单数看居多（the public deserves answers 公众有权知道答案）。",
+      "when_to_use": "博物馆向公众开放（open to the public）、民意调查（public opinion）。",
+      "when_awkward": "把“公众”漏掉 the 写成 public thinks ❌。",
+      "example": {
+        "en": "The botanical garden opens to the public free of charge on Fridays.",
+        "zh": "植物园每周五向公众免费开放。"
+      }
+    },
+    {
+      "word": "one another",
+      "phonetic": "/wʌn əˈnʌðər/",
+      "level": 2,
+      "zh": "彼此 / 互相（群体互助）",
+      "tag": "社区温度 · 多人之间",
+      "en_gloss": "Expresses mutual care or action shared across members of a community (or pair).",
+      "zh_gloss": "在聊邻里互助、团队支持时，**look out for one another**（互相照应）比 dry 的 each other 更有群体温度。",
+      "when_to_use": "鼓励社区互助（help one another）、灾后邻里守望相助。",
+      "when_awkward": "单向的命令或自己对自己说话。",
+      "example": {
+        "en": "During the power outage, neighbors checked on one another with flashlights.",
+        "zh": "停电期间，邻居们打着手电筒互相探望照应。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "neighbor", "tradition"],
+    "SD": ["gather", "volunteer", "protest"],
+    "FW": ["soc-prep"],
+    "Others": ["pitch-in-soc"],
+    "notes_zh": "集体代词防错铁律：everyone / nobody 永远配单数动词（is / knows），公众要带 the（the public），群体守望用 one another。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动集体代词开关，一秒练熟“everyone 配单数 is”“nobody 不叠加否定”“the public 带冠词”和“one another 表互助”。",
+    "prompt_en": "Flip between collective pronouns to lock in verb agreement and natural phrasing.",
+    "scenarios": [
+      {
+        "ru": "society",
+        "ru_zh": "集体指代 · 语法防错四连",
+        "clause_a_en": "Match the collective subject to its exact grammar rule:",
+        "clause_a_zh": "看清你指代的是全员、零人、公众还是相互关系：",
+        "switches": [
+          {
+            "word": "everyone",
+            "tier": "macro",
+            "clause_b_en": "Everyone in the co-op agrees that solar panels make sense.",
+            "clause_b_zh": "合作社里的每个人都同意装太阳能板很划算（agrees 单数！）。",
+            "tilt": -40,
+            "relation_zh": "全员但语法单数（everyone + 单数动词）",
+            "relation_en": "Singular Verb Rule",
+            "nuance_zh": "永远记住：everyone is / agrees / knows，不加 -s 就会出错！",
+            "nuance_en": "Always takes a singular verb (is, agrees, has)."
+          },
+          {
+            "word": "nobody",
+            "tier": "micro",
+            "clause_b_en": "Nobody expects the weekend market to run smoothly without volunteers.",
+            "clause_b_zh": "没有谁指望没有志愿者周末集市还能顺利运转。",
+            "tilt": -10,
+            "relation_zh": "全盘否定（nobody + 单数肯定动词）",
+            "relation_en": "Clean Negative",
+            "nuance_zh": "用 nobody 替代笨重的 all people don't，瞬间像母语者。",
+            "nuance_en": "Replaces clunky 'all people don't' with crisp singular form."
+          },
+          {
+            "word": "the public",
+            "tier": "micro",
+            "clause_b_en": "The public deserves clear transit maps at every station.",
+            "clause_b_zh": "公众理应在每个车站都看到清晰的换乘地图。",
+            "tilt": 25,
+            "relation_zh": "社会公众（必须带 the）",
+            "relation_en": "Civic Audience",
+            "nuance_zh": "open to the public（向公众开放）是必背黄金块。",
+            "nuance_en": "Always keep 'the' when referring to citizens at large."
+          },
+          {
+            "word": "one another",
+            "tier": "micro",
+            "clause_b_en": "Strong neighborhoods thrive when families look out for one another.",
+            "clause_b_zh": "当家家户户守望相助时，有温度的社区就会蓬勃发展。",
+            "tilt": 55,
+            "relation_zh": "群体互助（one another）",
+            "relation_en": "Mutual Care",
+            "nuance_zh": "特别适合多人社区里的“守望相助、彼此照应”。",
+            "nuance_en": "Warm reciprocal phrasing across a whole group."
+          }
+        ]
+      }
+    ]
+  }
+}

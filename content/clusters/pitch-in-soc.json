@@ -1,0 +1,172 @@
+{
+  "id": "pitch-in-soc",
+  "category": "Others",
+  "ru": "society",
+  "related_rus": ["relationships", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "welcome",
+    "phonetic": "/ˈwelkəm/",
+    "zh": "欢迎（大词 · 邻里社交锚点）",
+    "en_gloss": "The polite baseline greeting for guests and newcomers — warm, though generic on its own.",
+    "zh_gloss": "招待邻居、迎新成员或社区互助时，光说一声 Welcome 或 Thank you 略显客套；下面四个地道短语能让邻里关系瞬间热络起来。",
+    "example": {
+      "en": "Welcome to the building — let us know if you need anything.",
+      "zh": "欢迎搬进这栋楼——需要什么随时跟我们说。"
+    }
+  },
+  "micros": [
+    {
+      "word": "make yourself at home",
+      "phonetic": "/meɪk jɔːrˈself æt hoʊm/",
+      "level": 2,
+      "zh": "别拘束，就像在自己家一样",
+      "tag": "迎客金句 · 卸下客套",
+      "en_gloss": "A warm invitation telling a guest to relax, sit down, and feel completely comfortable.",
+      "zh_gloss": "邻居或朋友第一次来家里坐客时最贴心的一句：“千万别客气，就像在自己家一样随便坐！”",
+      "when_to_use": "邀请新邻居进屋喝茶、朋友来家里做客。",
+      "when_awkward": "去银行柜台办业务时对陌生客户说这句话。",
+      "example": {
+        "en": "Kick off your shoes and make yourself at home while I put the kettle on.",
+        "zh": "把鞋脱了就像在自己家一样别客气，我去烧壶水。"
+      }
+    },
+    {
+      "word": "lend a hand",
+      "phonetic": "/lend ə hænd/",
+      "level": 2,
+      "zh": "搭把手 / 帮个忙",
+      "tag": "邻里互助 · 举手之劳",
+      "en_gloss": "To offer practical, physical help with a task like carrying boxes or setting up tables.",
+      "zh_gloss": "看到邻居拎着大箱子或社区在摆摊，走过去说一声 Need me to lend a hand?（需要搭把手吗？），比 Can I help you 更亲切。",
+      "when_to_use": "帮邻居搬快递、帮社区活动摆椅子。",
+      "when_awkward": "跨国公司之间签署十亿美元的商业援助协议。",
+      "example": {
+        "en": "Could you lend a hand carrying these folding chairs out to the yard?",
+        "zh": "能搭把手把这些折叠椅搬到院子里吗？"
+      }
+    },
+    {
+      "word": "count me in",
+      "phonetic": "/kaʊnt miː ɪn/",
+      "level": 2,
+      "zh": "算我一个！",
+      "tag": "痛快响应 · 积极入伙",
+      "en_gloss": "An enthusiastic way to say 'Yes, I definitely want to join this group activity.'",
+      "zh_gloss": "业主群或社团里大家约周末打扫公园或拼单买菜时，爽快回复一声 Count me in!（算我一个！），瞬间拉满参与感。",
+      "when_to_use": "报名社区活动、响应朋友周末野餐提议。",
+      "when_awkward": "拒绝参加某个你不喜欢的聚会（拒绝用 count me out）。",
+      "example": {
+        "en": "\"We're planting twenty street trees this Sunday.\" — \"Count me in!\"",
+        "zh": "“这周日我们要沿街种二十棵树。”——“算我一个！”"
+      }
+    },
+    {
+      "word": "keep an eye out",
+      "phonetic": "/kiːp æn aɪ aʊt/",
+      "level": 2,
+      "zh": "帮忙留个心 / 照看一下",
+      "tag": "守望相助 · 邻里照应",
+      "en_gloss": "To watch carefully for a package, lost pet, or unusual activity on someone's behalf.",
+      "zh_gloss": "邻里之间最实用的一句托付：“我出门两天，帮我留意一下门口快递/走失的小猫”（keep an eye out for...）。",
+      "when_to_use": "托邻居留意快递、找走失的宠物、提醒大家注意路口安全。",
+      "when_awkward": "把“盯着电脑屏幕写代码”说成 keep an eye out。",
+      "example": {
+        "en": "I'm expecting a delivery around noon — could you keep an eye out for it?",
+        "zh": "我中午左右有个快递——能帮我留意一下吗？"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["neighbor", "group", "tradition"],
+    "SD": ["gather", "volunteer", "protest"],
+    "FW": ["soc-prep", "soc-who"],
+    "Others": ["help-yourself", "no-worries"],
+    "notes_zh": "让社区氛围立刻暖起来的四大金句：迎客别客气用 make yourself at home，帮忙用 lend a hand，入伙用 count me in，托付照看用 keep an eye out。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同社区邻里互动瞬间，把客套的 welcome 换成让人心里一暖的地道话术。",
+    "prompt_en": "Switch neighborhood moments to pick the warmest community phrase.",
+    "base_intent_zh": "核心意图：拉近邻里距离与表达互助",
+    "base_intent_en": "Core Intent: Neighborly warmth and civic readiness",
+    "meters": {
+      "a_zh": "邻里亲切度 Warmth",
+      "a_en": "Warmth",
+      "b_zh": "行动力 Action Readiness",
+      "b_en": "Action Readiness"
+    },
+    "channels": [
+      {
+        "id": "welcome",
+        "label_zh": "基准 · 礼貌欢迎",
+        "label_en": "Plain Welcome",
+        "word": "welcome",
+        "tier": "macro",
+        "warmth": 60,
+        "formality": 25,
+        "prompt_q_en": "Moment: Meeting a new neighbor in the lobby",
+        "reply_en": "Welcome to Maple Street — hope your move went smoothly!",
+        "reply_zh": "欢迎来到枫树街——希望你搬家一切顺利！",
+        "tip_zh": "大词兜底：礼貌友好，适合第一次点头打招呼。",
+        "tip_en": "Polite baseline greeting for newcomers."
+      },
+      {
+        "id": "at-home",
+        "label_zh": "迎客 · 别拘束",
+        "label_en": "At Home",
+        "word": "make yourself at home",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 40,
+        "prompt_q_en": "Moment: Inviting a neighbor in for tea",
+        "reply_en": "Come on in and make yourself at home on the porch.",
+        "reply_zh": "快进来，就在门廊上坐，千万别拘束。",
+        "tip_zh": "瞬间卸下生分感，把客人当自己人。",
+        "tip_en": "Dissolves stiffness and invites comfort."
+      },
+      {
+        "id": "lend-hand",
+        "label_zh": "搬运 · 搭把手",
+        "label_en": "Lend a Hand",
+        "word": "lend a hand",
+        "tier": "micro",
+        "warmth": 86,
+        "formality": 88,
+        "prompt_q_en": "Moment: Seeing someone carry heavy groceries",
+        "reply_en": "Those bags look heavy — let me lend a hand up the stairs.",
+        "reply_zh": "这几袋看着好重——我搭把手帮你拎上楼吧。",
+        "tip_zh": "行动力拉满：不是空口客套，而是立刻伸手帮忙。",
+        "tip_en": "Practical, hands-on offer of immediate help."
+      },
+      {
+        "id": "count-in",
+        "label_zh": "活动 · 算我一个",
+        "label_en": "Count Me In",
+        "word": "count me in",
+        "tier": "micro",
+        "warmth": 88,
+        "formality": 95,
+        "prompt_q_en": "Moment: Replying to a community cleanup invite",
+        "reply_en": "Saturday park cleanup sounds great — count me in for the morning shift!",
+        "reply_zh": "周六公园大扫除听着很棒——早班算我一个！",
+        "tip_zh": "最爽快的群聊回应：干脆利落报名加入。",
+        "tip_en": "Upbeat, enthusiastic commitment to join."
+      },
+      {
+        "id": "eye-out",
+        "label_zh": "守望 · 帮忙留心",
+        "label_en": "Keep an Eye Out",
+        "word": "keep an eye out",
+        "tier": "micro",
+        "warmth": 82,
+        "formality": 74,
+        "prompt_q_en": "Moment: Watching a neighbor's porch while they travel",
+        "reply_en": "Safe travels! We'll keep an eye out for your packages all week.",
+        "reply_zh": "旅途平安！这周我们会帮你留意门口快递的。",
+        "tip_zh": "社区安全感的来源：彼此托付、互相照应。",
+        "tip_en": "Signals reliable neighborhood watchfulness."
+      }
+    ]
+  }
+}

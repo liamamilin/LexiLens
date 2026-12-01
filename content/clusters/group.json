@@ -78,9 +78,10 @@
     }
   ],
   "links": {
-    "RU": ["friend", "news"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["neighbor", "tradition", "friend"],
+    "SD": ["gather", "volunteer", "protest"],
+    "FW": ["soc-prep", "soc-who"],
+    "Others": ["pitch-in-soc"],
     "notes_zh": "同样是一群人，按「凝聚力/排外度」和「规模」一分，community、clique、faction、demographic 立刻泾渭分明。"
   },
   "toy": {

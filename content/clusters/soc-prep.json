@@ -1,0 +1,131 @@
+{
+  "id": "soc-prep",
+  "category": "FW",
+  "ru": "society",
+  "related_rus": ["language", "governance-law"],
+  "status": "evergreen",
+  "macro": {
+    "word": "between / among / within / across",
+    "phonetic": "/bɪˈtwiːn · əˈmʌŋ · wɪˈðɪn · əˈkrɔːs/",
+    "zh": "群体关系的四大“在……之间/之中”介词",
+    "en_gloss": "Four spatial prepositions that define whether you mean a pair, a crowd, inside a boundary, or spanning all groups.",
+    "zh_gloss": "写社会分析或日常聊天最容易混的四个词：**between** 管“两方或明确的点对点”，**among** 管“三者以上的群体之中”，**within** 强调“不出某个组织边界”，**across** 强调“横跨整个社会各阶层”。",
+    "example": {
+      "en": "Trust grows between neighbors, circulates among residents, stays strong within the club, and spreads across the city.",
+      "zh": "信任在邻里两家之间生长，在居民之中流传，在俱乐部内部稳固，并传遍整座城市。"
+    }
+  },
+  "micros": [
+    {
+      "word": "between",
+      "phonetic": "/bɪˈtwiːn/",
+      "level": 2,
+      "zh": "between · 两方/明确个体之间",
+      "tag": "一对一 · 边界清晰",
+      "en_gloss": "Used for two distinct people, groups, or clearly separated entities.",
+      "zh_gloss": "只要是双方对话、两代人代沟（generation gap between parents and kids）、或几个明确点名出来的国家之间，用 between！",
+      "when_to_use": "两者对比、两家公司合作、明确点名 A、B、C 三者两两之间。",
+      "when_awkward": "泛指“在一大群陌生人中间”时用 between（那要用 among）。",
+      "example": {
+        "en": "The bridge connects trade between the two river towns.",
+        "zh": "这座桥连接起了河两岸两座城镇之间的贸易。"
+      }
+    },
+    {
+      "word": "among",
+      "phonetic": "/əˈmʌŋ/",
+      "level": 2,
+      "zh": "among · 在（三者以上群体）之中",
+      "tag": "融入人群 · 复数集合",
+      "en_gloss": "Used when someone or something is surrounded by or shared by three or more people.",
+      "zh_gloss": "后面跟一个整体群体（among friends 在朋友中间、among voters 在选民之中、among young people）。",
+      "when_to_use": "某种风尚在年轻人中流行、在观众席里找熟人。",
+      "when_awkward": "说“在你和我之间的小秘密”（只有两个人必须用 between you and me ✅）。",
+      "example": {
+        "en": "Urban gardening is gaining popularity among younger residents.",
+        "zh": "都市园艺在年轻居民之中越来越受欢迎。"
+      }
+    },
+    {
+      "word": "within",
+      "phonetic": "/wɪˈðɪn/",
+      "level": 2,
+      "zh": "within · 在（某组织/圈层边界）内部",
+      "tag": "不越界 · 内部消化",
+      "en_gloss": "Inside the clear boundaries of a community, organization, or rule.",
+      "zh_gloss": "强调“没跑出这个圈子外面”，比如派系分歧发生在“同一个党派内部”（within the party）、问题在社区内部解决。",
+      "when_to_use": "团队内部沟通、政策在某区域范围内生效。",
+      "when_awkward": "描述一条横跨全国的铁路线（那是 across）。",
+      "example": {
+        "en": "The dispute was resolved quietly within the neighborhood council.",
+        "zh": "这场争端在社区委员会内部悄然解决了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "neighbor", "tradition"],
+    "SD": ["gather", "volunteer", "protest"],
+    "FW": ["soc-who"],
+    "Others": ["pitch-in-soc"],
+    "notes_zh": "一秒选对不迷路：两方点对点用 between，融入大众群体用 among，锁在组织内部用 within，横跨全社会用 across。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动群体关系介词开关，看清楚你到底在说“双方之间（between）”“群体之中（among）”“圈子内部（within）”还是“全社会横跨（across）”。",
+    "prompt_en": "Flip between 'between', 'among', 'within', and 'across' to nail group-relationship prepositions.",
+    "scenarios": [
+      {
+        "ru": "society",
+        "ru_zh": "社会关系 · 四个空间介词",
+        "clause_a_en": "Pick the preposition that matches the social geometry:",
+        "clause_a_zh": "看清人物之间的几何关系，选对介词：",
+        "switches": [
+          {
+            "word": "between",
+            "tier": "macro",
+            "clause_b_en": "Good dialogue narrows the gap between older residents and newcomers.",
+            "clause_b_zh": "良好的对话能缩小老居民与新搬来住户之间的隔阂。",
+            "tilt": -40,
+            "relation_zh": "两方对照（between A and B）",
+            "relation_en": "Two Distinct Sides",
+            "nuance_zh": "A 和 B 边界清晰地摆在两头，用 between。",
+            "nuance_en": "Connects or contrasts two clearly named parties."
+          },
+          {
+            "word": "among",
+            "tier": "micro",
+            "clause_b_en": "The rumor spread quickly among parents waiting outside the school gate.",
+            "clause_b_zh": "这个传闻很快就在校门口等待的家长们之中传开了。",
+            "tilt": -10,
+            "relation_zh": "置身群体之中（among + 复数人群）",
+            "relation_en": "Inside a Crowd",
+            "nuance_zh": "强调置身于一片模糊的复数人群当中，不分你我。",
+            "nuance_en": "Surrounded by or shared across three or more people."
+          },
+          {
+            "word": "within",
+            "tier": "micro",
+            "clause_b_en": "Small disagreements are natural within any active volunteer club.",
+            "clause_b_zh": "在任何活跃的志愿者俱乐部内部，出现小分歧都很正常。",
+            "tilt": 25,
+            "relation_zh": "限定在组织内部（within）",
+            "relation_en": "Inside a Boundary",
+            "nuance_zh": "把范围锁在某个机构或社区的围墙之内。",
+            "nuance_en": "Stays inside the borders of one group or system."
+          },
+          {
+            "word": "across",
+            "tier": "micro",
+            "clause_b_en": "Library membership jumped across every age group this winter.",
+            "clause_b_zh": "今年冬天，图书馆会员数在各个年龄层中全面跃升。",
+            "tilt": 55,
+            "relation_zh": "横跨全社会各阶层（across）",
+            "relation_en": "Spanning All Groups",
+            "nuance_zh": "穿透所有年龄、区域或阶层，表现“全面覆盖”。",
+            "nuance_en": "Reaches over every segment of society."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "protest",
+  "category": "SD",
+  "ru": "society",
+  "related_rus": ["governance-law", "media"],
+  "status": "evergreen",
+  "macro": {
+    "word": "protest",
+    "phonetic": "/ˈproʊtest · prəˈtest/",
+    "zh": "抗议（大词 · 异议表达锚点）",
+    "en_gloss": "The general verb for publicly objecting to a decision, law, or price hike.",
+    "zh_gloss": "公共领域表达不满与反对的通用大词（做名词重音在前 /ˈproʊtest/，做动词重音在后 /prəˈtest/）。",
+    "example": {
+      "en": "Residents protested the plan to close the evening ferry.",
+      "zh": "居民们抗议取消夜间渡轮的计划。"
+    }
+  },
+  "micros": [
+    {
+      "word": "object to",
+      "phonetic": "/əbˈdʒekt tuː/",
+      "level": 2,
+      "zh": "提出反对意见",
+      "tag": "理性异议 · 会议与听证会",
+      "en_gloss": "To express clear disagreement or disapproval in a discussion or formal meeting.",
+      "zh_gloss": "不一定是上街举牌子，而是在听证会、董事会或群聊里正式举手说“我反对这项条款”（记得加 to！）。",
+      "when_to_use": "在会议、法庭或公开听证会上表达原则性反对。",
+      "when_awkward": "上万人走上街头游行（那用 march 或 protest）。",
+      "example": {
+        "en": "Several board members objected to the sudden fee increase.",
+        "zh": "几位董事会成员对突然涨价提出了反对意见。"
+      }
+    },
+    {
+      "word": "petition",
+      "phonetic": "/pəˈtɪʃən/",
+      "level": 2,
+      "zh": "联名请愿",
+      "tag": "白纸黑字 · 征集签名",
+      "en_gloss": "To collect signatures and formally ask authorities or companies to change a decision.",
+      "zh_gloss": "起草一封请愿书，让几千个市民或学生签名，正式递交给市政厅或校方请求改政策。",
+      "when_to_use": "发起线上签名请愿保留绿地、要求增设人行横道。",
+      "when_awkward": "一个人对着客服大喊大叫发脾气。",
+      "example": {
+        "en": "Students petitioned the city to add a protected bike lane near campus.",
+        "zh": "学生们向市政府联名请愿，要求在校园附近增设受保护的自行车道。"
+      }
+    },
+    {
+      "word": "boycott",
+      "phonetic": "/ˈbɔɪkɑːt/",
+      "level": 2,
+      "zh": "联合抵制（拒买/拒参加）",
+      "tag": "用钱包和缺席投票",
+      "en_gloss": "To refuse to buy from, use, or attend something as an organized form of pressure.",
+      "zh_gloss": "不吵架不打架，大家约好“一律不买这家产品、不参加这场活动”，用市场和缺席来施压。",
+      "when_to_use": "消费者因环保或劳工丑闻抵制某品牌、运动员抵制某赛事。",
+      "when_awkward": "纯粹因为今天没带钱而没买咖啡。",
+      "example": {
+        "en": "Shoppers boycotted the chain until it switched to recyclable packaging.",
+        "zh": "消费者联合抵制了这家连锁店，直到它改用可回收包装。"
+      }
+    },
+    {
+      "word": "march",
+      "phonetic": "/mɑːrtʃ/",
+      "level": 2,
+      "zh": "游行示威 / 齐步前行",
+      "tag": "街头集体 · 声势浩大",
+      "en_gloss": "To walk together in a large organized public demonstration through city streets.",
+      "zh_gloss": "成百上千人举着标语牌沿着主干道齐步前行，展示集体力量（也指军人正步行军）。",
+      "when_to_use": "报道城市游行活动、公民权利大游行（peaceful march）。",
+      "when_awkward": "一个人在家里写一封投诉邮件。",
+      "example": {
+        "en": "Thousands marched peacefully down Main Street for cleaner air.",
+        "zh": "数千人为了更洁净的空气沿主街和平游行。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "neighbor"],
+    "SD": ["gather", "volunteer", "argue"],
+    "FW": ["soc-prep", "soc-who"],
+    "Others": ["pitch-in-soc"],
+    "notes_zh": "表达公共异议的四种路径：会议上口头反对叫 object to，征集签名写信叫 petition，集体拒买施压叫 boycott，走上街头声援叫 march。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「体制内/个体发声 ↔ 街头/集体施压」与「温和理性 ↔ 高强度对抗」坐标上，定位 protest 的 4 个精准小词。",
+    "prompt_en": "Map dissent verbs across mode (formal/economic vs. street action) and pressure intensity.",
+    "axes": {
+      "x_low_zh": "会议/书面 · Formal & Civil",
+      "x_high_zh": "市场/街头 · Direct Action",
+      "y_low_zh": "温和异议 · Mild",
+      "y_high_zh": "高强度施压 · Intense"
+    },
+    "template_en": "Unhappy with the fare hike, commuters decided to {verb} the plan.",
+    "template_zh": "对票价上涨不满，通勤族决定对这项计划{zh_verb}。",
+    "points": [
+      { "word": "object to", "past": "object to", "zh_verb": "在听证会上理性提出反对", "x": 16, "y": 22, "tier": "micro", "note_zh": "制度内口头异议：克制、理性、有理有据。", "note_en": "Calm verbal disagreement inside a meeting or hearing." },
+      { "word": "petition", "past": "petition against", "zh_verb": "征集万人签名正式请愿", "x": 28, "y": 72, "tier": "micro", "note_zh": "书面集体施压：把民意变成白纸黑字的签名清单。", "note_en": "Formal written demand backed by collected signatures." },
+      { "word": "protest", "past": "protest", "zh_verb": "公开表达抗议（通用）", "x": 54, "y": 54, "tier": "macro", "note_zh": "中心大词：涵盖发声、举牌、请愿等各种抗议方式。", "note_en": "Neutral umbrella for public opposition." },
+      { "word": "boycott", "past": "boycott", "zh_verb": "集体拒乘以示抵制", "x": 82, "y": 38, "tier": "micro", "note_zh": "用钱包投票：拒绝使用或购买来倒逼改变。", "note_en": "Organized economic refusal to buy or participate." },
+      { "word": "march", "past": "march against", "zh_verb": "走上街头游行示威", "x": 90, "y": 88, "tier": "micro", "note_zh": "最大视觉声势：集体走上公共街道表达诉求。", "note_en": "Large-scale public street demonstration." }
+    ]
+  }
+}

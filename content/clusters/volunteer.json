@@ -1,0 +1,107 @@
+{
+  "id": "volunteer",
+  "category": "SD",
+  "ru": "society",
+  "related_rus": ["relationships", "environment"],
+  "status": "evergreen",
+  "macro": {
+    "word": "volunteer for",
+    "phonetic": "/ˌvɑːlənˈtɪr fɔːr/",
+    "zh": "志愿参与（大词 · 公益行动锚点）",
+    "en_gloss": "To offer your time and effort freely without pay to help a community or cause.",
+    "zh_gloss": "公益与社区参与的核心锚点：不图报酬、主动报名出人出力；但在公共事务里，还有捐钱、牵头、公开力挺和冷眼旁观等不同姿势。",
+    "example": {
+      "en": "She volunteers at the animal shelter every Saturday morning.",
+      "zh": "她每周六早上都在动物收容所做志愿服务。"
+    }
+  },
+  "micros": [
+    {
+      "word": "donate to",
+      "phonetic": "/ˈdoʊneɪt tuː/",
+      "level": 2,
+      "zh": "捐赠（钱物/血液）",
+      "tag": "出钱出力 · 物质输血",
+      "en_gloss": "To give money, clothes, books, or blood to support a charity or cause.",
+      "zh_gloss": "不一定有空去现场干活，但愿意捐款、捐旧书或献血（donate blood）支持公益。",
+      "when_to_use": "给灾区捐款、把闲置书籍捐给社区图书馆。",
+      "when_awkward": "在餐厅吃完饭正常结账付钱（那是 pay）。",
+      "example": {
+        "en": "Dozens of families donated winter coats to the shelter drive.",
+        "zh": "几十户家庭向收容所募捐活动捐赠了冬衣。"
+      }
+    },
+    {
+      "word": "champion",
+      "phonetic": "/ˈtʃæmpiən/",
+      "level": 3,
+      "zh": "公开力挺 / 极力倡导",
+      "tag": "发声站台 · 不止当冠军",
+      "en_gloss": "To actively defend, promote, and push for a cause or policy in public.",
+      "zh_gloss": "做动词时超高级！意思是像骑士一样站在台前，为弱势群体、环保或好想法大声疾呼、一路护航。",
+      "when_to_use": "议员或学者长期力推无障碍设施、公开支持某项社区改革。",
+      "when_awkward": "只是在朋友圈随手点了个赞。",
+      "example": {
+        "en": "Local teachers championed free breakfast programs for every primary school.",
+        "zh": "当地教师们极力倡导为每所小学提供免费早餐项目。"
+      }
+    },
+    {
+      "word": "organize",
+      "phonetic": "/ˈɔːrɡənaɪz/",
+      "level": 2,
+      "zh": "牵头组织 / 发起动员",
+      "tag": "核心枢纽 · 把人拧到一起",
+      "en_gloss": "To plan logistics, recruit participants, and coordinate a community effort from scratch.",
+      "zh_gloss": "不止自己参与，而是当那个建群、定时间、分任务、把大家拧成一股绳的“发起人”（community organizer）。",
+      "when_to_use": "组织社区清理日、牵头发起邻里互助小组。",
+      "when_awkward": "只是按别人的通知按时到场签到。",
+      "example": {
+        "en": "Two retired nurses organized the neighborhood blood-pressure clinic.",
+        "zh": "两位退休护士牵头组织了社区血压义诊。"
+      }
+    },
+    {
+      "word": "ignore",
+      "phonetic": "/ɪɡˈnɔːr/",
+      "level": 2,
+      "zh": "冷眼旁观 / 视而不见",
+      "tag": "反义对照 · 拒绝介入",
+      "en_gloss": "To deliberately pay no attention to a problem or plea for help.",
+      "zh_gloss": "和志愿参与形成鲜明对照：明知社区出了问题或有人求助，却选择绕道走开、装作没看见。",
+      "when_to_use": "批评冷漠旁观、指出不能再忽视的城市隐患。",
+      "when_awkward": "想表达“因为忙没顾上，不是故意不管”（那用 miss 或 overlook）。",
+      "example": {
+        "en": "City planners could no longer ignore the flooded underpass.",
+        "zh": "城市规划者再也无法对积水的地下通道视而不见了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "neighbor", "tradition"],
+    "SD": ["gather", "protest", "support"],
+    "FW": ["soc-prep", "soc-who"],
+    "Others": ["pitch-in-soc"],
+    "notes_zh": "面对社区公共议题的五种姿态：冷眼无视是 ignore，捐钱捐物是 donate to，亲身出力是 volunteer for，公开站台发声是 champion，牵头落地是 organize。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「旁观抽离 ↔ 深度投身」与「资金/物质 ↔ 行动/领导力」坐标上，定位社区参与的 5 种行动。",
+    "prompt_en": "Map civic engagement verbs across involvement and type of contribution.",
+    "axes": {
+      "x_low_zh": "抽离 / 旁观 · Detached",
+      "x_high_zh": "深度投身 · Engaged",
+      "y_low_zh": "出钱捐物 · Material",
+      "y_high_zh": "出力 / 领导力 · Action & Voice"
+    },
+    "template_en": "When the neighborhood library needed help, locals chose to {verb} it.",
+    "template_zh": "当社区图书馆需要帮助时，当地居民选择{zh_verb}。",
+    "points": [
+      { "word": "ignore", "past": "ignore", "zh_verb": "冷眼旁观、不闻不问", "x": 12, "y": 48, "tier": "micro", "note_zh": "零参与度：刻意回避或无视公共需求。", "note_en": "Detached refusal to pay attention or help." },
+      { "word": "donate to", "past": "donate to", "zh_verb": "慷慨捐款捐书支持", "x": 62, "y": 16, "tier": "micro", "note_zh": "以资金或物资方式支持，不必亲自到场。", "note_en": "Supports through money or goods." },
+      { "word": "volunteer for", "past": "volunteer for", "zh_verb": "报名当志愿者出力（通用）", "x": 74, "y": 54, "tier": "macro", "note_zh": "核心锚点：亲自投入时间与劳动服务社区。", "note_en": "Hands-on unpaid time and effort." },
+      { "word": "champion", "past": "champion", "zh_verb": "公开站台为它发声力挺", "x": 66, "y": 86, "tier": "micro", "note_zh": "公共倡导者：用影响力和声音推动改变。", "note_en": "Publicly defends and promotes the cause." },
+      { "word": "organize", "past": "organize", "zh_verb": "牵头组织筹办整场募捐", "x": 92, "y": 86, "tier": "micro", "note_zh": "最高卷入度：从零把人手与流程搭起来。", "note_en": "Takes full ownership to mobilize others." }
+    ]
+  }
+}

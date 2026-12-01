@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 147,
+  "total_clusters": 155,
   "total_rus": 25,
   "clusters": [
     {
@@ -328,6 +328,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "neighbor",
+      "file": "neighbor.json",
+      "category": "RU",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "neighbor",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "news",
       "file": "news.json",
       "category": "RU",
@@ -488,6 +497,15 @@
       "status": "evergreen",
       "macro": "tool",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "tradition",
+      "file": "tradition.json",
+      "category": "RU",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "tradition",
+      "toy": "context-mixer"
     },
     {
       "id": "trust",
@@ -679,6 +697,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "gather",
+      "file": "gather.json",
+      "category": "SD",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "gather",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "happy",
       "file": "happy.json",
       "category": "SD",
@@ -802,6 +829,15 @@
       "ru": "language",
       "status": "evergreen",
       "macro": "praise",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "protest",
+      "file": "protest.json",
+      "category": "SD",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "protest",
       "toy": "direction-compass"
     },
     {
@@ -938,6 +974,15 @@
       "status": "evergreen",
       "macro": "understand",
       "toy": "context-mixer"
+    },
+    {
+      "id": "volunteer",
+      "file": "volunteer.json",
+      "category": "SD",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "volunteer for",
+      "toy": "direction-compass"
     },
     {
       "id": "walk",
@@ -1138,6 +1183,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "soc-prep",
+      "file": "soc-prep.json",
+      "category": "FW",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "between / among / within / across",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "soc-who",
+      "file": "soc-who.json",
+      "category": "FW",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "everyone",
+      "toy": "logic-switch"
+    },
+    {
       "id": "though-mind",
       "file": "though-mind.json",
       "category": "FW",
@@ -1288,6 +1351,15 @@
       "ru": "work",
       "status": "evergreen",
       "macro": "busy",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "pitch-in-soc",
+      "file": "pitch-in-soc.json",
+      "category": "Others",
+      "ru": "society",
+      "status": "evergreen",
+      "macro": "welcome",
       "toy": "context-mixer"
     },
     {

@@ -1,0 +1,172 @@
+{
+  "id": "tradition",
+  "category": "RU",
+  "ru": "society",
+  "related_rus": ["history", "culture-arts"],
+  "status": "evergreen",
+  "macro": {
+    "word": "tradition",
+    "phonetic": "/trəˈdɪʃən/",
+    "zh": "传统（大词 · 文化传承锚点）",
+    "en_gloss": "A long-standing belief or practice passed down across generations — warm and rooted in history.",
+    "zh_gloss": "聊文化、节日和家族传承时最通用的“传统”大词；但日常个人习惯、地方风俗、仪式流程和社交潜规则，英文各有专词。",
+    "example": {
+      "en": "Making dumplings together on New Year's Eve is our family tradition.",
+      "zh": "除夕夜一起包饺子是我们家的传统。"
+    }
+  },
+  "micros": [
+    {
+      "word": "habit",
+      "phonetic": "/ˈhæbɪt/",
+      "level": 2,
+      "zh": "个人习惯",
+      "tag": "个体行为 · 每天重复",
+      "en_gloss": "Something an individual person does regularly, often almost automatically.",
+      "zh_gloss": "千万别把“早睡早起”说成 tradition ❌！属于单个人的日常行为模式一律用 habit（eating habits / reading habit）。",
+      "when_to_use": "聊作息习惯、刷牙、喝咖啡、咬指甲等个人行为。",
+      "when_awkward": "形容一个国家延续千年的春节习俗（那是 tradition / custom）。",
+      "example": {
+        "en": "Leaving my phone in another room broke my late-night scrolling habit.",
+        "zh": "把手机留在另一个房间，改掉了我熬夜刷手机的习惯。"
+      }
+    },
+    {
+      "word": "custom",
+      "phonetic": "/ˈkʌstəm/",
+      "level": 2,
+      "zh": "地方习俗 / 礼节惯例",
+      "tag": "入乡随俗 · 社会约定俗成",
+      "en_gloss": "A widely accepted social practice specific to a country, region, or culture.",
+      "zh_gloss": "旅游或跨文化交流最高频词：脱鞋进屋、给小费、见面鞠躬等某个地区大家普遍遵守的“风俗惯例”（local customs）。",
+      "when_to_use": "旅行攻略提醒当地风俗（local customs）、跨文化礼仪差异。",
+      "when_awkward": "指一个人自己每天早上跑五公里的私下习惯（那是 habit）。",
+      "example": {
+        "en": "Taking off your shoes indoors is a common custom across many countries.",
+        "zh": "进屋脱鞋在许多国家都是很普遍的风俗习惯。"
+      }
+    },
+    {
+      "word": "ritual",
+      "phonetic": "/ˈrɪtʃuəl/",
+      "level": 2,
+      "zh": "仪式 / 充满仪式感的固定流程",
+      "tag": "步骤庄重 · 带来心理安定",
+      "en_gloss": "A sequence of actions performed in a fixed order for spiritual, ceremonial, or calming meaning.",
+      "zh_gloss": "既指宗教或婚礼上的庄重仪式，也常指现代人给自己设定的“每日仪式感”（morning coffee ritual）。",
+      "when_to_use": "毕业典礼仪式、茶道步骤、自己每天早起手冲咖啡的固定仪式。",
+      "when_awkward": "无意识顺手关门的小动作。",
+      "example": {
+        "en": "Grinding fresh beans every morning became her favorite quiet ritual.",
+        "zh": "每天早上现磨咖啡豆成了她最喜欢的安静仪式。"
+      }
+    },
+    {
+      "word": "norm",
+      "phonetic": "/nɔːrm/",
+      "level": 3,
+      "zh": "社会规范 / 默认常态",
+      "tag": "不成文标准 · 大家默认该这样",
+      "en_gloss": "An unwritten rule or standard of behavior expected by a society or group.",
+      "zh_gloss": "不一定写成法律，但“大家普遍默认正常且该遵守的标准”（social norms），打破它就会显得格格不入。",
+      "when_to_use": "讨论职场着装潜规则、远程办公成为新常态（the new norm）。",
+      "when_awkward": "专门指某家人的中秋赏月活动。",
+      "example": {
+        "en": "Flexible hours have quietly become the norm across tech studios.",
+        "zh": "弹性工作制已经悄然成为科技工作室的常态。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "neighbor"],
+    "SD": ["gather", "volunteer"],
+    "FW": ["soc-prep", "soc-who"],
+    "Others": ["pitch-in-soc"],
+    "notes_zh": "中文都叫“习惯/传统”，英文按尺度切分：个人反复做叫 habit，地方礼俗叫 custom，代代相传叫 tradition，固定仪式感叫 ritual，社会默认规则叫 norm。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同行为尺度，看「惯例（tradition）」如何准确落到个人习惯、地方风俗、固定仪式或社会规范上。",
+    "prompt_en": "Switch social scales to separate 'habit', 'custom', 'tradition', 'ritual', and 'norm'.",
+    "base_intent_zh": "核心对象：反复出现的人类行为模式",
+    "base_intent_en": "Core Subject: Repeated social or personal patterns",
+    "meters": {
+      "a_zh": "群体覆盖面 Social Scale",
+      "a_en": "Social Scale",
+      "b_zh": "约束/仪式感 Ritual & Rule",
+      "b_en": "Ritual & Rule"
+    },
+    "channels": [
+      {
+        "id": "habit",
+        "label_zh": "个人 · 日常习惯",
+        "label_en": "Personal Habit",
+        "word": "habit",
+        "tier": "micro",
+        "warmth": 12,
+        "formality": 22,
+        "prompt_q_en": "Scale: Just one person",
+        "reply_en": "Going for a twenty-minute walk after lunch is a great daily habit.",
+        "reply_zh": "午饭后散步二十分钟是个很棒的日常习惯。",
+        "tip_zh": "群体尺度最小：只管你一个人，无关文化和别人。",
+        "tip_en": "Individual scale — personal routine only."
+      },
+      {
+        "id": "ritual",
+        "label_zh": "仪式 · 固定流程",
+        "label_en": "Meaningful Ritual",
+        "word": "ritual",
+        "tier": "micro",
+        "warmth": 45,
+        "formality": 90,
+        "prompt_q_en": "Scale: Structured ceremony or calm routine",
+        "reply_en": "Lighting a candle before evening reading turned into a calming ritual.",
+        "reply_zh": "晚上看书前点一支香薰蜡烛，成了一种让人静心的仪式。",
+        "tip_zh": "仪式感最高：动作有先后顺序，带着心理锚定感。",
+        "tip_en": "Highest ceremonial feel — deliberate, ordered steps."
+      },
+      {
+        "id": "tradition",
+        "label_zh": "代际 · 家族/节日传统",
+        "label_en": "Generational Tradition",
+        "word": "tradition",
+        "tier": "macro",
+        "warmth": 72,
+        "formality": 78,
+        "prompt_q_en": "Scale: Passed down across generations",
+        "reply_en": "Baking spiced cookies every December is a tradition my grandmother started.",
+        "reply_zh": "每年十二月烤香料饼干是我外婆传下来的家族传统。",
+        "tip_zh": "强调时间纵深：一代接一代传下来的温情记忆。",
+        "tip_en": "Defined by heritage passed down through time."
+      },
+      {
+        "id": "custom",
+        "label_zh": "地方 · 风土习俗",
+        "label_en": "Local Custom",
+        "word": "custom",
+        "tier": "micro",
+        "warmth": 85,
+        "formality": 65,
+        "prompt_q_en": "Scale: Regional etiquette",
+        "reply_en": "Tipping at sit-down restaurants is a long-standing custom in North America.",
+        "reply_zh": "在堂食餐厅给小费是北美延续已久的地方习俗。",
+        "tip_zh": "地理横向覆盖：去到一个新地方要学会的“当地规矩”。",
+        "tip_en": "Regional social etiquette you learn when visiting."
+      },
+      {
+        "id": "norm",
+        "label_zh": "社会 · 默认规范",
+        "label_en": "Social Norm",
+        "word": "norm",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 88,
+        "prompt_q_en": "Scale: Unwritten collective expectation",
+        "reply_en": "Muting your microphone on big video calls is now a universal workplace norm.",
+        "reply_zh": "在大型视频会议里静音麦克风，如今已是全球职场默认规范。",
+        "tip_zh": "社会约束力最强：不这么做大家就会觉得奇怪。",
+        "tip_en": "Widest unwritten standard — what everyone expects as normal."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "gather",
+  "category": "SD",
+  "ru": "society",
+  "related_rus": ["relationships", "culture-arts"],
+  "status": "evergreen",
+  "macro": {
+    "word": "gather",
+    "phonetic": "/ˈɡæðər/",
+    "zh": "聚集 / 聚在一起（大词 · 群聚动作锚点）",
+    "en_gloss": "The neutral default verb for people coming together in one place — casual or formal.",
+    "zh_gloss": "人群聚到一起最中性的“聚集”大词：家人聚餐、广场人群聚集都能用 gather，但看不出是轻松串场、整齐集合还是激情集会。",
+    "example": {
+      "en": "Neighbors gathered in the courtyard for the autumn lantern walk.",
+      "zh": "邻居们聚集在院子里参加秋季提灯夜游。"
+    }
+  },
+  "micros": [
+    {
+      "word": "mingle",
+      "phonetic": "/ˈmɪŋɡəl/",
+      "level": 2,
+      "zh": "四处寒暄 / 混在人群中社交",
+      "tag": "派对酒会 · 自由走动聊天",
+      "en_gloss": "To move around a room chatting casually with different people at a party or event.",
+      "zh_gloss": "端着一杯饮料在酒会或茶歇厅里走来走去，跟不同圈子的人轻松搭话破冰（mix and mingle）。",
+      "when_to_use": "婚礼迎宾酒会、行业沙龙茶歇、欢迎新同学的破冰派对。",
+      "when_awkward": "消防演习时大家排成一列安静站在操场上。",
+      "example": {
+        "en": "Give guests twenty minutes to grab coffee and mingle before the panel starts.",
+        "zh": "圆桌开始前先留二十分钟，让大家端杯咖啡自由寒暄。"
+      }
+    },
+    {
+      "word": "assemble",
+      "phonetic": "/əˈsembəl/",
+      "level": 2,
+      "zh": "正式集合 / 集结",
+      "tag": "听令列队 · 有组织秩序",
+      "en_gloss": "To bring people together in an orderly way for an official purpose or ceremony.",
+      "zh_gloss": "带秩序与指令感：学校操场集合、应急疏散点集结、议会或代表团正式召集（也指“组装家具”）。",
+      "when_to_use": "应急疏散指示（assemble at the north gate）、典礼前全体就位。",
+      "when_awkward": "约三个好朋友周末去家里打火锅（用 get together 或 hang out）。",
+      "example": {
+        "en": "Students assembled in the main hall for the morning awards.",
+        "zh": "学生们在大礼堂集合参加早上的颁奖典礼。"
+      }
+    },
+    {
+      "word": "rally",
+      "phonetic": "/ˈræli/",
+      "level": 2,
+      "zh": "集结声援 / 振作聚拢",
+      "tag": "情绪高昂 · 为了共同目标抱团",
+      "en_gloss": "To come together energetically behind a shared cause, team, or urgent effort.",
+      "zh_gloss": "不只是站在一起，而是带着激情与信念抱团声援（rally behind a cause 支持某项事业、fan rally 球迷集会）。",
+      "when_to_use": "社区居民集结声援保留老书店、球队逆境中聚拢士气。",
+      "when_awkward": "早高峰大家冷漠地挤在同一节地铁车厢里。",
+      "example": {
+        "en": "Hundreds of locals rallied to save the historic neighborhood cinema.",
+        "zh": "数百名当地居民集结起来，声援保住那家老社区影院。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "neighbor", "tradition"],
+    "SD": ["volunteer", "protest", "meet"],
+    "FW": ["soc-prep", "soc-who"],
+    "Others": ["pitch-in-soc"],
+    "notes_zh": "人群聚在一起的四种画风：中性聚集用 gather，端杯串场聊天叫 mingle，听令整齐列队叫 assemble，抱团声援造势叫 rally。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看“聚在一起（gather）”如何在轻松串场（mingle）、整齐列队（assemble）与激情声援（rally）之间切换画风。",
+    "prompt_en": "Slide the lens from casual 'mingle' to neutral 'gather', orderly 'assemble', and passionate 'rally'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "mingle",
+        "zh": "自由寒暄（松弛走动）",
+        "zoom": "0.5× 破冰社交",
+        "sentence_en": "Attendees began to mingle near the snack table after the keynote.",
+        "sentence_zh": "主题演讲结束后，参会者在茶歇桌旁自由走动寒暄。",
+        "zoom_note_zh": "气氛最轻松：没有队列，自由打散流动。",
+        "zoom_note_en": "Loose, informal mingling across a room."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "gather",
+        "zh": "聚集（中性大词）",
+        "zoom": "1× 标准",
+        "sentence_en": "Families gather along the river every July for the fireworks.",
+        "sentence_zh": "每年七月，家家户户都会聚集在河岸看烟花。",
+        "zoom_note_zh": "最百搭的聚拢动词，不预先设定秩序或情绪。",
+        "zoom_note_en": "Neutral default for any group coming together."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "assemble",
+        "zh": "整齐集合（有组织秩序）",
+        "zoom": "3× 秩序集结",
+        "sentence_en": "Please assemble at the east courtyard five minutes before the drill.",
+        "sentence_zh": "请在演习开始前五分钟在东院整齐集合。",
+        "zoom_note_zh": "强调按指令、按地点整齐集结。",
+        "zoom_note_en": "Orderly, structured gathering for an official task."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "rally",
+        "zh": "抱团集结（共同信念）",
+        "zoom": "10× 激情声援",
+        "sentence_en": "Volunteers can rally around a clear goal within hours after a storm.",
+        "sentence_zh": "风暴过后，志愿者们几小时内就能围绕明确目标迅速集结起来。",
+        "zoom_note_zh": "情绪与凝聚力拉满：为了同一个信念拧成一股绳。",
+        "zoom_note_en": "High-energy mobilization behind a shared cause."
+      }
+    ]
+  }
+}

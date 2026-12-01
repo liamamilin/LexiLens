@@ -1,0 +1,123 @@
+{
+  "id": "neighbor",
+  "category": "RU",
+  "ru": "society",
+  "related_rus": ["city", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "neighbor",
+    "phonetic": "/ˈneɪbər/",
+    "zh": "邻居（大词 · 社区成员锚点）",
+    "en_gloss": "Someone who lives right next door or on the same street — defined by physical proximity.",
+    "zh_gloss": "最亲近的日常地缘称呼：住同一层楼、同一条街的人都叫 neighbor，但一放大到整座城市或国家身份，就要换词。",
+    "example": {
+      "en": "Our upstairs neighbor watered our plants while we were away.",
+      "zh": "我们出远门时，楼上邻居帮我们浇了花。"
+    }
+  },
+  "micros": [
+    {
+      "word": "resident",
+      "phonetic": "/ˈrezɪdənt/",
+      "level": 2,
+      "zh": "常住居民",
+      "tag": "城市/小区 · 强调居住权与生活在这儿",
+      "en_gloss": "A person who lives permanently or long-term in a building, neighborhood, or city.",
+      "zh_gloss": "物业通知、市政规划和社区新闻里最标准的词：指长期住在这里的“居民”（区别于游客 tourist）。",
+      "when_to_use": "区分本地常住居民和外来游客、物业发全体住户通知。",
+      "when_awkward": "亲切地向新搬来的隔壁小伙打招呼说 Hello, resident ❌。",
+      "example": {
+        "en": "Local residents voted to turn the empty lot into a pocket park.",
+        "zh": "当地居民投票决定把那块空地改造成口袋公园。"
+      }
+    },
+    {
+      "word": "citizen",
+      "phonetic": "/ˈsɪtɪzən/",
+      "level": 2,
+      "zh": "公民 / 市民",
+      "tag": "法律身份 · 权利与公共责任",
+      "en_gloss": "A legally recognized member of a nation or city with civic rights and responsibilities.",
+      "zh_gloss": "不再只是“住在哪儿”，而是强调拥有投票权、受法律保护并参与公共事务的“公民”（senior citizen 老年人）。",
+      "when_to_use": "讨论公民权利、护照国籍、热心公共事务的市民（engaged citizen）。",
+      "when_awkward": "单纯指租住在某栋公寓楼里的租客（用 resident 或 tenant）。",
+      "example": {
+        "en": "Informed citizens are the backbone of any healthy city.",
+        "zh": "了解公共事务的市民是任何健康城市的脊梁。"
+      }
+    },
+    {
+      "word": "stranger",
+      "phonetic": "/ˈstreɪndʒər/",
+      "level": 2,
+      "zh": "陌生人",
+      "tag": "零交集 · 社交边界",
+      "en_gloss": "Someone you have never met or do not know at all.",
+      "zh_gloss": "地铁上擦肩而过、甚至住在同一栋楼却从未说过话的“陌生人”（a total stranger 完全陌生的人）。",
+      "when_to_use": "描述城市里的疏离感、感谢陌生人的善意（kindness of strangers）。",
+      "when_awkward": "形容你认识但不太熟的同事（认识叫 acquaintance，不是 stranger）。",
+      "example": {
+        "en": "A kind stranger handed me an umbrella at the bus stop.",
+        "zh": "一位好心的陌生人在公交站递给了我一把伞。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["group", "tradition"],
+    "SD": ["gather", "volunteer", "protest"],
+    "FW": ["soc-prep", "soc-who"],
+    "Others": ["pitch-in-soc"],
+    "notes_zh": "从隔壁门到国家：素不相识叫 stranger，住隔壁叫 neighbor，长住这片区叫 resident，拥有公民身份与责任叫 citizen。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看“周围的人”如何从门口的「邻居（neighbor）」拉远到「常住居民（resident）」、国家「公民（citizen）」与街头的「陌生人（stranger）」。",
+    "prompt_en": "Slide the lens from next-door 'neighbor' to 'resident', 'citizen', and an unfamiliar 'stranger'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "macro",
+        "word": "neighbor",
+        "zh": "邻居（门对门）",
+        "zoom": "0.5× 家门口",
+        "sentence_en": "Our next-door neighbor always shares fresh lemons from his tree.",
+        "sentence_zh": "我们隔壁邻居总爱分享他家树上结的新鲜柠檬。",
+        "zoom_note_zh": "最小物理距离：同一层楼或一条街的熟面孔。",
+        "zoom_note_en": "Closest physical radius — right next door."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "resident",
+        "zh": "常住居民（片区/城市）",
+        "zoom": "1× 社区片区",
+        "sentence_en": "Every resident in the building received a keycard for the bike room.",
+        "sentence_zh": "这栋楼的每位住户都领到了一张自行车房门禁卡。",
+        "zoom_note_zh": "放大到社区治理尺度：按居住地界定的群体。",
+        "zoom_note_en": "Community scale — defined by living in a place."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "citizen",
+        "zh": "公民 / 市民（权利与责任）",
+        "zoom": "3× 公共社会",
+        "sentence_en": "Every citizen has a voice in how public parks are funded.",
+        "sentence_zh": "每位公民对公立公园如何拨款都有发言权。",
+        "zoom_note_zh": "加入法律与公共参与维度：权利与责任并重。",
+        "zoom_note_en": "Civic scale — legal status, rights, and public duty."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "stranger",
+        "zh": "陌生人（零社交交集）",
+        "zoom": "10× 茫茫人海",
+        "sentence_en": "Even in a crowded city, a smile from a stranger can brighten your morning.",
+        "sentence_zh": "即便在拥挤的城市里，陌生人的一个微笑也能点亮你的清晨。",
+        "zoom_note_zh": "社交距离最远：虽然同处一座城，却彼此素未谋面。",
+        "zoom_note_en": "Widest social distance — zero prior connection."
+      }
+    ]
+  }
+}
