@@ -1,0 +1,123 @@
+{
+  "id": "play",
+  "category": "SD",
+  "ru": "culture-arts",
+  "related_rus": ["body", "learning"],
+  "status": "evergreen",
+  "macro": {
+    "word": "play",
+    "phonetic": "/pleɪ/",
+    "zh": "演奏 / 扮演 / 播放（大词 · 演绎锚点）",
+    "en_gloss": "The versatile everyday verb for performing music, acting a role, or running a track.",
+    "zh_gloss": "舞台与娱乐第一万能动词：弹琴（play piano）、演角色（play the lead）、放歌（play a track）全靠它。",
+    "example": {
+      "en": "She plays violin in a weekend chamber group.",
+      "zh": "她周末在一个室内乐团里拉小提琴。"
+    }
+  },
+  "micros": [
+    {
+      "word": "rehearse",
+      "phonetic": "/rɪˈhɜːrs/",
+      "level": 2,
+      "zh": "排练 / 彩排",
+      "tag": "台下打磨 · 上台前准备",
+      "en_gloss": "To practice a play, concert, or speech repeatedly before performing for an audience.",
+      "zh_gloss": "不是自己一个人在家练琴（practice），而是整个乐队或剧组聚在一起走台、对词、彩排。",
+      "when_to_use": "乐队演出前合练、话剧进剧场带妆彩排（dress rehearsal）。",
+      "when_awkward": "在观众买票坐满的正式首映夜。",
+      "example": {
+        "en": "The quartet rehearsed for four hours before the doors opened.",
+        "zh": "观众入场前，四重奏乐团排练了整整四个小时。"
+      }
+    },
+    {
+      "word": "perform",
+      "phonetic": "/pərˈfɔːrm/",
+      "level": 2,
+      "zh": "登台演出 / 正式呈现",
+      "tag": "面对观众 · 正式舞台",
+      "en_gloss": "To sing, act, dance, or play an instrument live in front of an audience.",
+      "zh_gloss": "聚光灯亮起、下面坐着真观众时的“正式演出”（名词 performance），比 play 更具舞台感。",
+      "when_to_use": "歌手开演唱会、舞者在剧院登台、街头艺人当众献艺。",
+      "when_awkward": "一个人在卧室里戴耳机随便弹着玩。",
+      "example": {
+        "en": "The band will perform three new songs during tonight's set.",
+        "zh": "乐队今晚的演出曲目里会现场表演三首新歌。"
+      }
+    },
+    {
+      "word": "star in",
+      "phonetic": "/stɑːr ɪn/",
+      "level": 2,
+      "zh": "领衔主演",
+      "tag": "主角光环 · 核心担当",
+      "en_gloss": "To play the leading, central role in a movie, series, or stage production.",
+      "zh_gloss": "不只是跑龙套或演个小配角，而是扛起海报 C 位、当头号主角（star in a film）。",
+      "when_to_use": "介绍某位演员主演了哪部新片或音乐剧。",
+      "when_awkward": "只露脸三秒钟的群演路人（那叫 appear in 或 have a cameo）。",
+      "example": {
+        "en": "She is set to star in an adaptation of the classic novel.",
+        "zh": "她确定将在那部经典小说的改编电影中领衔主演。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["music", "movie", "art"],
+    "SD": ["create", "review"],
+    "FW": ["culture-prep", "genre-style"],
+    "Others": ["encore"],
+    "notes_zh": "从泛泛的 play 往前推：台下合练叫 rehearse，面对观众正式上台叫 perform，扛大梁演一号主角叫 star in。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，看“演/奏（play）”如何从台下彩排（rehearse）走向正式登台（perform），再聚焦到领衔主演（star in）。",
+    "prompt_en": "Slide the lens from general 'play' to backstage 'rehearse', live 'perform', and leading 'star in'.",
+    "steps": [
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "play",
+        "zh": "演奏 / 出演（泛指）",
+        "tag": "万能兜底",
+        "sentence_en": "He can play both jazz piano and acoustic guitar.",
+        "sentence_zh": "他爵士钢琴和木吉他都能弹。",
+        "zoom_note_zh": "最通用的大词：技能、角色、放歌都能接。",
+        "zoom_note_en": "Universal anchor for instruments, roles, and tracks."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "rehearse",
+        "zh": "台下排练",
+        "tag": "正式前磨合",
+        "sentence_en": "The cast stayed late to rehearse the final balcony scene.",
+        "sentence_zh": "剧组留到很晚，反复排练最后一幕阳台戏。",
+        "zoom_note_zh": "时间锁定在“开演之前”，重在团队磨合。",
+        "zoom_note_en": "Zooms backstage before the curtain rises."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "perform",
+        "zh": "登台献艺",
+        "tag": "聚光灯下",
+        "sentence_en": "Performing live in front of a quiet theater takes real nerve.",
+        "sentence_zh": "在安静的剧场里现场演出需要十足的底气。",
+        "zoom_note_zh": "画面切换到台前：真正面对观众的现场呈现。",
+        "zoom_note_en": "Steps onto the lit stage in front of a live crowd."
+      },
+      {
+        "level": 4,
+        "tier": "micro",
+        "word": "star in",
+        "zh": "领衔主演",
+        "tag": "海报 C 位",
+        "sentence_en": "She will star in the autumn revival at the National Theater.",
+        "sentence_zh": "她将在国家剧院秋季复排剧目中领衔主演。",
+        "zoom_note_zh": "角色权重拉满：从“参与演出”变成“绝对主角”。",
+        "zoom_note_en": "Spotlights top billing as the lead."
+      }
+    ]
+  }
+}

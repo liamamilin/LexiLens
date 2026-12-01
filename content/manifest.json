@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 123,
+  "total_clusters": 131,
   "total_rus": 25,
   "clusters": [
     {
@@ -10,6 +10,15 @@
       "ru": "media",
       "status": "evergreen",
       "macro": "ad",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "art",
+      "file": "art.json",
+      "category": "RU",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "art",
       "toy": "context-mixer"
     },
     {
@@ -262,6 +271,15 @@
       "ru": "psychology",
       "status": "evergreen",
       "macro": "mood",
+      "toy": "zoom-lens"
+    },
+    {
+      "id": "movie",
+      "file": "movie.json",
+      "category": "RU",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "movie",
       "toy": "zoom-lens"
     },
     {
@@ -526,6 +544,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "create",
+      "file": "create.json",
+      "category": "SD",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "create",
+      "toy": "direction-compass"
+    },
+    {
       "id": "cry",
       "file": "cry.json",
       "category": "SD",
@@ -679,6 +706,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "play",
+      "file": "play.json",
+      "category": "SD",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "play",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "practice",
       "file": "practice.json",
       "category": "SD",
@@ -703,6 +739,15 @@
       "ru": "media",
       "status": "evergreen",
       "macro": "report",
+      "toy": "direction-compass"
+    },
+    {
+      "id": "review",
+      "file": "review.json",
+      "category": "SD",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "review",
       "toy": "direction-compass"
     },
     {
@@ -841,6 +886,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "culture-prep",
+      "file": "culture-prep.json",
+      "category": "FW",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "in",
+      "toy": "logic-switch"
+    },
+    {
       "id": "daily-freq",
       "file": "daily-freq.json",
       "category": "FW",
@@ -865,6 +919,15 @@
       "ru": "psychology",
       "status": "evergreen",
       "macro": "of / about / with",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "genre-style",
+      "file": "genre-style.json",
+      "category": "FW",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "classic",
       "toy": "logic-switch"
     },
     {
@@ -1001,6 +1064,15 @@
       "status": "evergreen",
       "macro": "because / since / therefore",
       "toy": "logic-switch"
+    },
+    {
+      "id": "encore",
+      "file": "encore.json",
+      "category": "Others",
+      "ru": "culture-arts",
+      "status": "evergreen",
+      "macro": "great",
+      "toy": "context-mixer"
     },
     {
       "id": "excuse-me",

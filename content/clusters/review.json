@@ -1,0 +1,107 @@
+{
+  "id": "review",
+  "category": "SD",
+  "ru": "culture-arts",
+  "related_rus": ["media", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "zh": "评价 / 写影评乐评（大词 · 艺评锚点）",
+    "en_gloss": "The neutral verb (and noun) for evaluating a film, book, album, or live show.",
+    "zh_gloss": "看片、听歌、读完书后最通用的“评价/写评”大词：既可夸也可批，完全中立。",
+    "example": {
+      "en": "She reviews independent films for a local weekly.",
+      "zh": "她为一家本地周刊撰写独立电影影评。"
+    }
+  },
+  "micros": [
+    {
+      "word": "recommend",
+      "phonetic": "/ˌrekəˈmend/",
+      "level": 2,
+      "zh": "真诚安利 / 推荐",
+      "tag": "温和正面 · 朋友间实用",
+      "en_gloss": "To suggest a show, book, or album warmly because you genuinely think someone will enjoy it.",
+      "zh_gloss": "最日常的正面背书：“这部剧挺好看，值得一看”（I highly recommend it）。",
+      "when_to_use": "给朋友列片单、在豆瓣或邮件里推荐好书。",
+      "when_awkward": "把一部自己觉得极烂的电影 recommend 给别人（除非反讽）。",
+      "example": {
+        "en": "I can't recommend that documentary enough — start with episode one.",
+        "zh": "我强烈安利那部纪录片——从第一集看起就行。"
+      }
+    },
+    {
+      "word": "rave about",
+      "phonetic": "/reɪv əˈbaʊt/",
+      "level": 2,
+      "zh": "狂热盛赞 / 吹爆",
+      "tag": "情绪拉满 · 极度惊喜",
+      "en_gloss": "To praise a performance, movie, or exhibition with huge enthusiasm.",
+      "zh_gloss": "不止是“还不错”，而是兴奋得停不下来、逢人就夸：“太神了，你一定要去看！”。",
+      "when_to_use": "看完音乐节或神作后，全网/朋友圈疯狂夸赞。",
+      "when_awkward": "冷静客观地指出一部作品的剪辑小瑕疵。",
+      "example": {
+        "en": "Audiences have been raving about the lead actress's stage presence.",
+        "zh": "观众一直在盛赞女主角惊人的舞台气场。"
+      }
+    },
+    {
+      "word": "critique",
+      "phonetic": "/krɪˈtiːk/",
+      "level": 3,
+      "zh": "专业剖析 / 深度艺评",
+      "tag": "有理有据 · 不等于骂人",
+      "en_gloss": "To analyze the strengths and weaknesses of an artwork thoughtfully and systematically.",
+      "zh_gloss": "注意它不是“瞎喷”（criticize），而是像策展人或学院派一样，拆解构图、节奏与立意的高级分析。",
+      "when_to_use": "设计评审课、影评专栏分析叙事结构的优缺点。",
+      "when_awkward": "在朋友圈发一句“难看死了，退钱！”。",
+      "example": {
+        "en": "The essay critiques the trilogy's pacing without dismissing its ambition.",
+        "zh": "这篇文章专业剖析了三部曲的节奏问题，同时肯定了它的野心。"
+      }
+    },
+    {
+      "word": "pan",
+      "phonetic": "/pæn/",
+      "level": 3,
+      "zh": "狠批 / 给出差评",
+      "tag": "影评行话 · 毫不留情",
+      "en_gloss": "To criticize a movie, play, or album harshly in a public review.",
+      "zh_gloss": "英文影评/乐评界高频短词：从“批评”直接升级为“齐声差评、把片子批得体无完肤”（critics panned the sequel）。",
+      "when_to_use": "某部大制作上映后遭影评人一致差评。",
+      "when_awkward": "朋友发你一张自己画的小画请你提点小建议（用 pan 太伤人）。",
+      "example": {
+        "en": "Critics panned the remake for stripping away the original's humor.",
+        "zh": "影评人狠批这部翻拍版把原作的幽默感剥离得一干二净。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["movie", "art", "music"],
+    "SD": ["create", "play", "report"],
+    "FW": ["genre-style"],
+    "Others": ["encore", "spoiler-alert"],
+    "notes_zh": "艺评态度四象限：温和安利是 recommend，狂热吹爆是 rave about，专业拆解是 critique，狠批差评是 pan。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「狠批差评 ↔ 狂热盛赞」与「随口安利 ↔ 专业深度剖析」坐标上，定位 review 的 4 个精准小词。",
+    "prompt_en": "Map review verbs across sentiment (harsh vs. glowing) and analytical depth.",
+    "axes": {
+      "x_low_zh": "差评吐槽 · Harsh",
+      "x_high_zh": "正面盛赞 · Glowing",
+      "y_low_zh": "口语随感 · Casual",
+      "y_high_zh": "专业深度 · Analytical"
+    },
+    "template_en": "After opening night, critics were quick to {verb} the film.",
+    "template_zh": "首映夜过后，影评人很快就对这部电影{zh_verb}。",
+    "points": [
+      { "word": "pan", "past": "pan", "zh_verb": "给出了毫不留情的狠批", "x": 14, "y": 42, "tier": "micro", "note_zh": "鲜明负评：影评圈专指“猛批差评”。", "note_en": "Sharp, public thumbs-down from reviewers." },
+      { "word": "critique", "past": "critique", "zh_verb": "进行了有理有据的深度剖析", "x": 38, "y": 88, "tier": "micro", "note_zh": "高专业度：拆解优劣，重在分析而非发泄。", "note_en": "Thoughtful, structured artistic evaluation." },
+      { "word": "review", "past": "review", "zh_verb": "写了一篇常规评价（通用）", "x": 52, "y": 52, "tier": "macro", "note_zh": "中心基准：好坏深浅都不预先站队。", "note_en": "Neutral umbrella for any formal or casual evaluation." },
+      { "word": "recommend", "past": "recommend", "zh_verb": "真诚地推荐给观众", "x": 76, "y": 24, "tier": "micro", "note_zh": "友好实用：觉得值得一看，直接安利。", "note_en": "Warm, practical thumbs-up for friends." },
+      { "word": "rave about", "past": "rave about", "zh_verb": "兴奋地狂热盛赞", "x": 90, "y": 68, "tier": "micro", "note_zh": "最高正面情绪：惊艳到逢人就夸。", "note_en": "Overflowing enthusiasm and praise." }
+    ]
+  }
+}

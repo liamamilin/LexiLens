@@ -63,9 +63,10 @@
     }
   ],
   "links": {
-    "RU": ["thought", "fear"],
-    "FW": ["but"],
-    "Others": ["yes"],
+    "RU": ["movie", "art", "story"],
+    "SD": ["play", "create", "review"],
+    "FW": ["genre-style", "culture-prep"],
+    "Others": ["encore"],
     "notes_zh": "聊艺术时别只会说 good music——聚焦到 melody（旋律）、groove（律动）或 symphony（交响结构），表达立刻有品位。"
   },
   "toy": {

@@ -1,0 +1,107 @@
+{
+  "id": "create",
+  "category": "SD",
+  "ru": "culture-arts",
+  "related_rus": ["mind", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "create",
+    "phonetic": "/kriˈeɪt/",
+    "zh": "创作 / 创造（大词 · 艺术生成锚点）",
+    "en_gloss": "The universal verb for bringing something new into existence — music, paintings, or stories.",
+    "zh_gloss": "艺术与设计领域通用的“创作”大词：写歌、画画、做模型都能用 create，但看不出是即兴、谱曲还是模仿。",
+    "example": {
+      "en": "She creates quiet watercolor scenes from old travel photos.",
+      "zh": "她根据旧旅行照片创作宁静的水彩风景。"
+    }
+  },
+  "micros": [
+    {
+      "word": "compose",
+      "phonetic": "/kəmˈpoʊz/",
+      "level": 2,
+      "zh": "谱曲 / 精心构思编排",
+      "tag": "结构严谨 · 音乐与文字",
+      "en_gloss": "To write music or arrange visual/written elements with deliberate structure.",
+      "zh_gloss": "既专指“作曲”（compose a symphony），也指在脑海或纸上字斟句酌地组织一段话或构图。",
+      "when_to_use": "电影配乐师谱曲、摄影师布置画面构图（compose a shot）。",
+      "when_awkward": "拿块橡皮泥随手捏着玩。",
+      "example": {
+        "en": "He composed the entire film score using only cello and piano.",
+        "zh": "他只用大提琴和钢琴就谱完了整部电影的配乐。"
+      }
+    },
+    {
+      "word": "craft",
+      "phonetic": "/kræft/",
+      "level": 2,
+      "zh": "精雕细琢 / 手工打磨",
+      "tag": "匠心手感 · 慢工出细活",
+      "en_gloss": "To make or shape something skillfully with patience and close attention to detail.",
+      "zh_gloss": "自带“工匠手艺”的温度：既指做木工、陶艺，也常用来夸作者一字一句打磨好故事（well-crafted）。",
+      "when_to_use": "夸奖打磨得极讲究的剧本、手工皮具或精品咖啡。",
+      "when_awkward": "一秒钟用 AI 批量生成一百张图。",
+      "example": {
+        "en": "It took her two winters to craft the wooden violin by hand.",
+        "zh": "她花了两个冬天才手工打磨出这把木质小提琴。"
+      }
+    },
+    {
+      "word": "improvise",
+      "phonetic": "/ˈɪmprəvaɪz/",
+      "level": 2,
+      "zh": "即兴创作 / 临场发挥",
+      "tag": "零预设 · 瞬间灵感",
+      "en_gloss": "To invent music, lines, or solutions spontaneously on the spot without a script.",
+      "zh_gloss": "没有乐谱、没有台词本，爵士乐手现场飙一段 solo，或者演员忘词后顺滑接上的临场救场。",
+      "when_to_use": "爵士乐即兴演奏、脱口秀接梗、没带材料时临时拼凑方案。",
+      "when_awkward": "照着写好的讲稿一字不差地念。",
+      "example": {
+        "en": "When the mic cut out, the pianist improvised an acoustic solo.",
+        "zh": "麦克风突然断音时，钢琴手立刻即兴接了一段原声独奏。"
+      }
+    },
+    {
+      "word": "imitate",
+      "phonetic": "/ˈɪmɪteɪt/",
+      "level": 2,
+      "zh": "模仿 / 临摹",
+      "tag": "以旧为师 · 非原创",
+      "en_gloss": "To copy someone else's style, voice, or technique.",
+      "zh_gloss": "照着大师的笔触学画画，或模仿某位歌手的唱腔——是学艺起点，但若一味模仿就缺少原创性。",
+      "when_to_use": "初学者临摹名画笔法、喜剧演员模仿名人腔调。",
+      "when_awkward": "夸一位开宗立派的先锋艺术家独创了新流派。",
+      "example": {
+        "en": "Young painters often imitate their mentors before finding their own voice.",
+        "zh": "年轻画家在找到自己的风格前，常常先临摹导师的画风。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["art", "music", "movie"],
+    "SD": ["play", "review", "edit"],
+    "FW": ["genre-style"],
+    "Others": ["encore"],
+    "notes_zh": "同样是“做作品”：临摹借鉴叫 imitate，现场零稿飙灵感叫 improvise，严谨谱曲构图叫 compose，慢工匠心打磨叫 craft。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "在「模仿借鉴 ↔ 高度原创」和「即兴随性 ↔ 精密打磨」两个维度上，定位 create 的 4 个精准小词。",
+    "prompt_en": "Explore how creative verbs split between originality and preparation.",
+    "axes": {
+      "x_low_zh": "模仿复刻 · Imitate",
+      "x_high_zh": "独立原创 · Original",
+      "y_low_zh": "即兴临场 · Spontaneous",
+      "y_high_zh": "精密打磨 · Deliberate"
+    },
+    "template_en": "For the spring showcase, the artist chose to {verb} a brand-new piece.",
+    "template_zh": "为了春季展演，艺术家决定{zh_verb}这件作品。",
+    "points": [
+      { "word": "imitate", "past": "imitate", "zh_verb": "模仿大师风格来致敬", "x": 16, "y": 54, "tier": "micro", "note_zh": "以现有范本为蓝本，原创度最低。", "note_en": "Models closely after an existing style or master." },
+      { "word": "improvise", "past": "improvise", "zh_verb": "完全不打草稿地即兴创作", "x": 76, "y": 16, "tier": "micro", "note_zh": "高原创、零预设，全靠当场灵感爆发。", "note_en": "Purely spontaneous invention on the spot." },
+      { "word": "create", "past": "create", "zh_verb": "创作出（通用）", "x": 52, "y": 48, "tier": "macro", "note_zh": "中心基准：不说明是即兴还是慢工打磨。", "note_en": "Neutral default for making anything new." },
+      { "word": "compose", "past": "compose", "zh_verb": "严谨谱曲并编排结构", "x": 86, "y": 78, "tier": "micro", "note_zh": "讲究章法与结构编排（尤指音乐与文字）。", "note_en": "Structured, deliberate arrangement of notes or elements." },
+      { "word": "craft", "past": "craft", "zh_verb": "一针一线地精雕细琢", "x": 68, "y": 88, "tier": "micro", "note_zh": "极高打磨度：倾注时间与手艺质感。", "note_en": "Slow, skillful shaping with artisan attention to detail." }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "genre-style",
+  "category": "FW",
+  "ru": "culture-arts",
+  "related_rus": ["history", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "classic",
+    "phonetic": "/ˈklæsɪk/",
+    "zh": "经典的 / 耐看的（大词 · 风格定调）",
+    "en_gloss": "Timeless, widely admired, and never out of fashion — the safe default for enduring style.",
+    "zh_gloss": "夸审美、作品、穿搭最稳妥的大词：不过时、经得起时间检验的“经典”（注意别和 classical 古典音乐混用）。",
+    "example": {
+      "en": "A crisp white shirt is a classic choice that works in any decade.",
+      "zh": "一件挺括的白衬衫是任何年代都不过时的经典之选。"
+    }
+  },
+  "micros": [
+    {
+      "word": "vintage",
+      "phonetic": "/ˈvɪntɪdʒ/",
+      "level": 2,
+      "zh": "真·古着的 / 年代珍藏",
+      "tag": "真旧物 · 年份越久越香",
+      "en_gloss": "Genuinely from an earlier era (usually 20+ years old) and valued for its authentic craft.",
+      "zh_gloss": "原指好年份的葡萄酒，在时尚、摄影和黑胶圈专指“真正在那个年代生产留下来的老物件”（1970s vintage camera）。",
+      "when_to_use": "淘到一件 80 年代真古董皮衣、老胶片机、黑胶原版唱片。",
+      "when_awkward": "把昨天刚在工厂批量印出来的仿旧 T 恤叫 vintage（那叫 retro）。",
+      "example": {
+        "en": "She collects vintage film cameras from the 1960s.",
+        "zh": "她专门收藏上世纪六十年代的老式胶片相机。"
+      }
+    },
+    {
+      "word": "retro",
+      "phonetic": "/ˈretroʊ/",
+      "level": 2,
+      "zh": "新造复古风的",
+      "tag": "新作致敬 · 怀旧造型",
+      "en_gloss": "Newly made today in a style intentionally imitating the past.",
+      "zh_gloss": "东西是**今天新做的**，但故意采用八九十年代的霓虹配色、像素风或圆角造型向过去致敬！",
+      "when_to_use": "今天新出的复古像素风游戏、怀旧配色运动鞋、复古咖啡馆装潢。",
+      "when_awkward": "指博物馆里三百年前的真文物。",
+      "example": {
+        "en": "The brand's new speaker has a playful retro dial.",
+        "zh": "这个品牌的新音箱配了一个俏皮的复古旋钮。"
+      }
+    },
+    {
+      "word": "avant-garde",
+      "phonetic": "/ˌɑːvɑːnt ˈɡɑːrd/",
+      "level": 3,
+      "zh": "前卫实验性的",
+      "tag": "超前破界 · 挑战常规",
+      "en_gloss": "Experimental, daring, and far ahead of mainstream taste.",
+      "zh_gloss": "源自法语“先锋队”：专门形容那些打破常规、普通人第一眼可能看不太懂的实验性艺术、先锋时装或电子音乐。",
+      "when_to_use": "评价实验剧场、解构主义时装秀、先锋电子音乐。",
+      "when_awkward": "形容商场里人人穿得起的百搭基础款卫衣。",
+      "example": {
+        "en": "The gallery specializes in avant-garde sound installations.",
+        "zh": "这家画廊专攻前卫实验声音装置。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["art", "music", "movie"],
+    "SD": ["create", "review", "play"],
+    "FW": ["culture-prep"],
+    "Others": ["encore"],
+    "notes_zh": "一秒分清中文里的“经典/复古/前卫”：历久弥新是 classic，真·老年份旧物是 vintage，今天新做的怀旧款是 retro，超前破界是 avant-garde。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动风格定调开关，分清“历久弥新（classic）”“真老物件（vintage）”“新造复古（retro）”和“先锋实验（avant-garde）”。",
+    "prompt_en": "Flip between style labels to separate timeless 'classic', authentic 'vintage', new-made 'retro', and 'avant-garde'.",
+    "scenarios": [
+      {
+        "ru": "culture-arts",
+        "ru_zh": "审美定调 · 时间与前卫坐标",
+        "clause_a_en": "Pick the exact style adjective for what you are looking at:",
+        "clause_a_zh": "看清眼前的作品究竟属于哪一种时间与审美坐标：",
+        "switches": [
+          {
+            "word": "classic",
+            "tier": "macro",
+            "clause_b_en": "This black-and-white film feels just as classic today as it did in 1960.",
+            "clause_b_zh": "这部黑白片放到今天来看，和 1960 年一样经典耐看。",
+            "tilt": -35,
+            "relation_zh": "历久弥新 · 永不过时",
+            "relation_en": "Timeless Standard",
+            "nuance_zh": "通用大词：强调经受住了时间考验，人人公认的标杆。",
+            "nuance_en": "Enduring quality that never dates."
+          },
+          {
+            "word": "vintage",
+            "tier": "micro",
+            "clause_b_en": "The jacket is genuine 1970s vintage leather from a Tokyo thrift shop.",
+            "clause_b_zh": "这件夹克是从东京中古店淘来的真·七十年代古着皮衣。",
+            "tilt": -10,
+            "relation_zh": "真旧物 · 原产年代感",
+            "relation_en": "Authentic Old Era",
+            "nuance_zh": "必须是那个年代留存下来的真货，才有资格叫 vintage。",
+            "nuance_en": "Actually manufactured in an earlier era."
+          },
+          {
+            "word": "retro",
+            "tier": "micro",
+            "clause_b_en": "The new indie game uses chunky pixels for a charming retro vibe.",
+            "clause_b_zh": "这款新出的独立游戏用大像素块营造出迷人的复古感。",
+            "tilt": 20,
+            "relation_zh": "新造复古 · 怀旧致敬",
+            "relation_en": "New-Made Throwback",
+            "nuance_zh": "今天刚做出来的新产品，故意穿上了昨天的怀旧外衣。",
+            "nuance_en": "Brand-new creation styled after the past."
+          },
+          {
+            "word": "avant-garde",
+            "tier": "micro",
+            "clause_b_en": "Her avant-garde choreography replaces traditional steps with pure silence.",
+            "clause_b_zh": "她前卫的编舞用纯粹的静默取代了传统舞步。",
+            "tilt": 55,
+            "relation_zh": "先锋实验 · 领先主流",
+            "relation_en": "Experimental Frontier",
+            "nuance_zh": "朝向未来的极客与先锋审美，刻意挑战大众舒适区。",
+            "nuance_en": "Boundary-pushing art ahead of mainstream taste."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "culture-prep",
+  "category": "FW",
+  "ru": "culture-arts",
+  "related_rus": ["language", "media"],
+  "status": "evergreen",
+  "macro": {
+    "word": "in",
+    "phonetic": "/ɪn/",
+    "zh": "在（作品/角色/展览）里",
+    "en_gloss": "The default preposition for appearing inside a film, novel, painting, or exhibition.",
+    "zh_gloss": "文艺作品内部空间第一介词：演某部戏（in the movie）、在小说里（in the novel）、在画作中（in the painting）全用 in。",
+    "example": {
+      "en": "There is a tiny hidden signature in the corner of the painting.",
+      "zh": "画作的角落里有一个小小的隐藏签名。"
+    }
+  },
+  "micros": [
+    {
+      "word": "by",
+      "phonetic": "/baɪ/",
+      "level": 2,
+      "zh": "由（某位作者/导演）创作",
+      "tag": "署名归属 · 创作者标签",
+      "en_gloss": "Credits the creator of a book, film, song, or artwork (a novel by..., directed by...).",
+      "zh_gloss": "只要把作者、导演、作曲家挂在作品后面，100% 用 by（a film by Miyazaki / music by Bach）。",
+      "when_to_use": "报书名、电影名、画作名时顺带点出创作者。",
+      "when_awkward": "说某位演员“出演了”某部电影（出演用 in：she stars in the film，不是 by）。",
+      "example": {
+        "en": "We spent Sunday listening to piano pieces by Debussy.",
+        "zh": "我们整个周日都在听德彪西创作的钢琴曲。"
+      }
+    },
+    {
+      "word": "on",
+      "phonetic": "/ɑːn/",
+      "level": 2,
+      "zh": "在（舞台/银幕/巡演）上",
+      "tag": "呈现载体 · on stage / on tour",
+      "en_gloss": "Pairs with performance surfaces and schedules (on stage, on screen, on tour, on display).",
+      "zh_gloss": "一旦站上台面或进入展演状态，英文切换成 on：on stage（在台上）、on display（在展出）、on tour（在巡演）。",
+      "when_to_use": "乐队巡演中、画作正在展出、演员站在舞台上。",
+      "when_awkward": "说台词“出现在小说里”（那用 in the novel）。",
+      "example": {
+        "en": "The rare manuscripts are on display until October.",
+        "zh": "那些珍稀手稿将一直展出到十月。"
+      }
+    },
+    {
+      "word": "at",
+      "phonetic": "/æt/",
+      "level": 2,
+      "zh": "在（场馆/艺术节/票房）现场",
+      "tag": "物理地标 · 活动现场",
+      "en_gloss": "Pinpoints the physical venue, festival, or box office where culture is experienced.",
+      "zh_gloss": "定位到具体活动或场馆打卡点：at the museum（在博物馆）、at the festival（在音乐节）、at the box office（票房）。",
+      "when_to_use": "约人在美术馆门口见、描述在音乐节现场的体验。",
+      "when_awkward": "把导演名字挂在 at 后面署名（署名必须用 by）。",
+      "example": {
+        "en": "The documentary premiered at the Sundance Film Festival.",
+        "zh": "那部纪录片在圣丹斯电影节首映。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["movie", "art", "music"],
+    "SD": ["play", "review"],
+    "FW": ["genre-style"],
+    "Others": ["encore"],
+    "notes_zh": "文艺场景四个铁打介词：作品里面用 in，作者署名用 by，舞台展陈用 on，场馆节展用 at。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动文艺介词开关，一秒分清“在片子里（in）”“由……导演（by）”“在台上展出（on）”和“在美术馆（at）”。",
+    "prompt_en": "Flip between 'in', 'by', 'on', and 'at' to nail every cultural collocation.",
+    "scenarios": [
+      {
+        "ru": "culture-arts",
+        "ru_zh": "文艺搭配 · 介词四宫格",
+        "clause_a_en": "Choose the preposition that fits the cultural frame:",
+        "clause_a_zh": "看清你要指代的是作品内部、作者、舞台还是场馆：",
+        "switches": [
+          {
+            "word": "in",
+            "tier": "macro",
+            "clause_b_en": "Her favorite line appears in the final chapter of the novel.",
+            "clause_b_zh": "她最喜欢的一句话出现在小说的最后一章里。",
+            "tilt": -40,
+            "relation_zh": "作品内部（in the film / book）",
+            "relation_en": "Inside the Work",
+            "nuance_zh": "角色、台词、情节都“装在作品里面”，所以一律用 in。",
+            "nuance_en": "Plots, scenes, and lines live inside a work — use 'in'."
+          },
+          {
+            "word": "by",
+            "tier": "micro",
+            "clause_b_en": "The exhibition opens with three early watercolors by the architect.",
+            "clause_b_zh": "展览以那位建筑师创作的三幅早期水彩画拉开帷幕。",
+            "tilt": -10,
+            "relation_zh": "作者署名（a work by sb）",
+            "relation_en": "Creator Credit",
+            "nuance_zh": "作品名 + by + 创作者，最干净的英文署名格式。",
+            "nuance_en": "Standard credit line: [Title] by [Creator]."
+          },
+          {
+            "word": "on",
+            "tier": "micro",
+            "clause_b_en": "Those fragile sketches are only on display once every five years.",
+            "clause_b_zh": "那些脆弱的素描手稿每五年才公开展出一次。",
+            "tilt": 25,
+            "relation_zh": "展演状态（on display / on stage）",
+            "relation_en": "Stage & Display",
+            "nuance_zh": "记住高频固定块：on stage、on screen、on tour、on display。",
+            "nuance_en": "Fixed performance frames: on stage, on display, on tour."
+          },
+          {
+            "word": "at",
+            "tier": "micro",
+            "clause_b_en": "We caught the midnight jazz set at a basement club downtown.",
+            "clause_b_zh": "我们在市中心一家地下爵士俱乐部赶上了午夜场。",
+            "tilt": 55,
+            "relation_zh": "场馆 / 节展坐标（at）",
+            "relation_en": "Venue & Festival",
+            "nuance_zh": "指具体去哪家剧院、博物馆或哪个电影节现场。",
+            "nuance_en": "Pinpoints the exact venue or festival site."
+          }
+        ]
+      }
+    ]
+  }
+}

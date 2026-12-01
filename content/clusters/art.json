@@ -1,0 +1,172 @@
+{
+  "id": "art",
+  "category": "RU",
+  "ru": "culture-arts",
+  "related_rus": ["media", "history"],
+  "status": "evergreen",
+  "macro": {
+    "word": "art",
+    "phonetic": "/ɑːrt/",
+    "zh": "艺术 / 作品（大词 · 造型美学锚点）",
+    "en_gloss": "The broad umbrella word for visual creativity — from quick drawings to museum installations.",
+    "zh_gloss": "美术与视觉创作的总称大词（不可数）：画廊、手绘、设计灵感统统能用 art 兜住。",
+    "example": {
+      "en": "The neighborhood café displays local art on its brick walls.",
+      "zh": "街角那家咖啡馆在砖墙上展示当地艺术家的作品。"
+    }
+  },
+  "micros": [
+    {
+      "word": "sketch",
+      "phonetic": "/sketʃ/",
+      "level": 2,
+      "zh": "素描 / 速写草图",
+      "tag": "快速捕捉 · 未完成草稿",
+      "en_gloss": "A quick, rough drawing made to capture an idea, pose, or outline.",
+      "zh_gloss": "铅笔几笔勾出的草图、速写本里的灵感雏形，也常用来比喻几句话勾勒出的“人物小传/素描”。",
+      "when_to_use": "在咖啡馆速写本上画草图、设计师交出初步方案（thumbnail sketch）。",
+      "when_awkward": "指挂在卢浮宫里画了五年的巨幅油画。",
+      "example": {
+        "en": "She carried a pocket notebook for quick street sketches.",
+        "zh": "她随身带一本袖珍本子，随时画街景速写。"
+      }
+    },
+    {
+      "word": "portrait",
+      "phonetic": "/ˈpɔːrtrət/",
+      "level": 2,
+      "zh": "肖像画 / 人物特写",
+      "tag": "以人为核心 · 刻画神态",
+      "en_gloss": "A painting, photograph, or written profile focused on capturing one person's likeness and character.",
+      "zh_gloss": "专门画人或拍人的正面特写（手机人像模式也叫 portrait mode），也指深度人物报道。",
+      "when_to_use": "美术馆里的人物肖像画、摄影人像、深度人物特写。",
+      "when_awkward": "一张只有山水森林、没有人影的风景画（那是 landscape）。",
+      "example": {
+        "en": "The portrait captures a rare quietness in the subject's eyes.",
+        "zh": "这幅肖像画捕捉到了画中人眼神里罕见的宁静。"
+      }
+    },
+    {
+      "word": "sculpture",
+      "phonetic": "/ˈskʌlptʃər/",
+      "level": 2,
+      "zh": "雕塑 / 立体造型",
+      "tag": "三维实体 · 石木铜塑",
+      "en_gloss": "Three-dimensional art shaped from stone, metal, wood, or clay.",
+      "zh_gloss": "不再平躺在画布上，而是站立在空间里、可以绕着看一圈的三维立体艺术品。",
+      "when_to_use": "广场铜像、大理石雕像、现代金属装置雕塑。",
+      "when_awkward": "把挂在墙上的水彩画叫 sculpture。",
+      "example": {
+        "en": "Sunlight shifted the shadows across the bronze sculpture all afternoon.",
+        "zh": "整个下午，阳光让青铜雕塑上的光影不断流转。"
+      }
+    },
+    {
+      "word": "masterpiece",
+      "phonetic": "/ˈmæstərpiːs/",
+      "level": 2,
+      "zh": "杰作 / 传世代表作",
+      "tag": "巅峰水准 · 最高赞誉",
+      "en_gloss": "An artist's finest work, recognized for extraordinary craft and lasting impact.",
+      "zh_gloss": "不仅可用于画作，也能夸电影、小说、专辑或一道极致甜点：“炉火纯青的代表作”。",
+      "when_to_use": "高度赞美某位创作者生涯最巅峰的代表作。",
+      "when_awkward": "夸朋友刚花五分钟随手画的涂鸦（除非开玩笑反讽）。",
+      "example": {
+        "en": "Many critics consider the mural her undisputed masterpiece.",
+        "zh": "许多评论家认为那幅壁画是她公认的传世杰作。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["music", "movie"],
+    "SD": ["create", "review", "play"],
+    "FW": ["genre-style", "culture-prep"],
+    "Others": ["encore"],
+    "notes_zh": "视觉艺术的四个切面：随手起稿叫 sketch，聚焦人物叫 portrait，三维立体叫 sculpture，登峰造极叫 masterpiece。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同观展与创作语境，看「艺术品（art）」如何在草图、肖像、雕塑与传世杰作之间精准切换。",
+    "prompt_en": "Switch viewing contexts to see how generic 'art' sharpens into sketch, portrait, sculpture, or masterpiece.",
+    "base_intent_zh": "核心对象：视觉艺术作品形态",
+    "base_intent_en": "Core Subject: Visual art forms",
+    "meters": {
+      "a_zh": "完成度 Finish",
+      "a_en": "Finish",
+      "b_zh": "体量/分量 Scale & Prestige",
+      "b_en": "Scale & Prestige"
+    },
+    "channels": [
+      {
+        "id": "art",
+        "label_zh": "基准 · 泛指艺术",
+        "label_en": "Plain Art",
+        "word": "art",
+        "tier": "macro",
+        "warmth": 55,
+        "formality": 45,
+        "prompt_q_en": "Setting: Casual gallery chat",
+        "reply_en": "Modern art invites you to slow down and notice small details.",
+        "reply_zh": "现代艺术邀请你放慢脚步，去留意细微之处。",
+        "tip_zh": "大词兜底：还没点出具体是平面画还是立体雕塑。",
+        "tip_en": "Umbrella term — covers every visual medium."
+      },
+      {
+        "id": "sketch",
+        "label_zh": "速写 · 灵感草稿",
+        "label_en": "Rough Sketch",
+        "word": "sketch",
+        "tier": "micro",
+        "warmth": 25,
+        "formality": 20,
+        "prompt_q_en": "Setting: Artist's notebook",
+        "reply_en": "This pencil sketch shows how the composition began in five minutes.",
+        "reply_zh": "这张铅笔速写展示了构图如何在五分钟内诞生。",
+        "tip_zh": "完成度最低但生命力最鲜活：捕捉第一眼灵感。",
+        "tip_en": "Raw, rapid, and unpolished — catches the first spark."
+      },
+      {
+        "id": "portrait",
+        "label_zh": "画室 · 人物肖像",
+        "label_en": "Portrait",
+        "word": "portrait",
+        "tier": "micro",
+        "warmth": 72,
+        "formality": 58,
+        "prompt_q_en": "Setting: Character study",
+        "reply_en": "The oil portrait focuses entirely on the weaver's weathered hands.",
+        "reply_zh": "这幅油画肖像把全部焦点放在了织布工饱经风霜的双手上。",
+        "tip_zh": "主题锁定“人”：神态、情绪与人物故事。",
+        "tip_en": "Anchored on human likeness and inner character."
+      },
+      {
+        "id": "sculpture",
+        "label_zh": "展厅 · 立体雕塑",
+        "label_en": "3D Sculpture",
+        "word": "sculpture",
+        "tier": "micro",
+        "warmth": 80,
+        "formality": 74,
+        "prompt_q_en": "Setting: Museum courtyard",
+        "reply_en": "Walk all the way around the stone sculpture — every angle feels new.",
+        "reply_zh": "绕着这座石雕走一圈——每个角度都像一件新作品。",
+        "tip_zh": "跃出平面：必须用空间和光线来体验的三维实体。",
+        "tip_en": "Three-dimensional form shaped in physical space."
+      },
+      {
+        "id": "masterpiece",
+        "label_zh": "殿堂 · 传世杰作",
+        "label_en": "Masterpiece",
+        "word": "masterpiece",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 95,
+        "prompt_q_en": "Setting: Permanent collection",
+        "reply_en": "Centuries later, the ceiling fresco remains an undisputed masterpiece.",
+        "reply_zh": "几个世纪过去，这幅穹顶壁画依然是无可争议的传世杰作。",
+        "tip_zh": "最高完成度与最高声望：经得起时间检验的巅峰之作。",
+        "tip_en": "Peak craft and timeless cultural standing."
+      }
+    ]
+  }
+}

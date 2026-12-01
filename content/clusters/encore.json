@@ -1,0 +1,172 @@
+{
+  "id": "encore",
+  "category": "Others",
+  "ru": "culture-arts",
+  "related_rus": ["language", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "great",
+    "phonetic": "/ɡreɪt/",
+    "zh": "很棒（大词 · 观演赞美锚点）",
+    "en_gloss": "The safe everyday compliment after a show or movie — friendly, though a bit flat.",
+    "zh_gloss": "看完演出或电影最顺口但略显平淡的“很棒”；换上地道观演反应词，瞬间像资深乐迷和影迷。",
+    "example": {
+      "en": "The concert was great — I loved the lighting.",
+      "zh": "演唱会很棒——我很喜欢灯光设计。"
+    }
+  },
+  "micros": [
+    {
+      "word": "bravo",
+      "phonetic": "/ˈbrɑːvoʊ/",
+      "level": 2,
+      "zh": "太精彩了 / 喝彩",
+      "tag": "剧场礼赞 · 当场鼓掌",
+      "en_gloss": "A classic shout of admiration after a moving musical or theatrical performance.",
+      "zh_gloss": "源自意大利语，在音乐会、歌剧或话剧落幕时大喊一声 Bravo!，是对台上演绎最体面的致敬。",
+      "when_to_use": "音乐厅谢幕鼓掌、在群里祝贺朋友演讲或演出大获成功。",
+      "when_awkward": "朋友发你一张外卖小票时喊 Bravo（除非刻意搞笑）。",
+      "example": {
+        "en": "Bravo! That final violin cadenza brought the whole hall to its feet.",
+        "zh": "太精彩了！最后那段小提琴华彩让全场观众起立鼓掌。"
+      }
+    },
+    {
+      "word": "encore",
+      "phonetic": "/ˈɑːŋkɔːr/",
+      "level": 2,
+      "zh": "安可 / 再来一首",
+      "tag": "演唱会高潮 · 返场加演",
+      "en_gloss": "An extra song or piece performed when an enthusiastic crowd refuses to leave.",
+      "zh_gloss": "观众意犹未尽齐声喊 Encore! 要求乐队返场，也指演员专门留到最后的“返场加演曲目”。",
+      "when_to_use": "演唱会尾声期待返场曲、聊某场演出的加演彩蛋。",
+      "when_awkward": "一场刚开场五分钟的会议。",
+      "example": {
+        "en": "They saved their biggest hit for the second encore.",
+        "zh": "他们把最火的那首代表作留到了第二次安可返场。"
+      }
+    },
+    {
+      "word": "must-watch",
+      "phonetic": "/ˌmʌst ˈwɑːtʃ/",
+      "level": 2,
+      "zh": "必看神作",
+      "tag": "强力种草 · 影迷清单",
+      "en_gloss": "A film or series considered so good that anyone interested should not miss it.",
+      "zh_gloss": "影评和朋友安利里最干脆的标签（同家族还有 must-read 必读、must-see 必去）。",
+      "when_to_use": "在朋友圈或片单里把某部神剧/纪录片标为“必看”。",
+      "when_awkward": "一部你觉得“还行吧、打发时间看看”的平庸爆米花片。",
+      "example": {
+        "en": "If you enjoy design history, that short documentary is a must-watch.",
+        "zh": "如果你喜欢设计史，那部短纪录片绝对是必看之作。"
+      }
+    },
+    {
+      "word": "acquired taste",
+      "phonetic": "/əˈkwaɪərd teɪst/",
+      "level": 3,
+      "zh": "小众慢热型 / 需要慢慢品",
+      "tag": "高情商委婉 · 不踩一捧一",
+      "en_gloss": "Something unusual that you only come to appreciate after repeated exposure.",
+      "zh_gloss": "遇到怪诞实验电影、苦涩浓缩咖啡或自由爵士时最得体的高情商评价：“它很有风格，但需要多听/多看几遍才能爱上”。",
+      "when_to_use": "礼貌提醒朋友一部小众艺术片“门槛有点高、慢热”。",
+      "when_awkward": "形容一首老少咸宜、第一秒就朗朗上口的流行金曲。",
+      "example": {
+        "en": "Free jazz can be an acquired taste, though it's thrilling live.",
+        "zh": "自由爵士算是个需要慢慢品的门类，不过听现场非常过瘾。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["music", "movie", "art"],
+    "SD": ["review", "play"],
+    "FW": ["genre-style", "culture-prep"],
+    "Others": ["yes"],
+    "notes_zh": "观演后的高级反应话术：剧场喝彩喊 bravo，演唱会求返场喊 encore，强力安利用 must-watch，小众慢热委婉说 acquired taste。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同观演与安利场合，听听如何告别平淡的 great，用最地道的一句话表达喝彩、求返场或委婉评价。",
+    "prompt_en": "Switch cultural settings to replace a flat 'great' with authentic reactions like bravo, encore, must-watch, or acquired taste.",
+    "base_intent_zh": "核心意图：对文艺作品或演出做出反应",
+    "base_intent_en": "Core Intent: Reacting to art, film, or live shows",
+    "meters": {
+      "a_zh": "热情直白度 Enthusiasm",
+      "a_en": "Enthusiasm",
+      "b_zh": "审美辨识度 Taste Signal",
+      "b_en": "Taste Signal"
+    },
+    "channels": [
+      {
+        "id": "great",
+        "label_zh": "基准 · 礼貌点赞",
+        "label_en": "Plain Great",
+        "word": "great",
+        "tier": "macro",
+        "warmth": 60,
+        "formality": 20,
+        "prompt_q_en": "Setting: Casual exit chat",
+        "reply_en": "The show was really great — glad we came tonight.",
+        "reply_zh": "今晚的演出真的很棒——还好我们来了。",
+        "tip_zh": "礼貌但缺乏记忆点：看不出是想求返场还是想安利给别人。",
+        "tip_en": "Friendly baseline, though light on specifics."
+      },
+      {
+        "id": "bravo",
+        "label_zh": "剧场 · 现场喝彩",
+        "label_en": "Theater Applause",
+        "word": "Bravo",
+        "tier": "micro",
+        "warmth": 92,
+        "formality": 68,
+        "prompt_q_en": "Setting: Curtain call at the concert hall",
+        "reply_en": "Bravo to the entire orchestra — that second movement gave me chills.",
+        "reply_zh": "为整个乐团喝彩——第二乐章听得我浑身起鸡皮疙瘩。",
+        "tip_zh": "剧场与音乐厅专属礼赞，自带尊重与仪式感。",
+        "tip_en": "Classic hall-of-fame tribute at curtain call."
+      },
+      {
+        "id": "encore",
+        "label_zh": "现场 · 返场加演",
+        "label_en": "Live Encore",
+        "word": "encore",
+        "tier": "micro",
+        "warmth": 96,
+        "formality": 55,
+        "prompt_q_en": "Setting: Stadium lights still dimmed",
+        "reply_en": "Nobody moved an inch until the band came back for a two-song encore.",
+        "reply_zh": "直到乐队回来连唱两首安可返场，全场才肯挪步。",
+        "tip_zh": "热情最高峰：好看到观众拒绝散场。",
+        "tip_en": "Peak live energy — the crowd refuses to let the show end."
+      },
+      {
+        "id": "must-watch",
+        "label_zh": "片单 · 强力安利",
+        "label_en": "Must-Watch",
+        "word": "must-watch",
+        "tier": "micro",
+        "warmth": 85,
+        "formality": 76,
+        "prompt_q_en": "Setting: Recommending to a friend",
+        "reply_en": "Put that animated feature at the top of your list — it's an absolute must-watch.",
+        "reply_zh": "把那部动画长片排到你片单第一位——绝对是必看之作。",
+        "tip_zh": "比 great 更有行动力：直接帮朋友做决策。",
+        "tip_en": "Strongest personal endorsement for a friend's watchlist."
+      },
+      {
+        "id": "acquired-taste",
+        "label_zh": "小众 · 慢热委婉",
+        "label_en": "Acquired Taste",
+        "word": "acquired taste",
+        "tier": "micro",
+        "warmth": 42,
+        "formality": 92,
+        "prompt_q_en": "Setting: Experimental art film",
+        "reply_en": "His three-hour silent film is an acquired taste, though the framing is unforgettable.",
+        "reply_zh": "他那部三小时的默片属于需要慢慢品的类型，不过构图确实过目难忘。",
+        "tip_zh": "高级社交缓冲：既不得罪铁粉，也诚实提示“门槛不低”。",
+        "tip_en": "Diplomatic and perceptive — signals niche, slow-burn appeal."
+      }
+    ]
+  }
+}

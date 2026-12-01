@@ -1,0 +1,138 @@
+{
+  "id": "movie",
+  "category": "RU",
+  "ru": "culture-arts",
+  "related_rus": ["media", "language"],
+  "status": "evergreen",
+  "macro": {
+    "word": "movie",
+    "phonetic": "/ˈmuːvi/",
+    "zh": "电影（大词 · 影视娱乐锚点）",
+    "en_gloss": "The everyday American word for a feature film — casual, warm, and universal.",
+    "zh_gloss": "聊看电影最顺口的大词（美式高频；英式常用 film）：买票、周末约片、刷流媒体全能用 movie。",
+    "example": {
+      "en": "Let's grab dinner and catch a movie this Friday.",
+      "zh": "这周五我们一起吃顿晚饭再看场电影吧。"
+    }
+  },
+  "micros": [
+    {
+      "word": "scene",
+      "phonetic": "/siːn/",
+      "level": 2,
+      "zh": "场景 / 名场面",
+      "tag": "局部切片 · 镜头片段",
+      "en_gloss": "A single continuous dramatic moment or sequence within a movie or play.",
+      "zh_gloss": "整部片子里让你印象最深的那一两分钟片段（opening scene 开场戏、post-credits scene 彩蛋）。",
+      "when_to_use": "专门挑出片子里某一段雨中追逐、对白交锋来夸。",
+      "when_awkward": "把整部两小时的电影称为 one scene。",
+      "example": {
+        "en": "The quiet train station scene says more than any dialogue.",
+        "zh": "那场安静的火车站戏份胜过千言万语。"
+      }
+    },
+    {
+      "word": "plot",
+      "phonetic": "/plɑːt/",
+      "level": 2,
+      "zh": "剧情主线 / 故事结构",
+      "tag": "因果骨架 · 悬念推进",
+      "en_gloss": "The connected chain of events and conflicts that drives a story forward.",
+      "zh_gloss": "剥掉画面和演技后，故事“为什么发生、接下来怎么反转（plot twist）”的那条逻辑骨架。",
+      "when_to_use": "评价剧本扎实（tight plot）、有漏洞（plot hole）或结局大反转（plot twist）。",
+      "when_awkward": "夸电影配乐很好听或摄影构图很美。",
+      "example": {
+        "en": "The visuals were stunning, though the plot felt predictable.",
+        "zh": "画面惊艳，不过剧情走向有点好猜。"
+      }
+    },
+    {
+      "word": "sequel",
+      "phonetic": "/ˈsiːkwəl/",
+      "level": 2,
+      "zh": "续集",
+      "tag": "系列延续 · 承接前作",
+      "en_gloss": "A movie or book that continues the story of an earlier work.",
+      "zh_gloss": "紧接上一部结局往后拍的“第二部/续篇”（反义前传叫 prequel）。",
+      "when_to_use": "讨论《沙丘 2》或《玩具总动员》系列续作口碑。",
+      "when_awkward": "一部完全独立、没有任何前作的原创电影。",
+      "example": {
+        "en": "Rarely does a sequel match the freshness of the original.",
+        "zh": "续集很少能保留原作那种惊艳的新鲜感。"
+      }
+    },
+    {
+      "word": "cinema",
+      "phonetic": "/ˈsɪnəmə/",
+      "level": 3,
+      "zh": "电影艺术 / 影院殿堂",
+      "tag": "审美高度 · 银幕美学",
+      "en_gloss": "Movies viewed as a serious art form — or a movie theater in British English.",
+      "zh_gloss": "一升到“电影艺术史/大银幕美学”（world cinema、pure cinema），就从爆米花式的 movie 切换成 cinema。",
+      "when_to_use": "聊导演风格、艺术片展映、大银幕观影仪式感。",
+      "when_awkward": "顺口说“昨晚在手机上刷了个 cinema”。",
+      "example": {
+        "en": "Slow-paced framing turns ordinary streets into unforgettable cinema.",
+        "zh": "克制的长镜头把普通街道拍成了令人难忘的电影艺术。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["music", "art", "story"],
+    "SD": ["review", "play", "create"],
+    "FW": ["genre-style", "culture-prep"],
+    "Others": ["encore", "spoiler-alert"],
+    "notes_zh": "聊电影别只会说 good movie：单段名场面叫 scene，故事骨架叫 plot，第二部叫 sequel，上升到银幕美学叫 cinema。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动镜头，从日常泛指的「电影（movie）」聚焦到单场戏、剧情骨架，再拉升到电影艺术殿堂。",
+    "prompt_en": "Slide the zoom lens from an everyday 'movie' to a single 'scene', the 'plot', or 'cinema' as art.",
+    "steps": [
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "movie",
+        "zh": "电影（日常大词）",
+        "tag": "万能兜底",
+        "sentence_en": "We watched a comforting movie on the couch last night.",
+        "sentence_zh": "昨晚我们在沙发上看了一部很治愈的电影。",
+        "zoom_note_zh": "最自然的日常口语：约看片、聊周末消遣直接用 movie。",
+        "zoom_note_en": "Casual everyday anchor for any film."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "scene",
+        "zh": "单场戏 / 名场面",
+        "tag": "局部切片",
+        "sentence_en": "That three-minute kitchen scene won the lead actor an award.",
+        "sentence_zh": "那场三分钟的厨房戏帮主演拿了奖。",
+        "zoom_note_zh": "放大到具体某一幕：夸表演和调度时最精准。",
+        "zoom_note_en": "Zooms onto one specific dramatic moment."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "plot",
+        "zh": "剧情骨架",
+        "tag": "因果结构",
+        "sentence_en": "One clever twist in the final act reshaped the entire plot.",
+        "sentence_zh": "最后一幕的巧妙反转重塑了整条剧情线。",
+        "zoom_note_zh": "剥开表面镜头，直指故事怎么一环扣一环推进。",
+        "zoom_note_en": "Focuses on the story's causal engine."
+      },
+      {
+        "level": 4,
+        "tier": "micro",
+        "word": "cinema",
+        "zh": "电影艺术",
+        "tag": "审美高度",
+        "sentence_en": "Seeing restored classics on 35mm film reminds you why cinema matters.",
+        "sentence_zh": "在大银幕上看 35 毫米修复经典，会让人想起电影艺术为什么重要。",
+        "zoom_note_zh": "拉高审美视野：从“消遣大片”升级为“第七艺术”。",
+        "zoom_note_en": "Elevates the frame from entertainment to visual art."
+      }
+    ]
+  }
+}
