@@ -32,7 +32,12 @@
       "example": {
         "en": "In my opinion, the simpler prototype is far easier to grasp.",
         "zh": "在我看来，更简洁的那个原型要好懂得多。"
-      }
+      },
+      "collocations": [
+        "in my opinion",
+        "humble opinion",
+        "public opinion"
+      ]
     },
     {
       "word": "conviction",
@@ -47,7 +52,12 @@
       "example": {
         "en": "She spoke with quiet conviction about keeping the tool free and open.",
         "zh": "她语气平静却无比笃定地谈到要让这个工具保持免费开放。"
-      }
+      },
+      "collocations": [
+        "quiet conviction",
+        "deep conviction",
+        "speak with conviction"
+      ]
     },
     {
       "word": "creed",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The craft guild lived by a simple creed: build things that last.",
         "zh": "这个手艺人行会奉行一条简明信条：造出经久耐用的东西。"
-      }
+      },
+      "collocations": [
+        "live by a creed",
+        "shared creed",
+        "simple creed"
+      ]
     },
     {
       "word": "dogma",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Real science tests assumptions instead of defending dogma.",
         "zh": "真正的科学会检验假设，而不是死守教条。"
-      }
+      },
+      "collocations": [
+        "rigid dogma",
+        "challenge dogma",
+        "outdated dogma"
+      ]
     }
   ],
   "links": {

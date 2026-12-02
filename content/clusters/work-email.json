@@ -1,0 +1,150 @@
+{
+  "id": "work-email",
+  "category": "SD",
+  "ru": "work",
+  "related_rus": ["language", "relationships", "technology"],
+  "status": "evergreen",
+  "macro": {
+    "word": "email",
+    "phonetic": "/ˈiːmeɪl/",
+    "zh": "发邮件 / 异步沟通（大词 · 职场锚点）",
+    "en_gloss": "Sending a work message — real workplace fluency relies on crisp async verbs: follow up, loop in, touch base, and clarify.",
+    "zh_gloss": "发英文工作邮件或 Slack 消息时，光会说 I will email you 显得生硬；掌握 follow up / loop in / touch base / clarify，立刻像资深职场人一样自然专业。",
+    "example": {
+      "en": "I'll email you the revised timeline right after lunch.",
+      "zh": "午饭后我立刻把修改后的时间表发邮件给你。"
+    }
+  },
+  "micros": [
+    {
+      "word": "follow up",
+      "phonetic": "/ˈfɒloʊ ʌp/",
+      "level": 2,
+      "zh": "跟进进展 / 礼貌催一下",
+      "tag": "职场第一高频 · 礼貌不催命",
+      "en_gloss": "To check back on a previous message, request, or open action item.",
+      "zh_gloss": "发完邮件三天没回、开完会追踪待办，最体面的开场就是 Just following up on...（跟进一下……）。",
+      "collocations": ["just following up", "follow up with", "follow-up email"],
+      "when_to_use": "礼貌催回复、会后发纪要跟进、追踪审批状态。",
+      "when_awkward": "两人第一次发邮件毫无前情时说 Just following up。",
+      "example": {
+        "en": "Just following up on the design review notes from Tuesday.",
+        "zh": "跟进一下周二那场设计评审的记录。"
+      }
+    },
+    {
+      "word": "loop in",
+      "phonetic": "/luːp ɪn/",
+      "level": 2,
+      "zh": "拉人进邮件/群 / 抄送同步",
+      "tag": "远程办公神器 · 抄送不生硬",
+      "en_gloss": "To add a relevant colleague to an email thread or chat so they stay informed.",
+      "zh_gloss": "比干巴巴写 CC: Alex 地道十倍：Looping in Alex from design so we're all aligned（拉上设计组的 Alex 同步一下）。",
+      "collocations": ["loop someone in", "keep me in the loop", "out of the loop"],
+      "when_to_use": "邮件抄送相关负责人、把跨部门搭档拉进讨论群。",
+      "when_awkward": "邀请朋友周末来家里吃火锅，别说 loop you in。",
+      "example": {
+        "en": "Looping in Priya from legal to review the final wording.",
+        "zh": "拉上法务部的 Priya 一起来把关最终措辞。"
+      }
+    },
+    {
+      "word": "touch base",
+      "phonetic": "/tʌtʃ beɪs/",
+      "level": 2,
+      "zh": "简短碰个头 / 快速同步近况",
+      "tag": "轻量对齐 · 5 分钟搞定",
+      "en_gloss": "To briefly reconnect with someone to check progress or stay aligned.",
+      "zh_gloss": "源自棒球跑垒轻触垒包：不是开两小时大会，而是发条消息或聊五分钟快速对一下进度。",
+      "collocations": ["touch base next week", "quick touch base", "touch base with"],
+      "when_to_use": "出差前快速对齐、隔了一周和客户或搭档礼貌问候同步。",
+      "when_awkward": "处理重大危机事故需要彻夜排查时，说 touch base 太轻描淡写了。",
+      "example": {
+        "en": "Let's touch base for ten minutes on Friday to lock the release list.",
+        "zh": "周五我们碰十分钟头，把发布清单敲定一下。"
+      }
+    },
+    {
+      "word": "clarify",
+      "phonetic": "/ˈklærəfaɪ/",
+      "level": 2,
+      "zh": "澄清说明 / 把模糊点说透",
+      "tag": "消除误解 · 专业清晰",
+      "en_gloss": "To make a confusing detail, expectation, or scope crystal clear.",
+      "zh_gloss": "发现邮件里需求写得模棱两可，别直接说 You weren't clear，礼貌说 Just to clarify...（确认澄清一下……）。",
+      "collocations": ["just to clarify", "clarify the scope", "happy to clarify"],
+      "when_to_use": "确认截止时间、对齐需求边界、化解邮件误解。",
+      "when_awkward": "单纯给别人讲一个长故事或教一门新课，用 explain 而不是 clarify。",
+      "example": {
+        "en": "Just to clarify, are we shipping the mobile update this Thursday or next?",
+        "zh": "确认澄清一下，我们是本周四还是下周四发布移动端更新？"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["meeting", "job", "boss"],
+    "SD": ["cooperate", "refuse", "apologize"],
+    "FW": ["work-prep", "work-status"],
+    "Others": ["out-of-office"],
+    "notes_zh": "英文异步沟通四宝：follow up（礼貌跟进）、loop in（拉人同步）、touch base（轻量碰头）、clarify（澄清细节）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种常见邮件与 Slack 场景，用母语者每天在用的职场短语替代生硬的「email」。",
+    "prompt_en": "Switch workplace channels to practice 'follow up', 'loop in', 'touch base', and 'clarify'.",
+    "meters": [
+      { "id": "urgency", "label_zh": "推进紧迫度", "label_en": "Momentum" },
+      { "id": "warmth", "label_zh": "协作亲和度", "label_en": "Warmth" }
+    ],
+    "channels": [
+      {
+        "id": "nudge",
+        "label_zh": "礼貌跟进回复",
+        "label_en": "Gentle Nudge",
+        "icon": "📩",
+        "word": "follow up",
+        "register": "Polite · 不催命的跟进",
+        "meters": { "urgency": 72, "warmth": 78 },
+        "reply_en": "Hi Sam — just wanted to follow up on the invoice before Friday's cutoff.",
+        "reply_zh": "Hi Sam——周五截止前跟进一下那张发票的进度。",
+        "note_zh": "礼貌推动进度，毫无催债压迫感。"
+      },
+      {
+        "id": "cc",
+        "label_zh": "拉人抄送同步",
+        "label_en": "Add Teammate",
+        "icon": "🔗",
+        "word": "loop in",
+        "register": "Collaborative · 透明对齐",
+        "meters": { "urgency": 65, "warmth": 85 },
+        "reply_en": "Let's loop in Dana from support so she sees the rollout timeline too.",
+        "reply_zh": "我们把客服组的 Dana 也拉进来，让她同步看到上线时间表。",
+        "note_zh": "抄送同事时写一句 Looping in... 既清晰又显尊重。"
+      },
+      {
+        "id": "sync",
+        "label_zh": "简短碰头对齐",
+        "label_en": "Quick Sync",
+        "icon": "👋",
+        "word": "touch base",
+        "register": "Light · 五分钟同步",
+        "meters": { "urgency": 45, "warmth": 90 },
+        "reply_en": "Hope your week is going well! Wanted to touch base on next month's workshop.",
+        "reply_zh": "祝这周顺利！想和你简短碰一下下个月工作坊的安排。",
+        "note_zh": "轻巧自然的职场开场，不制造开会压力。"
+      },
+      {
+        "id": "align",
+        "label_zh": "澄清需求细节",
+        "label_en": "Remove Doubt",
+        "icon": "🔍",
+        "word": "clarify",
+        "register": "Crisp · 消除歧义",
+        "meters": { "urgency": 80, "warmth": 68 },
+        "reply_en": "Quick note to clarify: does this deadline cover both web and mobile?",
+        "reply_zh": "简短澄清确认一下：这个截止日期是同时包含网页端和移动端吗？",
+        "note_zh": "用 Just to clarify 提问，专业且不显得在质疑对方。"
+      }
+    ]
+  }
+}

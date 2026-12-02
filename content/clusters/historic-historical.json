@@ -1,0 +1,146 @@
+{
+  "id": "historic-historical",
+  "category": "FW",
+  "ru": "history",
+  "related_rus": ["culture-arts", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "historic / historical",
+    "phonetic": "/hɪˈstɒrɪk / hɪˈstɒrɪkəl/",
+    "zh": "载入史册的 vs 历史相关的（-ic / -ical 双胞胎）",
+    "en_gloss": "'Historic' means famous and history-making; 'historical' simply means connected to the past — just like 'classic' vs 'classical'.",
+    "zh_gloss": "英文最优雅的 `-ic` vs `-ical` 分界：**historic = 足以载入史册的重大瞬间**；**historical = 与历史相关的（小说、档案、建筑）**。同理还有 **classic（经典标杆） vs classical（古典派）**。",
+    "example": {
+      "en": "The treaty was a historic moment that later inspired many historical novels.",
+      "zh": "那份条约是一个载入史册的时刻，后来激发了许多历史小说的创作。"
+    }
+  },
+  "micros": [
+    {
+      "word": "historic",
+      "phonetic": "/hɪˈstɒrɪk/",
+      "level": 2,
+      "zh": "具有历史意义的 / 载入史册的",
+      "tag": "重大里程碑 · 改变历史",
+      "en_gloss": "Famous, momentous, or important enough to be remembered in history.",
+      "zh_gloss": "登月第一步、历史性胜利、百年老城中心（historic district）——自带“了不起的里程碑”光环。",
+      "collocations": ["historic moment", "historic victory", "historic district"],
+      "when_to_use": "重大突破、创造纪录的时刻、受保护的历史古街区。",
+      "when_awkward": "把一本普通的历史教材叫 historic textbook（应叫 historical 或 history textbook）。",
+      "example": {
+        "en": "Signing the clean-air treaty marked a historic turning point.",
+        "zh": "签署清洁空气条约标志着一个载入史册的转折点。"
+      }
+    },
+    {
+      "word": "historical",
+      "phonetic": "/hɪˈstɒrɪkəl/",
+      "level": 2,
+      "zh": "历史相关的 / 史学研究的",
+      "tag": "中性范畴 · 关于过去",
+      "en_gloss": "Belonging to, based on, or concerned with the study of the past.",
+      "zh_gloss": "中性不吹捧，只说明题材或数据来自过去：historical novel（历史小说）、historical records（史料）。",
+      "collocations": ["historical novel", "historical records", "historical context"],
+      "when_to_use": "聊历史剧、史料考据、结合历史背景分析问题。",
+      "when_awkward": "夸一场刚发生的惊天大逆转球赛，用 historic 而不是 historical。",
+      "example": {
+        "en": "Check the historical context before judging an old letter.",
+        "zh": "评判一封旧书信前，先了解它所处的历史背景。"
+      }
+    },
+    {
+      "word": "classic",
+      "phonetic": "/ˈklæsɪk/",
+      "level": 2,
+      "zh": "经久不衰的经典 / 典型范例",
+      "tag": "标杆级 · 跨时代耐看",
+      "en_gloss": "Judged over time to be of the highest quality — or a textbook example.",
+      "zh_gloss": "白衬衫、经典电影、甚至“典型的菜鸟错误（a classic mistake）”，都用 classic。",
+      "collocations": ["classic film", "classic mistake", "timeless classic"],
+      "when_to_use": "夸作品永不过时、设计百搭，或调侃典型失误。",
+      "when_awkward": "指贝多芬、莫扎特所属的“古典音乐流派”时，必须用 classical！",
+      "example": {
+        "en": "Mixing up 'borrow' and 'lend' is a classic English learner mistake.",
+        "zh": "把 borrow 和 lend 搞混是英语学习者最经典的失误。"
+      }
+    },
+    {
+      "word": "classical",
+      "phonetic": "/ˈklæsɪkəl/",
+      "level": 2,
+      "zh": "古典的（音乐/建筑/古希腊罗马）",
+      "tag": "特定艺术或学术流派",
+      "en_gloss": "Relating to traditional Western art music, ancient Greek/Roman culture, or established physics.",
+      "zh_gloss": "专指特定流派或时期：classical music（古典乐）、classical guitar（古典吉他）、classical physics（经典物理）。",
+      "collocations": ["classical music", "classical architecture", "classical guitar"],
+      "when_to_use": "聊交响乐、古典建筑柱式、古典芭蕾或牛顿经典力学。",
+      "when_awkward": "夸一款 90 年代经典球鞋，用 classic 而不是 classical。",
+      "example": {
+        "en": "She listens to quiet classical guitar while editing manuscripts.",
+        "zh": "她校对手稿时喜欢听安静的古典吉他曲。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["period", "heritage", "music"],
+    "SD": ["record-past", "remember-past"],
+    "FW": ["hist-when", "genre-style", "sensible-sensitive"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "-ic 强调“标杆/重大价值”（historic 载入史册、classic 经典标杆）；-ical 强调“所属范畴/流派”（historical 历史题材、classical 古典流派）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「-ic / -ical 双胞胎开关」，瞬间听出“载入史册 vs 历史题材”与“经典标杆 vs 古典流派”的分界。",
+    "prompt_en": "Flip '-ic' vs '-ical' pairs to hear the exact line between 'historic/historical' and 'classic/classical'.",
+    "scenarios": [
+      {
+        "ru": "博物馆与重大新闻",
+        "ru_zh": "区分 historic（里程碑）与 historical（关于过去）",
+        "clause_a_en": "The city archive just digitized",
+        "clause_a_zh": "城市档案馆刚刚数字化了",
+        "switches": [
+          {
+            "word": "historical",
+            "zh_word": "历史档案（关于过去）",
+            "tag": "中性题材",
+            "clause_b_en": "thousands of historical maps from the 1800s.",
+            "clause_b_zh": "数千张十九世纪的历史旧地图。",
+            "insight_zh": "地图本身是“属于历史时期的史料”，用 historical。"
+          },
+          {
+            "word": "historic",
+            "zh_word": "载入史册的（里程碑）",
+            "tag": "重大时刻",
+            "clause_b_en": "the original photos from the city's historic 1924 bridge opening.",
+            "clause_b_zh": "1924 年那座载入史册的大桥通车典礼原版照片。",
+            "insight_zh": "强调事件本身意义重大、改变城市历史，用 historic。"
+          }
+        ]
+      },
+      {
+        "ru": "音乐与穿搭评价",
+        "ru_zh": "区分 classic（经典永不过时）与 classical（古典乐/古典派）",
+        "clause_a_en": "On rainy Sundays, the vinyl café plays",
+        "clause_a_zh": "在下雨的周日，这家黑胶咖啡馆会播放",
+        "switches": [
+          {
+            "word": "classical",
+            "zh_word": "古典音乐（流派）",
+            "tag": "交响/室内乐",
+            "clause_b_en": "soft classical cello suites by Bach.",
+            "clause_b_zh": "巴赫柔和的古典大提琴组曲。",
+            "insight_zh": "指代古典音乐流派，固定用 classical。"
+          },
+          {
+            "word": "classic",
+            "zh_word": "经典老歌（永不过时）",
+            "tag": "时代标杆",
+            "clause_b_en": "classic jazz records from the late fifties.",
+            "clause_b_zh": "五十年代末的经典爵士老唱片。",
+            "insight_zh": "爵士乐不是古典乐流派，但经久不衰叫 classic jazz。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -107,6 +107,45 @@
       ]
     },
     {
+      "id": "traps-daily",
+      "icon": "⚠️",
+      "accent": "#dc2626",
+      "badge_zh": "避坑进阶 · 10 关必刷",
+      "badge_en": "Traps & Daily Fluency · 10 Clusters",
+      "title_zh": "易混双胞胎避坑与生活表达进阶",
+      "title_en": "Confusable Traps & Everyday Fluency",
+      "desc_zh": "一网打尽中国学习者最容易写反说错的 6 组易混双胞胎（affect/effect、borrow/lend、raise/rise、sensible/sensitive、historic/historical、beside/besides），再补齐性格、美食口感、日常售后与职场邮件 4 大刚需场景。",
+      "desc_en": "Fix 6 classic confusable traps (affect/effect, borrow/lend, raise/rise, sensible/sensitive, historic/historical, beside/besides) plus personality, food texture, errands, and work email.",
+      "sections": [
+        {
+          "title_zh": "1. 六大经典易混双胞胎避坑开关",
+          "title_en": "1. Six Classic Confusable Pairs",
+          "desc_zh": "同一句话拨动开关，彻底分清词性、方向与一字之差。",
+          "desc_en": "Flip real sentences to separate look-alike pairs once and for all.",
+          "cluster_ids": [
+            "affect-effect",
+            "borrow-lend",
+            "raise-rise",
+            "sensible-sensitive",
+            "historic-historical",
+            "beside-besides"
+          ]
+        },
+        {
+          "title_zh": "2. 性格、美食口感、办事售后与职场邮件",
+          "title_en": "2. Personality, Texture, Errands & Work Email",
+          "desc_zh": "补齐生活与工作里最高频却最容易词穷的四块刚需表达。",
+          "desc_en": "Four high-frequency daily themes: character, food texture, customer service, and async emails.",
+          "cluster_ids": [
+            "personality",
+            "food-texture",
+            "daily-errands",
+            "work-email"
+          ]
+        }
+      ]
+    },
+    {
       "id": "core-essentials",
       "icon": "🧭",
       "accent": "#2563eb",

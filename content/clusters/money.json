@@ -2,7 +2,10 @@
   "id": "money",
   "category": "RU",
   "ru": "economy",
-  "related_rus": ["work", "resources"],
+  "related_rus": [
+    "work",
+    "resources"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "money",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The team delivered the prototype well under budget.",
         "zh": "团队在远低于预算的情况下交付了原型。"
-      }
+      },
+      "collocations": [
+        "tight budget",
+        "on a budget",
+        "annual budget"
+      ]
     },
     {
       "word": "revenue",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Annual revenue grew by 40%, though profit margins stayed thin.",
         "zh": "年营收增长了 40%，不过利润率依然很薄。"
-      }
+      },
+      "collocations": [
+        "annual revenue",
+        "steady revenue",
+        "revenue stream"
+      ]
     },
     {
       "word": "subsidy",
@@ -59,14 +72,32 @@
       "example": {
         "en": "Solar adoption accelerated after the clean-energy subsidy passed.",
         "zh": "清洁能源补贴通过后，太阳能普及速度大幅加快。"
-      }
+      },
+      "collocations": [
+        "government subsidy",
+        "energy subsidy",
+        "housing subsidy"
+      ]
     }
   ],
   "links": {
-    "RU": ["price", "company", "job"],
-    "SD": ["buy", "save", "invest"],
-    "FW": ["econ-prep", "econ-scale"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "price",
+      "company",
+      "job"
+    ],
+    "SD": [
+      "buy",
+      "save",
+      "invest"
+    ],
+    "FW": [
+      "econ-prep",
+      "econ-scale"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "商业新闻里几乎不用笼统的 money，而是精确区分 budget（预算）、revenue（营收）、profit（利润）和 subsidy（补贴）。"
   },
   "toy": {

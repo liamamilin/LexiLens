@@ -2,7 +2,10 @@
   "id": "look",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["mind", "relationships"],
+  "related_rus": [
+    "mind",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "look",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She glanced at her watch and realized the train was leaving.",
         "zh": "她瞥了一眼手表，发现火车马上要开了。"
-      }
+      },
+      "collocations": [
+        "at a glance",
+        "quick glance",
+        "steal a glance"
+      ]
     },
     {
       "word": "squint",
@@ -74,7 +82,12 @@
       "example": {
         "en": "I stared at the blank page for ten minutes before writing the first line.",
         "zh": "我盯着空白页面发了十分钟呆，才写下第一行字。"
-      }
+      },
+      "collocations": [
+        "blank stare",
+        "stare in disbelief",
+        "stare at the screen"
+      ]
     },
     {
       "word": "glare",
@@ -89,13 +102,26 @@
       "example": {
         "en": "Several readers glared at him when his phone rang in the quiet library.",
         "zh": "他的手机在安静的图书馆里响起来时，好几位读者狠狠瞪了他一眼。"
-      }
+      },
+      "collocations": [
+        "icy glare",
+        "glare angrily",
+        "harsh glare"
+      ]
     }
   ],
   "links": {
-    "RU": ["face", "light"],
-    "SD": ["walk", "touch"],
-    "FW": ["but"],
+    "RU": [
+      "face",
+      "light"
+    ],
+    "SD": [
+      "walk",
+      "touch"
+    ],
+    "FW": [
+      "but"
+    ],
     "notes_zh": "只要抓住「看的时间长短」和「眼神有没有压力/情绪」两个轴，glance / peer / squint / stare / glare 瞬间全分清。"
   },
   "toy": {
@@ -111,12 +137,66 @@
     "template_en": "She {verb} across the quiet room.",
     "template_zh": "她{zh_verb}望向安静的房间另一头。",
     "points": [
-      { "word": "glance", "past": "glanced", "zh_verb": "飞快地瞥了一眼", "x": 16, "y": 22, "tier": "micro", "note_zh": "不到一秒的轻松一瞥，毫无压迫感。", "note_en": "Split-second, effortless look." },
-      { "word": "squint", "past": "squinted", "zh_verb": "眯着眼费力地", "x": 28, "y": 76, "tier": "micro", "note_zh": "半眯眼睛对抗强光或模糊远景。", "note_en": "Narrowed eyes against bright glare or tiny detail." },
-      { "word": "look", "past": "looked", "zh_verb": "平常地看", "x": 48, "y": 46, "tier": "macro", "note_zh": "原点大词：中性通用，不带时长和情绪色彩。", "note_en": "Neutral macro origin for directing your eyes." },
-      { "word": "peer", "past": "peered", "zh_verb": "凑近探头仔细辨认着", "x": 62, "y": 72, "tier": "micro", "note_zh": "身体前倾、专注费力地看清暗处或细节。", "note_en": "Leaning in closely to make out something faint." },
-      { "word": "stare", "past": "stared", "zh_verb": "目不转睛地直盯着", "x": 86, "y": 42, "tier": "micro", "note_zh": "长时间定住不动，可能是发呆、出神或惊呆。", "note_en": "Long, unbroken gaze — blank, amazed, or blunt." },
-      { "word": "glare", "past": "glared", "zh_verb": "怒目而视地狠狠瞪着", "x": 88, "y": 88, "tier": "micro", "note_zh": "持续且带着明显怒火与警告的眼神。", "note_en": "Fierce, angry stare loaded with hostility." }
+      {
+        "word": "glance",
+        "past": "glanced",
+        "zh_verb": "飞快地瞥了一眼",
+        "x": 16,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "不到一秒的轻松一瞥，毫无压迫感。",
+        "note_en": "Split-second, effortless look."
+      },
+      {
+        "word": "squint",
+        "past": "squinted",
+        "zh_verb": "眯着眼费力地",
+        "x": 28,
+        "y": 76,
+        "tier": "micro",
+        "note_zh": "半眯眼睛对抗强光或模糊远景。",
+        "note_en": "Narrowed eyes against bright glare or tiny detail."
+      },
+      {
+        "word": "look",
+        "past": "looked",
+        "zh_verb": "平常地看",
+        "x": 48,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "原点大词：中性通用，不带时长和情绪色彩。",
+        "note_en": "Neutral macro origin for directing your eyes."
+      },
+      {
+        "word": "peer",
+        "past": "peered",
+        "zh_verb": "凑近探头仔细辨认着",
+        "x": 62,
+        "y": 72,
+        "tier": "micro",
+        "note_zh": "身体前倾、专注费力地看清暗处或细节。",
+        "note_en": "Leaning in closely to make out something faint."
+      },
+      {
+        "word": "stare",
+        "past": "stared",
+        "zh_verb": "目不转睛地直盯着",
+        "x": 86,
+        "y": 42,
+        "tier": "micro",
+        "note_zh": "长时间定住不动，可能是发呆、出神或惊呆。",
+        "note_en": "Long, unbroken gaze — blank, amazed, or blunt."
+      },
+      {
+        "word": "glare",
+        "past": "glared",
+        "zh_verb": "怒目而视地狠狠瞪着",
+        "x": 88,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "持续且带着明显怒火与警告的眼神。",
+        "note_en": "Fierce, angry stare loaded with hostility."
+      }
     ]
   }
 }

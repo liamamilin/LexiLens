@@ -1,0 +1,111 @@
+{
+  "id": "personality",
+  "category": "RU",
+  "ru": "psychology",
+  "related_rus": ["relationships", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "nice / kind",
+    "phonetic": "/naɪs / kaɪnd/",
+    "zh": "人好 / 友善（大词 · 性格品格锚点）",
+    "en_gloss": "Warm everyday praise for someone's character — upgrading it reveals whether they are dependable, modest, generous, tactful, or stubborn.",
+    "zh_gloss": "夸同事、朋友或家人时，一直说 He is nice 太笼统；换成 reliable / humble / generous / tactful / stubborn，人物性格瞬间立体起来。",
+    "example": {
+      "en": "She is not just nice — she is the most reliable teammate we have.",
+      "zh": "她不只是人好——她是我们最靠谱的队友。"
+    }
+  },
+  "micros": [
+    {
+      "word": "reliable",
+      "phonetic": "/rɪˈlaɪəbəl/",
+      "level": 2,
+      "zh": "靠谱稳重的 / 值得信赖的",
+      "tag": "职场最高褒奖 · 事事有回音",
+      "en_gloss": "Consistently dependable — doing what you promise without needing reminders.",
+      "zh_gloss": "评价搭档、朋友甚至工具最硬核的夸赞：交给他的事永远稳稳落地、绝不掉链子。",
+      "collocations": ["completely reliable", "reliable source", "reliable partner"],
+      "when_to_use": "夸队友准时交付、写推荐信、夸一台机器经久耐用。",
+      "when_awkward": "夸一个充满惊喜但经常放鸽子的创意鬼才，别用 reliable。",
+      "example": {
+        "en": "Everyone loves pairing with Ken because he is calm and utterly reliable.",
+        "zh": "大家都爱和 Ken 搭档，因为他沉稳又极其靠谱。"
+      }
+    },
+    {
+      "word": "humble",
+      "phonetic": "/ˈhʌmbəl/",
+      "level": 2,
+      "zh": "谦逊低调的 / 不居功的",
+      "tag": "实力强却不炫耀 · 褒义",
+      "en_gloss": "Modest and grounded despite genuine talent or achievement.",
+      "zh_gloss": "不是自卑胆怯，而是有真本事却不端架子、愿意倾听别人（stay humble）。",
+      "collocations": ["stay humble", "humble beginnings", "genuinely humble"],
+      "when_to_use": "赞美低调的大师、不抢功的领导、愿意承认错误的人。",
+      "when_awkward": "把“性格内向不爱说话”误称为 humble（内向是 introverted 或 quiet）。",
+      "example": {
+        "en": "Despite winning three design awards, she stayed genuinely humble.",
+        "zh": "尽管拿了三项设计大奖，她依然保持着真诚的谦逊。"
+      }
+    },
+    {
+      "word": "tactful",
+      "phonetic": "/ˈtæktfəl/",
+      "level": 3,
+      "zh": "得体圆融的 / 会顾及他人面子的",
+      "tag": "高情商沟通 · 说话有分寸",
+      "en_gloss": "Skilled at saying delicate or difficult things without hurting feelings.",
+      "zh_gloss": "该提的意见照样提，但措辞温和有分寸、不让人难堪（a tactful reminder）。",
+      "collocations": ["tactful way", "tactful reminder", "remarkably tactful"],
+      "when_to_use": "夸同事婉转化解尴尬、高情商提修改意见。",
+      "when_awkward": "形容一个人直肠子口无遮拦（那是 blunt，正好反义）。",
+      "example": {
+        "en": "She found a tactful way to point out the typo before the client noticed.",
+        "zh": "她在客户发现前，用一种很得体不尴尬的方式指出了那处拼写错误。"
+      }
+    },
+    {
+      "word": "stubborn",
+      "phonetic": "/ˈstʌbərn/",
+      "level": 2,
+      "zh": "固执倔强的 / 死不松口的",
+      "tag": "认死理 · 也可形容顽固污渍/bug",
+      "en_gloss": "Refusing to change your mind or budge, even when evidence points another way.",
+      "zh_gloss": "既形容人倔脾气听不进劝，也极常用于形容“顽固的感冒/污渍/Bug”（a stubborn bug）。",
+      "collocations": ["stubborn bug", "stubborn stain", "too stubborn to admit"],
+      "when_to_use": "吐槽某人固执己见，或形容难缠的软件 Bug、顽固污渍。",
+      "when_awkward": "真心夸赞一位坚持正义原则的英雄时，用 steadfast 或 principled，别用 stubborn。",
+      "example": {
+        "en": "He can be stubborn in debates, yet he always listens once data arrives.",
+        "zh": "他在辩论中挺固执的，但一旦摆出数据他还是会听进去。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["mood", "friend"],
+    "SD": ["apologize", "refuse", "cooperate"],
+    "FW": ["sensible-sensitive", "moral-adj"],
+    "Others": ["walk-the-talk"],
+    "notes_zh": "把笼统的 nice 拆成立体性格：reliable（靠谱）、humble（谦逊）、tactful（得体圆融）、stubborn（倔强固执）。"
+  },
+  "toy": {
+    "type": "direction-compass",
+    "prompt_zh": "拖动圆点调整「沟通柔软度（直硬↔圆融）」与「自我姿态（强势坚持↔低调稳托）」，把 nice 升级成四个立体性格词。",
+    "prompt_en": "Drag across Communication Softness and Ego Stance to map 'reliable', 'humble', 'tactful', and 'stubborn'.",
+    "axes": {
+      "x_low_zh": "直硬坚持 · Firm / Blunt",
+      "x_high_zh": "圆融体贴 · Soft / Tactful",
+      "y_low_zh": "低调托底 · Grounded",
+      "y_high_zh": "鲜明立场 · Strong-Willed"
+    },
+    "template_en": "Working with someone so {verb} changes the whole room.",
+    "template_zh": "和一个如此{zh_verb}的人共事，整个房间的氛围都会变。",
+    "points": [
+      { "word": "stubborn", "past": "stubborn", "zh_verb": "倔强固执、绝不松口", "x": 16, "y": 84, "tier": "micro", "note_zh": "认死理不肯转弯，常带吐槽意味。", "note_en": "Refuses to budge even when pressed." },
+      { "word": "reliable", "past": "reliable", "zh_verb": "沉稳靠谱、事事有回音", "x": 28, "y": 24, "tier": "micro", "note_zh": "不靠花哨话术，靠稳定交付赢得信任。", "note_en": "Dependable follow-through you can count on." },
+      { "word": "nice", "past": "nice", "zh_verb": "友善好相处（中性大词）", "x": 54, "y": 50, "tier": "macro", "note_zh": "万能礼貌大词，但信息量偏低。", "note_en": "Pleasant baseline praise, though vague." },
+      { "word": "humble", "past": "humble", "zh_verb": "谦逊低调、有实力不炫耀", "x": 76, "y": 22, "tier": "micro", "note_zh": "有本事却不端架子，让人如沐春风。", "note_en": "Grounded and modest despite real skill." },
+      { "word": "tactful", "past": "tactful", "zh_verb": "圆融得体、顾及他人感受", "x": 86, "y": 76, "tier": "micro", "note_zh": "既能把尖锐问题说清，又不伤人和气。", "note_en": "Handles delicate truths gracefully." }
+    ]
+  }
+}

@@ -957,6 +957,18 @@ function renderClusterStudio(root) {
           <div class="micro-meta">${isHidden ? (isEn ? 'Pick matching word from bank above' : '请从上方词胶囊选词填入') : `${m.phonetic || ''} ${isEn ? '' : `· ${m.zh}`}`}</div>
           <p style="margin:2px 0; font-size:14px;">${isEn ? m.en_gloss : m.zh_gloss}</p>
           ${
+            !isHidden && Array.isArray(m.collocations) && m.collocations.length
+              ? `
+            <div class="colloc-row">
+              <span class="colloc-label">${isEn ? 'Collocations:' : '黄金搭配:'}</span>
+              ${m.collocations
+                .map((col) => `<button class="colloc-chip" data-speak="${escAttr(col)}" title="${isEn ? 'Speak phrase' : '点击朗读搭配'}">🔊 ${col}</button>`)
+                .join('')}
+            </div>
+          `
+              : ''
+          }
+          ${
             !isEn && (m.when_to_use || m.when_awkward)
               ? `
             <div class="micro-rule">

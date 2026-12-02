@@ -2,7 +2,10 @@
   "id": "job",
   "category": "RU",
   "ru": "work",
-  "related_rus": ["economy", "learning"],
+  "related_rus": [
+    "economy",
+    "learning"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "job",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He took a three-month consulting gig before launching his own studio.",
         "zh": "在创立自己工作室前，他接了一个三个月的咨询短活。"
-      }
+      },
+      "collocations": [
+        "side gig",
+        "freelance gig",
+        "gig economy"
+      ]
     },
     {
       "word": "vocation",
@@ -44,7 +52,12 @@
       "example": {
         "en": "For her, teaching was never just a job — it was a vocation.",
         "zh": "对她来说，教书从来不只是一份工作，而是一生志业。"
-      }
+      },
+      "collocations": [
+        "true vocation",
+        "sense of vocation",
+        "calling and vocation"
+      ]
     },
     {
       "word": "tenure",
@@ -59,14 +72,33 @@
       "example": {
         "en": "During her five-year tenure, the lab doubled its open-source output.",
         "zh": "在她五年任期内，实验室的开源产出翻了一倍。"
-      }
+      },
+      "collocations": [
+        "long tenure",
+        "academic tenure",
+        "during her tenure"
+      ]
     }
   ],
   "links": {
-    "RU": ["boss", "meeting", "skill", "money"],
-    "SD": ["manage", "cooperate", "quit"],
-    "FW": ["work-prep", "work-status"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "boss",
+      "meeting",
+      "skill",
+      "money"
+    ],
+    "SD": [
+      "manage",
+      "cooperate",
+      "quit"
+    ],
+    "FW": [
+      "work-prep",
+      "work-status"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "用 job 兜底没问题，但换成 gig（短活）、vocation（志业）或 tenure（任期/终身教职），一眼就能看出稳定度和使命感。"
   },
   "toy": {

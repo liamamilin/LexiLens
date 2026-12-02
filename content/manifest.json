@@ -1,9 +1,9 @@
 {
   "version": "1.0",
-  "total_clusters": 263,
+  "total_clusters": 273,
   "total_rus": 25,
-  "total_series": 7,
-  "total_irregular_verbs": 60,
+  "total_series": 8,
+  "total_irregular_verbs": 90,
   "clusters": [
     {
       "id": "ad",
@@ -132,6 +132,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "daily-errands",
+      "file": "daily-errands.json",
+      "category": "RU",
+      "ru": "economy",
+      "status": "evergreen",
+      "macro": "service",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "doctor",
       "file": "doctor.json",
       "category": "RU",
@@ -211,6 +220,15 @@
       "status": "evergreen",
       "macro": "focus",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "food-texture",
+      "file": "food-texture.json",
+      "category": "RU",
+      "ru": "daily-life",
+      "status": "evergreen",
+      "macro": "delicious",
+      "toy": "context-mixer"
     },
     {
       "id": "foot",
@@ -481,6 +499,15 @@
       "status": "evergreen",
       "macro": "period",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "personality",
+      "file": "personality.json",
+      "category": "RU",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "nice / kind",
+      "toy": "direction-compass"
     },
     {
       "id": "plant",
@@ -832,6 +859,15 @@
       "status": "evergreen",
       "macro": "ban",
       "toy": "context-mixer"
+    },
+    {
+      "id": "borrow-lend",
+      "file": "borrow-lend.json",
+      "category": "SD",
+      "ru": "economy",
+      "status": "evergreen",
+      "macro": "borrow / lend",
+      "toy": "logic-switch"
     },
     {
       "id": "breathe",
@@ -1410,6 +1446,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "raise-rise",
+      "file": "raise-rise.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "raise / rise · lay / lie",
+      "toy": "logic-switch"
+    },
+    {
       "id": "record-past",
       "file": "record-past.json",
       "category": "SD",
@@ -1653,6 +1698,24 @@
       "toy": "context-mixer"
     },
     {
+      "id": "work-email",
+      "file": "work-email.json",
+      "category": "SD",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "email",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "affect-effect",
+      "file": "affect-effect.json",
+      "category": "FW",
+      "ru": "science",
+      "status": "evergreen",
+      "macro": "affect / effect",
+      "toy": "logic-switch"
+    },
+    {
       "id": "agri-prep",
       "file": "agri-prep.json",
       "category": "FW",
@@ -1668,6 +1731,15 @@
       "ru": "agriculture",
       "status": "evergreen",
       "macro": "fresh",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "beside-besides",
+      "file": "beside-besides.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "beside / besides · shade / shadow",
       "toy": "logic-switch"
     },
     {
@@ -1851,6 +1923,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "historic-historical",
+      "file": "historic-historical.json",
+      "category": "FW",
+      "ru": "history",
+      "status": "evergreen",
+      "macro": "historic / historical",
+      "toy": "logic-switch"
+    },
+    {
       "id": "if",
       "file": "if.json",
       "category": "FW",
@@ -2019,6 +2100,15 @@
       "ru": "science",
       "status": "evergreen",
       "macro": "in / under / via / based on",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "sensible-sensitive",
+      "file": "sensible-sensitive.json",
+      "category": "FW",
+      "ru": "psychology",
+      "status": "evergreen",
+      "macro": "sensible / sensitive",
       "toy": "logic-switch"
     },
     {

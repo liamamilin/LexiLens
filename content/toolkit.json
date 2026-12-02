@@ -929,6 +929,326 @@
             "ex_pp": "She has never forgotten that kindness."
           }
         ]
+      },
+      {
+        "id": "abb-daily",
+        "title_zh": "7. ABB 高频短变家族（过去式=过去分词）",
+        "title_en": "7. ABB · Matching Past & Participle",
+        "pattern": "find → found → found / hold → held → held",
+        "desc_zh": "过去式与过去分词完全一样，涵盖日常最常说的找到、握住、站立、理解、付款、输赢与借出。",
+        "desc_en": "Past and participle match — covering everyday workhorses like find, hold, stand, pay, win, and lose.",
+        "verbs": [
+          {
+            "base": "find",
+            "past": "found",
+            "pp": "found",
+            "phonetic": "/faɪnd/ → /faʊnd/",
+            "zh": "找到 / 发现",
+            "ex_base": "Find one clear example before writing rules.",
+            "ex_past": "We found a quiet bench under the maples.",
+            "ex_pp": "She has found a cleaner way to sync data."
+          },
+          {
+            "base": "hold",
+            "past": "held",
+            "pp": "held",
+            "phonetic": "/hoʊld/ → /held/",
+            "zh": "握住 / 举办 / 坚持",
+            "ex_base": "Hold the rail when the train brakes.",
+            "ex_past": "They held the design summit in Kyoto.",
+            "ex_pp": "He has held the same position for five years."
+          },
+          {
+            "base": "stand",
+            "past": "stood",
+            "pp": "stood",
+            "phonetic": "/stænd/ → /stʊd/",
+            "zh": "站立 / 经受",
+            "ex_base": "Stand up and stretch every hour.",
+            "ex_past": "She stood by her team during the review.",
+            "ex_pp": "That stone bridge has stood for two centuries."
+          },
+          {
+            "base": "understand",
+            "past": "understood",
+            "pp": "understood",
+            "phonetic": "/ˌʌndərˈstænd/",
+            "zh": "理解 / 明白",
+            "ex_base": "Understand the nuance before memorizing.",
+            "ex_past": "Everyone understood the chart at a glance.",
+            "ex_pp": "I have finally understood 'raise' versus 'rise'."
+          },
+          {
+            "base": "pay",
+            "past": "paid",
+            "pp": "paid",
+            "phonetic": "/peɪ/ → /peɪd/",
+            "zh": "支付 / 付出",
+            "ex_base": "Pay attention to the preposition after each verb.",
+            "ex_past": "We paid by card and split the bill.",
+            "ex_pp": "All that steady practice has paid off."
+          },
+          {
+            "base": "lay",
+            "past": "laid",
+            "pp": "laid",
+            "phonetic": "/leɪ/ → /leɪd/",
+            "zh": "放置 / 奠定（及物）",
+            "ex_base": "Lay the napkins neatly beside each plate.",
+            "ex_past": "She laid her keys on the hallway tray.",
+            "ex_pp": "Those notes have laid the groundwork."
+          },
+          {
+            "base": "sell",
+            "past": "sold",
+            "pp": "sold",
+            "phonetic": "/sel/ → /soʊld/",
+            "zh": "售卖 / 卖光",
+            "ex_base": "Local bakers sell sourdough until noon.",
+            "ex_past": "The limited print sold out in ten minutes.",
+            "ex_pp": "They have sold over ten thousand copies."
+          },
+          {
+            "base": "win",
+            "past": "won",
+            "pp": "won",
+            "phonetic": "/wɪn/ → /wʌn/",
+            "zh": "赢得（读同 one）",
+            "ex_base": "Clear writing wins trust faster than hype.",
+            "ex_past": "Our small studio won the community award.",
+            "ex_pp": "She has won three regional marathons."
+          },
+          {
+            "base": "lose",
+            "past": "lost",
+            "pp": "lost",
+            "phonetic": "/luːz/ → /lɒst/",
+            "zh": "丢失 / 输掉",
+            "ex_base": "Don't lose your receipt after checkout.",
+            "ex_past": "I lost my umbrella on the commuter train.",
+            "ex_pp": "We have never lost sight of our goal."
+          },
+          {
+            "base": "sit",
+            "past": "sat",
+            "pp": "sat",
+            "phonetic": "/sɪt/ → /sæt/",
+            "zh": "坐下",
+            "ex_base": "Sit in the shade while we wait.",
+            "ex_past": "We sat by the harbor watching the ferries.",
+            "ex_pp": "The draft has sat untouched since Monday."
+          },
+          {
+            "base": "lend",
+            "past": "lent",
+            "pp": "lent",
+            "phonetic": "/lend/ → /lent/",
+            "zh": "借出（给别人）",
+            "ex_base": "Lend me your charger for ten minutes.",
+            "ex_past": "He lent his camping stove to a neighbor.",
+            "ex_pp": "She has lent us her camera twice."
+          },
+          {
+            "base": "bend",
+            "past": "bent",
+            "pp": "bent",
+            "phonetic": "/bend/ → /bent/",
+            "zh": "弯曲 / 俯身",
+            "ex_base": "Bend your knees when lifting heavy boxes.",
+            "ex_past": "The wind bent the tall bamboo stalks.",
+            "ex_pp": "Never bend your core principles for speed."
+          },
+          {
+            "base": "stick",
+            "past": "stuck",
+            "pp": "stuck",
+            "phonetic": "/stɪk/ → /stʌk/",
+            "zh": "粘贴 / 坚守 / 卡住",
+            "ex_base": "Stick to simple, concrete sentences.",
+            "ex_past": "She stuck to her guns during the debate.",
+            "ex_pp": "Traffic has been stuck for twenty minutes."
+          },
+          {
+            "base": "hang",
+            "past": "hung",
+            "pp": "hung",
+            "phonetic": "/hæŋ/ → /hʌŋ/",
+            "zh": "悬挂 / 闲逛",
+            "ex_base": "Hang your coat by the front door.",
+            "ex_past": "We hung out at the rooftop café till dusk.",
+            "ex_pp": "They have hung framed maps along the wall."
+          },
+          {
+            "base": "shine",
+            "past": "shone",
+            "pp": "shone",
+            "phonetic": "/ʃaɪn/ → /ʃoʊn/",
+            "zh": "发光 / 闪耀",
+            "ex_base": "Soft morning rays shine through the skylight.",
+            "ex_past": "The sun shone brightly after the shower.",
+            "ex_pp": "Her calm leadership has shone all year."
+          }
+        ]
+      },
+      {
+        "id": "oen-split",
+        "title_zh": "8. -o- / -en 经典分裂家族",
+        "title_en": "8. -o- / -en Classic Split Family",
+        "pattern": "drive → drove → driven / freeze → froze → frozen",
+        "desc_zh": "过去式常带响亮的 /oʊ/ 音，过去分词统一以 -en 或 -n 收尾，涵盖驾驶、冰冻、隐藏、摔倒与原谅。",
+        "desc_en": "Past tense often carries an /oʊ/ sound while the participle closes cleanly with -en or -n.",
+        "verbs": [
+          {
+            "base": "drive",
+            "past": "drove",
+            "pp": "driven",
+            "phonetic": "/draɪv/",
+            "zh": "驾驶 / 驱动",
+            "ex_base": "Drive slowly along the foggy coastal road.",
+            "ex_past": "We drove two hundred miles before sunset.",
+            "ex_pp": "Curiosity has driven every update here."
+          },
+          {
+            "base": "ride",
+            "past": "rode",
+            "pp": "ridden",
+            "phonetic": "/raɪd/",
+            "zh": "骑行 / 搭乘",
+            "ex_base": "I ride my bike to the station every morning.",
+            "ex_past": "She rode the ferry across the bay.",
+            "ex_pp": "Have you ever ridden a night sleeper train?"
+          },
+          {
+            "base": "rise",
+            "past": "rose",
+            "pp": "risen",
+            "phonetic": "/raɪz/",
+            "zh": "上升 / 起身（不及物）",
+            "ex_base": "Warm air rises toward the ceiling.",
+            "ex_past": "The sun rose over a calm silver sea.",
+            "ex_pp": "Food prices have risen steadily this year."
+          },
+          {
+            "base": "wake",
+            "past": "woke",
+            "pp": "woken",
+            "phonetic": "/weɪk/",
+            "zh": "醒来 / 唤醒",
+            "ex_base": "I usually wake up before the alarm rings.",
+            "ex_past": "The thunder woke everyone at three a.m.",
+            "ex_pp": "She has just woken up from a short nap."
+          },
+          {
+            "base": "freeze",
+            "past": "froze",
+            "pp": "frozen",
+            "phonetic": "/friːz/",
+            "zh": "结冰 / 僵住 / 冻结",
+            "ex_base": "Water freezes at thirty-two degrees Fahrenheit.",
+            "ex_past": "The screen froze right before I saved.",
+            "ex_pp": "The shallow pond has frozen solid overnight."
+          },
+          {
+            "base": "hide",
+            "past": "hid",
+            "pp": "hidden",
+            "phonetic": "/haɪd/",
+            "zh": "隐藏 / 躲藏",
+            "ex_base": "Hide the spare key in a safe spot.",
+            "ex_past": "The cat hid behind the linen curtains.",
+            "ex_pp": "A tiny typo was hidden on line forty."
+          },
+          {
+            "base": "bite",
+            "past": "bit",
+            "pp": "bitten",
+            "phonetic": "/baɪt/",
+            "zh": "咬 / 刺骨",
+            "ex_base": "Bite into a crisp autumn apple.",
+            "ex_past": "A mosquito bit my ankle on the porch.",
+            "ex_pp": "He has bitten off more than he can chew."
+          },
+          {
+            "base": "fall",
+            "past": "fell",
+            "pp": "fallen",
+            "phonetic": "/fɔːl/",
+            "zh": "落下 / 跌倒 / 下降",
+            "ex_base": "Golden leaves fall across the courtyard.",
+            "ex_past": "Temperatures fell sharply after midnight.",
+            "ex_pp": "She has fallen in love with printmaking."
+          },
+          {
+            "base": "beat",
+            "past": "beat",
+            "pp": "beaten",
+            "phonetic": "/biːt/",
+            "zh": "打败 / 胜过 / 敲打",
+            "ex_base": "Simple examples beat abstract rules.",
+            "ex_past": "Our local team beat the defending champs.",
+            "ex_pp": "Nothing has beaten homemade dumplings yet."
+          },
+          {
+            "base": "tear",
+            "past": "tore",
+            "pp": "torn",
+            "phonetic": "/ter/",
+            "zh": "撕裂 / 纠结（/ter/）",
+            "ex_base": "Tear along the dotted perforation line.",
+            "ex_past": "A sharp branch tore his rain jacket.",
+            "ex_pp": "I am torn between the navy and olive coats."
+          },
+          {
+            "base": "steal",
+            "past": "stole",
+            "pp": "stolen",
+            "phonetic": "/stiːl/",
+            "zh": "偷窃 / 抢走风头",
+            "ex_base": "Never steal credit for a teammate's idea.",
+            "ex_past": "The playful puppy stole the whole show.",
+            "ex_pp": "Someone has stolen the bike from the rack."
+          },
+          {
+            "base": "swear",
+            "past": "swore",
+            "pp": "sworn",
+            "phonetic": "/swer/",
+            "zh": "发誓 / 极力保证",
+            "ex_base": "I swear this shortcut saves ten minutes.",
+            "ex_past": "He swore to back up the files every night.",
+            "ex_pp": "Witnesses have sworn to tell the truth."
+          },
+          {
+            "base": "bear",
+            "past": "bore",
+            "pp": "borne",
+            "phonetic": "/ber/",
+            "zh": "承受 / 怀有 / 结出",
+            "ex_base": "Bear in mind that context shapes tone.",
+            "ex_past": "The old oak bore heavy fruit last summer.",
+            "ex_pp": "Years of patience have borne real results."
+          },
+          {
+            "base": "shake",
+            "past": "shook",
+            "pp": "shaken",
+            "phonetic": "/ʃeɪk/",
+            "zh": "摇晃 / 握手 / 震撼",
+            "ex_base": "Shake the oat milk well before pouring.",
+            "ex_past": "They shook hands and closed the deal.",
+            "ex_pp": "The news has shaken the whole industry."
+          },
+          {
+            "base": "forgive",
+            "past": "forgave",
+            "pp": "forgiven",
+            "phonetic": "/fərˈɡɪv/",
+            "zh": "原谅 / 宽恕",
+            "ex_base": "Forgive small slip-ups when people own up.",
+            "ex_past": "She forgave the delay right away.",
+            "ex_pp": "All past misunderstandings are forgiven."
+          }
+        ]
       }
     ]
   },

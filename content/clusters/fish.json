@@ -2,7 +2,9 @@
   "id": "fish",
   "category": "RU",
   "ru": "daily-life",
-  "related_rus": ["life"],
+  "related_rus": [
+    "life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "fish",
@@ -29,7 +31,12 @@
       "example": {
         "en": "She pan-seared a fillet of sea bass with lemon and thyme.",
         "zh": "她用柠檬和百里香煎了一块海鲈鱼排。"
-      }
+      },
+      "collocations": [
+        "sea bass",
+        "striped bass",
+        "steamed sea bass"
+      ]
     },
     {
       "word": "salmon",
@@ -44,7 +51,12 @@
       "example": {
         "en": "Smoked salmon on toast is my go-to Sunday breakfast.",
         "zh": "吐司配烟熏三文鱼是我周日最常吃的早餐。"
-      }
+      },
+      "collocations": [
+        "grilled salmon",
+        "smoked salmon",
+        "wild-caught salmon"
+      ]
     },
     {
       "word": "cod",
@@ -59,7 +71,12 @@
       "example": {
         "en": "Salmon is rich and oily, whereas cod is lean and flaky.",
         "zh": "三文鱼肥美多油，而鳕鱼清淡易散。"
-      }
+      },
+      "collocations": [
+        "pan-seared cod",
+        "fish and chips",
+        "Atlantic cod"
+      ]
     },
     {
       "word": "largemouth bass",
@@ -78,10 +95,24 @@
     }
   ],
   "links": {
-    "RU": ["meal", "cup", "smell"],
-    "SD": ["cook", "eat", "taste"],
-    "FW": ["kitchen-prep", "but"],
-    "Others": ["help-yourself", "yes"],
+    "RU": [
+      "meal",
+      "cup",
+      "smell"
+    ],
+    "SD": [
+      "cook",
+      "eat",
+      "taste"
+    ],
+    "FW": [
+      "kitchen-prep",
+      "but"
+    ],
+    "Others": [
+      "help-yourself",
+      "yes"
+    ],
     "notes_zh": "围绕 fish，常用动作方向词如 sear（猛火煎）/ poach（水煮），对比功能词如 whereas（而），语用待客如 dig in / help yourself。"
   },
   "toy": {

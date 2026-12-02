@@ -133,8 +133,8 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
       <p>
         ${
           isEn
-            ? 'Everyday building blocks outside Macro→Micro clusters: live date & clock speaker, big-number converter, US/metric unit converter, color palette & street directions, and 60 irregular verbs by sound family.'
-            : '专门收纳日常高频封闭基础系统：日期时刻实时播报、专治“万/亿”的数字换算、英美度量衡实时换算、真实色板与指路方位，以及按音变家族分组的 60 个不规则动词。'
+            ? 'Everyday building blocks outside Macro→Micro clusters: live date & clock speaker, big-number converter, US/metric unit converter, color palette & street directions, and 90 irregular verbs by sound family.'
+            : '专门收纳日常高频封闭基础系统：日期时刻实时播报、专治“万/亿”的数字换算、英美度量衡实时换算、真实色板与指路方位，以及按音变家族分组的 90 个不规则动词。'
         }
       </p>
       <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:18px;">
@@ -152,7 +152,7 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
           🎨 ${isEn ? 'Colors & Directions' : '颜色与指路'}
         </button>
         <button class="toolkit-tab ${tool === 'irregular' ? 'active' : ''}" data-tool="irregular">
-          ⚡ ${isEn ? '60 Irregular Verbs' : '60 个不规则动词'}
+          ⚡ ${isEn ? '90 Irregular Verbs' : '90 个不规则动词'}
         </button>
       </div>
       <button class="btn-ghost ${getSpeechRate() < 0.85 ? 'auto-speak-btn active' : ''}" id="tk-rate-btn">
@@ -586,7 +586,7 @@ function renderIrregularPanel(container, data, isEn) {
     container.innerHTML = `
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">⚡ ${isEn ? `60 Irregular Verbs by Sound Pattern` : `60 个高频不规则动词（按 6 大音变家族记忆）`}</h2>
+          <h2 class="toy-panel-title">⚡ ${isEn ? `90 Irregular Verbs by Sound Pattern` : `60 个高频不规则动词（按 8 大音变家族记忆）`}</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
             <button class="btn-primary" id="toggle-drill-btn">
               ${drillMode ? (isEn ? '📋 Back to Full Grid' : '📋 返回家族词卡') : (isEn ? '🎯 Quick Blind Drill' : '🎯 开启盲测抽查')}
@@ -596,7 +596,7 @@ function renderIrregularPanel(container, data, isEn) {
 
         <div class="filter-bar" style="margin-top:12px;">
           <button class="filter-chip ${activeFamily === 'ALL' ? 'active' : ''}" data-fam="ALL">
-            ${isEn ? `All 6 Families (${allVerbs.length})` : `全部 6 大家族 (${allVerbs.length})`}
+            ${isEn ? `All 8 Families (${allVerbs.length})` : `全部 8 大家族 (${allVerbs.length})`}
           </button>
           ${families
             .map(

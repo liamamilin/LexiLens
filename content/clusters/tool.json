@@ -32,7 +32,12 @@
       "example": {
         "en": "He loves collecting clever travel gadgets that fit in a pocket.",
         "zh": "他热衷于收集能塞进口袋的精巧旅行小工具。"
-      }
+      },
+      "collocations": [
+        "kitchen gadget",
+        "clever gadget",
+        "pocket gadget"
+      ]
     },
     {
       "word": "apparatus",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The students assembled the optical apparatus on the lab bench.",
         "zh": "学生们在实验台上组装好了光学实验装置。"
-      }
+      },
+      "collocations": [
+        "lab apparatus",
+        "breathing apparatus",
+        "optical apparatus"
+      ]
     },
     {
       "word": "rig",
@@ -62,7 +72,12 @@
       "example": {
         "en": "She built a quiet dual-GPU rig for local model testing.",
         "zh": "她自己组装了一台安静的双显卡工作站用于本地模型测试。"
-      }
+      },
+      "collocations": [
+        "camera rig",
+        "gaming rig",
+        "custom rig"
+      ]
     }
   ],
   "links": {

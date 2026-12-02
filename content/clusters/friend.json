@@ -2,7 +2,10 @@
   "id": "friend",
   "category": "RU",
   "ru": "relationships",
-  "related_rus": ["society", "work"],
+  "related_rus": [
+    "society",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "friend",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He's more of a business acquaintance than a close friend.",
         "zh": "他更像是生意场上的点头之交，算不上密友。"
-      }
+      },
+      "collocations": [
+        "casual acquaintance",
+        "mutual acquaintance",
+        "nodding acquaintance"
+      ]
     },
     {
       "word": "ally",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Finding an ally in the engineering team made the launch much smoother.",
         "zh": "在工程团队里找到一位盟友，让这次发布顺利得多。"
-      }
+      },
+      "collocations": [
+        "close ally",
+        "natural ally",
+        "reliable ally"
+      ]
     },
     {
       "word": "confidant",
@@ -59,14 +72,33 @@
       "example": {
         "en": "Over the years, she became his closest advisor and confidant.",
         "zh": "这些年来，她成了他最信赖的顾问与知己。"
-      }
+      },
+      "collocations": [
+        "trusted confidant",
+        "close confidant",
+        "lifelong confidant"
+      ]
     }
   ],
   "links": {
-    "RU": ["trust", "conflict", "thought"],
-    "SD": ["meet", "support", "argue"],
-    "FW": ["rel-prep", "rel-who"],
-    "Others": ["no-worries", "yes"],
+    "RU": [
+      "trust",
+      "conflict",
+      "thought"
+    ],
+    "SD": [
+      "meet",
+      "support",
+      "argue"
+    ],
+    "FW": [
+      "rel-prep",
+      "rel-who"
+    ],
+    "Others": [
+      "no-worries",
+      "yes"
+    ],
     "notes_zh": "英文里人际距离分得很细：contact（联系人）→ acquaintance（点头之交）→ friend（朋友）→ confidant（知己）。"
   },
   "toy": {

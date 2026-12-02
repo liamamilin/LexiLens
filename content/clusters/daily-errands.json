@@ -1,0 +1,164 @@
+{
+  "id": "daily-errands",
+  "category": "RU",
+  "ru": "economy",
+  "related_rus": ["daily-life", "city", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "service",
+    "phonetic": "/ˈsɜːrvɪs/",
+    "zh": "售后与办事（大词 · 消费维权锚点）",
+    "en_gloss": "Everyday customer care — getting real help depends on four exact words: receipt, refund, warranty, and reschedule.",
+    "zh_gloss": "网购退货、电子产品维修、预约改时间时，光说 I need service 远远不够；掌握这 4 个高频硬核词，生活办事一路绿灯。",
+    "example": {
+      "en": "Good customer service makes fixing a billing mistake effortless.",
+      "zh": "靠谱的售后服务能让处理账单失误变得毫不费力。"
+    }
+  },
+  "micros": [
+    {
+      "word": "receipt",
+      "phonetic": "/rɪˈsiːt/",
+      "level": 2,
+      "zh": "购物小票 / 收据凭证（p 不发音！）",
+      "tag": "退换必备 · 读 /rɪˈsiːt/",
+      "en_gloss": "A printed or digital proof of purchase showing what you paid.",
+      "zh_gloss": "最容易读错的词之一：字母 **p 彻底静音**！买单后店员常问 Would you like your receipt?（要小票吗？）。",
+      "collocations": ["keep the receipt", "digital receipt", "proof of purchase"],
+      "when_to_use": "超市结账要小票、公司差旅报销凭证、门店退换货。",
+      "when_awkward": "把“做菜食谱”说成 receipt（食谱是 recipe /ˈresəpi/！）。",
+      "example": {
+        "en": "Keep the receipt in case the shoes don't fit comfortably.",
+        "zh": "留好购物小票，以防鞋子穿起来不合脚要退换。"
+      }
+    },
+    {
+      "word": "refund",
+      "phonetic": "/ˈriːfʌnd/",
+      "level": 2,
+      "zh": "退款（原路退回货款）",
+      "tag": "名动同形 · full refund 全额退款",
+      "en_gloss": "Money returned to a buyer when an item is defective, returned, or a service is canceled.",
+      "zh_gloss": "航班取消、包裹破损、扣错订阅费时最核心的维权词：ask for a full refund（申请全额退款）。",
+      "collocations": ["full refund", "issue a refund", "eligible for a refund"],
+      "when_to_use": "网购退货退款、酒店免费取消退款、误扣费申诉。",
+      "when_awkward": "只想换一个更大尺码（不退钱），那叫 exchange 而不是 refund。",
+      "example": {
+        "en": "The airline issued a full refund within three business days.",
+        "zh": "航空公司在三个工作日内办理了全额退款。"
+      }
+    },
+    {
+      "word": "warranty",
+      "phonetic": "/ˈwɒrənti/",
+      "level": 3,
+      "zh": "质保 / 保修期",
+      "tag": "电子与家电必备 · under warranty",
+      "en_gloss": "A written guarantee that a maker will repair or replace a faulty product within a set period.",
+      "zh_gloss": "电脑、耳机、家电出故障时先问一句 Is it still under warranty?（还在保修期内吗？）。",
+      "collocations": ["under warranty", "two-year warranty", "extended warranty"],
+      "when_to_use": "电子产品免费维修、买相机/家电核对保修年限。",
+      "when_awkward": "说水果买回家坏了问有没有 warranty（生鲜食品用 refund，不用 warranty）。",
+      "example": {
+        "en": "Luckily, the headphones were still under warranty, so the repair was free.",
+        "zh": "幸好耳机还在保修期内，所以这次维修完全免费。"
+      }
+    },
+    {
+      "word": "reschedule",
+      "phonetic": "/ˌriːˈskedʒuːl/",
+      "level": 2,
+      "zh": "改期 / 重新预约时间",
+      "tag": "高频办事动词 · 礼貌改约",
+      "en_gloss": "To move a planned appointment, delivery, or flight to a different date or time.",
+      "zh_gloss": "看牙医、装宽带、快递派送、改会议时间时最专业礼貌的词（Could we reschedule to Thursday?）。",
+      "collocations": ["reschedule an appointment", "reschedule a delivery", "free to reschedule"],
+      "when_to_use": "牙医/体检改时间、快递改派送日、商务会议改期。",
+      "when_awkward": "彻底取消且不再另约时间，用 cancel 而不是 reschedule。",
+      "example": {
+        "en": "Could we reschedule my dental checkup to next Wednesday afternoon?",
+        "zh": "请问可以把我的牙科检查改约到下周三下午吗？"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["price", "money", "company"],
+    "SD": ["buy", "borrow-lend", "work-email"],
+    "FW": ["econ-prep"],
+    "Others": ["on-the-house"],
+    "notes_zh": "日常消费办事四步：留凭证（receipt）→ 改预约（reschedule）→ 查保修（warranty）→ 退全款（refund）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，按消费售后流程依次聚焦「购物小票」「改约时间」「质保维修」与「全额退款」。",
+    "prompt_en": "Zoom through everyday errands — from 'receipt' and 'reschedule' to 'warranty' and 'refund'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "receipt",
+        "zh": "购物小票（交易凭证 · p 静音）",
+        "zoom": "0.5× 凭证起点",
+        "naturalness": "sharp",
+        "scene_zh": "结账留证、报销与退换货第一步",
+        "scene_en": "Proof of payment at checkout",
+        "sentence_en": "Could you email me a digital receipt for my expense report?",
+        "sentence_zh": "能把电子收据发我邮箱用于差旅报销吗？",
+        "insight_zh": "注意发音 /rɪˈsiːt/，p 不发音，也别和菜谱 recipe 混了。",
+        "insight_en": "Silent 'p' — proof of purchase, not a cooking recipe."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "reschedule",
+        "zh": "改期改约（调整时间）",
+        "zoom": "2× 时间调整",
+        "naturalness": "sharp",
+        "scene_zh": "预约看诊、快递配送、面试或航班改时间",
+        "scene_en": "Moving an existing booking to another slot",
+        "sentence_en": "I need to reschedule my parcel delivery for Saturday morning.",
+        "sentence_zh": "我需要把包裹派送时间改约到周六上午。",
+        "insight_zh": "比 cancel 更温和且建设性：不是取消，而是换个时间。",
+        "insight_en": "Moves a commitment without canceling it outright."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "warranty",
+        "zh": "质保维修（硬件保障）",
+        "zoom": "5× 质保权益",
+        "naturalness": "sharp",
+        "scene_zh": "电脑、手机、家电在质保期内免费维修换新",
+        "scene_en": "Manufacturer repair coverage period",
+        "sentence_en": "This espresso machine includes a two-year parts warranty.",
+        "sentence_zh": "这台意式咖啡机包含两年零部件质保。",
+        "insight_zh": "高频短语 under warranty = 在保修期内。",
+        "insight_en": "Key phrase: 'still under warranty'."
+      },
+      {
+        "level": 3,
+        "tier": "micro",
+        "word": "refund",
+        "zh": "全额退款（钱退回原账户）",
+        "zoom": "10× 退钱闭环",
+        "naturalness": "sharp",
+        "scene_zh": "商品瑕疵、重复扣费或行程取消后退回款项",
+        "scene_en": "Returning money back to the buyer",
+        "sentence_en": "Since the mug arrived cracked, the shop offered an instant refund.",
+        "sentence_zh": "因为马克杯寄到时裂了，店家立刻办理了退款。",
+        "insight_zh": "退钱叫 refund，只换货不退钱叫 exchange。",
+        "insight_en": "Money back = refund; swapping sizes = exchange."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你买了一年的蓝牙耳机左耳突然没声音了，想问客服“还在不在保修期内”，核心词是哪个？",
+        "scenario_en": "Scenario 1: Asking support whether your one-year-old earbuds are still covered for free repair.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！询问电子产品是否在保修期内，直接说 Is it still under warranty?",
+        "feedback_ok_en": "Spot on! Ask: 'Are they still under warranty?'",
+        "feedback_miss_zh": "再调调焦距：receipt 是购买小票，refund 是直接退钱。"
+      }
+    ]
+  }
+}
