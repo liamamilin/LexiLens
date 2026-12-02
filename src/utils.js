@@ -1,4 +1,5 @@
 const STORAGE_KEY = 'vocab_garden_mastered_v1';
+const RATE_KEY = 'vocab_garden_speech_rate_v1';
 
 export function getMasteredSet() {
   try {
@@ -36,13 +37,33 @@ export function markMastered(clusterId) {
   return set;
 }
 
+export function getSpeechRate() {
+  try {
+    const v = Number(localStorage.getItem(RATE_KEY));
+    if (v === 0.72 || v === 0.95) return v;
+  } catch {
+    // ignore
+  }
+  return 0.95;
+}
+
+export function toggleSpeechRate() {
+  const next = getSpeechRate() < 0.85 ? 0.95 : 0.72;
+  try {
+    localStorage.setItem(RATE_KEY, String(next));
+  } catch {
+    // ignore
+  }
+  return next;
+}
+
 export function speakEnglish(text) {
   if (!text || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
   try {
     window.speechSynthesis.cancel();
     const utter = new SpeechSynthesisUtterance(text);
     utter.lang = 'en-US';
-    utter.rate = 0.95;
+    utter.rate = getSpeechRate();
     window.speechSynthesis.speak(utter);
   } catch {
     // ignore speech errors

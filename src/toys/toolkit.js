@@ -1,4 +1,4 @@
-import { speakEnglish } from '../utils.js';
+import { speakEnglish, getSpeechRate, toggleSpeechRate } from '../utils.js';
 
 const MONTHS_EN = [
   'January', 'February', 'March', 'April', 'May', 'June',
@@ -137,7 +137,8 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
             : '专门收纳日常高频封闭基础系统：日期时刻实时播报、专治“万/亿”的数字换算、英美度量衡实时换算、真实色板与指路方位，以及按音变家族分组的 60 个不规则动词。'
         }
       </p>
-      <div class="toolkit-tabs">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:18px;">
+      <div class="toolkit-tabs" style="margin-top:0;">
         <button class="toolkit-tab ${tool === 'dates' ? 'active' : ''}" data-tool="dates">
           📅 ${isEn ? 'Dates & Time' : '日期与时间'}
         </button>
@@ -154,6 +155,10 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
           ⚡ ${isEn ? '60 Irregular Verbs' : '60 个不规则动词'}
         </button>
       </div>
+      <button class="btn-ghost ${getSpeechRate() < 0.85 ? 'auto-speak-btn active' : ''}" id="tk-rate-btn">
+        ${getSpeechRate() < 0.85 ? (isEn ? '🐢 0.7× Slow' : '🐢 0.7× 慢速') : (isEn ? '🐇 Normal' : '🐇 正常语速')}
+      </button>
+      </div>
     </section>
 
     <div id="toolkit-body"></div>
@@ -161,6 +166,10 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
 
   root.querySelectorAll('[data-tool]').forEach((btn) => {
     btn.addEventListener('click', () => onChangeTool(btn.dataset.tool));
+  });
+  root.querySelector('#tk-rate-btn')?.addEventListener('click', () => {
+    toggleSpeechRate();
+    renderToolkit(root, toolkitData, langMode, tool, onChangeTool);
   });
 
   const body = root.querySelector('#toolkit-body');
@@ -182,6 +191,8 @@ function renderDatesPanel(container, data, isEn) {
   let quizFeedback = '';
 
   function paint() {
+    const maxDay = new Date(year, month, 0).getDate();
+    if (day > maxDay) day = maxDay;
     const dt = new Date(year, month - 1, day);
     const weekdayIdx = dt.getDay();
     const usDate = `${DAYS_EN[weekdayIdx]}, ${MONTHS_EN[month - 1]} ${ORDINALS_1_31[day]}, ${yearToSpoken(year)}`;
@@ -226,7 +237,7 @@ function renderDatesPanel(container, data, isEn) {
               </label>
               <label>${isEn ? 'Day' : '日期'}
                 <select id="tk-day" class="tk-input">
-                  ${Array.from({ length: 31 }, (_, i) => `<option value="${i + 1}" ${day === i + 1 ? 'selected' : ''}>${i + 1}</option>`).join('')}
+                  ${Array.from({ length: maxDay }, (_, i) => `<option value="${i + 1}" ${day === i + 1 ? 'selected' : ''}>${i + 1}</option>`).join('')}
                 </select>
               </label>
             </div>
@@ -746,87 +757,103 @@ function renderIrregularPanel(container, data, isEn) {
 
 function renderUnitsPanel(container, data, isEn) {
   let mode = 'temp'; // 'temp' | 'dist' | 'weight' | 'vol' | 'height'
+  let dir = 'us2m'; // 'us2m' | 'm2us'
   let val = 72;
+  let quizIdx = 0;
+  let quizFb = '';
+
+  const UNIT_QUIZ = [
+    {
+      q_zh: '美国天气预报说今天 72°F，最接近哪种体感？',
+      q_en: 'The forecast says 72°F today. What does it feel like?',
+      opts: ['0°C 结冰', '22°C 舒适室温', '37°C 酷暑'],
+      ans: '22°C 舒适室温',
+      tip_zh: '32°F 是冰点 0°C，72°F 约等于 22°C 舒适室温。',
+    },
+    {
+      q_zh: '在咖啡馆点了一杯 16 fl oz 的冰拿铁，大概是多少毫升？',
+      q_en: 'A 16 fl oz iced latte is roughly how many milliliters?',
+      opts: ['240 ml', '473 ml', '950 ml'],
+      ans: '473 ml',
+      tip_zh: '1 fl oz ≈ 29.6 ml，16 oz 正好是常见中杯 473 ml。',
+    },
+    {
+      q_zh: '介绍朋友身高 6 feet tall (6\'0")，换算成公制大约多高？',
+      q_en: 'Someone who is 6 feet tall (6\'0") is roughly how tall in cm?',
+      opts: ['165 cm', '183 cm', '198 cm'],
+      ans: '183 cm',
+      tip_zh: '1 foot = 30.48 cm，6 feet ≈ 183 cm。',
+    },
+  ];
 
   const MODES = {
     temp: {
       label_zh: '🌡️ 温度 (°F ↔ °C)',
       label_en: '🌡️ Temp (°F ↔ °C)',
-      unitIn: '°F',
-      unitOut: '°C',
-      min: -20,
-      max: 110,
-      step: 1,
-      def: 72,
-      convert: (v) => ((v - 32) * 5) / 9,
-      speak: (v) => `${v} degrees Fahrenheit`,
-      presets: [32, 50, 72, 86, 98.6],
+      us2m: { unitIn: '°F', unitOut: '°C', min: -20, max: 110, def: 72, presets: [32, 50, 72, 86, 98.6], convert: (v) => `${(((v - 32) * 5) / 9).toFixed(1).replace(/\.0$/, '')} °C`, speak: (v) => `${v} degrees Fahrenheit` },
+      m2us: { unitIn: '°C', unitOut: '°F', min: -20, max: 45, def: 22, presets: [0, 10, 22, 30, 37], convert: (v) => `${((v * 9) / 5 + 32).toFixed(1).replace(/\.0$/, '')} °F`, speak: (v) => `${((v * 9) / 5 + 32).toFixed(0)} degrees Fahrenheit` },
     },
     dist: {
       label_zh: '🛣️ 距离 (miles ↔ km)',
       label_en: '🛣️ Distance (miles ↔ km)',
-      unitIn: 'miles',
-      unitOut: 'km',
-      min: 1,
-      max: 100,
-      step: 1,
-      def: 60,
-      convert: (v) => v * 1.60934,
-      speak: (v) => `${v} ${v === 1 ? 'mile' : 'miles'}`,
-      presets: [1, 5, 10, 30, 60],
+      us2m: { unitIn: 'miles', unitOut: 'km', min: 1, max: 100, def: 60, presets: [1, 5, 10, 30, 60], convert: (v) => `${(v * 1.60934).toFixed(1).replace(/\.0$/, '')} km`, speak: (v) => `${v} ${v === 1 ? 'mile' : 'miles'}` },
+      m2us: { unitIn: 'km', unitOut: 'miles', min: 1, max: 150, def: 10, presets: [1, 5, 10, 50, 100], convert: (v) => `${(v / 1.60934).toFixed(1).replace(/\.0$/, '')} miles`, speak: (v) => `${(v / 1.60934).toFixed(1)} miles` },
     },
     weight: {
       label_zh: '⚖️ 重量 (lb ↔ kg)',
       label_en: '⚖️ Weight (lb ↔ kg)',
-      unitIn: 'lb',
-      unitOut: 'kg',
-      min: 1,
-      max: 250,
-      step: 1,
-      def: 10,
-      convert: (v) => v * 0.453592,
-      speak: (v) => `${v} ${v === 1 ? 'pound' : 'pounds'}`,
-      presets: [1, 5, 10, 50, 150],
+      us2m: { unitIn: 'lb', unitOut: 'kg', min: 1, max: 250, def: 10, presets: [1, 5, 10, 50, 150], convert: (v) => `${(v * 0.453592).toFixed(1).replace(/\.0$/, '')} kg`, speak: (v) => `${v} ${v === 1 ? 'pound' : 'pounds'}` },
+      m2us: { unitIn: 'kg', unitOut: 'lb', min: 1, max: 120, def: 65, presets: [1, 5, 20, 65, 80], convert: (v) => `${(v / 0.453592).toFixed(1).replace(/\.0$/, '')} lb`, speak: (v) => `${(v / 0.453592).toFixed(0)} pounds` },
     },
     vol: {
       label_zh: '☕ 容量 (fl oz ↔ ml)',
       label_en: '☕ Volume (fl oz ↔ ml)',
-      unitIn: 'fl oz',
-      unitOut: 'ml',
-      min: 1,
-      max: 64,
-      step: 1,
-      def: 16,
-      convert: (v) => v * 29.5735,
-      speak: (v) => `${v} fluid ounces`,
-      presets: [8, 12, 16, 20, 32],
+      us2m: { unitIn: 'fl oz', unitOut: 'ml', min: 1, max: 64, def: 16, presets: [8, 12, 16, 20, 32], convert: (v) => `${Math.round(v * 29.5735)} ml`, speak: (v) => `${v} fluid ounces` },
+      m2us: { unitIn: 'ml', unitOut: 'fl oz', min: 50, max: 1500, def: 500, presets: [250, 350, 500, 750, 1000], convert: (v) => `${(v / 29.5735).toFixed(1).replace(/\.0$/, '')} fl oz`, speak: (v) => `${(v / 29.5735).toFixed(0)} fluid ounces` },
     },
     height: {
-      label_zh: '📏 长度 (inches ↔ cm)',
-      label_en: '📏 Length (inches ↔ cm)',
-      unitIn: 'in',
-      unitOut: 'cm',
-      min: 1,
-      max: 84,
-      step: 1,
-      def: 14,
-      convert: (v) => v * 2.54,
-      speak: (v) => `${v} ${v === 1 ? 'inch' : 'inches'}`,
-      presets: [1, 6, 12, 14, 72],
+      label_zh: '📏 身高/长度 (in ↔ cm)',
+      label_en: '📏 Height/Length (in ↔ cm)',
+      us2m: { unitIn: 'in', unitOut: 'cm', min: 1, max: 84, def: 70, presets: [1, 12, 14, 66, 72], convert: (v) => `${(v * 2.54).toFixed(1).replace(/\.0$/, '')} cm`, speak: (v) => `${v} ${v === 1 ? 'inch' : 'inches'}` },
+      m2us: {
+        unitIn: 'cm',
+        unitOut: 'ft / in',
+        min: 10,
+        max: 210,
+        def: 175,
+        presets: [30, 100, 165, 175, 185],
+        convert: (v) => {
+          const totalIn = v / 2.54;
+          const ft = Math.floor(totalIn / 12);
+          const remIn = Math.round(totalIn % 12);
+          const adjFt = remIn === 12 ? ft + 1 : ft;
+          const adjIn = remIn === 12 ? 0 : remIn;
+          return `${adjFt}'${adjIn}" (${totalIn.toFixed(1)} in)`;
+        },
+        speak: (v) => {
+          const totalIn = Math.round(v / 2.54);
+          const ft = Math.floor(totalIn / 12);
+          const remIn = totalIn % 12;
+          return ft > 0 ? `${ft} feet ${remIn}` : `${remIn} inches`;
+        },
+      },
     },
   };
 
   function paint() {
-    const cfg = MODES[mode];
-    const out = cfg.convert(val);
-    const outStr = Number.isInteger(out) ? String(out) : out.toFixed(1).replace(/\.0$/, '');
+    const cfg = MODES[mode][dir];
+    const outStr = cfg.convert(val);
     const spoken = cfg.speak(val);
     const benchmarks = data?.benchmarks || [];
+    const q = UNIT_QUIZ[quizIdx];
 
     container.innerHTML = `
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">📏 ${isEn ? 'Interactive US ↔ Metric Converter' : '英美度量衡与温度实时换算器'}</h2>
+          <h2 class="toy-panel-title">📏 ${isEn ? 'Bidirectional US ↔ Metric Converter' : '英美度量衡与温度双向实时换算器'}</h2>
+          <button class="btn-primary" id="tk-swap-dir">
+            ⇄ ${dir === 'us2m' ? (isEn ? 'Switch to Metric → US' : '切换为 公制 → 英美') : (isEn ? 'Switch to US → Metric' : '切换为 英美 → 公制')}
+          </button>
         </div>
         <div class="scenario-tabs" style="margin-top:10px;">
           ${Object.entries(MODES)
@@ -842,7 +869,7 @@ function renderUnitsPanel(container, data, isEn) {
 
         <div class="toolkit-box">
           <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:12px;">
-            <input type="range" id="tk-unit-range" class="zoom-slider" style="flex:1; min-width:180px;" min="${cfg.min}" max="${cfg.max}" step="${cfg.step}" value="${val}" />
+            <input type="range" id="tk-unit-range" class="zoom-slider" style="flex:1; min-width:180px;" min="${cfg.min}" max="${cfg.max}" step="1" value="${val}" />
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
               ${cfg.presets
                 .map((p) => `<button class="btn-ghost ${val === p ? 'auto-speak-btn active' : ''}" data-upreset="${p}">${p} ${cfg.unitIn}</button>`)
@@ -852,17 +879,29 @@ function renderUnitsPanel(container, data, isEn) {
 
           <div class="toolkit-two-col">
             <div class="toolkit-box" style="background:var(--surface);">
-              <span class="badge badge-RU">${isEn ? 'US / Imperial' : '英美常用单位'}</span>
+              <span class="badge badge-RU">${dir === 'us2m' ? (isEn ? 'US / Imperial Input' : '英美输入值') : (isEn ? 'Metric Input' : '公制输入值')}</span>
               <div class="tk-big-figure">${val} ${cfg.unitIn}</div>
+            </div>
+            <div class="toolkit-box" style="background:var(--surface);">
+              <span class="badge badge-SD">${dir === 'us2m' ? (isEn ? 'Metric Equivalent' : '公制换算结果') : (isEn ? 'US / Imperial Result' : '英美换算结果')}</span>
+              <div class="tk-big-figure">${outStr}</div>
               <div class="tk-readout-row" style="margin-top:6px;">
                 <strong>${spoken}</strong>
                 <button class="speak-btn" data-speak="${escAttr(spoken)}">🔊</button>
               </div>
             </div>
-            <div class="toolkit-box" style="background:var(--surface);">
-              <span class="badge badge-SD">${isEn ? 'Metric Equivalent' : '公制换算结果'}</span>
-              <div class="tk-big-figure">${outStr} ${cfg.unitOut}</div>
-            </div>
+          </div>
+        </div>
+
+        <div class="challenge-box">
+          <div class="challenge-head">
+            <span>⚡ ${isEn ? `Quick Check (${quizIdx + 1}/${UNIT_QUIZ.length})` : `生活体感快测 (${quizIdx + 1}/${UNIT_QUIZ.length})`}</span>
+            <button class="btn-ghost" id="next-unit-quiz">${isEn ? 'Next →' : '换一题 →'}</button>
+          </div>
+          <div style="font-size:15.5px; font-weight:700; margin-bottom:8px;">${isEn ? q.q_en : q.q_zh}</div>
+          <div class="challenge-actions">
+            ${q.opts.map((o) => `<button class="btn-ghost" data-uquiz="${escAttr(o)}">${o}</button>`).join('')}
+            ${quizFb ? `<span class="challenge-feedback ${quizFb.startsWith('✓') ? 'ok' : 'miss'}">${quizFb}</span>` : ''}
           </div>
         </div>
       </section>
@@ -893,10 +932,15 @@ function renderUnitsPanel(container, data, isEn) {
       </section>
     `;
 
+    container.querySelector('#tk-swap-dir')?.addEventListener('click', () => {
+      dir = dir === 'us2m' ? 'm2us' : 'us2m';
+      val = MODES[mode][dir].def;
+      paint();
+    });
     container.querySelectorAll('[data-umode]').forEach((btn) => {
       btn.addEventListener('click', () => {
         mode = btn.dataset.umode;
-        val = MODES[mode].def;
+        val = MODES[mode][dir].def;
         paint();
       });
     });
@@ -910,6 +954,19 @@ function renderUnitsPanel(container, data, isEn) {
         paint();
       });
     });
+    container.querySelectorAll('[data-uquiz]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        quizFb = btn.dataset.uquiz === q.ans
+          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
+          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        paint();
+      });
+    });
+    container.querySelector('#next-unit-quiz')?.addEventListener('click', () => {
+      quizIdx = (quizIdx + 1) % UNIT_QUIZ.length;
+      quizFb = '';
+      paint();
+    });
     bindSpeakButtons(container);
   }
 
@@ -919,71 +976,134 @@ function renderUnitsPanel(container, data, isEn) {
 function renderColorsPanel(container, data, isEn) {
   const colors = data?.colors || [];
   const directions = data?.directions || [];
+  let quizIdx = 0;
+  let quizFb = '';
 
-  container.innerHTML = `
-    <section class="toy-panel">
-      <div class="toy-panel-head">
-        <h2 class="toy-panel-title">🎨 ${isEn ? 'Color Palette & Tone Words (Tap to Hear)' : '高级色板与质感词（比 red / blue 更地道的 12 个词）'}</h2>
-      </div>
-      <div class="micro-grid">
-        ${colors
-          .map(
-            (c) => `
-          <div class="micro-card">
-            <div class="micro-head">
-              <div style="display:flex; align-items:center; gap:8px;">
-                <span class="color-swatch" style="background:${c.hex};"></span>
-                <span class="micro-word">${c.word}</span>
-                <button class="speak-btn" data-speak="${escAttr(c.word)}">🔊</button>
-              </div>
-              <span class="badge badge-stage">${c.family}</span>
-            </div>
-            ${isEn ? '' : `<div class="micro-meta">${c.zh} · ${c.tag}</div>`}
-            <div class="micro-example">
-              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                <span>${c.example_en}</span>
-                <button class="speak-btn" data-speak="${escAttr(c.example_en)}">🔊</button>
-              </div>
-              ${isEn ? '' : `<div class="section-sub" style="margin-top:2px;">${c.example_zh}</div>`}
-            </div>
-          </div>
-        `
-          )
-          .join('')}
-      </div>
-    </section>
+  const CD_QUIZ = [
+    {
+      q_zh: '你想夸一个网页配色“低饱和、柔和耐看、不刺眼”，选哪个词？',
+      q_en: 'Which word describes soft, low-saturation, understated tones?',
+      opts: ['vivid', 'muted', 'crimson'],
+      ans: 'muted',
+      tip_zh: 'muted 专指低饱和、克制柔和的高级色调。',
+    },
+    {
+      q_zh: '告诉朋友“书店就在邮局马路正对面”，选哪个指路短语？',
+      q_en: 'How do you say the bookshop is directly facing the post office across the street?',
+      opts: ['across from', 'just past', 'two blocks down'],
+      ans: 'across from',
+      tip_zh: 'across from 精准表示“隔街正对面”。',
+    },
+    {
+      q_zh: '你想买一件“比纯黑柔和一点的深石墨灰”毛衣，英文怎么说？',
+      q_en: 'Which color is a soft, deep dark gray gentler than pure black?',
+      opts: ['beige', 'charcoal', 'ivory'],
+      ans: 'charcoal',
+      tip_zh: 'charcoal（炭灰）是穿搭与设计里最常用的柔和深灰。',
+    },
+    {
+      q_zh: '给路人指路说“顺着往前走两个街区就在右手边”，用哪个短语？',
+      q_en: 'How do you say "continue forward for two city blocks"?',
+      opts: ['on the corner of', 'two blocks down', 'turn left'],
+      ans: 'two blocks down',
+      tip_zh: 'two blocks down 是北美街头指路超高频地道表达。',
+    },
+  ];
 
-    <section class="toy-panel">
-      <div class="toy-panel-head">
-        <h2 class="toy-panel-title">🗺️ ${isEn ? 'Street Directions & Orientation' : '问路与方位核心短语（点击即读）'}</h2>
-      </div>
-      <div class="micro-grid">
-        ${directions
-          .map(
-            (d) => `
-          <div class="micro-card">
-            <div class="micro-head">
-              <span class="micro-word" style="font-size:17px;">${d.phrase}</span>
-              <button class="speak-btn" data-speak="${escAttr(d.phrase)}">🔊</button>
-            </div>
-            ${isEn ? '' : `<div class="micro-meta">${d.zh}</div>`}
-            <div class="micro-example">
-              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                <span>${d.example_en}</span>
-                <button class="speak-btn" data-speak="${escAttr(d.example_en)}">🔊</button>
+  function paint() {
+    const q = CD_QUIZ[quizIdx];
+    container.innerHTML = `
+      <section class="toy-panel">
+        <div class="toy-panel-head">
+          <h2 class="toy-panel-title">🎨 ${isEn ? 'Color Palette & Tone Words (Tap to Hear)' : '高级色板与质感词（比 red / blue 更地道的 12 个词）'}</h2>
+        </div>
+        <div class="micro-grid">
+          ${colors
+            .map(
+              (c) => `
+            <div class="micro-card">
+              <div class="micro-head">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="color-swatch" style="background:${c.hex};"></span>
+                  <span class="micro-word">${c.word}</span>
+                  <button class="speak-btn" data-speak="${escAttr(c.word)}">🔊</button>
+                </div>
+                <span class="badge badge-stage">${c.family}</span>
               </div>
-              ${isEn ? '' : `<div class="section-sub" style="margin-top:2px;">${d.example_zh}</div>`}
+              ${isEn ? '' : `<div class="micro-meta">${c.zh} · ${c.tag}</div>`}
+              <div class="micro-example">
+                <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                  <span>${c.example_en}</span>
+                  <button class="speak-btn" data-speak="${escAttr(c.example_en)}">🔊</button>
+                </div>
+                ${isEn ? '' : `<div class="section-sub" style="margin-top:2px;">${c.example_zh}</div>`}
+              </div>
             </div>
+          `
+            )
+            .join('')}
+        </div>
+      </section>
+
+      <section class="toy-panel">
+        <div class="toy-panel-head">
+          <h2 class="toy-panel-title">🗺️ ${isEn ? 'Street Directions & Orientation' : '问路与方位核心短语（点击即读）'}</h2>
+        </div>
+        <div class="micro-grid">
+          ${directions
+            .map(
+              (d) => `
+            <div class="micro-card">
+              <div class="micro-head">
+                <span class="micro-word" style="font-size:17px;">${d.phrase}</span>
+                <button class="speak-btn" data-speak="${escAttr(d.phrase)}">🔊</button>
+              </div>
+              ${isEn ? '' : `<div class="micro-meta">${d.zh}</div>`}
+              <div class="micro-example">
+                <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                  <span>${d.example_en}</span>
+                  <button class="speak-btn" data-speak="${escAttr(d.example_en)}">🔊</button>
+                </div>
+                ${isEn ? '' : `<div class="section-sub" style="margin-top:2px;">${d.example_zh}</div>`}
+              </div>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+
+        <div class="challenge-box">
+          <div class="challenge-head">
+            <span>⚡ ${isEn ? `Quick Check (${quizIdx + 1}/${CD_QUIZ.length})` : `配色与指路快测 (${quizIdx + 1}/${CD_QUIZ.length})`}</span>
+            <button class="btn-ghost" id="next-cd-quiz">${isEn ? 'Next →' : '换一题 →'}</button>
           </div>
-        `
-          )
-          .join('')}
-      </div>
-    </section>
-  `;
-  bindSpeakButtons(container);
+          <div style="font-size:15.5px; font-weight:700; margin-bottom:8px;">${isEn ? q.q_en : q.q_zh}</div>
+          <div class="challenge-actions">
+            ${q.opts.map((o) => `<button class="btn-ghost" data-cdquiz="${escAttr(o)}">${o}</button>`).join('')}
+            ${quizFb ? `<span class="challenge-feedback ${quizFb.startsWith('✓') ? 'ok' : 'miss'}">${quizFb}</span>` : ''}
+          </div>
+        </div>
+      </section>
+    `;
+
+    container.querySelectorAll('[data-cdquiz]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        quizFb = btn.dataset.cdquiz === q.ans
+          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
+          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        paint();
+      });
+    });
+    container.querySelector('#next-cd-quiz')?.addEventListener('click', () => {
+      quizIdx = (quizIdx + 1) % CD_QUIZ.length;
+      quizFb = '';
+      paint();
+    });
+    bindSpeakButtons(container);
+  }
+
+  paint();
 }
-
 function bindSpeakButtons(root) {
   root.querySelectorAll('[data-speak]').forEach((btn) => {
     btn.addEventListener('click', (e) => {

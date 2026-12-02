@@ -3,7 +3,7 @@ import { renderDirectionCompass } from './toys/directionCompass.js';
 import { renderLogicSwitch } from './toys/logicSwitch.js';
 import { renderContextMixer } from './toys/contextMixer.js';
 import { renderToolkit } from './toys/toolkit.js';
-import { getMasteredSet, toggleMastered, speakEnglish } from './utils.js';
+import { getMasteredSet, toggleMastered, markMastered, speakEnglish, getSpeechRate, toggleSpeechRate } from './utils.js';
 
 const state = {
   taxonomy: null,
@@ -105,13 +105,26 @@ async function loadData() {
     });
   });
 
-  const clusterPromises = state.manifest.clusters.map(async (item) => {
-    const res = await fetch(`./content/clusters/${item.file}`);
-    if (!res.ok) throw new Error(`Failed to load cluster ${item.file}`);
-    return res.json();
-  });
+  let loadedFromBundle = false;
+  try {
+    const bundleRes = await fetch('./content/bundle.json');
+    if (bundleRes.ok) {
+      const bundle = await bundleRes.json();
+      if (Array.isArray(bundle.clusters) && bundle.clusters.length > 0) {
+        state.clusters = bundle.clusters;
+        loadedFromBundle = true;
+      }
+    }
+  } catch (_) {}
 
-  state.clusters = await Promise.all(clusterPromises);
+  if (!loadedFromBundle) {
+    const clusterPromises = state.manifest.clusters.map(async (item) => {
+      const res = await fetch(`./content/clusters/${item.file}`);
+      if (!res.ok) throw new Error(`Failed to load cluster ${item.file}`);
+      return res.json();
+    });
+    state.clusters = await Promise.all(clusterPromises);
+  }
   state.clusters.forEach((c) => state.clusterMap.set(c.id, c));
   updateTopStats();
 }
@@ -264,7 +277,7 @@ function renderClusterCard(c) {
 
 function renderPlayground(root) {
   const isEn = state.langMode === 'en';
-  const featuredIds = ['fish', 'walk', 'but', 'yes', 'thought', 'increase', 'if', 'well'];
+  const featuredIds = ['fish', 'walk', 'get-phrasal', 'apologize', 'but', 'yes', 'thought', 'increase'];
   const featured = featuredIds.map((id) => state.clusterMap.get(id)).filter(Boolean);
 
   root.innerHTML = `
@@ -545,6 +558,40 @@ function renderRuMap(root) {
       .join('')}
   `;
 
+  const crossRuClusters = state.clusters.filter((c) => c.ru === 'cross-ru');
+  if (crossRuClusters.length > 0) {
+    const crossSec = document.createElement('section');
+    crossSec.className = 'ring-section';
+    crossSec.innerHTML = `
+      <div class="ring-header">
+        <div class="ring-title-wrap">
+          <span class="ring-num" style="background:#111827;">∞</span>
+          <h3 class="ring-title">${isEn ? 'Cross-RU Universal Hubs & Phrasal Verbs' : '跨领域通用枢纽与万能动词短语（Cross-RU）'}</h3>
+        </div>
+        <span class="ring-desc">${isEn ? `${crossRuClusters.length} clusters used across all 5 rings` : `贯穿全部 5 大圈层的 ${crossRuClusters.length} 个高频骨架与动词短语`}</span>
+      </div>
+      <div class="ru-grid">
+        ${crossRuClusters
+          .map((c) => {
+            const done = state.mastered.has(c.id);
+            return `
+            <button class="ru-tile has-content" data-open-cluster="${c.id}">
+              <div class="ru-tile-top">
+                <span class="ru-tile-zh">${c.macro.word}</span>
+                <span class="ru-count">${done ? '✓' : c.category}</span>
+              </div>
+              <span class="ru-tile-en">${c.id}</span>
+              <span class="ru-tile-hint">${(c.micros || []).slice(0, 3).map((m) => m.word).join(' / ')}</span>
+            </button>
+          `;
+          })
+          .join('')}
+      </div>
+    `;
+    root.appendChild(crossSec);
+    bindClusterOpeners(crossSec, null);
+  }
+
   root.querySelectorAll('[data-open-ru]').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.filterRu = btn.dataset.openRu;
@@ -768,6 +815,9 @@ function renderClusterStudio(root) {
         <span class="badge badge-${c.category}">${c.category}</span>
         <span class="badge badge-stage">${isEn ? stage.en : stage.zh}</span>
         <span class="badge badge-micro">RU: ${ruLabel}</span>
+        <button class="btn-ghost ${getSpeechRate() < 0.85 ? 'auto-speak-btn active' : ''}" id="toggle-rate-btn">
+          ${getSpeechRate() < 0.85 ? (isEn ? '🐢 0.7× Slow' : '🐢 0.7× 慢速') : (isEn ? '🐇 Normal' : '🐇 正常语速')}
+        </button>
         <button class="btn-ghost auto-speak-btn ${state.autoSpeak ? 'active' : ''}" id="toggle-autospeak-btn">
           ${state.autoSpeak ? (isEn ? '🔊 Auto-Speak: ON' : '🔊 切换即读：开') : (isEn ? '🔇 Auto-Speak: OFF' : '🔇 切换即读：关')}
         </button>
@@ -866,6 +916,30 @@ function renderClusterStudio(root) {
     `
         : ''
     }
+
+    <section class="studio-footer-bar">
+      <div class="section-sub">
+        ${
+          isMastered
+            ? isEn
+              ? '✓ You have mastered this cluster.'
+              : '✓ 本关已标记为玩懂，随时可重温。'
+            : isEn
+            ? 'Finished playing this toy? Mark it done and keep going.'
+            : '玩透这一关了？直接打卡并继续下一关，不用滚回顶部。'
+        }
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        ${
+          nextInSeriesId
+            ? `<button class="btn-primary" id="footer-done-next-btn">${isEn ? `✓ Mark Done & Next (${idxInSeries + 2}/${seriesIds.length}) →` : `✓ 玩懂了 · 下一关 (${idxInSeries + 2}/${seriesIds.length}) →`}</button>`
+            : activeSeries && idxInSeries === seriesIds.length - 1
+            ? `<button class="btn-primary" id="footer-done-finish-btn">${isEn ? '🎉 Mark Done & Finish Track' : '🎉 打卡通关 · 查看系列进度'}</button>`
+            : `<button class="btn-ghost" id="footer-done-btn">${isMastered ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? '✓ Mark as Mastered' : '✓ 标记为已玩懂')}</button>
+               <button class="btn-primary" id="footer-random-next-btn">${isEn ? '🎲 Next Random Cluster →' : '🎲 随机下一关 →'}</button>`
+        }
+      </div>
+    </section>
   `;
 
   const toyOpts = {
@@ -894,9 +968,41 @@ function renderClusterStudio(root) {
   root.querySelector('#finish-series-btn')?.addEventListener('click', () => {
     if (activeSeries) navigate('series-detail', activeSeries.id);
   });
+  root.querySelector('#toggle-rate-btn')?.addEventListener('click', () => {
+    toggleSpeechRate();
+    renderClusterStudio(root);
+  });
   root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', () => {
     state.autoSpeak = !state.autoSpeak;
     renderClusterStudio(root);
+  });
+  root.querySelector('#footer-done-next-btn')?.addEventListener('click', () => {
+    markMastered(c.id);
+    state.mastered.add(c.id);
+    updateTopStats();
+    if (nextInSeriesId) navigate('cluster', nextInSeriesId);
+  });
+  root.querySelector('#footer-done-finish-btn')?.addEventListener('click', () => {
+    markMastered(c.id);
+    state.mastered.add(c.id);
+    updateTopStats();
+    if (activeSeries) navigate('series-detail', activeSeries.id);
+  });
+  root.querySelector('#footer-done-btn')?.addEventListener('click', () => {
+    const nowDone = toggleMastered(c.id);
+    if (nowDone) state.mastered.add(c.id);
+    else state.mastered.delete(c.id);
+    updateTopStats();
+    renderClusterStudio(root);
+  });
+  root.querySelector('#footer-random-next-btn')?.addEventListener('click', () => {
+    markMastered(c.id);
+    state.mastered.add(c.id);
+    updateTopStats();
+    const pool = state.clusters.filter((item) => !state.mastered.has(item.id));
+    const list = pool.length > 0 ? pool : state.clusters;
+    const pick = list[Math.floor(Math.random() * list.length)];
+    if (pick) navigate('cluster', pick.id);
   });
   root.querySelector('#toggle-mastery-btn')?.addEventListener('click', () => {
     const nowDone = toggleMastered(c.id);

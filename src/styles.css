@@ -1635,6 +1635,20 @@ button, input {
   flex-shrink: 0;
 }
 
+.studio-footer-bar {
+  margin-top: 22px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-sm);
+}
+
 /* Footer */
 .footer {
   border-top: 1px solid var(--border);
@@ -1691,5 +1705,13 @@ button, input {
   }
   .search-input:focus {
     width: 165px;
+  }
+}
+
+@media (max-width: 520px) {
+  .nav-tab {
+    flex: 0 0 auto;
+    padding: 6px 10px;
+    font-size: 12px;
   }
 }

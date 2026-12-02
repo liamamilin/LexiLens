@@ -22,6 +22,7 @@ SERIES_PATH = ROOT / "content" / "series.json"
 TOOLKIT_PATH = ROOT / "content" / "toolkit.json"
 CLUSTERS_DIR = ROOT / "content" / "clusters"
 MANIFEST_PATH = ROOT / "content" / "manifest.json"
+BUNDLE_PATH = ROOT / "content" / "bundle.json"
 
 VALID_CATEGORIES = {"RU", "SD", "FW", "Others"}
 VALID_STATUSES = {"seed", "sprout", "evergreen"}
@@ -241,7 +242,15 @@ def main() -> int:
         "clusters": entries,
     }
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"OK: Deep-validated {len(entries)} clusters across {len(valid_rus) - 1} RUs, {total_series} series & {total_irregular_verbs} irregular verbs -> {MANIFEST_PATH}")
+    ordered_clusters = [parsed[e["id"]][1] for e in entries if e["id"] in parsed]
+    bundle = {
+        "version": taxonomy.get("version", "1.0"),
+        "total_clusters": len(ordered_clusters),
+        "clusters": ordered_clusters,
+    }
+    BUNDLE_PATH.write_text(json.dumps(bundle, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    bundle_kb = BUNDLE_PATH.stat().st_size / 1024
+    print(f"OK: Deep-validated {len(entries)} clusters across {len(valid_rus) - 1} RUs, {total_series} series & {total_irregular_verbs} irregular verbs -> manifest.json + bundle.json ({bundle_kb:.1f} KB)")
     return 0
 
 
