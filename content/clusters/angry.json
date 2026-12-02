@@ -2,7 +2,10 @@
   "id": "angry",
   "category": "SD",
   "ru": "psychology",
-  "related_rus": ["relationships", "body"],
+  "related_rus": [
+    "relationships",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "angry",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She felt mildly annoyed when the app asked her to log in a fourth time.",
         "zh": "应用第四次弹出登录框时，她有点烦躁了。"
-      }
+      },
+      "collocations": [
+        "mildly annoyed",
+        "get annoyed at",
+        "annoyed expression"
+      ]
     },
     {
       "word": "frustrated",
@@ -44,7 +52,12 @@
       "example": {
         "en": "He got frustrated after chasing the same layout bug all morning.",
         "zh": "追着同一个布局 bug 查了一整个上午，他挫败烦躁极了。"
-      }
+      },
+      "collocations": [
+        "feel frustrated",
+        "frustrated with",
+        "deeply frustrated"
+      ]
     },
     {
       "word": "bitter",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Try not to grow bitter over a single unfair review.",
         "zh": "尽量别因为一次不公平的评价就耿耿于怀。"
-      }
+      },
+      "collocations": [
+        "bitter argument",
+        "grow bitter",
+        "bitter regret"
+      ]
     },
     {
       "word": "furious",
@@ -74,14 +92,33 @@
       "example": {
         "en": "Customers were furious after discovering the hidden cancellation fee.",
         "zh": "发现隐藏的取消费用后，顾客们气炸了。"
-      }
+      },
+      "collocations": [
+        "absolutely furious",
+        "furious at",
+        "furious response"
+      ]
     }
   ],
   "links": {
-    "RU": ["mood", "stress", "face"],
-    "SD": ["happy", "sad", "cope"],
-    "FW": ["feel-prep", "ed-ing"],
-    "Others": ["ouch", "hang-in-there"],
+    "RU": [
+      "mood",
+      "stress",
+      "face"
+    ],
+    "SD": [
+      "happy",
+      "sad",
+      "cope"
+    ],
+    "FW": [
+      "feel-prep",
+      "ed-ing"
+    ],
+    "Others": [
+      "ouch",
+      "hang-in-there"
+    ],
     "notes_zh": "把笼统的 angry 拆开：小事烦人是 annoyed，卡住受阻是 frustrated，长期耿耿于怀是 bitter，彻底爆发是 furious。"
   },
   "toy": {
@@ -97,11 +134,56 @@
     "template_en": "After reading the reply, he felt deeply {verb}.",
     "template_zh": "读完那条回复后，他感到十分{zh_verb}。",
     "points": [
-      { "word": "annoyed", "past": "annoyed", "zh_verb": "烦躁恼火（小事拌嘴级）", "x": 18, "y": 64, "tier": "micro", "note_zh": "轻度不爽，摆在脸上但很快能翻篇。", "note_en": "Mild, visible irritation over small nuisances." },
-      { "word": "frustrated", "past": "frustrated", "zh_verb": "憋屈挫败、使不上劲", "x": 42, "y": 24, "tier": "micro", "note_zh": "目标受阻、反复卡壳时的无力烦躁，不一定冲人发火。", "note_en": "Blocked effort and rising tension." },
-      { "word": "angry", "past": "angry", "zh_verb": "生气（通用）", "x": 58, "y": 54, "tier": "macro", "note_zh": "原点大词：清楚直白，日常通用。", "note_en": "Neutral macro anchor for anger." },
-      { "word": "bitter", "past": "bitter", "zh_verb": "长期耿耿于怀、心生怨怼", "x": 78, "y": 18, "tier": "micro", "note_zh": "冷冰冰地咽不下这口气，往往持续很久。", "note_en": "Lingering, inward resentment over unfairness." },
-      { "word": "furious", "past": "furious", "zh_verb": "勃然大怒、气炸了", "x": 92, "y": 88, "tier": "micro", "note_zh": "怒气值满格且外放爆发。", "note_en": "Explosive, boiling-over rage." }
+      {
+        "word": "annoyed",
+        "past": "annoyed",
+        "zh_verb": "烦躁恼火（小事拌嘴级）",
+        "x": 18,
+        "y": 64,
+        "tier": "micro",
+        "note_zh": "轻度不爽，摆在脸上但很快能翻篇。",
+        "note_en": "Mild, visible irritation over small nuisances."
+      },
+      {
+        "word": "frustrated",
+        "past": "frustrated",
+        "zh_verb": "憋屈挫败、使不上劲",
+        "x": 42,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "目标受阻、反复卡壳时的无力烦躁，不一定冲人发火。",
+        "note_en": "Blocked effort and rising tension."
+      },
+      {
+        "word": "angry",
+        "past": "angry",
+        "zh_verb": "生气（通用）",
+        "x": 58,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "原点大词：清楚直白，日常通用。",
+        "note_en": "Neutral macro anchor for anger."
+      },
+      {
+        "word": "bitter",
+        "past": "bitter",
+        "zh_verb": "长期耿耿于怀、心生怨怼",
+        "x": 78,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "冷冰冰地咽不下这口气，往往持续很久。",
+        "note_en": "Lingering, inward resentment over unfairness."
+      },
+      {
+        "word": "furious",
+        "past": "furious",
+        "zh_verb": "勃然大怒、气炸了",
+        "x": 92,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "怒气值满格且外放爆发。",
+        "note_en": "Explosive, boiling-over rage."
+      }
     ]
   }
 }

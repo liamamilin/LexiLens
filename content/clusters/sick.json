@@ -31,7 +31,12 @@
       "example": {
         "en": "Reading on a winding mountain bus always makes me feel queasy.",
         "zh": "在盘山公路的大巴上看书总会让我胃里犯恶心。"
-      }
+      },
+      "collocations": [
+        "feel queasy",
+        "queasy stomach",
+        "slightly queasy"
+      ]
     },
     {
       "word": "dizzy",
@@ -46,7 +51,12 @@
       "example": {
         "en": "Stand up slowly if you've been sitting all day so you don't get dizzy.",
         "zh": "坐了一整天站起来时慢一点，免得头晕。"
-      }
+      },
+      "collocations": [
+        "feel dizzy",
+        "dizzy spell",
+        "lightheaded and dizzy"
+      ]
     },
     {
       "word": "feverish",
@@ -61,7 +71,12 @@
       "example": {
         "en": "He felt feverish and wrapped himself in two extra blankets.",
         "zh": "他感觉有点发烧发冷，多裹了两床毯子。"
-      }
+      },
+      "collocations": [
+        "feel feverish",
+        "warm and feverish",
+        "feverish pace"
+      ]
     },
     {
       "word": "delirious",
@@ -76,7 +91,12 @@
       "example": {
         "en": "With a 40-degree fever, he was nearly delirious by midnight.",
         "zh": "高烧到四十度时，他半夜几乎烧得神志不清了。"
-      }
+      },
+      "collocations": [
+        "delirious with fever",
+        "half-delirious",
+        "delirious joy"
+      ]
     }
   ],
   "links": {

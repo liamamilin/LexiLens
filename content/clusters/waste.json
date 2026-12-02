@@ -2,7 +2,10 @@
   "id": "waste",
   "category": "RU",
   "ru": "environment",
-  "related_rus": ["city", "climate"],
+  "related_rus": [
+    "city",
+    "climate"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "waste",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Volunteers picked up twenty bags of plastic litter along the beach.",
         "zh": "志愿者沿着海滩捡了二十袋塑料垃圾。"
-      }
+      },
+      "collocations": [
+        "street litter",
+        "pick up litter",
+        "zero litter"
+      ]
     },
     {
       "word": "sewage",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Upgrading the sewage plant dramatically improved river water quality.",
         "zh": "升级污水处理厂大幅改善了河流水质。"
-      }
+      },
+      "collocations": [
+        "sewage treatment",
+        "raw sewage",
+        "sewage system"
+      ]
     },
     {
       "word": "emissions",
@@ -59,14 +72,33 @@
       "example": {
         "en": "Electric buses cut urban tailpipe emissions sharply.",
         "zh": "电动公交车大幅削减了城市尾气排放。"
-      }
+      },
+      "collocations": [
+        "carbon emissions",
+        "cut emissions",
+        "net-zero emissions"
+      ]
     }
   ],
   "links": {
-    "RU": ["habitat", "pollution", "wind", "road"],
-    "SD": ["protect-env", "recycle", "pollute"],
-    "FW": ["env-prep", "env-scale"],
-    "Others": ["go-green"],
+    "RU": [
+      "habitat",
+      "pollution",
+      "wind",
+      "road"
+    ],
+    "SD": [
+      "protect-env",
+      "recycle",
+      "pollute"
+    ],
+    "FW": [
+      "env-prep",
+      "env-scale"
+    ],
+    "Others": [
+      "go-green"
+    ],
     "notes_zh": "环保英文里按「物理形态（固/液/气）」和「来源尺度（个人↔工业）」一拆，litter、sewage、emissions 立刻清晰。"
   },
   "toy": {
@@ -82,10 +114,46 @@
     "template_en": "The city launched a new plan to cut {verb} by half.",
     "template_zh": "市政府推出了一项将{zh_verb}减半的新计划。",
     "points": [
-      { "word": "litter", "past": "street litter", "zh_verb": "街头乱扔的散落垃圾", "x": 16, "y": 20, "tier": "micro", "note_zh": "固态、个人随手丢弃在公共空间的包装与瓶罐。", "note_en": "Solid personal trash dropped carelessly in public." },
-      { "word": "waste", "past": "overall waste", "zh_verb": "各类废弃物（泛指）", "x": 46, "y": 48, "tier": "macro", "note_zh": "兜底大词：涵盖固液气与生活工业全部废弃物。", "note_en": "Broad macro anchor covering all forms of waste." },
-      { "word": "sewage", "past": "untreated sewage", "zh_verb": "未经处理的城市污水", "x": 66, "y": 78, "tier": "micro", "note_zh": "液态、市政管网级废水，直接影响河流海洋。", "note_en": "Liquid municipal wastewater affecting waterways." },
-      { "word": "emissions", "past": "carbon emissions", "zh_verb": "碳排放与废气", "x": 90, "y": 86, "tier": "micro", "note_zh": "气态、交通与工业级排放，气候议题核心词。", "note_en": "Airborne gases from vehicles, power, and industry." }
+      {
+        "word": "litter",
+        "past": "street litter",
+        "zh_verb": "街头乱扔的散落垃圾",
+        "x": 16,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "固态、个人随手丢弃在公共空间的包装与瓶罐。",
+        "note_en": "Solid personal trash dropped carelessly in public."
+      },
+      {
+        "word": "waste",
+        "past": "overall waste",
+        "zh_verb": "各类废弃物（泛指）",
+        "x": 46,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "兜底大词：涵盖固液气与生活工业全部废弃物。",
+        "note_en": "Broad macro anchor covering all forms of waste."
+      },
+      {
+        "word": "sewage",
+        "past": "untreated sewage",
+        "zh_verb": "未经处理的城市污水",
+        "x": 66,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "液态、市政管网级废水，直接影响河流海洋。",
+        "note_en": "Liquid municipal wastewater affecting waterways."
+      },
+      {
+        "word": "emissions",
+        "past": "carbon emissions",
+        "zh_verb": "碳排放与废气",
+        "x": 90,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "气态、交通与工业级排放，气候议题核心词。",
+        "note_en": "Airborne gases from vehicles, power, and industry."
+      }
     ]
   }
 }

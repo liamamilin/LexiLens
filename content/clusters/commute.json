@@ -32,7 +32,12 @@
       "example": {
         "en": "Moving two blocks from the studio lets him walk to work every morning.",
         "zh": "搬到离工作室两个街区的地方后，他每天早上都能步行上班。"
-      }
+      },
+      "collocations": [
+        "walk to work",
+        "ten-minute walk",
+        "within walking distance"
+      ]
     },
     {
       "word": "carpool",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Three engineers from the same suburb carpool to cut bridge tolls.",
         "zh": "住在同一片近郊的三位工程师每天拼车上班，分摊过桥费。"
-      }
+      },
+      "collocations": [
+        "carpool lane",
+        "carpool with coworkers",
+        "daily carpool"
+      ]
     },
     {
       "word": "transfer",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Take the Green Line to Central Station and transfer to the express bus.",
         "zh": "坐绿线到中心站，然后换乘快线公交。"
-      }
+      },
+      "collocations": [
+        "bus transfer",
+        "quick transfer",
+        "transfer at central"
+      ]
     }
   ],
   "links": {

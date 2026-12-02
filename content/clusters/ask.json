@@ -2,7 +2,10 @@
   "id": "ask",
   "category": "SD",
   "ru": "language",
-  "related_rus": ["relationships", "governance-law"],
+  "related_rus": [
+    "relationships",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "ask",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I'm writing to inquire about weekend hours at the botanical garden.",
         "zh": "我写信是想礼貌咨询一下植物园周末的开放时间。"
-      }
+      },
+      "collocations": [
+        "inquire about",
+        "politely inquire",
+        "inquire within"
+      ]
     },
     {
       "word": "probe",
@@ -44,7 +52,12 @@
       "example": {
         "en": "User researchers probe gently past surface answers to find real habits.",
         "zh": "用户研究员会温和地顺着表面回答往深处探询，找出真实习惯。"
-      }
+      },
+      "collocations": [
+        "probe deeper",
+        "probe into",
+        "careful probe"
+      ]
     },
     {
       "word": "grill",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Reporters grilled the spokesperson over the delayed safety report.",
         "zh": "记者们就延迟发布的安全报告对发言人展开了尖锐拷问。"
-      }
+      },
+      "collocations": [
+        "grill someone about",
+        "get grilled",
+        "tough grilling"
+      ]
     },
     {
       "word": "interrogate",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Wait — are we having a casual chat, or are you trying to interrogate me?",
         "zh": "等等——咱们是在闲聊，还是你在审讯我啊？"
-      }
+      },
+      "collocations": [
+        "interrogate a suspect",
+        "intense interrogation",
+        "interrogate assumptions"
+      ]
     }
   ],
   "links": {
-    "RU": ["tone", "word"],
-    "SD": ["explain", "argue"],
-    "FW": ["say-tell", "rel-who"],
-    "Others": ["got-it", "excuse-me"],
+    "RU": [
+      "tone",
+      "word"
+    ],
+    "SD": [
+      "explain",
+      "argue"
+    ],
+    "FW": [
+      "say-tell",
+      "rel-who"
+    ],
+    "Others": [
+      "got-it",
+      "excuse-me"
+    ],
     "notes_zh": "提问的压迫感逐级攀升：礼貌发邮件问（inquire）→ 日常开口问（ask）→ 深度追挖（probe）→ 架在火上拷问（grill）→ 审讯式盘查（interrogate）。"
   },
   "toy": {

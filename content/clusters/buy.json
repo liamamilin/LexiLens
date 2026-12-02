@@ -2,7 +2,10 @@
   "id": "buy",
   "category": "SD",
   "ru": "economy",
-  "related_rus": ["daily-life", "work"],
+  "related_rus": [
+    "daily-life",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "buy",
@@ -29,7 +32,12 @@
       "example": {
         "en": "All laptops purchased this quarter include accidental-damage coverage.",
         "zh": "本季度采购的所有笔记本电脑均包含意外损坏保修。"
-      }
+      },
+      "collocations": [
+        "make a purchase",
+        "proof of purchase",
+        "online purchase"
+      ]
     },
     {
       "word": "rent",
@@ -44,7 +52,12 @@
       "example": {
         "en": "We decided to rent a van for the weekend move.",
         "zh": "我们决定周末搬家租一辆厢式货车。"
-      }
+      },
+      "collocations": [
+        "rent an apartment",
+        "rent a car",
+        "pay the rent"
+      ]
     },
     {
       "word": "subscribe to",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Half the office subscribes to the same cloud note-taking app.",
         "zh": "办公室一半人都订阅了同一款云端笔记应用。"
-      }
+      },
+      "collocations": [
+        "subscribe to a newsletter",
+        "monthly subscription",
+        "subscribe to a channel"
+      ]
     },
     {
       "word": "splurge on",
@@ -74,14 +92,31 @@
       "example": {
         "en": "After finishing the project, we splurged on front-row concert seats.",
         "zh": "项目收官后，我们大手笔买了演唱会前排座位犒劳自己。"
-      }
+      },
+      "collocations": [
+        "splurge on dinner",
+        "treat and splurge",
+        "rare splurge"
+      ]
     }
   ],
   "links": {
-    "RU": ["price", "money", "company"],
-    "SD": ["save", "invest"],
-    "FW": ["econ-prep", "econ-scale"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "price",
+      "money",
+      "company"
+    ],
+    "SD": [
+      "save",
+      "invest"
+    ],
+    "FW": [
+      "econ-prep",
+      "econ-scale"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "把“掏钱获取”拆成四种动作：只租不买叫 rent，按月续费叫 subscribe to，正式采购叫 purchase，阔绰犒劳自己叫 splurge on。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "Instead of borrowing a laptop, she decided to {verb} one.",
     "template_zh": "她没有借别人的笔记本，而是决定{zh_verb}一台。",
     "points": [
-      { "word": "rent", "past": "rent", "zh_verb": "先短期租用", "x": 30, "y": 16, "tier": "micro", "note_zh": "最轻承诺：只买短期使用权，用完就还。", "note_en": "Lowest commitment — temporary access without ownership." },
-      { "word": "buy", "past": "buy", "zh_verb": "直接买下来（通用）", "x": 44, "y": 54, "tier": "macro", "note_zh": "日常大词：最顺口通用的买断动作。", "note_en": "Natural everyday default for owning something." },
-      { "word": "splurge on", "past": "splurge on", "zh_verb": "大手笔剁手买顶配", "x": 14, "y": 86, "tier": "micro", "note_zh": "感性放纵：花超预算的钱好好犒劳自己。", "note_en": "Extravagant, celebratory spend beyond the usual budget." },
-      { "word": "subscribe to", "past": "subscribe to", "zh_verb": "按月订阅硬件服务", "x": 78, "y": 36, "tier": "micro", "note_zh": "契约周期扣费：用持续小额换长期使用。", "note_en": "Recurring contract rather than one-off ownership." },
-      { "word": "purchase", "past": "purchase", "zh_verb": "正式走流程采购", "x": 86, "y": 84, "tier": "micro", "note_zh": "书面正式：常见于发票、采购单与合同条款。", "note_en": "Formal business and contractual term for buying." }
+      {
+        "word": "rent",
+        "past": "rent",
+        "zh_verb": "先短期租用",
+        "x": 30,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "最轻承诺：只买短期使用权，用完就还。",
+        "note_en": "Lowest commitment — temporary access without ownership."
+      },
+      {
+        "word": "buy",
+        "past": "buy",
+        "zh_verb": "直接买下来（通用）",
+        "x": 44,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "日常大词：最顺口通用的买断动作。",
+        "note_en": "Natural everyday default for owning something."
+      },
+      {
+        "word": "splurge on",
+        "past": "splurge on",
+        "zh_verb": "大手笔剁手买顶配",
+        "x": 14,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "感性放纵：花超预算的钱好好犒劳自己。",
+        "note_en": "Extravagant, celebratory spend beyond the usual budget."
+      },
+      {
+        "word": "subscribe to",
+        "past": "subscribe to",
+        "zh_verb": "按月订阅硬件服务",
+        "x": 78,
+        "y": 36,
+        "tier": "micro",
+        "note_zh": "契约周期扣费：用持续小额换长期使用。",
+        "note_en": "Recurring contract rather than one-off ownership."
+      },
+      {
+        "word": "purchase",
+        "past": "purchase",
+        "zh_verb": "正式走流程采购",
+        "x": 86,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "书面正式：常见于发票、采购单与合同条款。",
+        "note_en": "Formal business and contractual term for buying."
+      }
     ]
   }
 }

@@ -2,7 +2,10 @@
   "id": "clothes",
   "category": "RU",
   "ru": "daily-life",
-  "related_rus": ["climate", "body"],
+  "related_rus": [
+    "climate",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "clothes",
@@ -29,7 +32,12 @@
       "example": {
         "en": "That linen shirt and canvas sneaker combo makes a clean summer outfit.",
         "zh": "那件亚麻衬衫配帆布鞋搭出了一身清爽的夏日穿搭。"
-      }
+      },
+      "collocations": [
+        "casual outfit",
+        "put together an outfit",
+        "everyday outfit"
+      ]
     },
     {
       "word": "hoodie",
@@ -44,7 +52,12 @@
       "example": {
         "en": "He pulled on a soft gray hoodie before stepping out for coffee.",
         "zh": "出门买咖啡前，他套上了一件柔软的灰色连帽卫衣。"
-      }
+      },
+      "collocations": [
+        "zip-up hoodie",
+        "cozy hoodie",
+        "cotton hoodie"
+      ]
     },
     {
       "word": "blazer",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Throwing a navy blazer over a plain tee instantly sharpens the look.",
         "zh": "纯色 T 恤外面搭一件藏青西装外套，整个人瞬间精神利落。"
-      }
+      },
+      "collocations": [
+        "navy blazer",
+        "tailored blazer",
+        "linen blazer"
+      ]
     },
     {
       "word": "parka",
@@ -74,13 +92,27 @@
       "example": {
         "en": "Zip up your insulated parka before heading into that winter gale.",
         "zh": "走进那股冬季狂风前，把防风大羽绒服拉链拉好。"
-      }
+      },
+      "collocations": [
+        "winter parka",
+        "waterproof parka",
+        "down parka"
+      ]
     }
   ],
   "links": {
-    "RU": ["wind", "skin", "cup"],
-    "SD": ["wear", "clean"],
-    "FW": ["daily-freq"],
+    "RU": [
+      "wind",
+      "skin",
+      "cup"
+    ],
+    "SD": [
+      "wear",
+      "clean"
+    ],
+    "FW": [
+      "daily-freq"
+    ],
     "notes_zh": "从整堆衣服（clothes）到一整身穿搭（outfit），再到具体单品 hoodie（卫衣）→ blazer（单西外套）→ parka（极寒防风大衣），看天气和场合一秒选对。"
   },
   "toy": {

@@ -2,7 +2,9 @@
   "id": "doctor",
   "category": "RU",
   "ru": "health",
-  "related_rus": ["work"],
+  "related_rus": [
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "doctor",
@@ -29,7 +31,12 @@
       "example": {
         "en": "Her primary doctor referred her to a knee specialist.",
         "zh": "她的家庭医生把她转诊给了一位膝关节专科医生。"
-      }
+      },
+      "collocations": [
+        "see a specialist",
+        "heart specialist",
+        "consult a specialist"
+      ]
     },
     {
       "word": "surgeon",
@@ -44,7 +51,12 @@
       "example": {
         "en": "The orthopedic surgeon walked us through the recovery timeline.",
         "zh": "骨科外科医生带我们梳理了一遍术后康复时间表。"
-      }
+      },
+      "collocations": [
+        "skilled surgeon",
+        "orthopedic surgeon",
+        "head surgeon"
+      ]
     },
     {
       "word": "therapist",
@@ -59,14 +71,29 @@
       "example": {
         "en": "Working with a physical therapist got him back to running pain-free.",
         "zh": "配合一位物理治疗师复健，让他重新无痛跑了起来。"
-      }
+      },
+      "collocations": [
+        "physical therapist",
+        "talk to a therapist",
+        "licensed therapist"
+      ]
     }
   ],
   "links": {
-    "RU": ["illness", "injury", "medicine"],
-    "SD": ["heal"],
-    "FW": ["med-time"],
-    "Others": ["get-well"],
+    "RU": [
+      "illness",
+      "injury",
+      "medicine"
+    ],
+    "SD": [
+      "heal"
+    ],
+    "FW": [
+      "med-time"
+    ],
+    "Others": [
+      "get-well"
+    ],
     "notes_zh": "国外就医分诊链条很清晰：普通首诊找 doctor（全科）→ 细分转诊找 specialist（专科）→ 动手术找 surgeon（外科）→ 术后复健找 therapist（治疗师）。"
   },
   "toy": {

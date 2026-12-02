@@ -2,7 +2,10 @@
   "id": "thought",
   "category": "RU",
   "ru": "mind",
-  "related_rus": ["psychology", "science"],
+  "related_rus": [
+    "psychology",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "thought",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I have a hunch the bottleneck is in the caching layer.",
         "zh": "我直觉瓶颈出在缓存层。"
-      }
+      },
+      "collocations": [
+        "gut hunch",
+        "follow a hunch",
+        "have a hunch that"
+      ]
     },
     {
       "word": "insight",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Grouping words around referable units was the key insight.",
         "zh": "以可讨论对象为锚点来组织词汇，是整个项目最关键的洞察。"
-      }
+      },
+      "collocations": [
+        "sharp insight",
+        "fresh insight",
+        "key insight"
+      ]
     },
     {
       "word": "fallacy",
@@ -59,14 +72,34 @@
       "example": {
         "en": "Assuming longer study hours always mean better fluency is a common fallacy.",
         "zh": "以为学得越久口语就一定越好，是一个常见谬误。"
-      }
+      },
+      "collocations": [
+        "logical fallacy",
+        "common fallacy",
+        "sunk-cost fallacy"
+      ]
     }
   ],
   "links": {
-    "RU": ["memory", "focus", "belief"],
-    "SD": ["think", "know", "decide", "forget"],
-    "FW": ["why-mind", "though-mind"],
-    "Others": ["i-think", "yes"],
+    "RU": [
+      "memory",
+      "focus",
+      "belief"
+    ],
+    "SD": [
+      "think",
+      "know",
+      "decide",
+      "forget"
+    ],
+    "FW": [
+      "why-mind",
+      "though-mind"
+    ],
+    "Others": [
+      "i-think",
+      "yes"
+    ],
     "notes_zh": "在「心智」RU 中，把模糊的 thought 升级成 hunch / insight / fallacy，能瞬间标明这个想法的“证据强度”与“可靠度”。"
   },
   "toy": {

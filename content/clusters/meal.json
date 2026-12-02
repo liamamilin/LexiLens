@@ -2,7 +2,10 @@
   "id": "meal",
   "category": "RU",
   "ru": "daily-life",
-  "related_rus": ["health", "body"],
+  "related_rus": [
+    "health",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "meal",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Pack a handful of almonds as an afternoon snack before the hike.",
         "zh": "徒步前抓一把杏仁当下午加餐带上。"
-      }
+      },
+      "collocations": [
+        "light snack",
+        "midnight snack",
+        "healthy snack"
+      ]
     },
     {
       "word": "brunch",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Let's meet for Sunday brunch at the sunny patio café.",
         "zh": "周日我们约在阳光露台咖啡馆吃早午餐吧。"
-      }
+      },
+      "collocations": [
+        "Sunday brunch",
+        "leisurely brunch",
+        "brunch spot"
+      ]
     },
     {
       "word": "feast",
@@ -59,14 +72,32 @@
       "example": {
         "en": "They prepared an unforgettable seafood feast for the family reunion.",
         "zh": "他们为家庭团聚准备了一桌令人难忘的海鲜盛宴。"
-      }
+      },
+      "collocations": [
+        "holiday feast",
+        "visual feast",
+        "feast for the eyes"
+      ]
     }
   ],
   "links": {
-    "RU": ["fish", "cup", "smell"],
-    "SD": ["cook", "eat", "taste"],
-    "FW": ["daily-freq", "kitchen-prep"],
-    "Others": ["help-yourself"],
+    "RU": [
+      "fish",
+      "cup",
+      "smell"
+    ],
+    "SD": [
+      "cook",
+      "eat",
+      "taste"
+    ],
+    "FW": [
+      "daily-freq",
+      "kitchen-prep"
+    ],
+    "Others": [
+      "help-yourself"
+    ],
     "notes_zh": "一顿饭的规模感一目了然：food（食物总称）→ snack（轻量加餐）→ meal（标准正餐）→ brunch（周末早午餐）→ feast（丰盛盛宴）。"
   },
   "toy": {

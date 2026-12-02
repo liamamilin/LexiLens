@@ -2,7 +2,10 @@
   "id": "touch",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["daily-life", "relationships"],
+  "related_rus": [
+    "daily-life",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "touch",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She tapped the screen twice to zoom into the map.",
         "zh": "她在屏幕上轻点两下放大了地图。"
-      }
+      },
+      "collocations": [
+        "light tap",
+        "tap on the shoulder",
+        "tap to speak"
+      ]
     },
     {
       "word": "stroke",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The cat purred loudly as he stroked its back.",
         "zh": "他轻轻抚摸猫咪的后背时，猫大声打起了呼噜。"
-      }
+      },
+      "collocations": [
+        "gentle stroke",
+        "brushstroke",
+        "stroke of luck"
+      ]
     },
     {
       "word": "pat",
@@ -59,7 +72,12 @@
       "example": {
         "en": "She patted him on the shoulder and told him not to worry.",
         "zh": "她轻轻拍了拍他的肩膀，叫他别担心。"
-      }
+      },
+      "collocations": [
+        "friendly pat",
+        "pat on the back",
+        "pat dry"
+      ]
     },
     {
       "word": "grip",
@@ -74,7 +92,12 @@
       "example": {
         "en": "He gripped the handrail tightly on the icy steps.",
         "zh": "在结冰的台阶上，他牢牢抓紧了扶手。"
-      }
+      },
+      "collocations": [
+        "firm grip",
+        "lose your grip",
+        "tight grip"
+      ]
     },
     {
       "word": "clutch",
@@ -89,13 +112,26 @@
       "example": {
         "en": "She clutched her passport tightly as she sprinted for the gate.",
         "zh": "她冲向登机口时手里死死攥着护照。"
-      }
+      },
+      "collocations": [
+        "clutch tightly",
+        "clutch one's bag",
+        "clutch moment"
+      ]
     }
   ],
   "links": {
-    "RU": ["hand", "face"],
-    "SD": ["walk", "look"],
-    "Others": ["ouch"],
+    "RU": [
+      "hand",
+      "face"
+    ],
+    "SD": [
+      "walk",
+      "look"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "和 hand 直接联动：用「手劲大小」×「短暂点触还是持续抓握」两个轴，2 分钟彻底分清 tap / pat / stroke / grip / clutch。"
   },
   "toy": {
@@ -111,12 +147,66 @@
     "template_en": "He {verb} the wooden railing without saying a word.",
     "template_zh": "他一言不发地{zh_verb}木头栏杆。",
     "points": [
-      { "word": "tap", "past": "tapped", "zh_verb": "用指尖轻敲了两下", "x": 18, "y": 16, "tier": "micro", "note_zh": "极轻、短促、点到为止，常用于屏幕或轻敲提醒。", "note_en": "Light, crisp, fingertip contact." },
-      { "word": "pat", "past": "patted", "zh_verb": "用手掌轻轻拍了拍", "x": 32, "y": 32, "tier": "micro", "note_zh": "掌心轻拍两下，充满安抚或肯定意味。", "note_en": "Warm, reassuring light slap with the palm." },
-      { "word": "stroke", "past": "stroked", "zh_verb": "沿着纹理轻柔抚摸着", "x": 20, "y": 82, "tier": "micro", "note_zh": "力道极轻但动作绵长顺滑，自带温柔触感。", "note_en": "Gentle, smooth, unhurried motion." },
-      { "word": "touch", "past": "touched", "zh_verb": "碰了一下", "x": 48, "y": 48, "tier": "macro", "note_zh": "原点大词：只说明发生了接触，不透露力道和心情。", "note_en": "Neutral macro anchor for physical contact." },
-      { "word": "grip", "past": "gripped", "zh_verb": "稳稳抓牢了", "x": 80, "y": 76, "tier": "micro", "note_zh": "有力、稳固、防止打滑的掌控感。", "note_en": "Firm, steady hold for control and stability." },
-      { "word": "clutch", "past": "clutched", "zh_verb": "紧张地死死攥住了", "x": 92, "y": 90, "tier": "micro", "note_zh": "力道拉满且带着紧张、恐惧或生怕弄丢的情绪。", "note_en": "Tight, urgent grasp driven by fear or tension." }
+      {
+        "word": "tap",
+        "past": "tapped",
+        "zh_verb": "用指尖轻敲了两下",
+        "x": 18,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "极轻、短促、点到为止，常用于屏幕或轻敲提醒。",
+        "note_en": "Light, crisp, fingertip contact."
+      },
+      {
+        "word": "pat",
+        "past": "patted",
+        "zh_verb": "用手掌轻轻拍了拍",
+        "x": 32,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "掌心轻拍两下，充满安抚或肯定意味。",
+        "note_en": "Warm, reassuring light slap with the palm."
+      },
+      {
+        "word": "stroke",
+        "past": "stroked",
+        "zh_verb": "沿着纹理轻柔抚摸着",
+        "x": 20,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "力道极轻但动作绵长顺滑，自带温柔触感。",
+        "note_en": "Gentle, smooth, unhurried motion."
+      },
+      {
+        "word": "touch",
+        "past": "touched",
+        "zh_verb": "碰了一下",
+        "x": 48,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "原点大词：只说明发生了接触，不透露力道和心情。",
+        "note_en": "Neutral macro anchor for physical contact."
+      },
+      {
+        "word": "grip",
+        "past": "gripped",
+        "zh_verb": "稳稳抓牢了",
+        "x": 80,
+        "y": 76,
+        "tier": "micro",
+        "note_zh": "有力、稳固、防止打滑的掌控感。",
+        "note_en": "Firm, steady hold for control and stability."
+      },
+      {
+        "word": "clutch",
+        "past": "clutched",
+        "zh_verb": "紧张地死死攥住了",
+        "x": 92,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "力道拉满且带着紧张、恐惧或生怕弄丢的情绪。",
+        "note_en": "Tight, urgent grasp driven by fear or tension."
+      }
     ]
   }
 }

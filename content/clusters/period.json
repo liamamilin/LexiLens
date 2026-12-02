@@ -2,7 +2,10 @@
   "id": "period",
   "category": "RU",
   "ru": "history",
-  "related_rus": ["matter-space", "society"],
+  "related_rus": [
+    "matter-space",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "period",
@@ -29,7 +32,12 @@
       "example": {
         "en": "We're entering the testing phase of the project next Monday.",
         "zh": "下周一我们将进入项目的测试阶段。"
-      }
+      },
+      "collocations": [
+        "early phase",
+        "beta phase",
+        "temporary phase"
+      ]
     },
     {
       "word": "era",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Smartphones ushered in an era of constant connectivity.",
         "zh": "智能手机开启了一个时刻在线的时代。"
-      }
+      },
+      "collocations": [
+        "digital era",
+        "golden era",
+        "end of an era"
+      ]
     },
     {
       "word": "epoch",
@@ -59,14 +72,33 @@
       "example": {
         "en": "The printing press opened a new epoch in human knowledge.",
         "zh": "印刷术开启了人类知识传播的新纪元。"
-      }
+      },
+      "collocations": [
+        "new epoch",
+        "geological epoch",
+        "defining epoch"
+      ]
     }
   ],
   "links": {
-    "RU": ["event", "heritage", "group", "rule"],
-    "SD": ["record-past", "evolve", "remember-past"],
-    "FW": ["hist-prep", "hist-when"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "event",
+      "heritage",
+      "group",
+      "rule"
+    ],
+    "SD": [
+      "record-past",
+      "evolve",
+      "remember-past"
+    ],
+    "FW": [
+      "hist-prep",
+      "hist-when"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "历史时间尺度逐级放大：phase（阶段）→ period（时期）→ era（时代）→ epoch（文明/地质纪元）。"
   },
   "toy": {

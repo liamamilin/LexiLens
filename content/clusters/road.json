@@ -31,7 +31,12 @@
       "example": {
         "en": "We ducked into a quiet alley to find the hidden ramen shop.",
         "zh": "我们拐进一条安静的小巷，去找那家隐藏的拉面店。"
-      }
+      },
+      "collocations": [
+        "narrow alley",
+        "back alley",
+        "quiet side alley"
+      ]
     },
     {
       "word": "avenue",
@@ -46,7 +51,12 @@
       "example": {
         "en": "Autumn leaves covered the wide avenue outside the museum.",
         "zh": "秋叶铺满了博物馆外宽阔的大道。"
-      }
+      },
+      "collocations": [
+        "tree-lined avenue",
+        "explore new avenues",
+        "main avenue"
+      ]
     },
     {
       "word": "boulevard",
@@ -61,7 +71,12 @@
       "example": {
         "en": "Cafés spilled onto the sunlit boulevard by noon.",
         "zh": "到了中午，咖啡馆的露天座一直摆到了阳光明媚的林荫大道上。"
-      }
+      },
+      "collocations": [
+        "grand boulevard",
+        "coastal boulevard",
+        "wide boulevard"
+      ]
     }
   ],
   "links": {

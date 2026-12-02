@@ -32,7 +32,12 @@
       "example": {
         "en": "A cool morning drizzle left tiny pearls on the spiderwebs.",
         "zh": "清晨的毛毛细雨在蜘蛛网上留下了晶莹的小水珠。"
-      }
+      },
+      "collocations": [
+        "light drizzle",
+        "fine mist and drizzle",
+        "steady drizzle"
+      ]
     },
     {
       "word": "shower",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Wait inside for ten minutes — this afternoon shower will pass quickly.",
         "zh": "在屋里等十分钟吧——这场午后阵雨很快就会过去。"
-      }
+      },
+      "collocations": [
+        "passing shower",
+        "brief afternoon shower",
+        "scattered showers"
+      ]
     },
     {
       "word": "downpour",
@@ -62,7 +72,12 @@
       "example": {
         "en": "We got caught in a sudden downpour three blocks from the subway.",
         "zh": "离地铁站还有三个街区时，我们撞上了一场突如其来的倾盆大雨。"
-      }
+      },
+      "collocations": [
+        "heavy downpour",
+        "sudden downpour",
+        "caught in a downpour"
+      ]
     },
     {
       "word": "flood",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Blocked storm drains turned the underpass into a shallow flood within an hour.",
         "zh": "堵塞的雨水井一小时内就把地下通道淹成了浅滩。"
-      }
+      },
+      "collocations": [
+        "flash flood",
+        "coastal flooding",
+        "flooded streets"
+      ]
     }
   ],
   "links": {

@@ -32,7 +32,12 @@
       "example": {
         "en": "Even the legal team pitched in to pack welcome kits before the event.",
         "zh": "活动开始前，连法务团队都过来搭把手打包迎新礼盒。"
-      }
+      },
+      "collocations": [
+        "happy to pitch in",
+        "everyone pitches in",
+        "pitch in together"
+      ]
     },
     {
       "word": "coordinate",
@@ -47,7 +52,12 @@
       "example": {
         "en": "She coordinated flights and hotel bookings for twenty visiting speakers.",
         "zh": "她协调安排了二十位受邀演讲嘉宾的机票与酒店预订。"
-      }
+      },
+      "collocations": [
+        "coordinate schedules",
+        "closely coordinate",
+        "coordinate efforts"
+      ]
     },
     {
       "word": "collaborate",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Engineers and writers collaborated closely on the interactive tutorials.",
         "zh": "工程师与文案作者紧密共创了这些交互式教程。"
-      }
+      },
+      "collocations": [
+        "collaborate closely",
+        "collaborate on a project",
+        "creative collaboration"
+      ]
     }
   ],
   "links": {

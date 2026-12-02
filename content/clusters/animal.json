@@ -32,7 +32,12 @@
       "example": {
         "en": "Whales and dolphins are ocean-dwelling mammals, not fish.",
         "zh": "鲸鱼和海豚是生活在海洋里的哺乳动物，而不是鱼。"
-      }
+      },
+      "collocations": [
+        "marine mammal",
+        "warm-blooded mammal",
+        "land mammal"
+      ]
     },
     {
       "word": "reptile",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Desert reptiles bask on warm rocks at dawn before hiding from midday heat.",
         "zh": "沙漠爬行动物黎明时会在暖石上晒太阳，正午前再躲避酷暑。"
-      }
+      },
+      "collocations": [
+        "cold-blooded reptile",
+        "desert reptile",
+        "reptile habitat"
+      ]
     },
     {
       "word": "amphibian",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Because amphibians absorb moisture through thin skin, they react first to polluted streams.",
         "zh": "因为两栖动物靠薄薄的皮肤吸收水分，它们最先对受污染的溪流做出反应。"
-      }
+      },
+      "collocations": [
+        "rare amphibian",
+        "amphibian species",
+        "wetland amphibian"
+      ]
     },
     {
       "word": "species",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Scientists cataloged fourteen new frog species in the cloud forest.",
         "zh": "科学家在云雾林里编目了十四个新的青蛙物种。"
-      }
+      },
+      "collocations": [
+        "endangered species",
+        "native species",
+        "invasive species"
+      ]
     }
   ],
   "links": {

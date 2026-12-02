@@ -32,7 +32,12 @@
       "example": {
         "en": "Drag-and-drop folders make the photo organizer immediately intuitive.",
         "zh": "拖拽文件夹让这款相册整理工具一上手就极其直观。"
-      }
+      },
+      "collocations": [
+        "intuitive interface",
+        "remarkably intuitive",
+        "clean and intuitive"
+      ]
     },
     {
       "word": "seamless",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Handoff between earbuds and laptop feels completely seamless now.",
         "zh": "耳机在电脑和手机之间的切换现在感觉完全无缝衔接。"
-      }
+      },
+      "collocations": [
+        "seamless experience",
+        "seamless sync",
+        "seamless transition"
+      ]
     },
     {
       "word": "scalable",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Stateless workers keep the image pipeline cleanly scalable during peak traffic.",
         "zh": "无状态工作节点让图像处理流水线在流量高峰期依然具备良好的扩展性。"
-      }
+      },
+      "collocations": [
+        "scalable architecture",
+        "highly scalable",
+        "easily scalable"
+      ]
     },
     {
       "word": "obsolete",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Solid-state drives quickly made spinning laptop hard disks obsolete.",
         "zh": "固态硬盘很快让笔记本里的机械硬盘彻底过时淘汰。"
-      }
+      },
+      "collocations": [
+        "render obsolete",
+        "completely obsolete",
+        "obsolete hardware"
+      ]
     }
   ],
   "links": {

@@ -2,7 +2,10 @@
   "id": "right-around-the-corner",
   "category": "Others",
   "ru": "city",
-  "related_rus": ["daily-life", "relationships"],
+  "related_rus": [
+    "daily-life",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "near",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Don't worry, the pharmacy is right around the corner on Maple Street.",
         "zh": "别担心，药店就在枫树街拐角那儿。"
-      }
+      },
+      "collocations": [
+        "right around the corner",
+        "spring is around the corner",
+        "just around the corner"
+      ]
     },
     {
       "word": "within walking distance",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Having a grocery store within walking distance saves us hours every week.",
         "zh": "步行范围内就有生鲜超市，每周能帮我们省下好几个小时。"
-      }
+      },
+      "collocations": [
+        "within walking distance",
+        "easy walking distance",
+        "short walk away"
+      ]
     },
     {
       "word": "a stone's throw away",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The guesthouse sits just a stone's throw away from the quiet harbor.",
         "zh": "这家民宿离安静的港口只有一步之遥。"
-      }
+      },
+      "collocations": [
+        "a stone's throw from",
+        "just a stone's throw",
+        "steps away"
+      ]
     },
     {
       "word": "off the beaten path",
@@ -74,14 +92,31 @@
       "example": {
         "en": "The ceramic studio is a bit off the beaten path, yet worth the walk.",
         "zh": "这家陶艺工作室有点偏在冷门小巷里，但绝对值得走一趟。"
-      }
+      },
+      "collocations": [
+        "off the beaten path",
+        "hidden gem",
+        "quiet backstreet"
+      ]
     }
   ],
   "links": {
-    "RU": ["road", "building", "neighborhood"],
-    "SD": ["commute", "move-in"],
-    "FW": ["city-prep", "city-there"],
-    "Others": ["yes"],
+    "RU": [
+      "road",
+      "building",
+      "neighborhood"
+    ],
+    "SD": [
+      "commute",
+      "move-in"
+    ],
+    "FW": [
+      "city-prep",
+      "city-there"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "城市距离与宝藏地段四大话术：拐角就到用 right around the corner，步行可达用 within walking distance，极近比喻用 a stone's throw away，冷门宝藏用 off the beaten path。"
   },
   "toy": {

@@ -32,7 +32,12 @@
       "example": {
         "en": "Satellites observe ocean surface temperatures around the clock.",
         "zh": "卫星全天候观测海洋表面温度。"
-      }
+      },
+      "collocations": [
+        "closely observe",
+        "observe patterns",
+        "weather observation"
+      ]
     },
     {
       "word": "forecast",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Forecasters expect clear skies through Saturday before coastal fog rolls back in.",
         "zh": "气象预报员预计周六前都将保持晴朗，随后沿海大雾会再次袭来。"
-      }
+      },
+      "collocations": [
+        "five-day forecast",
+        "weather forecast",
+        "accurate forecast"
+      ]
     },
     {
       "word": "warn",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Officials warned hikers to stay off exposed ridges before noon.",
         "zh": "官方预警提醒徒步者在正午前撤离裸露的山脊。"
-      }
+      },
+      "collocations": [
+        "storm warning",
+        "warn residents",
+        "early warning"
+      ]
     }
   ],
   "links": {

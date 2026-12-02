@@ -2,7 +2,10 @@
   "id": "cope",
   "category": "SD",
   "ru": "psychology",
-  "related_rus": ["health", "body"],
+  "related_rus": [
+    "health",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "cope",
@@ -29,7 +32,12 @@
       "example": {
         "en": "If you bottle up frustration all week, it spills out over tiny things.",
         "zh": "如果把挫败感憋满一整周，最后会因为一点鸡毛蒜皮彻底爆发。"
-      }
+      },
+      "collocations": [
+        "bottle up feelings",
+        "don't bottle it up",
+        "bottled-up stress"
+      ]
     },
     {
       "word": "vent",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Do you want advice right now, or do you just need to vent?",
         "zh": "你现在是想听建议，还是单纯想找人吐槽发泄一下？"
-      }
+      },
+      "collocations": [
+        "need to vent",
+        "vent frustration",
+        "safe space to vent"
+      ]
     },
     {
       "word": "decompress",
@@ -59,7 +72,12 @@
       "example": {
         "en": "He takes a quiet bike ride along the river to decompress after work.",
         "zh": "下班后他会沿着河边安静骑会儿车，给紧绷的神经泄压。"
-      }
+      },
+      "collocations": [
+        "time to decompress",
+        "decompress after work",
+        "quietly decompress"
+      ]
     },
     {
       "word": "bounce back",
@@ -74,13 +92,29 @@
       "example": {
         "en": "Kids and resilient teams both know how to bounce back fast from mistakes.",
         "zh": "小孩子和有韧性的团队都懂得犯错后如何快速恢复状态。"
-      }
+      },
+      "collocations": [
+        "bounce back quickly",
+        "resilient bounce back",
+        "bounce back from"
+      ]
     }
   ],
   "links": {
-    "RU": ["stress", "mood", "fear"],
-    "SD": ["angry", "sad", "happy", "heal"],
-    "Others": ["hang-in-there"],
+    "RU": [
+      "stress",
+      "mood",
+      "fear"
+    ],
+    "SD": [
+      "angry",
+      "sad",
+      "happy",
+      "heal"
+    ],
+    "Others": [
+      "hang-in-there"
+    ],
     "notes_zh": "应对压力的四种真实策略：死憋着（bottle up）、找人吐槽（vent）、安静降档（decompress）、快速回弹（bounce back）。"
   },
   "toy": {

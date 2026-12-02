@@ -2,7 +2,10 @@
   "id": "power",
   "category": "RU",
   "ru": "resources",
-  "related_rus": ["environment", "technology"],
+  "related_rus": [
+    "environment",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "power",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The region retired its last coal plant and replaced it with battery storage.",
         "zh": "该地区关停了最后一座燃煤电厂，并用电池储能取而代之。"
-      }
+      },
+      "collocations": [
+        "coal plant",
+        "phase out coal",
+        "thermal coal"
+      ]
     },
     {
       "word": "solar",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Rooftop solar cut the school's summer air-conditioning bill by sixty percent.",
         "zh": "屋顶太阳能把学校夏天的空调电费砍掉了百分之六十。"
-      }
+      },
+      "collocations": [
+        "solar panel",
+        "rooftop solar",
+        "solar energy"
+      ]
     },
     {
       "word": "wind power",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Offshore wind power supplies nearly half of the island's electricity.",
         "zh": "海上风电提供了该岛近一半的电力。"
-      }
+      },
+      "collocations": [
+        "offshore wind power",
+        "wind turbine",
+        "clean wind power"
+      ]
     },
     {
       "word": "nuclear",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Nuclear stations run steadily around the clock regardless of clouds or calm air.",
         "zh": "核电站无论阴天还是无风都能全天候稳定运转。"
-      }
+      },
+      "collocations": [
+        "nuclear energy",
+        "nuclear grid",
+        "nuclear safety"
+      ]
     }
   ],
   "links": {
-    "RU": ["fuel", "water-res", "waste"],
-    "SD": ["generate", "consume", "mine"],
-    "FW": ["res-prep", "res-how"],
-    "Others": ["run-out-of"],
+    "RU": [
+      "fuel",
+      "water-res",
+      "waste"
+    ],
+    "SD": [
+      "generate",
+      "consume",
+      "mine"
+    ],
+    "FW": [
+      "res-prep",
+      "res-how"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
     "notes_zh": "现代电网的四种发电支柱：高碳稳定的 coal，看天零碳的 solar，昼夜互补的 wind power，全天候零碳基荷 nuclear。"
   },
   "toy": {

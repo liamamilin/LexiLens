@@ -1,0 +1,150 @@
+{
+  "id": "diplomatic-work",
+  "category": "Others",
+  "ru": "work",
+  "related_rus": ["language", "relationships", "values"],
+  "status": "evergreen",
+  "macro": {
+    "word": "polite no",
+    "phonetic": "/pəˈlaɪt noʊ/",
+    "zh": "委婉反馈（大词 · 职场潜台词锚点）",
+    "en_gloss": "Workplace diplomacy — decoding what polite corporate phrases actually mean underneath.",
+    "zh_gloss": "外企与跨国团队开会最容易“字面都懂、却没听出弦外之音”：掌握这 4 句高频职场委婉语，既能听懂潜台词，也能体面守住边界。",
+    "example": {
+      "en": "In global meetings, diplomatic phrasing keeps tough debates constructive.",
+      "zh": "在跨国会议中，得体的委婉表达能让激烈的争论保持建设性。"
+    }
+  },
+  "micros": [
+    {
+      "word": "take this offline",
+      "phonetic": "/teɪk ðɪs ɒfˈlaɪn/",
+      "level": 2,
+      "zh": "会后私聊（潜台词：别在大会上跑题/吵了）",
+      "tag": "控场神器 · 礼貌叫停",
+      "en_gloss": "To pause a detailed or heated side debate during a group meeting and discuss it separately later.",
+      "zh_gloss": "并不是指“断网”，而是礼貌叫停只有两三个人关心的枝节争论：“咱们别占大家时间了，会后拉小群单独聊”。",
+      "collocations": ["take this offline", "take it offline", "happy to take this offline"],
+      "when_to_use": "会议跑偏、两人争执技术细节耽误全员时间时温柔控场。",
+      "when_awkward": "原本就是 1 对 1 私聊还说 let's take this offline。",
+      "example": {
+        "en": "Great point — let's take this offline so we can finish the agenda on time.",
+        "zh": "好问题——咱们会后单独聊这块，好按时过完今天的议程。"
+      }
+    },
+    {
+      "word": "limited bandwidth",
+      "phonetic": "/ˈlɪmɪtɪd ˈbændwɪdθ/",
+      "level": 2,
+      "zh": "精力/排期已满（潜台词：我真没空接新活）",
+      "tag": "体面拒活 · 避免直说 I'm too busy",
+      "en_gloss": "A polite workplace metaphor meaning you lack the time or mental capacity to take on more work.",
+      "zh_gloss": "把网络“带宽”借来形容个人时间精力：说 I have limited bandwidth this week 比干巴巴说 I'm too busy 专业体面得多。",
+      "collocations": ["limited bandwidth", "don't have the bandwidth", "free up bandwidth"],
+      "when_to_use": "工作已饱和、需要委婉说明暂时接不了额外需求时。",
+      "when_awkward": "周末朋友约吃饭，说 I have limited bandwidth 会像在发公司周报。",
+      "example": {
+        "en": "I'd love to help, though I have very limited bandwidth until Thursday's launch.",
+        "zh": "我很乐意帮忙，不过在周四上线前我的精力排期实在很紧。"
+      }
+    },
+    {
+      "word": "a bit ambitious",
+      "phonetic": "/ə bɪt æmˈbɪʃəs/",
+      "level": 2,
+      "zh": "略显激进（潜台词：这排期根本不现实）",
+      "tag": "委婉泼冷水 · 给足台阶",
+      "en_gloss": "A tactful way of saying a timeline, target, or scope is unrealistic without calling it impossible.",
+      "zh_gloss": "当老板或客户拍脑袋定了个不可能完成的截止期，直接说 That's impossible 太冲；说 That timeline feels a bit ambitious 既亮明态度又给足面子。",
+      "collocations": ["a bit ambitious", "slightly ambitious timeline", "ambitious scope"],
+      "when_to_use": "在项目评估会上委婉提醒工期太紧、目标过高。",
+      "when_awkward": "真心夸一位创业者志向远大时，不要加 a bit（直接说 bold 或 ambitious）。",
+      "example": {
+        "en": "Shipping all five modules by Friday feels a bit ambitious — could we split it into two phases?",
+        "zh": "周五前把五个模块全上线感觉略显激进——我们可以拆成两期吗？"
+      }
+    },
+    {
+      "word": "not quite there yet",
+      "phonetic": "/nɒt kwaɪt ðer jet/",
+      "level": 2,
+      "zh": "还差一点火候（潜台词：还不能发，得重改）",
+      "tag": "温和打回 · 肯定努力但守标准",
+      "en_gloss": "A gentle way to say a draft, design, or demo needs another round of work before approval.",
+      "zh_gloss": "审稿、看设计稿觉得还不够格，直接说 This isn't good 太伤人；说 It's not quite there yet 既守住质量底线，又传递“快成了、再打磨一版”。",
+      "collocations": ["not quite there yet", "getting closer, not quite there yet", "almost there"],
+      "when_to_use": "设计评审、文稿修改、产品上线前把关。",
+      "when_awkward": "对方交付完全跑偏一塌糊涂时，还是需要更明确指出问题，别只说 not quite there yet。",
+      "example": {
+        "en": "The opening hook works well, but the ending is not quite there yet.",
+        "zh": "开篇的钩子写得不错，但结尾还差一点火候。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["meeting", "boss", "job"],
+    "SD": ["work-email", "refuse", "manage"],
+    "FW": ["work-prep"],
+    "Others": ["discourse-flow", "out-of-office", "honest-hedging"],
+    "notes_zh": "读懂职场潜台词四件套：take this offline（别在大会争）、limited bandwidth（我没空接）、a bit ambitious（排期不现实）、not quite there yet（还不够好得再改）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种外企会议高压场景，把容易伤和气的大实话翻译成高情商职场英语。",
+    "prompt_en": "Switch workplace moments to turn blunt reactions into diplomatic, constructive phrasing.",
+    "meters": [
+      { "id": "diplomacy", "label_zh": "外交委婉度", "label_en": "Diplomacy" },
+      { "id": "boundary", "label_zh": "边界清晰度", "label_en": "Firmness" }
+    ],
+    "channels": [
+      {
+        "id": "meeting",
+        "label_zh": "潜台词：别在会上吵了",
+        "label_en": "Stop Derailing",
+        "icon": "⏸️",
+        "word": "take this offline",
+        "register": "Diplomatic · 礼貌控场",
+        "meters": { "diplomacy": 90, "boundary": 85 },
+        "reply_en": "I love how thorough this is — let's take this offline so the rest of the team can wrap up.",
+        "reply_zh": "这块聊得很细——咱们会后单独聊，好让其他同事先按时散会。",
+        "note_zh": "最优雅的会议叫停句，不伤任何人的面子。"
+      },
+      {
+        "id": "busy",
+        "label_zh": "潜台词：我真没空接活",
+        "label_en": "At Capacity",
+        "icon": "🔋",
+        "word": "limited bandwidth",
+        "register": "Professional · 守住排期",
+        "meters": { "diplomacy": 85, "boundary": 88 },
+        "reply_en": "Thanks for asking — I have limited bandwidth this sprint, so I can't give it proper focus.",
+        "reply_zh": "谢谢想到我——这个迭代我实在排期见底了，怕顾不好这块。",
+        "note_zh": "用 bandwidth 替“忙”，既专业又暗示你重视质量。"
+      },
+      {
+        "id": "timeline",
+        "label_zh": "潜台词：这工期不现实",
+        "label_en": "Unrealistic Goal",
+        "icon": "📅",
+        "word": "a bit ambitious",
+        "register": "Tactful · 委婉降温",
+        "meters": { "diplomacy": 88, "boundary": 80 },
+        "reply_en": "Launching both apps next Monday feels a bit ambitious — what if we ship web first?",
+        "reply_zh": "下周一同时发两端感觉略显激进——要不我们先发网页版？",
+        "note_zh": "委婉泼冷水 + 立刻给替代方案，是顶级职场回应。"
+      },
+      {
+        "id": "review",
+        "label_zh": "潜台词：还不行得再改",
+        "label_en": "Needs Revision",
+        "icon": "🎨",
+        "word": "not quite there yet",
+        "register": "Encouraging · 守住标准",
+        "meters": { "diplomacy": 92, "boundary": 82 },
+        "reply_en": "This draft is heading in the right direction, though the pacing is not quite there yet.",
+        "reply_zh": "这版草稿方向对了，不过节奏感还差一点火候。",
+        "note_zh": "先肯定方向、再温柔打回，保护对方积极性。"
+      }
+    ]
+  }
+}

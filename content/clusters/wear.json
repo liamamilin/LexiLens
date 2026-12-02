@@ -2,7 +2,10 @@
   "id": "wear",
   "category": "SD",
   "ru": "daily-life",
-  "related_rus": ["body", "climate"],
+  "related_rus": [
+    "body",
+    "climate"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "wear",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Just throw on a light jacket — it's breezy outside.",
         "zh": "随便套件薄夹克就行——外面有点起风了。"
-      }
+      },
+      "collocations": [
+        "throw on a jacket",
+        "quickly throw on",
+        "throw on sneakers"
+      ]
     },
     {
       "word": "bundle up",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Bundle up well before walking along the windy waterfront.",
         "zh": "去风大的水边散步前，先把衣服裹严实了。"
-      }
+      },
+      "collocations": [
+        "bundle up warm",
+        "bundle up for snow",
+        "stay bundled up"
+      ]
     },
     {
       "word": "dress down",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Everyone dresses down on Fridays — sneakers and hoodies are the norm.",
         "zh": "周五大家都会穿得休闲些——球鞋和连帽卫衣是标配。"
-      }
+      },
+      "collocations": [
+        "dress down Friday",
+        "keep it dressed down",
+        "casually dressed down"
+      ]
     },
     {
       "word": "dress up",
@@ -74,14 +92,28 @@
       "example": {
         "en": "It feels nice to dress up once in a while for a quiet dinner out.",
         "zh": "偶尔为了出去吃顿安静的晚餐盛装打扮一下，感觉挺好的。"
-      }
+      },
+      "collocations": [
+        "dress up for dinner",
+        "all dressed up",
+        "smartly dressed up"
+      ]
     }
   ],
   "links": {
-    "RU": ["clothes", "wind"],
-    "SD": ["clean"],
-    "FW": ["daily-freq"],
-    "Others": ["help-yourself"],
+    "RU": [
+      "clothes",
+      "wind"
+    ],
+    "SD": [
+      "clean"
+    ],
+    "FW": [
+      "daily-freq"
+    ],
+    "Others": [
+      "help-yourself"
+    ],
     "notes_zh": "穿衣动词看的是「正式度」和「费心程度」：下楼拿快递是 throw on，零下防风是 bundle up，放松穿是 dress down，盛装出席是 dress up。"
   },
   "toy": {

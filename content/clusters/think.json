@@ -2,7 +2,10 @@
   "id": "think",
   "category": "SD",
   "ru": "mind",
-  "related_rus": ["learning", "science"],
+  "related_rus": [
+    "learning",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "think",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I sometimes wonder how many words an adult actually uses every day.",
         "zh": "我有时会琢磨，一个成年人每天实际到底会用多少个词。"
-      }
+      },
+      "collocations": [
+        "I wonder if",
+        "quietly wonder",
+        "no wonder"
+      ]
     },
     {
       "word": "ponder",
@@ -44,7 +52,12 @@
       "example": {
         "en": "She sat by the lake pondering her next career move.",
         "zh": "她坐在湖边，沉思着自己职业生涯的下一步。"
-      }
+      },
+      "collocations": [
+        "ponder a question",
+        "deeply ponder",
+        "worth pondering"
+      ]
     },
     {
       "word": "brainstorm",
@@ -59,7 +72,12 @@
       "example": {
         "en": "We spent twenty minutes brainstorming playful names for the site.",
         "zh": "我们花了二十分钟头脑风暴，给网站起了好几个有意思的名字。"
-      }
+      },
+      "collocations": [
+        "brainstorm ideas",
+        "quick brainstorm",
+        "group brainstorming"
+      ]
     },
     {
       "word": "analyze",
@@ -74,13 +92,27 @@
       "example": {
         "en": "Let's analyze where learners get stuck instead of guessing.",
         "zh": "我们来分析一下学习者到底卡在哪里，别光靠猜。"
-      }
+      },
+      "collocations": [
+        "carefully analyze",
+        "analyze the data",
+        "analyze trade-offs"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "focus", "memory"],
-    "SD": ["decide", "know"],
-    "FW": ["why-mind"],
+    "RU": [
+      "thought",
+      "focus",
+      "memory"
+    ],
+    "SD": [
+      "decide",
+      "know"
+    ],
+    "FW": [
+      "why-mind"
+    ],
     "notes_zh": "思考的四个象限极其清晰：「发散探索 ↔ 严谨收敛」×「轻快流转 ↔ 深沉慢炖」，一眼就能选中最贴切的动词。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "Before answering, he took a minute to {verb} the question.",
     "template_zh": "回答之前，他花了一分钟{zh_verb}这个问题。",
     "points": [
-      { "word": "wonder", "past": "wonder about", "zh_verb": "好奇地琢磨着", "x": 18, "y": 20, "tier": "micro", "note_zh": "轻快、开放、没有标准答案的好奇发问。", "note_en": "Light, curious, open-ended questioning." },
-      { "word": "brainstorm", "past": "brainstorm angles on", "zh_verb": "快速发散头脑风暴", "x": 22, "y": 72, "tier": "micro", "note_zh": "高能量、求量不设限地疯狂碰撞点子。", "note_en": "Energetic, unfiltered idea generation." },
-      { "word": "think", "past": "think over", "zh_verb": "平常地思考了一下", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：日常兜底，不偏发散也不偏学究。", "note_en": "Neutral macro anchor for using your mind." },
-      { "word": "ponder", "past": "ponder", "zh_verb": "安静而深沉地反复掂量", "x": 66, "y": 86, "tier": "micro", "note_zh": "慢节奏、有分量地反复权衡重大问题。", "note_en": "Slow, quiet, weighty reflection." },
-      { "word": "analyze", "past": "analyze", "zh_verb": "条分缕析地拆解", "x": 90, "y": 76, "tier": "micro", "note_zh": "把问题拆成组件与因果，最理性客观。", "note_en": "Structured, evidence-driven breakdown." }
+      {
+        "word": "wonder",
+        "past": "wonder about",
+        "zh_verb": "好奇地琢磨着",
+        "x": 18,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "轻快、开放、没有标准答案的好奇发问。",
+        "note_en": "Light, curious, open-ended questioning."
+      },
+      {
+        "word": "brainstorm",
+        "past": "brainstorm angles on",
+        "zh_verb": "快速发散头脑风暴",
+        "x": 22,
+        "y": 72,
+        "tier": "micro",
+        "note_zh": "高能量、求量不设限地疯狂碰撞点子。",
+        "note_en": "Energetic, unfiltered idea generation."
+      },
+      {
+        "word": "think",
+        "past": "think over",
+        "zh_verb": "平常地思考了一下",
+        "x": 50,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "原点大词：日常兜底，不偏发散也不偏学究。",
+        "note_en": "Neutral macro anchor for using your mind."
+      },
+      {
+        "word": "ponder",
+        "past": "ponder",
+        "zh_verb": "安静而深沉地反复掂量",
+        "x": 66,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "慢节奏、有分量地反复权衡重大问题。",
+        "note_en": "Slow, quiet, weighty reflection."
+      },
+      {
+        "word": "analyze",
+        "past": "analyze",
+        "zh_verb": "条分缕析地拆解",
+        "x": 90,
+        "y": 76,
+        "tier": "micro",
+        "note_zh": "把问题拆成组件与因果，最理性客观。",
+        "note_en": "Structured, evidence-driven breakdown."
+      }
     ]
   }
 }

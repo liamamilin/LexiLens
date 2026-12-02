@@ -2,7 +2,10 @@
   "id": "discover",
   "category": "SD",
   "ru": "science",
-  "related_rus": ["technology", "history"],
+  "related_rus": [
+    "technology",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "discover",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Amateur stargazers often spot faint comets before automated surveys do.",
         "zh": "业余观星者常常比自动巡天望远镜更早捕捉到暗淡彗星。"
-      }
+      },
+      "collocations": [
+        "spot a pattern",
+        "spot a typo",
+        "easy to spot"
+      ]
     },
     {
       "word": "uncover",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Drilling mud cores uncovered pollen from an ancient subtropical forest.",
         "zh": "钻取泥芯揭开了远古亚热带森林花粉的秘密。"
-      }
+      },
+      "collocations": [
+        "uncover the root cause",
+        "uncover evidence",
+        "uncover hidden gems"
+      ]
     },
     {
       "word": "invent",
@@ -59,14 +72,31 @@
       "example": {
         "en": "Engineers invented a folded solar array that fits inside a narrow rocket nose.",
         "zh": "工程师们发明了一种能装进狭窄火箭头锥里的折叠太阳能阵列。"
-      }
+      },
+      "collocations": [
+        "invent a new tool",
+        "reinvent the wheel",
+        "newly invented"
+      ]
     }
   ],
   "links": {
-    "RU": ["test", "evidence", "theory"],
-    "SD": ["observe-sci", "prove"],
-    "FW": ["sci-prep", "sci-cause"],
-    "Others": ["back-to-the-drawing-board"],
+    "RU": [
+      "test",
+      "evidence",
+      "theory"
+    ],
+    "SD": [
+      "observe-sci",
+      "prove"
+    ],
+    "FW": [
+      "sci-prep",
+      "sci-cause"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
     "notes_zh": "别再混用 discover 与 invent：自然界本来就有的叫 discover（发现），人类大脑和双手从零造出来的叫 invent（发明）！"
   },
   "toy": {

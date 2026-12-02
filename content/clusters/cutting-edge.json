@@ -2,7 +2,10 @@
   "id": "cutting-edge",
   "category": "Others",
   "ru": "technology",
-  "related_rus": ["science", "economy"],
+  "related_rus": [
+    "science",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "modern",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The clinic pairs cutting-edge imaging with warm, unhurried patient care.",
         "zh": "这家诊所把尖端前沿的影像技术与温暖从容的患者照护结合起来。"
-      }
+      },
+      "collocations": [
+        "cutting-edge tech",
+        "cutting-edge research",
+        "cutting-edge design"
+      ]
     },
     {
       "word": "user-friendly",
@@ -44,7 +52,12 @@
       "example": {
         "en": "A user-friendly tax form explains every line in plain, everyday English.",
         "zh": "一份对用户友好的报税表会用平实日常的英语解释每一行。"
-      }
+      },
+      "collocations": [
+        "user-friendly interface",
+        "clean and user-friendly",
+        "beginner-friendly"
+      ]
     },
     {
       "word": "plug-and-play",
@@ -59,7 +72,12 @@
       "example": {
         "en": "This USB microphone is truly plug-and-play — no drivers required on Mac or PC.",
         "zh": "这支 USB 麦克风真正做到了即插即用——在 Mac 和 PC 上都不需要装驱动。"
-      }
+      },
+      "collocations": [
+        "plug-and-play setup",
+        "truly plug-and-play",
+        "zero-config setup"
+      ]
     },
     {
       "word": "bells and whistles",
@@ -74,14 +92,33 @@
       "example": {
         "en": "I want a sturdy toaster without unnecessary bells and whistles that break in a year.",
         "zh": "我想要一台结实的烤面包机，别带那些一年就坏的多余花哨功能。"
-      }
+      },
+      "collocations": [
+        "all the bells and whistles",
+        "skip the bells and whistles",
+        "extra bells and whistles"
+      ]
     }
   ],
   "links": {
-    "RU": ["tool", "system", "bug"],
-    "SD": ["design-tech", "fix-tech", "automate"],
-    "FW": ["tech-prep", "tech-adj"],
-    "Others": ["back-to-the-drawing-board", "yes"],
+    "RU": [
+      "tool",
+      "system",
+      "bug"
+    ],
+    "SD": [
+      "design-tech",
+      "fix-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-prep",
+      "tech-adj"
+    ],
+    "Others": [
+      "back-to-the-drawing-board",
+      "yes"
+    ],
     "notes_zh": "科技产品评价四大口语金句：最前沿叫 cutting-edge，贴心好上手叫 user-friendly，插上就能用叫 plug-and-play，花哨附加功能叫 bells and whistles。"
   },
   "toy": {

@@ -2,7 +2,10 @@
   "id": "price",
   "category": "RU",
   "ru": "economy",
-  "related_rus": ["daily-life", "governance-law"],
+  "related_rus": [
+    "daily-life",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "price",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The credit card charges no foreign transaction fee abroad.",
         "zh": "这张信用卡在境外刷卡不收货币转换手续费。"
-      }
+      },
+      "collocations": [
+        "service fee",
+        "tuition fee",
+        "late fee"
+      ]
     },
     {
       "word": "fare",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Subway fares stayed frozen at two dollars for five years.",
         "zh": "地铁票价连续五年维持在两美元没涨。"
-      }
+      },
+      "collocations": [
+        "bus fare",
+        "train fare",
+        "round-trip fare"
+      ]
     },
     {
       "word": "fine",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Leaving your car in a fire lane carries a steep fine.",
         "zh": "把车停在消防通道上会面临高额罚款。"
-      }
+      },
+      "collocations": [
+        "parking fine",
+        "pay a fine",
+        "hefty fine"
+      ]
     },
     {
       "word": "tariff",
@@ -74,14 +92,31 @@
       "example": {
         "en": "New tariffs on imported steel pushed manufacturing costs higher.",
         "zh": "对进口钢材加征的新关税推高了制造成本。"
-      }
+      },
+      "collocations": [
+        "import tariff",
+        "trade tariff",
+        "tariff rate"
+      ]
     }
   ],
   "links": {
-    "RU": ["money", "company"],
-    "SD": ["buy", "save", "invest"],
-    "FW": ["econ-prep", "econ-scale"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "money",
+      "company"
+    ],
+    "SD": [
+      "buy",
+      "save",
+      "invest"
+    ],
+    "FW": [
+      "econ-prep",
+      "econ-scale"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "英文里“钱的叫法”跟场景强绑定：商品标价用 price，专业服务用 fee，坐车乘机用 fare，违规惩罚用 fine，跨境贸易用 tariff。"
   },
   "toy": {

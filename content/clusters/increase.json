@@ -2,7 +2,11 @@
   "id": "increase",
   "category": "SD",
   "ru": "cross-ru",
-  "related_rus": ["economy", "climate", "technology"],
+  "related_rus": [
+    "economy",
+    "climate",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "increase",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Monthly cloud costs tend to creep up if nobody audits unused servers.",
         "zh": "如果没人清理闲置服务器，每月的云账单就会悄悄往上涨。"
-      }
+      },
+      "collocations": [
+        "slowly creep up",
+        "costs creeping up",
+        "creep higher"
+      ]
     },
     {
       "word": "climb",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Temperatures climbed past 35 degrees by early afternoon.",
         "zh": "刚过中午，气温就攀升突破了 35 度。"
-      }
+      },
+      "collocations": [
+        "steadily climb",
+        "climb higher",
+        "steep climb"
+      ]
     },
     {
       "word": "surge",
@@ -59,7 +73,12 @@
       "example": {
         "en": "Demand for clean-energy batteries surged after the policy launch.",
         "zh": "政策出台后，清洁能源电池的需求猛然激增。"
-      }
+      },
+      "collocations": [
+        "sudden surge",
+        "surge in demand",
+        "energy surge"
+      ]
     },
     {
       "word": "skyrocket",
@@ -74,12 +93,24 @@
       "example": {
         "en": "GPU rental prices skyrocketed overnight during the launch week.",
         "zh": "发布周期间，GPU 租赁价格一夜之间疯狂飙升。"
-      }
+      },
+      "collocations": [
+        "prices skyrocketed",
+        "skyrocket overnight",
+        "demand skyrocketed"
+      ]
     }
   ],
   "links": {
-    "RU": ["money", "wind", "tool"],
-    "FW": ["but", "if"],
+    "RU": [
+      "money",
+      "wind",
+      "tool"
+    ],
+    "FW": [
+      "but",
+      "if"
+    ],
     "notes_zh": "跨 RU 通用语义方向：写财报、看气候曲线、做增长复盘时，把平淡的 increase 换成 creep up / climb / surge / skyrocket，曲线形状立刻浮现在眼前。"
   },
   "toy": {
@@ -95,11 +126,56 @@
     "template_en": "Solar battery demand {verb} over the past quarter.",
     "template_zh": "过去一个季度，太阳能电池的需求{zh_verb}。",
     "points": [
-      { "word": "creep up", "past": "crept up", "zh_verb": "不知不觉悄悄爬升", "x": 16, "y": 18, "tier": "micro", "note_zh": "慢且隐蔽，等回头看才惊觉涨了不少。", "note_en": "Slow and stealthy — easy to miss at first." },
-      { "word": "increase", "past": "increased", "zh_verb": "有所增加（中性）", "x": 46, "y": 42, "tier": "macro", "note_zh": "兜底大词：客观中性，不渲染情绪。", "note_en": "Neutral macro fallback for any upward move." },
-      { "word": "climb", "past": "climbed", "zh_verb": "稳步扎实攀升", "x": 54, "y": 24, "tier": "micro", "note_zh": "节奏稳健、趋势清晰可见，不浮夸。", "note_en": "Steady, sustained upward progress." },
-      { "word": "surge", "past": "surged", "zh_verb": "如浪潮般猛然激增", "x": 80, "y": 74, "tier": "micro", "note_zh": "强劲、成规模爆发，财经与科技报道最爱。", "note_en": "Powerful, wave-like jump in volume." },
-      { "word": "skyrocket", "past": "skyrocketed", "zh_verb": "像火箭一样疯狂飙升", "x": 92, "y": 90, "tier": "micro", "note_zh": "垂直冲天、令人咋舌的暴涨。", "note_en": "Vertical, jaw-dropping leap." }
+      {
+        "word": "creep up",
+        "past": "crept up",
+        "zh_verb": "不知不觉悄悄爬升",
+        "x": 16,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "慢且隐蔽，等回头看才惊觉涨了不少。",
+        "note_en": "Slow and stealthy — easy to miss at first."
+      },
+      {
+        "word": "increase",
+        "past": "increased",
+        "zh_verb": "有所增加（中性）",
+        "x": 46,
+        "y": 42,
+        "tier": "macro",
+        "note_zh": "兜底大词：客观中性，不渲染情绪。",
+        "note_en": "Neutral macro fallback for any upward move."
+      },
+      {
+        "word": "climb",
+        "past": "climbed",
+        "zh_verb": "稳步扎实攀升",
+        "x": 54,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "节奏稳健、趋势清晰可见，不浮夸。",
+        "note_en": "Steady, sustained upward progress."
+      },
+      {
+        "word": "surge",
+        "past": "surged",
+        "zh_verb": "如浪潮般猛然激增",
+        "x": 80,
+        "y": 74,
+        "tier": "micro",
+        "note_zh": "强劲、成规模爆发，财经与科技报道最爱。",
+        "note_en": "Powerful, wave-like jump in volume."
+      },
+      {
+        "word": "skyrocket",
+        "past": "skyrocketed",
+        "zh_verb": "像火箭一样疯狂飙升",
+        "x": 92,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "垂直冲天、令人咋舌的暴涨。",
+        "note_en": "Vertical, jaw-dropping leap."
+      }
     ]
   }
 }

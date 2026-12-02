@@ -2,7 +2,10 @@
   "id": "word",
   "category": "RU",
   "ru": "language",
-  "related_rus": ["media", "relationships"],
+  "related_rus": [
+    "media",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "word",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Internet slang evolves so fast that last year's phrases already feel dated.",
         "zh": "网络俚语迭代太快，去年的热词今年听着就过时了。"
-      }
+      },
+      "collocations": [
+        "local slang",
+        "internet slang",
+        "casual slang"
+      ]
     },
     {
       "word": "jargon",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Good documentation explains ideas clearly without burying readers in jargon.",
         "zh": "好文档会把道理讲透，而不是用一堆行话把读者埋起来。"
-      }
+      },
+      "collocations": [
+        "tech jargon",
+        "legal jargon",
+        "skip the jargon"
+      ]
     },
     {
       "word": "euphemism",
@@ -59,14 +72,33 @@
       "example": {
         "en": "\"Right-sizing the team\" is a classic corporate euphemism for layoffs.",
         "zh": "“优化团队规模”是典型的企业裁员委婉语。"
-      }
+      },
+      "collocations": [
+        "polite euphemism",
+        "corporate euphemism",
+        "gentle euphemism"
+      ]
     }
   ],
   "links": {
-    "Others": ["yes"],
-    "RU": ["tone", "story", "news", "thought"],
-    "SD": ["explain", "praise", "ask"],
-    "FW": ["say-tell", "lang-quote"],
+    "Others": [
+      "yes"
+    ],
+    "RU": [
+      "tone",
+      "story",
+      "news",
+      "thought"
+    ],
+    "SD": [
+      "explain",
+      "praise",
+      "ask"
+    ],
+    "FW": [
+      "say-tell",
+      "lang-quote"
+    ],
     "notes_zh": "补齐 language 领域的 RU 锚点：同样是“词”，按「圈层门槛」和「直白程度」就能立刻分清 slang、jargon 与 euphemism。"
   },
   "toy": {

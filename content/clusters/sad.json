@@ -2,7 +2,10 @@
   "id": "sad",
   "category": "SD",
   "ru": "psychology",
-  "related_rus": ["relationships", "body"],
+  "related_rus": [
+    "relationships",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "sad",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He's been feeling a little down since moving to a new city alone.",
         "zh": "独自搬到新城市后，他最近情绪一直有点低落。"
-      }
+      },
+      "collocations": [
+        "feeling a bit down",
+        "down in the dumps",
+        "quietly down"
+      ]
     },
     {
       "word": "lonely",
@@ -44,7 +52,12 @@
       "example": {
         "en": "You can live completely alone without feeling lonely, or feel lonely in a crowd.",
         "zh": "人可以一个人住却不觉得孤单，也可能身处人群中却倍感孤独。"
-      }
+      },
+      "collocations": [
+        "feel lonely",
+        "quietly lonely",
+        "lonely stretch"
+      ]
     },
     {
       "word": "disappointed",
@@ -59,7 +72,12 @@
       "example": {
         "en": "We were disappointed that rain canceled the outdoor concert.",
         "zh": "大雨取消了户外音乐会，我们挺失望的。"
-      }
+      },
+      "collocations": [
+        "deeply disappointed",
+        "disappointed with",
+        "mildly disappointed"
+      ]
     },
     {
       "word": "heartbroken",
@@ -74,14 +92,32 @@
       "example": {
         "en": "She was heartbroken when her rescue dog passed away at fifteen.",
         "zh": "她收养的狗狗在十五岁那年离开时，她心碎不已。"
-      }
+      },
+      "collocations": [
+        "utterly heartbroken",
+        "left heartbroken",
+        "heartbreaking news"
+      ]
     }
   ],
   "links": {
-    "RU": ["mood", "heart", "friend"],
-    "SD": ["cry", "happy", "angry"],
-    "FW": ["feel-prep", "ed-ing"],
-    "Others": ["hang-in-there"],
+    "RU": [
+      "mood",
+      "heart",
+      "friend"
+    ],
+    "SD": [
+      "cry",
+      "happy",
+      "angry"
+    ],
+    "FW": [
+      "feel-prep",
+      "ed-ing"
+    ],
+    "Others": [
+      "hang-in-there"
+    ],
     "notes_zh": "悲伤情绪按「程度深浅」和「是否指向具体原因」展开：莫名有点丧是 down，期待落空是 disappointed，缺陪伴是 lonely，痛彻心扉是 heartbroken。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "By evening, he felt quietly {verb}.",
     "template_zh": "到了傍晚，他心里感到一阵{zh_verb}。",
     "points": [
-      { "word": "down", "past": "a bit down", "zh_verb": "轻微有点低落没精神", "x": 16, "y": 24, "tier": "micro", "note_zh": "日常轻度“有点丧”，口语最常用。", "note_en": "Mild, everyday low spirits." },
-      { "word": "lonely", "past": "lonely", "zh_verb": "渴望陪伴的孤单感", "x": 40, "y": 16, "tier": "micro", "note_zh": "因缺少心灵连接而产生的孤独，不同于享受独处。", "note_en": "Longing for connection, not merely being alone." },
-      { "word": "disappointed", "past": "disappointed", "zh_verb": "期待落空后的失望", "x": 38, "y": 82, "tier": "micro", "note_zh": "指向明确事件：结果没达到心里盼望的水平。", "note_en": "Triggered by a specific unmet hope." },
-      { "word": "sad", "past": "sad", "zh_verb": "难过（通用）", "x": 58, "y": 50, "tier": "macro", "note_zh": "原点大词：通用直白，适用于各类伤心场景。", "note_en": "Neutral macro anchor for sorrow." },
-      { "word": "heartbroken", "past": "heartbroken", "zh_verb": "心碎欲绝、痛彻心扉", "x": 92, "y": 86, "tier": "micro", "note_zh": "最深重的失落与心碎，留给真正珍视的失去。", "note_en": "Overwhelming grief over deep loss." }
+      {
+        "word": "down",
+        "past": "a bit down",
+        "zh_verb": "轻微有点低落没精神",
+        "x": 16,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "日常轻度“有点丧”，口语最常用。",
+        "note_en": "Mild, everyday low spirits."
+      },
+      {
+        "word": "lonely",
+        "past": "lonely",
+        "zh_verb": "渴望陪伴的孤单感",
+        "x": 40,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "因缺少心灵连接而产生的孤独，不同于享受独处。",
+        "note_en": "Longing for connection, not merely being alone."
+      },
+      {
+        "word": "disappointed",
+        "past": "disappointed",
+        "zh_verb": "期待落空后的失望",
+        "x": 38,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "指向明确事件：结果没达到心里盼望的水平。",
+        "note_en": "Triggered by a specific unmet hope."
+      },
+      {
+        "word": "sad",
+        "past": "sad",
+        "zh_verb": "难过（通用）",
+        "x": 58,
+        "y": 50,
+        "tier": "macro",
+        "note_zh": "原点大词：通用直白，适用于各类伤心场景。",
+        "note_en": "Neutral macro anchor for sorrow."
+      },
+      {
+        "word": "heartbroken",
+        "past": "heartbroken",
+        "zh_verb": "心碎欲绝、痛彻心扉",
+        "x": 92,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "最深重的失落与心碎，留给真正珍视的失去。",
+        "note_en": "Overwhelming grief over deep loss."
+      }
     ]
   }
 }

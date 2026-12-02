@@ -2,7 +2,10 @@
   "id": "mood",
   "category": "RU",
   "ru": "psychology",
-  "related_rus": ["body", "mind"],
+  "related_rus": [
+    "body",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "mood",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Rainy Sunday evenings always carry a touch of quiet melancholy.",
         "zh": "下雨的周日傍晚总带着一丝静静的惆怅。"
-      }
+      },
+      "collocations": [
+        "quiet melancholy",
+        "bittersweet melancholy",
+        "autumn melancholy"
+      ]
     },
     {
       "word": "euphoria",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Crossing the marathon finish line brought a wave of pure euphoria.",
         "zh": "冲过马拉松终点线那一刻，一阵纯粹的狂喜涌上心头。"
-      }
+      },
+      "collocations": [
+        "pure euphoria",
+        "brief euphoria",
+        "moment of euphoria"
+      ]
     },
     {
       "word": "burnout",
@@ -59,14 +72,31 @@
       "example": {
         "en": "Taking real weekends off is the best shield against burnout.",
         "zh": "周末真正放下工作休息，是对抗职业倦怠最好的盾牌。"
-      }
+      },
+      "collocations": [
+        "prevent burnout",
+        "creative burnout",
+        "signs of burnout"
+      ]
     }
   ],
   "links": {
-    "RU": ["stress", "fear", "sleep"],
-    "SD": ["happy", "sad", "cope"],
-    "FW": ["ed-ing"],
-    "Others": ["hang-in-there"],
+    "RU": [
+      "stress",
+      "fear",
+      "sleep"
+    ],
+    "SD": [
+      "happy",
+      "sad",
+      "cope"
+    ],
+    "FW": [
+      "ed-ing"
+    ],
+    "Others": [
+      "hang-in-there"
+    ],
     "notes_zh": "从日常的 mood 放大出去：轻愁是 melancholy，极致高峰是 euphoria，长期高压耗竭则是 burnout。"
   },
   "toy": {

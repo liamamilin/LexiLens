@@ -2,7 +2,11 @@
   "id": "if",
   "category": "FW",
   "ru": "cross-ru",
-  "related_rus": ["technology", "health", "economy"],
+  "related_rus": [
+    "technology",
+    "health",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "if",
@@ -29,7 +33,12 @@
       "example": {
         "en": "The build will fail unless every JSON file matches the schema.",
         "zh": "除非每个 JSON 文件都符合规范，否则构建就会失败。"
-      }
+      },
+      "collocations": [
+        "unless otherwise noted",
+        "won't work unless",
+        "not unless"
+      ]
     },
     {
       "word": "provided that",
@@ -44,7 +53,12 @@
       "example": {
         "en": "You can reuse the template freely, provided that you keep the attribution.",
         "zh": "只要保留署名，你可以自由复用这份模板。"
-      }
+      },
+      "collocations": [
+        "provided that everyone agrees",
+        "on condition that",
+        "provided it stays"
+      ]
     },
     {
       "word": "in case",
@@ -59,13 +73,26 @@
       "example": {
         "en": "Save a local backup in case the Wi-Fi drops mid-upload.",
         "zh": "存一份本地备份，以防上传到一半断网。"
-      }
+      },
+      "collocations": [
+        "just in case",
+        "in case of rain",
+        "in case you missed it"
+      ]
     }
   ],
   "links": {
-    "FW": ["but"],
-    "RU": ["tool", "money", "pain"],
-    "Others": ["yes"],
+    "FW": [
+      "but"
+    ],
+    "RU": [
+      "tool",
+      "money",
+      "pain"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "条件功能词的三大微差：if（常规前提）、unless（唯一例外）、provided that（严格契约条件）、in case（提前防备）。"
   },
   "toy": {

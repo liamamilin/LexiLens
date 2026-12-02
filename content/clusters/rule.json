@@ -2,7 +2,10 @@
   "id": "rule",
   "category": "RU",
   "ru": "governance-law",
-  "related_rus": ["society", "work"],
+  "related_rus": [
+    "society",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "rule",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Treat these brand guidelines as a compass, not a cage.",
         "zh": "把这份品牌指南当成罗盘，而不是牢笼。"
-      }
+      },
+      "collocations": [
+        "clear guideline",
+        "brand guidelines",
+        "practical guideline"
+      ]
     },
     {
       "word": "mandate",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The new safety mandate requires helmets on every construction site.",
         "zh": "新安全强制令要求所有工地必须佩戴安全帽。"
-      }
+      },
+      "collocations": [
+        "public mandate",
+        "safety mandate",
+        "official mandate"
+      ]
     },
     {
       "word": "statute",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Under federal statute, the agency must publish its data annually.",
         "zh": "根据联邦成文法，该机构必须每年公开数据。"
-      }
+      },
+      "collocations": [
+        "local statute",
+        "written statute",
+        "under statute"
+      ]
     },
     {
       "word": "precedent",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Approving that exception would set a risky precedent.",
         "zh": "批准那个例外会开一个危险的先例。"
-      }
+      },
+      "collocations": [
+        "set a precedent",
+        "legal precedent",
+        "without precedent"
+      ]
     }
   ],
   "links": {
-    "RU": ["right", "court", "group"],
-    "SD": ["ban", "pass-law", "enforce"],
-    "FW": ["gov-modal", "gov-prep"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "right",
+      "court",
+      "group"
+    ],
+    "SD": [
+      "ban",
+      "pass-law",
+      "enforce"
+    ],
+    "FW": [
+      "gov-modal",
+      "gov-prep"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "听懂英文职场与公共新闻的关键：分清一条规矩到底是柔性建议（guideline）、硬性强制令（mandate）还是正式法律（statute）。"
   },
   "toy": {

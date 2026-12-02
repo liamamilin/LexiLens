@@ -2,7 +2,10 @@
   "id": "on-the-house",
   "category": "Others",
   "ru": "economy",
-  "related_rus": ["daily-life", "relationships"],
+  "related_rus": [
+    "daily-life",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "free",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Because we waited twenty minutes for a table, dessert was on the house.",
         "zh": "因为我们等位等了二十分钟，甜点算店家请客免单。"
-      }
+      },
+      "collocations": [
+        "dessert is on the house",
+        "coffee on the house",
+        "drinks on the house"
+      ]
     },
     {
       "word": "my treat",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Put your wallet away — lunch is my treat today.",
         "zh": "把钱包收起来吧——今天午饭我请客。"
-      }
+      },
+      "collocations": [
+        "lunch is my treat",
+        "it's my treat today",
+        "next round is my treat"
+      ]
     },
     {
       "word": "split the bill",
@@ -59,7 +72,12 @@
       "example": {
         "en": "There are six of us, so let's just split the bill evenly.",
         "zh": "我们一共六个人，直接平摊账单吧。"
-      }
+      },
+      "collocations": [
+        "split the bill evenly",
+        "split the check",
+        "split two ways"
+      ]
     },
     {
       "word": "cost an arm and a leg",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Renting a two-bedroom near the park costs an arm and a leg.",
         "zh": "在公园附近租套两居室简直贵得肉疼。"
-      }
+      },
+      "collocations": [
+        "cost an arm and a leg",
+        "not cost a fortune",
+        "way too pricey"
+      ]
     }
   ],
   "links": {
-    "RU": ["price", "money", "company"],
-    "SD": ["buy", "save"],
-    "FW": ["econ-prep", "econ-scale"],
-    "Others": ["help-yourself", "yes"],
+    "RU": [
+      "price",
+      "money",
+      "company"
+    ],
+    "SD": [
+      "buy",
+      "save"
+    ],
+    "FW": [
+      "econ-prep",
+      "econ-scale"
+    ],
+    "Others": [
+      "help-yourself",
+      "yes"
+    ],
     "notes_zh": "餐桌与买单四大地道习惯语：店家送叫 on the house，我请客叫 my treat，AA 叫 split the bill，贵得肉疼叫 cost an arm and a leg。"
   },
   "toy": {

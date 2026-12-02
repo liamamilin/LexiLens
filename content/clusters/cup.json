@@ -2,7 +2,10 @@
   "id": "cup",
   "category": "RU",
   "ru": "daily-life",
-  "related_rus": ["body", "city"],
+  "related_rus": [
+    "body",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "cup",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He wrapped both hands around a heavy ceramic mug on the porch.",
         "zh": "他在门廊上用双手捧着一个厚实的陶瓷马克杯。"
-      }
+      },
+      "collocations": [
+        "ceramic mug",
+        "coffee mug",
+        "travel mug"
+      ]
     },
     {
       "word": "tumbler",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Her insulated tumbler keeps iced tea cold through a four-hour train ride.",
         "zh": "她的保温随行杯能让冰茶在四小时火车旅途中一直冰凉。"
-      }
+      },
+      "collocations": [
+        "insulated tumbler",
+        "glass tumbler",
+        "reusable tumbler"
+      ]
     },
     {
       "word": "goblet",
@@ -59,14 +72,30 @@
       "example": {
         "en": "Candles flickered beside heavy silver goblets on the banquet table.",
         "zh": "宴会桌上的厚重银质高脚杯旁，烛光微微摇曳。"
-      }
+      },
+      "collocations": [
+        "crystal goblet",
+        "wine goblet",
+        "silver goblet"
+      ]
     }
   ],
   "links": {
-    "RU": ["fish", "meal", "smell"],
-    "SD": ["cook", "clean"],
-    "FW": ["kitchen-prep"],
-    "Others": ["help-yourself"],
+    "RU": [
+      "fish",
+      "meal",
+      "smell"
+    ],
+    "SD": [
+      "cook",
+      "clean"
+    ],
+    "FW": [
+      "kitchen-prep"
+    ],
+    "Others": [
+      "help-yourself"
+    ],
     "notes_zh": "日常喝水别只会说 a cup：工位带把手的厚瓷杯叫 mug，没把手的冰饮随行杯叫 tumbler，高脚仪式大杯叫 goblet。"
   },
   "toy": {

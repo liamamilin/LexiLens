@@ -2,7 +2,10 @@
   "id": "face",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["psychology", "relationships"],
+  "related_rus": [
+    "psychology",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "face",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He furrowed his brow while scanning the error log.",
         "zh": "他扫着错误日志，眉头紧锁。"
-      }
+      },
+      "collocations": [
+        "furrow one's brow",
+        "raise an eyebrow",
+        "sweat on the brow"
+      ]
     },
     {
       "word": "jaw",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Her jaw dropped when the prototype ran in under a second.",
         "zh": "原型不到一秒就跑通时，她惊得下巴都掉了。"
-      }
+      },
+      "collocations": [
+        "jaw-dropping",
+        "clench one's jaw",
+        "sharp jawline"
+      ]
     },
     {
       "word": "cheekbone",
@@ -59,13 +72,26 @@
       "example": {
         "en": "Late afternoon sunlight caught the edge of her cheekbones.",
         "zh": "午后的斜阳掠过她的颧骨边缘。"
-      }
+      },
+      "collocations": [
+        "high cheekbones",
+        "prominent cheekbones",
+        "rosy cheeks"
+      ]
     }
   ],
   "links": {
-    "RU": ["hand", "pain"],
-    "SD": ["look", "breathe"],
-    "Others": ["ouch"],
+    "RU": [
+      "hand",
+      "pain"
+    ],
+    "SD": [
+      "look",
+      "breathe"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "描写人物神态别只会说 “looked surprised / looked angry”——聚焦到 brow（眉宇）和 jaw（下颌），画面立刻活起来。"
   },
   "toy": {

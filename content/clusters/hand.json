@@ -2,7 +2,10 @@
   "id": "hand",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["health", "daily-life"],
+  "related_rus": [
+    "health",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "hand",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He balanced the warm ceramic cup in the palm of his hand.",
         "zh": "他把温热的陶瓷杯稳稳托在掌心里。"
-      }
+      },
+      "collocations": [
+        "palm of your hand",
+        "open palm",
+        "palm-sized"
+      ]
     },
     {
       "word": "knuckle",
@@ -44,7 +52,12 @@
       "example": {
         "en": "She tapped the glass gently with her knuckles.",
         "zh": "她用指关节轻轻敲了敲玻璃。"
-      }
+      },
+      "collocations": [
+        "crack your knuckles",
+        "white-knuckle",
+        "knuckle down"
+      ]
     },
     {
       "word": "fist",
@@ -59,13 +72,28 @@
       "example": {
         "en": "He pumped his fist in the air when the build turned green.",
         "zh": "构建变绿通过时，他朝空中挥了挥拳头。"
-      }
+      },
+      "collocations": [
+        "clenched fist",
+        "fist bump",
+        "raise a fist"
+      ]
     }
   ],
   "links": {
-    "RU": ["face", "pain", "tool"],
-    "SD": ["touch", "walk", "look"],
-    "Others": ["ouch"],
+    "RU": [
+      "face",
+      "pain",
+      "tool"
+    ],
+    "SD": [
+      "touch",
+      "walk",
+      "look"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "在「身体」领域内，hand 直接联动触碰动词（touch）、面部神情（face）与感官本能反应（ouch）。"
   },
   "toy": {

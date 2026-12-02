@@ -32,7 +32,12 @@
       "example": {
         "en": "We rented a stone cottage with a wood stove for the rainy weekend.",
         "zh": "那个下雨的周末，我们租了一间带柴火炉的石头小屋。"
-      }
+      },
+      "collocations": [
+        "cozy cottage",
+        "country cottage",
+        "stone cottage"
+      ]
     },
     {
       "word": "apartment",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Their fourth-floor apartment overlooks a quiet row of ginkgo trees.",
         "zh": "他们四楼的公寓正好俯瞰一排安静的银杏树。"
-      }
+      },
+      "collocations": [
+        "studio apartment",
+        "rent an apartment",
+        "corner apartment"
+      ]
     },
     {
       "word": "skyscraper",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Glass skyscrapers reflect the orange sunset across the river.",
         "zh": "玻璃摩天大楼把河对岸的橘色晚霞映得通亮。"
-      }
+      },
+      "collocations": [
+        "glass skyscraper",
+        "towering skyscraper",
+        "downtown skyscraper"
+      ]
     },
     {
       "word": "landmark",
@@ -77,7 +92,12 @@
       "example": {
         "en": "The century-old clock tower remains the neighborhood's favorite landmark.",
         "zh": "那座百年钟楼依然是这片街区最受喜爱的地标。"
-      }
+      },
+      "collocations": [
+        "historic landmark",
+        "iconic landmark",
+        "local landmark"
+      ]
     }
   ],
   "links": {

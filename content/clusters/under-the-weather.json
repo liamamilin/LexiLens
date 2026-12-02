@@ -2,7 +2,10 @@
   "id": "under-the-weather",
   "category": "Others",
   "ru": "climate",
-  "related_rus": ["health", "relationships"],
+  "related_rus": [
+    "health",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "bad weather",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I'm feeling a bit under the weather today, so I'll join the meeting from home.",
         "zh": "我今天身体有点不太舒服，所以就在家线上参加会议了。"
-      }
+      },
+      "collocations": [
+        "feeling under the weather",
+        "a bit under the weather",
+        "stay home, under the weather"
+      ]
     },
     {
       "word": "rain or shine",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The Saturday farmers' market runs from eight to noon, rain or shine.",
         "zh": "周六农夫市集从八点开到中午，风雨无阻。"
-      }
+      },
+      "collocations": [
+        "open rain or shine",
+        "we walk rain or shine",
+        "rain or shine event"
+      ]
     },
     {
       "word": "raining cats and dogs",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Good thing we packed ponchos — it started raining cats and dogs halfway down the trail.",
         "zh": "幸亏我们带了雨衣——走到半山腰时突然下起了倾盆大雨。"
-      }
+      },
+      "collocations": [
+        "raining cats and dogs",
+        "pouring outside",
+        "total downpour"
+      ]
     },
     {
       "word": "calm before the storm",
@@ -74,14 +92,33 @@
       "example": {
         "en": "That quiet Monday morning turned out to be just the calm before the storm.",
         "zh": "那个安静的周一早晨原来只是暴风雨前的宁静。"
-      }
+      },
+      "collocations": [
+        "calm before the storm",
+        "quiet before launch",
+        "brief calm"
+      ]
     }
   ],
   "links": {
-    "RU": ["rain", "wind", "storm"],
-    "SD": ["forecast", "freeze", "clear-up"],
-    "FW": ["climate-prep", "climate-temp"],
-    "Others": ["out-of-office", "yes"],
+    "RU": [
+      "rain",
+      "wind",
+      "storm"
+    ],
+    "SD": [
+      "forecast",
+      "freeze",
+      "clear-up"
+    ],
+    "FW": [
+      "climate-prep",
+      "climate-temp"
+    ],
+    "Others": [
+      "out-of-office",
+      "yes"
+    ],
     "notes_zh": "英文借天气造出的四大高光习语：微恙请假说 under the weather，风雨无阻说 rain or shine，倾盆大雨说 raining cats and dogs，前夜宁静说 calm before the storm。"
   },
   "toy": {

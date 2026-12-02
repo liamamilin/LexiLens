@@ -2,7 +2,9 @@
   "id": "pain",
   "category": "RU",
   "ru": "health",
-  "related_rus": ["body"],
+  "related_rus": [
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "pain",
@@ -29,7 +31,12 @@
       "example": {
         "en": "My legs still ache after yesterday's hike.",
         "zh": "昨天徒步完，今天腿还在酸痛。"
-      }
+      },
+      "collocations": [
+        "dull ache",
+        "muscle ache",
+        "headache"
+      ]
     },
     {
       "word": "cramp",
@@ -44,7 +51,12 @@
       "example": {
         "en": "He had to stop swimming because of a calf cramp.",
         "zh": "他因为小腿抽筋不得不停下游泳。"
-      }
+      },
+      "collocations": [
+        "leg cramp",
+        "muscle cramp",
+        "stomach cramp"
+      ]
     },
     {
       "word": "sting",
@@ -59,7 +71,12 @@
       "example": {
         "en": "The antiseptic will sting for a second.",
         "zh": "消毒水涂上去会刺痛一下。"
-      }
+      },
+      "collocations": [
+        "sharp sting",
+        "bee sting",
+        "stinging wind"
+      ]
     },
     {
       "word": "throb",
@@ -74,14 +91,35 @@
       "example": {
         "en": "My temple started to throb after three hours in the sun.",
         "zh": "在太阳底下待了三小时后，我太阳穴开始一跳一跳地痛。"
-      }
+      },
+      "collocations": [
+        "throbbing pain",
+        "throbbing headache",
+        "dull throb"
+      ]
     }
   ],
   "links": {
-    "RU": ["illness", "injury", "medicine", "bone", "muscle"],
-    "SD": ["heal", "sick", "tired"],
-    "FW": ["health-prep", "med-time"],
-    "Others": ["ouch", "get-well"],
+    "RU": [
+      "illness",
+      "injury",
+      "medicine",
+      "bone",
+      "muscle"
+    ],
+    "SD": [
+      "heal",
+      "sick",
+      "tired"
+    ],
+    "FW": [
+      "health-prep",
+      "med-time"
+    ],
+    "Others": [
+      "ouch",
+      "get-well"
+    ],
     "notes_zh": "看医生时把笼统的 pain 换成一个精准小词（ache / cramp / sting / throb），再配上 illness、injury 和健康时间介词，描述症状效率翻倍。"
   },
   "toy": {
@@ -97,11 +135,56 @@
     "template_en": "I felt a distinct {verb} right away.",
     "template_zh": "我立刻感到一阵明显的{zh_verb}。",
     "points": [
-      { "word": "ache", "past": "dull ache", "zh_verb": "挥之不去的隐隐酸痛", "x": 20, "y": 22, "tier": "micro", "note_zh": "不尖锐但持续磨人，常见于肌肉劳损或久坐。", "note_en": "Low-grade, continuous, dull discomfort." },
-      { "word": "pain", "past": "pain", "zh_verb": "疼痛（泛指）", "x": 50, "y": 48, "tier": "macro", "note_zh": "兜底大词：来不及细说时先用它指明痛点。", "note_en": "Universal macro term for physical hurt." },
-      { "word": "cramp", "past": "tight cramp", "zh_verb": "肌肉拧紧般的抽筋绞痛", "x": 42, "y": 82, "tier": "micro", "note_zh": "突然收紧痉挛，常见于小腿或腹部。", "note_en": "Sudden involuntary muscle tightening." },
-      { "word": "sting", "past": "sharp sting", "zh_verb": "表层火辣辣的刺痛", "x": 86, "y": 80, "tier": "micro", "note_zh": "像伤口碰酒精或被虫蛰到的尖锐表层痛。", "note_en": "Brief, sharp, surface-level burning hurt." },
-      { "word": "throb", "past": "heavy throb", "zh_verb": "跟着心跳一跳一跳的剧痛", "x": 76, "y": 32, "tier": "micro", "note_zh": "有节奏地搏动发痛，偏头痛和牙髓炎最典型。", "note_en": "Strong pain pulsing in rhythm with your heartbeat." }
+      {
+        "word": "ache",
+        "past": "dull ache",
+        "zh_verb": "挥之不去的隐隐酸痛",
+        "x": 20,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "不尖锐但持续磨人，常见于肌肉劳损或久坐。",
+        "note_en": "Low-grade, continuous, dull discomfort."
+      },
+      {
+        "word": "pain",
+        "past": "pain",
+        "zh_verb": "疼痛（泛指）",
+        "x": 50,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "兜底大词：来不及细说时先用它指明痛点。",
+        "note_en": "Universal macro term for physical hurt."
+      },
+      {
+        "word": "cramp",
+        "past": "tight cramp",
+        "zh_verb": "肌肉拧紧般的抽筋绞痛",
+        "x": 42,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "突然收紧痉挛，常见于小腿或腹部。",
+        "note_en": "Sudden involuntary muscle tightening."
+      },
+      {
+        "word": "sting",
+        "past": "sharp sting",
+        "zh_verb": "表层火辣辣的刺痛",
+        "x": 86,
+        "y": 80,
+        "tier": "micro",
+        "note_zh": "像伤口碰酒精或被虫蛰到的尖锐表层痛。",
+        "note_en": "Brief, sharp, surface-level burning hurt."
+      },
+      {
+        "word": "throb",
+        "past": "heavy throb",
+        "zh_verb": "跟着心跳一跳一跳的剧痛",
+        "x": 76,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "有节奏地搏动发痛，偏头痛和牙髓炎最典型。",
+        "note_en": "Strong pain pulsing in rhythm with your heartbeat."
+      }
     ]
   }
 }

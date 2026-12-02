@@ -2,7 +2,10 @@
   "id": "get-well",
   "category": "Others",
   "ru": "health",
-  "related_rus": ["relationships", "work"],
+  "related_rus": [
+    "relationships",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "take care",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Take it easy for the next few days — work can wait.",
         "zh": "这几天先放轻松歇着——工作可以先放一放。"
-      }
+      },
+      "collocations": [
+        "take it easy today",
+        "just take it easy",
+        "easy does it"
+      ]
     },
     {
       "word": "get well soon",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Sorry to hear you caught the flu — hope you get well soon!",
         "zh": "听说你得了流感真难受——祝你早日康复！"
-      }
+      },
+      "collocations": [
+        "get well soon",
+        "hope you feel better",
+        "wishing you well"
+      ]
     },
     {
       "word": "no rush",
@@ -59,7 +72,12 @@
       "example": {
         "en": "No rush on the slides — focus on getting your energy back first.",
         "zh": "PPT 一点不急——先把精力养回来再说。"
-      }
+      },
+      "collocations": [
+        "no rush at all",
+        "take your time, no rush",
+        "zero rush"
+      ]
     },
     {
       "word": "wishing you a speedy recovery",
@@ -74,13 +92,28 @@
       "example": {
         "en": "Wishing you a speedy recovery — we'll keep everything covered here.",
         "zh": "祝您早日康复——这边的工作我们都会照应好的。"
-      }
+      },
+      "collocations": [
+        "speedy recovery",
+        "full recovery",
+        "smooth recovery"
+      ]
     }
   ],
   "links": {
-    "RU": ["illness", "injury", "doctor"],
-    "SD": ["heal", "sick"],
-    "Others": ["yes", "excuse-me"],
+    "RU": [
+      "illness",
+      "injury",
+      "doctor"
+    ],
+    "SD": [
+      "heal",
+      "sick"
+    ],
+    "Others": [
+      "yes",
+      "excuse-me"
+    ],
     "notes_zh": "别人请病假或生病时，按「亲近度」和「是否涉及工作交接」挑一句，比干巴巴说 Take care 温暖得多。"
   },
   "toy": {

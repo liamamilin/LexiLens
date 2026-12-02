@@ -2,7 +2,10 @@
   "id": "eat",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["daily-life", "health"],
+  "related_rus": [
+    "daily-life",
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "eat",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She nibbled on toasted almonds while reading through the notes.",
         "zh": "她一边看笔记，一边一小口一小口地嚼着烤杏仁。"
-      }
+      },
+      "collocations": [
+        "nibble on snacks",
+        "take a tiny nibble",
+        "light nibble"
+      ]
     },
     {
       "word": "savor",
@@ -44,7 +52,12 @@
       "example": {
         "en": "We took our time to savor the freshly seared sea bass.",
         "zh": "我们放慢节奏，细细品味刚煎好的海鲈鱼。"
-      }
+      },
+      "collocations": [
+        "savor every bite",
+        "savor the moment",
+        "slowly savor"
+      ]
     },
     {
       "word": "gobble",
@@ -59,7 +72,12 @@
       "example": {
         "en": "He gobbled down a sandwich before sprinting to the station.",
         "zh": "他在冲向车站前狼吞虎咽塞下了一个三明治。"
-      }
+      },
+      "collocations": [
+        "gobble down lunch",
+        "gobble up",
+        "hurriedly gobble"
+      ]
     },
     {
       "word": "devour",
@@ -74,13 +92,26 @@
       "example": {
         "en": "After a ten-mile hike, we devoured the entire platter of noodles.",
         "zh": "徒步十英里后，我们风卷残云扫光了整盘面条。"
-      }
+      },
+      "collocations": [
+        "devour a meal",
+        "devour a good book",
+        "eagerly devour"
+      ]
     }
   ],
   "links": {
-    "RU": ["fish", "hand"],
-    "SD": ["breathe", "touch"],
-    "Others": ["ouch"],
+    "RU": [
+      "fish",
+      "hand"
+    ],
+    "SD": [
+      "breathe",
+      "touch"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "和 fish 完美联动：只要调「吃的速度」和「享受/渴望度」两个轴，nibble / savor / gobble / devour 一下全活过来。"
   },
   "toy": {
@@ -96,11 +127,56 @@
     "template_en": "She {verb} the warm croissant at the corner café.",
     "template_zh": "她在街角咖啡馆{zh_verb}那个温热的可颂。",
     "points": [
-      { "word": "nibble", "past": "nibbled on", "zh_verb": "一小口一小口轻轻啃着", "x": 16, "y": 24, "tier": "micro", "note_zh": "小口、轻快、不太饿或边聊边吃。", "note_en": "Tiny, light, casual bites." },
-      { "word": "savor", "past": "savored", "zh_verb": "闭眼细细品味着", "x": 20, "y": 86, "tier": "micro", "note_zh": "刻意放慢速度，把每一层黄油香气都享受透。", "note_en": "Slow, deeply appreciative enjoyment." },
-      { "word": "eat", "past": "ate", "zh_verb": "平常地吃了", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：中性通用，不透露快慢或心情。", "note_en": "Neutral macro anchor for eating." },
-      { "word": "gobble", "past": "gobbled down", "zh_verb": "急匆匆几口扒完了", "x": 86, "y": 26, "tier": "micro", "note_zh": "赶时间或太饿，顾不上品尝就飞快吞完。", "note_en": "Rushed, noisy, hasty swallowing." },
-      { "word": "devour", "past": "devoured", "zh_verb": "如饥似渴大快朵颐扫光了", "x": 90, "y": 88, "tier": "micro", "note_zh": "又快又酣畅淋漓，也常用来比喻一口气读完好书。", "note_en": "Eager, total consumption — great for food and books alike." }
+      {
+        "word": "nibble",
+        "past": "nibbled on",
+        "zh_verb": "一小口一小口轻轻啃着",
+        "x": 16,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "小口、轻快、不太饿或边聊边吃。",
+        "note_en": "Tiny, light, casual bites."
+      },
+      {
+        "word": "savor",
+        "past": "savored",
+        "zh_verb": "闭眼细细品味着",
+        "x": 20,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "刻意放慢速度，把每一层黄油香气都享受透。",
+        "note_en": "Slow, deeply appreciative enjoyment."
+      },
+      {
+        "word": "eat",
+        "past": "ate",
+        "zh_verb": "平常地吃了",
+        "x": 50,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "原点大词：中性通用，不透露快慢或心情。",
+        "note_en": "Neutral macro anchor for eating."
+      },
+      {
+        "word": "gobble",
+        "past": "gobbled down",
+        "zh_verb": "急匆匆几口扒完了",
+        "x": 86,
+        "y": 26,
+        "tier": "micro",
+        "note_zh": "赶时间或太饿，顾不上品尝就飞快吞完。",
+        "note_en": "Rushed, noisy, hasty swallowing."
+      },
+      {
+        "word": "devour",
+        "past": "devoured",
+        "zh_verb": "如饥似渴大快朵颐扫光了",
+        "x": 90,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "又快又酣畅淋漓，也常用来比喻一口气读完好书。",
+        "note_en": "Eager, total consumption — great for food and books alike."
+      }
     ]
   }
 }

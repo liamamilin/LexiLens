@@ -2,7 +2,10 @@
   "id": "clean",
   "category": "SD",
   "ru": "daily-life",
-  "related_rus": ["health", "environment"],
+  "related_rus": [
+    "health",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "clean",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Let's tidy up the living room before our guests arrive.",
         "zh": "客人来之前，我们把客厅简单整理归位一下。"
-      }
+      },
+      "collocations": [
+        "tidy up",
+        "neat and tidy",
+        "tidy desk"
+      ]
     },
     {
       "word": "wipe",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Wipe the kitchen counter dry after washing the mugs.",
         "zh": "洗完马克杯后，把厨房台面擦干。"
-      }
+      },
+      "collocations": [
+        "wipe down",
+        "wipe clean",
+        "quick wipe"
+      ]
     },
     {
       "word": "rinse",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Always rinse fresh berries under cool water right before eating.",
         "zh": "吃新鲜浆果前，先用凉水冲洗一下。"
-      }
+      },
+      "collocations": [
+        "rinse off",
+        "rinse thoroughly",
+        "quick rinse"
+      ]
     },
     {
       "word": "scrub",
@@ -74,13 +92,28 @@
       "example": {
         "en": "Soak the pan in warm water first so you don't have to scrub so hard.",
         "zh": "先把锅用温水泡一下，省得待会儿那么费劲猛刷。"
-      }
+      },
+      "collocations": [
+        "scrub clean",
+        "scrub the pan",
+        "give it a good scrub"
+      ]
     }
   ],
   "links": {
-    "RU": ["cup", "clothes", "waste"],
-    "SD": ["cook", "touch"],
-    "FW": ["kitchen-prep", "daily-freq"],
+    "RU": [
+      "cup",
+      "clothes",
+      "waste"
+    ],
+    "SD": [
+      "cook",
+      "touch"
+    ],
+    "FW": [
+      "kitchen-prep",
+      "daily-freq"
+    ],
     "notes_zh": "家务动词全靠手感和水感区分：干手摆整齐是 tidy，抹布轻抹是 wipe，水流冲泡沫是 rinse，硬刷使劲搓是 scrub。"
   },
   "toy": {
@@ -96,11 +129,56 @@
     "template_en": "After dinner, it took just five minutes to {verb} the sink area.",
     "template_zh": "晚饭后，只花了五分钟就把水槽区{zh_verb}。",
     "points": [
-      { "word": "tidy", "past": "tidy up", "zh_verb": "顺手整理归位好了", "x": 18, "y": 16, "tier": "micro", "note_zh": "不沾水，纯粹把散落物品摆回整齐秩序。", "note_en": "Dry organizing — putting clutter back in place." },
-      { "word": "wipe", "past": "wipe down", "zh_verb": "用抹布轻擦干净了", "x": 28, "y": 54, "tier": "micro", "note_zh": "抹布一擦而过，带走表面水渍和碎屑。", "note_en": "Quick surface sweep with a cloth." },
-      { "word": "clean", "past": "clean", "zh_verb": "打扫干净了（通用）", "x": 52, "y": 46, "tier": "macro", "note_zh": "原点大词：涵盖收拾、擦洗、吸尘全套家务。", "note_en": "Neutral macro anchor for housekeeping." },
-      { "word": "rinse", "past": "rinse out", "zh_verb": "用流动清水冲洗干净了", "x": 42, "y": 88, "tier": "micro", "note_zh": "省力但大量用水：专指冲掉浮尘或洗洁精泡沫。", "note_en": "Running water flush without heavy scrubbing." },
-      { "word": "scrub", "past": "scrub clean", "zh_verb": "拿刷子使劲刷洗干净了", "x": 90, "y": 84, "tier": "micro", "note_zh": "水 + 刷子 + 最大力气，专克顽固焦垢。", "note_en": "Heavy-duty brushing against stubborn grime." }
+      {
+        "word": "tidy",
+        "past": "tidy up",
+        "zh_verb": "顺手整理归位好了",
+        "x": 18,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "不沾水，纯粹把散落物品摆回整齐秩序。",
+        "note_en": "Dry organizing — putting clutter back in place."
+      },
+      {
+        "word": "wipe",
+        "past": "wipe down",
+        "zh_verb": "用抹布轻擦干净了",
+        "x": 28,
+        "y": 54,
+        "tier": "micro",
+        "note_zh": "抹布一擦而过，带走表面水渍和碎屑。",
+        "note_en": "Quick surface sweep with a cloth."
+      },
+      {
+        "word": "clean",
+        "past": "clean",
+        "zh_verb": "打扫干净了（通用）",
+        "x": 52,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "原点大词：涵盖收拾、擦洗、吸尘全套家务。",
+        "note_en": "Neutral macro anchor for housekeeping."
+      },
+      {
+        "word": "rinse",
+        "past": "rinse out",
+        "zh_verb": "用流动清水冲洗干净了",
+        "x": 42,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "省力但大量用水：专指冲掉浮尘或洗洁精泡沫。",
+        "note_en": "Running water flush without heavy scrubbing."
+      },
+      {
+        "word": "scrub",
+        "past": "scrub clean",
+        "zh_verb": "拿刷子使劲刷洗干净了",
+        "x": 90,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "水 + 刷子 + 最大力气，专克顽固焦垢。",
+        "note_en": "Heavy-duty brushing against stubborn grime."
+      }
     ]
   }
 }

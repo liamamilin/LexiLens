@@ -2,7 +2,10 @@
   "id": "fix-tech",
   "category": "SD",
   "ru": "technology",
-  "related_rus": ["work", "science"],
+  "related_rus": [
+    "work",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "fix",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Tweaking the margin by four pixels made the mobile layout click into place.",
         "zh": "把边距微调了四个像素后，手机端排版瞬间顺眼多了。"
-      }
+      },
+      "collocations": [
+        "minor tweak",
+        "quick tweak",
+        "tweak the settings"
+      ]
     },
     {
       "word": "patch",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Admins rushed to patch the login server within hours of the alert.",
         "zh": "收到警报几小时内，管理员就火速给登录服务器打上了补丁。"
-      }
+      },
+      "collocations": [
+        "security patch",
+        "quick patch",
+        "patch a bug"
+      ]
     },
     {
       "word": "debug",
@@ -59,7 +72,12 @@
       "example": {
         "en": "She spent the afternoon helping a junior engineer debug the sync script.",
         "zh": "她花了一下午帮一位初级工程师排查同步脚本的漏洞。"
-      }
+      },
+      "collocations": [
+        "debug the issue",
+        "step-by-step debugging",
+        "debug mode"
+      ]
     },
     {
       "word": "overhaul",
@@ -74,14 +92,31 @@
       "example": {
         "en": "After ten years of quick fixes, the transit agency overhauled its ticketing core.",
         "zh": "经历了十年零敲碎打的修补后，交通局彻底重构了票务核心系统。"
-      }
+      },
+      "collocations": [
+        "complete overhaul",
+        "major overhaul",
+        "system overhaul"
+      ]
     }
   ],
   "links": {
-    "RU": ["bug", "system", "tool"],
-    "SD": ["design-tech", "automate"],
-    "FW": ["tech-prep", "tech-adj"],
-    "Others": ["cutting-edge"],
+    "RU": [
+      "bug",
+      "system",
+      "tool"
+    ],
+    "SD": [
+      "design-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-prep",
+      "tech-adj"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
     "notes_zh": "科技维护五档动作：轻轻拧一下叫 tweak，紧急堵漏洞叫 patch，抽丝剥茧除虫叫 debug，通用修好叫 fix，彻底大修重构叫 overhaul。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "To keep the aging checkout service running smoothly, engineers decided to {verb} it.",
     "template_zh": "为了让老化的结账服务顺畅运行，工程师们决定将其{zh_verb}。",
     "points": [
-      { "word": "patch", "past": "patch", "zh_verb": "紧急打上安全补丁封住漏洞", "x": 16, "y": 24, "tier": "micro", "note_zh": "快准狠堵漏：改动小、优先止血。", "note_en": "Fast targeted seal for an urgent flaw." },
-      { "word": "debug", "past": "debug", "zh_verb": "顺着日志彻底排查除虫", "x": 20, "y": 78, "tier": "micro", "note_zh": "深度排障：找到藏在深处的根本原因。", "note_en": "Deep root-cause hunt and elimination." },
-      { "word": "fix", "past": "fix", "zh_verb": "修好故障（通用）", "x": 50, "y": 46, "tier": "macro", "note_zh": "万能大词：不管小修大修都能用。", "note_en": "Everyday anchor for repairing anything broken." },
-      { "word": "tweak", "past": "tweak", "zh_verb": "微调几个参数让体验更顺滑", "x": 80, "y": 18, "tier": "micro", "note_zh": "最轻量打磨：不改骨架，只调精细手感。", "note_en": "Tiny, careful adjustment for better polish." },
-      { "word": "overhaul", "past": "overhaul", "zh_verb": "大刀阔斧全面拆解重构", "x": 88, "y": 90, "tier": "micro", "note_zh": "最大手术：彻底推翻旧结构重新来过。", "note_en": "Complete teardown and modern rebuild." }
+      {
+        "word": "patch",
+        "past": "patch",
+        "zh_verb": "紧急打上安全补丁封住漏洞",
+        "x": 16,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "快准狠堵漏：改动小、优先止血。",
+        "note_en": "Fast targeted seal for an urgent flaw."
+      },
+      {
+        "word": "debug",
+        "past": "debug",
+        "zh_verb": "顺着日志彻底排查除虫",
+        "x": 20,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "深度排障：找到藏在深处的根本原因。",
+        "note_en": "Deep root-cause hunt and elimination."
+      },
+      {
+        "word": "fix",
+        "past": "fix",
+        "zh_verb": "修好故障（通用）",
+        "x": 50,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "万能大词：不管小修大修都能用。",
+        "note_en": "Everyday anchor for repairing anything broken."
+      },
+      {
+        "word": "tweak",
+        "past": "tweak",
+        "zh_verb": "微调几个参数让体验更顺滑",
+        "x": 80,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "最轻量打磨：不改骨架，只调精细手感。",
+        "note_en": "Tiny, careful adjustment for better polish."
+      },
+      {
+        "word": "overhaul",
+        "past": "overhaul",
+        "zh_verb": "大刀阔斧全面拆解重构",
+        "x": 88,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "最大手术：彻底推翻旧结构重新来过。",
+        "note_en": "Complete teardown and modern rebuild."
+      }
     ]
   }
 }

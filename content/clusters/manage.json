@@ -2,7 +2,10 @@
   "id": "manage",
   "category": "SD",
   "ru": "work",
-  "related_rus": ["relationships", "governance-law"],
+  "related_rus": [
+    "relationships",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "manage",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Great founders know which decisions to keep and which to delegate.",
         "zh": "优秀的创始人知道哪些决策要自己抓，哪些该授权出去。"
-      }
+      },
+      "collocations": [
+        "delegate tasks",
+        "learn to delegate",
+        "effectively delegate"
+      ]
     },
     {
       "word": "oversee",
@@ -44,7 +52,12 @@
       "example": {
         "en": "In her new role, she oversees quality across four regional factories.",
         "zh": "在新岗位上，她统筹把关四个区域工厂的产品质量。"
-      }
+      },
+      "collocations": [
+        "oversee operations",
+        "oversee the launch",
+        "closely oversee"
+      ]
     },
     {
       "word": "micromanage",
@@ -59,7 +72,12 @@
       "example": {
         "en": "When leaders micromanage every pixel, talented people quickly stop caring.",
         "zh": "当领导连每个像素都要微观干预时，有才华的人很快就会失去热情。"
-      }
+      },
+      "collocations": [
+        "hate being micromanaged",
+        "avoid micromanaging",
+        "constant micromanagement"
+      ]
     },
     {
       "word": "streamline",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Automating invoices streamlined our monthly closing from five days to one.",
         "zh": "自动开票把我们的月度结账流程从五天精简到了一天。"
-      }
+      },
+      "collocations": [
+        "streamline the workflow",
+        "streamline onboarding",
+        "clean and streamlined"
+      ]
     }
   ],
   "links": {
-    "RU": ["boss", "job", "meeting"],
-    "SD": ["cooperate", "quit", "explain"],
-    "FW": ["work-prep", "work-status"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "boss",
+      "job",
+      "meeting"
+    ],
+    "SD": [
+      "cooperate",
+      "quit",
+      "explain"
+    ],
+    "FW": [
+      "work-prep",
+      "work-status"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "管理方式一眼看穿：放手交任务叫 delegate，高处把关叫 oversee，事事插手叫 micromanage，砍冗余提效叫 streamline。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "To keep the launch on track, the team lead had to {verb} the workflow.",
     "template_zh": "为了让上线顺利推进，团队负责人必须把工作流{zh_verb}。",
     "points": [
-      { "word": "micromanage", "past": "micromanage", "zh_verb": "事无巨细地微观干预", "x": 14, "y": 20, "tier": "micro", "note_zh": "控制欲拉满、紧盯最细枝末节，最易耗尽团队信任。", "note_en": "Maximum control at the tiniest level — drains morale." },
-      { "word": "manage", "past": "manage", "zh_verb": "管理起来（通用）", "x": 50, "y": 48, "tier": "macro", "note_zh": "中心基准：可松可紧，覆盖一切管理行为。", "note_en": "Neutral baseline — says nothing about style." },
-      { "word": "delegate", "past": "delegate", "zh_verb": "拆解并授权下去", "x": 88, "y": 26, "tier": "micro", "note_zh": "最高信任度：把具体任务与决策权交给合适的人。", "note_en": "Hands ownership of tasks to teammates." },
-      { "word": "streamline", "past": "streamline", "zh_verb": "精简优化掉冗余环节", "x": 38, "y": 86, "tier": "micro", "note_zh": "聚焦系统效率：砍掉多余步骤，让流程更丝滑。", "note_en": "Eliminates friction from the system itself." },
-      { "word": "oversee", "past": "oversee", "zh_verb": "站在全局高度统筹把关", "x": 82, "y": 84, "tier": "micro", "note_zh": "高空视野 + 信任团队：只盯方向与最终质量。", "note_en": "High-altitude supervision without hovering." }
+      {
+        "word": "micromanage",
+        "past": "micromanage",
+        "zh_verb": "事无巨细地微观干预",
+        "x": 14,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "控制欲拉满、紧盯最细枝末节，最易耗尽团队信任。",
+        "note_en": "Maximum control at the tiniest level — drains morale."
+      },
+      {
+        "word": "manage",
+        "past": "manage",
+        "zh_verb": "管理起来（通用）",
+        "x": 50,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "中心基准：可松可紧，覆盖一切管理行为。",
+        "note_en": "Neutral baseline — says nothing about style."
+      },
+      {
+        "word": "delegate",
+        "past": "delegate",
+        "zh_verb": "拆解并授权下去",
+        "x": 88,
+        "y": 26,
+        "tier": "micro",
+        "note_zh": "最高信任度：把具体任务与决策权交给合适的人。",
+        "note_en": "Hands ownership of tasks to teammates."
+      },
+      {
+        "word": "streamline",
+        "past": "streamline",
+        "zh_verb": "精简优化掉冗余环节",
+        "x": 38,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "聚焦系统效率：砍掉多余步骤，让流程更丝滑。",
+        "note_en": "Eliminates friction from the system itself."
+      },
+      {
+        "word": "oversee",
+        "past": "oversee",
+        "zh_verb": "站在全局高度统筹把关",
+        "x": 82,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "高空视野 + 信任团队：只盯方向与最终质量。",
+        "note_en": "High-altitude supervision without hovering."
+      }
     ]
   }
 }

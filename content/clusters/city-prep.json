@@ -32,7 +32,12 @@
       "example": {
         "en": "There are three independent bookshops on Valencia Street.",
         "zh": "瓦伦西亚街上有三家独立书店。"
-      }
+      },
+      "collocations": [
+        "on Main Street",
+        "on the corner",
+        "on the left"
+      ]
     },
     {
       "word": "at (an exact address)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Meet me at 120 Harbor Road right next to the red mailbox.",
         "zh": "在海港路 120 号红色邮箱旁边跟我碰头。"
-      }
+      },
+      "collocations": [
+        "at 42 Oak Street",
+        "at the north exit",
+        "at the bus stop"
+      ]
     },
     {
       "word": "across from",
@@ -62,7 +72,12 @@
       "example": {
         "en": "You can't miss the flower kiosk — it's right across from the subway exit.",
         "zh": "你不会错过那家花亭的——它就在地铁出口正对面。"
-      }
+      },
+      "collocations": [
+        "right across from",
+        "across from the park",
+        "across from the station"
+      ]
     }
   ],
   "links": {

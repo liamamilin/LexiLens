@@ -2,7 +2,10 @@
   "id": "learn",
   "category": "SD",
   "ru": "learning",
-  "related_rus": ["mind", "work"],
+  "related_rus": [
+    "mind",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "learn",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She picked up natural Spanish just by working in a neighborhood bakery.",
         "zh": "她在社区面包店打工时，顺手就学会了一口地道的西班牙语。"
-      }
+      },
+      "collocations": [
+        "pick up quickly",
+        "pick up a new skill",
+        "pick up phrases"
+      ]
     },
     {
       "word": "cram",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Cramming fifty words the night before rarely survives next week.",
         "zh": "考前一晚突击硬背五十个词，通常撑不过下周。"
-      }
+      },
+      "collocations": [
+        "cram for an exam",
+        "last-minute cramming",
+        "cram overnight"
+      ]
     },
     {
       "word": "absorb",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Give yourself quiet time to absorb one concept before jumping to the next.",
         "zh": "跳到下一个概念前，给自己留点安静时间把这一个吸收透。"
-      }
+      },
+      "collocations": [
+        "absorb new ideas",
+        "soak up and absorb",
+        "fully absorb"
+      ]
     },
     {
       "word": "master",
@@ -74,13 +92,29 @@
       "example": {
         "en": "Master the twenty fallback words before chasing rare idioms.",
         "zh": "在追逐生僻习语之前，先把二十个兜底大词彻底驾驭透。"
-      }
+      },
+      "collocations": [
+        "master the basics",
+        "master a craft",
+        "slowly master"
+      ]
     }
   ],
   "links": {
-    "RU": ["skill", "method", "mistake"],
-    "SD": ["practice", "understand", "think"],
-    "FW": ["learn-prep", "until-learn"],
+    "RU": [
+      "skill",
+      "method",
+      "mistake"
+    ],
+    "SD": [
+      "practice",
+      "understand",
+      "think"
+    ],
+    "FW": [
+      "learn-prep",
+      "until-learn"
+    ],
     "notes_zh": "五种截然不同的学习质感：随手学会（pick up）、临时硬塞（cram）、海绵吸收（absorb）、系统练到精通（master）。"
   },
   "toy": {
@@ -96,11 +130,56 @@
     "template_en": "Over the semester, he managed to {verb} the core patterns.",
     "template_zh": "这一个学期下来，他{zh_verb}核心规律。",
     "points": [
-      { "word": "pick up", "past": "pick up", "zh_verb": "耳濡目染顺手学会了", "x": 20, "y": 18, "tier": "micro", "note_zh": "轻松、零散、在真实语境里不知不觉学会。", "note_en": "Casual, effortless learning through exposure." },
-      { "word": "cram", "past": "cram", "zh_verb": "咬牙突击硬背下了", "x": 18, "y": 80, "tier": "micro", "note_zh": "短时高压死记硬背，看似拼命但消化极浅。", "note_en": "Intense last-minute stuffing with shallow retention." },
-      { "word": "learn", "past": "learn", "zh_verb": "学到了（通用）", "x": 50, "y": 50, "tier": "macro", "note_zh": "原点大词：客观中性，不说明快慢深浅。", "note_en": "Neutral macro anchor for gaining knowledge." },
-      { "word": "absorb", "past": "absorb", "zh_verb": "像海绵一样充分吸收了", "x": 78, "y": 28, "tier": "micro", "note_zh": "不急不躁沉浸消化，真正变成自己的直觉。", "note_en": "Deep, natural soaking-in over time." },
-      { "word": "master", "past": "master", "zh_verb": "系统打磨并彻底精通了", "x": 90, "y": 88, "tier": "micro", "note_zh": "刻意投入 + 深度内化，达到游刃有余的掌控。", "note_en": "Sustained effort leading to complete command." }
+      {
+        "word": "pick up",
+        "past": "pick up",
+        "zh_verb": "耳濡目染顺手学会了",
+        "x": 20,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "轻松、零散、在真实语境里不知不觉学会。",
+        "note_en": "Casual, effortless learning through exposure."
+      },
+      {
+        "word": "cram",
+        "past": "cram",
+        "zh_verb": "咬牙突击硬背下了",
+        "x": 18,
+        "y": 80,
+        "tier": "micro",
+        "note_zh": "短时高压死记硬背，看似拼命但消化极浅。",
+        "note_en": "Intense last-minute stuffing with shallow retention."
+      },
+      {
+        "word": "learn",
+        "past": "learn",
+        "zh_verb": "学到了（通用）",
+        "x": 50,
+        "y": 50,
+        "tier": "macro",
+        "note_zh": "原点大词：客观中性，不说明快慢深浅。",
+        "note_en": "Neutral macro anchor for gaining knowledge."
+      },
+      {
+        "word": "absorb",
+        "past": "absorb",
+        "zh_verb": "像海绵一样充分吸收了",
+        "x": 78,
+        "y": 28,
+        "tier": "micro",
+        "note_zh": "不急不躁沉浸消化，真正变成自己的直觉。",
+        "note_en": "Deep, natural soaking-in over time."
+      },
+      {
+        "word": "master",
+        "past": "master",
+        "zh_verb": "系统打磨并彻底精通了",
+        "x": 90,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "刻意投入 + 深度内化，达到游刃有余的掌控。",
+        "note_en": "Sustained effort leading to complete command."
+      }
     ]
   }
 }

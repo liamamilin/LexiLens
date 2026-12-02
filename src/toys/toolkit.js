@@ -122,12 +122,12 @@ function timeToSpoken(h24, m) {
 
 export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeTool) {
   const isEn = langMode === 'en';
-  const tool = ['dates', 'numbers', 'units', 'colors', 'irregular'].includes(activeTool) ? activeTool : 'dates';
+  const tool = ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation'].includes(activeTool) ? activeTool : 'dates';
 
   root.innerHTML = `
     <section class="hero" style="margin-bottom:20px;">
       <div class="hero-eyebrow">
-        ${isEn ? 'Language Toolkit · 5 Interactive Everyday Drills' : '基础工具箱 · 5 大高频封闭系统交互速查'}
+        ${isEn ? 'Language Toolkit · 6 Interactive Everyday Drills' : '基础工具箱 · 6 大高频封闭系统交互速查'}
       </div>
       <h1>${isEn ? 'Dates, Numbers, Units, Colors & Irregular Verbs — interactive, not rote tables.' : '日期、数字、度量衡、颜色指路与不规则动词：直接上手玩熟'}</h1>
       <p>
@@ -154,6 +154,9 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
         <button class="toolkit-tab ${tool === 'irregular' ? 'active' : ''}" data-tool="irregular">
           ⚡ ${isEn ? '90 Irregular Verbs' : '90 个不规则动词'}
         </button>
+        <button class="toolkit-tab ${tool === 'pronunciation' ? 'active' : ''}" data-tool="pronunciation">
+          🔊 ${isEn ? 'Pronunciation Traps' : '发音排雷 (24)'}
+        </button>
       </div>
       <button class="btn-ghost ${getSpeechRate() < 0.85 ? 'auto-speak-btn active' : ''}" id="tk-rate-btn">
         ${getSpeechRate() < 0.85 ? (isEn ? '🐢 0.7× Slow' : '🐢 0.7× 慢速') : (isEn ? '🐇 Normal' : '🐇 正常语速')}
@@ -177,6 +180,7 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
   else if (tool === 'numbers') renderNumbersPanel(body, toolkitData?.numbers_units, isEn);
   else if (tool === 'units') renderUnitsPanel(body, toolkitData?.units_measures, isEn);
   else if (tool === 'colors') renderColorsPanel(body, toolkitData?.colors_directions, isEn);
+  else if (tool === 'pronunciation') renderPronunciationPanel(body, toolkitData?.pronunciation_traps, isEn);
   else renderIrregularPanel(body, toolkitData?.irregular_verbs, isEn);
 }
 
@@ -1104,6 +1108,122 @@ function renderColorsPanel(container, data, isEn) {
 
   paint();
 }
+function renderPronunciationPanel(container, data, isEn) {
+  const groups = data?.groups || [];
+  let quizIdx = 0;
+  let quizFb = '';
+
+  const P_QUIZ = [
+    {
+      q_zh: '酒店前台说为您升级了 corner suite，这个词应该怎么读？',
+      q_en: 'How is "suite" (hotel room) pronounced?',
+      opts: ['读同 suit（西装）', '读同 sweet（甜）', '读同 sweat（汗）'],
+      ans: '读同 sweet（甜）',
+      tip_zh: 'suite 读 /swiːt/（和 sweet 完全同音），千万别读成西装 suit！',
+    },
+    {
+      q_zh: '以下哪个高频词里的字母 b 是「彻底静音」不发音的？',
+      q_en: 'In which word is the letter "b" completely silent?',
+      opts: ['subtle / debt', 'habit / cabin', 'public / club'],
+      ans: 'subtle / debt',
+      tip_zh: 'subtle (/ˈsʌtəl/)、debt (/det/)、plumber (/ˈplʌmər/) 的 b 全部静音！',
+    },
+    {
+      q_zh: '坐飞机想选“靠过道座位（aisle seat）”，aisle 怎么读？',
+      q_en: 'How is "aisle" (in aisle seat) pronounced?',
+      opts: ['读同 I\'ll (/aɪl/)', '读同 easel', '读同 as-le'],
+      ans: '读同 I\'ll (/aɪl/)',
+      tip_zh: 'aisle 和 island 里的 s 都不发音，aisle 读起来和 I\'ll 一模一样！',
+    },
+    {
+      q_zh: '想表达“我们来录一段音频（动词 record）”，重音应该落在哪个音节？',
+      q_en: 'When "record" is used as a VERB (to capture audio), where is the stress?',
+      opts: ['第一音节 REcord', '第二音节 reCORD', '两个音节一样重'],
+      ans: '第二音节 reCORD',
+      tip_zh: '记住前名后动口诀：名词唱片/记录读 REcord，动词录制读 reCORD。',
+    },
+  ];
+
+  function paint() {
+    const q = P_QUIZ[quizIdx];
+    container.innerHTML = `
+      <section class="toy-panel">
+        <div class="toy-panel-head">
+          <h2 class="toy-panel-title">🔊 ${isEn ? '24 High-Frequency Pronunciation Traps' : '24 个最容易开口露怯的高频发音排雷'}</h2>
+        </div>
+        <p class="toy-prompt">
+          ${isEn ? 'Tap any word or sentence to hear crisp pronunciation (use 🐢 0.7× Slow above to catch every silent letter).' : '点一下任意单词听正音（建议打开上方 🐢 0.7× 慢速听清静音字母与重音移位）。'}
+        </p>
+
+        <div class="challenge-box" style="margin-top:0; margin-bottom:18px;">
+          <div class="challenge-head">
+            <span>⚡ ${isEn ? `Quick Ear Check (${quizIdx + 1}/${P_QUIZ.length})` : `发音排雷快测 (${quizIdx + 1}/${P_QUIZ.length})`}</span>
+            <button class="btn-ghost" id="next-pron-quiz">${isEn ? 'Next →' : '换一题 →'}</button>
+          </div>
+          <div style="font-size:15.5px; font-weight:700; margin-bottom:8px;">${isEn ? q.q_en : q.q_zh}</div>
+          <div class="challenge-actions">
+            ${q.opts.map((o) => `<button class="btn-ghost" data-pquiz="${escAttr(o)}">${o}</button>`).join('')}
+            ${quizFb ? `<span class="challenge-feedback ${quizFb.startsWith('✓') ? 'ok' : 'miss'}">${quizFb}</span>` : ''}
+          </div>
+        </div>
+
+        ${groups
+          .map(
+            (g) => `
+          <section class="domain-group-section">
+            <div class="domain-group-head">
+              <h3 class="domain-group-title"><span>${isEn ? g.title_en : g.title_zh}</span></h3>
+              <span class="section-sub">${isEn ? g.desc_en : g.desc_zh}</span>
+            </div>
+            <div class="micro-grid">
+              ${g.items
+                .map((it) => {
+                  const speakWord = it.word.includes('/') ? it.word.split('/')[0].trim().toLowerCase() : it.word;
+                  return `
+                    <div class="micro-card">
+                      <div class="micro-head">
+                        <span class="micro-word">${it.word}</span>
+                        <button class="speak-btn" data-speak="${escAttr(speakWord)}">🔊 ${isEn ? 'Word' : '正音'}</button>
+                      </div>
+                      <div class="micro-meta">${it.phonetic}${isEn ? '' : ` · ${it.zh}`}</div>
+                      ${isEn ? '' : `<div class="micro-rule"><strong>排雷：</strong>${it.trap_zh}</div>`}
+                      <div class="micro-example">
+                        <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                          <span>${it.example_en}</span>
+                          <button class="speak-btn" data-speak="${escAttr(it.example_en)}">🔊</button>
+                        </div>
+                      </div>
+                    </div>
+                  `;
+                })
+                .join('')}
+            </div>
+          </section>
+        `
+          )
+          .join('')}
+      </section>
+    `;
+
+    container.querySelectorAll('[data-pquiz]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        quizFb = btn.dataset.pquiz === q.ans
+          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
+          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        paint();
+      });
+    });
+    container.querySelector('#next-pron-quiz')?.addEventListener('click', () => {
+      quizIdx = (quizIdx + 1) % P_QUIZ.length;
+      quizFb = '';
+      paint();
+    });
+    bindSpeakButtons(container);
+  }
+
+  paint();
+}
+
 function bindSpeakButtons(root) {
   root.querySelectorAll('[data-speak]').forEach((btn) => {
     btn.addEventListener('click', (e) => {

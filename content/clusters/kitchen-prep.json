@@ -2,7 +2,10 @@
   "id": "kitchen-prep",
   "category": "FW",
   "ru": "daily-life",
-  "related_rus": ["body", "matter-space"],
+  "related_rus": [
+    "body",
+    "matter-space"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "in / on / with",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Sear the salmon fillet in a tablespoon of olive oil.",
         "zh": "用一汤匙橄榄油煎三文鱼排。"
-      }
+      },
+      "collocations": [
+        "in a cast-iron pan",
+        "sauté in olive oil",
+        "in a warm mug"
+      ]
     },
     {
       "word": "on (a plate / the menu / low heat)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Freshly caught sea bass is back on the menu tonight.",
         "zh": "新鲜捕捞的海鲈鱼今晚重新回到菜单上了。"
-      }
+      },
+      "collocations": [
+        "simmer on low heat",
+        "on the menu",
+        "serve on a warm plate"
+      ]
     },
     {
       "word": "with (lemon / herbs / a side)",
@@ -59,13 +72,29 @@
       "example": {
         "en": "We ordered grilled cod with roasted carrots and a wedge of lemon.",
         "zh": "我们点了烤鳕鱼，搭配烤胡萝卜和一块柠檬。"
-      }
+      },
+      "collocations": [
+        "served with herbs",
+        "with a wedge of lemon",
+        "with a side salad"
+      ]
     }
   ],
   "links": {
-    "RU": ["fish", "cup", "meal"],
-    "SD": ["cook", "clean", "taste"],
-    "FW": ["through", "daily-freq"],
+    "RU": [
+      "fish",
+      "cup",
+      "meal"
+    ],
+    "SD": [
+      "cook",
+      "clean",
+      "taste"
+    ],
+    "FW": [
+      "through",
+      "daily-freq"
+    ],
     "notes_zh": "厨房点餐 3 秒记忆法：深碗热油锅里用 in，浅盘菜单炉火上用 on，配菜加料调味用 with！"
   },
   "toy": {

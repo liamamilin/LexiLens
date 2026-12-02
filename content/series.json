@@ -355,12 +355,12 @@
       "id": "pragmatics-idioms",
       "icon": "💬",
       "accent": "#d97706",
-      "badge_zh": "27 关全收 · 母语者活表达",
-      "badge_en": "All 27 Pragmatics & Idioms",
+      "badge_zh": "30 关全收 · 母语者活表达",
+      "badge_en": "All 30 Pragmatics & Idioms",
       "title_zh": "地道口语与社交语用全集",
       "title_en": "Speak Like a Native: Pragmatics & Idioms",
-      "desc_zh": "完整收录全站 27 个 Others 语用词簇：从日常借过、安抚、免单到职场婉拒、防剧透、言行一致，用语境调音台拿捏每一次说话的分寸。",
-      "desc_en": "All 27 pragmatic and idiomatic clusters in LexiLens — tune warmth, directness, and formality from casual favors to sharp workplace idioms.",
+      "desc_zh": "完整收录全站 30 个 Others 语用词簇：从日常借过、安抚、免单到口语过渡件、职场潜台词与生动习语，用语境调音台拿捏每一次说话的分寸。",
+      "desc_en": "All 30 pragmatic and idiomatic clusters in LexiLens — including discourse transitions and diplomatic workplace English.",
       "sections": [
         {
           "title_zh": "1. 日常礼貌、共情与对话润滑剂",
@@ -377,7 +377,9 @@
             "help-yourself",
             "no-worries",
             "yes",
-            "well"
+            "well",
+            "discourse-flow",
+            "honest-hedging"
           ]
         },
         {
@@ -394,7 +396,8 @@
             "by-the-book",
             "right-around-the-corner",
             "in-season",
-            "stand-the-test-of-time"
+            "stand-the-test-of-time",
+            "diplomatic-work"
           ]
         },
         {

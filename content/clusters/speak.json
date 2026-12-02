@@ -2,7 +2,10 @@
   "id": "speak",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["language", "relationships"],
+  "related_rus": [
+    "language",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "speak",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She leaned over and whispered the answer in his ear.",
         "zh": "她凑过去在他耳边轻声说出了答案。"
-      }
+      },
+      "collocations": [
+        "soft whisper",
+        "whisper quietly",
+        "in a whisper"
+      ]
     },
     {
       "word": "mumble",
@@ -44,7 +52,12 @@
       "example": {
         "en": "He mumbled an apology and hurried out the door.",
         "zh": "他含含糊糊嘟囔了一句道歉，匆匆出了门。"
-      }
+      },
+      "collocations": [
+        "mumble an excuse",
+        "hard to hear, mumbling",
+        "mumble under one's breath"
+      ]
     },
     {
       "word": "mutter",
@@ -59,7 +72,12 @@
       "example": {
         "en": "She muttered under her breath as the printer jammed again.",
         "zh": "打印机又卡纸时，她压低声音小声嘀咕了一句。"
-      }
+      },
+      "collocations": [
+        "mutter quietly",
+        "mutter in frustration",
+        "mutter to oneself"
+      ]
     },
     {
       "word": "blurt",
@@ -74,7 +92,12 @@
       "example": {
         "en": "He blurted out the surprise party date before anyone could stop him.",
         "zh": "大家还没来得及拦住他，他就脱口把惊喜派对的日期说漏了。"
-      }
+      },
+      "collocations": [
+        "blurt out",
+        "accidentally blurt out",
+        "blurt the secret"
+      ]
     },
     {
       "word": "shout",
@@ -89,13 +112,28 @@
       "example": {
         "en": "We had to shout over the roaring wind on the ferry deck.",
         "zh": "在渡轮甲板呼啸的大风里，我们不得不大声喊着说话。"
-      }
+      },
+      "collocations": [
+        "shout across the room",
+        "shout for joy",
+        "shout out"
+      ]
     }
   ],
   "links": {
-    "RU": ["face", "word"],
-    "SD": ["hear", "breathe", "look"],
-    "Others": ["ouch", "well"],
+    "RU": [
+      "face",
+      "word"
+    ],
+    "SD": [
+      "hear",
+      "breathe",
+      "look"
+    ],
+    "Others": [
+      "ouch",
+      "well"
+    ],
     "notes_zh": "和 face、breathe 紧密联动：按「音量大小」×「清晰/克制度」一分，whisper / mumble / mutter / blurt / shout 的声音立刻在耳边响起来。"
   },
   "toy": {
@@ -111,12 +149,66 @@
     "template_en": "He {verb} the reply across the desk.",
     "template_zh": "他隔着桌子{zh_verb}那句回复。",
     "points": [
-      { "word": "mumble", "past": "mumbled", "zh_verb": "含含糊糊嘟囔出了", "x": 18, "y": 16, "tier": "micro", "note_zh": "声音小且含在嘴里，听不清字句。", "note_en": "Too quiet and blurred to hear clearly." },
-      { "word": "mutter", "past": "muttered", "zh_verb": "带着不满小声嘀咕了", "x": 28, "y": 32, "tier": "micro", "note_zh": "压低声音暗自抱怨，自带烦躁情绪。", "note_en": "Low, irritated grumbling under the breath." },
-      { "word": "whisper", "past": "whispered", "zh_verb": "压低气声清晰耳语了", "x": 16, "y": 84, "tier": "micro", "note_zh": "音量极轻，但字字清楚、刻意保密。", "note_en": "Very soft yet crisp and deliberate." },
-      { "word": "speak", "past": "spoke", "zh_verb": "平常地说出了", "x": 50, "y": 54, "tier": "macro", "note_zh": "原点大词：中性正常音量，清晰无情绪偏向。", "note_en": "Neutral macro anchor for using your voice." },
-      { "word": "blurt", "past": "blurted out", "zh_verb": "没过脑子脱口说出了", "x": 76, "y": 22, "tier": "micro", "note_zh": "来不及刹车，突然冲出口的大实话或秘密。", "note_en": "Sudden, impulsive slip without a filter." },
-      { "word": "shout", "past": "shouted", "zh_verb": "扯开嗓子大声喊出了", "x": 92, "y": 82, "tier": "micro", "note_zh": "最大音量输出，穿透噪音或表达强烈情绪。", "note_en": "Maximum volume across distance or noise." }
+      {
+        "word": "mumble",
+        "past": "mumbled",
+        "zh_verb": "含含糊糊嘟囔出了",
+        "x": 18,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "声音小且含在嘴里，听不清字句。",
+        "note_en": "Too quiet and blurred to hear clearly."
+      },
+      {
+        "word": "mutter",
+        "past": "muttered",
+        "zh_verb": "带着不满小声嘀咕了",
+        "x": 28,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "压低声音暗自抱怨，自带烦躁情绪。",
+        "note_en": "Low, irritated grumbling under the breath."
+      },
+      {
+        "word": "whisper",
+        "past": "whispered",
+        "zh_verb": "压低气声清晰耳语了",
+        "x": 16,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "音量极轻，但字字清楚、刻意保密。",
+        "note_en": "Very soft yet crisp and deliberate."
+      },
+      {
+        "word": "speak",
+        "past": "spoke",
+        "zh_verb": "平常地说出了",
+        "x": 50,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "原点大词：中性正常音量，清晰无情绪偏向。",
+        "note_en": "Neutral macro anchor for using your voice."
+      },
+      {
+        "word": "blurt",
+        "past": "blurted out",
+        "zh_verb": "没过脑子脱口说出了",
+        "x": 76,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "来不及刹车，突然冲出口的大实话或秘密。",
+        "note_en": "Sudden, impulsive slip without a filter."
+      },
+      {
+        "word": "shout",
+        "past": "shouted",
+        "zh_verb": "扯开嗓子大声喊出了",
+        "x": 92,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "最大音量输出，穿透噪音或表达强烈情绪。",
+        "note_en": "Maximum volume across distance or noise."
+      }
     ]
   }
 }

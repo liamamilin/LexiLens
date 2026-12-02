@@ -32,7 +32,12 @@
       "example": {
         "en": "Let the tomato broth simmer gently for twenty minutes.",
         "zh": "让番茄高汤小火慢炖二十分钟。"
-      }
+      },
+      "collocations": [
+        "low simmer",
+        "simmer gently",
+        "bring to a simmer"
+      ]
     },
     {
       "word": "poach",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Poaching salmon in mild broth keeps every flake silky and moist.",
         "zh": "用清淡高汤温水轻煮三文鱼，能让每一瓣鱼肉都嫩滑多汁。"
-      }
+      },
+      "collocations": [
+        "poached eggs",
+        "poach gently",
+        "poached pear"
+      ]
     },
     {
       "word": "roast",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Roast the carrots at high heat until the edges turn sweet and golden.",
         "zh": "把胡萝卜放进高温烤箱烘烤，直到边缘变成焦糖金黄色。"
-      }
+      },
+      "collocations": [
+        "roasted vegetables",
+        "oven-roasted",
+        "slow-roast"
+      ]
     },
     {
       "word": "sear",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Sear the sea bass skin-side down for three minutes until crisp.",
         "zh": "把海鲈鱼鱼皮朝下猛火煎三分钟，直到煎出酥脆金壳。"
-      }
+      },
+      "collocations": [
+        "pan-seared",
+        "sear over high heat",
+        "quick sear"
+      ]
     }
   ],
   "links": {

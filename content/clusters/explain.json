@@ -2,7 +2,10 @@
   "id": "explain",
   "category": "SD",
   "ru": "language",
-  "related_rus": ["learning", "mind"],
+  "related_rus": [
+    "learning",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "explain",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Can you summarize the whole proposal in three short bullet points?",
         "zh": "你能用三条简短要点把整个方案总结一下吗？"
-      }
+      },
+      "collocations": [
+        "briefly summarize",
+        "to summarize",
+        "clear summary"
+      ]
     },
     {
       "word": "clarify",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Let me clarify: 'hardly' means almost never, not 'very hard'.",
         "zh": "我澄清一下：hardly 的意思是“几乎不”，不是“很努力”。"
-      }
+      },
+      "collocations": [
+        "just to clarify",
+        "clarify the details",
+        "happy to clarify"
+      ]
     },
     {
       "word": "elaborate",
@@ -59,7 +72,12 @@
       "example": {
         "en": "That's a promising angle — could you elaborate on how it scales?",
         "zh": "这个切入点很有前景——能展开说说它怎么扩展吗？"
-      }
+      },
+      "collocations": [
+        "elaborate on",
+        "could you elaborate",
+        "elaborate further"
+      ]
     },
     {
       "word": "persuade",
@@ -74,13 +92,28 @@
       "example": {
         "en": "A live 2-minute demo will persuade skeptics faster than a long slide deck.",
         "zh": "一个两分钟现场演示，比一份长长的 PPT 更快说服怀疑者。"
-      }
+      },
+      "collocations": [
+        "persuade someone to",
+        "hard to persuade",
+        "persuasive argument"
+      ]
     }
   ],
   "links": {
-    "RU": ["tone", "story", "word"],
-    "SD": ["understand", "argue"],
-    "FW": ["say-tell", "lang-quote"],
+    "RU": [
+      "tone",
+      "story",
+      "word"
+    ],
+    "SD": [
+      "understand",
+      "argue"
+    ],
+    "FW": [
+      "say-tell",
+      "lang-quote"
+    ],
     "notes_zh": "沟通表达四象限：做减法浓缩是 summarize，消歧义划重点是 clarify，展开给细节是 elaborate，推着对方点头行动是 persuade。"
   },
   "toy": {
@@ -96,11 +129,56 @@
     "template_en": "In the second half of the call, she helped {verb} the core idea.",
     "template_zh": "通话后半段，她帮忙把核心想法{zh_verb}。",
     "points": [
-      { "word": "summarize", "past": "summarize", "zh_verb": "高度浓缩总结成了几条要点", "x": 16, "y": 20, "tier": "micro", "note_zh": "删繁就简，只留最核心的骨架结论。", "note_en": "Compresses long input down to essentials." },
-      { "word": "clarify", "past": "clarify", "zh_verb": "把模糊易错的地方彻底澄清了", "x": 28, "y": 82, "tier": "micro", "note_zh": "精准扫除歧义和误解，让边界瞬间清晰。", "note_en": "Removes ambiguity so everyone aligns." },
-      { "word": "explain", "past": "explain", "zh_verb": "清楚地解释了一遍（通用）", "x": 52, "y": 48, "tier": "macro", "note_zh": "原点大词：记住搭配 explain sth to sb。", "note_en": "Neutral macro anchor ('explain something to someone')." },
-      { "word": "elaborate", "past": "elaborate on", "zh_verb": "补充案例和背景展开细说了", "x": 86, "y": 24, "tier": "micro", "note_zh": "往外铺陈细节、场景与具体示例。", "note_en": "Expands a brief point with rich detail." },
-      { "word": "persuade", "past": "persuade everyone on", "zh_verb": "用有理有据的演示说服了大家", "x": 84, "y": 86, "tier": "micro", "note_zh": "带着明确目标让人信服并愿意行动。", "note_en": "Wins agreement and motivates action." }
+      {
+        "word": "summarize",
+        "past": "summarize",
+        "zh_verb": "高度浓缩总结成了几条要点",
+        "x": 16,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "删繁就简，只留最核心的骨架结论。",
+        "note_en": "Compresses long input down to essentials."
+      },
+      {
+        "word": "clarify",
+        "past": "clarify",
+        "zh_verb": "把模糊易错的地方彻底澄清了",
+        "x": 28,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "精准扫除歧义和误解，让边界瞬间清晰。",
+        "note_en": "Removes ambiguity so everyone aligns."
+      },
+      {
+        "word": "explain",
+        "past": "explain",
+        "zh_verb": "清楚地解释了一遍（通用）",
+        "x": 52,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "原点大词：记住搭配 explain sth to sb。",
+        "note_en": "Neutral macro anchor ('explain something to someone')."
+      },
+      {
+        "word": "elaborate",
+        "past": "elaborate on",
+        "zh_verb": "补充案例和背景展开细说了",
+        "x": 86,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "往外铺陈细节、场景与具体示例。",
+        "note_en": "Expands a brief point with rich detail."
+      },
+      {
+        "word": "persuade",
+        "past": "persuade everyone on",
+        "zh_verb": "用有理有据的演示说服了大家",
+        "x": 84,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "带着明确目标让人信服并愿意行动。",
+        "note_en": "Wins agreement and motivates action."
+      }
     ]
   }
 }

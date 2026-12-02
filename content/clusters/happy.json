@@ -2,7 +2,10 @@
   "id": "happy",
   "category": "SD",
   "ru": "psychology",
-  "related_rus": ["relationships", "body"],
+  "related_rus": [
+    "relationships",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "happy",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Sitting by the window with warm tea, she felt quietly content.",
         "zh": "端着热茶坐在窗边，她感到一种安静的满足。"
-      }
+      },
+      "collocations": [
+        "quietly content",
+        "feel content with",
+        "deeply content"
+      ]
     },
     {
       "word": "relieved",
@@ -44,7 +52,12 @@
       "example": {
         "en": "I was so relieved to find my passport still inside the coat pocket.",
         "zh": "发现护照还在大衣口袋里时，我简直如释重负。"
-      }
+      },
+      "collocations": [
+        "hugely relieved",
+        "breathe a sigh of relief",
+        "so relieved"
+      ]
     },
     {
       "word": "grateful",
@@ -59,7 +72,12 @@
       "example": {
         "en": "I'm deeply grateful for your patience while we polished every detail.",
         "zh": "我们打磨每个细节时，非常感谢你的耐心。"
-      }
+      },
+      "collocations": [
+        "deeply grateful",
+        "grateful for",
+        "forever grateful"
+      ]
     },
     {
       "word": "thrilled",
@@ -74,14 +92,31 @@
       "example": {
         "en": "They were thrilled to see their tiny prototype go live worldwide.",
         "zh": "看到自己的小原型在全球上线，他们激动万分。"
-      }
+      },
+      "collocations": [
+        "absolutely thrilled",
+        "thrilled to hear",
+        "thrilled about"
+      ]
     }
   ],
   "links": {
-    "RU": ["mood", "heart"],
-    "SD": ["laugh", "sad", "cope"],
-    "FW": ["feel-prep", "ed-ing"],
-    "Others": ["yes"],
+    "RU": [
+      "mood",
+      "heart"
+    ],
+    "SD": [
+      "laugh",
+      "sad",
+      "cope"
+    ],
+    "FW": [
+      "feel-prep",
+      "ed-ing"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "英文里别只会说 very happy：安静知足用 content，悬心落地用 relieved，感恩他人用 grateful，兴奋炸裂用 thrilled。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "Hearing the news, she felt genuinely {verb}.",
     "template_zh": "听到这个消息，她感到由衷的{zh_verb}。",
     "points": [
-      { "word": "content", "past": "content", "zh_verb": "心满意足与安宁", "x": 16, "y": 20, "tier": "micro", "note_zh": "不争不抢、知足安稳的温和快乐。", "note_en": "Quiet, settled satisfaction without craving." },
-      { "word": "relieved", "past": "relieved", "zh_verb": "如释重负、松了一大口气", "x": 26, "y": 80, "tier": "micro", "note_zh": "压在心头的石头终于落地的放松感。", "note_en": "Happy because a heavy worry just vanished." },
-      { "word": "happy", "past": "happy", "zh_verb": "开心快乐（通用）", "x": 52, "y": 50, "tier": "macro", "note_zh": "原点大词：日常万能，不挑能量高低。", "note_en": "Neutral macro anchor for positive mood." },
-      { "word": "grateful", "past": "grateful", "zh_verb": "心怀感激与珍惜", "x": 76, "y": 22, "tier": "micro", "note_zh": "带着对他人的感谢与对生活的珍视，温暖厚重。", "note_en": "Warm appreciation directed outward." },
-      { "word": "thrilled", "past": "thrilled", "zh_verb": "激动万分、兴奋不已", "x": 90, "y": 84, "tier": "micro", "note_zh": "高唤醒度的惊喜兴奋，恨不得立刻分享。", "note_en": "High-energy excitement over great news." }
+      {
+        "word": "content",
+        "past": "content",
+        "zh_verb": "心满意足与安宁",
+        "x": 16,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "不争不抢、知足安稳的温和快乐。",
+        "note_en": "Quiet, settled satisfaction without craving."
+      },
+      {
+        "word": "relieved",
+        "past": "relieved",
+        "zh_verb": "如释重负、松了一大口气",
+        "x": 26,
+        "y": 80,
+        "tier": "micro",
+        "note_zh": "压在心头的石头终于落地的放松感。",
+        "note_en": "Happy because a heavy worry just vanished."
+      },
+      {
+        "word": "happy",
+        "past": "happy",
+        "zh_verb": "开心快乐（通用）",
+        "x": 52,
+        "y": 50,
+        "tier": "macro",
+        "note_zh": "原点大词：日常万能，不挑能量高低。",
+        "note_en": "Neutral macro anchor for positive mood."
+      },
+      {
+        "word": "grateful",
+        "past": "grateful",
+        "zh_verb": "心怀感激与珍惜",
+        "x": 76,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "带着对他人的感谢与对生活的珍视，温暖厚重。",
+        "note_en": "Warm appreciation directed outward."
+      },
+      {
+        "word": "thrilled",
+        "past": "thrilled",
+        "zh_verb": "激动万分、兴奋不已",
+        "x": 90,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "高唤醒度的惊喜兴奋，恨不得立刻分享。",
+        "note_en": "High-energy excitement over great news."
+      }
     ]
   }
 }

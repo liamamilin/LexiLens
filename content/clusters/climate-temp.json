@@ -32,7 +32,12 @@
       "example": {
         "en": "Bring a light cardigan — it gets chilly once the sun dips behind the bay.",
         "zh": "带件薄开衫吧——太阳落到海湾后面后就会凉飕飕的。"
-      }
+      },
+      "collocations": [
+        "chilly morning",
+        "feel a bit chilly",
+        "chilly breeze"
+      ]
     },
     {
       "word": "crisp",
@@ -47,7 +52,12 @@
       "example": {
         "en": "We woke up to a crisp, sunny October morning with zero humidity.",
         "zh": "我们在一个秋高气爽、毫无湿气的十月晴朗早晨醒来。"
-      }
+      },
+      "collocations": [
+        "crisp autumn air",
+        "crisp morning",
+        "cool and crisp"
+      ]
     },
     {
       "word": "muggy",
@@ -62,7 +72,12 @@
       "example": {
         "en": "July afternoons turn unbearably muggy right before an evening thunderstorm.",
         "zh": "七月的午后在傍晚雷暴到来前会变得闷热难耐。"
-      }
+      },
+      "collocations": [
+        "muggy afternoon",
+        "hot and muggy",
+        "muggy summer night"
+      ]
     },
     {
       "word": "scorching",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Street vendors set up canvas umbrellas during the scorching August heatwave.",
         "zh": "八月酷热热浪期间，街边小贩纷纷支起了帆布遮阳伞。"
-      }
+      },
+      "collocations": [
+        "scorching heat",
+        "scorching sun",
+        "scorching afternoon"
+      ]
     }
   ],
   "links": {

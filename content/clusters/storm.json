@@ -2,7 +2,10 @@
   "id": "storm",
   "category": "RU",
   "ru": "climate",
-  "related_rus": ["environment", "city"],
+  "related_rus": [
+    "environment",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "storm",
@@ -29,7 +32,12 @@
       "example": {
         "en": "A summer thunderstorm cooled the muggy streets in twenty minutes.",
         "zh": "一场夏季雷暴二十分钟就让闷热的街道凉爽了下来。"
-      }
+      },
+      "collocations": [
+        "summer thunderstorm",
+        "rolling thunderstorm",
+        "severe thunderstorm"
+      ]
     },
     {
       "word": "blizzard",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The overnight blizzard buried parked cars under three feet of snow.",
         "zh": "一夜暴风雪把停在路边的汽车埋在了三英尺厚的雪下。"
-      }
+      },
+      "collocations": [
+        "winter blizzard",
+        "blizzard warning",
+        "blinding blizzard"
+      ]
     },
     {
       "word": "hurricane",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Coastal towns boarded up shop windows before the hurricane made landfall.",
         "zh": "飓风登陆前，沿海城镇纷纷用木板封好了商店橱窗。"
-      }
+      },
+      "collocations": [
+        "hurricane season",
+        "coastal hurricane",
+        "hurricane watch"
+      ]
     },
     {
       "word": "drought",
@@ -74,14 +92,31 @@
       "example": {
         "en": "A two-year drought shrank the reservoir to its lowest mark in decades.",
         "zh": "长达两年的干旱让这座水库萎缩到了几十年来的最低水位。"
-      }
+      },
+      "collocations": [
+        "prolonged drought",
+        "severe drought",
+        "drought-resistant"
+      ]
     }
   ],
   "links": {
-    "RU": ["wind", "rain"],
-    "SD": ["forecast", "freeze", "clear-up"],
-    "FW": ["climate-prep", "climate-temp"],
-    "Others": ["under-the-weather"],
+    "RU": [
+      "wind",
+      "rain"
+    ],
+    "SD": [
+      "forecast",
+      "freeze",
+      "clear-up"
+    ],
+    "FW": [
+      "climate-prep",
+      "climate-temp"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
     "notes_zh": "四种标志性极端天气：闪电暴雨叫 thunderstorm，狂风大雪叫 blizzard，巨型海旋叫 hurricane，久旱无雨叫 drought。"
   },
   "toy": {

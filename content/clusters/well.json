@@ -2,7 +2,11 @@
   "id": "well",
   "category": "Others",
   "ru": "cross-ru",
-  "related_rus": ["language", "work", "relationships"],
+  "related_rus": [
+    "language",
+    "work",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "well",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Frankly, the old layout had too many buttons on one screen.",
         "zh": "坦白说，旧版布局在一屏里塞了太多按钮。"
-      }
+      },
+      "collocations": [
+        "frankly speaking",
+        "quite frankly",
+        "to speak frankly"
+      ]
     },
     {
       "word": "admittedly",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Admittedly, building the taxonomy took longer, but now adding words is effortless.",
         "zh": "诚然，梳理体系多花了些时间，但现在新增词簇毫不费力。"
-      }
+      },
+      "collocations": [
+        "admittedly tough",
+        "admittedly small",
+        "admittedly true"
+      ]
     },
     {
       "word": "incidentally",
@@ -59,13 +73,26 @@
       "example": {
         "en": "Incidentally, all 25 domains are already wired into the validator.",
         "zh": "顺便提一句，全部 25 个主题域都已经接进校验脚本了。"
-      }
+      },
+      "collocations": [
+        "incidentally, ...",
+        "just incidentally",
+        "mentioned incidentally"
+      ]
     }
   ],
   "links": {
-    "Others": ["yes"],
-    "FW": ["but", "if"],
-    "RU": ["thought", "news"],
+    "Others": [
+      "yes"
+    ],
+    "FW": [
+      "but",
+      "if"
+    ],
+    "RU": [
+      "thought",
+      "news"
+    ],
     "notes_zh": "话语开场小词（Discourse Markers）就像方向盘转向灯：提前 1 秒告诉听众你接下来是要说直话（frankly）、认短板（admittedly）还是顺便补充（incidentally）。"
   },
   "toy": {
@@ -130,6 +157,18 @@
         "reply_zh": "顺便提一句，点击小喇叭图标还能听每个例句的英文朗读。",
         "tip_zh": "优雅地插播一条有用信息，比 by the way 更显从容体面。",
         "tip_en": "Gracefully drops in a helpful side note."
+      }
+    ],
+    "meters": [
+      {
+        "id": "warmth",
+        "label_zh": "亲和度",
+        "label_en": "Warmth"
+      },
+      {
+        "id": "hesitation",
+        "label_zh": "委婉缓冲度",
+        "label_en": "Softening"
       }
     ]
   }

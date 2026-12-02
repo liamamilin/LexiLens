@@ -2,7 +2,10 @@
   "id": "test",
   "category": "RU",
   "ru": "science",
-  "related_rus": ["technology", "health"],
+  "related_rus": [
+    "technology",
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "test",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The vaccine entered phase-three clinical trials across six hospitals.",
         "zh": "该疫苗在六家医院进入了三期临床试验。"
-      }
+      },
+      "collocations": [
+        "clinical trial",
+        "free trial",
+        "trial and error"
+      ]
     },
     {
       "word": "benchmark",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The new open model topped every reasoning benchmark.",
         "zh": "这款新开源模型在所有推理基准评测中名列前茅。"
-      }
+      },
+      "collocations": [
+        "industry benchmark",
+        "speed benchmark",
+        "set a new benchmark"
+      ]
     },
     {
       "word": "assay",
@@ -59,14 +72,33 @@
       "example": {
         "en": "The lab ran a rapid blood assay to measure antibody levels.",
         "zh": "实验室进行了快速血液化验，以测定抗体浓度。"
-      }
+      },
+      "collocations": [
+        "lab assay",
+        "chemical assay",
+        "diagnostic assay"
+      ]
     }
   ],
   "links": {
-    "RU": ["evidence", "theory", "thought", "pain"],
-    "SD": ["observe-sci", "prove", "discover"],
-    "FW": ["sci-prep", "sci-cause"],
-    "Others": ["back-to-the-drawing-board"],
+    "RU": [
+      "evidence",
+      "theory",
+      "thought",
+      "pain"
+    ],
+    "SD": [
+      "observe-sci",
+      "prove",
+      "discover"
+    ],
+    "FW": [
+      "sci-prep",
+      "sci-cause"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
     "notes_zh": "科学验证层级非常清晰：check（随便看看）→ test（通用测试）→ trial / benchmark（正式试验/基准跑分）→ assay（实验室定量测定）。"
   },
   "toy": {

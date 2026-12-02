@@ -2,7 +2,10 @@
   "id": "daily-freq",
   "category": "FW",
   "ru": "daily-life",
-  "related_rus": ["health", "work"],
+  "related_rus": [
+    "health",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "usually / rarely / hardly",
@@ -29,7 +32,12 @@
       "example": {
         "en": "We usually cook a big batch of soup on Sunday afternoons.",
         "zh": "我们通常周日下午会煮一大锅汤。"
-      }
+      },
+      "collocations": [
+        "usually takes",
+        "as usual",
+        "more than usual"
+      ]
     },
     {
       "word": "rarely",
@@ -44,7 +52,12 @@
       "example": {
         "en": "She rarely eats heavy fried food on weekday nights.",
         "zh": "工作日晚上她很少吃油腻的油炸食物。"
-      }
+      },
+      "collocations": [
+        "rarely happens",
+        "very rarely",
+        "rarely seen"
+      ]
     },
     {
       "word": "hardly",
@@ -59,13 +72,29 @@
       "example": {
         "en": "He works so hard during harvest week that he hardly sleeps.",
         "zh": "秋收那周他干活拼命得几乎没怎么睡。"
-      }
+      },
+      "collocations": [
+        "hardly ever",
+        "hardly noticeable",
+        "can hardly wait"
+      ]
     }
   ],
   "links": {
-    "RU": ["meal", "clothes", "cup"],
-    "SD": ["cook", "clean", "wear"],
-    "FW": ["kitchen-prep", "med-time"],
+    "RU": [
+      "meal",
+      "clothes",
+      "cup"
+    ],
+    "SD": [
+      "cook",
+      "clean",
+      "wear"
+    ],
+    "FW": [
+      "kitchen-prep",
+      "med-time"
+    ],
     "notes_zh": "记住两条铁律：1) rarely 和 hardly 自己就是半个否定词，前面不准加 don't/doesn't；2) work hard = 努力，hardly work = 几乎不干活！"
   },
   "toy": {

@@ -2,7 +2,10 @@
   "id": "moral-adj",
   "category": "FW",
   "ru": "values",
-  "related_rus": ["society", "governance-law"],
+  "related_rus": [
+    "society",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "good / right",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Consumers are asking harder questions about ethical supply chains.",
         "zh": "消费者正在对合乎伦理的供应链提出更尖锐的问题。"
-      }
+      },
+      "collocations": [
+        "ethical standards",
+        "ethical sourcing",
+        "ethical dilemma"
+      ]
     },
     {
       "word": "scrupulous",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The editor was scrupulous about crediting every original researcher.",
         "zh": "这位编辑在为每位原创研究者署名时都一丝不苟、绝不含糊。"
-      }
+      },
+      "collocations": [
+        "scrupulous honesty",
+        "scrupulous attention",
+        "scrupulously fair"
+      ]
     },
     {
       "word": "virtuous",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Open feedback creates a virtuous cycle of trust and better work.",
         "zh": "坦诚的反馈能催生信任与更佳成果的良性循环。"
-      }
+      },
+      "collocations": [
+        "virtuous cycle",
+        "virtuous circle",
+        "quietly virtuous"
+      ]
     },
     {
       "word": "righteous",
@@ -74,14 +92,29 @@
       "example": {
         "en": "There is a fine line between righteous anger and self-righteous lecturing.",
         "zh": "正义的愤怒与自以为是的道德说教之间只有一线之隔。"
-      }
+      },
+      "collocations": [
+        "righteous anger",
+        "self-righteous",
+        "righteous cause"
+      ]
     }
   ],
   "links": {
-    "RU": ["ethics", "meaning"],
-    "SD": ["judge", "justify"],
-    "FW": ["values-prep"],
-    "Others": ["walk-the-talk"],
+    "RU": [
+      "ethics",
+      "meaning"
+    ],
+    "SD": [
+      "judge",
+      "justify"
+    ],
+    "FW": [
+      "values-prep"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "同样在夸“对 / 好”：right（日常锚点）→ ethical（合乎公共伦理）→ scrupulous（细节绝不越界）→ righteous（语气极强甚至带道德俯视感）。"
   },
   "toy": {

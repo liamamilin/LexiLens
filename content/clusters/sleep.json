@@ -2,7 +2,10 @@
   "id": "sleep",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["health", "daily-life"],
+  "related_rus": [
+    "health",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "sleep",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I accidentally dozed off halfway through the documentary.",
         "zh": "纪录片看到一半，我不小心迷迷糊糊打了个盹。"
-      }
+      },
+      "collocations": [
+        "doze off",
+        "light doze",
+        "dozing on the train"
+      ]
     },
     {
       "word": "nap",
@@ -44,7 +52,12 @@
       "example": {
         "en": "A twenty-minute afternoon nap resets my focus better than coffee.",
         "zh": "下午二十分钟的小憩比咖啡更能帮我重置专注力。"
-      }
+      },
+      "collocations": [
+        "power nap",
+        "afternoon nap",
+        "take a quick nap"
+      ]
     },
     {
       "word": "snooze",
@@ -59,7 +72,12 @@
       "example": {
         "en": "She hit snooze twice before finally rolling out of bed.",
         "zh": "她按了两次贪睡键，才终于滚下床。"
-      }
+      },
+      "collocations": [
+        "hit snooze",
+        "snooze button",
+        "quick snooze"
+      ]
     },
     {
       "word": "pass out",
@@ -74,13 +92,26 @@
       "example": {
         "en": "After the twelve-hour flight, he passed out the second his head hit the pillow.",
         "zh": "十二小时飞行之后，他脑袋一沾枕头就彻底睡死过去了。"
-      }
+      },
+      "collocations": [
+        "pass out from exhaustion",
+        "passed out immediately",
+        "almost passed out"
+      ]
     }
   ],
   "links": {
-    "RU": ["pain", "posture"],
-    "SD": ["breathe", "walk"],
-    "FW": ["but"],
+    "RU": [
+      "pain",
+      "posture"
+    ],
+    "SD": [
+      "breathe",
+      "walk"
+    ],
+    "FW": [
+      "but"
+    ],
     "notes_zh": "睡眠小词的两个直觉轴：「睡得有多深」×「是主动安排还是扛不住断电」——瞬间分清 doze / nap / snooze / pass out。"
   },
   "toy": {
@@ -96,11 +127,56 @@
     "template_en": "Within ten minutes on the sofa, he {verb}.",
     "template_zh": "在沙发上不到十分钟，他就{zh_verb}。",
     "points": [
-      { "word": "doze", "past": "dozed off", "zh_verb": "不知不觉迷迷糊糊打起了盹", "x": 18, "y": 18, "tier": "micro", "note_zh": "本来没打算睡，眼皮一沉浅浅睡着了。", "note_en": "Light, unintentional drifting off." },
-      { "word": "snooze", "past": "snoozed happily", "zh_verb": "舒舒服服眯起了懒觉", "x": 24, "y": 62, "tier": "micro", "note_zh": "轻快惬意地再眯一会儿，自带赖床幸福感。", "note_en": "Cozy, casual short rest (like hitting alarm snooze)." },
-      { "word": "nap", "past": "took a quick nap", "zh_verb": "主动小憩充电了一会儿", "x": 36, "y": 86, "tier": "micro", "note_zh": "刻意安排的短时白天补觉，清醒高效。", "note_en": "Planned short daytime recharge." },
-      { "word": "sleep", "past": "slept peacefully", "zh_verb": "安稳地睡着了", "x": 58, "y": 54, "tier": "macro", "note_zh": "原点大词：中性通用，涵盖一切正常睡眠。", "note_en": "Neutral macro anchor for sleeping." },
-      { "word": "pass out", "past": "passed out cold", "zh_verb": "累瘫彻底断电睡死了", "x": 92, "y": 16, "tier": "micro", "note_zh": "精力耗尽瞬间秒睡，沉得叫都叫不醒。", "note_en": "Instant, heavy blackout from sheer exhaustion." }
+      {
+        "word": "doze",
+        "past": "dozed off",
+        "zh_verb": "不知不觉迷迷糊糊打起了盹",
+        "x": 18,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "本来没打算睡，眼皮一沉浅浅睡着了。",
+        "note_en": "Light, unintentional drifting off."
+      },
+      {
+        "word": "snooze",
+        "past": "snoozed happily",
+        "zh_verb": "舒舒服服眯起了懒觉",
+        "x": 24,
+        "y": 62,
+        "tier": "micro",
+        "note_zh": "轻快惬意地再眯一会儿，自带赖床幸福感。",
+        "note_en": "Cozy, casual short rest (like hitting alarm snooze)."
+      },
+      {
+        "word": "nap",
+        "past": "took a quick nap",
+        "zh_verb": "主动小憩充电了一会儿",
+        "x": 36,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "刻意安排的短时白天补觉，清醒高效。",
+        "note_en": "Planned short daytime recharge."
+      },
+      {
+        "word": "sleep",
+        "past": "slept peacefully",
+        "zh_verb": "安稳地睡着了",
+        "x": 58,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "原点大词：中性通用，涵盖一切正常睡眠。",
+        "note_en": "Neutral macro anchor for sleeping."
+      },
+      {
+        "word": "pass out",
+        "past": "passed out cold",
+        "zh_verb": "累瘫彻底断电睡死了",
+        "x": 92,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "精力耗尽瞬间秒睡，沉得叫都叫不醒。",
+        "note_en": "Instant, heavy blackout from sheer exhaustion."
+      }
     ]
   }
 }

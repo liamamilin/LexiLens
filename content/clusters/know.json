@@ -2,7 +2,10 @@
   "id": "know",
   "category": "SD",
   "ru": "mind",
-  "related_rus": ["science", "values"],
+  "related_rus": [
+    "science",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "know",
@@ -29,7 +32,12 @@
       "example": {
         "en": "If I had to guess, I'd say the museum is ten minutes away.",
         "zh": "如果要我猜的话，博物馆大概走十分钟就到。"
-      }
+      },
+      "collocations": [
+        "educated guess",
+        "wild guess",
+        "my best guess"
+      ]
     },
     {
       "word": "assume",
@@ -44,7 +52,12 @@
       "example": {
         "en": "I assumed the file was saved automatically, so I didn't double-check.",
         "zh": "我理所当然以为文件自动保存了，所以没再核对一遍。"
-      }
+      },
+      "collocations": [
+        "safe to assume",
+        "never assume",
+        "wrongly assume"
+      ]
     },
     {
       "word": "suspect",
@@ -59,7 +72,12 @@
       "example": {
         "en": "I suspect the slowdown comes from loading too many images at once.",
         "zh": "我怀疑变慢是因为一次加载了太多图片。"
-      }
+      },
+      "collocations": [
+        "strongly suspect",
+        "I suspect that",
+        "prime suspect"
+      ]
     },
     {
       "word": "verify",
@@ -74,14 +92,30 @@
       "example": {
         "en": "Always verify the link works in a real browser before sending.",
         "zh": "发出去之前，一定要在真实浏览器里核实链接能打开。"
-      }
+      },
+      "collocations": [
+        "verify the facts",
+        "double-check and verify",
+        "independently verified"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "memory", "test"],
-    "SD": ["think", "decide"],
-    "FW": ["why-mind"],
-    "Others": ["i-think"],
+    "RU": [
+      "thought",
+      "memory",
+      "test"
+    ],
+    "SD": [
+      "think",
+      "decide"
+    ],
+    "FW": [
+      "why-mind"
+    ],
+    "Others": [
+      "i-think"
+    ],
     "notes_zh": "高级沟通的秘诀在于诚实标出「确信度」：guess（瞎猜）→ assume（想当然）→ suspect（有线索怀疑）→ know（知道）→ verify（实锤核实）。"
   },
   "toy": {

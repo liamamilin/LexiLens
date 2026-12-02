@@ -2,7 +2,10 @@
   "id": "wind",
   "category": "RU",
   "ru": "climate",
-  "related_rus": ["environment", "matter-space"],
+  "related_rus": [
+    "environment",
+    "matter-space"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "wind",
@@ -29,7 +32,12 @@
       "example": {
         "en": "A cool sea breeze drifted through the open window.",
         "zh": "一阵凉爽的海风从敞开的窗户吹进来。"
-      }
+      },
+      "collocations": [
+        "cool breeze",
+        "sea breeze",
+        "a total breeze"
+      ]
     },
     {
       "word": "draft",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Could you close the door? There's a cold draft coming in.",
         "zh": "能把门关一下吗？有股冷风灌进来了。"
-      }
+      },
+      "collocations": [
+        "cold draft",
+        "window draft",
+        "first draft"
+      ]
     },
     {
       "word": "gust",
@@ -59,7 +72,12 @@
       "example": {
         "en": "A sudden gust of wind flipped my umbrella inside out.",
         "zh": "一阵突如其来的强风把我的雨伞吹翻了。"
-      }
+      },
+      "collocations": [
+        "sudden gust",
+        "strong wind gust",
+        "gusty afternoon"
+      ]
     },
     {
       "word": "gale",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Ferries were canceled as a winter gale swept the coast.",
         "zh": "随着冬季狂风席卷海岸，渡轮全部停航。"
-      }
+      },
+      "collocations": [
+        "gale-force winds",
+        "coastal gale",
+        "winter gale"
+      ]
     }
   ],
   "links": {
-    "RU": ["rain", "storm", "road"],
-    "SD": ["forecast", "freeze", "clear-up"],
-    "FW": ["climate-prep", "climate-temp"],
-    "Others": ["under-the-weather"],
+    "RU": [
+      "rain",
+      "storm",
+      "road"
+    ],
+    "SD": [
+      "forecast",
+      "freeze",
+      "clear-up"
+    ],
+    "FW": [
+      "climate-prep",
+      "climate-temp"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
     "notes_zh": "和 walk 一样，wind 家族也能用两个物理维度（风力大小 × 持续还是突发）2 分钟彻底分清。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "A {verb} swept across the harbor.",
     "template_zh": "一阵{zh_verb}掠过港口。",
     "points": [
-      { "word": "breeze", "past": "cool breeze", "zh_verb": "凉爽惬意的微风", "x": 18, "y": 24, "tier": "micro", "note_zh": "轻柔、平稳、让人身心舒畅。", "note_en": "Light, steady, and refreshing." },
-      { "word": "draft", "past": "cold draft", "zh_verb": "恼人的穿堂冷风", "x": 22, "y": 62, "tier": "micro", "note_zh": "风力不大，但从缝隙钻进来让人打哆嗦（常见于室内）。", "note_en": "Unwelcome chilly stream sneaking through a gap." },
-      { "word": "wind", "past": "steady wind", "zh_verb": "平常的风", "x": 50, "y": 46, "tier": "macro", "note_zh": "兜底大词：不强调舒适还是猛烈，通用安全。", "note_en": "Neutral macro fallback for moving air." },
-      { "word": "gale", "past": "fierce gale", "zh_verb": "呼啸不停的狂风", "x": 86, "y": 26, "tier": "micro", "note_zh": "持续且极具破坏力的大风，气象预警级别。", "note_en": "Sustained, roaring, storm-grade wind." },
-      { "word": "gust", "past": "sudden gust", "zh_verb": "猛然刮起的强阵风", "x": 80, "y": 86, "tier": "micro", "note_zh": "短促而猛烈的爆发，最容易掀翻雨伞。", "note_en": "A sharp, sudden punch of wind." }
+      {
+        "word": "breeze",
+        "past": "cool breeze",
+        "zh_verb": "凉爽惬意的微风",
+        "x": 18,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "轻柔、平稳、让人身心舒畅。",
+        "note_en": "Light, steady, and refreshing."
+      },
+      {
+        "word": "draft",
+        "past": "cold draft",
+        "zh_verb": "恼人的穿堂冷风",
+        "x": 22,
+        "y": 62,
+        "tier": "micro",
+        "note_zh": "风力不大，但从缝隙钻进来让人打哆嗦（常见于室内）。",
+        "note_en": "Unwelcome chilly stream sneaking through a gap."
+      },
+      {
+        "word": "wind",
+        "past": "steady wind",
+        "zh_verb": "平常的风",
+        "x": 50,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "兜底大词：不强调舒适还是猛烈，通用安全。",
+        "note_en": "Neutral macro fallback for moving air."
+      },
+      {
+        "word": "gale",
+        "past": "fierce gale",
+        "zh_verb": "呼啸不停的狂风",
+        "x": 86,
+        "y": 26,
+        "tier": "micro",
+        "note_zh": "持续且极具破坏力的大风，气象预警级别。",
+        "note_en": "Sustained, roaring, storm-grade wind."
+      },
+      {
+        "word": "gust",
+        "past": "sudden gust",
+        "zh_verb": "猛然刮起的强阵风",
+        "x": 80,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "短促而猛烈的爆发，最容易掀翻雨伞。",
+        "note_en": "A sharp, sudden punch of wind."
+      }
     ]
   }
 }

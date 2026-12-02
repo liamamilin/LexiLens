@@ -2,7 +2,10 @@
   "id": "praise",
   "category": "SD",
   "ru": "language",
-  "related_rus": ["relationships", "work"],
+  "related_rus": [
+    "relationships",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "praise",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She complimented his clean typography before offering one small tweak.",
         "zh": "在提一个小修改建议前，她先真诚夸赞了他清爽的排版。"
-      }
+      },
+      "collocations": [
+        "sincere compliment",
+        "pay a compliment",
+        "take a compliment"
+      ]
     },
     {
       "word": "flatter",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Don't flatter him too much, though I'll admit the demo really flew.",
         "zh": "别太吹捧他了，不过我得承认这个演示确实跑得飞快。"
-      }
+      },
+      "collocations": [
+        "flattered to hear",
+        "empty flattery",
+        "flattering light"
+      ]
     },
     {
       "word": "acknowledge",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Great leaders always acknowledge quiet behind-the-scenes effort.",
         "zh": "好领导总能看见并公开认可那些默默付出的幕后努力。"
-      }
+      },
+      "collocations": [
+        "acknowledge effort",
+        "publicly acknowledge",
+        "warmly acknowledge"
+      ]
     },
     {
       "word": "applaud",
@@ -74,13 +92,27 @@
       "example": {
         "en": "We applaud anyone brave enough to simplify a bloated system.",
         "zh": "我们为任何有勇气把臃肿系统做减法的人鼓掌喝彩。"
-      }
+      },
+      "collocations": [
+        "warmly applaud",
+        "round of applause",
+        "applaud the decision"
+      ]
     }
   ],
   "links": {
-    "RU": ["tone", "story"],
-    "SD": ["explain", "support"],
-    "Others": ["yes", "no-worries"],
+    "RU": [
+      "tone",
+      "story"
+    ],
+    "SD": [
+      "explain",
+      "support"
+    ],
+    "Others": [
+      "yes",
+      "no-worries"
+    ],
     "notes_zh": "夸人也分四层分寸：日常真诚夸细节用 compliment，刻意捧高用 flatter，职场点名认功劳用 acknowledge，为勇气喝彩用 applaud。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "At the end of the talk, the host stepped up to {verb} the team.",
     "template_zh": "分享结束后，主持人走上前{zh_verb}这个团队。",
     "points": [
-      { "word": "compliment", "past": "compliment", "zh_verb": "真诚而轻快地夸赞了细节", "x": 18, "y": 22, "tier": "micro", "note_zh": "日常社交最顺口、真诚夸具体小亮点。", "note_en": "Warm, genuine praise for a specific detail." },
-      { "word": "flatter", "past": "flatter", "zh_verb": "过度吹捧奉承了一番", "x": 24, "y": 82, "tier": "micro", "note_zh": "带着讨好意图的过誉吹捧，听着悬乎。", "note_en": "Over-sweetened praise aimed at winning favor." },
-      { "word": "praise", "past": "praise", "zh_verb": "称赞肯定了（通用）", "x": 50, "y": 50, "tier": "macro", "note_zh": "原点大词：日常与正式场合都稳妥自然。", "note_en": "Neutral macro anchor for expressing approval." },
-      { "word": "acknowledge", "past": "acknowledge", "zh_verb": "郑重公开认可了幕后贡献", "x": 78, "y": 22, "tier": "micro", "note_zh": "务实、不浮夸，精准看见并点名付出。", "note_en": "Grounded, respectful recognition of real effort." },
-      { "word": "applaud", "past": "applaud", "zh_verb": "热烈鼓掌喝彩", "x": 90, "y": 84, "tier": "micro", "note_zh": "公开、高能量，为勇气或精彩成果喝彩。", "note_en": "Strong public admiration and applause." }
+      {
+        "word": "compliment",
+        "past": "compliment",
+        "zh_verb": "真诚而轻快地夸赞了细节",
+        "x": 18,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "日常社交最顺口、真诚夸具体小亮点。",
+        "note_en": "Warm, genuine praise for a specific detail."
+      },
+      {
+        "word": "flatter",
+        "past": "flatter",
+        "zh_verb": "过度吹捧奉承了一番",
+        "x": 24,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "带着讨好意图的过誉吹捧，听着悬乎。",
+        "note_en": "Over-sweetened praise aimed at winning favor."
+      },
+      {
+        "word": "praise",
+        "past": "praise",
+        "zh_verb": "称赞肯定了（通用）",
+        "x": 50,
+        "y": 50,
+        "tier": "macro",
+        "note_zh": "原点大词：日常与正式场合都稳妥自然。",
+        "note_en": "Neutral macro anchor for expressing approval."
+      },
+      {
+        "word": "acknowledge",
+        "past": "acknowledge",
+        "zh_verb": "郑重公开认可了幕后贡献",
+        "x": 78,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "务实、不浮夸，精准看见并点名付出。",
+        "note_en": "Grounded, respectful recognition of real effort."
+      },
+      {
+        "word": "applaud",
+        "past": "applaud",
+        "zh_verb": "热烈鼓掌喝彩",
+        "x": 90,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "公开、高能量，为勇气或精彩成果喝彩。",
+        "note_en": "Strong public admiration and applause."
+      }
     ]
   }
 }

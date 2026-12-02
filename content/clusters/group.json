@@ -2,7 +2,10 @@
   "id": "group",
   "category": "RU",
   "ru": "society",
-  "related_rus": ["relationships", "governance-law"],
+  "related_rus": [
+    "relationships",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "group",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The local cycling community organizes a ride every Sunday.",
         "zh": "本地骑行社群每周日都会组织一次骑行。"
-      }
+      },
+      "collocations": [
+        "local community",
+        "sense of community",
+        "online community"
+      ]
     },
     {
       "word": "clique",
@@ -44,7 +52,12 @@
       "example": {
         "en": "High school cliques made newcomers feel unwelcome.",
         "zh": "高中的排外小圈子让新生觉得格格不入。"
-      }
+      },
+      "collocations": [
+        "tight-knit clique",
+        "office clique",
+        "high school clique"
+      ]
     },
     {
       "word": "faction",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Two rival factions clashed over the reform bill.",
         "zh": "两个对立派系就改革法案发生了激烈冲突。"
-      }
+      },
+      "collocations": [
+        "rival faction",
+        "small faction",
+        "political faction"
+      ]
     },
     {
       "word": "demographic",
@@ -74,14 +92,32 @@
       "example": {
         "en": "The app is growing fastest among the 18-to-24 demographic.",
         "zh": "这款应用在 18 到 24 岁人群中增长最快。"
-      }
+      },
+      "collocations": [
+        "target demographic",
+        "younger demographic",
+        "demographic shift"
+      ]
     }
   ],
   "links": {
-    "RU": ["neighbor", "tradition", "friend"],
-    "SD": ["gather", "volunteer", "protest"],
-    "FW": ["soc-prep", "soc-who"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "neighbor",
+      "tradition",
+      "friend"
+    ],
+    "SD": [
+      "gather",
+      "volunteer",
+      "protest"
+    ],
+    "FW": [
+      "soc-prep",
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "同样是一群人，按「凝聚力/排外度」和「规模」一分，community、clique、faction、demographic 立刻泾渭分明。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "This policy sparked debate across the {verb}.",
     "template_zh": "这项政策在{zh_verb}中引发了讨论。",
     "points": [
-      { "word": "clique", "past": "inner clique", "zh_verb": "封闭排外的小圈子", "x": 18, "y": 84, "tier": "micro", "note_zh": "人数少、抱团紧、对外人设门槛。", "note_en": "Small, tight, and unwelcoming to outsiders." },
-      { "word": "group", "past": "group", "zh_verb": "群体（中性泛指）", "x": 48, "y": 46, "tier": "macro", "note_zh": "兜底大词：不带任何褒贬或政治色彩。", "note_en": "Neutral macro fallback for any set of people." },
-      { "word": "community", "past": "local community", "zh_verb": "温暖开放的社区共同体", "x": 62, "y": 20, "tier": "micro", "note_zh": "共享归属感与互助文化，积极包容。", "note_en": "Warm, shared identity and mutual belonging." },
-      { "word": "faction", "past": "rival faction", "zh_verb": "内部博弈的派系阵营", "x": 66, "y": 86, "tier": "micro", "note_zh": "大组织内部的路线派别，自带竞争张力。", "note_en": "Competing subgroup inside a larger organization." },
-      { "word": "demographic", "past": "younger demographic", "zh_verb": "宏观统计的目标人群", "x": 88, "y": 24, "tier": "micro", "note_zh": "数据与市场视角下按年龄/收入切分的大众群体。", "note_en": "Statistical population slice used in research and marketing." }
+      {
+        "word": "clique",
+        "past": "inner clique",
+        "zh_verb": "封闭排外的小圈子",
+        "x": 18,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "人数少、抱团紧、对外人设门槛。",
+        "note_en": "Small, tight, and unwelcoming to outsiders."
+      },
+      {
+        "word": "group",
+        "past": "group",
+        "zh_verb": "群体（中性泛指）",
+        "x": 48,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "兜底大词：不带任何褒贬或政治色彩。",
+        "note_en": "Neutral macro fallback for any set of people."
+      },
+      {
+        "word": "community",
+        "past": "local community",
+        "zh_verb": "温暖开放的社区共同体",
+        "x": 62,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "共享归属感与互助文化，积极包容。",
+        "note_en": "Warm, shared identity and mutual belonging."
+      },
+      {
+        "word": "faction",
+        "past": "rival faction",
+        "zh_verb": "内部博弈的派系阵营",
+        "x": 66,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "大组织内部的路线派别，自带竞争张力。",
+        "note_en": "Competing subgroup inside a larger organization."
+      },
+      {
+        "word": "demographic",
+        "past": "younger demographic",
+        "zh_verb": "宏观统计的目标人群",
+        "x": 88,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "数据与市场视角下按年龄/收入切分的大众群体。",
+        "note_en": "Statistical population slice used in research and marketing."
+      }
     ]
   }
 }

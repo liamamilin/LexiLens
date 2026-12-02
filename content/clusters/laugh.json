@@ -2,7 +2,10 @@
   "id": "laugh",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["psychology", "relationships"],
+  "related_rus": [
+    "psychology",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "laugh",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He grinned from ear to ear when the test suite passed.",
         "zh": "测试套件全部通过时，他咧着嘴笑得合不拢嘴。"
-      }
+      },
+      "collocations": [
+        "wide grin",
+        "grin from ear to ear",
+        "sheepish grin"
+      ]
     },
     {
       "word": "smirk",
@@ -44,7 +52,12 @@
       "example": {
         "en": "She couldn't hide a small smirk when her prediction came true.",
         "zh": "预言成真时，她忍不住露出一抹得意的浅笑。"
-      }
+      },
+      "collocations": [
+        "slight smirk",
+        "knowing smirk",
+        "smug smirk"
+      ]
     },
     {
       "word": "chuckle",
@@ -59,7 +72,12 @@
       "example": {
         "en": "He chuckled softly while reading the footnote.",
         "zh": "读到那条脚注时，他忍不住会心轻笑出声。"
-      }
+      },
+      "collocations": [
+        "quiet chuckle",
+        "warm chuckle",
+        "chuckle to oneself"
+      ]
     },
     {
       "word": "giggle",
@@ -74,7 +92,12 @@
       "example": {
         "en": "The two kids started giggling the moment the lights went out.",
         "zh": "灯一关，两个小孩立刻咯咯地偷笑起来。"
-      }
+      },
+      "collocations": [
+        "burst into giggles",
+        "soft giggle",
+        "fit of giggles"
+      ]
     },
     {
       "word": "roar",
@@ -89,13 +112,26 @@
       "example": {
         "en": "The comedy club roared with laughter at the punchline.",
         "zh": "抖出包袱那一刻，整个脱口秀俱乐部爆发出哄堂大笑。"
-      }
+      },
+      "collocations": [
+        "roar with laughter",
+        "crowd roared",
+        "roaring applause"
+      ]
     }
   ],
   "links": {
-    "RU": ["face"],
-    "SD": ["cry", "speak", "breathe"],
-    "Others": ["ouch"],
+    "RU": [
+      "face"
+    ],
+    "SD": [
+      "cry",
+      "speak",
+      "breathe"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "英文里“笑”的微差特别迷人：按「有没有声音」×「纯粹开心还是带点得意/调皮」一画，grin / smirk / chuckle / giggle / roar 全活了。"
   },
   "toy": {
@@ -111,12 +147,66 @@
     "template_en": "Reading the message, she {verb}.",
     "template_zh": "看到那条消息，她{zh_verb}。",
     "points": [
-      { "word": "smirk", "past": "smirked knowingly", "zh_verb": "得意地单边嘴角一扬", "x": 14, "y": 18, "tier": "micro", "note_zh": "无声、带着“我早料到了”的小得意或轻蔑。", "note_en": "Silent, smug, self-satisfied half-smile." },
-      { "word": "grin", "past": "grinned brightly", "zh_verb": "咧开嘴灿烂一笑", "x": 18, "y": 82, "tier": "micro", "note_zh": "无声但露齿大笑，开心完全藏不住。", "note_en": "Wide, beaming, toothy smile." },
-      { "word": "giggle", "past": "giggled softly", "zh_verb": "憋不住咯咯偷笑起来", "x": 46, "y": 28, "tier": "micro", "note_zh": "轻快细碎、带点调皮或害羞的连串小笑声。", "note_en": "Light, playful, bubbling little bursts." },
-      { "word": "chuckle", "past": "chuckled warmly", "zh_verb": "从喉咙里温和地会心轻笑", "x": 52, "y": 80, "tier": "micro", "note_zh": "低沉克制、充满善意和幽默感的轻笑。", "note_en": "Quiet, warm, appreciative laugh." },
-      { "word": "laugh", "past": "laughed out loud", "zh_verb": "自然地笑出了声", "x": 68, "y": 54, "tier": "macro", "note_zh": "原点大词：通用、自然，不刻意强调腔调。", "note_en": "Neutral macro anchor for laughing." },
-      { "word": "roar", "past": "roared with laughter", "zh_verb": "仰头畅快地爆笑出声", "x": 92, "y": 86, "tier": "micro", "note_zh": "音量拉满、毫无包袱的放声大笑。", "note_en": "Loud, booming, uncontrollable laughter." }
+      {
+        "word": "smirk",
+        "past": "smirked knowingly",
+        "zh_verb": "得意地单边嘴角一扬",
+        "x": 14,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "无声、带着“我早料到了”的小得意或轻蔑。",
+        "note_en": "Silent, smug, self-satisfied half-smile."
+      },
+      {
+        "word": "grin",
+        "past": "grinned brightly",
+        "zh_verb": "咧开嘴灿烂一笑",
+        "x": 18,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "无声但露齿大笑，开心完全藏不住。",
+        "note_en": "Wide, beaming, toothy smile."
+      },
+      {
+        "word": "giggle",
+        "past": "giggled softly",
+        "zh_verb": "憋不住咯咯偷笑起来",
+        "x": 46,
+        "y": 28,
+        "tier": "micro",
+        "note_zh": "轻快细碎、带点调皮或害羞的连串小笑声。",
+        "note_en": "Light, playful, bubbling little bursts."
+      },
+      {
+        "word": "chuckle",
+        "past": "chuckled warmly",
+        "zh_verb": "从喉咙里温和地会心轻笑",
+        "x": 52,
+        "y": 80,
+        "tier": "micro",
+        "note_zh": "低沉克制、充满善意和幽默感的轻笑。",
+        "note_en": "Quiet, warm, appreciative laugh."
+      },
+      {
+        "word": "laugh",
+        "past": "laughed out loud",
+        "zh_verb": "自然地笑出了声",
+        "x": 68,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "原点大词：通用、自然，不刻意强调腔调。",
+        "note_en": "Neutral macro anchor for laughing."
+      },
+      {
+        "word": "roar",
+        "past": "roared with laughter",
+        "zh_verb": "仰头畅快地爆笑出声",
+        "x": 92,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "音量拉满、毫无包袱的放声大笑。",
+        "note_en": "Loud, booming, uncontrollable laughter."
+      }
     ]
   }
 }

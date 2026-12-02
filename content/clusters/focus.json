@@ -2,7 +2,10 @@
   "id": "focus",
   "category": "RU",
   "ru": "mind",
-  "related_rus": ["learning", "work"],
+  "related_rus": [
+    "learning",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "focus",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Debugging race conditions takes unbroken concentration.",
         "zh": "排查并发竞态问题需要不被打断的高度专注。"
-      }
+      },
+      "collocations": [
+        "deep concentration",
+        "lose concentration",
+        "intense concentration"
+      ]
     },
     {
       "word": "tunnel vision",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Watch out for tunnel vision — step back and check the whole layout.",
         "zh": "小心钻牛角尖——退后一步看看整体布局。"
-      }
+      },
+      "collocations": [
+        "avoid tunnel vision",
+        "narrow tunnel vision",
+        "stuck in tunnel vision"
+      ]
     },
     {
       "word": "flow",
@@ -59,13 +72,27 @@
       "example": {
         "en": "Once he hit a flow state, two hours passed like ten minutes.",
         "zh": "一旦进入心流状态，两小时过得就像十分钟。"
-      }
+      },
+      "collocations": [
+        "flow state",
+        "in the flow",
+        "uninterrupted flow"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "memory", "skill"],
-    "SD": ["think", "know"],
-    "FW": ["though-mind"],
+    "RU": [
+      "thought",
+      "memory",
+      "skill"
+    ],
+    "SD": [
+      "think",
+      "know"
+    ],
+    "FW": [
+      "though-mind"
+    ],
     "notes_zh": "注意力的焦距变化很有趣：觉察（awareness）→ 聚焦（focus）→ 硬核凝神（concentration）或忘我心流（flow），过头了就变成钻牛角尖（tunnel vision）。"
   },
   "toy": {

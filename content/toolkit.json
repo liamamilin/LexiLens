@@ -1459,5 +1459,204 @@
         "example_zh": "刚过咨询台就能看到楼梯。"
       }
     ]
+  },
+  "pronunciation_traps": {
+    "groups": [
+      {
+        "id": "silent",
+        "title_zh": "1. 静音字母雷区（千万别读出来！）",
+        "title_en": "1. Silent-Letter Traps",
+        "desc_zh": "这些高频词里藏着彻底不发音的“哑巴字母”，避开它们口语瞬间地道一大截。",
+        "desc_en": "High-frequency words with completely silent letters — drop them to sound natural immediately.",
+        "items": [
+          {
+            "word": "subtle",
+            "phonetic": "/ˈsʌtəl/",
+            "trap_zh": "b 静音（别读成 sub-tle）",
+            "zh": "微妙的 / 隐约的",
+            "example_en": "Notice the subtle shift between 'glad' and 'relieved'."
+          },
+          {
+            "word": "debt",
+            "phonetic": "/det/",
+            "trap_zh": "b 静音（读同 det）",
+            "zh": "债务 / 人情债",
+            "example_en": "They paid off the student debt two years early."
+          },
+          {
+            "word": "plumber",
+            "phonetic": "/ˈplʌmər/",
+            "trap_zh": "b 静音（读 plum-mer）",
+            "zh": "水管工",
+            "example_en": "We called a plumber to fix the leaky kitchen pipe."
+          },
+          {
+            "word": "receipt",
+            "phonetic": "/rɪˈsiːt/",
+            "trap_zh": "p 静音（别和菜谱 recipe 混）",
+            "zh": "购物小票 / 收据",
+            "example_en": "Keep the receipt in case you need a refund."
+          },
+          {
+            "word": "salmon",
+            "phonetic": "/ˈsæmən/",
+            "trap_zh": "l 静音（读 sam-on）",
+            "zh": "三文鱼",
+            "example_en": "We ordered pan-seared salmon with roasted asparagus."
+          },
+          {
+            "word": "aisle",
+            "phonetic": "/aɪl/",
+            "trap_zh": "s 静音（读同 I'll）",
+            "zh": "过道（机舱/超市）",
+            "example_en": "Would you prefer a window seat or an aisle seat?"
+          },
+          {
+            "word": "island",
+            "phonetic": "/ˈaɪlənd/",
+            "trap_zh": "s 静音（读 eye-land）",
+            "zh": "岛屿",
+            "example_en": "The ferry reaches the quiet island in forty minutes."
+          },
+          {
+            "word": "Wednesday",
+            "phonetic": "/ˈwenzdeɪ/",
+            "trap_zh": "第一个 d 静音（读 wenz-day）",
+            "zh": "星期三",
+            "example_en": "Our weekly design sync moves to Wednesday morning."
+          },
+          {
+            "word": "castle",
+            "phonetic": "/ˈkæsəl/",
+            "trap_zh": "t 静音（读 cas-sle）",
+            "zh": "城堡",
+            "example_en": "The hillside castle overlooks the entire valley."
+          },
+          {
+            "word": "sword",
+            "phonetic": "/sɔːrd/",
+            "trap_zh": "w 静音（读 sord）",
+            "zh": "剑",
+            "example_en": "Fast automation can be a double-edged sword."
+          }
+        ]
+      },
+      {
+        "id": "tricky",
+        "title_zh": "2. 反直觉拼读词（看字面必猜错）",
+        "title_en": "2. Counter-Intuitive Pronunciations",
+        "desc_zh": "外语借词或拼读极其反直觉的高频词，听两遍正音彻底记住。",
+        "desc_en": "Everyday loanwords and tricky spellings that rarely sound like they look.",
+        "items": [
+          {
+            "word": "suite",
+            "phonetic": "/swiːt/",
+            "trap_zh": "读同 sweet（绝不读 suit 西装！）",
+            "zh": "套房 / 套件",
+            "example_en": "The hotel upgraded us to a corner suite."
+          },
+          {
+            "word": "genre",
+            "phonetic": "/ˈʒɒnrə/",
+            "trap_zh": "法语借词（读 zhon-ruh）",
+            "zh": "体裁 / 流派",
+            "example_en": "What genre of documentary do you enjoy most?"
+          },
+          {
+            "word": "queue",
+            "phonetic": "/kjuː/",
+            "trap_zh": "后面四个字母全静音（直接读 Q）",
+            "zh": "排队 / 队列",
+            "example_en": "There was a short queue outside the ramen shop."
+          },
+          {
+            "word": "chaos",
+            "phonetic": "/ˈkeɪɒs/",
+            "trap_zh": "ch 读 /k/（读 kay-oss）",
+            "zh": "混乱",
+            "example_en": "Clear checklists turn launch-day chaos into calm."
+          },
+          {
+            "word": "colleague",
+            "phonetic": "/ˈkɒliːɡ/",
+            "trap_zh": "结尾读 leeg（别读成 college 大学！）",
+            "zh": "同事",
+            "example_en": "A colleague from Lisbon shared that shortcut with me."
+          },
+          {
+            "word": "recipe",
+            "phonetic": "/ˈresəpi/",
+            "trap_zh": "结尾 e 发 /i/ 音（三音节）",
+            "zh": "食谱 / 秘诀",
+            "example_en": "Can you text me your grandmother's dumpling recipe?"
+          },
+          {
+            "word": "choir",
+            "phonetic": "/kwaɪər/",
+            "trap_zh": "读同 quire（kwy-er）",
+            "zh": "合唱团",
+            "example_en": "The neighborhood choir rehearses every Thursday night."
+          },
+          {
+            "word": "archive",
+            "phonetic": "/ˈɑːrkaɪv/",
+            "trap_zh": "ch 读 /k/（读 ar-kive）",
+            "zh": "档案 / 归档",
+            "example_en": "We moved last year's drafts into the project archive."
+          }
+        ]
+      },
+      {
+        "id": "stress",
+        "title_zh": "3. 名动重音移位（前名后动）",
+        "title_en": "3. Noun vs. Verb Stress Shifts",
+        "desc_zh": "拼写一模一样，但重音在第一音节是名词，重音移到第二音节立刻变动词！",
+        "desc_en": "Same spelling, different stress: stress the 1st syllable for nouns, the 2nd syllable for verbs.",
+        "items": [
+          {
+            "word": "REcord / reCORD",
+            "phonetic": "/ˈrekərd/ vs /rɪˈkɔːrd/",
+            "trap_zh": "前名（唱片/记录）· 后动（录制）",
+            "zh": "记录 vs 录制",
+            "example_en": "Let's reCORD a short clip to break the studio REcord."
+          },
+          {
+            "word": "PREsent / preSENT",
+            "phonetic": "/ˈprezənt/ vs /prɪˈzent/",
+            "trap_zh": "前名（礼物/当下）· 后动（展示）",
+            "zh": "礼物 vs 演示",
+            "example_en": "She will preSENT her prototype right after opening the PREsent."
+          },
+          {
+            "word": "PROgress / proGRESS",
+            "phonetic": "/ˈprɒɡres/ vs /prəˈɡres/",
+            "trap_zh": "前名（进展）· 后动（推进）",
+            "zh": "进展 vs 前进",
+            "example_en": "Daily toys help you proGRESS steadily and see clear PROgress."
+          },
+          {
+            "word": "OBject / obJECT",
+            "phonetic": "/ˈɒbdʒekt/ vs /əbˈdʒekt/",
+            "trap_zh": "前名（物体）· 后动（反对）",
+            "zh": "物体 vs 反对",
+            "example_en": "Nobody would obJECT to moving that heavy OBject."
+          },
+          {
+            "word": "PERmit / perMIT",
+            "phonetic": "/ˈpɜːrmɪt/ vs /pərˈmɪt/",
+            "trap_zh": "前名（许可证）· 后动（允许）",
+            "zh": "许可证 vs 允许",
+            "example_en": "This parking PERmit does not perMIT overnight camping."
+          },
+          {
+            "word": "DEsert / deSERT",
+            "phonetic": "/ˈdezərt/ vs /dɪˈzɜːrt/",
+            "trap_zh": "前名（沙漠）· 后动（抛弃 · 甜点是 dessert）",
+            "zh": "沙漠 vs 抛弃",
+            "example_en": "Never deSERT your hiking partner in the DEsert."
+          }
+        ]
+      }
+    ]
   }
 }

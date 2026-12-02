@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 273,
+  "total_clusters": 276,
   "total_rus": 25,
   "total_series": 8,
   "total_irregular_verbs": 90,
@@ -2247,6 +2247,24 @@
       "toy": "context-mixer"
     },
     {
+      "id": "diplomatic-work",
+      "file": "diplomatic-work.json",
+      "category": "Others",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "polite no",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "discourse-flow",
+      "file": "discourse-flow.json",
+      "category": "Others",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "anyway / so",
+      "toy": "logic-switch"
+    },
+    {
       "id": "encore",
       "file": "encore.json",
       "category": "Others",
@@ -2307,6 +2325,15 @@
       "ru": "daily-life",
       "status": "evergreen",
       "macro": "enjoy",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "honest-hedging",
+      "file": "honest-hedging.json",
+      "category": "Others",
+      "ru": "language",
+      "status": "evergreen",
+      "macro": "honestly",
       "toy": "context-mixer"
     },
     {

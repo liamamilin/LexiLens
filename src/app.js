@@ -178,6 +178,18 @@ function getToolkitMatches(query) {
       });
     }
   }
+  for (const g of state.toolkit.pronunciation_traps?.groups || []) {
+    for (const it of g.items || []) {
+      if (`${it.word} ${it.zh} ${it.trap_zh}`.toLowerCase().includes(q)) {
+        hits.push({
+          tool: 'pronunciation',
+          badge: '🔊 Pronunciation',
+          title: `${it.word} ${it.phonetic}`,
+          sub: it.trap_zh,
+        });
+      }
+    }
+  }
   for (const b of state.toolkit.units_measures?.benchmarks || []) {
     if (`${b.imperial} ${b.metric} ${b.spoken} ${b.anchor_zh}`.toLowerCase().includes(q)) {
       hits.push({
@@ -1223,7 +1235,7 @@ function navigate(view, param = null) {
     window.location.hash = '#/arena';
   } else if (view === 'toolkit') {
     setActiveSeries(null);
-    if (param && ['dates', 'numbers', 'units', 'colors', 'irregular'].includes(param)) {
+    if (param && ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation'].includes(param)) {
       state.activeTool = param;
     }
     window.location.hash = `#/toolkit/${state.activeTool}`;
@@ -1283,7 +1295,7 @@ function syncFromHash() {
     const sub = hash.replace('#/toolkit', '').replace(/^\//, '').trim();
     state.view = 'toolkit';
     state.activeSeriesId = null;
-    state.activeTool = ['dates', 'numbers', 'units', 'colors', 'irregular'].includes(sub) ? sub : 'dates';
+    state.activeTool = ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation'].includes(sub) ? sub : 'dates';
     return;
   }
   if (hash.startsWith('#/ru/')) {

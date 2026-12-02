@@ -2,7 +2,11 @@
   "id": "but",
   "category": "FW",
   "ru": "cross-ru",
-  "related_rus": ["daily-life", "climate", "economy"],
+  "related_rus": [
+    "daily-life",
+    "climate",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "but",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Salmon is rich and oily, whereas cod is lean and flaky.",
         "zh": "三文鱼肥美多油，而鳕鱼清淡易散。"
-      }
+      },
+      "collocations": [
+        "whereas in contrast",
+        "whereas others",
+        "quiet whereas"
+      ]
     },
     {
       "word": "albeit",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Emissions fell last year, albeit slowly.",
         "zh": "去年排放量下降了，尽管速度很慢。"
-      }
+      },
+      "collocations": [
+        "albeit slowly",
+        "albeit briefly",
+        "albeit modest"
+      ]
     },
     {
       "word": "yet",
@@ -59,13 +73,25 @@
       "example": {
         "en": "Revenue doubled, yet net profit barely moved.",
         "zh": "营收翻了一倍，然而净利润几乎没动。"
-      }
+      },
+      "collocations": [
+        "simple yet powerful",
+        "small yet mighty",
+        "not quite yet"
+      ]
     }
   ],
   "links": {
-    "RU": ["fish", "wind"],
-    "SD": ["walk"],
-    "Others": ["yes"],
+    "RU": [
+      "fish",
+      "wind"
+    ],
+    "SD": [
+      "walk"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "跨 RU 通用骨架：点击下方场景标签，看同一组功能词如何在「饮食」「气候」「经济」三个 RU 里投影。"
   },
   "toy": {

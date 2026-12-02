@@ -2,7 +2,10 @@
   "id": "news",
   "category": "RU",
   "ru": "media",
-  "related_rus": ["language", "society"],
+  "related_rus": [
+    "language",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "news",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The breakthrough made headlines around the world.",
         "zh": "这项突破登上了全球各地的头条。"
-      }
+      },
+      "collocations": [
+        "front-page headline",
+        "make headlines",
+        "clickbait headline"
+      ]
     },
     {
       "word": "scoop",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The tech blog landed a huge scoop on the upcoming chip.",
         "zh": "这家科技博客拿到了关于新款芯片的重磅独家。"
-      }
+      },
+      "collocations": [
+        "exclusive scoop",
+        "land a scoop",
+        "inside scoop"
+      ]
     },
     {
       "word": "leak",
@@ -59,7 +72,12 @@
       "example": {
         "en": "According to a leak, the redesign will ship in autumn.",
         "zh": "据内部泄露消息称，改版将在秋季发布。"
-      }
+      },
+      "collocations": [
+        "leaked memo",
+        "data leak",
+        "source of the leak"
+      ]
     },
     {
       "word": "rumor",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Take that rumor with a grain of salt until they confirm it.",
         "zh": "在官方证实之前，这个传闻先听听就好。"
-      }
+      },
+      "collocations": [
+        "spread a rumor",
+        "unconfirmed rumor",
+        "rumor has it"
+      ]
     }
   ],
   "links": {
-    "RU": ["post", "ad", "word"],
-    "SD": ["report", "share", "edit"],
-    "FW": ["media-source", "media-prep"],
-    "Others": ["spoiler-alert"],
+    "RU": [
+      "post",
+      "ad",
+      "word"
+    ],
+    "SD": [
+      "report",
+      "share",
+      "edit"
+    ],
+    "FW": [
+      "media-source",
+      "media-prep"
+    ],
+    "Others": [
+      "spoiler-alert"
+    ],
     "notes_zh": "看懂英文媒体，关键是辨别消息的「可信度」与「公开程度」：rumor → leak → scoop → headline。"
   },
   "toy": {

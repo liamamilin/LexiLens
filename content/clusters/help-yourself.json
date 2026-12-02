@@ -2,7 +2,10 @@
   "id": "help-yourself",
   "category": "Others",
   "ru": "daily-life",
-  "related_rus": ["relationships", "culture-arts"],
+  "related_rus": [
+    "relationships",
+    "culture-arts"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "enjoy",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Fresh mugs are on the shelf — help yourself to coffee anytime.",
         "zh": "干净马克杯在架子上——随时自己倒咖啡别客气。"
-      }
+      },
+      "collocations": [
+        "help yourself to",
+        "please help yourself",
+        "feel free to grab"
+      ]
     },
     {
       "word": "dig in",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Dinner's hot and ready on the table — everyone, dig in!",
         "zh": "晚饭热腾腾端上桌啦——大家快动筷开吃吧！"
-      }
+      },
+      "collocations": [
+        "let's dig in",
+        "go ahead and dig in",
+        "ready to dig in"
+      ]
     },
     {
       "word": "save room",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Don't fill up on bread — save room for the warm apple tart.",
         "zh": "别光吃面包吃饱了——给热苹果挞留点肚子。"
-      }
+      },
+      "collocations": [
+        "save room for dessert",
+        "leave a little room",
+        "always room for"
+      ]
     },
     {
       "word": "my treat",
@@ -74,13 +92,28 @@
       "example": {
         "en": "Put your wallet away — lunch is my treat today.",
         "zh": "把钱包收起来——今天午饭我请客。"
-      }
+      },
+      "collocations": [
+        "it's my treat",
+        "dinner is my treat",
+        "on me tonight"
+      ]
     }
   ],
   "links": {
-    "RU": ["meal", "fish", "cup"],
-    "SD": ["eat", "cook"],
-    "Others": ["yes", "excuse-me"],
+    "RU": [
+      "meal",
+      "fish",
+      "cup"
+    ],
+    "SD": [
+      "eat",
+      "cook"
+    ],
+    "Others": [
+      "yes",
+      "excuse-me"
+    ],
     "notes_zh": "餐桌待客五连招：上菜说 enjoy，家里自取说 help yourself，开饭喊 dig in，提醒有甜点说 save room，请客买单说 my treat。"
   },
   "toy": {

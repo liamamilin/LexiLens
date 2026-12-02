@@ -2,7 +2,10 @@
   "id": "yes",
   "category": "Others",
   "ru": "language",
-  "related_rus": ["relationships", "work"],
+  "related_rus": [
+    "relationships",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "yes",
@@ -78,9 +81,19 @@
     }
   ],
   "links": {
-    "RU": ["word", "tone"],
-    "SD": ["praise", "ask", "explain"],
-    "FW": ["say-tell", "lang-quote"],
+    "RU": [
+      "word",
+      "tone"
+    ],
+    "SD": [
+      "praise",
+      "ask",
+      "explain"
+    ],
+    "FW": [
+      "say-tell",
+      "lang-quote"
+    ],
     "notes_zh": "话语回应词（Others）的精髓不在字典意思，而在「社交距离」和「热情温度」。"
   },
   "toy": {
@@ -159,6 +172,18 @@
         "reply_zh": "有道理——那我们先验证小原型。",
         "tip_zh": "成熟沟通必备：承认对方逻辑合理，不卑不亢地达成一致。",
         "tip_en": "Acknowledges a reasonable point without over-enthusiasm."
+      }
+    ],
+    "meters": [
+      {
+        "id": "warmth",
+        "label_zh": "热情度",
+        "label_en": "Enthusiasm"
+      },
+      {
+        "id": "formality",
+        "label_zh": "正式度",
+        "label_en": "Formality"
       }
     ]
   }

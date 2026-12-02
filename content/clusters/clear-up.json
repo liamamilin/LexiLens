@@ -2,7 +2,10 @@
   "id": "clear-up",
   "category": "SD",
   "ru": "climate",
-  "related_rus": ["daily-life", "psychology"],
+  "related_rus": [
+    "daily-life",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "clear up",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The sky began to cloud over right as we reached the summit.",
         "zh": "我们刚登上山顶，天色就开始阴云密布了。"
-      }
+      },
+      "collocations": [
+        "start to cloud over",
+        "sky clouded over",
+        "clouding over fast"
+      ]
     },
     {
       "word": "pour",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Grab the big umbrella — it's starting to pour outside.",
         "zh": "拿那把大伞——外面开始下倾盆大雨了。"
-      }
+      },
+      "collocations": [
+        "pouring rain",
+        "pour down",
+        "starts to pour"
+      ]
     },
     {
       "word": "blow over",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Let's wait in the boathouse until this quick squall blows over.",
         "zh": "咱们在船屋里等这阵急风暴吹过去吧。"
-      }
+      },
+      "collocations": [
+        "storm will blow over",
+        "soon blow over",
+        "let it blow over"
+      ]
     },
     {
       "word": "cool down",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Even after ninety-degree afternoons, the desert cools down fast at night.",
         "zh": "哪怕下午高达三十多度，沙漠一到夜晚也会迅速凉快下来。"
-      }
+      },
+      "collocations": [
+        "cool down tonight",
+        "air cooled down",
+        "let it cool down"
+      ]
     }
   ],
   "links": {
-    "RU": ["wind", "rain", "storm"],
-    "SD": ["forecast", "freeze"],
-    "FW": ["climate-prep", "climate-temp"],
-    "Others": ["under-the-weather"],
+    "RU": [
+      "wind",
+      "rain",
+      "storm"
+    ],
+    "SD": [
+      "forecast",
+      "freeze"
+    ],
+    "FW": [
+      "climate-prep",
+      "climate-temp"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
     "notes_zh": "一天天气变脸全纪录：转阴叫 cloud over，下瓢泼大雨叫 pour，风暴吹散叫 blow over，放晴叫 clear up，暑气消退叫 cool down。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "By mid-afternoon, the coastal sky started to {verb}.",
     "template_zh": "到了下午三四点，海边的天空开始{zh_verb}。",
     "points": [
-      { "word": "cloud over", "past": "cloud over", "zh_verb": "阴云聚拢暗下来", "x": 22, "y": 28, "tier": "micro", "note_zh": "变天序曲：阳光被灰云慢慢遮住。", "note_en": "Gradual arrival of gray cloud cover." },
-      { "word": "pour", "past": "pour", "zh_verb": "哗哗下起倾盆大雨", "x": 14, "y": 88, "tier": "micro", "note_zh": "降水最猛烈：像水桶倒下来一样。", "note_en": "Sudden, heavy drenching rain." },
-      { "word": "blow over", "past": "blow over", "zh_verb": "迅速把乌云吹散过去", "x": 70, "y": 82, "tier": "micro", "note_zh": "坏天气快速撤退：风把雨云吹走。", "note_en": "Storm moves away quickly." },
-      { "word": "clear up", "past": "clear up", "zh_verb": "放晴露出蓝天（通用）", "x": 86, "y": 54, "tier": "macro", "note_zh": "天气好转核心词：云开雾散见太阳。", "note_en": "Classic phrase for returning sunshine." },
-      { "word": "cool down", "past": "cool down", "zh_verb": "渐渐降温变得凉爽舒适", "x": 76, "y": 18, "tier": "micro", "note_zh": "体感最舒爽：暑气慢慢褪去。", "note_en": "Pleasant drop in heat toward evening." }
+      {
+        "word": "cloud over",
+        "past": "cloud over",
+        "zh_verb": "阴云聚拢暗下来",
+        "x": 22,
+        "y": 28,
+        "tier": "micro",
+        "note_zh": "变天序曲：阳光被灰云慢慢遮住。",
+        "note_en": "Gradual arrival of gray cloud cover."
+      },
+      {
+        "word": "pour",
+        "past": "pour",
+        "zh_verb": "哗哗下起倾盆大雨",
+        "x": 14,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "降水最猛烈：像水桶倒下来一样。",
+        "note_en": "Sudden, heavy drenching rain."
+      },
+      {
+        "word": "blow over",
+        "past": "blow over",
+        "zh_verb": "迅速把乌云吹散过去",
+        "x": 70,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "坏天气快速撤退：风把雨云吹走。",
+        "note_en": "Storm moves away quickly."
+      },
+      {
+        "word": "clear up",
+        "past": "clear up",
+        "zh_verb": "放晴露出蓝天（通用）",
+        "x": 86,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "天气好转核心词：云开雾散见太阳。",
+        "note_en": "Classic phrase for returning sunshine."
+      },
+      {
+        "word": "cool down",
+        "past": "cool down",
+        "zh_verb": "渐渐降温变得凉爽舒适",
+        "x": 76,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "体感最舒爽：暑气慢慢褪去。",
+        "note_en": "Pleasant drop in heat toward evening."
+      }
     ]
   }
 }

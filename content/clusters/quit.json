@@ -2,7 +2,10 @@
   "id": "quit",
   "category": "SD",
   "ru": "work",
-  "related_rus": ["relationships", "psychology"],
+  "related_rus": [
+    "relationships",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "quit",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She resigned with three weeks' notice to help train her replacement.",
         "zh": "她提前三周正式提出辞职，好帮忙培训接替者。"
-      }
+      },
+      "collocations": [
+        "resign from a role",
+        "tender a resignation",
+        "quietly resign"
+      ]
     },
     {
       "word": "retire",
@@ -44,7 +52,12 @@
       "example": {
         "en": "After thirty-five years at the library, Mr. Chen is retiring next month.",
         "zh": "在图书馆工作了三十五年后，陈先生下个月就要退休了。"
-      }
+      },
+      "collocations": [
+        "retire early",
+        "happily retired",
+        "retire from teaching"
+      ]
     },
     {
       "word": "step down",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The founder decided to step down as CEO while staying on the board.",
         "zh": "创始人决定卸任首席执行官一职，但继续留在董事会。"
-      }
+      },
+      "collocations": [
+        "step down as CEO",
+        "voluntarily step down",
+        "step down gracefully"
+      ]
     },
     {
       "word": "walk out",
@@ -74,14 +92,30 @@
       "example": {
         "en": "Half the shift walked out after management cut safety breaks.",
         "zh": "管理层砍掉安全休息时间后，一半当班员工愤然离岗抗议。"
-      }
+      },
+      "collocations": [
+        "walk out in protest",
+        "sudden walkout",
+        "walked out mid-meeting"
+      ]
     }
   ],
   "links": {
-    "RU": ["job", "boss"],
-    "SD": ["manage", "cooperate"],
-    "FW": ["work-status", "work-prep"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "job",
+      "boss"
+    ],
+    "SD": [
+      "manage",
+      "cooperate"
+    ],
+    "FW": [
+      "work-status",
+      "work-prep"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "离开岗位的体面梯度：怒而拂袖而去叫 walk out，口语直白说 quit，正式交接叫 resign，高层交棒叫 step down，告别职场生涯叫 retire。"
   },
   "toy": {
@@ -97,11 +131,56 @@
     "template_en": "After six intense years at the firm, he decided to {verb}.",
     "template_zh": "在公司高强度工作了六年之后，他决定{zh_verb}。",
     "points": [
-      { "word": "walk out", "past": "walk out", "zh_verb": "因不满当场愤然离去", "x": 12, "y": 24, "tier": "micro", "note_zh": "最激烈抗议：谈崩或忍无可忍，直接走人。", "note_en": "Abrupt exit in anger or protest." },
-      { "word": "quit", "past": "quit", "zh_verb": "干脆辞掉不干了（通用）", "x": 38, "y": 36, "tier": "macro", "note_zh": "口语大词：直白爽快，但正式书面偏生硬。", "note_en": "Blunt everyday word — too casual for a resignation email." },
-      { "word": "resign", "past": "resign", "zh_verb": "递交书面辞呈正式离职", "x": 76, "y": 32, "tier": "micro", "note_zh": "标准职场礼仪：正式通知、留足交接期。", "note_en": "Polite, formal departure with proper notice." },
-      { "word": "step down", "past": "step down", "zh_verb": "主动卸任把位子让出来", "x": 80, "y": 76, "tier": "micro", "note_zh": "高层交棒专词：主动让贤、退居二线。", "note_en": "Leadership transition — hands the reins to a successor." },
-      { "word": "retire", "past": "retire", "zh_verb": "彻底退休告别职场", "x": 92, "y": 92, "tier": "micro", "note_zh": "职业生涯的圆满句号，而非跳槽下一站。", "note_en": "Permanent exit from working life altogether." }
+      {
+        "word": "walk out",
+        "past": "walk out",
+        "zh_verb": "因不满当场愤然离去",
+        "x": 12,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "最激烈抗议：谈崩或忍无可忍，直接走人。",
+        "note_en": "Abrupt exit in anger or protest."
+      },
+      {
+        "word": "quit",
+        "past": "quit",
+        "zh_verb": "干脆辞掉不干了（通用）",
+        "x": 38,
+        "y": 36,
+        "tier": "macro",
+        "note_zh": "口语大词：直白爽快，但正式书面偏生硬。",
+        "note_en": "Blunt everyday word — too casual for a resignation email."
+      },
+      {
+        "word": "resign",
+        "past": "resign",
+        "zh_verb": "递交书面辞呈正式离职",
+        "x": 76,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "标准职场礼仪：正式通知、留足交接期。",
+        "note_en": "Polite, formal departure with proper notice."
+      },
+      {
+        "word": "step down",
+        "past": "step down",
+        "zh_verb": "主动卸任把位子让出来",
+        "x": 80,
+        "y": 76,
+        "tier": "micro",
+        "note_zh": "高层交棒专词：主动让贤、退居二线。",
+        "note_en": "Leadership transition — hands the reins to a successor."
+      },
+      {
+        "word": "retire",
+        "past": "retire",
+        "zh_verb": "彻底退休告别职场",
+        "x": 92,
+        "y": 92,
+        "tier": "micro",
+        "note_zh": "职业生涯的圆满句号，而非跳槽下一站。",
+        "note_en": "Permanent exit from working life altogether."
+      }
     ]
   }
 }
