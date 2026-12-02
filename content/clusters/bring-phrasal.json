@@ -1,0 +1,142 @@
+{
+  "id": "bring-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": ["language", "history", "society"],
+  "status": "evergreen",
+  "macro": {
+    "word": "bring",
+    "phonetic": "/brɪŋ/",
+    "zh": "带来 / 引出（万能动词 · 短语锚点）",
+    "en_gloss": "A verb of carrying toward you that expands into rich idioms for raising topics, triggering change, reviving memories, and revealing potential.",
+    "zh_gloss": "原意是“带过来”，换上介词后成为讨论话题与推动改变的高频利器：提起话题（bring up）、促成变革（bring about）、唤起回忆（bring back）、激发潜能（bring out）。",
+    "example": {
+      "en": "Bring a reusable bag when you walk to the market.",
+      "zh": "走路去市场时记得带个环保袋。"
+    }
+  },
+  "micros": [
+    {
+      "word": "bring up",
+      "phonetic": "/brɪŋ ʌp/",
+      "level": 2,
+      "zh": "主动提起（话题）/ 抚养长大",
+      "tag": "开口抛话题 · 会议高频",
+      "en_gloss": "To introduce a topic into conversation — or raise a child.",
+      "zh_gloss": "比 mention 更有“主动端上台面聊一聊”的动作感（Glad you brought that up 很高兴你提到了这点）。",
+      "when_to_use": "在会议中引出议题、聊天时顺口提起某事，或谈成长养育。",
+      "when_awkward": "仅仅是无意间漏嘴说错话，不要用 bring up。",
+      "example": {
+        "en": "I'm glad you brought up mobile layout before we shipped.",
+        "zh": "很高兴你在我们上线前提出了移动端排版的问题。"
+      }
+    },
+    {
+      "word": "bring about",
+      "phonetic": "/brɪŋ əˈbaʊt/",
+      "level": 3,
+      "zh": "促成 / 引发（重大变革）",
+      "tag": "宏观因果 · 推动改变",
+      "en_gloss": "To cause a major shift, reform, or lasting outcome to happen.",
+      "zh_gloss": "比普通 cause 更书面、更有推动感，常用于社会改革、技术跃迁或历史转折。",
+      "when_to_use": "讨论新政策、新技术或长期努力带来的深远改变。",
+      "when_awkward": "形容“我把咖啡杯碰倒了”，用 knock over 而不是 bring about。",
+      "example": {
+        "en": "Better public transit can bring about quieter, cleaner neighborhoods.",
+        "zh": "更完善的公共交通能促成更安静、更洁净的社区。"
+      }
+    },
+    {
+      "word": "bring back",
+      "phonetic": "/brɪŋ bæk/",
+      "level": 2,
+      "zh": "唤起回忆 / 恢复回归",
+      "tag": "怀旧共鸣 · 经典重现",
+      "en_gloss": "To trigger vivid memories, or restore a practice or product that had disappeared.",
+      "zh_gloss": "闻到桂花香瞬间勾起童年记忆（bring back memories），或品牌把停产经典款重新带回来。",
+      "when_to_use": "听老歌/闻气味勾起回忆，或恢复某项好传统。",
+      "when_awkward": "归还借来的图书馆书一般用 return 或 take back。",
+      "example": {
+        "en": "The smell of roasted chestnuts always brings back childhood winters.",
+        "zh": "糖炒栗子的香气总能瞬间唤起童年的冬天。"
+      }
+    },
+    {
+      "word": "bring out",
+      "phonetic": "/brɪŋ aʊt/",
+      "level": 2,
+      "zh": "激发出（最好的一面）/ 凸显",
+      "tag": "点亮特质 · 烹饪与夸人神器",
+      "en_gloss": "To highlight a hidden quality, flavor, or someone's best potential.",
+      "zh_gloss": "夸朋友和美食两用神短语：一点盐能激发巧克力的甜香（bring out the flavor），好导师能激发你最好的一面（bring out the best in you）。",
+      "when_to_use": "夸赞好搭档、好环境激发出人的潜能，或聊做菜提鲜。",
+      "when_awkward": "单纯指把垃圾拎出门，用 take out。",
+      "example": {
+        "en": "A pinch of sea salt really brings out the sweetness of dark chocolate.",
+        "zh": "一小撮海盐真能把黑巧克力的甘甜彻底激发出来。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["memory", "tradition"],
+    "SD": ["get-phrasal", "make-phrasal", "evolve"],
+    "FW": ["sci-cause"],
+    "Others": ["stand-the-test-of-time"],
+    "notes_zh": "bring 的四个引出方向：up（抛上桌面聊）、about（促成大变革）、back（唤回记忆与经典）、out（点亮隐藏风味与潜能）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「bring 介词开关」，看一句赞美或复盘如何在“提起话题、唤起回忆、激发潜能、促成变革”间切换。",
+    "prompt_en": "Flip particles after 'bring' to move from raising a topic to triggering memories or lasting change.",
+    "scenarios": [
+      {
+        "ru": "团队合作与氛围",
+        "ru_zh": "评价一位好搭档或一场坦诚复盘",
+        "clause_a_en": "Working in a calm, trusting team tends to",
+        "clause_a_zh": "在沉静而彼此信任的团队里共事，往往会",
+        "switches": [
+          {
+            "word": "bring out",
+            "zh_word": "激发最好的一面",
+            "tag": "点亮潜能",
+            "clause_b_en": "bring out the sharpest ideas in quieter teammates.",
+            "clause_b_zh": "把平时安静队友身上最敏锐的想法激发出来。",
+            "insight_zh": "bring out the best in someone 是英文里极暖的高阶夸赞。"
+          },
+          {
+            "word": "bring about",
+            "zh_word": "促成持久改变",
+            "tag": "推动升级",
+            "clause_b_en": "bring about steady improvements without burnout.",
+            "clause_b_zh": "在不透支的前提下促成持续稳健的进步。",
+            "insight_zh": "强调带来深远、系统性的变化，用 bring about。"
+          }
+        ]
+      },
+      {
+        "ru": "老友重逢聊天",
+        "ru_zh": "饭桌上翻出一段旧时光",
+        "clause_a_en": "Listening to that old vinyl album immediately",
+        "clause_a_zh": "一放那张老黑胶唱片，立刻就",
+        "switches": [
+          {
+            "word": "bring back",
+            "zh_word": "唤起温暖回忆",
+            "tag": "怀旧重现",
+            "clause_b_en": "brought back memories of our first summer road trip.",
+            "clause_b_zh": "勾起了我们第一次夏日公路旅行的回忆。",
+            "insight_zh": "声音、气味或旧物勾起回忆，固定用 bring back。"
+          },
+          {
+            "word": "bring up",
+            "zh_word": "顺势提起话题",
+            "tag": "开启新聊",
+            "clause_b_en": "prompted him to bring up the idea of a reunion next fall.",
+            "clause_b_zh": "促使他顺势提起了明年秋天重聚的想法。",
+            "insight_zh": "主动把一个话题端上桌面聊，用 bring up。"
+          }
+        ]
+      }
+    ]
+  }
+}

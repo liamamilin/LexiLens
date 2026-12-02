@@ -1,0 +1,146 @@
+{
+  "id": "order-dining",
+  "category": "SD",
+  "ru": "daily-life",
+  "related_rus": ["economy", "relationships", "city"],
+  "status": "evergreen",
+  "macro": {
+    "word": "order",
+    "phonetic": "/ˈɔːrdər/",
+    "zh": "点单 / 下单（大词 · 餐厅与消费锚点）",
+    "en_gloss": "To ask for food, drinks, or goods — everyday dining relies on crisp verbs for grabbing, booking, splitting, and sending back.",
+    "zh_gloss": "进咖啡馆和餐厅只会说 I want to order 太单调；掌握 grab（顺手买杯）、reserve（提前订座）、split the bill（AA 平摊）、send back（礼貌退菜），瞬间像当地人一样自在。",
+    "example": {
+      "en": "Are you ready to order, or do you need a few more minutes?",
+      "zh": "您准备好点单了吗，还是需要再看几分钟？"
+    }
+  },
+  "micros": [
+    {
+      "word": "grab",
+      "phonetic": "/ɡræb/",
+      "level": 2,
+      "zh": "顺手买点 / 随便吃一口",
+      "tag": "超地道口语 · 轻松不隆重",
+      "en_gloss": "To pick up a quick coffee, snack, or casual meal without fuss.",
+      "zh_gloss": "英文日常约饭和买咖啡最自然的动词：grab a coffee（顺手买杯咖啡）、grab a bite（随便垫一口）。",
+      "when_to_use": "约同事午休买杯拿铁、赶火车前买个三明治。",
+      "when_awkward": "邀请重要客户吃三小时米其林正餐时，别说 grab dinner。",
+      "example": {
+        "en": "Let's grab a quick iced coffee before the afternoon session.",
+        "zh": "下午场开始前，我们顺手买杯冰咖啡吧。"
+      }
+    },
+    {
+      "word": "reserve",
+      "phonetic": "/rɪˈzɜːrv/",
+      "level": 2,
+      "zh": "提前预订（座位/房间）",
+      "tag": "提前锁位 · 正式体面",
+      "en_gloss": "To arrange in advance to hold a table, seat, or room under your name.",
+      "zh_gloss": "比 book 稍微正式一点，常用于热门餐厅订位（reserve a table for four）或预订会议室。",
+      "when_to_use": "给热门餐厅打电话订位、提前锁定靠窗位或包间。",
+      "when_awkward": "在街边快餐窗口排队点汉堡，不需要 reserve。",
+      "example": {
+        "en": "I reserved a quiet corner table for four at seven o'clock.",
+        "zh": "我订了一张七点钟的安静四人角落桌。"
+      }
+    },
+    {
+      "word": "split the bill",
+      "phonetic": "/splɪt ðə bɪl/",
+      "level": 2,
+      "zh": "平摊账单 / AA 制",
+      "tag": "结账必备 · 告别中式 AA",
+      "en_gloss": "To divide the total restaurant check evenly or by each person's items.",
+      "zh_gloss": "千万别对外国服务员说“Let's AA”——母语者听不懂 AA！地道说法是 split the bill 或 go Dutch。",
+      "when_to_use": "和朋友聚餐结账请服务员分开刷卡，或大家均摊餐费。",
+      "when_awkward": "当你主动请客买单时（那要说 It's on me / My treat）。",
+      "example": {
+        "en": "Could we split the bill across two cards, please?",
+        "zh": "请问我们可以把账单分两张卡刷吗？"
+      }
+    },
+    {
+      "word": "send back",
+      "phonetic": "/send bæk/",
+      "level": 2,
+      "zh": "礼貌退菜 / 退回重做",
+      "tag": "餐厅维权 · 克制礼貌",
+      "en_gloss": "To politely ask the kitchen to replace or reheat a dish that arrived wrong or cold.",
+      "zh_gloss": "上错菜、牛排熟度完全不对或汤是凉的时候，礼貌请服务员端回后厨重做叫 send it back。",
+      "when_to_use": "菜品明显上错、夹生或有过敏原时礼貌沟通。",
+      "when_awkward": "吃了一大半才说不合口味要求退菜，在餐厅文化里很不礼貌。",
+      "example": {
+        "en": "I hate to send this back, but the soup arrived completely cold.",
+        "zh": "真不好意思麻烦退回重做，但这碗汤端上来时已经全凉了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["meal", "cup", "price"],
+    "SD": ["cook", "buy", "travel-trip"],
+    "FW": ["kitchen-prep"],
+    "Others": ["help-yourself", "on-the-house"],
+    "notes_zh": "餐厅全流程地道动词：reserve（提前订位）→ grab（顺手快取）→ order（正式点单）→ send back（礼貌退菜）→ split the bill（AA 结账）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同用餐与结账场景，看看「点单（order）」怎样变成更地道的「顺手买杯」「提前订座」「礼貌退菜」与「AA 平摊」。",
+    "prompt_en": "Switch dining moments to sound natural when grabbing coffee, reserving tables, or splitting the bill.",
+    "meters": [
+      { "id": "casualness", "label_zh": "随性度", "label_en": "Casualness" },
+      { "id": "directness", "label_zh": "明确度", "label_en": "Clarity" }
+    ],
+    "channels": [
+      {
+        "id": "quick",
+        "label_zh": "顺手买杯咖啡",
+        "label_en": "Quick Bite",
+        "icon": "☕",
+        "word": "grab",
+        "register": "Casual · 轻松自然",
+        "meters": { "casualness": 92, "directness": 75 },
+        "reply_en": "Want to grab a quick noodle bowl around the corner?",
+        "reply_zh": "要不要去拐角那家顺手吃碗面？",
+        "note_zh": "日常约饭约咖啡最高频的松弛动词。"
+      },
+      {
+        "id": "book",
+        "label_zh": "提前订座",
+        "label_en": "Reservation",
+        "icon": "📅",
+        "word": "reserve",
+        "register": "Polite · 提前锁定",
+        "meters": { "casualness": 35, "directness": 90 },
+        "reply_en": "Hi, I'd like to reserve a patio table for three this Saturday at six.",
+        "reply_zh": "您好，我想预订本周六晚六点的一张三人露台桌。",
+        "note_zh": "打电话或发消息订座的标准礼貌开场。"
+      },
+      {
+        "id": "split",
+        "label_zh": "结账 AA",
+        "label_en": "Split Check",
+        "icon": "💳",
+        "word": "split the bill",
+        "register": "Everyday · 告别中式 AA",
+        "meters": { "casualness": 70, "directness": 92 },
+        "reply_en": "Whenever you have a moment, could we split the bill three ways?",
+        "reply_zh": "您方便的时候，可以把账单均分成三份结吗？",
+        "note_zh": "母语者最自然的 AA 结账说法。"
+      },
+      {
+        "id": "return",
+        "label_zh": "礼貌退菜",
+        "label_en": "Polite Fix",
+        "icon": "🍽️",
+        "word": "send back",
+        "register": "Tactful · 客气但明确",
+        "meters": { "casualness": 25, "directness": 86 },
+        "reply_en": "Excuse me — I hate to send back the pasta, but I asked for no nuts due to an allergy.",
+        "reply_zh": "不好意思打扰——真不愿退菜，但我因为过敏点了不要坚果。",
+        "note_zh": "先用 I hate to 缓冲，再清晰说明原因，既礼貌又管用。"
+      }
+    ]
+  }
+}

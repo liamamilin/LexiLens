@@ -1,0 +1,150 @@
+{
+  "id": "take-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": ["work", "economy", "learning"],
+  "status": "evergreen",
+  "macro": {
+    "word": "take",
+    "phonetic": "/teɪk/",
+    "zh": "拿 / 承接（万能动词 · 短语锚点）",
+    "en_gloss": "A core verb of grasping or accepting that shifts dramatically with particles like off, on, over, and in.",
+    "zh_gloss": "英语职场与日常新闻里最忙碌的动词短语家族：起飞爆火（take off）、接下重任（take on）、全面接管（take over）、消化吸收（take in）。",
+    "example": {
+      "en": "It took two weeks to finish the first prototype.",
+      "zh": "完成第一个原型花了两周时间。"
+    }
+  },
+  "micros": [
+    {
+      "word": "take off",
+      "phonetic": "/teɪk ɒf/",
+      "level": 2,
+      "zh": "起飞 / 突然爆火 / 脱下",
+      "tag": "势头飙升 · 一词三用",
+      "en_gloss": "To leave the ground, remove clothing, or suddenly become wildly successful.",
+      "zh_gloss": "飞机离地起飞、进门脱外套，以及最常用的商业引申义——产品或作品“突然一飞冲天爆火”。",
+      "when_to_use": "形容航班起飞、进屋脱鞋脱大衣，或某个新产品口碑突然爆发。",
+      "when_awkward": "形容项目缓慢停滞不前时不能用 take off。",
+      "example": {
+        "en": "The indie tool really took off once teachers began sharing it.",
+        "zh": "老师们开始互相推荐后，这个独立工具一下子就火了起来。"
+      }
+    },
+    {
+      "word": "take on",
+      "phonetic": "/teɪk ɒn/",
+      "level": 2,
+      "zh": "承接（重任/挑战）/ 录用",
+      "tag": "主动扛起 · 接受挑战",
+      "en_gloss": "To accept a new responsibility, challenge, or hire new team members.",
+      "zh_gloss": "把新任务、新角色或硬骨头扛到自己肩上（take on too much 揽太多活）。",
+      "when_to_use": "职场讨论工作量、主动请缨负责新模块、提醒别透支。",
+      "when_awkward": "只是随手帮别人递一杯水，用 take on 就太隆重了。",
+      "example": {
+        "en": "Be careful not to take on three major projects at once.",
+        "zh": "小心别一口气同时扛下三个大项目。"
+      }
+    },
+    {
+      "word": "take over",
+      "phonetic": "/teɪk ˈoʊvər/",
+      "level": 2,
+      "zh": "接管 / 接替主导",
+      "tag": "控制权转移 · 交接班",
+      "en_gloss": "To assume control, leadership, or ownership from someone else.",
+      "zh_gloss": "既可以是同事休假你帮忙接班，也可以是公司收购接管，或某股潮流席卷市场。",
+      "when_to_use": "工作交接、开车换人开、企业并购或新趋势占据主流。",
+      "when_awkward": "仅仅是协助配合（并未接管主导权），用 pitch in 或 assist 更准。",
+      "example": {
+        "en": "I can take over the release notes while you are on vacation.",
+        "zh": "你休假期间我可以接手来写发布说明。"
+      }
+    },
+    {
+      "word": "take in",
+      "phonetic": "/teɪk ɪn/",
+      "level": 2,
+      "zh": "消化吸收 / 领会（信息或风景）",
+      "tag": "脑中沉淀 · 慢慢消化",
+      "en_gloss": "To absorb and process complex information, or soak up a view.",
+      "zh_gloss": "信息量太大一时消化不过来时最地道的表达（a lot to take in）；也指站在山顶静静饱览风景。",
+      "when_to_use": "开完干货满满的会说信息量好大需要消化，或旅行驻足赏景。",
+      "when_awkward": "形容狼吞虎咽吃饭一般不用 take in（用 eat / devour）。",
+      "example": {
+        "en": "Pause for a minute — that is a lot of new data to take in.",
+        "zh": "先停一分钟——这些新数据的信息量太大，需要消化一下。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["job", "company"],
+    "SD": ["get-phrasal", "put-phrasal", "manage"],
+    "FW": ["work-prep"],
+    "Others": ["out-of-office"],
+    "notes_zh": "take 的四个方向感：off（向上起飞爆火）、on（扛在肩上）、over（接过方向盘）、in（收进心里慢慢消化）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「take 介词开关」，体会“起飞爆火、扛起任务、接管交接、消化信息”四种职场与生活瞬间。",
+    "prompt_en": "Flip particles after 'take' to shift from launching and accepting responsibility to handing over control.",
+    "scenarios": [
+      {
+        "ru": "团队项目进展",
+        "ru_zh": "一个新产品在团队内部流转与成长",
+        "clause_a_en": "Right after the demo went live, our small side project",
+        "clause_a_zh": "演示一上线，我们的业余小项目",
+        "switches": [
+          {
+            "word": "take off",
+            "zh_word": "突然爆火起飞",
+            "tag": "势头飙升",
+            "clause_b_en": "took off faster than anyone expected.",
+            "clause_b_zh": "比所有人预想的更快一飞冲天。",
+            "insight_zh": "take off 生动描绘出像飞机离地一样势头猛涨。"
+          },
+          {
+            "word": "take on",
+            "zh_word": "招入新成员/扛起新需求",
+            "tag": "扩容承接",
+            "clause_b_en": "had to take on two volunteer editors to keep up.",
+            "clause_b_zh": "不得不吸纳两位志愿编辑才跟得上节奏。",
+            "insight_zh": "承接额外工作量或招募人手，用 take on。"
+          },
+          {
+            "word": "take over",
+            "zh_word": "占据主导位置",
+            "tag": "喧宾夺主",
+            "clause_b_en": "started to take over our entire weekend schedule.",
+            "clause_b_zh": "开始全面接管我们整个周末的时间表。",
+            "insight_zh": "take over 表示掌控全局或彻底接管。"
+          }
+        ]
+      },
+      {
+        "ru": "长途自驾与学习",
+        "ru_zh": "面对满屏信息或需要换班休息时",
+        "clause_a_en": "After three hours of intense discussion, we paused to",
+        "clause_a_zh": "连续高强度讨论三小时后，我们暂停下来",
+        "switches": [
+          {
+            "word": "take in",
+            "zh_word": "慢慢消化吸收",
+            "tag": "信息沉淀",
+            "clause_b_en": "take in all the user feedback before deciding.",
+            "clause_b_zh": "在做决定前先好好消化所有用户反馈。",
+            "insight_zh": "信息量过大需要时间吸收，用 take in 最地道。"
+          },
+          {
+            "word": "take over",
+            "zh_word": "换人接手主持",
+            "tag": "接力交棒",
+            "clause_b_en": "let Maya take over facilitating the afternoon session.",
+            "clause_b_zh": "让 Maya 接手主持下午的环节。",
+            "insight_zh": "交接主持棒或方向盘，直接用 take over。"
+          }
+        ]
+      }
+    ]
+  }
+}

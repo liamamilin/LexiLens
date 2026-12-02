@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "total_clusters": 251,
+  "total_clusters": 263,
   "total_rus": 25,
-  "total_series": 6,
+  "total_series": 7,
   "total_irregular_verbs": 60,
   "clusters": [
     {
@@ -708,6 +708,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "travel-trip",
+      "file": "travel-trip.json",
+      "category": "RU",
+      "ru": "city",
+      "status": "evergreen",
+      "macro": "trip",
+      "toy": "zoom-lens"
+    },
+    {
       "id": "tree",
       "file": "tree.json",
       "category": "RU",
@@ -780,6 +789,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "apologize",
+      "file": "apologize.json",
+      "category": "SD",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "sorry",
+      "toy": "context-mixer"
+    },
+    {
       "id": "argue",
       "file": "argue.json",
       "category": "SD",
@@ -832,6 +850,15 @@
       "status": "evergreen",
       "macro": "reproduce",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "bring-phrasal",
+      "file": "bring-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "bring",
+      "toy": "logic-switch"
     },
     {
       "id": "build",
@@ -1086,6 +1113,15 @@
       "toy": "zoom-lens"
     },
     {
+      "id": "get-phrasal",
+      "file": "get-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "get",
+      "toy": "logic-switch"
+    },
+    {
       "id": "grow-crop",
       "file": "grow-crop.json",
       "category": "SD",
@@ -1212,6 +1248,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "make-phrasal",
+      "file": "make-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "make",
+      "toy": "logic-switch"
+    },
+    {
       "id": "manage",
       "file": "manage.json",
       "category": "SD",
@@ -1264,6 +1309,15 @@
       "status": "evergreen",
       "macro": "observe",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "order-dining",
+      "file": "order-dining.json",
+      "category": "SD",
+      "ru": "daily-life",
+      "status": "evergreen",
+      "macro": "order",
+      "toy": "context-mixer"
     },
     {
       "id": "pass-law",
@@ -1338,6 +1392,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "put-phrasal",
+      "file": "put-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "put",
+      "toy": "logic-switch"
+    },
+    {
       "id": "quit",
       "file": "quit.json",
       "category": "SD",
@@ -1363,6 +1426,15 @@
       "status": "evergreen",
       "macro": "recycle",
       "toy": "zoom-lens"
+    },
+    {
+      "id": "refuse",
+      "file": "refuse.json",
+      "category": "SD",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "say no",
+      "toy": "context-mixer"
     },
     {
       "id": "remember-past",
@@ -1455,6 +1527,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "speed-pace",
+      "file": "speed-pace.json",
+      "category": "SD",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "fast / slow",
+      "toy": "direction-compass"
+    },
+    {
       "id": "stretch",
       "file": "stretch.json",
       "category": "SD",
@@ -1471,6 +1552,15 @@
       "status": "evergreen",
       "macro": "help",
       "toy": "context-mixer"
+    },
+    {
+      "id": "take-phrasal",
+      "file": "take-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "take",
+      "toy": "logic-switch"
     },
     {
       "id": "taste",
@@ -1507,6 +1597,15 @@
       "status": "evergreen",
       "macro": "touch",
       "toy": "direction-compass"
+    },
+    {
+      "id": "turn-phrasal",
+      "file": "turn-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "turn",
+      "toy": "logic-switch"
     },
     {
       "id": "understand",
@@ -1921,6 +2020,15 @@
       "status": "evergreen",
       "macro": "in / under / via / based on",
       "toy": "logic-switch"
+    },
+    {
+      "id": "size-scale",
+      "file": "size-scale.json",
+      "category": "FW",
+      "ru": "matter-space",
+      "status": "evergreen",
+      "macro": "big / small",
+      "toy": "zoom-lens"
     },
     {
       "id": "soc-prep",

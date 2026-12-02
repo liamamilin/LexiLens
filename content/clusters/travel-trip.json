@@ -1,0 +1,160 @@
+{
+  "id": "travel-trip",
+  "category": "RU",
+  "ru": "city",
+  "related_rus": ["daily-life", "climate", "culture-arts"],
+  "status": "evergreen",
+  "macro": {
+    "word": "trip",
+    "phonetic": "/trɪp/",
+    "zh": "出行 / 旅行（大词 · 旅行锚点）",
+    "en_gloss": "Any journey away from home and back — from a quick weekend escape to a major expedition.",
+    "zh_gloss": "旅行、出差、短途出游最通用的兜底大词；换成 getaway / itinerary / layover / expedition，立刻能精准聊透旅行的每个环节。",
+    "example": {
+      "en": "Packing light makes every train trip twice as enjoyable.",
+      "zh": "轻装简行能让每趟火车旅行的愉悦度翻倍。"
+    }
+  },
+  "micros": [
+    {
+      "word": "getaway",
+      "phonetic": "/ˈɡetəweɪ/",
+      "level": 2,
+      "zh": "周末短途散心 / 逃离日常小旅行",
+      "tag": "轻量充电 · 2–3 天最配",
+      "en_gloss": "A short, relaxing escape from routine work — usually for a weekend.",
+      "zh_gloss": "比 vacation 更轻盈惬意：周五下班背个包去海边或山里住两晚充电（a weekend getaway）。",
+      "when_to_use": "计划两三天短途游、温泉民宿、周边自驾放松。",
+      "when_awkward": "形容长达三个月的跨国商务外派，不能叫 getaway。",
+      "example": {
+        "en": "We booked a quiet cabin by the lake for a two-day getaway.",
+        "zh": "我们在湖边订了一间安静的小木屋，准备来趟两天短途散心。"
+      }
+    },
+    {
+      "word": "itinerary",
+      "phonetic": "/aɪˈtɪnəreri/",
+      "level": 3,
+      "zh": "行程单 / 路线安排表",
+      "tag": "规划明细 · 航班与景点清单",
+      "en_gloss": "A structured plan listing your routes, dates, stops, and bookings.",
+      "zh_gloss": "出国办签证、和朋友对每天去哪吃哪住哪的完整日程表就叫 itinerary。",
+      "when_to_use": "分享旅行攻略表、核对航班酒店行程单、提醒别把行程排太满。",
+      "when_awkward": "把“旅行本身的美好回忆”叫做 itinerary。",
+      "example": {
+        "en": "Leave half a day blank on your itinerary just for wandering.",
+        "zh": "在行程单上留出半天空白，专门用来随意漫步。"
+      }
+    },
+    {
+      "word": "layover",
+      "phonetic": "/ˈleɪoʊvər/",
+      "level": 2,
+      "zh": "航班中转停留",
+      "tag": "机场高频 · 买机票必看",
+      "en_gloss": "A scheduled stop between connecting flights during a longer journey.",
+      "zh_gloss": "买转机机票时最关心的指标：两段航班之间在中转机场待几小时（a two-hour layover in Tokyo）。",
+      "when_to_use": "查转机时间够不够过海关、吐槽红眼航班超长中转。",
+      "when_awkward": "直飞航班（nonstop flight）不存在 layover。",
+      "example": {
+        "en": "A four-hour layover gave us enough time for ramen at the terminal.",
+        "zh": "四小时的中转停留给了我们充足时间在航站楼里吃碗拉面。"
+      }
+    },
+    {
+      "word": "expedition",
+      "phonetic": "/ˌekspəˈdɪʃən/",
+      "level": 3,
+      "zh": "远征 / 科考探险队",
+      "tag": "硬核目标 · 周密装备",
+      "en_gloss": "An organized, demanding journey undertaken for exploration, research, or a bold goal.",
+      "zh_gloss": "绝不是休闲打卡，而是带着明确科考、登山或极地探索目标的硬核远征。",
+      "when_to_use": "极地科考、高海拔徒步、野生动物追踪拍摄。",
+      "when_awkward": "周末去郊区奥特莱斯逛街，说 expedition 只适合故意开玩笑。",
+      "example": {
+        "en": "The botanical expedition documented twelve rare alpine mosses.",
+        "zh": "这支植物科考远征队记录了十二种珍稀高山苔藓。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["road", "building", "neighborhood"],
+    "SD": ["commute", "order-dining"],
+    "FW": ["city-prep", "size-scale"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "出行规模与环节：getaway（周末轻量散心）→ trip（通用旅行）→ itinerary（行程明细）→ layover（机场中转）→ expedition（硬核远征）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，从「周末短途散心」一步步放大到「日常旅行」「行程单」与「硬核科考远征」。",
+    "prompt_en": "Zoom across travel scale — from a light 'getaway' and everyday 'trip' to a full 'itinerary' and 'expedition'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "getaway",
+        "zh": "周末短途散心（轻量充电）",
+        "zoom": "0.5× 周末充电",
+        "naturalness": "sharp",
+        "scene_zh": "周五出发周日回来的轻松短途度假",
+        "scene_en": "Brief, refreshing weekend escape",
+        "sentence_en": "A coastal train ride makes an effortless weekend getaway.",
+        "sentence_zh": "坐一趟海滨火车就是一场毫不费力的周末短途散心。",
+        "insight_zh": "自带“暂时逃离工作、给身心充电”的松弛感。",
+        "insight_en": "Light, restorative, and short."
+      },
+      {
+        "level": 1,
+        "tier": "macro",
+        "word": "trip",
+        "zh": "出行 / 旅行（通用大词）",
+        "zoom": "1× 标准",
+        "naturalness": "natural",
+        "scene_zh": "出差、旅游、探亲，一切往返行程通吃",
+        "scene_en": "Universal anchor for business or leisure travel",
+        "sentence_en": "Have a safe trip and text me once you land!",
+        "sentence_zh": "祝旅途平安，落地记得给我发消息！",
+        "insight_zh": "最万能自然：business trip / road trip / day trip。",
+        "insight_en": "Works smoothly for errands, business, and vacations."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "layover",
+        "zh": "航班中转停留（买票核心词）",
+        "zoom": "3× 机场细节",
+        "naturalness": "sharp",
+        "scene_zh": "长途转机时在中间机场候机停留的时段",
+        "scene_en": "Scheduled stop between connecting flights",
+        "sentence_en": "We picked the slightly pricier ticket to avoid an overnight layover.",
+        "sentence_zh": "为了避开过夜中转，我们选了那张稍微贵一点的机票。",
+        "insight_zh": "出国订机票和聊转机体验时几乎必用。",
+        "insight_en": "Essential vocabulary for booking connecting flights."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "expedition",
+        "zh": "硬核远征 / 科考探险",
+        "zoom": "10× 极限探索",
+        "naturalness": "overkill",
+        "scene_zh": "极地、高原、深海等有明确探索目标的大型行动",
+        "scene_en": "Organized journey for exploration or research",
+        "sentence_en": "Every pack on the Arctic expedition was weighed to the gram.",
+        "sentence_zh": "北极科考远征队的每个背包都精确称重到了克。",
+        "insight_zh": "极度严肃硬核，别拿来指普通度假。",
+        "insight_en": "Signals serious gear, planning, and discovery."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你和朋友吐槽“这趟飞伦敦的机票虽然便宜，但在迪拜要中转等九个小时”，中转停留用哪个词？",
+        "scenario_en": "Scenario 1: Complaining about a nine-hour stop between connecting flights in Dubai.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！两段航班之间的机场中转停留就是 layover。",
+        "feedback_ok_en": "Spot on! The waiting stop between connecting flights is a 'layover'.",
+        "feedback_miss_zh": "再调调焦距：getaway 是短途度假，expedition 是硬核远征。"
+      }
+    ]
+  }
+}

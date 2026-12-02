@@ -1,0 +1,146 @@
+{
+  "id": "refuse",
+  "category": "SD",
+  "ru": "relationships",
+  "related_rus": ["work", "language", "values"],
+  "status": "evergreen",
+  "macro": {
+    "word": "say no",
+    "phonetic": "/seɪ noʊ/",
+    "zh": "拒绝 / 说不（大词 · 边界锚点）",
+    "en_gloss": "The plain way to refuse — real diplomacy depends on picking the right warmth and firmness.",
+    "zh_gloss": "直接说 no 常常太生硬；英文母语者在不同场合精准区分：轻松跳过（pass）、礼貌谢绝（decline）、明确回绝（turn down）、据理顶回（push back）。",
+    "example": {
+      "en": "Learning when to say no protects time for work that truly matters.",
+      "zh": "学会什么时候说“不”，才能为真正重要的事留出时间。"
+    }
+  },
+  "micros": [
+    {
+      "word": "pass",
+      "phonetic": "/pæs/",
+      "level": 2,
+      "zh": "这次先不了 / 跳过",
+      "tag": "轻松零压力 · 朋友间婉拒",
+      "en_gloss": "To casually skip an optional offer without making it heavy.",
+      "zh_gloss": "饭局问要不要甜点、朋友问周末看不看恐怖片，说一句 I'll pass（这次我就先跳过了）自然又毫无冒犯感。",
+      "when_to_use": "日常婉拒第二杯咖啡、跳过某项娱乐活动或非正式提议。",
+      "when_awkward": "在正式法律合同或严肃仲裁中说 I'll pass 太随意了。",
+      "example": {
+        "en": "I'm pretty full, so I'll pass on dessert tonight — thanks though!",
+        "zh": "我已经很饱了，今晚甜点就先不了——谢谢啦！"
+      }
+    },
+    {
+      "word": "decline",
+      "phonetic": "/dɪˈklaɪn/",
+      "level": 2,
+      "zh": "体面谢绝 / 婉辞",
+      "tag": "礼貌正式 · 邮件与邀请首选",
+      "en_gloss": "To politely and formally say no to an invitation, offer, or request.",
+      "zh_gloss": "职场邮件和正式邀请函里最有教养的拒绝词（politely decline），不卑不亢。",
+      "when_to_use": "回复会议邀请、谢绝采访、礼貌拒绝合作提案。",
+      "when_awkward": "朋友递来一颗薄荷糖，说 I must decline 会像古装剧台词。",
+      "example": {
+        "en": "Thank you for thinking of me, but I have to decline due to my Q2 schedule.",
+        "zh": "感谢您想到我，但由于第二季度排期已满，我不得不谢绝这次邀请。"
+      }
+    },
+    {
+      "word": "turn down",
+      "phonetic": "/tɜːrn daʊn/",
+      "level": 2,
+      "zh": "明确回绝（邀约/申请）",
+      "tag": "清晰干脆 · 不留模糊空间",
+      "en_gloss": "To reject an offer, application, or proposal clearly.",
+      "zh_gloss": "比 decline 更接地气，比 reject 更温和：常用于叙事中说“回绝了一份 offer 或提议”。",
+      "when_to_use": "讨论拒掉工作 offer、拒绝不合理的报价或赞助。",
+      "when_awkward": "当面给客户发邮件时，用 decline 比 turn down 更显礼节。",
+      "example": {
+        "en": "They turned down the buyout offer to keep the product independent.",
+        "zh": "为了保持产品独立，他们回绝了那份收购要约。"
+      }
+    },
+    {
+      "word": "push back",
+      "phonetic": "/pʊʃ bæk/",
+      "level": 2,
+      "zh": "据理顶回 / 提出反对意见",
+      "tag": "职场边界 · 理性抗辩",
+      "en_gloss": "To resist an unrealistic deadline, scope creep, or unfair demand with clear reasons.",
+      "zh_gloss": "外企职场超高频词：不是情绪化吵架，而是拿事实和排期把不合理需求稳稳顶回去（push back on the timeline）。",
+      "when_to_use": "需求临时加码、工期不切实际、捍卫质量底线时。",
+      "when_awkward": "朋友善意请你吃饭，说 I'll push back on dinner 就把聊天聊死了。",
+      "example": {
+        "en": "We had to push back on the two-day deadline to keep testing thorough.",
+        "zh": "为了保证测试充分，我们不得不把两天的紧迫截止期顶了回去。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["conflict", "meeting"],
+    "SD": ["apologize", "turn-phrasal", "choose"],
+    "FW": ["values-prep"],
+    "Others": ["out-of-office"],
+    "notes_zh": "优雅说“不”的四档力度：pass（轻松跳过）→ decline（体面谢绝）→ turn down（明确回绝）→ push back（职场据理顶回）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换不同社交与职场场景，把生硬的「say no」调成得体的「这次先不了」「体面谢绝」「明确回绝」或「据理顶回」。",
+    "prompt_en": "Adjust warmth and firmness to refuse smoothly — from casual 'pass' to 'decline' and 'push back'.",
+    "meters": [
+      { "id": "warmth", "label_zh": "温和度", "label_en": "Warmth" },
+      { "id": "firmness", "label_zh": "坚定度", "label_en": "Firmness" }
+    ],
+    "channels": [
+      {
+        "id": "casual",
+        "label_zh": "熟人婉拒",
+        "label_en": "Casual",
+        "icon": "☕",
+        "word": "pass",
+        "register": "Friendly · 轻松无压",
+        "meters": { "warmth": 88, "firmness": 40 },
+        "reply_en": "Sounds fun, though I'll pass on karaoke tonight — see you tomorrow!",
+        "reply_zh": "听起来挺好玩，不过今晚唱 K 我就先跳过啦——明天见！",
+        "note_zh": "轻松自然，绝不让对方下不来台。"
+      },
+      {
+        "id": "formal",
+        "label_zh": "邮件谢绝",
+        "label_en": "Email",
+        "icon": "✉️",
+        "word": "decline",
+        "register": "Polite · 体面得体",
+        "meters": { "warmth": 70, "firmness": 75 },
+        "reply_en": "I appreciate the invitation, but I must politely decline this quarter.",
+        "reply_zh": "非常感谢邀请，但本季度我不得不礼貌谢绝。",
+        "note_zh": "职场书信最稳妥的拒绝动词，体面且清楚。"
+      },
+      {
+        "id": "offer",
+        "label_zh": "回绝报价/要约",
+        "label_en": "Direct",
+        "icon": "🤝",
+        "word": "turn down",
+        "register": "Clear · 干脆明确",
+        "meters": { "warmth": 50, "firmness": 85 },
+        "reply_en": "After reviewing the terms, we decided to turn down the exclusivity deal.",
+        "reply_zh": "仔细看过条款后，我们决定回绝这份独家协议。",
+        "note_zh": "不拖泥带水，清晰表达决定。"
+      },
+      {
+        "id": "scope",
+        "label_zh": "职场顶回不合理需求",
+        "label_en": "Workplace Boundary",
+        "icon": "🛡️",
+        "word": "push back",
+        "register": "Assertive · 据理力争",
+        "meters": { "warmth": 42, "firmness": 94 },
+        "reply_en": "I want to push back on adding three new modules right before launch.",
+        "reply_zh": "对于上线前临时硬塞三个新模块，我想提出反对意见并往回顶一下。",
+        "note_zh": "守住质量与排期边界的职场高情商表达。"
+      }
+    ]
+  }
+}

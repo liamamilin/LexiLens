@@ -1,0 +1,142 @@
+{
+  "id": "make-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": ["language", "relationships", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "make",
+    "phonetic": "/meɪk/",
+    "zh": "制造 / 构成（万能动词 · 短语锚点）",
+    "en_gloss": "A creative base verb that forms everyday idioms for inventing, reconciling, decoding, compensating, and improvising.",
+    "zh_gloss": "不只指“做饭、制造”，换上不同搭配就能地道说出：编故事或和好（make up）、勉强看清（make out）、弥补损失（make up for）、凑合将就（make do with）。",
+    "example": {
+      "en": "Small daily habits make a huge difference over a year.",
+      "zh": "微小的日常习惯在一年里会带来巨大的差别。"
+    }
+  },
+  "micros": [
+    {
+      "word": "make up",
+      "phonetic": "/meɪk ʌp/",
+      "level": 2,
+      "zh": "编造 / 和好如初 / 构成占比",
+      "tag": "超高频多义 · 看宾语定意",
+      "en_gloss": "To invent a story, reconcile after a fight, or form a percentage of a whole.",
+      "zh_gloss": "三种高频用法：make up an excuse（编借口）、kiss and make up（吵架后和好）、make up 40%（占 40% 比例）。",
+      "when_to_use": "指出有人胡编借口、说朋友吵完架和好了、或写数据占比。",
+      "when_awkward": "把“做决定”说成 make up（必须说全 make up one's mind）。",
+      "example": {
+        "en": "They argued over the route at noon, but made up over dinner.",
+        "zh": "他们中午还为路线吵了一架，晚饭时就和好如初了。"
+      }
+    },
+    {
+      "word": "make out",
+      "phonetic": "/meɪk aʊt/",
+      "level": 2,
+      "zh": "勉强辨认 / 看清听清",
+      "tag": "模糊中辨认 · 视听吃力",
+      "en_gloss": "To barely manage to see, hear, or understand something unclear.",
+      "zh_gloss": "大雾里眯眼辨认路牌、噪杂地铁里费劲听清对方说话、辨认医生龙飞凤舞的字迹，都用 make out。",
+      "when_to_use": "光线暗、距离远、字迹潦草或信号差时说“勉强辨认出来”。",
+      "when_awkward": "大晴天看清大字招牌直接用 see，不用 make out。",
+      "example": {
+        "en": "Through the thick mist, we could barely make out the harbor lighthouse.",
+        "zh": "透过浓雾，我们勉强才能辨认出海港灯塔的轮廓。"
+      }
+    },
+    {
+      "word": "make up for",
+      "phonetic": "/meɪk ʌp fɔːr/",
+      "level": 2,
+      "zh": "弥补 / 补偿（缺口或失误）",
+      "tag": "正向找补 · 弥补遗憾",
+      "en_gloss": "To compensate for something lost, missed, or lacking.",
+      "zh_gloss": "错过生日请吃大餐补回来、速度慢但靠仔细弥补，英文最自然的就是 make up for。",
+      "when_to_use": "补救失误、用优势弥补短板、补过错过的纪念日。",
+      "when_awkward": "单纯赔偿商业保险金一般用 compensate，日常补偿用 make up for。",
+      "example": {
+        "en": "Clear examples more than make up for a small vocabulary.",
+        "zh": "清晰的例句完全足以弥补词汇量不大的短板。"
+      }
+    },
+    {
+      "word": "make do with",
+      "phonetic": "/meɪk duː wɪð/",
+      "level": 3,
+      "zh": "凑合着将就用",
+      "tag": "手头有限 · 灵活凑合",
+      "en_gloss": "To manage with whatever limited tools or ingredients you happen to have.",
+      "zh_gloss": "没有理想工具或食材，就拿手头现有的东西凑合撑过去（make do with what we have）。",
+      "when_to_use": "露营忘带开瓶器、家里没黄油改用橄榄油凑合。",
+      "when_awkward": "形容五星级顶配体验，绝不能说 make do with。",
+      "example": {
+        "en": "We ran out of lemon, so we had to make do with a splash of vinegar.",
+        "zh": "家里柠檬用完了，我们只好滴点醋凑合着提味。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["story", "conflict"],
+    "SD": ["get-phrasal", "bring-phrasal", "apologize"],
+    "FW": ["but"],
+    "Others": ["no-worries"],
+    "notes_zh": "make 短语四连：make up（编造/和好）、make out（雾里辨认）、make up for（诚心弥补）、make do with（就地凑合）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「make 短语开关」，感受“勉强凑合、诚心弥补、模糊辨认、编故事”四种生活语境。",
+    "prompt_en": "Flip 'make' idioms to shift from improvising with less to compensating for a gap.",
+    "scenarios": [
+      {
+        "ru": "弥补与凑合",
+        "ru_zh": "条件不完美时如何灵活应对",
+        "clause_a_en": "Since the studio projector failed, we had to",
+        "clause_a_zh": "由于工作室投影仪坏了，我们不得不",
+        "switches": [
+          {
+            "word": "make do with",
+            "zh_word": "凑合将就用",
+            "tag": "就地取材",
+            "clause_b_en": "make do with a whiteboard and two markers.",
+            "clause_b_zh": "拿一块白板和两支马克笔凑合着讲完。",
+            "insight_zh": "条件受限时灵活凑合，用 make do with 特别地道。"
+          },
+          {
+            "word": "make up for",
+            "zh_word": "用别的方式弥补",
+            "tag": "扬长补短",
+            "clause_b_en": "make up for the missing slides with a live demo.",
+            "clause_b_zh": "用现场实操演示弥补了缺失的幻灯片。",
+            "insight_zh": "make up for 强调拿新的亮点补上原本的缺口。"
+          }
+        ]
+      },
+      {
+        "ru": "阅读手稿与核查事实",
+        "ru_zh": "翻看一张年代久远的泛黄字条",
+        "clause_a_en": "The handwriting was so faded that she could barely",
+        "clause_a_zh": "字迹实在太淡了，她几乎没法",
+        "switches": [
+          {
+            "word": "make out",
+            "zh_word": "勉强辨认出来",
+            "tag": "吃力识别",
+            "clause_b_en": "make out the signature at the bottom of the page.",
+            "clause_b_zh": "辨认出纸页底部的签名。",
+            "insight_zh": "在模糊、昏暗或嘈杂中费劲辨认，首选 make out。"
+          },
+          {
+            "word": "make up",
+            "zh_word": "编造补全",
+            "tag": "警惕杜撰",
+            "clause_b_en": "read it — yet she refused to make up the missing dates.",
+            "clause_b_zh": "读清它——但她拒绝凭空编造缺失的年份。",
+            "insight_zh": "编造不存在的故事或借口，用 make up。"
+          }
+        ]
+      }
+    ]
+  }
+}

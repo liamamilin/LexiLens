@@ -1,0 +1,150 @@
+{
+  "id": "put-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": ["work", "daily-life", "relationships"],
+  "status": "evergreen",
+  "macro": {
+    "word": "put",
+    "phonetic": "/pʊt/",
+    "zh": "放 / 搁置（万能动词 · 短语锚点）",
+    "en_gloss": "A spatial verb of placing that builds essential idioms for delaying, enduring, tidying, and proposing.",
+    "zh_gloss": "原意只是“放下”，换上不同介词却能精准说出拖延（put off）、忍耐（put up with）、收纳归位（put away）与提出建议（put forward）。",
+    "example": {
+      "en": "Put your passport in the zipped pocket so you won't lose it.",
+      "zh": "把护照放进带拉链的口袋里，免得弄丢。"
+    }
+  },
+  "micros": [
+    {
+      "word": "put off",
+      "phonetic": "/pʊt ɒf/",
+      "level": 2,
+      "zh": "一再推迟 / 拖延",
+      "tag": "拖延症专属 · 口语比 postpone 自然",
+      "en_gloss": "To delay doing something unpleasant or difficult until later.",
+      "zh_gloss": "比正式的 postpone 更口语生动，常用于拖着不看牙医、不报税、不回复难回的邮件。",
+      "when_to_use": "日常自嘲拖延症，或商量把会议推迟到下周。",
+      "when_awkward": "把“关灯”说成 put off the light（关灯应说 turn off）。",
+      "example": {
+        "en": "Stop putting off that dentist appointment — book it today.",
+        "zh": "别再拖着不约牙医了——今天就约上吧。"
+      }
+    },
+    {
+      "word": "put up with",
+      "phonetic": "/pʊt ʌp wɪð/",
+      "level": 2,
+      "zh": "忍受 / 容忍（烦人事）",
+      "tag": "耐心告急 · 咬牙忍耐",
+      "en_gloss": "To tolerate an annoying situation or difficult behavior without complaining.",
+      "zh_gloss": "母语者吐槽噪音、卡顿网络或奇葩室友时最高频的短语，比 tolerate 更鲜活。",
+      "when_to_use": "吐槽楼上装修吵闹、软件频繁闪退或漫长排队。",
+      "when_awkward": "表达“很享受周末阳光”，千万别用 put up with。",
+      "example": {
+        "en": "I don't know how you put up with that noisy fan all summer.",
+        "zh": "真不知道你整个夏天是怎么忍受那台吵人的风扇的。"
+      }
+    },
+    {
+      "word": "put away",
+      "phonetic": "/pʊt əˈweɪ/",
+      "level": 2,
+      "zh": "收好归位 / 存起来",
+      "tag": "居家收纳 · 物归原处",
+      "en_gloss": "To return items to their proper storage place after using them.",
+      "zh_gloss": "吃完饭收碗、洗完衣服叠进衣柜、写完作业收好文具，都用 put away。",
+      "when_to_use": "居家整理收纳、把手机收起来专心聊天。",
+      "when_awkward": "表达“扔进垃圾桶”要用 throw away，不是 put away。",
+      "example": {
+        "en": "Let's put our phones away and enjoy dinner together.",
+        "zh": "我们把手机收起来，好好一起吃顿晚饭吧。"
+      }
+    },
+    {
+      "word": "put forward",
+      "phonetic": "/pʊt ˈfɔːrwərd/",
+      "level": 3,
+      "zh": "正式提出（方案/观点）",
+      "tag": "会议提议 · 推到台前",
+      "en_gloss": "To formally suggest an idea, plan, or candidate for group consideration.",
+      "zh_gloss": "像把一份提案轻轻推到会议桌正中央请大家讨论，比 suggest 更有分量。",
+      "when_to_use": "会议提案、政策建议、提名候选人。",
+      "when_awkward": "随口提议“中午吃拉面吧”，用 put forward 太正式了。",
+      "example": {
+        "en": "She put forward a simpler architecture that cut load time in half.",
+        "zh": "她提出了一个更简洁的架构，把加载时间砍掉了一半。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["meeting", "clothes"],
+    "SD": ["get-phrasal", "take-phrasal", "turn-phrasal"],
+    "FW": ["work-prep"],
+    "Others": ["no-worries"],
+    "notes_zh": "put 的四个空间动作隐喻：off（往后推迟）、up with（顶住忍耐）、away（收进柜子）、forward（推到桌面正式提案）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「put 介词开关」，看同一场办公与居家场景如何在“拖延、忍耐、收纳、提案”间切换。",
+    "prompt_en": "Flip particles after 'put' to switch between delaying, tolerating, tidying, and proposing.",
+    "scenarios": [
+      {
+        "ru": "职场协作与耐心",
+        "ru_zh": "面对一个拖延已久的难缠问题",
+        "clause_a_en": "Instead of letting the issue drag on, the team decided to",
+        "clause_a_zh": "团队决定不再让问题继续拖下去，而是",
+        "switches": [
+          {
+            "word": "put forward",
+            "zh_word": "正式提出解决方案",
+            "tag": "主动提案",
+            "clause_b_en": "put forward a concrete three-step fix.",
+            "clause_b_zh": "正式提出一套具体的三步修复方案。",
+            "insight_zh": "把想法推上议程讨论，用 put forward 专业干练。"
+          },
+          {
+            "word": "put up with",
+            "zh_word": "不再继续忍受",
+            "tag": "拒绝将就",
+            "clause_b_en": "stop putting up with the slow manual script.",
+            "clause_b_zh": "不再继续忍受那个慢吞吞的手工脚本。",
+            "insight_zh": "put up with 精准表达对烦人事的咬牙忍耐。"
+          },
+          {
+            "word": "put off",
+            "zh_word": "不再继续拖延",
+            "tag": "告别拖延",
+            "clause_b_en": "stop putting off the overdue security audit.",
+            "clause_b_zh": "不再一再推迟那场早就该做的安全审计。",
+            "insight_zh": "推迟不想干的事，口语首选 put off。"
+          }
+        ]
+      },
+      {
+        "ru": "下班回家整理",
+        "ru_zh": "回到家收东西和专注陪伴",
+        "clause_a_en": "Before cooking dinner, he took five minutes to",
+        "clause_a_zh": "做晚饭前，他花了五分钟",
+        "switches": [
+          {
+            "word": "put away",
+            "zh_word": "把东西收好归位",
+            "tag": "整洁归位",
+            "clause_b_en": "put away the groceries and clear the counter.",
+            "clause_b_zh": "把买回来的菜收好归位并清空料理台。",
+            "insight_zh": "物归原处用 put away，别和 throw away（扔掉）搞混。"
+          },
+          {
+            "word": "put off",
+            "zh_word": "把工作邮件留到明天",
+            "tag": "暂缓处理",
+            "clause_b_en": "put off answering non-urgent emails until Monday.",
+            "clause_b_zh": "把不紧急的邮件推迟到周一再回。",
+            "insight_zh": "有时主动把非紧急琐事 put off 反而是好习惯。"
+          }
+        ]
+      }
+    ]
+  }
+}

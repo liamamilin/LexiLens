@@ -1,0 +1,157 @@
+{
+  "id": "turn-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": [
+    "relationships",
+    "language",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "turn",
+    "phonetic": "/tɜːrn/",
+    "zh": "转向 / 翻转（万能动词 · 短语锚点）",
+    "en_gloss": "A verb of rotation and reversal that powers vivid idioms for refusing, surprising outcomes, showing up, and transforming.",
+    "zh_gloss": "本意是“转动、转向”，换上不同介词后成了讲故事和聊日常的超级开关：回绝（turn down）、结果竟然（turn out）、现身（turn up）、彻底变成（turn into）。",
+    "example": {
+      "en": "Turn left at the corner bakery to reach the park.",
+      "zh": "在拐角面包店左转就能到公园。"
+    }
+  },
+  "micros": [
+    {
+      "word": "turn down",
+      "phonetic": "/tɜːrn daʊn/",
+      "level": 2,
+      "zh": "回绝 / 调低音量温度",
+      "tag": "明确拒绝 · 或拧小旋钮",
+      "en_gloss": "To reject an offer or request — or lower the volume, heat, or brightness.",
+      "zh_gloss": "一词两面：既指把音响/空调拧小，也指礼貌但明确地拒绝一份工作邀约或请求（turn down an offer）。",
+      "when_to_use": "拒绝工作 offer、婉拒赞助、请人把音乐调小声。",
+      "when_awkward": "把“关掉电源”说成 turn down（彻底关闭要用 turn off）。",
+      "example": {
+        "en": "He turned down a higher salary to stay with a team he trusted.",
+        "zh": "为了留在信任的团队里，他婉拒了一份更高薪的邀约。"
+      }
+    },
+    {
+      "word": "turn out",
+      "phonetic": "/tɜːrn aʊt/",
+      "level": 2,
+      "zh": "结果竟然是 / 最终证明",
+      "tag": "剧情反转 · 揭晓结局",
+      "en_gloss": "To end up being true or happen in a surprising way.",
+      "zh_gloss": "讲故事与复盘神短语：把“原本以为……结果居然……”的反转感演活了（It turned out fine）。",
+      "when_to_use": "剧情反转、担心白费结果很顺利、发现真相原来如此。",
+      "when_awkward": "描述按部就班还没开始做的计划，不要用 turn out。",
+      "example": {
+        "en": "The rainy hike turned out to be the highlight of our whole trip.",
+        "zh": "那场雨中徒步结果竟然成了我们整趟旅行最精彩的一段。"
+      }
+    },
+    {
+      "word": "turn up",
+      "phonetic": "/tɜːrn ʌp/",
+      "level": 2,
+      "zh": "突然现身 / 意外找到 / 调大",
+      "tag": "意外冒出 · 或拧大旋钮",
+      "en_gloss": "To arrive unexpectedly, be found after going missing, or increase volume/heat.",
+      "zh_gloss": "既能调大音量，也极常用于“丢了半天的钥匙突然冒出来了”或“聚会来了好多人”。",
+      "when_to_use": "失物意外重现、老朋友惊喜现身、调大空调暖气。",
+      "when_awkward": "正式商务预约准时签到，用 arrive 更得体。",
+      "example": {
+        "en": "Don't panic — your missing notebook will probably turn up under the sofa.",
+        "zh": "别慌——你弄丢的笔记本多半会从沙发底下冒出来。"
+      }
+    },
+    {
+      "word": "turn into",
+      "phonetic": "/tɜːrn ˈɪntuː/",
+      "level": 2,
+      "zh": "彻底变成 / 演变为",
+      "tag": "质变转化 · 从 A 变成 B",
+      "en_gloss": "To transform completely from one state, object, or situation into another.",
+      "zh_gloss": "强调形态或性质上的明显转化：一场闲聊演变成合作项目，毛毛虫变成蝴蝶。",
+      "when_to_use": "描述副业变成主业、毛毛细雨变成暴雨、旧厂房改造成美术馆。",
+      "when_awkward": "形容人只是“换了件衣服”，用 change into 而不是 turn into。",
+      "example": {
+        "en": "A weekend sketch slowly turned into a full living lexicon.",
+        "zh": "一个周末的小草图慢慢演变成了一座完整的活词汇花园。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "story",
+      "event"
+    ],
+    "SD": [
+      "put-phrasal",
+      "make-phrasal",
+      "refuse"
+    ],
+    "FW": [
+      "but"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
+    "notes_zh": "turn 的四个故事感开关：down（婉拒/调低）、out（反转揭晓）、up（意外冒出/调大）、into（质变演化）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「turn 介词开关」，看同一件事如何在“意外现身、结果反转、彻底演变成型”之间切换。",
+    "prompt_en": "Flip particles after 'turn' to steer between refusing, revealing outcomes, and transforming.",
+    "scenarios": [
+      {
+        "ru": "一次意外的周六聚会",
+        "ru_zh": "原本只打算喝半小时咖啡",
+        "clause_a_en": "What started as a quick coffee chat",
+        "clause_a_zh": "原本只是一场简短的咖啡闲聊，",
+        "switches": [
+          {
+            "word": "turn into",
+            "zh_word": "演变成……",
+            "tag": "质变升级",
+            "clause_b_en": "turned into a four-hour brainstorming session.",
+            "clause_b_zh": "竟演变成了一场长达四小时的头脑风暴。",
+            "insight_zh": "turn into 专门表达从一种状态彻底演变为另一种。"
+          },
+          {
+            "word": "turn out",
+            "zh_word": "结果竟然是……",
+            "tag": "结局反转",
+            "clause_b_en": "turned out to be our most productive afternoon all month.",
+            "clause_b_zh": "结果竟然成了我们这个月最高效的一个下午。",
+            "insight_zh": "揭晓出乎意料的好结果，用 turn out 最地道。"
+          }
+        ]
+      },
+      {
+        "ru": "面对邀请与突发状况",
+        "ru_zh": "同样是 turn，上下一换意思全反",
+        "clause_a_en": "We weren't sure if Liam would join, so we were surprised when he",
+        "clause_a_zh": "我们不确定 Liam 会不会来，所以很惊讶他",
+        "switches": [
+          {
+            "word": "turn up",
+            "zh_word": "意外现身",
+            "tag": "惊喜到场",
+            "clause_b_en": "turned up ten minutes early with fresh pastries.",
+            "clause_b_zh": "竟然提早十分钟带着新鲜点心现身了。",
+            "insight_zh": "出乎意料地到场或出现，口语最常用 turn up。"
+          },
+          {
+            "word": "turn down",
+            "zh_word": "礼貌回绝",
+            "tag": "婉拒邀请",
+            "clause_b_en": "turned down the keynote invite to finish his book.",
+            "clause_b_zh": "为了写完书婉拒了主旨演讲的邀请。",
+            "insight_zh": "拒绝邀约或请求，直接用 turn down。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -66,6 +66,47 @@
       ]
     },
     {
+      "id": "phrasal-social",
+      "icon": "🚀",
+      "accent": "#0891b2",
+      "badge_zh": "开口利器 · 12 关高频新增",
+      "badge_en": "Spoken Boost · 12 New Clusters",
+      "title_zh": "高频动词短语与社交出行实战",
+      "title_en": "Phrasal Verbs & Everyday Social Boost",
+      "desc_zh": "集中攻克母语者口语最高频的 6 大万能动词短语（get / take / put / turn / make / bring），外加道歉、拒绝、出行、点单与尺寸节奏 6 大日常核心词簇。",
+      "desc_en": "Master the 6 busiest phrasal verb families (get, take, put, turn, make, bring) alongside everyday essentials for apologizing, refusing, traveling, dining, size, and pace.",
+      "sections": [
+        {
+          "title_zh": "1. 六大万能动词短语开关",
+          "title_en": "1. Six Core Phrasal Verb Switches",
+          "desc_zh": "同一个基础动词换一个小介词，意思瞬间大反转：get / take / put / turn / make / bring。",
+          "desc_en": "Swap one small particle after get, take, put, turn, make, and bring to unlock 24 native idioms.",
+          "cluster_ids": [
+            "get-phrasal",
+            "take-phrasal",
+            "put-phrasal",
+            "turn-phrasal",
+            "make-phrasal",
+            "bring-phrasal"
+          ]
+        },
+        {
+          "title_zh": "2. 道歉、拒绝、出行、点单与尺度节奏",
+          "title_en": "2. Social Diplomacy, Travel, Dining & Scale",
+          "desc_zh": "补齐日常最常开口却最容易说平淡的六大场景：道歉、优雅说不、旅行转机、餐厅点单、大小质感与快慢节奏。",
+          "desc_en": "Upgrade six daily blind spots: apologizing, pushing back, booking travel, dining out, size, and pace.",
+          "cluster_ids": [
+            "apologize",
+            "refuse",
+            "travel-trip",
+            "order-dining",
+            "size-scale",
+            "speed-pace"
+          ]
+        }
+      ]
+    },
+    {
       "id": "core-essentials",
       "icon": "🧭",
       "accent": "#2563eb",

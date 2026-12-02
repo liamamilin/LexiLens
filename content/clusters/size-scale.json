@@ -1,0 +1,160 @@
+{
+  "id": "size-scale",
+  "category": "FW",
+  "ru": "matter-space",
+  "related_rus": ["city", "daily-life"],
+  "status": "evergreen",
+  "macro": {
+    "word": "big / small",
+    "phonetic": "/bɪɡ / smɔːl/",
+    "zh": "大 / 小（大词 · 尺寸规模锚点）",
+    "en_gloss": "Everyday baseline adjectives for physical size — upgrading them instantly adds warmth, efficiency, or awe.",
+    "zh_gloss": "形容房间、物件、行李和建筑时，一直说 big / small 过于平淡；换上 compact / cozy / spacious / massive，态度和质感一目了然。",
+    "example": {
+      "en": "We prefer a small, quiet studio over a big noisy office.",
+      "zh": "比起吵闹的大办公室，我们更喜欢安静的小工作室。"
+    }
+  },
+  "micros": [
+    {
+      "word": "compact",
+      "phonetic": "/kəmˈpækt/",
+      "level": 2,
+      "zh": "紧凑精巧的（小而高效）",
+      "tag": "褒义小巧 · 省空间",
+      "en_gloss": "Small yet neatly organized, using every inch of space efficiently.",
+      "zh_gloss": "绝不是“寒酸狭小”，而是夸设备、相机、小车或户型设计得极省空间、精巧高效。",
+      "when_to_use": "夸微单相机、便携伞、紧凑型轿车或收纳得当的书桌。",
+      "when_awkward": "吐槽廉价旅馆憋屈得转不开身时，用 cramped 而非 compact。",
+      "example": {
+        "en": "This compact folding keyboard slips right into a coat pocket.",
+        "zh": "这款紧凑型折叠键盘能直接塞进外套口袋。"
+      }
+    },
+    {
+      "word": "cozy",
+      "phonetic": "/ˈkoʊzi/",
+      "level": 2,
+      "zh": "小而温馨舒适的",
+      "tag": "暖意包裹 · 居家氛围",
+      "en_gloss": "Small, warm, and inviting — making you want to linger.",
+      "zh_gloss": "把“地方不大”瞬间变成加分项：灯光暖、沙发软、让人想多待一会儿的咖啡馆或卧室。",
+      "when_to_use": "夸社区独立咖啡馆、冬夜暖烘烘的小书房、温馨民宿。",
+      "when_awkward": "形容冷冰冰的仓库或空旷的机场候机厅。",
+      "example": {
+        "en": "We ducked into a cozy corner café to wait out the rain.",
+        "zh": "我们钻进一家温馨的街角咖啡馆躲雨。"
+      }
+    },
+    {
+      "word": "spacious",
+      "phonetic": "/ˈspeɪʃəs/",
+      "level": 2,
+      "zh": "宽敞通透的（大而舒展）",
+      "tag": "呼吸感 · 空间充裕",
+      "en_gloss": "Generously sized with plenty of room to move and breathe comfortably.",
+      "zh_gloss": "租房、看酒店、选车厢时最爱用的“大”：不只是面积大，而且让人觉得通透、不压抑。",
+      "when_to_use": "夸公寓客厅、采光充足的工作室、高铁宽敞座椅。",
+      "when_awkward": "形容一块沉重的石头或一条巨大的鲸鱼，用 massive 而不是 spacious。",
+      "example": {
+        "en": "The renovated library feels bright and surprisingly spacious.",
+        "zh": "翻新后的图书馆显得明亮而且出乎意料地宽敞通透。"
+      }
+    },
+    {
+      "word": "massive",
+      "phonetic": "/ˈmæsɪv/",
+      "level": 2,
+      "zh": "庞大厚重的 / 规模惊人的",
+      "tag": "极强体量感 · 震撼冲击",
+      "en_gloss": "Impressively huge, heavy, or monumental in scale and impact.",
+      "zh_gloss": "比 big 强好几个量级：既形容巨石、巨型邮轮的物理分量，也形容“巨大进步（massive improvement）”。",
+      "when_to_use": "形容巨型工程、惊人数据量、山体建筑或显著突破。",
+      "when_awkward": "夸一只比普通橘子略大一点的橙子，用 massive 就夸张过头了。",
+      "example": {
+        "en": "Switching to static JSON gave the site a massive speed boost.",
+        "zh": "改用静态 JSON 让网站加载速度获得了巨大的提升。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["space-scale", "building"],
+    "SD": ["speed-pace", "stretch"],
+    "FW": ["ms-shape"],
+    "Others": ["right-around-the-corner"],
+    "notes_zh": "把平淡的 big / small 调出质感：compact（精巧省空间）、cozy（小而温暖）、spacious（宽敞有呼吸感）、massive（体量震撼）。"
+  },
+  "toy": {
+    "type": "zoom-lens",
+    "prompt_zh": "拖动焦距，把平淡的「small / big」一路切换成「精巧紧凑」「小而温馨」「宽敞通透」与「体量庞大」。",
+    "prompt_en": "Zoom across physical scale — from 'compact' and 'cozy' to 'spacious' and 'massive'.",
+    "steps": [
+      {
+        "level": 0,
+        "tier": "micro",
+        "word": "compact",
+        "zh": "紧凑精巧（小而高效）",
+        "zoom": "0.5× 掌上精巧",
+        "naturalness": "sharp",
+        "scene_zh": "便携电子设备、紧凑行李、精妙小空间",
+        "scene_en": "Neatly engineered small footprint",
+        "sentence_en": "Travelers love how compact this mirrorless camera feels.",
+        "sentence_zh": "旅行者都很喜欢这台微单相机紧凑精巧的手感。",
+        "insight_zh": "把“小”夸成设计克制、高效省空间。",
+        "insight_en": "Turns smallness into smart engineering."
+      },
+      {
+        "level": 1,
+        "tier": "micro",
+        "word": "cozy",
+        "zh": "小而温馨（暖意包裹）",
+        "zoom": "1× 温暖氛围",
+        "naturalness": "sharp",
+        "scene_zh": "灯光柔和、让人放松的小客厅或街角小店",
+        "scene_en": "Small, warm, and welcoming",
+        "sentence_en": "The bookstore has a cozy reading nook by the window.",
+        "sentence_zh": "这家书店窗边有一个小而温馨的阅读角。",
+        "insight_zh": "自带暖光滤镜，专用于舒适小空间。",
+        "insight_en": "Adds warmth and comfort to small spaces."
+      },
+      {
+        "level": 2,
+        "tier": "micro",
+        "word": "spacious",
+        "zh": "宽敞通透（舒展大空间）",
+        "zoom": "5× 舒展格局",
+        "naturalness": "sharp",
+        "scene_zh": "宽敞的客厅、工作室、车厢与公共大厅",
+        "scene_en": "Generous room to move freely",
+        "sentence_en": "High ceilings make even a modest apartment feel spacious.",
+        "sentence_zh": "高挑层高让面积不算大的公寓也显得宽敞通透。",
+        "insight_zh": "专指内部可活动空间充裕，不用于实心物体。",
+        "insight_en": "Best for interiors with generous breathing room."
+      },
+      {
+        "level": 3,
+        "tier": "ultra",
+        "word": "massive",
+        "zh": "体量庞大（震撼规模）",
+        "zoom": "10× 巨型尺度",
+        "naturalness": "overkill",
+        "scene_zh": "巨型基建、山岳、数据量或巨大突破",
+        "scene_en": "Huge in physical weight or impact",
+        "sentence_en": "A massive stone archway frames the entrance to the old harbor.",
+        "sentence_zh": "一座庞大的石拱门矗立在老海港的入口处。",
+        "insight_zh": "分量极重，自带震撼规模感。",
+        "insight_en": "Heavyweight scale — save for genuinely huge things."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在民宿评价里想夸房间“虽然不大，但灯光暖暖的、特别温馨舒服”，选哪个词最加分？",
+        "scenario_en": "Scenario 1: Praising a small guesthouse room for feeling warm and inviting.",
+        "target_level": 1,
+        "feedback_ok_zh": "太地道了！把小房间夸出温暖包裹感，首选 cozy。",
+        "feedback_ok_en": "Spot on! 'Cozy' turns a small room into a warm compliment.",
+        "feedback_miss_zh": "再调一格：compact 偏夸设备精巧，spacious 是宽敞大空间。"
+      }
+    ]
+  }
+}

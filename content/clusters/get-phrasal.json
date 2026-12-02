@@ -1,0 +1,150 @@
+{
+  "id": "get-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": ["relationships", "language", "work"],
+  "status": "evergreen",
+  "macro": {
+    "word": "get",
+    "phonetic": "/ɡet/",
+    "zh": "获得 / 变成（万能动词 · 短语锚点）",
+    "en_gloss": "One of English's busiest base verbs — swapping one small particle transforms its entire meaning.",
+    "zh_gloss": "英文口语出场率最高的万能动词之一：后面换一个小介词/副词，就能精准表达“走出低谷、勉强过日子、把话说透、相处融洽”。",
+    "example": {
+      "en": "It takes a few weeks to get used to a new city.",
+      "zh": "适应一座新城市通常需要几周时间。"
+    }
+  },
+  "micros": [
+    {
+      "word": "get over",
+      "phonetic": "/ɡet ˈoʊvər/",
+      "level": 2,
+      "zh": "走出低谷 / 克服痊愈",
+      "tag": "情绪或病痛恢复 · 跨过一道坎",
+      "en_gloss": "To recover from an illness, disappointment, shock, or heartbreak.",
+      "zh_gloss": "像翻过一座小山一样从感冒、失恋或挫败中走出来（get over a cold / get over a setback）。",
+      "when_to_use": "安慰别人走出坏情绪、描述病后痊愈或克服紧张。",
+      "when_awkward": "说自己“跨过一条马路”时一般用 cross，不用 get over。",
+      "example": {
+        "en": "It took her a month to get over that stubborn winter flu.",
+        "zh": "她花了一个月才从那场顽固的冬季流感中彻底恢复。"
+      }
+    },
+    {
+      "word": "get by",
+      "phonetic": "/ɡet baɪ/",
+      "level": 2,
+      "zh": "勉强应付 / 过得去",
+      "tag": "底线生存 · 够用但不宽裕",
+      "en_gloss": "To manage to survive or cope with just enough money, skill, or language.",
+      "zh_gloss": "不是游刃有余，而是靠手头有限的钱或外语水平勉强撑过去（get by on basic Japanese）。",
+      "when_to_use": "谦虚说外语够日常点菜问路，或预算紧张时勉强周转。",
+      "when_awkward": "夸赞一位同声传译英文极好，说 he can get by 会显得太贬低了。",
+      "example": {
+        "en": "With fifty essential phrases, you can easily get by on a short trip.",
+        "zh": "掌握五十句核心表达，短途旅行就能轻松应付过去。"
+      }
+    },
+    {
+      "word": "get across",
+      "phonetic": "/ɡet əˈkrɒs/",
+      "level": 2,
+      "zh": "把意思讲明白 / 传达到位",
+      "tag": "沟通穿透 · 让对方真懂",
+      "en_gloss": "To communicate an idea clearly so the listener truly grasps it.",
+      "zh_gloss": "把脑子里的想法成功“渡河”送到对方脑子里（get the point across）。",
+      "when_to_use": "汇报、教学、演讲时强调“让听众真正听懂核心观点”。",
+      "when_awkward": "仅仅是群发一封没人看的通知邮件，不要说 get across。",
+      "example": {
+        "en": "A two-minute interactive toy gets the nuance across faster than a lecture.",
+        "zh": "一个两分钟的交互玩具比长篇说教更能把细微差别讲透。"
+      }
+    },
+    {
+      "word": "get along",
+      "phonetic": "/ɡet əˈlɒŋ/",
+      "level": 2,
+      "zh": "相处融洽 / 合得来",
+      "tag": "人际润滑 · 合作顺畅",
+      "en_gloss": "To have a warm, harmonious relationship with someone.",
+      "zh_gloss": "形容室友、同事、家人或两只宠物相处得非常愉快（get along well with）。",
+      "when_to_use": "聊职场团队氛围、新室友合不合得来、家庭相处。",
+      "when_awkward": "形容两台机器兼容，通常用 work well together 而不是 get along。",
+      "example": {
+        "en": "The design and engineering teams get along remarkably well.",
+        "zh": "设计团队和工程团队相处得格外融洽。"
+      }
+    }
+  ],
+  "links": {
+    "RU": ["friend", "word"],
+    "SD": ["take-phrasal", "put-phrasal", "make-phrasal"],
+    "FW": ["but", "if"],
+    "Others": ["got-it"],
+    "notes_zh": "同一个 get 换一个介词就彻底变意：get over（跨过低谷）、get by（勉强够用）、get across（传达到位）、get along（相处融洽）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「get 介词开关」，看同一句开场白如何因为一个小词瞬间切换成完全不同的意思。",
+    "prompt_en": "Flip the particle after 'get' to shift from recovering and coping to communicating clearly.",
+    "scenarios": [
+      {
+        "ru": "适应新环境",
+        "ru_zh": "刚搬到一座陌生城市工作生活",
+        "clause_a_en": "In her first month abroad, she managed to",
+        "clause_a_zh": "在国外生活的第一个月里，她设法",
+        "switches": [
+          {
+            "word": "get by",
+            "zh_word": "勉强应付过去",
+            "tag": "够用生存",
+            "clause_b_en": "get by with just a handful of local phrases.",
+            "clause_b_zh": "仅靠几句当地常用语就勉强应付了日常。",
+            "insight_zh": "强调资源或语言有限，但刚好能撑过去。"
+          },
+          {
+            "word": "get over",
+            "zh_word": "走出最初的想家情绪",
+            "tag": "情绪复原",
+            "clause_b_en": "get over her early homesickness and settle in.",
+            "clause_b_zh": "走出了最初的思乡低谷，安心扎下根来。",
+            "insight_zh": "跨过心理或身体上的低谷，用 get over。"
+          },
+          {
+            "word": "get along",
+            "zh_word": "和邻居处得很好",
+            "tag": "人际融洽",
+            "clause_b_en": "get along effortlessly with everyone on her floor.",
+            "clause_b_zh": "和同楼层的每个人毫不费力地打成一片。",
+            "insight_zh": "形容人与人之间相处愉快，固定用 get along。"
+          }
+        ]
+      },
+      {
+        "ru": "职场演示汇报",
+        "ru_zh": "在评审会上清晰传达一个复杂概念",
+        "clause_a_en": "Using one concrete chart helped him",
+        "clause_a_zh": "用一张直观的图表帮他",
+        "switches": [
+          {
+            "word": "get across",
+            "zh_word": "把核心观点讲透",
+            "tag": "有效传达",
+            "clause_b_en": "get the core idea across in under two minutes.",
+            "clause_b_zh": "在不到两分钟内就把核心观点传达到位。",
+            "insight_zh": "get + 观点 + across 专指让听众真正听懂。"
+          },
+          {
+            "word": "get over",
+            "zh_word": "克服上台紧张",
+            "tag": "克服障碍",
+            "clause_b_en": "get over his stage fright right after the opening slide.",
+            "clause_b_zh": "在翻过开场页后立刻克服了怯场紧张。",
+            "insight_zh": "走出紧张或挫败感，依然用 get over。"
+          }
+        ]
+      }
+    ]
+  }
+}
