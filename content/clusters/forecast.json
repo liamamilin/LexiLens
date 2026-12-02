@@ -157,6 +157,15 @@
         "feedback_ok_zh": "精准！带有避险紧迫感的紧急警报必须用 warn。",
         "feedback_ok_en": "Spot on! 'Warn' carries immediate urgency to stay safe.",
         "feedback_miss_zh": "再放大一格：forecast 只是常规气象预报，缺少立刻避险的紧迫感。"
+      },
+      {
+        "scenario_zh": "场景 2：气象台基于卫星模型推算出“明天午后局部有雷阵雨”，这个专业“预报”动词选哪个？",
+        "scenario_en": "Scenario 2: Meteorologists use radar models to project tomorrow afternoon's storms.",
+        "target_level": 2,
+        "feedback_ok_zh": "准确！forecast 专指基于数据与模型的专业预报。",
+        "feedback_ok_en": "Spot on! 'Forecast' fits data-driven weather projections.",
+        "feedback_miss_zh": "调到 2 档，找比 predict 更专业的“气象预报”动词。",
+        "feedback_miss_en": "Try level 2 for the model-based weather projection verb."
       }
     ]
   }

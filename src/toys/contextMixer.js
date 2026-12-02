@@ -5,12 +5,23 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
 
   const isEnOnly = langMode === 'en';
   const onWord = typeof opts.onSelectWord === 'function' ? opts.onSelectWord : () => {};
-  const meters = toy.meters || {
-    a_zh: '语气温度 Warmth',
-    a_en: 'Warmth',
-    b_zh: '正式程度 Formality',
-    b_en: 'Formality',
-  };
+  const meterPair = Array.isArray(toy.meters) && toy.meters.length >= 2
+    ? {
+        a_id: toy.meters[0].id,
+        a_zh: toy.meters[0].label_zh || '语气温度',
+        a_en: toy.meters[0].label_en || 'Warmth',
+        b_id: toy.meters[1].id,
+        b_zh: toy.meters[1].label_zh || '正式程度',
+        b_en: toy.meters[1].label_en || 'Formality',
+      }
+    : {
+        a_id: null,
+        a_zh: toy.meters?.a_zh || '语气温度 Warmth',
+        a_en: toy.meters?.a_en || 'Warmth',
+        b_id: null,
+        b_zh: toy.meters?.b_zh || '正式程度 Formality',
+        b_en: toy.meters?.b_en || 'Formality',
+      };
 
   function highlightReply(reply, word) {
     const clean = word.replace(/[!?.,]+$/, '');
@@ -21,10 +32,19 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
 
   function render() {
     const ch = channels[activeIdx];
+    const valA = meterPair.a_id && ch.meters && Number.isFinite(ch.meters[meterPair.a_id])
+      ? ch.meters[meterPair.a_id]
+      : (Number.isFinite(ch.warmth) ? ch.warmth : 75);
+    const valB = meterPair.b_id && ch.meters && Number.isFinite(ch.meters[meterPair.b_id])
+      ? ch.meters[meterPair.b_id]
+      : (Number.isFinite(ch.formality) ? ch.formality : 70);
+    const tipEn = ch.tip_en || ch.note_en || (ch.register ? ch.register.split('·')[0].trim() : '');
+    const tipZh = ch.tip_zh || ch.note_zh || '';
+
     container.innerHTML = `
       <div class="toy-panel-head">
         <h3 class="toy-panel-title">${isEnOnly ? 'Context Mixer · Tone & Register' : '语境调音台 · 切换场合听语气换挡'}</h3>
-        <span class="badge badge-Others">${isEnOnly ? toy.base_intent_en : toy.base_intent_zh}</span>
+        <span class="badge badge-Others">${isEnOnly ? (toy.base_intent_en || 'Tone & Register') : (toy.base_intent_zh || '语境切换')}</span>
       </div>
       <p class="toy-prompt">${isEnOnly ? toy.prompt_en : toy.prompt_zh}</p>
 
@@ -45,33 +65,35 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
         <div class="meter-row">
           <div>
             <div class="meter-label">
-              <span>${isEnOnly ? meters.a_en : meters.a_zh}</span>
-              <span>${ch.warmth}%</span>
+              <span>${isEnOnly ? meterPair.a_en : meterPair.a_zh}</span>
+              <span>${valA}%</span>
             </div>
             <div class="meter-track">
-              <div class="meter-fill" style="width:${ch.warmth}%; background:#d97706;"></div>
+              <div class="meter-fill" style="width:${valA}%; background:#d97706;"></div>
             </div>
           </div>
           <div>
             <div class="meter-label">
-              <span>${isEnOnly ? meters.b_en : meters.b_zh}</span>
-              <span>${ch.formality}%</span>
+              <span>${isEnOnly ? meterPair.b_en : meterPair.b_zh}</span>
+              <span>${valB}%</span>
             </div>
             <div class="meter-track">
-              <div class="meter-fill" style="width:${ch.formality}%; background:#2563eb;"></div>
+              <div class="meter-fill" style="width:${valB}%; background:#2563eb;"></div>
             </div>
           </div>
         </div>
 
         <div class="dialogue-box">
-          <p class="dialogue-q">${ch.prompt_q_en}</p>
+          ${ch.prompt_q_en ? `<p class="dialogue-q">${ch.prompt_q_en}</p>` : ''}
           <p class="dialogue-a">${highlightReply(ch.reply_en, ch.word)}</p>
           ${isEnOnly ? '' : `<p class="zoom-sentence-zh" style="margin:0;">${ch.reply_zh}</p>`}
         </div>
 
-        <div class="zoom-insight" style="border-left-color: var(--others);">
-          ${isEnOnly ? ch.tip_en : ch.tip_zh}
-        </div>
+        ${
+          (isEnOnly ? tipEn : tipZh)
+            ? `<div class="zoom-insight" style="border-left-color: var(--others);">${isEnOnly ? tipEn : tipZh}</div>`
+            : ''
+        }
       </div>
     `;
 

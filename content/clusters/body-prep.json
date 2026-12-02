@@ -2,7 +2,10 @@
   "id": "body-prep",
   "category": "FW",
   "ru": "body",
-  "related_rus": ["language", "relationships"],
+  "related_rus": [
+    "language",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "on / in / by",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He tapped me lightly on the shoulder to get my attention.",
         "zh": "他轻轻拍了拍我的肩膀叫我注意。"
-      }
+      },
+      "collocations": [
+        "pat on the shoulder",
+        "tap on the back",
+        "kiss on the forehead"
+      ]
     },
     {
       "word": "in (the eye / face / stomach)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "She looked him straight in the eye and told the truth.",
         "zh": "她直视着他的眼睛，说出了真相。"
-      }
+      },
+      "collocations": [
+        "look in the eye",
+        "pain in the stomach",
+        "hit in the face"
+      ]
     },
     {
       "word": "by (the hand / arm / wrist)",
@@ -59,13 +72,27 @@
       "example": {
         "en": "He grabbed his friend by the arm before she stepped into traffic.",
         "zh": "在她迈进车流前，他一把拉住了朋友的胳膊。"
-      }
+      },
+      "collocations": [
+        "take by the hand",
+        "grab by the wrist",
+        "hold by the arm"
+      ]
     }
   ],
   "links": {
-    "RU": ["hand", "face"],
-    "SD": ["touch", "look"],
-    "FW": ["through", "but"],
+    "RU": [
+      "hand",
+      "face"
+    ],
+    "SD": [
+      "touch",
+      "look"
+    ],
+    "FW": [
+      "through",
+      "but"
+    ],
     "notes_zh": "记住一句话永不写错身体介词：摸表面用 on，进软处/眼神用 in，抓把手带动人用 by；而且部位前一律用 the（不用 his/her）！"
   },
   "toy": {

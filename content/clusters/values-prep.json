@@ -2,7 +2,10 @@
   "id": "values-prep",
   "category": "FW",
   "ru": "values",
-  "related_rus": ["governance-law", "society"],
+  "related_rus": [
+    "governance-law",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "for / against / by",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Most residents voted in favor of preserving the neighborhood park.",
         "zh": "多数居民投票赞成保留这片社区公园。"
-      }
+      },
+      "collocations": [
+        "vote in favor of",
+        "strongly in favor of",
+        "in favor of transparency"
+      ]
     },
     {
       "word": "in accordance with",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The review was conducted in accordance with strict privacy guidelines.",
         "zh": "此次审查严格遵循了隐私保护准则。"
-      }
+      },
+      "collocations": [
+        "in accordance with policy",
+        "in accordance with the rules",
+        "in line with"
+      ]
     },
     {
       "word": "at the expense of",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Fast growth should never come at the expense of worker safety.",
         "zh": "高速增长绝不应以牺牲工人安全为代价。"
-      }
+      },
+      "collocations": [
+        "at the expense of sleep",
+        "at the expense of quality",
+        "at one's own expense"
+      ]
     },
     {
       "word": "out of",
@@ -74,14 +92,31 @@
       "example": {
         "en": "He returned the extra payment out of sheer honesty.",
         "zh": "他完全出于诚实退还了多付的那笔钱。"
-      }
+      },
+      "collocations": [
+        "out of respect",
+        "out of curiosity",
+        "out of habit"
+      ]
     }
   ],
   "links": {
-    "RU": ["belief", "ethics", "meaning"],
-    "SD": ["choose", "judge", "justify"],
-    "FW": ["moral-adj"],
-    "Others": ["walk-the-talk"],
+    "RU": [
+      "belief",
+      "ethics",
+      "meaning"
+    ],
+    "SD": [
+      "choose",
+      "judge",
+      "justify"
+    ],
+    "FW": [
+      "moral-adj"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "用介词骨架把价值句子立起来：in accordance with（对齐准则）、out of（追溯良知动机）、at the expense of（点破牺牲代价）。"
   },
   "toy": {

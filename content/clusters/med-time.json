@@ -2,7 +2,10 @@
   "id": "med-time",
   "category": "FW",
   "ru": "health",
-  "related_rus": ["work", "history"],
+  "related_rus": [
+    "work",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "for / since / until",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Ice the swollen ankle for fifteen minutes every two hours.",
         "zh": "每隔两小时给肿胀的脚踝冰敷十五分钟。"
-      }
+      },
+      "collocations": [
+        "rest for three days",
+        "take for a week",
+        "for an hour"
+      ]
     },
     {
       "word": "since (Tuesday / last night)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "My throat has felt scratchy since Tuesday morning.",
         "zh": "从周二早上起，我喉咙一直觉得干痒。"
-      }
+      },
+      "collocations": [
+        "since last night",
+        "since Tuesday morning",
+        "ever since"
+      ]
     },
     {
       "word": "until (the fever breaks / Friday)",
@@ -59,13 +72,28 @@
       "example": {
         "en": "Avoid heavy lifting until your back feels completely pain-free.",
         "zh": "在背部完全不痛之前，不要提重物。"
-      }
+      },
+      "collocations": [
+        "until the fever breaks",
+        "wait until Monday",
+        "open until ten"
+      ]
     }
   ],
   "links": {
-    "RU": ["doctor", "medicine", "illness"],
-    "SD": ["heal", "sick"],
-    "FW": ["health-prep", "if"],
+    "RU": [
+      "doctor",
+      "medicine",
+      "illness"
+    ],
+    "SD": [
+      "heal",
+      "sick"
+    ],
+    "FW": [
+      "health-prep",
+      "if"
+    ],
     "notes_zh": "2 分钟分清看病时间线：长度用 for，起点用 since，终点用 until；再也不把 since three days 说出口。"
   },
   "toy": {

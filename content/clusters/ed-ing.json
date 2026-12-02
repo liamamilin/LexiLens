@@ -2,7 +2,10 @@
   "id": "ed-ing",
   "category": "FW",
   "ru": "psychology",
-  "related_rus": ["language", "mind"],
+  "related_rus": [
+    "language",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "-ed vs -ing",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I was amazed by how fast the new prototype loaded.",
         "zh": "新原型加载速度之快让我惊叹不已。"
-      }
+      },
+      "collocations": [
+        "feel relieved",
+        "get bored easily",
+        "frustrated with"
+      ]
     },
     {
       "word": "-ing (boring / frustrating / exhausting)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Chasing silent bugs for hours can be deeply frustrating.",
         "zh": "连续几小时追踪无声报错的 bug 真的非常令人抓狂。"
-      }
+      },
+      "collocations": [
+        "exhausting week",
+        "frustrating bug",
+        "fascinating talk"
+      ]
     },
     {
       "word": "exciting vs excited",
@@ -59,13 +72,28 @@
       "example": {
         "en": "It's an exciting milestone, and everyone feels genuinely excited.",
         "zh": "这是一个令人振奋的里程碑，每个人都由衷感到兴奋。"
-      }
+      },
+      "collocations": [
+        "excited about the trip",
+        "exciting news",
+        "thrilled to join"
+      ]
     }
   ],
   "links": {
-    "RU": ["mood", "stress"],
-    "SD": ["happy", "angry", "sad", "tired"],
-    "FW": ["feel-prep"],
+    "RU": [
+      "mood",
+      "stress"
+    ],
+    "SD": [
+      "happy",
+      "angry",
+      "sad",
+      "tired"
+    ],
+    "FW": [
+      "feel-prep"
+    ],
     "notes_zh": "2 秒检查法：问自己“我是接收情绪的人，还是制造情绪的源头？”——接收用 -ed，源头用 -ing！"
   },
   "toy": {

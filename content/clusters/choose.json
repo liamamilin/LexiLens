@@ -33,7 +33,12 @@
       "example": {
         "en": "The board had to weigh short-term profit against long-term trust.",
         "zh": "董事会不得不在短期利润和长期信任之间反复权衡。"
-      }
+      },
+      "collocations": [
+        "weigh the pros and cons",
+        "weigh your options",
+        "weigh heavily"
+      ]
     },
     {
       "word": "commit",
@@ -48,7 +53,12 @@
       "example": {
         "en": "The team committed to publishing every safety audit in full.",
         "zh": "团队承诺将完整公布每一份安全审计报告。"
-      }
+      },
+      "collocations": [
+        "commit to a path",
+        "long-term commitment",
+        "commit fully"
+      ]
     },
     {
       "word": "compromise",
@@ -63,7 +73,12 @@
       "example": {
         "en": "We can adjust the schedule, but we will not compromise on accuracy.",
         "zh": "我们可以调整排期，但绝不在准确性上妥协。"
-      }
+      },
+      "collocations": [
+        "reach a compromise",
+        "meet halfway",
+        "without compromising quality"
+      ]
     },
     {
       "word": "betray",
@@ -78,7 +93,12 @@
       "example": {
         "en": "Cutting that safety check would betray the trust users placed in us.",
         "zh": "砍掉那项安全检查，等于辜负并背弃用户对我们的信任。"
-      }
+      },
+      "collocations": [
+        "betray one's values",
+        "betray trust",
+        "betray a secret"
+      ]
     }
   ],
   "links": {

@@ -2,7 +2,10 @@
   "id": "protest",
   "category": "SD",
   "ru": "society",
-  "related_rus": ["governance-law", "media"],
+  "related_rus": [
+    "governance-law",
+    "media"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "protest",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Several board members objected to the sudden fee increase.",
         "zh": "几位董事会成员对突然涨价提出了反对意见。"
-      }
+      },
+      "collocations": [
+        "object to the plan",
+        "strongly object",
+        "raise an objection"
+      ]
     },
     {
       "word": "petition",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Students petitioned the city to add a protected bike lane near campus.",
         "zh": "学生们向市政府联名请愿，要求在校园附近增设受保护的自行车道。"
-      }
+      },
+      "collocations": [
+        "sign a petition",
+        "online petition",
+        "file a petition"
+      ]
     },
     {
       "word": "boycott",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Shoppers boycotted the chain until it switched to recyclable packaging.",
         "zh": "消费者联合抵制了这家连锁店，直到它改用可回收包装。"
-      }
+      },
+      "collocations": [
+        "boycott a brand",
+        "consumer boycott",
+        "call for a boycott"
+      ]
     },
     {
       "word": "march",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Thousands marched peacefully down Main Street for cleaner air.",
         "zh": "数千人为了更洁净的空气沿主街和平游行。"
-      }
+      },
+      "collocations": [
+        "peaceful march",
+        "march down the avenue",
+        "march for climate"
+      ]
     }
   ],
   "links": {
-    "RU": ["group", "neighbor"],
-    "SD": ["gather", "volunteer", "argue"],
-    "FW": ["soc-prep", "soc-who"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "group",
+      "neighbor"
+    ],
+    "SD": [
+      "gather",
+      "volunteer",
+      "argue"
+    ],
+    "FW": [
+      "soc-prep",
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "表达公共异议的四种路径：会议上口头反对叫 object to，征集签名写信叫 petition，集体拒买施压叫 boycott，走上街头声援叫 march。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "Unhappy with the fare hike, commuters decided to {verb} the plan.",
     "template_zh": "对票价上涨不满，通勤族决定对这项计划{zh_verb}。",
     "points": [
-      { "word": "object to", "past": "object to", "zh_verb": "在听证会上理性提出反对", "x": 16, "y": 22, "tier": "micro", "note_zh": "制度内口头异议：克制、理性、有理有据。", "note_en": "Calm verbal disagreement inside a meeting or hearing." },
-      { "word": "petition", "past": "petition against", "zh_verb": "征集万人签名正式请愿", "x": 28, "y": 72, "tier": "micro", "note_zh": "书面集体施压：把民意变成白纸黑字的签名清单。", "note_en": "Formal written demand backed by collected signatures." },
-      { "word": "protest", "past": "protest", "zh_verb": "公开表达抗议（通用）", "x": 54, "y": 54, "tier": "macro", "note_zh": "中心大词：涵盖发声、举牌、请愿等各种抗议方式。", "note_en": "Neutral umbrella for public opposition." },
-      { "word": "boycott", "past": "boycott", "zh_verb": "集体拒乘以示抵制", "x": 82, "y": 38, "tier": "micro", "note_zh": "用钱包投票：拒绝使用或购买来倒逼改变。", "note_en": "Organized economic refusal to buy or participate." },
-      { "word": "march", "past": "march against", "zh_verb": "走上街头游行示威", "x": 90, "y": 88, "tier": "micro", "note_zh": "最大视觉声势：集体走上公共街道表达诉求。", "note_en": "Large-scale public street demonstration." }
+      {
+        "word": "object to",
+        "past": "object to",
+        "zh_verb": "在听证会上理性提出反对",
+        "x": 16,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "制度内口头异议：克制、理性、有理有据。",
+        "note_en": "Calm verbal disagreement inside a meeting or hearing."
+      },
+      {
+        "word": "petition",
+        "past": "petition against",
+        "zh_verb": "征集万人签名正式请愿",
+        "x": 28,
+        "y": 72,
+        "tier": "micro",
+        "note_zh": "书面集体施压：把民意变成白纸黑字的签名清单。",
+        "note_en": "Formal written demand backed by collected signatures."
+      },
+      {
+        "word": "protest",
+        "past": "protest",
+        "zh_verb": "公开表达抗议（通用）",
+        "x": 54,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "中心大词：涵盖发声、举牌、请愿等各种抗议方式。",
+        "note_en": "Neutral umbrella for public opposition."
+      },
+      {
+        "word": "boycott",
+        "past": "boycott",
+        "zh_verb": "集体拒乘以示抵制",
+        "x": 82,
+        "y": 38,
+        "tier": "micro",
+        "note_zh": "用钱包投票：拒绝使用或购买来倒逼改变。",
+        "note_en": "Organized economic refusal to buy or participate."
+      },
+      {
+        "word": "march",
+        "past": "march against",
+        "zh_verb": "走上街头游行示威",
+        "x": 90,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "最大视觉声势：集体走上公共街道表达诉求。",
+        "note_en": "Large-scale public street demonstration."
+      }
     ]
   }
 }

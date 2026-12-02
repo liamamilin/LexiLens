@@ -2,7 +2,10 @@
   "id": "say-tell",
   "category": "FW",
   "ru": "language",
-  "related_rus": ["relationships", "mind"],
+  "related_rus": [
+    "relationships",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "say / tell / speak / talk",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She said that clear examples beat abstract grammar tables.",
         "zh": "她说清晰的例子胜过抽象的语法表。"
-      }
+      },
+      "collocations": [
+        "say hello to",
+        "say what you mean",
+        "hard to say"
+      ]
     },
     {
       "word": "tell (someone something)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Tell me honestly which toy made the boundary click fastest.",
         "zh": "老实告诉我，哪一个玩具让你最快悟懂了词义边界。"
-      }
+      },
+      "collocations": [
+        "tell the truth",
+        "tell me about it",
+        "tell a story"
+      ]
     },
     {
       "word": "speak / talk (language vs chat)",
@@ -59,13 +72,29 @@
       "example": {
         "en": "He speaks three languages and loves talking about etymology over lunch.",
         "zh": "他会说三门语言，特别喜欢在午饭时聊词源学。"
-      }
+      },
+      "collocations": [
+        "speak fluent Spanish",
+        "talk it over",
+        "speak up"
+      ]
     }
   ],
   "links": {
-    "RU": ["word", "tone", "story"],
-    "SD": ["explain", "speak", "ask"],
-    "FW": ["lang-quote", "rel-prep"],
+    "RU": [
+      "word",
+      "tone",
+      "story"
+    ],
+    "SD": [
+      "explain",
+      "speak",
+      "ask"
+    ],
+    "FW": [
+      "lang-quote",
+      "rel-prep"
+    ],
     "notes_zh": "2 秒防错铁律：跟“内容”用 say，跟“人”用 tell，跟“语言/发言”用 speak，跟“双向聊天”用 talk！"
   },
   "toy": {

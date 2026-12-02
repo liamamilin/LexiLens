@@ -2,7 +2,10 @@
   "id": "create",
   "category": "SD",
   "ru": "culture-arts",
-  "related_rus": ["mind", "technology"],
+  "related_rus": [
+    "mind",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "create",
@@ -29,7 +32,12 @@
       "example": {
         "en": "He composed the entire film score using only cello and piano.",
         "zh": "他只用大提琴和钢琴就谱完了整部电影的配乐。"
-      }
+      },
+      "collocations": [
+        "compose a melody",
+        "compose an email",
+        "stay composed"
+      ]
     },
     {
       "word": "craft",
@@ -44,7 +52,12 @@
       "example": {
         "en": "It took her two winters to craft the wooden violin by hand.",
         "zh": "她花了两个冬天才手工打磨出这把木质小提琴。"
-      }
+      },
+      "collocations": [
+        "craft a story",
+        "hand-crafted",
+        "hone your craft"
+      ]
     },
     {
       "word": "improvise",
@@ -59,7 +72,12 @@
       "example": {
         "en": "When the mic cut out, the pianist improvised an acoustic solo.",
         "zh": "麦克风突然断音时，钢琴手立刻即兴接了一段原声独奏。"
-      }
+      },
+      "collocations": [
+        "improvise on stage",
+        "improvise a recipe",
+        "improvise a fix"
+      ]
     },
     {
       "word": "imitate",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Young painters often imitate their mentors before finding their own voice.",
         "zh": "年轻画家在找到自己的风格前，常常先临摹导师的画风。"
-      }
+      },
+      "collocations": [
+        "imitate an accent",
+        "imitate a style",
+        "flattering imitation"
+      ]
     }
   ],
   "links": {
-    "RU": ["art", "music", "movie"],
-    "SD": ["play", "review", "edit"],
-    "FW": ["genre-style"],
-    "Others": ["encore"],
+    "RU": [
+      "art",
+      "music",
+      "movie"
+    ],
+    "SD": [
+      "play",
+      "review",
+      "edit"
+    ],
+    "FW": [
+      "genre-style"
+    ],
+    "Others": [
+      "encore"
+    ],
     "notes_zh": "同样是“做作品”：临摹借鉴叫 imitate，现场零稿飙灵感叫 improvise，严谨谱曲构图叫 compose，慢工匠心打磨叫 craft。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "For the spring showcase, the artist chose to {verb} a brand-new piece.",
     "template_zh": "为了春季展演，艺术家决定{zh_verb}这件作品。",
     "points": [
-      { "word": "imitate", "past": "imitate", "zh_verb": "模仿大师风格来致敬", "x": 16, "y": 54, "tier": "micro", "note_zh": "以现有范本为蓝本，原创度最低。", "note_en": "Models closely after an existing style or master." },
-      { "word": "improvise", "past": "improvise", "zh_verb": "完全不打草稿地即兴创作", "x": 76, "y": 16, "tier": "micro", "note_zh": "高原创、零预设，全靠当场灵感爆发。", "note_en": "Purely spontaneous invention on the spot." },
-      { "word": "create", "past": "create", "zh_verb": "创作出（通用）", "x": 52, "y": 48, "tier": "macro", "note_zh": "中心基准：不说明是即兴还是慢工打磨。", "note_en": "Neutral default for making anything new." },
-      { "word": "compose", "past": "compose", "zh_verb": "严谨谱曲并编排结构", "x": 86, "y": 78, "tier": "micro", "note_zh": "讲究章法与结构编排（尤指音乐与文字）。", "note_en": "Structured, deliberate arrangement of notes or elements." },
-      { "word": "craft", "past": "craft", "zh_verb": "一针一线地精雕细琢", "x": 68, "y": 88, "tier": "micro", "note_zh": "极高打磨度：倾注时间与手艺质感。", "note_en": "Slow, skillful shaping with artisan attention to detail." }
+      {
+        "word": "imitate",
+        "past": "imitate",
+        "zh_verb": "模仿大师风格来致敬",
+        "x": 16,
+        "y": 54,
+        "tier": "micro",
+        "note_zh": "以现有范本为蓝本，原创度最低。",
+        "note_en": "Models closely after an existing style or master."
+      },
+      {
+        "word": "improvise",
+        "past": "improvise",
+        "zh_verb": "完全不打草稿地即兴创作",
+        "x": 76,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "高原创、零预设，全靠当场灵感爆发。",
+        "note_en": "Purely spontaneous invention on the spot."
+      },
+      {
+        "word": "create",
+        "past": "create",
+        "zh_verb": "创作出（通用）",
+        "x": 52,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "中心基准：不说明是即兴还是慢工打磨。",
+        "note_en": "Neutral default for making anything new."
+      },
+      {
+        "word": "compose",
+        "past": "compose",
+        "zh_verb": "严谨谱曲并编排结构",
+        "x": 86,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "讲究章法与结构编排（尤指音乐与文字）。",
+        "note_en": "Structured, deliberate arrangement of notes or elements."
+      },
+      {
+        "word": "craft",
+        "past": "craft",
+        "zh_verb": "一针一线地精雕细琢",
+        "x": 68,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "极高打磨度：倾注时间与手艺质感。",
+        "note_en": "Slow, skillful shaping with artisan attention to detail."
+      }
     ]
   }
 }

@@ -165,6 +165,15 @@
         "feedback_ok_zh": "太准了！焦距缩过头看不见全局，就是 tunnel vision。",
         "feedback_ok_en": "Spot on! Narrow fixation that misses the big picture is 'tunnel vision'.",
         "feedback_miss_zh": "往最窄、带警示意味的那一档拉一拉。"
+      },
+      {
+        "scenario_zh": "场景 2：做一道高难度算法题时，你要高度凝神、全神贯注（deep ___），不受周围嘈杂打扰。",
+        "scenario_en": "Scenario 2: Deep, sustained mental effort required to solve a tough problem without distractions.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！concentration 强调持续且吃劲的深度凝神。",
+        "feedback_ok_en": "Spot on! 'Concentration' captures sustained mental immersion.",
+        "feedback_miss_zh": "调到 2 档，找比 focus 更深、但还没到偏执过窄的词。",
+        "feedback_miss_en": "Try level 2 for deep, sustained focus without tunnel vision."
       }
     ]
   }

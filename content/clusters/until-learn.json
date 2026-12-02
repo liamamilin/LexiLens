@@ -2,7 +2,10 @@
   "id": "until-learn",
   "category": "FW",
   "ru": "learning",
-  "related_rus": ["mind", "work"],
+  "related_rus": [
+    "mind",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "before / until / once",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Nail pronunciation before worrying about rare formal idioms.",
         "zh": "先咬准基础发音，再去操心生僻的正式习语。"
-      }
+      },
+      "collocations": [
+        "before sunrise",
+        "check before sending",
+        "never seen before"
+      ]
     },
     {
       "word": "until",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Keep drilling the blind test until you hit five in a row.",
         "zh": "继续刷盲测，直到连续答对五题为止。"
-      }
+      },
+      "collocations": [
+        "stay until the end",
+        "wait until it cools",
+        "not until Friday"
+      ]
     },
     {
       "word": "once",
@@ -59,13 +72,29 @@
       "example": {
         "en": "Once the core pattern clicks, new words slot in effortlessly.",
         "zh": "一旦核心规律通了，新词就会毫不费力地自动归位。"
-      }
+      },
+      "collocations": [
+        "once you try it",
+        "once a week",
+        "once it's ready"
+      ]
     }
   ],
   "links": {
-    "RU": ["skill", "method", "focus"],
-    "SD": ["learn", "practice", "understand"],
-    "FW": ["learn-prep", "if"],
+    "RU": [
+      "skill",
+      "method",
+      "focus"
+    ],
+    "SD": [
+      "learn",
+      "practice",
+      "understand"
+    ],
+    "FW": [
+      "learn-prep",
+      "if"
+    ],
     "notes_zh": "学习闭环的三步节奏：before（先打底）→ until（练到门槛）→ once（一旦打通即解锁）。"
   },
   "toy": {

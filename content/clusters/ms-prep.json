@@ -32,7 +32,12 @@
       "example": {
         "en": "Morning light passes straight through clean quartz windows without distortion.",
         "zh": "晨光毫无扭曲地笔直穿过洁净的石英玻璃窗。"
-      }
+      },
+      "collocations": [
+        "walk through the tunnel",
+        "see through the glass",
+        "go through customs"
+      ]
     },
     {
       "word": "beyond",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Snowy peaks rise faintly beyond the coastal fog bank.",
         "zh": "沿海雾带更远处隐约耸立着雪峰。"
-      }
+      },
+      "collocations": [
+        "beyond the horizon",
+        "beyond expectations",
+        "above and beyond"
+      ]
     },
     {
       "word": "toward / throughout",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Cedar warmth spreads throughout the cabin as evening cools toward midnight.",
         "zh": "随着夜色向午夜渐凉，雪松木的暖意弥漫了整间木屋。"
-      }
+      },
+      "collocations": [
+        "head toward the exit",
+        "throughout the year",
+        "throughout the city"
+      ]
     }
   ],
   "links": {

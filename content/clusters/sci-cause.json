@@ -32,7 +32,12 @@
       "example": {
         "en": "Ice cream sales correlate with sunburns because hot weather drives both.",
         "zh": "冰淇淋销量与晒伤率呈正相关，因为炎热天气同时推高了两者。"
-      }
+      },
+      "collocations": [
+        "strongly correlate with",
+        "positively correlated",
+        "correlation vs causation"
+      ]
     },
     {
       "word": "lead to",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Skipping sleep for a week can easily lead to slower reaction times.",
         "zh": "连续一周睡眠不足很容易导致反应速度变慢。"
-      }
+      },
+      "collocations": [
+        "lead to burnout",
+        "lead to better sleep",
+        "lead to breakthroughs"
+      ]
     },
     {
       "word": "rule out",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Blood tests quickly ruled out bacterial infection as the cause of her fever.",
         "zh": "验血很快排除了细菌感染作为她发烧原因的可能。"
-      }
+      },
+      "collocations": [
+        "rule out a bug",
+        "can't rule it out",
+        "rule out allergies"
+      ]
     }
   ],
   "links": {

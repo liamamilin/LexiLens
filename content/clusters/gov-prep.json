@@ -32,7 +32,12 @@
       "example": {
         "en": "Under the new consumer law, refunds must arrive within seven days.",
         "zh": "根据新的消费者保护法，退款必须在七天内到账。"
-      }
+      },
+      "collocations": [
+        "under new regulations",
+        "under review",
+        "under pressure"
+      ]
     },
     {
       "word": "against",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Accepting expensive gifts from vendors is strictly against company policy.",
         "zh": "收受供应商的贵重礼物严重违反公司政策。"
-      }
+      },
+      "collocations": [
+        "against the law",
+        "vote against",
+        "rule against"
+      ]
     },
     {
       "word": "by",
@@ -62,7 +72,12 @@
       "example": {
         "en": "All commercial kitchens are required by law to post hygiene grades.",
         "zh": "所有商用厨房依法都必须张贴卫生等级牌。"
-      }
+      },
+      "collocations": [
+        "governed by rules",
+        "approved by the board",
+        "by law"
+      ]
     }
   ],
   "links": {

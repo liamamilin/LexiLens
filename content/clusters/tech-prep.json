@@ -32,7 +32,12 @@
       "example": {
         "en": "The lightweight app runs smoothly on five-year-old phones.",
         "zh": "这款轻量级应用在五年前的旧手机上依然运行流畅。"
-      }
+      },
+      "collocations": [
+        "on your phone",
+        "on the homepage",
+        "on Wi-Fi"
+      ]
     },
     {
       "word": "in (the cloud / code / settings)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "You can toggle dark mode right in the display settings menu.",
         "zh": "你可以直接在显示设置菜单里切换深色模式。"
-      }
+      },
+      "collocations": [
+        "stored in the cloud",
+        "in settings",
+        "in the codebase"
+      ]
     },
     {
       "word": "via / through",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Speakers pair via Bluetooth in seconds, or charge through a single USB-C cable.",
         "zh": "音箱几秒就能通过蓝牙配对，或者经由一根 USB-C 线充电。"
-      }
+      },
+      "collocations": [
+        "via email",
+        "pay via Apple Pay",
+        "through the API"
+      ]
     }
   ],
   "links": {

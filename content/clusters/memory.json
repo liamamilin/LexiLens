@@ -2,7 +2,10 @@
   "id": "memory",
   "category": "RU",
   "ru": "mind",
-  "related_rus": ["psychology", "history"],
+  "related_rus": [
+    "psychology",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "memory",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I recognize her face, though I can't quite recall her last name.",
         "zh": "我认得她的脸，但一时想不起她姓什么了。"
-      }
+      },
+      "collocations": [
+        "vividly recall",
+        "hard to recall",
+        "product recall"
+      ]
     },
     {
       "word": "nostalgia",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Hearing that old song filled the room with quiet nostalgia.",
         "zh": "听到那首老歌，房间里顿时弥漫起静静的怀旧气息。"
-      }
+      },
+      "collocations": [
+        "wave of nostalgia",
+        "childhood nostalgia",
+        "pure nostalgia"
+      ]
     },
     {
       "word": "blackout",
@@ -59,14 +72,29 @@
       "example": {
         "en": "He had a brief memory blackout right after the bike crash.",
         "zh": "骑车摔倒后，他出现了一段短暂的记忆断片。"
-      }
+      },
+      "collocations": [
+        "memory blackout",
+        "power blackout",
+        "media blackout"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "focus"],
-    "SD": ["think", "forget"],
-    "FW": ["why-mind"],
-    "Others": ["i-think"],
+    "RU": [
+      "thought",
+      "focus"
+    ],
+    "SD": [
+      "think",
+      "forget"
+    ],
+    "FW": [
+      "why-mind"
+    ],
+    "Others": [
+      "i-think"
+    ],
     "notes_zh": "和 thought、forget 强联动：按「主动提取还是被动情绪」放大看，recall（精准调取）和 nostalgia（滤镜怀旧）的差别一目了然。"
   },
   "toy": {

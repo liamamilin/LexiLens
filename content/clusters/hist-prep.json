@@ -32,7 +32,12 @@
       "example": {
         "en": "Public streetlamps powered by gas appeared in London in the early 1800s.",
         "zh": "由煤气驱动的公共路灯于十九世纪初出现在伦敦。"
-      }
+      },
+      "collocations": [
+        "in the 1990s",
+        "in the 21st century",
+        "in 1969"
+      ]
     },
     {
       "word": "during",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Paper money circulated widely during the Song Dynasty.",
         "zh": "纸币在宋代期间得到了广泛流通。"
-      }
+      },
+      "collocations": [
+        "during the Renaissance",
+        "during the winter",
+        "during the flight"
+      ]
     },
     {
       "word": "by vs. since",
@@ -62,7 +72,12 @@
       "example": {
         "en": "By 1970 most homes had radios, and the station has broadcast nonstop since 1925.",
         "zh": "到 1970 年大多数家庭都有了收音机，而这家电台自 1925 年起就一直不间断广播至今。"
-      }
+      },
+      "collocations": [
+        "by 2030",
+        "since the 1980s",
+        "by the end of the century"
+      ]
     }
   ],
   "links": {

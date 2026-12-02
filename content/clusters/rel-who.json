@@ -2,7 +2,10 @@
   "id": "rel-who",
   "category": "FW",
   "ru": "relationships",
-  "related_rus": ["language", "work"],
+  "related_rus": [
+    "language",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "who / whose / whom",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I bumped into a designer who builds interactive learning games.",
         "zh": "我偶遇了一位专门做交互式学习游戏的设计师。"
-      }
+      },
+      "collocations": [
+        "the person who called",
+        "anyone who wants",
+        "friends who live nearby"
+      ]
     },
     {
       "word": "whose",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Find mentors whose work you admire and whose values match yours.",
         "zh": "去寻找那些作品让你钦佩、且价值观与你契合的导师。"
-      }
+      },
+      "collocations": [
+        "whose idea was it?",
+        "a designer whose work",
+        "the café whose patio"
+      ]
     },
     {
       "word": "whom",
@@ -59,13 +72,27 @@
       "example": {
         "en": "She is the colleague with whom I built the entire first prototype.",
         "zh": "她就是和我一起搭出整个第一版原型的同事。"
-      }
+      },
+      "collocations": [
+        "to whom it may concern",
+        "the colleague with whom",
+        "for whom"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "trust"],
-    "SD": ["support", "meet"],
-    "FW": ["rel-prep", "but"],
+    "RU": [
+      "friend",
+      "trust"
+    ],
+    "SD": [
+      "support",
+      "meet"
+    ],
+    "FW": [
+      "rel-prep",
+      "but"
+    ],
     "notes_zh": "一句话记住人物定语从句：日常开口一律用 who，要说“他的某个特质/作品”用 whose，介词提前配正式书面才用 with whom。"
   },
   "toy": {

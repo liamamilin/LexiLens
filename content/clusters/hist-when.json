@@ -32,7 +32,12 @@
       "example": {
         "en": "Ancient astronomers mapped star movements without a single glass lens.",
         "zh": "古代天文学家在没有任何玻璃透镜的情况下绘制出了星象运行图。"
-      }
+      },
+      "collocations": [
+        "ancient Rome",
+        "ancient ruins",
+        "ancient trade routes"
+      ]
     },
     {
       "word": "medieval",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Stone walls still circle the narrow lanes of the medieval town.",
         "zh": "石砌城墙至今仍环绕着这座中世纪小镇的狭窄巷道。"
-      }
+      },
+      "collocations": [
+        "medieval castle",
+        "medieval town",
+        "medieval manuscripts"
+      ]
     },
     {
       "word": "contemporary",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Contemporary designers often blend recycled plastics with traditional weaving.",
         "zh": "当代设计师常常把再生塑料与传统编织工艺结合起来。"
-      }
+      },
+      "collocations": [
+        "contemporary art",
+        "contemporary design",
+        "contemporary cinema"
+      ]
     }
   ],
   "links": {

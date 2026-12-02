@@ -164,6 +164,15 @@
         "feedback_ok_zh": "精准！clench one's jaw 是英文里刻画克制与紧绷感的王牌特写。",
         "feedback_ok_en": "Spot on! 'Clenched his jaw' nails silent tension.",
         "feedback_miss_zh": "再拉近一点：想想人在强忍怒气时，脸上哪块骨头会死死咬紧？"
+      },
+      {
+        "scenario_zh": "场景 2：看到一道棘手的数学题，他微微皱起了“眉头”（furrowed ___）——选哪个部位词？",
+        "scenario_en": "Scenario 2: Puzzled by a tricky riddle, he furrowed the area just above his eyes.",
+        "target_level": 2,
+        "feedback_ok_zh": "传神！furrow one's brow（紧锁眉头）是最地道的神态描写。",
+        "feedback_ok_en": "Vivid! 'Furrow one's brow' is the classic native expression.",
+        "feedback_miss_zh": "调到 2 档，找专门描写思考或疑惑的“眉宇”。",
+        "feedback_miss_en": "Slide to level 2 for the forehead/eyebrow area."
       }
     ]
   }

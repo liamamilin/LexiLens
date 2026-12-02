@@ -32,7 +32,12 @@
       "example": {
         "en": "The two studios are reportedly discussing a joint project.",
         "zh": "据报道，两家工作室正在商谈一个联合项目。"
-      }
+      },
+      "collocations": [
+        "reportedly signed",
+        "reportedly planning",
+        "was reportedly seen"
+      ]
     },
     {
       "word": "allegedly",
@@ -47,7 +52,12 @@
       "example": {
         "en": "He allegedly shared confidential files with a competitor.",
         "zh": "他涉嫌向竞争对手泄露机密文件。"
-      }
+      },
+      "collocations": [
+        "allegedly involved",
+        "allegedly leaked",
+        "allegedly violated"
+      ]
     },
     {
       "word": "off the record",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Off the record, most insiders expect the deal to close next month.",
         "zh": "私下不作记录地说，大多数圈内人预计这笔交易下个月就能敲定。"
-      }
+      },
+      "collocations": [
+        "strictly off the record",
+        "speak off the record",
+        "on the record"
+      ]
     }
   ],
   "links": {

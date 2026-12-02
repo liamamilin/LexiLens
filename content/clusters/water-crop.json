@@ -32,7 +32,12 @@
       "example": {
         "en": "Lightly sprinkle the seed tray with a mist bottle twice a day.",
         "zh": "每天用喷雾瓶给育苗盘轻轻洒两次水。"
-      }
+      },
+      "collocations": [
+        "sprinkle with herbs",
+        "light sprinkle",
+        "sprinkle water on"
+      ]
     },
     {
       "word": "irrigate",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Drip lines irrigate the vineyard roots while cutting water waste by half.",
         "zh": "滴灌管线精准灌溉葡萄园根系，同时把水资源浪费减少了一半。"
-      }
+      },
+      "collocations": [
+        "irrigate farmland",
+        "drip irrigation",
+        "irrigate crops"
+      ]
     },
     {
       "word": "flood",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Heavy autumn rain flooded the low-lying cabbage fields overnight.",
         "zh": "秋夜一场暴雨一夜之间淹没了低洼的白菜田。"
-      }
+      },
+      "collocations": [
+        "flood the fields",
+        "flooded with emails",
+        "flash flood"
+      ]
     }
   ],
   "links": {

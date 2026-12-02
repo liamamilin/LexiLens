@@ -32,7 +32,12 @@
       "example": {
         "en": "She worked for a nonprofit before starting her own consultancy.",
         "zh": "在创办自己的咨询公司前，她在一家非营利机构任职。"
-      }
+      },
+      "collocations": [
+        "work for a startup",
+        "work for yourself",
+        "works for me"
+      ]
     },
     {
       "word": "work on",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Right now our squad is working on cutting page load time in half.",
         "zh": "我们小组目前正在全力把页面加载时间砍半。"
-      }
+      },
+      "collocations": [
+        "work on a feature",
+        "work on my accent",
+        "work on the deck"
+      ]
     },
     {
       "word": "work in",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Both of my parents work in public education.",
         "zh": "我父母都在公立教育系统工作。"
-      }
+      },
+      "collocations": [
+        "work in healthcare",
+        "work in design",
+        "work in Tokyo"
+      ]
     }
   ],
   "links": {

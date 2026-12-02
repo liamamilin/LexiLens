@@ -32,7 +32,12 @@
       "example": {
         "en": "Applicants may submit their portfolios in either English or Spanish.",
         "zh": "申请人可以选择用英文或西班牙文提交作品集。"
-      }
+      },
+      "collocations": [
+        "may I ask?",
+        "you may proceed",
+        "may apply"
+      ]
     },
     {
       "word": "shall (binding duty)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The landlord shall return the security deposit within fourteen days.",
         "zh": "房东必须在十四天内退还押金。"
-      }
+      },
+      "collocations": [
+        "shall comply with",
+        "the tenant shall",
+        "shall take effect"
+      ]
     },
     {
       "word": "must not vs. don't have to",
@@ -62,7 +72,12 @@
       "example": {
         "en": "You don't have to print the ticket, but you must not share your QR code.",
         "zh": "你不必打印门票，但严禁把二维码分享给他人。"
-      }
+      },
+      "collocations": [
+        "must not enter",
+        "don't have to rush",
+        "no need to worry"
+      ]
     }
   ],
   "links": {

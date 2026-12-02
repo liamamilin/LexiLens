@@ -2,7 +2,10 @@
   "id": "decide",
   "category": "SD",
   "ru": "mind",
-  "related_rus": ["work", "values"],
+  "related_rus": [
+    "work",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "decide",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She hesitated for a beat before hitting the publish button.",
         "zh": "按下发布键前，她犹豫了半拍。"
-      }
+      },
+      "collocations": [
+        "hesitate for a second",
+        "don't hesitate to ask",
+        "without hesitation"
+      ]
     },
     {
       "word": "lean toward",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Right now I'm leaning toward the simpler two-tab layout.",
         "zh": "目前我更倾向于更简洁的双标签布局。"
-      }
+      },
+      "collocations": [
+        "lean toward option A",
+        "leaning toward staying",
+        "lean toward simplicity"
+      ]
     },
     {
       "word": "settle on",
@@ -59,7 +72,12 @@
       "example": {
         "en": "After testing six names, we finally settled on LexiLens.",
         "zh": "试了六个名字后，我们最终敲定了 LexiLens。"
-      }
+      },
+      "collocations": [
+        "settle on a date",
+        "settle on a name",
+        "finally settled on"
+      ]
     },
     {
       "word": "commit",
@@ -74,14 +92,29 @@
       "example": {
         "en": "Once we commit to a clean architecture, adding content stays effortless.",
         "zh": "一旦坚定投入把干净架构搭好，后续加内容就毫不费力。"
-      }
+      },
+      "collocations": [
+        "commit to a goal",
+        "fully committed",
+        "commit changes"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "focus"],
-    "SD": ["think", "know"],
-    "FW": ["though-mind"],
-    "Others": ["i-think"],
+    "RU": [
+      "thought",
+      "focus"
+    ],
+    "SD": [
+      "think",
+      "know"
+    ],
+    "FW": [
+      "though-mind"
+    ],
+    "Others": [
+      "i-think"
+    ],
     "notes_zh": "从迟疑到拍板的完整心智光谱：hesitate（犹豫）→ lean toward（倾向）→ decide（决定）→ settle on（权衡敲定）→ commit（全力押注）。"
   },
   "toy": {
@@ -97,11 +130,56 @@
     "template_en": "After weighing the trade-offs, she decided to {verb} Option B.",
     "template_zh": "权衡利弊后，她对 B 方案{zh_verb}。",
     "points": [
-      { "word": "hesitate", "past": "hesitate over", "zh_verb": "迟疑了一下、拿不定主意", "x": 14, "y": 24, "tier": "micro", "note_zh": "还没迈出一步，停在门外反复观望。", "note_en": "Pausing nervously before choosing." },
-      { "word": "lean toward", "past": "lean toward", "zh_verb": "初步倾向于选择", "x": 36, "y": 32, "tier": "micro", "note_zh": "已有明显偏好，但故意留出讨论修改空间。", "note_en": "Favoring one path while staying open." },
-      { "word": "decide", "past": "choose and decide on", "zh_verb": "做出了决定", "x": 58, "y": 54, "tier": "macro", "note_zh": "原点大词：明确选边，干脆中性。", "note_en": "Neutral macro anchor for choosing." },
-      { "word": "settle on", "past": "settle on", "zh_verb": "兜兜转转后最终敲定了", "x": 82, "y": 28, "tier": "micro", "note_zh": "从一堆备选里收尾定案，常带轻松落地感。", "note_en": "Landing on a final pick after comparing many." },
-      { "word": "commit", "past": "commit fully to", "zh_verb": "破釜沉舟全力投入了", "x": 92, "y": 88, "tier": "micro", "note_zh": "决心与责任双拉满，选定即不再回头。", "note_en": "Full, irreversible dedication to the path." }
+      {
+        "word": "hesitate",
+        "past": "hesitate over",
+        "zh_verb": "迟疑了一下、拿不定主意",
+        "x": 14,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "还没迈出一步，停在门外反复观望。",
+        "note_en": "Pausing nervously before choosing."
+      },
+      {
+        "word": "lean toward",
+        "past": "lean toward",
+        "zh_verb": "初步倾向于选择",
+        "x": 36,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "已有明显偏好，但故意留出讨论修改空间。",
+        "note_en": "Favoring one path while staying open."
+      },
+      {
+        "word": "decide",
+        "past": "choose and decide on",
+        "zh_verb": "做出了决定",
+        "x": 58,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "原点大词：明确选边，干脆中性。",
+        "note_en": "Neutral macro anchor for choosing."
+      },
+      {
+        "word": "settle on",
+        "past": "settle on",
+        "zh_verb": "兜兜转转后最终敲定了",
+        "x": 82,
+        "y": 28,
+        "tier": "micro",
+        "note_zh": "从一堆备选里收尾定案，常带轻松落地感。",
+        "note_en": "Landing on a final pick after comparing many."
+      },
+      {
+        "word": "commit",
+        "past": "commit fully to",
+        "zh_verb": "破釜沉舟全力投入了",
+        "x": 92,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "决心与责任双拉满，选定即不再回头。",
+        "note_en": "Full, irreversible dedication to the path."
+      }
     ]
   }
 }

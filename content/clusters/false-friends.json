@@ -1,0 +1,181 @@
+{
+  "id": "false-friends",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": [
+    "language",
+    "work",
+    "relationships"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "false friends",
+    "phonetic": "/fɔːls frendz/",
+    "zh": "望文生义“假朋友”（大词 · 语义避坑锚点）",
+    "en_gloss": "Familiar-looking English words whose real native meaning surprises learners who translate literally.",
+    "zh_gloss": "最容易“以为自己早认识、结果一用就跑偏”的四个高频词：actually（其实而非目前）、eventually（最终而非偶然）、convenient（方便某事而非方便某人）、sympathetic（有同理心而非仅仅可怜）。",
+    "example": {
+      "en": "It took three tries, but we eventually figured out a convenient time to meet.",
+      "zh": "试了三次，我们最终还是找出了一个大家都方便的碰面时间。"
+    }
+  },
+  "micros": [
+    {
+      "word": "actually",
+      "phonetic": "/ˈæktʃuəli/",
+      "level": 1,
+      "zh": "其实 / 事实上（温和纠正预期）",
+      "tag": "≠ 目前（currently）",
+      "en_gloss": "Means 'in fact / contrary to what you might think' — NOT 'at the moment'.",
+      "zh_gloss": "用来温和纠正误解或引出意外事实；想说“目前/眼下”必须用 currently 或 right now，别用 actually。",
+      "collocations": [
+        "actually, I think...",
+        "not actually true",
+        "actually quite easy"
+      ],
+      "when_to_use": "礼貌纠正对方以为的事实、分享意想不到的好体验。",
+      "when_awkward": "把“我目前住在上海”错说成 I actually live in Shanghai（除非你在纠正别人以为你住北京）。",
+      "example": {
+        "en": "I thought the hike would be brutal, but it was actually pretty enjoyable.",
+        "zh": "我原以为这趟徒步会很折磨，结果其实挺惬意的。"
+      }
+    },
+    {
+      "word": "eventually",
+      "phonetic": "/ɪˈventʃuəli/",
+      "level": 2,
+      "zh": "最终 / 历经波折终于（结果）",
+      "tag": "≠ 偶然/可能（possibly）",
+      "en_gloss": "Means 'in the end, after a long wait or effort' — NOT 'maybe' or 'by chance'.",
+      "zh_gloss": "自带“等了很久、折腾了好几轮终于成了”的时间跨度；不要拿它当“可能/或许”用。",
+      "collocations": [
+        "eventually worked out",
+        "eventually settled",
+        "will eventually happen"
+      ],
+      "when_to_use": "讲述历经周折最终成功、长期坚持终见回报。",
+      "when_awkward": "把“我们也许明天见”说成 We will eventually meet tomorrow。",
+      "example": {
+        "en": "After six months of testing, the team eventually shipped a rock-solid release.",
+        "zh": "经过六个月的测试，团队最终发布了一个稳如磐石的版本。"
+      }
+    },
+    {
+      "word": "convenient",
+      "phonetic": "/kənˈviːniənt/",
+      "level": 1,
+      "zh": "便利的（主语只能是“事/时间/地点”）",
+      "tag": "主语不能是人！",
+      "en_gloss": "Describes a time, place, or tool that saves effort — NEVER use a person as the subject ('I am convenient' is wrong).",
+      "zh_gloss": "中式英语头号高频坑！千万别说 If you are convenient，必须以“时间/方式”做主语：If it's convenient for you / whenever works for you。",
+      "collocations": [
+        "if it's convenient for you",
+        "convenient location",
+        "convenient time"
+      ],
+      "when_to_use": "夸酒店位置方便、约时间问“这个点对你方便吗”。",
+      "when_awkward": "说成 Are you convenient tomorrow?（应改为 Are you free / Does tomorrow work for you?）。",
+      "example": {
+        "en": "Would Thursday afternoon be convenient for a quick call?",
+        "zh": "周四下午方便快速通个电话吗？"
+      }
+    },
+    {
+      "word": "sympathetic",
+      "phonetic": "/ˌsɪmpəˈθetɪk/",
+      "level": 2,
+      "zh": "体谅的 / 有同理心的（理解处境）",
+      "tag": "≠ 单纯和蔼/可怜",
+      "en_gloss": "Showing genuine understanding and support for someone going through a hard time.",
+      "zh_gloss": "既表示对别人困境感同身受（sympathetic ear 愿意倾听的人），也表示在立场上“体谅并支持”。",
+      "collocations": [
+        "sympathetic ear",
+        "sympathetic to",
+        "deeply sympathetic"
+      ],
+      "when_to_use": "形容老板体谅员工难处、朋友耐心倾听安慰。",
+      "when_awkward": "用来夸一个陌生人“长相随和可爱”（那要用 friendly / approachable）。",
+      "example": {
+        "en": "My manager was very sympathetic when my flight got canceled.",
+        "zh": "我航班取消时，主管非常体谅我的处境。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "word",
+      "thought"
+    ],
+    "SD": [
+      "sensible-sensitive",
+      "affect-effect",
+      "explain"
+    ],
+    "FW": [
+      "still-yet-already"
+    ],
+    "Others": [
+      "honest-hedging"
+    ],
+    "notes_zh": "四大高频假朋友排雷：actually 是“其实”，eventually 是“最终”，convenient 主语只能是事/时间，sympathetic 是“体谅共情”。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「假朋友排雷开关」，对比一眼看错的直译与母语者真正的用法。",
+    "prompt_en": "Flip classic false friends to lock in their true native meaning and grammar.",
+    "scenarios": [
+      {
+        "ru": "约时间与交代现状",
+        "ru_zh": "避开 convenient 做人主语与 actually 混用",
+        "clause_a_en": "Quick update on our Friday meetup:",
+        "clause_a_zh": "同步一下周五碰面的情况：",
+        "switches": [
+          {
+            "word": "convenient",
+            "zh_word": "convenient（时间/地点方便）",
+            "tag": "物做主语",
+            "clause_b_en": "Is 4 p.m. convenient for you, or should we push it to 5?",
+            "clause_b_zh": "下午四点对你方便吗，还是推到五点？",
+            "insight_zh": "永远用时间或地点做 convenient 的主语，绝不说 Are you convenient。",
+            "insight_en": "Always pair 'convenient' with a time, place, or option — never a person."
+          },
+          {
+            "word": "actually",
+            "zh_word": "actually（其实/意外纠正）",
+            "tag": "温和纠偏",
+            "clause_b_en": "Actually, the café moved one block north last month.",
+            "clause_b_zh": "其实，那家咖啡馆上个月往北搬了一个街区。",
+            "insight_zh": "actually 用来引出对方不知道的真实情况。",
+            "insight_en": "'Actually' gently updates a listener's assumption with the real fact."
+          }
+        ]
+      },
+      {
+        "ru": "复盘难题与人际支持",
+        "ru_zh": "区分历经周折的 eventually 与体谅的 sympathetic",
+        "clause_a_en": "Launching the first version wasn't smooth,",
+        "clause_a_zh": "发第一版的过程并不顺利，",
+        "switches": [
+          {
+            "word": "eventually",
+            "zh_word": "eventually（历经波折最终）",
+            "tag": "水到渠成",
+            "clause_b_en": "but we eventually fixed every bug and hit our goal.",
+            "clause_b_zh": "但我们最终修掉了所有问题，达成了目标。",
+            "insight_zh": "强调经过等待或努力后“终于”达成。",
+            "insight_en": "Signals a hard-won outcome after time and effort."
+          },
+          {
+            "word": "sympathetic",
+            "zh_word": "sympathetic（体谅理解）",
+            "tag": "温暖支持",
+            "clause_b_en": "and our early users were surprisingly sympathetic about the delay.",
+            "clause_b_zh": "而且早期用户对延期出乎意料地体谅。",
+            "insight_zh": "表示理解难处、不苛责，充满同理心。",
+            "insight_en": "Shows genuine understanding and support during a setback."
+          }
+        ]
+      }
+    ]
+  }
+}

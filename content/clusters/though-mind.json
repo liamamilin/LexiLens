@@ -2,7 +2,10 @@
   "id": "though-mind",
   "category": "FW",
   "ru": "mind",
-  "related_rus": ["values", "work"],
+  "related_rus": [
+    "values",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "although / despite / even if",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Although he felt nervous at first, his presentation went smoothly.",
         "zh": "尽管一开始他很紧张，演讲进行得却非常顺利。"
-      }
+      },
+      "collocations": [
+        "although it rained",
+        "even though",
+        "although small"
+      ]
     },
     {
       "word": "despite",
@@ -44,7 +52,12 @@
       "example": {
         "en": "She stayed remarkably calm despite the noisy crowd.",
         "zh": "尽管人群喧闹，她依然保持着惊人的镇定。"
-      }
+      },
+      "collocations": [
+        "despite the delay",
+        "despite the odds",
+        "in spite of"
+      ]
     },
     {
       "word": "even if",
@@ -59,13 +72,28 @@
       "example": {
         "en": "Keep the architecture simple even if the team grows to fifty people.",
         "zh": "哪怕以后团队扩到五十人，也要把架构保持简洁。"
-      }
+      },
+      "collocations": [
+        "even if it rains",
+        "even if we're late",
+        "even if it takes longer"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "focus"],
-    "SD": ["decide", "think"],
-    "FW": ["why-mind", "but", "if"],
+    "RU": [
+      "thought",
+      "focus"
+    ],
+    "SD": [
+      "decide",
+      "think"
+    ],
+    "FW": [
+      "why-mind",
+      "but",
+      "if"
+    ],
     "notes_zh": "2 分钟破除中国学习者两大顽疾：1) although 后面不准再写 but；2) despite 后面不准加 of；3) 事实用 although，假设用 even if！"
   },
   "toy": {

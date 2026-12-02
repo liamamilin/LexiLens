@@ -32,7 +32,12 @@
       "example": {
         "en": "There is a shaded bench and two water fountains near the playground.",
         "zh": "游乐场旁边有一张遮荫长椅和两个直饮水台。"
-      }
+      },
+      "collocations": [
+        "there is a café nearby",
+        "there's plenty of time",
+        "there's no rush"
+      ]
     },
     {
       "word": "there used to be",
@@ -47,7 +52,12 @@
       "example": {
         "en": "There used to be an open-air bookstall right where the subway entrance stands.",
         "zh": "现在地铁口的位置，以前曾有一个露天书摊。"
-      }
+      },
+      "collocations": [
+        "there used to be a bakery",
+        "there used to be trees here",
+        "used to live"
+      ]
     },
     {
       "word": "there will be",
@@ -62,7 +72,12 @@
       "example": {
         "en": "There will be a pedestrian-only plaza here once construction wraps up.",
         "zh": "施工完成后，这里将会变成一座纯步行广场。"
-      }
+      },
+      "collocations": [
+        "there will be light rain",
+        "there'll be a Q&A",
+        "there will be snacks"
+      ]
     }
   ],
   "links": {

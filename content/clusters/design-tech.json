@@ -177,6 +177,15 @@
         "feedback_ok_zh": "很准！快速搭建可验证模型就是 prototype。",
         "feedback_ok_en": "Right! 'Prototype' means building a fast, testable version.",
         "feedback_miss_zh": "看准阶段：deploy 是正式部署上线，这里还在验证想法。"
+      },
+      {
+        "scenario_zh": "场景 2：代码全部测试通过，今晚八点正式“部署上线”到生产环境给真实用户使用——用哪个词？",
+        "scenario_en": "Scenario 2: Pushing the tested release live to production servers for real users.",
+        "target_level": 3,
+        "feedback_ok_zh": "专业！deploy 是软件工程里“部署上线”的标准动词。",
+        "feedback_ok_en": "Exact! 'Deploy' is the standard verb for shipping to production.",
+        "feedback_miss_zh": "拉到最后上线阶段（3 档），找“部署上线”。",
+        "feedback_miss_en": "Zoom to level 3 for shipping live to production."
       }
     ]
   }

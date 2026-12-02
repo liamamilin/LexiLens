@@ -265,6 +265,63 @@
             "example_zh": "实验室于 1998 年成立，2005 年扩建。"
           }
         ]
+      },
+      {
+        "id": "symbols",
+        "title_zh": "常用符号与邮箱读法 (@ # - _ / .)",
+        "title_en": "Symbols, Emails & URLs (@ # - _ / .)",
+        "note_zh": "报邮箱、网址、Wi-Fi 密码或代码时最容易卡壳的 8 个高频符号，记住它们的母语者口语读法。",
+        "note_en": "How native speakers read symbols aloud when dictating emails, URLs, or passwords.",
+        "items": [
+          {
+            "symbol": "@",
+            "spoken": "at",
+            "example_en": "Reach me at alex at studio dot com.",
+            "example_zh": "发邮件到 alex@studio.com 找我。"
+          },
+          {
+            "symbol": ".",
+            "spoken": "dot (网址) / point (小数)",
+            "example_en": "Go to lexilens dot dev — version two point four.",
+            "example_zh": "网址小数区分：网址读 dot，小数读 point。"
+          },
+          {
+            "symbol": "-",
+            "spoken": "hyphen / dash",
+            "example_en": "It's well hyphen known, or check-in with a hyphen.",
+            "example_zh": "连字符读 hyphen，长破折号或口语报网址常读 dash。"
+          },
+          {
+            "symbol": "_",
+            "spoken": "underscore",
+            "example_en": "My handle is lin underscore design.",
+            "example_zh": "我的账号名是 lin_design。"
+          },
+          {
+            "symbol": "/",
+            "spoken": "slash (forward slash)",
+            "example_en": "Type docs slash guide after the domain.",
+            "example_zh": "在域名后面输入 /docs/guide（反斜杠 \\ 叫 backslash）。"
+          },
+          {
+            "symbol": "#",
+            "spoken": "hashtag / pound / hash",
+            "example_en": "Press the pound key, or search hashtag design.",
+            "example_zh": "电话语音里常叫 pound key，社媒叫 hashtag，英式常叫 hash。"
+          },
+          {
+            "symbol": "*",
+            "spoken": "asterisk / star",
+            "example_en": "Press star zero to reach the operator.",
+            "example_zh": "书面叫 asterisk，电话按键和密码里常直读 star。"
+          },
+          {
+            "symbol": "&",
+            "spoken": "ampersand / and",
+            "example_en": "Use an ampersand in R and D.",
+            "example_zh": "正式符号名叫 ampersand，日常连读直接念 and。"
+          }
+        ]
       }
     ]
   },

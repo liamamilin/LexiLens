@@ -2,7 +2,10 @@
   "id": "lang-quote",
   "category": "FW",
   "ru": "language",
-  "related_rus": ["media", "science"],
+  "related_rus": [
+    "media",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "according to / in other words / namely",
@@ -29,7 +32,12 @@
       "example": {
         "en": "According to the validator, all 100 clusters passed without errors.",
         "zh": "根据校验脚本结果，全部 100 个词簇均零错误通过。"
-      }
+      },
+      "collocations": [
+        "according to the report",
+        "according to locals",
+        "according to plan"
+      ]
     },
     {
       "word": "in other words",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The engine decouples data from UI — in other words, adding words needs zero code.",
         "zh": "这套引擎把数据和界面解耦了——换句话说，加新词完全不用写代码。"
-      }
+      },
+      "collocations": [
+        "in other words",
+        "put another way",
+        "to put it simply"
+      ]
     },
     {
       "word": "namely",
@@ -59,13 +72,28 @@
       "example": {
         "en": "One rule fixes both slips — namely, check whether a person follows the verb.",
         "zh": "一条规则就能同时修好两个口误——具体来说，就是看动词后面跟不跟人。"
-      }
+      },
+      "collocations": [
+        "two cities, namely...",
+        "one key factor, namely...",
+        "specifically"
+      ]
     }
   ],
   "links": {
-    "RU": ["word", "story", "tone"],
-    "SD": ["explain", "praise"],
-    "FW": ["say-tell", "why-mind"],
+    "RU": [
+      "word",
+      "story",
+      "tone"
+    ],
+    "SD": [
+      "explain",
+      "praise"
+    ],
+    "FW": [
+      "say-tell",
+      "why-mind"
+    ],
     "notes_zh": "记住写作防错金律：1) 引用别说 according to me，用 in my view；2) 大白话重述用 in other words；3) 全部点名用 namely（别用成 such as）。"
   },
   "toy": {

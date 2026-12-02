@@ -169,6 +169,15 @@
         "feedback_ok_zh": "精准命中！alley 一词就把“窄、隐蔽、夹在楼间”的画面立住了。",
         "feedback_ok_en": "Spot on! 'Alley' paints the exact tucked-away scene.",
         "feedback_miss_zh": "再往左拉到最窄的那一档。"
+      },
+      {
+        "scenario_zh": "场景 2：巴黎香榭丽舍那种两旁种满梧桐树、极其宽阔气派的“景观林荫大道”叫什么？",
+        "scenario_en": "Scenario 2: A grand, tree-lined ceremonial street like Paris's Champs-Élysées.",
+        "target_level": 3,
+        "feedback_ok_zh": "优雅！boulevard 自带宽阔林荫大道的都市气派。",
+        "feedback_ok_en": "Spot on! 'Boulevard' evokes a wide, tree-lined grand street.",
+        "feedback_miss_zh": "拉到最宏大宽阔的 3 档，找“林荫大道”。",
+        "feedback_miss_en": "Zoom to level 3 for a grand, tree-lined thoroughfare."
       }
     ]
   }

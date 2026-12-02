@@ -2,7 +2,10 @@
   "id": "health-prep",
   "category": "FW",
   "ru": "health",
-  "related_rus": ["body", "science"],
+  "related_rus": [
+    "body",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "from / to / due to",
@@ -29,7 +32,12 @@
       "example": {
         "en": "My calves are still sore from yesterday's steep hike.",
         "zh": "昨天爬了陡坡，我小腿今天还在酸痛。"
-      }
+      },
+      "collocations": [
+        "recover from a cold",
+        "suffer from allergies",
+        "heal from an injury"
+      ]
     },
     {
       "word": "to (allergic to / sensitive to)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Are you allergic to any antibiotics or seafood?",
         "zh": "您对任何抗生素或海鲜过敏吗？"
-      }
+      },
+      "collocations": [
+        "allergic to peanuts",
+        "sensitive to caffeine",
+        "immune to"
+      ]
     },
     {
       "word": "due to (illness / injury)",
@@ -59,13 +72,29 @@
       "example": {
         "en": "The player withdrew from the tournament due to a wrist injury.",
         "zh": "这名选手因手腕受伤退出了本次锦标赛。"
-      }
+      },
+      "collocations": [
+        "canceled due to illness",
+        "out due to injury",
+        "delayed due to weather"
+      ]
     }
   ],
   "links": {
-    "RU": ["illness", "injury", "medicine"],
-    "SD": ["sick", "heal", "exercise"],
-    "FW": ["med-time", "but"],
+    "RU": [
+      "illness",
+      "injury",
+      "medicine"
+    ],
+    "SD": [
+      "sick",
+      "heal",
+      "exercise"
+    ],
+    "FW": [
+      "med-time",
+      "but"
+    ],
     "notes_zh": "把这三组固定介词骨架记成肌肉记忆，海外填病历表和写病假邮件再也不会卡壳。"
   },
   "toy": {

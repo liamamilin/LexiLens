@@ -157,6 +157,15 @@
         "feedback_ok_zh": "地道！上下班拼车顺风在英文里就是 carpool。",
         "feedback_ok_en": "Spot on! Sharing the daily drive with coworkers is 'carpool'.",
         "feedback_miss_zh": "再调一格：commute 泛指通勤，没体现“多人拼车”。"
+      },
+      {
+        "scenario_zh": "场景 2：从郊区进城上班要先坐城铁再换两趟地铁，这个“中途换乘”动作英文怎么说？",
+        "scenario_en": "Scenario 2: Switching from a commuter train onto two subway lines to reach downtown.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！transfer 是公交、地铁与航班换乘的核心词。",
+        "feedback_ok_en": "Exact! 'Transfer' is the standard term for switching transit lines.",
+        "feedback_miss_zh": "拉到 3 档，找多段交通接驳的“换乘”动词。",
+        "feedback_miss_en": "Try level 3 for switching between transit lines."
       }
     ]
   }

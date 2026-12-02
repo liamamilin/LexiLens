@@ -32,7 +32,12 @@
       "example": {
         "en": "The bridge connects trade between the two river towns.",
         "zh": "这座桥连接起了河两岸两座城镇之间的贸易。"
-      }
+      },
+      "collocations": [
+        "between you and me",
+        "between two cities",
+        "choose between A and B"
+      ]
     },
     {
       "word": "among",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Urban gardening is gaining popularity among younger residents.",
         "zh": "都市园艺在年轻居民之中越来越受欢迎。"
-      }
+      },
+      "collocations": [
+        "popular among students",
+        "among friends",
+        "shared among the team"
+      ]
     },
     {
       "word": "within",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The dispute was resolved quietly within the neighborhood council.",
         "zh": "这场争端在社区委员会内部悄然解决了。"
-      }
+      },
+      "collocations": [
+        "within walking distance",
+        "within budget",
+        "within 24 hours"
+      ]
     }
   ],
   "links": {

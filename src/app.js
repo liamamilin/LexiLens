@@ -221,7 +221,7 @@ function getToolkitMatches(query) {
       sub: '日期、星期、月份与时间介词速查',
     });
   }
-  const numHints = ['thousand', 'million', 'billion', 'percent', 'quarter', '数字', '万', '亿', '分数', '序数'];
+  const numHints = ['thousand', 'million', 'billion', 'percent', 'quarter', '数字', '万', '亿', '分数', '序数', '@', '#', '_', '-', '/', 'dot', 'slash', 'hyphen', 'underscore', '符号', '邮箱', '标点'];
   if (numHints.some((k) => k.includes(q) || q.includes(k))) {
     hits.push({
       tool: 'numbers',
@@ -1362,7 +1362,7 @@ function render() {
   else if (state.view === 'series') renderSeriesList(root);
   else if (state.view === 'series-detail') renderSeriesDetail(root);
   else if (state.view === 'arena') {
-    renderArena(root, state, (cid) => navigate('cluster', cid));
+    renderArena(root, state, (cid) => navigate('cluster', cid), (tool) => navigate('toolkit', tool));
   }
   else if (state.view === 'toolkit') {
     renderToolkit(root, state.toolkit, state.langMode, state.activeTool, (nextTool) => {

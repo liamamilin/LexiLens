@@ -19,7 +19,6 @@ function maskWordInSentence(sentence, word) {
   if (!clean) return sentence;
   const rx = new RegExp(`\\b${escapeRegExp(clean)}\\w*`, 'i');
   if (rx.test(sentence)) return sentence.replace(rx, '________');
-  // Fallback for irregular inflections or multi-word phrases
   const first = clean.split(/[\s/]+/)[0];
   if (first && first.length >= 3) {
     const stem = first.slice(0, Math.max(3, first.length - 1));
@@ -29,7 +28,79 @@ function maskWordInSentence(sentence, word) {
   return `${sentence} (______)`;
 }
 
-function buildQuestions(poolClusters, count) {
+function buildToolkitQuestions(toolkit, count, isEn) {
+  if (!toolkit) return [];
+  const bank = [];
+
+  // 1. UK vs US Vocabulary Traps (32)
+  const ukusAll = (toolkit.uk_us_pairs?.groups || []).flatMap((g) => g.items || []);
+  ukusAll.forEach((it) => {
+    const distractors = shuffle(ukusAll.filter((x) => x.us !== it.us)).slice(0, 3);
+    const options = shuffle([
+      { word: it.us, zh: it.zh },
+      ...distractors.map((d) => ({ word: d.us, zh: d.zh })),
+    ]);
+    bank.push({
+      type: 'toolkit-ukus',
+      tool: 'ukus',
+      badge: '🇬🇧🇺🇸 UK → US',
+      promptEn: `What is the American English equivalent of British "${it.uk}"?`,
+      promptZh: `英式英语里的「${it.uk}」（${it.zh}），在美式英语里通常怎么说？`,
+      answer: it.us,
+      speakText: it.us.split('/')[0].trim(),
+      exampleEn: it.example_en,
+      explainZh: it.trap_zh,
+      options,
+    });
+  });
+
+  // 2. 90 Irregular Verbs (Past + Past Participle)
+  const irrAll = (toolkit.irregular_verbs?.families || []).flatMap((f) => f.verbs || []);
+  irrAll.forEach((v) => {
+    const ans = `${v.past} / ${v.pp}`;
+    const distractors = shuffle(irrAll.filter((x) => x.base !== v.base))
+      .slice(0, 3)
+      .map((d) => ({ word: `${d.past} / ${d.pp}`, zh: `${d.base} · ${d.zh}` }));
+    bank.push({
+      type: 'toolkit-irr',
+      tool: 'irregular',
+      badge: '⚡ Irregular Verbs',
+      promptEn: `Pick the exact Past / Past Participle pair for "${v.base}":`,
+      promptZh: `动词「${v.base}」（${v.zh}）的「过去式 / 过去分词」组合是哪一个？`,
+      answer: ans,
+      speakText: `${v.base}, ${v.past}, ${v.pp}`,
+      exampleEn: v.ex_past,
+      explainZh: `${v.base} → ${v.past} → ${v.pp}（${v.phonetic}）`,
+      options: shuffle([{ word: ans, zh: v.zh }, ...distractors]),
+    });
+  });
+
+  // 3. 24 Pronunciation Traps (Audio + Meaning Match)
+  const pronAll = (toolkit.pronunciation_traps?.groups || []).flatMap((g) => g.items || []);
+  pronAll.forEach((it) => {
+    const distractors = shuffle(pronAll.filter((x) => x.word !== it.word)).slice(0, 3);
+    const speakWord = it.word.includes('/') ? it.word.split('/')[0].trim().toLowerCase() : it.word;
+    bank.push({
+      type: 'toolkit-pron',
+      tool: 'pronunciation',
+      badge: '🔊 Pronunciation Trap',
+      promptEn: `Listen closely — which tricky word matches this pronunciation?`,
+      promptZh: `听正音排雷：你听到的是下面哪个容易读错的高频词？`,
+      answer: it.word,
+      speakText: speakWord,
+      exampleEn: it.example_en,
+      explainZh: `${it.phonetic} · ${it.trap_zh}`,
+      options: shuffle([
+        { word: it.word, zh: it.zh },
+        ...distractors.map((d) => ({ word: d.word, zh: d.zh })),
+      ]),
+    });
+  });
+
+  return shuffle(bank).slice(0, Math.min(count, bank.length));
+}
+
+function buildClusterQuestions(poolClusters, count) {
   const usable = poolClusters.filter((c) => Array.isArray(c.micros) && c.micros.length >= 2);
   if (usable.length === 0) return [];
 
@@ -43,7 +114,6 @@ function buildQuestions(poolClusters, count) {
     let qType = types[idx % types.length];
     if (qType === 'pitfall' && !target.when_awkward) qType = 'scene';
 
-    // Build 4 options (micros from same cluster + macro or cross-cluster distractors if < 4)
     const optionPool = new Map();
     micros.forEach((m) => optionPool.set(m.word, { word: m.word, zh: m.zh, phonetic: m.phonetic || '' }));
     if (optionPool.size < 4 && c.macro?.word && !optionPool.has(c.macro.word)) {
@@ -63,12 +133,12 @@ function buildQuestions(poolClusters, count) {
       type: qType,
       cluster: c,
       target,
+      answer: target.word,
       options: shuffle([...optionPool.values()]).slice(0, 4),
       maskedEn: maskWordInSentence(target.example?.en || '', target.word),
     });
   });
 
-  // Ensure target is always inside options
   questions.forEach((q) => {
     if (!q.options.some((o) => o.word === q.target.word)) {
       q.options[0] = { word: q.target.word, zh: q.target.zh, phonetic: q.target.phonetic || '' };
@@ -79,9 +149,9 @@ function buildQuestions(poolClusters, count) {
   return questions;
 }
 
-export function renderArena(root, state, onOpenCluster) {
+export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}) {
   const isEn = state.langMode === 'en';
-  let sourceMode = 'all'; // 'all' | 'starred' | 'mastered' | seriesId
+  let sourceMode = 'all'; // 'all' | 'toolkit' | 'starred' | 'mastered' | seriesId
   let roundSize = 5;
   let phase = 'lobby'; // 'lobby' | 'playing' | 'summary'
   let questions = [];
@@ -101,7 +171,7 @@ export function renderArena(root, state, onOpenCluster) {
     if (sourceMode === 'mastered') {
       return state.clusters.filter((c) => state.mastered.has(c.id));
     }
-    if (sourceMode !== 'all' && state.seriesMap.has(sourceMode)) {
+    if (sourceMode !== 'all' && sourceMode !== 'toolkit' && state.seriesMap.has(sourceMode)) {
       const s = state.seriesMap.get(sourceMode);
       const ids = new Set((s.sections || []).flatMap((sec) => sec.cluster_ids || []));
       return state.clusters.filter((c) => ids.has(c.id));
@@ -110,8 +180,12 @@ export function renderArena(root, state, onOpenCluster) {
   }
 
   function startRound() {
-    const pool = getPool();
-    questions = buildQuestions(pool, roundSize);
+    if (sourceMode === 'toolkit') {
+      questions = buildToolkitQuestions(state.toolkit, roundSize, isEn);
+    } else {
+      const pool = getPool();
+      questions = buildClusterQuestions(pool, roundSize);
+    }
     if (questions.length === 0) return;
     phase = 'playing';
     qIdx = 0;
@@ -122,15 +196,20 @@ export function renderArena(root, state, onOpenCluster) {
     history = [];
     startedAt = Date.now();
     paint();
-    if (questions[0]?.type === 'audio') {
-      setTimeout(() => speakEnglish(questions[0].target.word), 200);
-    }
+    const q0 = questions[0];
+    if (q0?.type === 'audio') setTimeout(() => speakEnglish(q0.target.word), 200);
+    else if (q0?.type === 'toolkit-pron') setTimeout(() => speakEnglish(q0.speakText), 200);
   }
 
   function paint() {
     const pool = getPool();
     const starCount = state.starred.size;
     const doneCount = state.mastered.size;
+    const tkCount =
+      (state.toolkit?.uk_us_pairs?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0) +
+      (state.toolkit?.irregular_verbs?.families || []).reduce((s, f) => s + (f.verbs?.length || 0), 0) +
+      (state.toolkit?.pronunciation_traps?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0);
+    const activeCount = sourceMode === 'toolkit' ? tkCount : pool.length;
 
     if (phase === 'lobby') {
       root.innerHTML = `
@@ -140,8 +219,8 @@ export function renderArena(root, state, onOpenCluster) {
           <p>
             ${
               isEn
-                ? 'Mixes 3 live drills straight from all 263 clusters: Scene Cloze Sniper, Audio Blind Guess, and Awkward-Trap Detector.'
-                : '直接从全站 263 个词簇实时出题，随机混合「🎯 场景狙击」「🎧 听音盲猜」「⚠️ 避坑排雷」三种高爽感题型，答错即刻弹出避坑解析并直达对应玩具。'
+                ? `Mixes live drills straight from all ${state.clusters.length} clusters plus ${tkCount} Language Toolkit traps (UK/US, Pronunciation & Irregular Verbs).`
+                : `直接从全站 ${state.clusters.length} 个词簇与 ${tkCount} 道工具箱排雷题（发音排雷 / 英美对照 / 90 个不规则动词）实时出题，答错即刻弹出解析并直达对应玩具。`
             }
           </p>
         </section>
@@ -156,7 +235,10 @@ export function renderArena(root, state, onOpenCluster) {
 
           <div class="filter-bar" style="margin-top:12px;">
             <button class="filter-chip ${sourceMode === 'all' ? 'active' : ''}" data-src="all">
-              🌐 ${isEn ? `All Clusters (${state.clusters.length})` : `全站随机 (${state.clusters.length})`}
+              🌐 ${isEn ? `All Clusters (${state.clusters.length})` : `全站词簇 (${state.clusters.length})`}
+            </button>
+            <button class="filter-chip ${sourceMode === 'toolkit' ? 'active' : ''}" data-src="toolkit">
+              🧰 ${isEn ? `Toolkit Traps (${tkCount})` : `工具箱排雷 (${tkCount})`}
             </button>
             <button class="filter-chip ${sourceMode === 'starred' ? 'active' : ''}" data-src="starred">
               ⭐ ${isEn ? `My Starred (${starCount})` : `我的收藏夹 (${starCount})`}
@@ -182,8 +264,8 @@ export function renderArena(root, state, onOpenCluster) {
               <button class="switch-btn ${roundSize === 10 ? 'active' : ''}" data-size="10">10 ${isEn ? 'Q' : '题加练'}</button>
             </div>
             ${
-              pool.length > 0
-                ? `<button class="btn-primary" id="arena-start-btn" style="padding:10px 22px; font-size:15px;">▶ ${isEn ? `Start Sprint (${Math.min(roundSize, pool.length)} Q)` : `立即开刷（${Math.min(roundSize, pool.length)} 题）`}</button>`
+              activeCount > 0
+                ? `<button class="btn-primary" id="arena-start-btn" style="padding:10px 22px; font-size:15px;">▶ ${isEn ? `Start Sprint (${Math.min(roundSize, activeCount)} Q)` : `立即开刷（${Math.min(roundSize, activeCount)} 题）`}</button>`
                 : `<span class="section-sub" style="color:var(--others);">${isEn ? 'This deck is empty — star or master a few clusters first!' : '当前词库为空——先去点亮几颗 ☆ 收藏或玩懂几关再来刷吧！'}</span>`
             }
           </div>
@@ -226,21 +308,26 @@ export function renderArena(root, state, onOpenCluster) {
 
           <div class="micro-grid" style="text-align:left;">
             ${history
-              .map(
-                (h) => `
-              <div class="micro-card" style="border-left:4px solid ${h.ok ? 'var(--sd)' : 'var(--others)'};">
-                <div class="micro-head">
-                  <span class="micro-word">${h.q.target.word}</span>
-                  <span class="badge ${h.ok ? 'badge-SD' : 'badge-Others'}">${h.ok ? (isEn ? '✓ Correct' : '✓ 答对') : (isEn ? '✕ Review' : '✕ 需复盘')}</span>
-                </div>
-                <div class="micro-meta">${h.q.target.phonetic || ''}${isEn ? '' : ` · ${h.q.target.zh}`}</div>
-                <p style="margin:4px 0; font-size:13.5px; color:var(--ink-muted);">${h.q.target.example?.en || ''}</p>
-                <div style="margin-top:auto; padding-top:8px;">
-                  <button class="btn-ghost" data-jump-cluster="${h.q.cluster.id}">▶ ${isEn ? `Play "${h.q.cluster.macro.word}" Toy` : `去玩「${h.q.cluster.macro.word}」玩具`}</button>
-                </div>
-              </div>
-            `
-              )
+              .map((h) => {
+                const isTk = h.q.type.startsWith('toolkit-');
+                const title = isTk ? h.q.answer : h.q.target.word;
+                const sub = isTk ? (isEn ? h.q.badge : h.q.explainZh) : `${h.q.target.phonetic || ''}${isEn ? '' : ` · ${h.q.target.zh}`}`;
+                const ex = isTk ? h.q.exampleEn : h.q.target.example?.en || '';
+                const jumpBtn = isTk
+                  ? `<button class="btn-ghost" data-jump-tool="${h.q.tool}">🧰 ${isEn ? 'Open in Toolkit' : '去工具箱复习'}</button>`
+                  : `<button class="btn-ghost" data-jump-cluster="${h.q.cluster.id}">▶ ${isEn ? `Play "${h.q.cluster.macro.word}" Toy` : `去玩「${h.q.cluster.macro.word}」玩具`}</button>`;
+                return `
+                  <div class="micro-card" style="border-left:4px solid ${h.ok ? 'var(--sd)' : 'var(--others)'};">
+                    <div class="micro-head">
+                      <span class="micro-word">${title}</span>
+                      <span class="badge ${h.ok ? 'badge-SD' : 'badge-Others'}">${h.ok ? (isEn ? '✓ Correct' : '✓ 答对') : (isEn ? '✕ Review' : '✕ 需复盘')}</span>
+                    </div>
+                    <div class="micro-meta">${sub}</div>
+                    <p style="margin:4px 0; font-size:13.5px; color:var(--ink-muted);">${ex}</p>
+                    <div style="margin-top:auto; padding-top:8px;">${jumpBtn}</div>
+                  </div>
+                `;
+              })
               .join('')}
           </div>
         </section>
@@ -254,48 +341,74 @@ export function renderArena(root, state, onOpenCluster) {
       root.querySelectorAll('[data-jump-cluster]').forEach((btn) => {
         btn.addEventListener('click', () => onOpenCluster(btn.dataset.jumpCluster));
       });
+      root.querySelectorAll('[data-jump-tool]').forEach((btn) => {
+        btn.addEventListener('click', () => onOpenToolkit(btn.dataset.jumpTool));
+      });
       return;
     }
 
     // phase === 'playing'
     const q = questions[qIdx];
+    const isTk = q.type.startsWith('toolkit-');
     const pct = Math.round(((qIdx + (answeredWord ? 1 : 0)) / questions.length) * 100);
-    const typeMeta =
-      q.type === 'audio'
-        ? { badge: 'badge-RU', label: isEn ? '🎧 Audio Blind Guess' : '🎧 听音盲猜' }
-        : q.type === 'pitfall'
-        ? { badge: 'badge-Others', label: isEn ? '⚠️ Awkward-Trap Detector' : '⚠️ 避坑排雷' }
-        : { badge: 'badge-SD', label: isEn ? '🎯 Scene Cloze Sniper' : '🎯 场景狙击' };
+    const typeMeta = isTk
+      ? { badge: 'badge-FW', label: q.badge }
+      : q.type === 'audio'
+      ? { badge: 'badge-RU', label: isEn ? '🎧 Audio Blind Guess' : '🎧 听音盲猜' }
+      : q.type === 'pitfall'
+      ? { badge: 'badge-Others', label: isEn ? '⚠️ Awkward-Trap Detector' : '⚠️ 避坑排雷' }
+      : { badge: 'badge-SD', label: isEn ? '🎯 Scene Cloze Sniper' : '🎯 场景狙击' };
 
-    const promptHtml =
-      q.type === 'audio'
-        ? `
-          <div style="text-align:center; padding:12px 0;">
-            <p class="section-sub" style="margin:0 0 12px;">${isEn ? 'Listen carefully and pick the exact word you hear:' : '点击播放语音，不看拼写选出你听到的精准词：'}</p>
-            <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
-              <button class="btn-primary" id="arena-play-word">🔊 ${isEn ? 'Play Word' : '播放单词'}</button>
-              <button class="btn-ghost" id="arena-play-ex">🔊 ${isEn ? 'Hint: Play Example' : '提示：听例句'}</button>
-            </div>
+    let promptHtml = '';
+    if (q.type === 'toolkit-pron') {
+      promptHtml = `
+        <div style="text-align:center; padding:12px 0;">
+          <p class="section-sub" style="margin:0 0 12px;">${isEn ? q.promptEn : q.promptZh}</p>
+          <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+            <button class="btn-primary" id="arena-play-word">🔊 ${isEn ? 'Play Word' : '听正音'}</button>
+            <button class="btn-ghost" id="arena-play-ex">🔊 ${isEn ? 'Hint: Play Sentence' : '提示：听例句'}</button>
           </div>
-        `
-        : q.type === 'pitfall'
-        ? `
-          <div>
-            <p class="section-sub" style="margin:0 0 6px;">${isEn ? 'Which word below would sound AWKWARD or wrong in this situation?' : '下面哪个词用在这个场景里会「明显违和 / 踩坑」？'}</p>
-            <div class="arena-prompt-card">⚠️ ${q.target.when_awkward}</div>
+        </div>
+      `;
+    } else if (isTk) {
+      promptHtml = `
+        <div class="arena-prompt-card" style="font-size:17px; font-weight:700;">
+          ${isEn ? q.promptEn : q.promptZh}
+        </div>
+      `;
+    } else if (q.type === 'audio') {
+      promptHtml = `
+        <div style="text-align:center; padding:12px 0;">
+          <p class="section-sub" style="margin:0 0 12px;">${isEn ? 'Listen carefully and pick the exact word you hear:' : '点击播放语音，不看拼写选出你听到的精准词：'}</p>
+          <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+            <button class="btn-primary" id="arena-play-word">🔊 ${isEn ? 'Play Word' : '播放单词'}</button>
+            <button class="btn-ghost" id="arena-play-ex">🔊 ${isEn ? 'Hint: Play Example' : '提示：听例句'}</button>
           </div>
-        `
-        : `
-          <div>
-            <p class="section-sub" style="margin:0 0 6px;">${isEn ? `Anchor Macro: "${q.cluster.macro.word}" — pick the sharper word for this sentence:` : `父级大词「${q.cluster.macro.word}」——结合场景把最精准的小词填进空格：`}</p>
-            <div class="arena-prompt-card">
-              <div style="font-size:18px; font-weight:700; margin-bottom:6px;">${q.maskedEn}</div>
-              ${isEn ? '' : `<div class="section-sub">适用场景：${q.target.when_to_use}</div>`}
-            </div>
+        </div>
+      `;
+    } else if (q.type === 'pitfall') {
+      promptHtml = `
+        <div>
+          <p class="section-sub" style="margin:0 0 6px;">${isEn ? 'Which word below would sound AWKWARD or wrong in this situation?' : '下面哪个词用在这个场景里会「明显违和 / 踩坑」？'}</p>
+          <div class="arena-prompt-card">⚠️ ${q.target.when_awkward}</div>
+        </div>
+      `;
+    } else {
+      promptHtml = `
+        <div>
+          <p class="section-sub" style="margin:0 0 6px;">${isEn ? `Anchor Macro: "${q.cluster.macro.word}" — pick the sharper word for this sentence:` : `父级大词「${q.cluster.macro.word}」——结合场景把最精准的小词填进空格：`}</p>
+          <div class="arena-prompt-card">
+            <div style="font-size:18px; font-weight:700; margin-bottom:6px;">${q.maskedEn}</div>
+            ${isEn ? '' : `<div class="section-sub">适用场景：${q.target.when_to_use}</div>`}
           </div>
-        `;
+        </div>
+      `;
+    }
 
-    const isCorrect = answeredWord === q.target.word;
+    const isCorrect = answeredWord === q.answer;
+    const ansExampleEn = isTk ? q.exampleEn : q.target.example?.en || '';
+    const ansExampleZh = isTk ? '' : q.target.example?.zh || '';
+    const ansExplainZh = isTk ? q.explainZh : q.target.when_awkward || '';
 
     root.innerHTML = `
       <section class="toy-panel">
@@ -319,7 +432,7 @@ export function renderArena(root, state, onOpenCluster) {
             .map((opt) => {
               let cls = 'arena-opt';
               if (answeredWord) {
-                if (opt.word === q.target.word) cls += ' correct';
+                if (opt.word === q.answer) cls += ' correct';
                 else if (opt.word === answeredWord) cls += ' wrong';
               }
               return `
@@ -338,17 +451,17 @@ export function renderArena(root, state, onOpenCluster) {
           <div class="challenge-box" style="margin-top:16px;">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
               <strong class="challenge-feedback ${isCorrect ? 'ok' : 'miss'}">
-                ${isCorrect ? (isEn ? '✓ Spot on!' : '✓ 精准命中！') : (isEn ? `✕ Answer: ${q.target.word}` : `✕ 正确答案是 ${q.target.word}`)}
+                ${isCorrect ? (isEn ? '✓ Spot on!' : '✓ 精准命中！') : (isEn ? `✕ Answer: ${q.answer}` : `✕ 正确答案是 ${q.answer}`)}
               </strong>
               <button class="btn-primary" id="arena-next-btn">
                 ${qIdx + 1 < questions.length ? (isEn ? 'Next Question →' : '下一题 →') : (isEn ? 'See Results 🏁' : '查看战绩 🏁')}
               </button>
             </div>
             <div style="margin-top:8px; font-size:14px;">
-              <strong>${q.target.example?.en || ''}</strong>
+              <strong>${ansExampleEn}</strong>
               <button class="speak-btn" id="arena-speak-ans">🔊</button>
-              ${isEn ? '' : `<div class="section-sub" style="margin-top:2px;">${q.target.example?.zh || ''}</div>`}
-              ${!isEn && q.target.when_awkward ? `<div class="section-sub" style="margin-top:4px;"><strong>避坑：</strong>${q.target.when_awkward}</div>` : ''}
+              ${isEn || !ansExampleZh ? '' : `<div class="section-sub" style="margin-top:2px;">${ansExampleZh}</div>`}
+              ${!isEn && ansExplainZh ? `<div class="section-sub" style="margin-top:4px;"><strong>解析：</strong>${ansExplainZh}</div>` : ''}
             </div>
           </div>
         `
@@ -361,21 +474,21 @@ export function renderArena(root, state, onOpenCluster) {
       phase = 'lobby';
       paint();
     });
-    root.querySelector('#arena-play-word')?.addEventListener('click', () => speakEnglish(q.target.word));
-    root.querySelector('#arena-play-ex')?.addEventListener('click', () => speakEnglish(q.target.example?.en || q.target.word));
-    root.querySelector('#arena-speak-ans')?.addEventListener('click', () => speakEnglish(q.target.example?.en || q.target.word));
+    root.querySelector('#arena-play-word')?.addEventListener('click', () => speakEnglish(isTk ? q.speakText : q.target.word));
+    root.querySelector('#arena-play-ex')?.addEventListener('click', () => speakEnglish(ansExampleEn || q.answer));
+    root.querySelector('#arena-speak-ans')?.addEventListener('click', () => speakEnglish(ansExampleEn || q.answer));
 
     root.querySelectorAll('[data-ans]').forEach((btn) => {
       btn.addEventListener('click', () => {
         if (answeredWord) return;
         answeredWord = btn.dataset.ans;
-        const ok = answeredWord === q.target.word;
+        const ok = answeredWord === q.answer;
         if (ok) {
           score += 1;
           combo += 1;
           if (combo > maxCombo) maxCombo = combo;
           burstConfetti(btn);
-          speakEnglish(q.target.example?.en || q.target.word);
+          speakEnglish(ansExampleEn || q.answer);
         } else {
           combo = 0;
         }
@@ -389,9 +502,9 @@ export function renderArena(root, state, onOpenCluster) {
         qIdx += 1;
         answeredWord = null;
         paint();
-        if (questions[qIdx]?.type === 'audio') {
-          setTimeout(() => speakEnglish(questions[qIdx].target.word), 200);
-        }
+        const nextQ = questions[qIdx];
+        if (nextQ?.type === 'audio') setTimeout(() => speakEnglish(nextQ.target.word), 200);
+        else if (nextQ?.type === 'toolkit-pron') setTimeout(() => speakEnglish(nextQ.speakText), 200);
       } else {
         elapsedSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
         phase = 'summary';

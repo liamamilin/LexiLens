@@ -2,7 +2,10 @@
   "id": "why-mind",
   "category": "FW",
   "ru": "mind",
-  "related_rus": ["science", "language"],
+  "related_rus": [
+    "science",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "because / since / therefore",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The toy works because you see the sentence change live.",
         "zh": "这个玩具之所以管用，是因为你能实时看见句子怎么变。"
-      }
+      },
+      "collocations": [
+        "because of traffic",
+        "just because",
+        "mainly because"
+      ]
     },
     {
       "word": "since",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Since every cluster is plain JSON, adding new words takes minutes.",
         "zh": "既然每个词簇都是纯 JSON，新增词汇只需要几分钟。"
-      }
+      },
+      "collocations": [
+        "since we're here",
+        "since you asked",
+        "seeing that"
+      ]
     },
     {
       "word": "therefore",
@@ -59,13 +72,29 @@
       "example": {
         "en": "The old list lacked context; therefore, learners forgot words quickly.",
         "zh": "旧词表缺少语境；因此，学习者很快就忘了。"
-      }
+      },
+      "collocations": [
+        "and therefore",
+        "therefore we recommend",
+        "as a result"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "memory", "focus"],
-    "SD": ["think", "know", "decide"],
-    "FW": ["though-mind", "but"],
+    "RU": [
+      "thought",
+      "memory",
+      "focus"
+    ],
+    "SD": [
+      "think",
+      "know",
+      "decide"
+    ],
+    "FW": [
+      "though-mind",
+      "but"
+    ],
     "notes_zh": "一句话记住推理方向：because 往后指“原因”，since 往前垫“已知前提”，therefore 往后推出“正式结论”。"
   },
   "toy": {

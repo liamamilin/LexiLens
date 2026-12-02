@@ -2,7 +2,10 @@
   "id": "through",
   "category": "FW",
   "ru": "body",
-  "related_rus": ["city", "matter-space"],
+  "related_rus": [
+    "city",
+    "matter-space"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "through",
@@ -29,7 +32,12 @@
       "example": {
         "en": "A sudden chill ran across her bare shoulders.",
         "zh": "一阵突如其来的寒意掠过她裸露的肩膀。"
-      }
+      },
+      "collocations": [
+        "walk across the bridge",
+        "across the street",
+        "across the globe"
+      ]
     },
     {
       "word": "along",
@@ -44,7 +52,12 @@
       "example": {
         "en": "He felt a dull ache running along his lower spine.",
         "zh": "他感到一阵隐痛沿着下段脊柱蔓延。"
-      }
+      },
+      "collocations": [
+        "stroll along the river",
+        "along the coast",
+        "come along"
+      ]
     },
     {
       "word": "past",
@@ -59,13 +72,28 @@
       "example": {
         "en": "Cold wind whistled past our ears as we biked downhill.",
         "zh": "我们骑车冲下坡时，冷风呼啸着擦过耳畔。"
-      }
+      },
+      "collocations": [
+        "walk past the café",
+        "drive past the exit",
+        "half past eight"
+      ]
     }
   ],
   "links": {
-    "RU": ["skin", "face", "road"],
-    "SD": ["walk", "breathe"],
-    "FW": ["but", "if"],
+    "RU": [
+      "skin",
+      "face",
+      "road"
+    ],
+    "SD": [
+      "walk",
+      "breathe"
+    ],
+    "FW": [
+      "but",
+      "if"
+    ],
     "notes_zh": "2 分钟彻底分清英文空间介词的维度秘密：along 是 1D 线条，across 是 2D 表面，through 是 3D 穿透内部，past 是从旁擦过！"
   },
   "toy": {

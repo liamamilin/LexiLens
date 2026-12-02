@@ -2,7 +2,10 @@
   "id": "posture",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["health", "work"],
+  "related_rus": [
+    "health",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "posture",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Stop slouching over your laptop or your neck will ache by five.",
         "zh": "别老含胸驼背趴在笔记本上了，不然五点钟脖子就该酸了。"
-      }
+      },
+      "collocations": [
+        "slouch in your chair",
+        "stop slouching",
+        "relaxed slouch"
+      ]
     },
     {
       "word": "hunch",
@@ -44,7 +52,12 @@
       "example": {
         "en": "He sat hunched over the workbench soldering tiny wires.",
         "zh": "他弓着背伏在工作台前焊接细小的电线。"
-      }
+      },
+      "collocations": [
+        "hunch over a laptop",
+        "hunch your shoulders",
+        "have a hunch"
+      ]
     },
     {
       "word": "stance",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Widen your stance slightly so you keep your balance on the swing.",
         "zh": "站姿稍微站宽一点，挥杆时才能稳住重心。"
-      }
+      },
+      "collocations": [
+        "take a firm stance",
+        "wide stance",
+        "public stance"
+      ]
     },
     {
       "word": "poise",
@@ -74,13 +92,27 @@
       "example": {
         "en": "She handled the tough Q&A with remarkable calm and poise.",
         "zh": "她在尖锐的问答环节中表现得格外沉着从容、仪态大方。"
-      }
+      },
+      "collocations": [
+        "calm poise",
+        "move with poise",
+        "keep your poise"
+      ]
     }
   ],
   "links": {
-    "RU": ["hand", "face", "pain"],
-    "SD": ["walk", "breathe"],
-    "FW": ["but"],
+    "RU": [
+      "hand",
+      "face",
+      "pain"
+    ],
+    "SD": [
+      "walk",
+      "breathe"
+    ],
+    "FW": [
+      "but"
+    ],
     "notes_zh": "体态的英文小词全靠「脊柱是塌还是挺」×「情绪是松垮还是蓄势」拉开差距：slouch（瘫坐）、hunch（紧绷弓背）、stance（稳健架势）、poise（从容气场）。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "Notice how quickly your mood shifts when you move into a {verb}.",
     "template_zh": "留意一下，当你切换成{zh_verb}时，心情变化有多快。",
     "points": [
-      { "word": "slouch", "past": "lazy slouch", "zh_verb": "懒洋洋含胸瘫坐", "x": 16, "y": 16, "tier": "micro", "note_zh": "塌腰垂肩、松垮无力，常见于长时间瘫坐沙发或工位。", "note_en": "Drooping, slack shoulders with zero energy." },
-      { "word": "hunch", "past": "tight hunch", "zh_verb": "紧绷前倾的弓背姿势", "x": 22, "y": 82, "tier": "micro", "note_zh": "背同样是弯的，但带着高度专注、紧张或怕冷缩肩。", "note_en": "Curved forward tightly from cold, stress, or intense focus." },
-      { "word": "posture", "past": "neutral posture", "zh_verb": "自然中性的体态", "x": 50, "y": 48, "tier": "macro", "note_zh": "兜底大词：客观指代一个人的站姿或坐姿习惯。", "note_en": "Neutral macro anchor for body alignment." },
-      { "word": "stance", "past": "grounded stance", "zh_verb": "双脚扎稳的蓄势站姿", "x": 82, "y": 84, "tier": "micro", "note_zh": "下盘稳、有准备发力的架势，运动和职场隐喻都高频。", "note_en": "Planted, ready-to-act athletic or rhetorical footing." },
-      { "word": "poise", "past": "calm poise", "zh_verb": "挺拔从容的优雅仪态", "x": 90, "y": 32, "tier": "micro", "note_zh": "既挺拔又松弛不僵硬，最高级的体态与气场赞美。", "note_en": "Upright, balanced grace without stiffness." }
+      {
+        "word": "slouch",
+        "past": "lazy slouch",
+        "zh_verb": "懒洋洋含胸瘫坐",
+        "x": 16,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "塌腰垂肩、松垮无力，常见于长时间瘫坐沙发或工位。",
+        "note_en": "Drooping, slack shoulders with zero energy."
+      },
+      {
+        "word": "hunch",
+        "past": "tight hunch",
+        "zh_verb": "紧绷前倾的弓背姿势",
+        "x": 22,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "背同样是弯的，但带着高度专注、紧张或怕冷缩肩。",
+        "note_en": "Curved forward tightly from cold, stress, or intense focus."
+      },
+      {
+        "word": "posture",
+        "past": "neutral posture",
+        "zh_verb": "自然中性的体态",
+        "x": 50,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "兜底大词：客观指代一个人的站姿或坐姿习惯。",
+        "note_en": "Neutral macro anchor for body alignment."
+      },
+      {
+        "word": "stance",
+        "past": "grounded stance",
+        "zh_verb": "双脚扎稳的蓄势站姿",
+        "x": 82,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "下盘稳、有准备发力的架势，运动和职场隐喻都高频。",
+        "note_en": "Planted, ready-to-act athletic or rhetorical footing."
+      },
+      {
+        "word": "poise",
+        "past": "calm poise",
+        "zh_verb": "挺拔从容的优雅仪态",
+        "x": 90,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "既挺拔又松弛不僵硬，最高级的体态与气场赞美。",
+        "note_en": "Upright, balanced grace without stiffness."
+      }
     ]
   }
 }

@@ -168,6 +168,15 @@
         "feedback_ok_zh": "精准！工位上带把手的厚陶瓷杯在英语里几乎一律叫 mug。",
         "feedback_ok_en": "Spot on! A sturdy, handled desk cup is a 'mug'.",
         "feedback_miss_zh": "再调调焦距：比 cup 更具象，但不是高脚仪式酒杯。"
+      },
+      {
+        "scenario_zh": "场景 2：中世纪城堡晚宴上，国王举起一只鎏金高脚圣杯敬酒——日常 cup 撑不起这画面，选哪个？",
+        "scenario_en": "Scenario 2: At a medieval banquet, the king raises an ornate stemmed drinking vessel.",
+        "target_level": 3,
+        "feedback_ok_zh": "到位！goblet 瞬间拉满中世纪仪式感。",
+        "feedback_ok_en": "Nailed it! 'Goblet' brings instant ceremonial flair.",
+        "feedback_miss_zh": "拉到最特化的 3 档，找带仪式感的“高脚圣杯”。",
+        "feedback_miss_en": "Zoom to level 3 for an ornate, ceremonial stemmed cup."
       }
     ]
   }

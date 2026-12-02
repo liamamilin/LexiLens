@@ -1,0 +1,207 @@
+{
+  "id": "airport-hotel",
+  "category": "SD",
+  "ru": "daily-life",
+  "related_rus": [
+    "city",
+    "relationships",
+    "economy"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "check in",
+    "phonetic": "/tʃek ɪn/",
+    "zh": "值机 / 办理入住（大词 · 旅途前台锚点）",
+    "en_gloss": "The core travel vocabulary for breezing through airport counters, boarding gates, and hotel front desks.",
+    "zh_gloss": "出国自由行最常开口的四大前台场景：办理值机入住（check in）、登机牌（boarding pass）、房型/舱位升级（upgrade）、延迟退房（late checkout）。",
+    "example": {
+      "en": "We checked in online so we could head straight to security with our mobile boarding passes.",
+      "zh": "我们在网上办好了值机，拿着电子登机牌就能直接去安检。"
+    }
+  },
+  "micros": [
+    {
+      "word": "check in",
+      "phonetic": "/tʃek ɪn/",
+      "level": 1,
+      "zh": "办理值机 / 登记入住",
+      "tag": "机场酒店通用 · 动词短语",
+      "en_gloss": "To register at an airport counter or hotel front desk upon arrival (noun: check-in).",
+      "zh_gloss": "机场托运值机（check in for a flight）和酒店前台办入住（check in at the hotel）都用它，名词写作带连字符的 check-in。",
+      "collocations": [
+        "check in online",
+        "check-in counter",
+        "early check-in"
+      ],
+      "when_to_use": "到机场托运行李、到酒店前台出示护照拿房卡。",
+      "when_awkward": "把托运行李说成 send luggage（托运行李叫 check a bag）。",
+      "example": {
+        "en": "Hi, we'd like to check in — the reservation is under Lin.",
+        "zh": "你好，我们要办理入住——预订人姓林。"
+      }
+    },
+    {
+      "word": "boarding pass",
+      "phonetic": "/ˈbɔːrdɪŋ pæs/",
+      "level": 1,
+      "zh": "登机牌",
+      "tag": "安检登机必备",
+      "en_gloss": "The paper or mobile document showing your seat, gate, and boarding group.",
+      "zh_gloss": "买完机票那张叫 ticket，值机后用来过安检和登机口扫码的那张才叫 boarding pass。",
+      "collocations": [
+        "mobile boarding pass",
+        "print a boarding pass",
+        "boarding gate"
+      ],
+      "when_to_use": "过安检、在登机口扫码、找座位号和登机口。",
+      "when_awkward": "把登机牌说成 airplane card 或 flight paper。",
+      "example": {
+        "en": "Please have your passport and boarding pass ready at the gate.",
+        "zh": "请在登机口提前准备好您的护照和登机牌。"
+      }
+    },
+    {
+      "word": "upgrade",
+      "phonetic": "/ˈʌpɡreɪd/",
+      "level": 2,
+      "zh": "升舱 / 升级房型",
+      "tag": "礼貌询问 · 常有惊喜",
+      "en_gloss": "To move to a better seat class or a nicer hotel room (complimentary or paid).",
+      "zh_gloss": "酒店淡季或会员入住时，微笑问一句 Is there any complimentary upgrade available? 常常能收获惊喜。",
+      "collocations": [
+        "complimentary upgrade",
+        "room upgrade",
+        "upgrade to a corner room"
+      ],
+      "when_to_use": "询问是否有更高楼层、景观房或商务舱升舱机会。",
+      "when_awkward": "说成 level up my room（level up 是游戏升级）。",
+      "example": {
+        "en": "They surprised us with a complimentary upgrade to a room overlooking the bay.",
+        "zh": "他们给了我们一个惊喜，免费升级成了海景房。"
+      }
+    },
+    {
+      "word": "late checkout",
+      "phonetic": "/leɪt ˈtʃekaʊt/",
+      "level": 2,
+      "zh": "延迟退房",
+      "tag": "晚班机救星 · 前台高频",
+      "en_gloss": "Permission to stay in your hotel room past the standard checkout time.",
+      "zh_gloss": "下午或晚上的航班不想拖着箱子满街逛，办入住时就顺口问一句 Could we request a late checkout tomorrow?。",
+      "collocations": [
+        "request a late checkout",
+        "checkout time",
+        "store our luggage"
+      ],
+      "when_to_use": "航班在傍晚、想多睡会儿或把行李寄存到前台。",
+      "when_awkward": "把退房说成 return the room（正确是 check out）。",
+      "example": {
+        "en": "Our flight isn't until 8 p.m. — would a 2 p.m. late checkout be possible?",
+        "zh": "我们的航班晚上八点才飞——能申请下午两点延迟退房吗？"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "building",
+      "road"
+    ],
+    "SD": [
+      "travel-trip",
+      "order-dining",
+      "ask"
+    ],
+    "FW": [
+      "for-since-during"
+    ],
+    "Others": [
+      "thank-compliment"
+    ],
+    "notes_zh": "旅途前台四连击：check in（值机入住）、boarding pass（登机牌）、upgrade（升房升舱）、late checkout（延迟退房）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种机场与酒店前台真实对话，用最地道的旅途英语丝滑过关。",
+    "prompt_en": "Switch four airport and hotel front-desk moments to breeze through travel logistics.",
+    "base_intent_zh": "核心意图：在机场柜台与酒店前台礼貌高效地搞定值机、升房与退房",
+    "base_intent_en": "Core Intent: Handling airport and hotel front-desk requests smoothly",
+    "meters": [
+      {
+        "id": "clarity",
+        "label_zh": "沟通清晰度",
+        "label_en": "Clarity"
+      },
+      {
+        "id": "politeness",
+        "label_zh": "礼貌加分度",
+        "label_en": "Politeness"
+      }
+    ],
+    "channels": [
+      {
+        "id": "checkin",
+        "label_zh": "前台 · 办理入住",
+        "label_en": "Hotel Check-In",
+        "icon": "🏨",
+        "word": "check in",
+        "register": "Polite · 标准起手",
+        "meters": {
+          "clarity": 98,
+          "politeness": 92
+        },
+        "reply_en": "Hi there, I'd like to check in — I have a reservation for two nights under Lin.",
+        "reply_zh": "你好，我来办理入住——我以 Lin 的名字订了两晚。",
+        "note_zh": "一句话报清来意、晚数与预订姓氏，前台秒懂。",
+        "note_en": "Gives your intent, stay length, and last name in one smooth line."
+      },
+      {
+        "id": "boarding",
+        "label_zh": "机场 · 登机牌与托运",
+        "label_en": "Airport Counter",
+        "icon": "✈️",
+        "word": "boarding pass",
+        "register": "Clear · 丝滑过关",
+        "meters": {
+          "clarity": 96,
+          "politeness": 88
+        },
+        "reply_en": "I already have my mobile boarding pass — I just need to check one bag.",
+        "reply_zh": "我已经拿到电子登机牌了——只需要托运一件行李。",
+        "note_zh": "check a bag（托运行李）配 mobile boarding pass 超地道。",
+        "note_en": "Pairs 'mobile boarding pass' with 'check a bag' like a frequent flyer."
+      },
+      {
+        "id": "upgrade",
+        "label_zh": "惊喜 · 礼貌问升房",
+        "label_en": "Room Upgrade",
+        "icon": "✨",
+        "word": "upgrade",
+        "register": "Gracious · 礼貌试探",
+        "meters": {
+          "clarity": 90,
+          "politeness": 96
+        },
+        "reply_en": "Just curious — do you happen to have any quiet high-floor upgrades available tonight?",
+        "reply_zh": "顺口问一下——今晚碰巧有安静的高楼层升级房型吗？",
+        "note_zh": "用 Just curious / do you happen to 软化，礼貌又容易成功。",
+        "note_en": "Softens the ask with 'just curious' and 'do you happen to'."
+      },
+      {
+        "id": "checkout",
+        "label_zh": "退房 · 申请延退",
+        "label_en": "Late Checkout",
+        "icon": "🕒",
+        "word": "late checkout",
+        "register": "Polite · 提前沟通",
+        "meters": {
+          "clarity": 95,
+          "politeness": 94
+        },
+        "reply_en": "Would it be possible to get a 2 p.m. late checkout, or leave our bags at the front desk?",
+        "reply_zh": "请问可以申请下午两点延迟退房吗，或者把行李寄存在前台也行？",
+        "note_zh": "自带备选方案（寄存行李），沟通零压力。",
+        "note_en": "Pairs the request with a graceful fallback (luggage storage)."
+      }
+    ]
+  }
+}

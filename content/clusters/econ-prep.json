@@ -32,7 +32,12 @@
       "example": {
         "en": "Traveling on a budget taught us to cook amazing meals in hostel kitchens.",
         "zh": "穷游让我们学会了在青旅厨房里做出超棒的饭菜。"
-      }
+      },
+      "collocations": [
+        "on sale this week",
+        "travel on a budget",
+        "on credit"
+      ]
     },
     {
       "word": "in stock / in debt",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Graduating without heavy student debt gave him room to take risks.",
         "zh": "毕业时没有背负沉重助学贷款，让他更有底气去闯一闯。"
-      }
+      },
+      "collocations": [
+        "back in stock",
+        "pay in cash",
+        "deep in debt"
+      ]
     },
     {
       "word": "at a discount / at cost",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Early subscribers can renew for a full year at a thirty percent discount.",
         "zh": "早期订阅者可以七折优惠续订一整年。"
-      }
+      },
+      "collocations": [
+        "at a discount",
+        "sold at cost",
+        "at full price"
+      ]
     }
   ],
   "links": {

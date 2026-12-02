@@ -10,7 +10,8 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
   function render() {
     const sc = scenarios[scenarioIdx];
     const sw = sc.switches[switchIdx] || sc.switches[0];
-    const angle = Math.max(-16, Math.min(16, (sw.tilt / 100) * 18));
+    const rawTilt = Number.isFinite(sw.tilt) ? sw.tilt : (switchIdx % 2 === 0 ? -38 : 38);
+    const angle = Math.max(-16, Math.min(16, (rawTilt / 100) * 18));
     const isStandalone = sc.clause_a_en.trim().endsWith(':');
     const joiner = sc.join !== undefined ? sc.join : cluster.id === 'but' ? ', ' : ' ';
 
@@ -41,7 +42,7 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
           .map(
             (s, idx) => `
           <button class="scenario-tab ${idx === scenarioIdx ? 'active' : ''}" data-sc="${idx}">
-            ${isEnOnly ? s.ru : s.ru_zh}
+            ${isEnOnly ? (s.ru_en || s.ru) : (s.ru_zh || s.ru)}
           </button>
         `
           )
@@ -64,7 +65,7 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
               <text x="302" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">B</text>
             </g>
             <text x="180" y="106" text-anchor="middle" font-size="11" fill="#6b7280">
-              ${isEnOnly ? sw.relation_en : `${sw.relation_zh} · ${sw.relation_en}`}
+              ${isEnOnly ? (sw.relation_en || sw.word) : (sw.relation_zh ? `${sw.relation_zh} · ${sw.relation_en || ''}` : (sw.tag || sw.zh_word || sw.word))}
             </text>
           </svg>
         </div>
@@ -83,7 +84,7 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
         </div>
 
         <div class="zoom-insight" style="border-left-color: var(--fw); margin-top: 16px;">
-          ${isEnOnly ? sw.nuance_en : sw.nuance_zh}
+          ${isEnOnly ? (sw.nuance_en || sw.insight_en || `Focus: ${sw.word}`) : (sw.nuance_zh || sw.insight_zh || '')}
         </div>
       </div>
     `;

@@ -135,7 +135,7 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
               ? challenge.feedback_ok_en
               : challenge.feedback_ok_zh
             : isEnOnly
-            ? 'Close — try adjusting the lens for a better fit.'
+            ? challenge.feedback_miss_en || 'Close — try adjusting the lens for a better fit.'
             : challenge.feedback_miss_zh,
         };
         render();

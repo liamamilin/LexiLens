@@ -1,0 +1,207 @@
+{
+  "id": "video-call",
+  "category": "Others",
+  "ru": "work",
+  "related_rus": [
+    "technology",
+    "language",
+    "relationships"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "online meeting",
+    "phonetic": "/ˈɒnlaɪn ˈmiːtɪŋ/",
+    "zh": "线上开会 / 视频连线（大词 · 远程协作锚点）",
+    "en_gloss": "Everyday phrases that keep remote video calls running smoothly when audio glitches or meetings run long.",
+    "zh_gloss": "远程开 Zoom / Meet / Teams 时每天都会遇到的四个瞬间：提醒对方忘开麦、网差断断续续、共享屏幕、以及礼貌提前离场。",
+    "example": {
+      "en": "Sorry, I think you're on mute — we can't hear you yet.",
+      "zh": "不好意思，你好像静音了——我们还听不到你的声音。"
+    }
+  },
+  "micros": [
+    {
+      "word": "you're on mute",
+      "phonetic": "/jʊr ɒn mjuːt/",
+      "level": 1,
+      "zh": "你静音了（忘开麦）",
+      "tag": "线上会议第一高频句",
+      "en_gloss": "A quick, friendly heads-up when someone is talking with their microphone muted.",
+      "zh_gloss": "远程办公出现率最高的一句话：不用说 Your microphone is closed，直接笑着说 Hey, you're on mute!。",
+      "collocations": [
+        "you're on mute",
+        "sorry, I was on mute",
+        "unmute yourself"
+      ],
+      "when_to_use": "看到对方嘴在动却没声音时第一时间提醒。",
+      "when_awkward": "把静音说成 close your voice 或 silence mode。",
+      "example": {
+        "en": "Hey Sam, I think you're still on mute!",
+        "zh": "嗨 Sam，你好像还开着静音呢！"
+      }
+    },
+    {
+      "word": "breaking up",
+      "phonetic": "/ˈbreɪkɪŋ ʌp/",
+      "level": 2,
+      "zh": "声音断断续续 / 卡顿",
+      "tag": "网络波动 · 比 bad internet 更精准",
+      "en_gloss": "Used when someone's voice cuts in and out due to a weak signal or poor connection.",
+      "zh_gloss": "信号不好听不清对方说话，母语者不说 Your voice is broken，而说 You're breaking up a bit（你这边声音有点断断续续）。",
+      "collocations": [
+        "you're breaking up",
+        "breaking up a little",
+        "audio is cutting out"
+      ],
+      "when_to_use": "视频会议或打电话信号卡顿、语音一卡一卡听不清。",
+      "when_awkward": "注意语境：情侣语境里 breaking up 是分手，但在通话语境里 100% 指信号断断续续。",
+      "example": {
+        "en": "Sorry, you're breaking up a bit — could you repeat that last sentence?",
+        "zh": "不好意思，你这边声音有点卡顿——能重复一下刚才那句吗？"
+      }
+    },
+    {
+      "word": "share my screen",
+      "phonetic": "/ʃer maɪ skriːn/",
+      "level": 1,
+      "zh": "共享屏幕 / 投屏",
+      "tag": "演示起手式",
+      "en_gloss": "To display your computer window to everyone on the video call.",
+      "zh_gloss": "开会演示 PPT 或代码的标准开场白：Let me share my screen — can everyone see it?。",
+      "collocations": [
+        "share my screen",
+        "stop sharing",
+        "can you see my screen?"
+      ],
+      "when_to_use": "线上评审、远程修 Bug、展示演示文稿。",
+      "when_awkward": "说成 open my screen 或 show my monitor。",
+      "example": {
+        "en": "Let me share my screen real quick so we can walk through the timeline.",
+        "zh": "我快速共享一下屏幕，咱们一起过一遍时间线。"
+      }
+    },
+    {
+      "word": "drop off",
+      "phonetic": "/drɒp ɒf/",
+      "level": 2,
+      "zh": "先退会 / 提前离场",
+      "tag": "体面退场 · 赶下一场会",
+      "en_gloss": "To leave a video call or group meeting early (often for another call).",
+      "zh_gloss": "会议超时要赶下一场会时，不用尴尬说 I have to exit now，自然说 I have to drop off for another call（我得先下线去赶下一场会了）。",
+      "collocations": [
+        "drop off early",
+        "have to drop off",
+        "jump off the call"
+      ],
+      "when_to_use": "需要提前退出线上会议、礼貌道别。",
+      "when_awkward": "线下当面聊天起身离开时不叫 drop off（说 head out / run）。",
+      "example": {
+        "en": "I have a hard stop at three, so I'll need to drop off in two minutes.",
+        "zh": "我三点有个硬性安排，两分钟后得先退会了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "meeting",
+      "system"
+    ],
+    "SD": [
+      "work-email",
+      "cooperate"
+    ],
+    "FW": [
+      "tech-prep"
+    ],
+    "Others": [
+      "diplomatic-work",
+      "out-of-office"
+    ],
+    "notes_zh": "远程视频会议四连招：you're on mute（忘开麦）、breaking up（卡顿）、share my screen（共享屏幕）、drop off（提前退会）。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种远程视频会议经典瞬间，用母语者脱口而出的短语稳住全场节奏。",
+    "prompt_en": "Switch four everyday video-call moments to handle tech hiccups and exits smoothly.",
+    "base_intent_zh": "核心意图：顺滑处理线上会议的开麦、卡顿、投屏与退场",
+    "base_intent_en": "Core Intent: Navigating remote video-call logistics effortlessly",
+    "meters": [
+      {
+        "id": "clarity",
+        "label_zh": "沟通效率",
+        "label_en": "Clarity"
+      },
+      {
+        "id": "politeness",
+        "label_zh": "礼貌自然度",
+        "label_en": "Politeness"
+      }
+    ],
+    "channels": [
+      {
+        "id": "mute",
+        "label_zh": "提醒 · 对方忘开麦",
+        "label_en": "Muted Mic",
+        "icon": "🔇",
+        "word": "you're on mute",
+        "register": "Friendly · 及时提醒",
+        "meters": {
+          "clarity": 98,
+          "politeness": 88
+        },
+        "reply_en": "Hey Alex, sorry to interrupt — I think you're on mute!",
+        "reply_zh": "嗨 Alex，不好意思打断一下——你好像静音了！",
+        "note_zh": "简短友好，不让对方白讲一分钟。",
+        "note_en": "Quick and friendly so your teammate doesn't talk into silence."
+      },
+      {
+        "id": "glitch",
+        "label_zh": "网络 · 声音卡顿",
+        "label_en": "Spotty Audio",
+        "icon": "📶",
+        "word": "breaking up",
+        "register": "Clear · 反馈信号",
+        "meters": {
+          "clarity": 94,
+          "politeness": 90
+        },
+        "reply_en": "You're breaking up a little — maybe try turning off video for a second?",
+        "reply_zh": "你这边声音有点断断续续——要不先关一下摄像头试试？",
+        "note_zh": "指明卡顿同时给出实用解法。",
+        "note_en": "Flags the audio glitch and offers an instant fix."
+      },
+      {
+        "id": "screen",
+        "label_zh": "演示 · 共享屏幕",
+        "label_en": "Screen Share",
+        "icon": "🖥️",
+        "word": "share my screen",
+        "register": "Professional · 顺畅切换",
+        "meters": {
+          "clarity": 96,
+          "politeness": 85
+        },
+        "reply_en": "Let me share my screen — give me a thumbs up once you see the deck.",
+        "reply_zh": "我共享一下屏幕——大家看到演示稿后给我比个赞。",
+        "note_zh": "确认全员可见再开讲，专业利落。",
+        "note_en": "Confirms visibility before launching into your walkthrough."
+      },
+      {
+        "id": "exit",
+        "label_zh": "离场 · 赶下场会",
+        "label_en": "Early Exit",
+        "icon": "👋",
+        "word": "drop off",
+        "register": "Courteous · 体面告辞",
+        "meters": {
+          "clarity": 92,
+          "politeness": 95
+        },
+        "reply_en": "Thanks everyone! I need to drop off for a client call, catch you in Slack.",
+        "reply_zh": "谢谢大家！我得先退会去接个客户电话，咱们 Slack 里继续聊。",
+        "note_zh": "交代去向 + 给出后续联系渠道，礼貌收尾。",
+        "note_en": "Leaves cleanly while keeping async momentum alive."
+      }
+    ]
+  }
+}

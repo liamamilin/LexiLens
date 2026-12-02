@@ -185,6 +185,15 @@
         "feedback_ok_zh": "精准！夸一整身搭配就说 Love your outfit!，绝不说 Love your clothes（那样像夸布料）。",
         "feedback_ok_en": "Spot on! Complimenting a coordinated look always uses 'outfit'.",
         "feedback_miss_zh": "再调调焦距：找专门指“上下搭配成一套的造型”的词。"
+      },
+      {
+        "scenario_zh": "场景 2：冬天要去零下二十度的北海道看雪，你需要一件防风带毛领的“极寒派克大衣”。",
+        "scenario_en": "Scenario 2: Packing for minus-twenty snow in Hokkaido, you need a heavy insulated winter coat.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！parka 专指防风保暖的极寒带帽大衣。",
+        "feedback_ok_en": "Exact! 'Parka' names a heavy, hooded cold-weather coat.",
+        "feedback_miss_zh": "拉到最精细单品档（3 档），找抗极寒的大衣词。",
+        "feedback_miss_en": "Zoom to level 3 for the specialized extreme-cold coat."
       }
     ]
   }

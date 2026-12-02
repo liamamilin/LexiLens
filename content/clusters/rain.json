@@ -177,6 +177,15 @@
         "feedback_ok_zh": "画面感拉满！如倒水般的倾盆大雨就是 downpour。",
         "feedback_ok_en": "Vivid! Sudden, drenching rain is a 'downpour'.",
         "feedback_miss_zh": "再往右推满：drizzle 是毛毛细雨，shower 是短时阵雨。"
+      },
+      {
+        "scenario_zh": "场景 2：春天清晨空气湿润，天上飘着像雾一样的“毛毛细雨”，连伞都不用打——选哪个词？",
+        "scenario_en": "Scenario 2: A super light, misty morning rain so gentle you barely need an umbrella.",
+        "target_level": 0,
+        "feedback_ok_zh": "地道！drizzle 就是这种细密轻柔的毛毛细雨。",
+        "feedback_ok_en": "Spot on! 'Drizzle' captures a fine, gentle mist of rain.",
+        "feedback_miss_zh": "往最轻柔那一档（0 档）调，找“毛毛细雨”。",
+        "feedback_miss_en": "Slide down to level 0 for the lightest misty rain."
       }
     ]
   }

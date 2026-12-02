@@ -2,7 +2,10 @@
   "id": "feel-prep",
   "category": "FW",
   "ru": "psychology",
-  "related_rus": ["relationships", "health"],
+  "related_rus": [
+    "relationships",
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "of / about / with",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Don't be afraid of making small mistakes when testing a new language.",
         "zh": "练习新语言时，别害怕犯小错误。"
-      }
+      },
+      "collocations": [
+        "proud of the team",
+        "afraid of heights",
+        "tired of waiting"
+      ]
     },
     {
       "word": "about (anxious about / excited about)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "She's genuinely excited about launching the open-source site.",
         "zh": "她对发布这个开源网站感到由衷兴奋。"
-      }
+      },
+      "collocations": [
+        "excited about the trip",
+        "anxious about exams",
+        "curious about"
+      ]
     },
     {
       "word": "with (frustrated with / content with)",
@@ -59,13 +72,29 @@
       "example": {
         "en": "He grew frustrated with the clunky menu and redesigned it himself.",
         "zh": "他对笨拙的菜单烦透了，干脆自己重新设计了一遍。"
-      }
+      },
+      "collocations": [
+        "frustrated with the lag",
+        "happy with the result",
+        "patient with"
+      ]
     }
   ],
   "links": {
-    "RU": ["fear", "mood", "stress"],
-    "SD": ["happy", "angry", "sad"],
-    "FW": ["ed-ing", "health-prep"],
+    "RU": [
+      "fear",
+      "mood",
+      "stress"
+    ],
+    "SD": [
+      "happy",
+      "angry",
+      "sad"
+    ],
+    "FW": [
+      "ed-ing",
+      "health-prep"
+    ],
     "notes_zh": "一句话防错口诀：怕/傲/厌倦配 of，围着事件想用 about，跟人或当前结果打交道用 with。"
   },
   "toy": {

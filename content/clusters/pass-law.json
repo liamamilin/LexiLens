@@ -32,7 +32,12 @@
       "example": {
         "en": "A bipartisan committee drafted the data-protection bill over the summer.",
         "zh": "一个两党委员会在夏天起草了这项数据保护法案。"
-      }
+      },
+      "collocations": [
+        "draft a bill",
+        "first draft",
+        "rough draft"
+      ]
     },
     {
       "word": "amend",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Lawmakers voted to amend the housing bill to cover rural renters.",
         "zh": "立法者投票修订了住房法案，将乡村租客纳入覆盖范围。"
-      }
+      },
+      "collocations": [
+        "amend the policy",
+        "amend a contract",
+        "constitutional amendment"
+      ]
     },
     {
       "word": "veto",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The governor vetoed the spending bill, citing an unbalanced budget.",
         "zh": "州长以预算失衡为由否决了这项支出法案。"
-      }
+      },
+      "collocations": [
+        "veto the proposal",
+        "exercise veto power",
+        "override a veto"
+      ]
     },
     {
       "word": "enact",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Once enacted, the safety code cut workplace injuries by a third.",
         "zh": "该安全法典一经颁布施行，工伤事故便减少了三分之一。"
-      }
+      },
+      "collocations": [
+        "enact a new law",
+        "enact strict rules",
+        "enacted in 2025"
+      ]
     }
   ],
   "links": {

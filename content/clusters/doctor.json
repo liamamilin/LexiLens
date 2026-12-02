@@ -166,6 +166,15 @@
         "feedback_ok_zh": "精准！按单一学科深度细分出来的专家医生就叫 specialist。",
         "feedback_ok_en": "Spot on! A focused referral doctor is a 'specialist'.",
         "feedback_miss_zh": "再调调焦距：还没确定要开刀，只是转去“细分专科”。"
+      },
+      {
+        "scenario_zh": "场景 2：明天要做心脏微创手术，主刀的那位“外科手术医生”用哪个精准词？",
+        "scenario_en": "Scenario 2: The doctor performing a delicate operation in the operating room.",
+        "target_level": 3,
+        "feedback_ok_zh": "准确！surgeon 专指拿手术刀主刀的外科医生。",
+        "feedback_ok_en": "Spot on! 'Surgeon' specifically names an operating doctor.",
+        "feedback_miss_zh": "拉到最精准的 3 档，找主刀的“外科医生”。",
+        "feedback_miss_en": "Zoom to level 3 for a doctor who performs surgery."
       }
     ]
   }

@@ -2,7 +2,10 @@
   "id": "learn-prep",
   "category": "FW",
   "ru": "learning",
-  "related_rus": ["work", "mind"],
+  "related_rus": [
+    "work",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "by / through / with",
@@ -29,7 +32,12 @@
       "example": {
         "en": "You remember boundaries twice as fast by testing them yourself.",
         "zh": "通过自己亲手测试边界，你记住它的速度会翻倍。"
-      }
+      },
+      "collocations": [
+        "learn by doing",
+        "improve by practicing",
+        "by trial and error"
+      ]
     },
     {
       "word": "through (practice / trial and error)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Real fluency grows slowly through consistent daily reading.",
         "zh": "真正的流利度是通过每天持续阅读慢慢沉淀出来的。"
-      }
+      },
+      "collocations": [
+        "grow through feedback",
+        "through daily immersion",
+        "learn through play"
+      ]
     },
     {
       "word": "with (struggle with / help with)",
@@ -59,13 +72,29 @@
       "example": {
         "en": "Many learners struggle with English prepositions at first.",
         "zh": "许多学习者一开始都会在英文介词上卡壳。"
-      }
+      },
+      "collocations": [
+        "struggle with prepositions",
+        "help with homework",
+        "familiar with"
+      ]
     }
   ],
   "links": {
-    "RU": ["skill", "method", "mistake"],
-    "SD": ["learn", "practice", "understand"],
-    "FW": ["until-learn", "through"],
+    "RU": [
+      "skill",
+      "method",
+      "mistake"
+    ],
+    "SD": [
+      "learn",
+      "practice",
+      "understand"
+    ],
+    "FW": [
+      "until-learn",
+      "through"
+    ],
     "notes_zh": "一句话口诀：动作方法用 by (-ing)，长期过程用 through，工具和卡壳难点用 with！"
   },
   "toy": {

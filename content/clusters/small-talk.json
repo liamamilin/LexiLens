@@ -1,0 +1,207 @@
+{
+  "id": "small-talk",
+  "category": "Others",
+  "ru": "relationships",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "language"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "hello / bye",
+    "phonetic": "/həˈloʊ / baɪ/",
+    "zh": "你好 / 再见（大词 · 破冰与告别锚点）",
+    "en_gloss": "Natural openers, catch-up lines, and warm sign-offs that replace stiff textbook 'How are you? I'm fine, thank you.'",
+    "zh_gloss": "告别教科书式的 How are you? I'm fine, thank you, and you?：用 how's it going、what have you been up to、catch up 与 let you go，开场和收尾瞬间松弛自然。",
+    "example": {
+      "en": "Hey! How's it going? We should grab coffee and catch up soon.",
+      "zh": "嗨！最近怎么样？咱们找天喝杯咖啡叙叙旧吧。"
+    }
+  },
+  "micros": [
+    {
+      "word": "how's it going",
+      "phonetic": "/haʊz ɪt ˈɡoʊɪŋ/",
+      "level": 1,
+      "zh": "最近怎么样 / 嗨你好",
+      "tag": "万能松弛开场 · 替代 How are you",
+      "en_gloss": "The most natural everyday greeting for coworkers, baristas, and friends.",
+      "zh_gloss": "比 How are you 更轻松自然，回一句 Pretty good, you? 或 Not bad! 就完美接上。",
+      "collocations": [
+        "how's it going?",
+        "how's your week going?",
+        "going well"
+      ],
+      "when_to_use": "走廊偶遇同事、进咖啡馆打招呼、视频会前暖场。",
+      "when_awkward": "别人随口问一句 How's it going? 时，不必长篇大论汇报十分钟人生近况。",
+      "example": {
+        "en": "Morning! How's it going so far this week?",
+        "zh": "早呀！这周目前过得怎么样？"
+      }
+    },
+    {
+      "word": "what have you been up to",
+      "phonetic": "/wʌt hæv juː bɪn ʌp tuː/",
+      "level": 2,
+      "zh": "最近都在忙些啥 / 有啥新鲜事",
+      "tag": "老友重逢 · 立刻打开话匣子",
+      "en_gloss": "A warm question for someone you haven't seen in a while, inviting stories about recent life.",
+      "zh_gloss": "几周或几个月没见的朋友碰面，问一句 What have you been up to? 比 What did you do? 亲切地道十倍。",
+      "collocations": [
+        "what have you been up to?",
+        "up to anything fun this weekend?",
+        "not up to much"
+      ],
+      "when_to_use": "好久不见的老同学、节后返工聊假期近况。",
+      "when_awkward": "对着刚认识五秒钟的陌生客户问 What have you been up to? 会显得太熟络。",
+      "example": {
+        "en": "Long time no see! What have you been up to lately?",
+        "zh": "好久不见！你最近都在忙些啥呢？"
+      }
+    },
+    {
+      "word": "catch up",
+      "phonetic": "/kætʃ ʌp/",
+      "level": 1,
+      "zh": "叙叙旧 / 同步一下近况",
+      "tag": "邀约神词 · 既暖心又没压力",
+      "en_gloss": "To reconnect and share updates on life or work after some time apart.",
+      "zh_gloss": "邀朋友喝咖啡或和前同事聊天，说 Let's catch up soon! 既表达想念又轻松自然。",
+      "collocations": [
+        "catch up over coffee",
+        "great catching up",
+        "catch up soon"
+      ],
+      "when_to_use": "约老朋友吃饭、结束聊天时说“今天聊得好开心”。",
+      "when_awkward": "在工作进度落后时 catch up 指“追赶进度”（catch up on emails），注意区分语境。",
+      "example": {
+        "en": "It was so good catching up — let's not wait another year next time!",
+        "zh": "今天叙旧太开心了——下次可别再隔一年才见啦！"
+      }
+    },
+    {
+      "word": "let you go",
+      "phonetic": "/let juː ɡoʊ/",
+      "level": 2,
+      "zh": "不耽误你了 / 先放你去忙吧",
+      "tag": "高情商收尾 · 优雅结束通话或闲聊",
+      "en_gloss": "A polite, considerate way to wrap up a phone call or chat without sounding abrupt.",
+      "zh_gloss": "想体面结束一场有点长的电话或偶遇寒暄，别直说 I want to stop talking；微笑着说 Well, I'll let you go!（那不耽误你啦），体贴又利落。",
+      "collocations": [
+        "I'll let you go",
+        "let you get back to it",
+        "better let you run"
+      ],
+      "when_to_use": "挂电话前、走廊聊完几句准备各自回去工作时。",
+      "when_awkward": "注意职场 HR 语境里 let someone go 是委婉指“裁员”，加了 I'll let you go 才是告别。",
+      "example": {
+        "en": "Well, I'll let you get back to your afternoon — talk soon!",
+        "zh": "好啦，不耽误你下午忙正事了——回头再聊！"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "friend",
+      "mood"
+    ],
+    "SD": [
+      "thank-compliment",
+      "agree-disagree"
+    ],
+    "FW": [
+      "well"
+    ],
+    "Others": [
+      "no-worries",
+      "discourse-flow"
+    ],
+    "notes_zh": "寒暄与告别四件套：轻松开场 how's it going，久别重逢 what have you been up to，暖心叙旧 catch up，体面收尾 I'll let you go。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种真实社交破冰与收尾瞬间，彻底告别僵硬的教科书式寒暄。",
+    "prompt_en": "Switch greeting, catch-up, and sign-off moments to sound effortlessly natural.",
+    "base_intent_zh": "核心意图：用母语者日常节奏自然开场、叙旧与体面告别",
+    "base_intent_en": "Core Intent: Opening, warming up, and wrapping up chats naturally",
+    "meters": [
+      {
+        "id": "warmth",
+        "label_zh": "亲切温度",
+        "label_en": "Warmth"
+      },
+      {
+        "id": "ease",
+        "label_zh": "松弛自然度",
+        "label_en": "Ease"
+      }
+    ],
+    "channels": [
+      {
+        "id": "greet",
+        "label_zh": "开场 · 日常偶遇",
+        "label_en": "Casual Opener",
+        "icon": "👋",
+        "word": "how's it going",
+        "register": "Breezy · 松弛招呼",
+        "meters": {
+          "warmth": 82,
+          "ease": 96
+        },
+        "reply_en": "Hey! How's it going? Staying dry in this rain?",
+        "reply_zh": "嗨！最近怎么样？下这么大雨没淋湿吧？",
+        "note_zh": "一句近况 + 一句天气，秒融冰。",
+        "note_en": "Light opener plus a shared-moment hook breaks the ice instantly."
+      },
+      {
+        "id": "reunion",
+        "label_zh": "久别 · 打开话匣",
+        "label_en": "Reconnecting",
+        "icon": "🌟",
+        "word": "what have you been up to",
+        "register": "Warm · 关切近况",
+        "meters": {
+          "warmth": 92,
+          "ease": 90
+        },
+        "reply_en": "So good to see you! What have you been up to since the summer?",
+        "reply_zh": "见到你真好！夏天过后你都在忙些啥呀？",
+        "note_zh": "比干巴巴问近况更有画面感。",
+        "note_en": "Invites real stories rather than a one-word 'fine'."
+      },
+      {
+        "id": "catchup",
+        "label_zh": "邀约 · 约杯叙旧",
+        "label_en": "Coffee Invite",
+        "icon": "☕",
+        "word": "catch up",
+        "register": "Friendly · 轻松邀约",
+        "meters": {
+          "warmth": 94,
+          "ease": 92
+        },
+        "reply_en": "Let's grab coffee next week and properly catch up!",
+        "reply_zh": "下周咱们找时间喝杯咖啡好好叙叙旧吧！",
+        "note_zh": "表达重视又毫无压迫感。",
+        "note_en": "Signals genuine warmth without feeling formal."
+      },
+      {
+        "id": "signoff",
+        "label_zh": "收尾 · 体面告别",
+        "label_en": "Graceful Exit",
+        "icon": "✨",
+        "word": "let you go",
+        "register": "Considerate · 贴心收场",
+        "meters": {
+          "warmth": 88,
+          "ease": 95
+        },
+        "reply_en": "Anyway, I'll let you go — great running into you!",
+        "reply_zh": "好啦，不耽误你了——偶遇真开心！",
+        "note_zh": "把告别说成“体贴对方时间”，舒服收尾。",
+        "note_en": "Frames ending the chat as respecting their time."
+      }
+    ]
+  }
+}

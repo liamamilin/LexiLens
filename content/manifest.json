@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 282,
+  "total_clusters": 286,
   "total_rus": 25,
   "total_series": 8,
   "total_irregular_verbs": 90,
@@ -807,6 +807,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "airport-hotel",
+      "file": "airport-hotel.json",
+      "category": "SD",
+      "ru": "daily-life",
+      "status": "evergreen",
+      "macro": "check in",
+      "toy": "context-mixer"
+    },
+    {
       "id": "angry",
       "file": "angry.json",
       "category": "SD",
@@ -1084,6 +1093,15 @@
       "status": "evergreen",
       "macro": "explain",
       "toy": "direction-compass"
+    },
+    {
+      "id": "false-friends",
+      "file": "false-friends.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "false friends",
+      "toy": "logic-switch"
     },
     {
       "id": "fit",
@@ -2481,6 +2499,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "small-talk",
+      "file": "small-talk.json",
+      "category": "Others",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "hello / bye",
+      "toy": "context-mixer"
+    },
+    {
       "id": "spoiler-alert",
       "file": "spoiler-alert.json",
       "category": "Others",
@@ -2514,6 +2541,15 @@
       "ru": "climate",
       "status": "evergreen",
       "macro": "bad weather",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "video-call",
+      "file": "video-call.json",
+      "category": "Others",
+      "ru": "work",
+      "status": "evergreen",
+      "macro": "online meeting",
       "toy": "context-mixer"
     },
     {
