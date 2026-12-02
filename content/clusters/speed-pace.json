@@ -2,7 +2,11 @@
   "id": "speed-pace",
   "category": "SD",
   "ru": "matter-space",
-  "related_rus": ["body", "work", "technology"],
+  "related_rus": [
+    "body",
+    "work",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "fast / slow",
@@ -29,7 +33,12 @@
       "example": {
         "en": "A brisk twenty-minute walk after lunch clears afternoon fog.",
         "zh": "午饭后轻快地走上二十分钟能一扫午后困意。"
-      }
+      },
+      "collocations": [
+        "brisk morning walk",
+        "at a brisk pace",
+        "brisk autumn breeze"
+      ]
     },
     {
       "word": "rapid",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Rapid advances in battery chemistry lowered electric bike prices.",
         "zh": "电池化学领域的迅猛进步拉低了电动自行车的价格。"
-      }
+      },
+      "collocations": [
+        "rapid growth",
+        "rapid response",
+        "rapid change"
+      ]
     },
     {
       "word": "leisurely",
@@ -59,7 +73,12 @@
       "example": {
         "en": "On Sunday mornings we enjoy a leisurely breakfast on the balcony.",
         "zh": "周日早晨我们喜欢在阳台上从容悠闲地吃顿早餐。"
-      }
+      },
+      "collocations": [
+        "leisurely stroll",
+        "leisurely Sunday brunch",
+        "at a leisurely pace"
+      ]
     },
     {
       "word": "sluggish",
@@ -74,14 +93,30 @@
       "example": {
         "en": "Clearing the old cache fixed the sluggish startup immediately.",
         "zh": "清理旧缓存后，卡顿迟缓的启动速度立刻恢复了。"
-      }
+      },
+      "collocations": [
+        "sluggish Wi-Fi",
+        "feel sluggish after lunch",
+        "sluggish economy"
+      ]
     }
   ],
   "links": {
-    "RU": ["space-scale", "system"],
-    "SD": ["walk", "increase"],
-    "FW": ["size-scale", "tech-adj"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "space-scale",
+      "system"
+    ],
+    "SD": [
+      "walk",
+      "increase"
+    ],
+    "FW": [
+      "size-scale",
+      "tech-adj"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "速度不止快慢两极，还分能量感：brisk（轻快利落）、rapid（迅猛飙升）、leisurely（从容松弛）、sluggish（迟缓发沉）。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "The afternoon moved at a {verb} pace.",
     "template_zh": "整个下午都以一种{zh_verb}的节奏推进。",
     "points": [
-      { "word": "sluggish", "past": "sluggish", "zh_verb": "迟缓发沉、提不起劲", "x": 16, "y": 18, "tier": "micro", "note_zh": "带贬义的慢：卡顿、困倦、缺乏动力。", "note_en": "Heavy, low-energy slowness — stuck or groggy." },
-      { "word": "leisurely", "past": "leisurely", "zh_verb": "从容惬意、不赶时间", "x": 22, "y": 78, "tier": "micro", "note_zh": "带褒义的慢：主动放慢脚步享受当下。", "note_en": "Pleasantly unhurried and relaxed by choice." },
-      { "word": "steady", "past": "steady", "zh_verb": "稳健均衡（中性基准）", "x": 50, "y": 50, "tier": "macro", "note_zh": "不急不躁的稳健基准节奏。", "note_en": "Balanced, reliable baseline tempo." },
-      { "word": "brisk", "past": "brisk", "zh_verb": "轻快利落、神清气爽", "x": 76, "y": 82, "tier": "micro", "note_zh": "快而不慌，像清晨快步走一样充满活力。", "note_en": "Lively, crisp, and energetic without chaos." },
-      { "word": "rapid", "past": "rapid", "zh_verb": "迅猛急剧、高强度加速", "x": 90, "y": 42, "tier": "micro", "note_zh": "偏正式，强调短时间内急剧发生的变化。", "note_en": "Very fast and dramatic, especially for change." }
+      {
+        "word": "sluggish",
+        "past": "sluggish",
+        "zh_verb": "迟缓发沉、提不起劲",
+        "x": 16,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "带贬义的慢：卡顿、困倦、缺乏动力。",
+        "note_en": "Heavy, low-energy slowness — stuck or groggy."
+      },
+      {
+        "word": "leisurely",
+        "past": "leisurely",
+        "zh_verb": "从容惬意、不赶时间",
+        "x": 22,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "带褒义的慢：主动放慢脚步享受当下。",
+        "note_en": "Pleasantly unhurried and relaxed by choice."
+      },
+      {
+        "word": "steady",
+        "past": "steady",
+        "zh_verb": "稳健均衡（中性基准）",
+        "x": 50,
+        "y": 50,
+        "tier": "macro",
+        "note_zh": "不急不躁的稳健基准节奏。",
+        "note_en": "Balanced, reliable baseline tempo."
+      },
+      {
+        "word": "brisk",
+        "past": "brisk",
+        "zh_verb": "轻快利落、神清气爽",
+        "x": 76,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "快而不慌，像清晨快步走一样充满活力。",
+        "note_en": "Lively, crisp, and energetic without chaos."
+      },
+      {
+        "word": "rapid",
+        "past": "rapid",
+        "zh_verb": "迅猛急剧、高强度加速",
+        "x": 90,
+        "y": 42,
+        "tier": "micro",
+        "note_zh": "偏正式，强调短时间内急剧发生的变化。",
+        "note_en": "Very fast and dramatic, especially for change."
+      }
     ]
   }
 }

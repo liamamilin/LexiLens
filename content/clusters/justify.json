@@ -2,7 +2,11 @@
   "id": "justify",
   "category": "SD",
   "ru": "values",
-  "related_rus": ["governance-law", "language", "society"],
+  "related_rus": [
+    "governance-law",
+    "language",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "justify",
@@ -78,10 +82,21 @@
     }
   ],
   "links": {
-    "RU": ["belief", "ethics"],
-    "SD": ["choose", "judge"],
-    "FW": ["values-prep", "moral-adj"],
-    "Others": ["walk-the-talk"],
+    "RU": [
+      "belief",
+      "ethics"
+    ],
+    "SD": [
+      "choose",
+      "judge"
+    ],
+    "FW": [
+      "values-prep",
+      "moral-adj"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "为观点辩护的四种含金量：rationalize（自欺找补）→ justify（证明合理）→ defend（正面捍卫）→ uphold（庄严托举底线）。"
   },
   "toy": {
@@ -89,8 +104,16 @@
     "prompt_zh": "同样是在“解释或维护一个立场”，切换不同语境，区分「事后找补」「中性证明」「正面捍卫」与「庄严坚守」。",
     "prompt_en": "Mix sincerity and formality to feel the line between 'rationalize', 'justify', 'defend', and 'uphold'.",
     "meters": [
-      { "id": "sincerity", "label_zh": "诚恳度", "label_en": "Sincerity" },
-      { "id": "formality", "label_zh": "庄重度", "label_en": "Formality" }
+      {
+        "id": "sincerity",
+        "label_zh": "诚恳度",
+        "label_en": "Sincerity"
+      },
+      {
+        "id": "formality",
+        "label_zh": "庄重度",
+        "label_en": "Formality"
+      }
     ],
     "channels": [
       {
@@ -100,7 +123,10 @@
         "icon": "🎭",
         "word": "rationalize",
         "register": "Critical · 心理剖析",
-        "meters": { "sincerity": 22, "formality": 58 },
+        "meters": {
+          "sincerity": 22,
+          "formality": 58
+        },
         "reply_en": "Stop trying to rationalize the delay—we simply underestimated the work.",
         "reply_zh": "别再试图把延期合理化了——我们就是低估了工作量。",
         "note_zh": "戳破“听起来很合理、其实是找借口”的心理防线。"
@@ -112,7 +138,10 @@
         "icon": "💬",
         "word": "justify",
         "register": "Neutral · 中性论证",
-        "meters": { "sincerity": 65, "formality": 55 },
+        "meters": {
+          "sincerity": 65,
+          "formality": 55
+        },
         "reply_en": "Can you justify the extra cost with clear user benefits?",
         "reply_zh": "你能用明确的用户收益来证明这笔额外开销是合理的吗？",
         "note_zh": "最通用的“拿理由证明站得住脚”。"
@@ -124,7 +153,10 @@
         "icon": "🛡️",
         "word": "defend",
         "register": "Principled · 勇敢发声",
-        "meters": { "sincerity": 88, "formality": 72 },
+        "meters": {
+          "sincerity": 88,
+          "formality": 72
+        },
         "reply_en": "We will always defend our users' right to inspect their own data.",
         "reply_zh": "我们将始终捍卫用户查看自己数据的权利。",
         "note_zh": "面对质疑正面护盘，自带守护感与力量。"
@@ -136,11 +168,16 @@
         "icon": "🏛️",
         "word": "uphold",
         "register": "Formal · 制度级守护",
-        "meters": { "sincerity": 92, "formality": 94 },
+        "meters": {
+          "sincerity": 92,
+          "formality": 94
+        },
         "reply_en": "Every reviewer pledges to uphold the committee's fairness standards.",
         "reply_zh": "每位评审员都承诺维护委员会的公正标准。",
         "note_zh": "极正式的公共承诺，适合宪章、准则与制度场合。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：区分“找借口”“讲依据”“正面捍卫”与“原则坚守”",
+    "base_intent_en": "Core Intent: Separating excuses from principled defense"
   }
 }

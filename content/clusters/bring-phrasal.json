@@ -2,7 +2,11 @@
   "id": "bring-phrasal",
   "category": "SD",
   "ru": "cross-ru",
-  "related_rus": ["language", "history", "society"],
+  "related_rus": [
+    "language",
+    "history",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "bring",
@@ -29,7 +33,12 @@
       "example": {
         "en": "I'm glad you brought up mobile layout before we shipped.",
         "zh": "很高兴你在我们上线前提出了移动端排版的问题。"
-      }
+      },
+      "collocations": [
+        "bring up a topic",
+        "bring up a concern",
+        "bring up kids"
+      ]
     },
     {
       "word": "bring about",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Better public transit can bring about quieter, cleaner neighborhoods.",
         "zh": "更完善的公共交通能促成更安静、更洁净的社区。"
-      }
+      },
+      "collocations": [
+        "bring about change",
+        "bring about reform",
+        "bring about a shift"
+      ]
     },
     {
       "word": "bring back",
@@ -59,7 +73,12 @@
       "example": {
         "en": "The smell of roasted chestnuts always brings back childhood winters.",
         "zh": "糖炒栗子的香气总能瞬间唤起童年的冬天。"
-      }
+      },
+      "collocations": [
+        "bring back memories",
+        "bring back an old trend",
+        "bring it back"
+      ]
     },
     {
       "word": "bring out",
@@ -74,14 +93,30 @@
       "example": {
         "en": "A pinch of sea salt really brings out the sweetness of dark chocolate.",
         "zh": "一小撮海盐真能把黑巧克力的甘甜彻底激发出来。"
-      }
+      },
+      "collocations": [
+        "bring out the best in",
+        "bring out the flavor",
+        "bring out a new edition"
+      ]
     }
   ],
   "links": {
-    "RU": ["memory", "tradition"],
-    "SD": ["get-phrasal", "make-phrasal", "evolve"],
-    "FW": ["sci-cause"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "memory",
+      "tradition"
+    ],
+    "SD": [
+      "get-phrasal",
+      "make-phrasal",
+      "evolve"
+    ],
+    "FW": [
+      "sci-cause"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "bring 的四个引出方向：up（抛上桌面聊）、about（促成大变革）、back（唤回记忆与经典）、out（点亮隐藏风味与潜能）。"
   },
   "toy": {

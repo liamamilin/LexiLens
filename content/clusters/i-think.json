@@ -2,7 +2,10 @@
   "id": "i-think",
   "category": "Others",
   "ru": "mind",
-  "related_rus": ["language", "work"],
+  "related_rus": [
+    "language",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "I think",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I suppose we could test the simpler layout first and see how users react.",
         "zh": "我想我们大概可以先测一下更简单的布局，看看用户反应。"
-      }
+      },
+      "collocations": [
+        "I suppose so",
+        "I suppose you're right",
+        "I suppose we could try"
+      ]
     },
     {
       "word": "from my perspective",
@@ -44,7 +52,12 @@
       "example": {
         "en": "From my perspective, cutting clutter matters more than adding extra charts.",
         "zh": "从我的视角来看，删掉杂乱信息比多加几张图表更重要。"
-      }
+      },
+      "collocations": [
+        "from my perspective",
+        "from a user's perspective",
+        "shift perspective"
+      ]
     },
     {
       "word": "I'd argue",
@@ -59,7 +72,12 @@
       "example": {
         "en": "I'd argue that four reusable toys beat twenty one-off gimmicks.",
         "zh": "我认为四套可复用的玩具引擎比二十个一次性花活儿强得多。"
-      }
+      },
+      "collocations": [
+        "I'd argue that...",
+        "I'd strongly argue",
+        "one could argue"
+      ]
     },
     {
       "word": "if you ask me",
@@ -74,14 +92,32 @@
       "example": {
         "en": "If you ask me, simplicity is the hardest part of any design.",
         "zh": "要我说啊，把东西做简单才是所有设计里最难的部分。"
-      }
+      },
+      "collocations": [
+        "if you ask me",
+        "if you ask me, it's worth it",
+        "honestly, if you ask me"
+      ]
     }
   ],
   "links": {
-    "RU": ["thought", "focus"],
-    "SD": ["think", "know", "decide"],
-    "FW": ["why-mind", "though-mind"],
-    "Others": ["well", "yes"],
+    "RU": [
+      "thought",
+      "focus"
+    ],
+    "SD": [
+      "think",
+      "know",
+      "decide"
+    ],
+    "FW": [
+      "why-mind",
+      "though-mind"
+    ],
+    "Others": [
+      "well",
+      "yes"
+    ],
     "notes_zh": "把单调的 I think 换成 I suppose / from my perspective / I'd argue / if you ask me，你在英语里的“思考分量”立刻上两个台阶。"
   },
   "toy": {

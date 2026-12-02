@@ -2,7 +2,10 @@
   "id": "size-scale",
   "category": "FW",
   "ru": "matter-space",
-  "related_rus": ["city", "daily-life"],
+  "related_rus": [
+    "city",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "big / small",
@@ -29,7 +32,12 @@
       "example": {
         "en": "This compact folding keyboard slips right into a coat pocket.",
         "zh": "这款紧凑型折叠键盘能直接塞进外套口袋。"
-      }
+      },
+      "collocations": [
+        "compact camera",
+        "compact apartment",
+        "compact design"
+      ]
     },
     {
       "word": "cozy",
@@ -44,7 +52,12 @@
       "example": {
         "en": "We ducked into a cozy corner café to wait out the rain.",
         "zh": "我们钻进一家温馨的街角咖啡馆躲雨。"
-      }
+      },
+      "collocations": [
+        "cozy corner café",
+        "cozy studio",
+        "warm and cozy"
+      ]
     },
     {
       "word": "spacious",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The renovated library feels bright and surprisingly spacious.",
         "zh": "翻新后的图书馆显得明亮而且出乎意料地宽敞通透。"
-      }
+      },
+      "collocations": [
+        "spacious living room",
+        "spacious cabin",
+        "bright and spacious"
+      ]
     },
     {
       "word": "massive",
@@ -74,14 +92,29 @@
       "example": {
         "en": "Switching to static JSON gave the site a massive speed boost.",
         "zh": "改用静态 JSON 让网站加载速度获得了巨大的提升。"
-      }
+      },
+      "collocations": [
+        "massive crowd",
+        "massive upgrade",
+        "massive difference"
+      ]
     }
   ],
   "links": {
-    "RU": ["space-scale", "building"],
-    "SD": ["speed-pace", "stretch"],
-    "FW": ["ms-shape"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "space-scale",
+      "building"
+    ],
+    "SD": [
+      "speed-pace",
+      "stretch"
+    ],
+    "FW": [
+      "ms-shape"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "把平淡的 big / small 调出质感：compact（精巧省空间）、cozy（小而温暖）、spacious（宽敞有呼吸感）、massive（体量震撼）。"
   },
   "toy": {

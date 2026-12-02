@@ -1,0 +1,204 @@
+{
+  "id": "thank-compliment",
+  "category": "Others",
+  "ru": "relationships",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "language"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "thank you / nice",
+    "phonetic": "/θæŋk juː / naɪs/",
+    "zh": "谢谢 / 真不错（大词 · 致谢与接赞锚点）",
+    "en_gloss": "Warm, specific ways to express gratitude and respond naturally when someone thanks or compliments you.",
+    "zh_gloss": "告别只会说 Thank you 和 You're welcome：换成 appreciate it、you made my day、don't mention it 与 you're too kind，人和人的距离一下就拉近了。",
+    "example": {
+      "en": "Really appreciate you jumping in on short notice — you saved our afternoon.",
+      "zh": "真太感谢你临时救场了——你救了我们一下午。"
+    }
+  },
+  "micros": [
+    {
+      "word": "appreciate it",
+      "phonetic": "/əˈpriːʃieɪt ɪt/",
+      "level": 1,
+      "zh": "太感谢了 / 感激不尽",
+      "tag": "万能升级版 · 职场与日常皆宜",
+      "en_gloss": "A sincere, slightly warmer alternative to 'thank you' that acknowledges someone's effort.",
+      "zh_gloss": "比干巴巴的 Thanks 更有分量，听起来像“我真切看到了你的付出”，发 Slack、写邮件、咖啡馆接杯子全都能用。",
+      "collocations": [
+        "really appreciate it",
+        "I appreciate your help",
+        "much appreciated"
+      ],
+      "when_to_use": "感谢同事帮忙评审、邻居代收快递、朋友热心推荐。",
+      "when_awkward": "把“感谢你”说成 I appreciate you 虽在美式口语流行，但正式邮件最好写明具体事（I appreciate your time）。",
+      "example": {
+        "en": "Thanks for sending the notes over so quickly — really appreciate it!",
+        "zh": "谢谢这么快把纪要发过来——太感谢了！"
+      }
+    },
+    {
+      "word": "you made my day",
+      "phonetic": "/juː meɪd maɪ deɪ/",
+      "level": 2,
+      "zh": "你让我今天开心极了",
+      "tag": "高情绪价值 · 真诚接赞/致谢",
+      "en_gloss": "Tells someone their kind word, gift, or surprise was the highlight of your entire day.",
+      "zh_gloss": "收到一句走心的夸奖或意外小惊喜时，回一句 You just made my day!，对方听了也会跟着开心一整天。",
+      "collocations": [
+        "you made my day",
+        "that really made my day",
+        "make someone's day"
+      ],
+      "when_to_use": "收到暖心好评、朋友突然带了你爱喝的咖啡、陌生人真诚夸赞。",
+      "when_awkward": "对方只是顺手帮你按了一下电梯门，说 you made my day 会显得太夸张。",
+      "example": {
+        "en": "Hearing that the guide helped you pass the interview really made my day.",
+        "zh": "听说这份指南帮你通过了面试，我今天真是开心极了。"
+      }
+    },
+    {
+      "word": "don't mention it",
+      "phonetic": "/doʊnt ˈmenʃən ɪt/",
+      "level": 1,
+      "zh": "别客气 / 小事一桩",
+      "tag": "自然回谢 · 替代教科书 You're welcome",
+      "en_gloss": "A breezy, polite reply to 'thank you' meaning it was no trouble at all.",
+      "zh_gloss": "教科书只会教 You're welcome，母语者帮完小忙更常说 Don't mention it（不用提，小事）或 Happy to help（乐意效劳）。",
+      "collocations": [
+        "don't mention it",
+        "happy to help",
+        "anytime"
+      ],
+      "when_to_use": "顺手帮完忙、朋友连声道谢时轻松接住。",
+      "when_awkward": "误解字面意思以为是“别跟别人提这件事”（保密请用 Keep it between us）。",
+      "example": {
+        "en": "Don't mention it — I was heading past the post office anyway.",
+        "zh": "别客气——我本来也要路过邮局的。"
+      }
+    },
+    {
+      "word": "you're too kind",
+      "phonetic": "/jʊr tuː kaɪnd/",
+      "level": 2,
+      "zh": "你太客气了 / 过奖了",
+      "tag": "优雅接夸 · 不卑不亢",
+      "en_gloss": "A gracious, modest way to accept a generous compliment without awkwardly denying it.",
+      "zh_gloss": "被别人热情夸奖时，别再中式自谦说 No, no, I'm terrible；笑着回一句 You're too kind, thank you! 既谦逊又大方。",
+      "collocations": [
+        "you're too kind",
+        "that's so kind of you",
+        "too kind"
+      ],
+      "when_to_use": "演讲结束被夸讲得棒、做饭被夸手艺好、收到长辈或客户盛赞。",
+      "when_awkward": "熟人开玩笑互损时说 you're too kind 容易听起来像反讽。",
+      "example": {
+        "en": "Oh, you're too kind — I'm just glad everyone enjoyed the talk.",
+        "zh": "哎呀你过奖了——大家喜欢这场分享我就很开心了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "friend",
+      "mood"
+    ],
+    "SD": [
+      "praise",
+      "apologize"
+    ],
+    "FW": [
+      "well"
+    ],
+    "Others": [
+      "no-worries",
+      "pitch-in-soc",
+      "agree-disagree"
+    ],
+    "notes_zh": "温暖社交四件套：真诚致谢用 appreciate it，接住大惊喜用 you made my day，轻松回谢用 don't mention it，大方接夸用 you're too kind。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种暖心社交瞬间，告别干巴巴的 Thank you / You're welcome，把感谢与接夸都说得自然走心。",
+    "prompt_en": "Switch gratitude and compliment moments to sound genuinely warm and effortless.",
+    "base_intent_zh": "核心意图：真诚表达感谢，或大方接住别人的谢意与夸奖",
+    "base_intent_en": "Core Intent: Giving sincere thanks and receiving praise gracefully",
+    "meters": [
+      {
+        "id": "warmth",
+        "label_zh": "温暖度",
+        "label_en": "Warmth"
+      },
+      {
+        "id": "modesty",
+        "label_zh": "松弛谦逊度",
+        "label_en": "Grace"
+      }
+    ],
+    "channels": [
+      {
+        "id": "appreciate",
+        "label_zh": "致谢 · 看到你的付出",
+        "label_en": "Sincere Thanks",
+        "icon": "🙏",
+        "word": "appreciate it",
+        "register": "Warm & Professional · 真诚致谢",
+        "meters": {
+          "warmth": 86,
+          "modesty": 82
+        },
+        "reply_en": "Thanks for covering the afternoon call for me — I really appreciate it.",
+        "reply_zh": "谢谢帮我顶了下午那个电话会——真的太感谢了。",
+        "note_zh": "职场与生活通吃，比普通 Thanks 更有温度。"
+      },
+      {
+        "id": "made-my-day",
+        "label_zh": "惊喜 · 开心一整天",
+        "label_en": "Pure Joy",
+        "icon": "☀️",
+        "word": "you made my day",
+        "register": "Heartfelt · 高情绪价值",
+        "meters": {
+          "warmth": 98,
+          "modesty": 78
+        },
+        "reply_en": "Reading your handwritten card totally made my day!",
+        "reply_zh": "读到你手写的卡片，我今天真是开心极了！",
+        "note_zh": "回馈给对方最好的情绪奖励。"
+      },
+      {
+        "id": "dont-mention",
+        "label_zh": "回谢 · 小事别客气",
+        "label_en": "No Trouble",
+        "icon": "😊",
+        "word": "don't mention it",
+        "register": "Breezy · 轻松回谢",
+        "meters": {
+          "warmth": 80,
+          "modesty": 92
+        },
+        "reply_en": "Don't mention it — happy to help anytime you need a second pair of eyes.",
+        "reply_zh": "别客气——什么时候需要人帮忙多看一眼，随时找我。",
+        "note_zh": "自然化解客套，顺手递出善意。"
+      },
+      {
+        "id": "too-kind",
+        "label_zh": "接夸 · 过奖啦谢谢",
+        "label_en": "Gracious Modesty",
+        "icon": "✨",
+        "word": "you're too kind",
+        "register": "Polished · 不卑不亢",
+        "meters": {
+          "warmth": 88,
+          "modesty": 96
+        },
+        "reply_en": "You're too kind — it was truly a team effort from start to finish.",
+        "reply_zh": "你过奖啦——这从头到尾其实是整个团队的功劳。",
+        "note_zh": "微笑收下夸奖，顺势把功劳分给团队，情商拉满。"
+      }
+    ]
+  }
+}

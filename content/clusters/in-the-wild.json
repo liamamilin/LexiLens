@@ -2,7 +2,10 @@
   "id": "in-the-wild",
   "category": "Others",
   "ru": "life",
-  "related_rus": ["environment", "mind"],
+  "related_rus": [
+    "environment",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "nature",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Seeing a snow leopard in the wild is a once-in-a-lifetime thrill.",
         "zh": "在野外亲眼看到一只雪豹是一生难遇的震撼。"
-      }
+      },
+      "collocations": [
+        "spot it in the wild",
+        "animals in the wild",
+        "tested in the wild"
+      ]
     },
     {
       "word": "in its element",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Once the otter slipped into the cold stream, it was completely in its element.",
         "zh": "水獭一滑进冰凉的溪水里，就完全如鱼得水了。"
-      }
+      },
+      "collocations": [
+        "totally in her element",
+        "in his element onstage",
+        "out of my element"
+      ]
     },
     {
       "word": "a breath of fresh air",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Her candid, jargon-free talk was a breath of fresh air at the conference.",
         "zh": "她坦诚又没有黑话的演讲在大会上简直是一股清流。"
-      }
+      },
+      "collocations": [
+        "a breath of fresh air",
+        "step out for a breath of fresh air",
+        "feels like a breath of fresh air"
+      ]
     },
     {
       "word": "survival of the fittest",
@@ -74,14 +92,32 @@
       "example": {
         "en": "In desert ecosystems, survival of the fittest often favors creatures that need the least water.",
         "zh": "在沙漠生态中，适者生存往往偏爱最省水的生物。"
-      }
+      },
+      "collocations": [
+        "survival of the fittest",
+        "intense market competition",
+        "adapt and survive"
+      ]
     }
   ],
   "links": {
-    "RU": ["animal", "bird", "tree"],
-    "SD": ["adapt", "hunt", "breed"],
-    "FW": ["life-prep", "life-where"],
-    "Others": ["yes"],
+    "RU": [
+      "animal",
+      "bird",
+      "tree"
+    ],
+    "SD": [
+      "adapt",
+      "hunt",
+      "breed"
+    ],
+    "FW": [
+      "life-prep",
+      "life-where"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "从大自然借来的四大高光表达：真实野外叫 in the wild，如鱼得水叫 in its element，令人耳目一新叫 a breath of fresh air，适者生存叫 survival of the fittest。"
   },
   "toy": {

@@ -1,0 +1,177 @@
+{
+  "id": "still-yet-already",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "history"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "still / yet / already",
+    "phonetic": "/stɪl / jet / ɔːlˈredi/",
+    "zh": "还 / 还没 / 已经（大词 · 时间进度锚点）",
+    "en_gloss": "Tiny time adverbs that signal whether an action is ongoing, overdue, finished early, or over.",
+    "zh_gloss": "中文一个“还”字，英语得按时间进度拆成四个开关：还在继续（still）、至今还没（yet）、比预期更早完成（already）、彻底结束了（no longer）。",
+    "example": {
+      "en": "We are still waiting for the quote, though they already sent the sample.",
+      "zh": "我们还在等报价单，不过他们已经把样品寄来了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "still",
+      "phonetic": "/stɪl/",
+      "level": 1,
+      "zh": "仍然 / 还在（状态持续）",
+      "tag": "动词之前 · 持续未变",
+      "en_gloss": "Used when a situation continues unchanged from the past into the present.",
+      "zh_gloss": "强调状态“从过去一直延续到现在还没停”，常放在实义动词前、be 动词后（still raining / still lives there）。",
+      "collocations": [
+        "still waiting",
+        "still working on it",
+        "still not sure"
+      ],
+      "when_to_use": "雨还在下、人还在等、想法一直没变。",
+      "when_awkward": "把 still 放在肯定句末尾（不要说 It is raining still）。",
+      "example": {
+        "en": "It is still pouring outside, so let's order delivery.",
+        "zh": "外面还在下瓢泼大雨，咱们点外卖吧。"
+      }
+    },
+    {
+      "word": "yet",
+      "phonetic": "/jet/",
+      "level": 1,
+      "zh": "还（没）/ 已经……了吗（预期中的节点）",
+      "tag": "句尾常客 · 否定与疑问",
+      "en_gloss": "Used at the end of negatives and questions to ask or say whether an expected event has happened up to now.",
+      "zh_gloss": "专门配合否定句和疑问句放句尾：Have you eaten yet?（吃了吗？）/ Not yet（还没，但一会儿会）。",
+      "collocations": [
+        "not yet",
+        "haven't heard back yet",
+        "finished yet?"
+      ],
+      "when_to_use": "催问预期该发生的事、回答“暂时还没”。",
+      "when_awkward": "在普通肯定句里说 I finished it yet（应改为 already）。",
+      "example": {
+        "en": "Have you booked the hotel for Kyoto yet?",
+        "zh": "你订好去京都的酒店了吗？"
+      }
+    },
+    {
+      "word": "already",
+      "phonetic": "/ɔːlˈredi/",
+      "level": 1,
+      "zh": "已经（比预期更快/更早）",
+      "tag": "肯定句为主 · 略带惊讶",
+      "en_gloss": "Signals that something happened sooner than expected or before now.",
+      "zh_gloss": "不仅表示“完成了”，还自带“比你想象得更早”的语气；用在疑问句里表示惊讶（You're done already?!）。",
+      "collocations": [
+        "already done",
+        "already booked",
+        "already know"
+      ],
+      "when_to_use": "汇报提前完成、提醒对方事情早办妥了、惊讶某事来得太快。",
+      "when_awkward": "普通否定句说 I haven't eaten already（应改为 yet）。",
+      "example": {
+        "en": "Don't worry — I've already sent the revised slides to the client.",
+        "zh": "别担心——我已经把改好的演示文稿发给客户了。"
+      }
+    },
+    {
+      "word": "no longer",
+      "phonetic": "/noʊ ˈlɒŋɡər/",
+      "level": 2,
+      "zh": "不再（过去是，现在不是）",
+      "tag": "still 的反面 · 状态终止",
+      "en_gloss": "Indicates that a former habit, rule, or status has come to an end.",
+      "zh_gloss": "正好是 still 的镜像反义词：过去一直如此，但现在已经翻篇了（口语里也常说 not ... anymore）。",
+      "collocations": [
+        "no longer available",
+        "no longer live here",
+        "no longer needed"
+      ],
+      "when_to_use": "商品下架、政策取消、旧习惯彻底戒掉。",
+      "when_awkward": "再叠加 not 造成双重否定（不要说 doesn't no longer work）。",
+      "example": {
+        "en": "That downtown café is no longer open on Mondays.",
+        "zh": "市中心那家咖啡馆现在周一不再营业了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "period",
+      "daily-freq"
+    ],
+    "SD": [
+      "speed-pace",
+      "work-email"
+    ],
+    "FW": [
+      "for-since-during",
+      "until-learn"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
+    "notes_zh": "时间进度四向开关：还在继续用 still，至今还没用 yet，提前完成用 already，彻底翻篇用 no longer。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「时间进度开关」，看同一个项目和生活场景里 still / yet / already / no longer 如何精准切分时间状态。",
+    "prompt_en": "Flip time-progress adverbs to distinguish ongoing, pending, completed, and ended states.",
+    "scenarios": [
+      {
+        "ru": "项目交付进度",
+        "ru_zh": "汇报一份设计稿当前处于哪个阶段",
+        "clause_a_en": "About the homepage redesign:",
+        "clause_a_zh": "关于首页改版这件事：",
+        "switches": [
+          {
+            "word": "still",
+            "zh_word": "still（还在进行中）",
+            "tag": "持续未完",
+            "clause_b_en": "We are still tweaking the mobile header.",
+            "clause_b_zh": "我们还在微调手机端顶栏。",
+            "insight_zh": "强调动作从之前一直延续到现在。"
+          },
+          {
+            "word": "already",
+            "zh_word": "already（已经提前搞定）",
+            "tag": "早于预期",
+            "clause_b_en": "The design team has already signed off on it.",
+            "clause_b_zh": "设计团队已经签字通过了。",
+            "insight_zh": "给对方吃定心丸，表示进度比预期还快。"
+          }
+        ]
+      },
+      {
+        "ru": "约饭与老店状态",
+        "ru_zh": "区分“暂时还没”和“彻底不再”",
+        "clause_a_en": "Did you check that ramen spot on 4th Street?",
+        "clause_a_zh": "你看过四街那家拉面馆了吗？",
+        "switches": [
+          {
+            "word": "yet",
+            "zh_word": "yet（还没开张/还没试）",
+            "tag": "预期等待",
+            "clause_b_en": "They haven't opened for dinner yet.",
+            "clause_b_zh": "他们晚市还没开始营业呢。",
+            "insight_zh": "否定句尾用 yet，暗示一会儿就会开。"
+          },
+          {
+            "word": "no longer",
+            "zh_word": "no longer（不再供应）",
+            "tag": "状态终止",
+            "clause_b_en": "They no longer serve the spicy miso broth.",
+            "clause_b_zh": "他们现在不再供应辣味味噌汤底了。",
+            "insight_zh": "过去有、现在彻底取消，用 no longer 最利落。"
+          }
+        ]
+      }
+    ]
+  }
+}

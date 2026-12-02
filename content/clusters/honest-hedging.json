@@ -2,7 +2,11 @@
   "id": "honest-hedging",
   "category": "Others",
   "ru": "language",
-  "related_rus": ["mind", "relationships", "values"],
+  "related_rus": [
+    "mind",
+    "relationships",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "honestly",
@@ -24,7 +28,11 @@
       "tag": "坦率缓冲 · 聊天高频",
       "en_gloss": "Used to share a candid preference or gentle truth without sounding harsh.",
       "zh_gloss": "用来引出真实想法、哪怕有一点不迎合对方（To be honest, I'd rather stay in tonight）。",
-      "collocations": ["to be honest", "to be completely honest", "if I'm being honest"],
+      "collocations": [
+        "to be honest",
+        "to be completely honest",
+        "if I'm being honest"
+      ],
       "when_to_use": "坦诚表达个人偏好、承认没看懂或温和表达真实感受。",
       "when_awkward": "每说两句话就挂一句 to be honest，反而让人觉得你平时不老实。",
       "example": {
@@ -40,7 +48,11 @@
       "tag": "大度接招 · 化解争论",
       "en_gloss": "A relaxed way to acknowledge that someone's reason or boundary makes total sense.",
       "zh_gloss": "对方解释了为什么不能来、或提出一个你挑不出毛病的反驳，一句 Fair enough（有道理/理解）瞬间显得格局大又好相处。",
-      "collocations": ["fair enough", "that's fair enough", "fair point"],
+      "collocations": [
+        "fair enough",
+        "that's fair enough",
+        "fair point"
+      ],
       "when_to_use": "对方解释原因后爽快理解、在辩论中认可对方的合理观点。",
       "when_awkward": "对方告诉你一件极其悲痛的噩耗，回复 fair enough 会显得冷漠无情。",
       "example": {
@@ -56,7 +68,11 @@
       "tag": "复盘神词 · 冷静反思",
       "en_gloss": "Looking back on a past choice with the clarity you only gain afterward.",
       "zh_gloss": "复盘项目或聊当年决定时最地道的开场：In hindsight, we should have...（事后回头看，我们当初应该……）。",
-      "collocations": ["in hindsight", "with the benefit of hindsight", "hindsight is 20/20"],
+      "collocations": [
+        "in hindsight",
+        "with the benefit of hindsight",
+        "hindsight is 20/20"
+      ],
       "when_to_use": "项目复盘、总结经验教训、温和自嘲当年看走眼。",
       "when_awkward": "对还没发生的事做预测（那要用 looking ahead 而不是 in hindsight）。",
       "example": {
@@ -72,7 +88,10 @@
       "tag": "双面平衡 · 利弊对照",
       "en_gloss": "Used to present the opposite side of a trade-off or comparison.",
       "zh_gloss": "把利弊放在两只手上掂量：一边说好处，另一边用 On the other hand 引出代价或另一面。",
-      "collocations": ["on the other hand", "on one hand..., on the other hand..."],
+      "collocations": [
+        "on the other hand",
+        "on one hand..., on the other hand..."
+      ],
       "when_to_use": "对比两个方案优缺点、展现全面客观的思考视角。",
       "when_awkward": "如果两句话是同一方向的顺承补充，用 besides 或 moreover，别用 on the other hand。",
       "example": {
@@ -82,10 +101,24 @@
     }
   ],
   "links": {
-    "RU": ["word", "tone", "thought"],
-    "SD": ["explain", "judge"],
-    "FW": ["but", "though-mind"],
-    "Others": ["discourse-flow", "diplomatic-work", "i-think"],
+    "RU": [
+      "word",
+      "tone",
+      "thought"
+    ],
+    "SD": [
+      "explain",
+      "judge"
+    ],
+    "FW": [
+      "but",
+      "though-mind"
+    ],
+    "Others": [
+      "discourse-flow",
+      "diplomatic-work",
+      "i-think"
+    ],
     "notes_zh": "让对话充满坦诚与格局的四个标记：to be honest（坦白说）、fair enough（认可有理）、in hindsight（冷静复盘）、on the other hand（平衡两面）。"
   },
   "toy": {
@@ -93,8 +126,16 @@
     "prompt_zh": "切换四种真实对话瞬间，体会母语者如何用四个话语标记展现坦率、大度、复盘与平衡感。",
     "prompt_en": "Switch conversational moments to sound candid, reasonable, reflective, and balanced.",
     "meters": [
-      { "id": "candor", "label_zh": "坦诚度", "label_en": "Candor" },
-      { "id": "balance", "label_zh": "客观平衡度", "label_en": "Balance" }
+      {
+        "id": "candor",
+        "label_zh": "坦诚度",
+        "label_en": "Candor"
+      },
+      {
+        "id": "balance",
+        "label_zh": "客观平衡度",
+        "label_en": "Balance"
+      }
     ],
     "channels": [
       {
@@ -104,7 +145,10 @@
         "icon": "💬",
         "word": "to be honest",
         "register": "Honest · 真实不绕弯",
-        "meters": { "candor": 95, "balance": 55 },
+        "meters": {
+          "candor": 95,
+          "balance": 55
+        },
         "reply_en": "To be honest, I prefer shorter daily sessions over weekend cramming.",
         "reply_zh": "老实说，比起周末突击猛学，我更喜欢每天短时间刷一点。",
         "note_zh": "真诚说出个人真实偏好，拉近距离。"
@@ -116,7 +160,10 @@
         "icon": "🤝",
         "word": "fair enough",
         "register": "Relaxed · 大度接招",
-        "meters": { "candor": 72, "balance": 88 },
+        "meters": {
+          "candor": 72,
+          "balance": 88
+        },
         "reply_en": "You'd rather test it locally before pushing? Fair enough, take your time.",
         "reply_zh": "你想推送前先在本地测一遍？有道理，你慢慢来。",
         "note_zh": "极好用的两词神句：既表达理解，又不显得敷衍。"
@@ -128,7 +175,10 @@
         "icon": "🔭",
         "word": "in hindsight",
         "register": "Reflective · 冷静复盘",
-        "meters": { "candor": 86, "balance": 85 },
+        "meters": {
+          "candor": 86,
+          "balance": 85
+        },
         "reply_en": "In hindsight, adding audio quizzes early would have made learning twice as fun.",
         "reply_zh": "事后回头看，早点加上听音小测会让学习有趣一倍。",
         "note_zh": "复盘总结时的黄金开场，自带成熟自省感。"
@@ -140,11 +190,16 @@
         "icon": "⚖️",
         "word": "on the other hand",
         "register": "Analytical · 全面客观",
-        "meters": { "candor": 68, "balance": 96 },
+        "meters": {
+          "candor": 68,
+          "balance": 96
+        },
         "reply_en": "Remote work gives deep focus; on the other hand, hallway chats spark surprises.",
         "reply_zh": "远程办公能让人深度专注；另一方面，走廊闲聊往往能擦出意外火花。",
         "note_zh": "展示正反双重视角，让发言显得沉稳客观。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：在亮明真实观点前先铺好坦诚、公平或复盘的垫脚石",
+    "base_intent_en": "Core Intent: Framing candid opinions with balance and tact"
   }
 }

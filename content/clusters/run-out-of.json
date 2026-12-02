@@ -2,7 +2,10 @@
   "id": "run-out-of",
   "category": "Others",
   "ru": "resources",
-  "related_rus": ["daily-life", "work"],
+  "related_rus": [
+    "daily-life",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "shortage",
@@ -29,7 +32,12 @@
       "example": {
         "en": "My e-bike ran out of battery two blocks before home, so I pedaled uphill.",
         "zh": "我的电动自行车离家还有两个街区时耗尽了电，只好自己蹬上坡。"
-      }
+      },
+      "collocations": [
+        "run out of time",
+        "run out of coffee",
+        "running out of battery"
+      ]
     },
     {
       "word": "tap into",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Hot springs let town greenhouses tap into free geothermal warmth all winter.",
         "zh": "温泉让小镇的温室整个冬天都能接入免费的地热暖气。"
-      }
+      },
+      "collocations": [
+        "tap into solar energy",
+        "tap into a new market",
+        "tap into your network"
+      ]
     },
     {
       "word": "off the grid",
@@ -59,7 +72,12 @@
       "example": {
         "en": "With six solar panels and a deep well, their mountain cabin runs off the grid.",
         "zh": "靠着六块太阳能板和一口深水井，他们的山间木屋实现了完全离网运行。"
-      }
+      },
+      "collocations": [
+        "live off the grid",
+        "go off the grid for a week",
+        "off-grid cabin"
+      ]
     },
     {
       "word": "blackout",
@@ -74,14 +92,33 @@
       "example": {
         "en": "Backup hospital generators kicked in within two seconds of the city blackout.",
         "zh": "全城大停电后不到两秒，医院的备用发电机就启动了。"
-      }
+      },
+      "collocations": [
+        "city-wide blackout",
+        "power blackout",
+        "media blackout"
+      ]
     }
   ],
   "links": {
-    "RU": ["power", "fuel", "water-res"],
-    "SD": ["mine", "generate", "consume"],
-    "FW": ["res-prep", "res-how"],
-    "Others": ["yes", "in-the-wild"],
+    "RU": [
+      "power",
+      "fuel",
+      "water-res"
+    ],
+    "SD": [
+      "mine",
+      "generate",
+      "consume"
+    ],
+    "FW": [
+      "res-prep",
+      "res-how"
+    ],
+    "Others": [
+      "yes",
+      "in-the-wild"
+    ],
     "notes_zh": "资源与电力场景四大高光短语：用光耗尽叫 run out of，接入潜能叫 tap into，自主离网叫 off the grid，突发全城断电叫 blackout。"
   },
   "toy": {

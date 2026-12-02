@@ -122,12 +122,12 @@ function timeToSpoken(h24, m) {
 
 export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeTool) {
   const isEn = langMode === 'en';
-  const tool = ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation'].includes(activeTool) ? activeTool : 'dates';
+  const tool = ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation', 'ukus'].includes(activeTool) ? activeTool : 'dates';
 
   root.innerHTML = `
     <section class="hero" style="margin-bottom:20px;">
       <div class="hero-eyebrow">
-        ${isEn ? 'Language Toolkit · 6 Interactive Everyday Drills' : '基础工具箱 · 6 大高频封闭系统交互速查'}
+        ${isEn ? 'Language Toolkit · 7 Interactive Everyday Drills' : '基础工具箱 · 7 大高频封闭系统交互速查'}
       </div>
       <h1>${isEn ? 'Dates, Numbers, Units, Colors & Irregular Verbs — interactive, not rote tables.' : '日期、数字、度量衡、颜色指路与不规则动词：直接上手玩熟'}</h1>
       <p>
@@ -157,6 +157,9 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
         <button class="toolkit-tab ${tool === 'pronunciation' ? 'active' : ''}" data-tool="pronunciation">
           🔊 ${isEn ? 'Pronunciation Traps' : '发音排雷 (24)'}
         </button>
+        <button class="toolkit-tab ${tool === 'ukus' ? 'active' : ''}" data-tool="ukus">
+          🇬🇧🇺🇸 ${isEn ? 'UK vs US (32)' : '英美对照 (32)'}
+        </button>
       </div>
       <button class="btn-ghost ${getSpeechRate() < 0.85 ? 'auto-speak-btn active' : ''}" id="tk-rate-btn">
         ${getSpeechRate() < 0.85 ? (isEn ? '🐢 0.7× Slow' : '🐢 0.7× 慢速') : (isEn ? '🐇 Normal' : '🐇 正常语速')}
@@ -181,6 +184,7 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
   else if (tool === 'units') renderUnitsPanel(body, toolkitData?.units_measures, isEn);
   else if (tool === 'colors') renderColorsPanel(body, toolkitData?.colors_directions, isEn);
   else if (tool === 'pronunciation') renderPronunciationPanel(body, toolkitData?.pronunciation_traps, isEn);
+  else if (tool === 'ukus') renderUkUsPanel(body, toolkitData?.uk_us_pairs, isEn);
   else renderIrregularPanel(body, toolkitData?.irregular_verbs, isEn);
 }
 
@@ -590,7 +594,7 @@ function renderIrregularPanel(container, data, isEn) {
     container.innerHTML = `
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">⚡ ${isEn ? `90 Irregular Verbs by Sound Pattern` : `60 个高频不规则动词（按 8 大音变家族记忆）`}</h2>
+          <h2 class="toy-panel-title">⚡ ${isEn ? `90 Irregular Verbs by Sound Pattern` : `90 个高频不规则动词（按 8 大音变家族记忆）`}</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
             <button class="btn-primary" id="toggle-drill-btn">
               ${drillMode ? (isEn ? '📋 Back to Full Grid' : '📋 返回家族词卡') : (isEn ? '🎯 Quick Blind Drill' : '🎯 开启盲测抽查')}
@@ -1218,6 +1222,167 @@ function renderPronunciationPanel(container, data, isEn) {
       quizFb = '';
       paint();
     });
+    bindSpeakButtons(container);
+  }
+
+  paint();
+}
+
+function renderUkUsPanel(container, data, isEn) {
+  const groups = data?.groups || [];
+  let activeGroup = 'ALL';
+  let searchQ = '';
+  let quizIdx = 0;
+  let quizFb = '';
+
+  const UKUS_QUIZ = [
+    {
+      q_zh: '在英国服装店夸朋友的“裤子很好看”，为什么千万别随便说 Nice pants!？',
+      q_en: 'Why can complimenting someone\'s "pants" cause a laugh in the UK?',
+      opts: ['英国 pants 指内裤，长裤要说 trousers', '英国 pants 指外套', '英国没有这个词'],
+      ans: '英国 pants 指内裤，长裤要说 trousers',
+      tip_zh: '在英国 pants = 内裤，长裤要说 trousers；美国则习惯说 pants。',
+    },
+    {
+      q_zh: '在伦敦酒店坐电梯，前台说你的房间在 first floor，你实际要去几楼？',
+      q_en: 'In a London hotel, which floor is the "first floor" in US/Chinese numbering?',
+      opts: ['1 楼（地面层）', '2 楼（地面层上一层）', '地下 1 层'],
+      ans: '2 楼（地面层上一层）',
+      tip_zh: '英国地面层叫 ground floor (G)，first floor 是中国/美国的 2 楼！',
+    },
+    {
+      q_zh: '在伦敦街头找地铁站，为什么看到写着 Subway 的牌子别直接往下冲？',
+      q_en: 'What does a street sign saying "Subway" usually mean in the UK?',
+      opts: ['地下人行过街通道', '高铁站', '快餐店专用入口'],
+      ans: '地下人行过街通道',
+      tip_zh: '英国地铁叫 Underground 或 the Tube，Subway 通常是过街地下通道。',
+    },
+    {
+      q_zh: '在英国小酒馆点一份 fish and chips，这里的 chips 端上来是什么？',
+      q_en: 'When you order "chips" in a British pub, what arrives on your plate?',
+      opts: ['袋装薄脆薯片', '热腾腾的粗炸薯条', '玉米片'],
+      ans: '热腾腾的粗炸薯条',
+      tip_zh: '英式 chips = 美式 fries（粗薯条）；袋装薯片在英国叫 crisps。',
+    },
+  ];
+
+  function paint() {
+    const q = UKUS_QUIZ[quizIdx];
+    const kw = searchQ.trim().toLowerCase();
+
+    container.innerHTML = `
+      <section class="toy-panel">
+        <div class="toy-panel-head">
+          <h2 class="toy-panel-title">🇬🇧🇺🇸 ${isEn ? '32 Everyday UK vs US Vocabulary Traps' : '32 组最高频英美生活词汇对照（防尴尬速查）'}</h2>
+        </div>
+        <p class="toy-prompt">
+          ${isEn ? 'Compare British and American everyday words side by side — tap either badge to hear it spoken.' : '同一件日常东西，英美两地换词甚至意思反转（如 pants / chips / first floor）。点任意词签即可发音。'}
+        </p>
+
+        <div class="challenge-box" style="margin-top:0; margin-bottom:16px;">
+          <div class="challenge-head">
+            <span>⚡ ${isEn ? `UK ↔ US Survival Check (${quizIdx + 1}/${UKUS_QUIZ.length})` : `英美避坑快测 (${quizIdx + 1}/${UKUS_QUIZ.length})`}</span>
+            <button class="btn-ghost" id="next-ukus-quiz">${isEn ? 'Next →' : '换一题 →'}</button>
+          </div>
+          <div style="font-size:15.5px; font-weight:700; margin-bottom:8px;">${isEn ? q.q_en : q.q_zh}</div>
+          <div class="challenge-actions">
+            ${q.opts.map((o) => `<button class="btn-ghost" data-ukusquiz="${escAttr(o)}">${o}</button>`).join('')}
+            ${quizFb ? `<span class="challenge-feedback ${quizFb.startsWith('✓') ? 'ok' : 'miss'}">${quizFb}</span>` : ''}
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
+          <div class="filter-bar" style="margin:0;">
+            <button class="filter-chip ${activeGroup === 'ALL' ? 'active' : ''}" data-ukus-grp="ALL">
+              ${isEn ? 'All 4 Themes (32)' : '全部 4 大场景 (32)'}
+            </button>
+            ${groups
+              .map(
+                (g) => `
+              <button class="filter-chip ${activeGroup === g.id ? 'active' : ''}" data-ukus-grp="${g.id}">
+                ${isEn ? g.title_en : g.title_zh}
+              </button>
+            `
+              )
+              .join('')}
+          </div>
+          <input type="search" id="ukus-search" class="search-input" value="${escAttr(searchQ)}" placeholder="${isEn ? 'Filter UK/US word…' : '搜英式/美式词或中文…'}" />
+        </div>
+
+        ${groups
+          .filter((g) => activeGroup === 'ALL' || g.id === activeGroup)
+          .map((g) => {
+            const items = (g.items || []).filter((it) => !kw || `${it.uk} ${it.us} ${it.zh} ${it.trap_zh}`.toLowerCase().includes(kw));
+            if (!items.length) return '';
+            return `
+              <section class="domain-group-section">
+                <div class="domain-group-head">
+                  <h3 class="domain-group-title"><span>${isEn ? g.title_en : g.title_zh}</span></h3>
+                  <span class="section-sub">${isEn ? g.desc_en : g.desc_zh}</span>
+                </div>
+                <div class="micro-grid">
+                  ${items
+                    .map(
+                      (it) => `
+                    <div class="micro-card">
+                      <div class="micro-head" style="gap:6px; flex-wrap:wrap;">
+                        <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+                          <button class="colloc-chip" data-speak="${escAttr(it.uk.split('/')[0].trim())}" title="UK">🇬🇧 ${it.uk}</button>
+                          <span class="cluster-arrow">↔</span>
+                          <button class="colloc-chip" data-speak="${escAttr(it.us.split('/')[0].trim())}" title="US">🇺🇸 ${it.us}</button>
+                        </div>
+                      </div>
+                      ${isEn ? '' : `<div class="micro-meta"><strong>${it.zh}</strong></div>`}
+                      ${isEn ? '' : `<div class="micro-rule"><strong>避坑：</strong>${it.trap_zh}</div>`}
+                      <div class="micro-example">
+                        <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                          <span>${it.example_en}</span>
+                          <button class="speak-btn" data-speak="${escAttr(it.example_en)}">🔊</button>
+                        </div>
+                      </div>
+                    </div>
+                  `
+                    )
+                    .join('')}
+                </div>
+              </section>
+            `;
+          })
+          .join('')}
+      </section>
+    `;
+
+    container.querySelectorAll('[data-ukusquiz]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        quizFb = btn.dataset.ukusquiz === q.ans
+          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
+          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        paint();
+      });
+    });
+    container.querySelector('#next-ukus-quiz')?.addEventListener('click', () => {
+      quizIdx = (quizIdx + 1) % UKUS_QUIZ.length;
+      quizFb = '';
+      paint();
+    });
+    container.querySelectorAll('[data-ukus-grp]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeGroup = btn.dataset.ukusGrp;
+        paint();
+      });
+    });
+    const sEl = container.querySelector('#ukus-search');
+    if (sEl) {
+      sEl.addEventListener('input', (e) => {
+        searchQ = e.target.value;
+        paint();
+        const nextEl = container.querySelector('#ukus-search');
+        if (nextEl) {
+          nextEl.focus();
+          nextEl.setSelectionRange(searchQ.length, searchQ.length);
+        }
+      });
+    }
     bindSpeakButtons(container);
   }
 

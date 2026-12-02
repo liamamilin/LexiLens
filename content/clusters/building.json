@@ -177,6 +177,14 @@
         "feedback_ok_zh": "没错！乡村温馨小屋在英文里最地道的就是 cottage。",
         "feedback_ok_en": "Right! A cozy countryside home is a 'cottage'.",
         "feedback_miss_zh": "把焦距往左拉：apartment 是城市公寓，skyscraper 是摩天大楼。"
+      },
+      {
+        "scenario_zh": "场景 2：你想形容曼哈顿天际线上高耸入云、玻璃幕墙反光的“摩天大楼”。",
+        "scenario_en": "Scenario 2: You are describing the towering glass high-rises defining Manhattan's skyline.",
+        "target_level": 3,
+        "feedback_ok_zh": "到位！skyscraper 一听就有直插云霄的都市天际线画面。",
+        "feedback_ok_en": "Spot on! 'Skyscraper' instantly paints a towering skyline.",
+        "feedback_miss_zh": "把焦距拉到最高档，找直插云霄的“摩天大楼”。"
       }
     ]
   }

@@ -2,7 +2,11 @@
   "id": "refuse",
   "category": "SD",
   "ru": "relationships",
-  "related_rus": ["work", "language", "values"],
+  "related_rus": [
+    "work",
+    "language",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "say no",
@@ -29,7 +33,12 @@
       "example": {
         "en": "I'm pretty full, so I'll pass on dessert tonight — thanks though!",
         "zh": "我已经很饱了，今晚甜点就先不了——谢谢啦！"
-      }
+      },
+      "collocations": [
+        "I'll pass on dessert",
+        "hard pass",
+        "pass for now"
+      ]
     },
     {
       "word": "decline",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Thank you for thinking of me, but I have to decline due to my Q2 schedule.",
         "zh": "感谢您想到我，但由于第二季度排期已满，我不得不谢绝这次邀请。"
-      }
+      },
+      "collocations": [
+        "politely decline",
+        "decline an invitation",
+        "decline the offer"
+      ]
     },
     {
       "word": "turn down",
@@ -59,7 +73,12 @@
       "example": {
         "en": "They turned down the buyout offer to keep the product independent.",
         "zh": "为了保持产品独立，他们回绝了那份收购要约。"
-      }
+      },
+      "collocations": [
+        "turn down a job offer",
+        "turn down the pitch",
+        "turn someone down gently"
+      ]
     },
     {
       "word": "push back",
@@ -74,14 +93,30 @@
       "example": {
         "en": "We had to push back on the two-day deadline to keep testing thorough.",
         "zh": "为了保证测试充分，我们不得不把两天的紧迫截止期顶了回去。"
-      }
+      },
+      "collocations": [
+        "push back on the deadline",
+        "push back politely",
+        "push back the launch"
+      ]
     }
   ],
   "links": {
-    "RU": ["conflict", "meeting"],
-    "SD": ["apologize", "turn-phrasal", "choose"],
-    "FW": ["values-prep"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "conflict",
+      "meeting"
+    ],
+    "SD": [
+      "apologize",
+      "turn-phrasal",
+      "choose"
+    ],
+    "FW": [
+      "values-prep"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "优雅说“不”的四档力度：pass（轻松跳过）→ decline（体面谢绝）→ turn down（明确回绝）→ push back（职场据理顶回）。"
   },
   "toy": {
@@ -89,8 +124,16 @@
     "prompt_zh": "切换不同社交与职场场景，把生硬的「say no」调成得体的「这次先不了」「体面谢绝」「明确回绝」或「据理顶回」。",
     "prompt_en": "Adjust warmth and firmness to refuse smoothly — from casual 'pass' to 'decline' and 'push back'.",
     "meters": [
-      { "id": "warmth", "label_zh": "温和度", "label_en": "Warmth" },
-      { "id": "firmness", "label_zh": "坚定度", "label_en": "Firmness" }
+      {
+        "id": "warmth",
+        "label_zh": "温和度",
+        "label_en": "Warmth"
+      },
+      {
+        "id": "firmness",
+        "label_zh": "坚定度",
+        "label_en": "Firmness"
+      }
     ],
     "channels": [
       {
@@ -100,7 +143,10 @@
         "icon": "☕",
         "word": "pass",
         "register": "Friendly · 轻松无压",
-        "meters": { "warmth": 88, "firmness": 40 },
+        "meters": {
+          "warmth": 88,
+          "firmness": 40
+        },
         "reply_en": "Sounds fun, though I'll pass on karaoke tonight — see you tomorrow!",
         "reply_zh": "听起来挺好玩，不过今晚唱 K 我就先跳过啦——明天见！",
         "note_zh": "轻松自然，绝不让对方下不来台。"
@@ -112,7 +158,10 @@
         "icon": "✉️",
         "word": "decline",
         "register": "Polite · 体面得体",
-        "meters": { "warmth": 70, "firmness": 75 },
+        "meters": {
+          "warmth": 70,
+          "firmness": 75
+        },
         "reply_en": "I appreciate the invitation, but I must politely decline this quarter.",
         "reply_zh": "非常感谢邀请，但本季度我不得不礼貌谢绝。",
         "note_zh": "职场书信最稳妥的拒绝动词，体面且清楚。"
@@ -124,7 +173,10 @@
         "icon": "🤝",
         "word": "turn down",
         "register": "Clear · 干脆明确",
-        "meters": { "warmth": 50, "firmness": 85 },
+        "meters": {
+          "warmth": 50,
+          "firmness": 85
+        },
         "reply_en": "After reviewing the terms, we decided to turn down the exclusivity deal.",
         "reply_zh": "仔细看过条款后，我们决定回绝这份独家协议。",
         "note_zh": "不拖泥带水，清晰表达决定。"
@@ -136,11 +188,16 @@
         "icon": "🛡️",
         "word": "push back",
         "register": "Assertive · 据理力争",
-        "meters": { "warmth": 42, "firmness": 94 },
+        "meters": {
+          "warmth": 42,
+          "firmness": 94
+        },
         "reply_en": "I want to push back on adding three new modules right before launch.",
         "reply_zh": "对于上线前临时硬塞三个新模块，我想提出反对意见并往回顶一下。",
         "note_zh": "守住质量与排期边界的职场高情商表达。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：守住个人边界，按关系亲疏体面说“不”",
+    "base_intent_en": "Core Intent: Saying no cleanly without burning bridges"
   }
 }

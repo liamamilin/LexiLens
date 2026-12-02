@@ -2,7 +2,11 @@
   "id": "walk-the-talk",
   "category": "Others",
   "ru": "values",
-  "related_rus": ["work", "relationships", "language"],
+  "related_rus": [
+    "work",
+    "relationships",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "honest",
@@ -29,7 +33,12 @@
       "example": {
         "en": "A founder who walks the talk on work-life balance takes real time off too.",
         "zh": "真正言行一致倡导工作生活平衡的创始人，自己也会踏实休假。"
-      }
+      },
+      "collocations": [
+        "walk the talk",
+        "leaders who walk the talk",
+        "walk the walk"
+      ]
     },
     {
       "word": "practice what you preach",
@@ -44,7 +53,12 @@
       "example": {
         "en": "If we tell users to protect their focus, we should practice what we preach.",
         "zh": "如果我们呼吁用户保护专注力，自己就该先以身作则。"
-      }
+      },
+      "collocations": [
+        "practice what you preach",
+        "actually practice what you preach",
+        "lead by example"
+      ]
     },
     {
       "word": "stick to one's guns",
@@ -59,7 +73,12 @@
       "example": {
         "en": "She stuck to her guns and refused to ship the feature without consent.",
         "zh": "她顶住压力坚守立场，拒绝在未获授权的情况下上线该功能。"
-      }
+      },
+      "collocations": [
+        "stick to your guns",
+        "stuck to her guns",
+        "stand firm"
+      ]
     },
     {
       "word": "sell out",
@@ -74,13 +93,29 @@
       "example": {
         "en": "Long-time readers worried the indie magazine would sell out after the buyout.",
         "zh": "老读者们担心这家独立杂志在被收购后会出卖原本的初心。"
-      }
+      },
+      "collocations": [
+        "never sell out",
+        "accused of selling out",
+        "sell out one's values"
+      ]
     }
   ],
   "links": {
-    "RU": ["belief", "ethics", "meaning"],
-    "SD": ["choose", "judge", "justify"],
-    "FW": ["values-prep", "moral-adj"],
+    "RU": [
+      "belief",
+      "ethics",
+      "meaning"
+    ],
+    "SD": [
+      "choose",
+      "judge",
+      "justify"
+    ],
+    "FW": [
+      "values-prep",
+      "moral-adj"
+    ],
     "notes_zh": "把抽象价值观变成有血有肉的句子：honest（朴素锚点）→ walk the talk（行动兑现）→ stick to one's guns（顶住压力）→ sell out（出卖底线）。"
   },
   "toy": {
@@ -88,8 +123,16 @@
     "prompt_zh": "切换沟通氛围，把抽象的「诚实有原则（honest）」换成母语者脱口而出的地道短语。",
     "prompt_en": "Switch social channels to turn abstract 'honest' into vivid idioms like 'walk the talk' and 'stick to your guns'.",
     "meters": [
-      { "id": "warmth", "label_zh": "亲和度", "label_en": "Warmth" },
-      { "id": "sharpness", "label_zh": "锋利度", "label_en": "Sharpness" }
+      {
+        "id": "warmth",
+        "label_zh": "亲和度",
+        "label_en": "Warmth"
+      },
+      {
+        "id": "sharpness",
+        "label_zh": "锋利度",
+        "label_en": "Sharpness"
+      }
     ],
     "channels": [
       {
@@ -99,7 +142,10 @@
         "icon": "💬",
         "word": "honest",
         "register": "Plain · 平实坦诚",
-        "meters": { "warmth": 72, "sharpness": 35 },
+        "meters": {
+          "warmth": 72,
+          "sharpness": 35
+        },
         "reply_en": "We just want an honest conversation about what we owe our users.",
         "reply_zh": "我们只是想坦诚聊聊，我们对用户究竟负有哪些责任。",
         "note_zh": "不绕弯子，最温和自然的起步。"
@@ -111,7 +157,10 @@
         "icon": "🧭",
         "word": "walk the talk",
         "register": "Grounded · 言出必行",
-        "meters": { "warmth": 80, "sharpness": 65 },
+        "meters": {
+          "warmth": 80,
+          "sharpness": 65
+        },
         "reply_en": "Values on a poster mean nothing unless we walk the talk every week.",
         "reply_zh": "墙上的价值观海报毫无意义，除非我们每周都言行一致地做到。",
         "note_zh": "职场文化沟通神句：把口号拉回日常行动。"
@@ -123,7 +172,10 @@
         "icon": "⚓",
         "word": "stick to her guns",
         "register": "Resolute · 寸步不让",
-        "meters": { "warmth": 55, "sharpness": 82 },
+        "meters": {
+          "warmth": 55,
+          "sharpness": 82
+        },
         "reply_en": "Even when the room pushed back, I admired how she chose to stick to her guns.",
         "reply_zh": "哪怕全场都在反对，我依然佩服她选择坚守自己的立场。",
         "note_zh": "自带画面感与骨气，比坚持原则更生动。"
@@ -135,11 +187,16 @@
         "icon": "⚡",
         "word": "sell out",
         "register": "Sharp · 直戳痛处",
-        "meters": { "warmth": 20, "sharpness": 95 },
+        "meters": {
+          "warmth": 20,
+          "sharpness": 95
+        },
         "reply_en": "If we hide those warnings for ad revenue, we basically sell out our core promise.",
         "reply_zh": "如果我们为了广告收入藏起那些警示，本质上就是出卖了核心承诺。",
         "note_zh": "锋利有力，直指“为了利益背弃初心”。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：用母语者习语评价一个人是否言行一致、坚守底线",
+    "base_intent_en": "Core Intent: Judging integrity and consistency in natural idioms"
   }
 }

@@ -2,7 +2,10 @@
   "id": "hang-in-there",
   "category": "Others",
   "ru": "psychology",
-  "related_rus": ["relationships", "health"],
+  "related_rus": [
+    "relationships",
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "I'm sorry",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I hear you — dealing with constant delays is exhausting.",
         "zh": "我完全懂你——老是遇上延误确实太磨人了。"
-      }
+      },
+      "collocations": [
+        "I hear you",
+        "I hear you loud and clear",
+        "yeah, I hear you"
+      ]
     },
     {
       "word": "that's rough",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Oof, that's rough — losing unsaved work right before lunch hurts.",
         "zh": "哎，这也太糟心了——午饭前丢掉没保存的进度真的痛。"
-      }
+      },
+      "collocations": [
+        "oof, that's rough",
+        "that's rough, buddy",
+        "sounds really rough"
+      ]
     },
     {
       "word": "hang in there",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Hang in there — only two days left until your break starts.",
         "zh": "再撑一下——再过两天你的假期就开始了。"
-      }
+      },
+      "collocations": [
+        "hang in there!",
+        "hang in there, almost Friday",
+        "just hang in there"
+      ]
     },
     {
       "word": "take all the time you need",
@@ -74,13 +92,28 @@
       "example": {
         "en": "There's zero pressure to reply today — take all the time you need.",
         "zh": "今天完全不用急着回复——你需要多久慢慢缓都可以。"
-      }
+      },
+      "collocations": [
+        "take all the time you need",
+        "no rush at all",
+        "take your time"
+      ]
     }
   ],
   "links": {
-    "RU": ["mood", "stress", "fear"],
-    "SD": ["sad", "cope"],
-    "Others": ["get-well", "yes"],
+    "RU": [
+      "mood",
+      "stress",
+      "fear"
+    ],
+    "SD": [
+      "sad",
+      "cope"
+    ],
+    "Others": [
+      "get-well",
+      "yes"
+    ],
     "notes_zh": "别人难过或崩溃时，比干说 cheer up 更有共情力：先接住情绪（I hear you / that's rough），再给空间或轻鼓励（take all the time you need / hang in there）。"
   },
   "toy": {

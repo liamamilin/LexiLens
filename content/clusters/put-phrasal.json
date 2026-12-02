@@ -2,7 +2,11 @@
   "id": "put-phrasal",
   "category": "SD",
   "ru": "cross-ru",
-  "related_rus": ["work", "daily-life", "relationships"],
+  "related_rus": [
+    "work",
+    "daily-life",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "put",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Stop putting off that dentist appointment — book it today.",
         "zh": "别再拖着不约牙医了——今天就约上吧。"
-      }
+      },
+      "collocations": [
+        "put off the meeting",
+        "put off a decision",
+        "stop putting it off"
+      ]
     },
     {
       "word": "put up with",
@@ -44,7 +53,12 @@
       "example": {
         "en": "I don't know how you put up with that noisy fan all summer.",
         "zh": "真不知道你整个夏天是怎么忍受那台吵人的风扇的。"
-      }
+      },
+      "collocations": [
+        "put up with the noise",
+        "can't put up with it",
+        "put up with delays"
+      ]
     },
     {
       "word": "put away",
@@ -59,7 +73,12 @@
       "example": {
         "en": "Let's put our phones away and enjoy dinner together.",
         "zh": "我们把手机收起来，好好一起吃顿晚饭吧。"
-      }
+      },
+      "collocations": [
+        "put away the groceries",
+        "put away your phone",
+        "put some money away"
+      ]
     },
     {
       "word": "put forward",
@@ -74,14 +93,30 @@
       "example": {
         "en": "She put forward a simpler architecture that cut load time in half.",
         "zh": "她提出了一个更简洁的架构，把加载时间砍掉了一半。"
-      }
+      },
+      "collocations": [
+        "put forward a proposal",
+        "put forward an idea",
+        "put forward a candidate"
+      ]
     }
   ],
   "links": {
-    "RU": ["meeting", "clothes"],
-    "SD": ["get-phrasal", "take-phrasal", "turn-phrasal"],
-    "FW": ["work-prep"],
-    "Others": ["no-worries"],
+    "RU": [
+      "meeting",
+      "clothes"
+    ],
+    "SD": [
+      "get-phrasal",
+      "take-phrasal",
+      "turn-phrasal"
+    ],
+    "FW": [
+      "work-prep"
+    ],
+    "Others": [
+      "no-worries"
+    ],
     "notes_zh": "put 的四个空间动作隐喻：off（往后推迟）、up with（顶住忍耐）、away（收进柜子）、forward（推到桌面正式提案）。"
   },
   "toy": {

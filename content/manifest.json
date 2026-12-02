@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 276,
+  "total_clusters": 282,
   "total_rus": 25,
   "total_series": 8,
   "total_irregular_verbs": 90,
@@ -1284,6 +1284,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "make-do",
+      "file": "make-do.json",
+      "category": "SD",
+      "ru": "daily-life",
+      "status": "evergreen",
+      "macro": "make vs do",
+      "toy": "logic-switch"
+    },
+    {
       "id": "make-phrasal",
       "file": "make-phrasal.json",
       "category": "SD",
@@ -1869,6 +1878,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "few-little",
+      "file": "few-little.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "few / little",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "for-since-during",
+      "file": "for-since-during.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "for / since / during",
+      "toy": "logic-switch"
+    },
+    {
       "id": "genre-style",
       "file": "genre-style.json",
       "category": "FW",
@@ -2139,6 +2166,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "still-yet-already",
+      "file": "still-yet-already.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "still / yet / already",
+      "toy": "logic-switch"
+    },
+    {
       "id": "tech-adj",
       "file": "tech-adj.json",
       "category": "FW",
@@ -2218,6 +2254,15 @@
       "status": "evergreen",
       "macro": "full-time",
       "toy": "logic-switch"
+    },
+    {
+      "id": "agree-disagree",
+      "file": "agree-disagree.json",
+      "category": "Others",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "agree / disagree",
+      "toy": "context-mixer"
     },
     {
       "id": "back-to-the-drawing-board",
@@ -2451,6 +2496,15 @@
       "ru": "history",
       "status": "evergreen",
       "macro": "in the past",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "thank-compliment",
+      "file": "thank-compliment.json",
+      "category": "Others",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "thank you / nice",
       "toy": "context-mixer"
     },
     {

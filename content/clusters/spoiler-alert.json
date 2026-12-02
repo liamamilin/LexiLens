@@ -2,7 +2,10 @@
   "id": "spoiler-alert",
   "category": "Others",
   "ru": "media",
-  "related_rus": ["culture-arts", "language"],
+  "related_rus": [
+    "culture-arts",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "watch out",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Spoiler alert: the detective was working with the suspect all along.",
         "zh": "剧透预警：那位侦探从头到尾都在和嫌疑人联手。"
-      }
+      },
+      "collocations": [
+        "spoiler alert!",
+        "minor spoiler alert",
+        "no spoilers, please"
+      ]
     },
     {
       "word": "for context",
@@ -44,7 +52,12 @@
       "example": {
         "en": "For context, that policy was drafted three years before the merger.",
         "zh": "补充个背景，那项政策其实是在合并前三年前就起草好的。"
-      }
+      },
+      "collocations": [
+        "just for context",
+        "for full context",
+        "to give you some context"
+      ]
     },
     {
       "word": "take it with a grain of salt",
@@ -59,7 +72,12 @@
       "example": {
         "en": "I'd take that leak with a grain of salt until the specs go official.",
         "zh": "在参数正式公布之前，那份泄密先姑且听之就好。"
-      }
+      },
+      "collocations": [
+        "take it with a grain of salt",
+        "take online reviews with a grain of salt",
+        "with a pinch of salt"
+      ]
     },
     {
       "word": "no comment",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Asked about the rumored layoffs, the spokesperson had no comment.",
         "zh": "当被问及裁员传闻时，发言人表示无可奉告。"
-      }
+      },
+      "collocations": [
+        "no comment!",
+        "strictly no comment",
+        "decline to comment"
+      ]
     }
   ],
   "links": {
-    "RU": ["news", "post", "ad"],
-    "SD": ["share", "report"],
-    "FW": ["media-source", "media-prep"],
-    "Others": ["yes"],
+    "RU": [
+      "news",
+      "post",
+      "ad"
+    ],
+    "SD": [
+      "share",
+      "report"
+    ],
+    "FW": [
+      "media-source",
+      "media-prep"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "信息交流中的四大“保护色”话术：防剧透用 spoiler alert，防断章取义用 for context，防轻信用 take it with a grain of salt，拒答用 no comment。"
   },
   "toy": {

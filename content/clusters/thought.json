@@ -172,6 +172,14 @@
         "feedback_ok_zh": "答对了！用 hunch 既表达了判断，又诚实说明还没验证。",
         "feedback_ok_en": "Exactly right! 'Hunch' communicates intuition without overclaiming.",
         "feedback_miss_zh": "再试试：这里需要一个明确表示“凭直觉猜、还没实证”的小词。"
+      },
+      {
+        "scenario_zh": "场景 2：用户在访谈里随口说了一句话，让你瞬间看穿产品滞销的本质——这种高含金量发现怎么说？",
+        "scenario_en": "Scenario 2: A single user remark reveals the deep root cause behind a product problem.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！insight 专指直击本质的“深度洞察”，比 thought 分量重得多。",
+        "feedback_ok_en": "Nailed it! 'Insight' captures that sharp, root-cause realization.",
+        "feedback_miss_zh": "再拉近一格，找表示“深度洞察”的最高精度小词。"
       }
     ]
   }

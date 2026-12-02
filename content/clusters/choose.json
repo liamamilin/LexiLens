@@ -2,7 +2,11 @@
   "id": "choose",
   "category": "SD",
   "ru": "values",
-  "related_rus": ["work", "mind", "governance-law"],
+  "related_rus": [
+    "work",
+    "mind",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "choose",
@@ -78,10 +82,22 @@
     }
   ],
   "links": {
-    "RU": ["belief", "ethics", "meaning"],
-    "SD": ["judge", "justify"],
-    "FW": ["values-prep", "moral-adj"],
-    "Others": ["walk-the-talk"],
+    "RU": [
+      "belief",
+      "ethics",
+      "meaning"
+    ],
+    "SD": [
+      "judge",
+      "justify"
+    ],
+    "FW": [
+      "values-prep",
+      "moral-adj"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "面临两难时的动词光谱：weigh（先掂量轻重）→ choose（做出选择）→ compromise（折中让步）→ commit（锁定承诺）。"
   },
   "toy": {
@@ -89,8 +105,16 @@
     "prompt_zh": "面对艰难取舍，切换不同沟通场景，看看「选择（choose）」怎样变成「权衡」「折中」或「坚定承诺」。",
     "prompt_en": "Switch decision contexts to see how 'choose' shifts into 'weigh', 'compromise', or 'commit'.",
     "meters": [
-      { "id": "resolve", "label_zh": "决断力", "label_en": "Resolve" },
-      { "id": "formality", "label_zh": "庄重度", "label_en": "Formality" }
+      {
+        "id": "resolve",
+        "label_zh": "决断力",
+        "label_en": "Resolve"
+      },
+      {
+        "id": "formality",
+        "label_zh": "庄重度",
+        "label_en": "Formality"
+      }
     ],
     "channels": [
       {
@@ -100,7 +124,10 @@
         "icon": "💬",
         "word": "choose",
         "register": "Neutral · 中性通用",
-        "meters": { "resolve": 55, "formality": 40 },
+        "meters": {
+          "resolve": 55,
+          "formality": 40
+        },
         "reply_en": "When two good options clash, we have to choose what matters most.",
         "reply_zh": "当两个好选项冲突时，我们必须选出最看重的那一个。",
         "note_zh": "最自然直接的入口词，不刻意拔高。"
@@ -112,7 +139,10 @@
         "icon": "⚖️",
         "word": "weigh",
         "register": "Thoughtful · 理性掂量",
-        "meters": { "resolve": 45, "formality": 72 },
+        "meters": {
+          "resolve": 45,
+          "formality": 72
+        },
         "reply_en": "Before voting, let's weigh the privacy risks against the convenience.",
         "reply_zh": "投票前，我们先权衡一下隐私风险和便利性。",
         "note_zh": "把情绪降温，体现决策前的审慎感。"
@@ -124,7 +154,10 @@
         "icon": "🤝",
         "word": "compromise",
         "register": "Pragmatic · 务实求同",
-        "meters": { "resolve": 60, "formality": 68 },
+        "meters": {
+          "resolve": 60,
+          "formality": 68
+        },
         "reply_en": "Neither side got everything, so we agreed to compromise on the timeline.",
         "reply_zh": "双方都没法全拿，于是我们同意在时间线上各自退让折中。",
         "note_zh": "在非原则细节上各退一步，体现合作诚意。"
@@ -136,11 +169,16 @@
         "icon": "🏛️",
         "word": "commit",
         "register": "Formal · 坚定担当",
-        "meters": { "resolve": 95, "formality": 86 },
+        "meters": {
+          "resolve": 95,
+          "formality": 86
+        },
         "reply_en": "Starting today, we commit to open standards across every release.",
         "reply_zh": "从今天起，我们承诺在每次发布中都坚守开放标准。",
         "note_zh": "锁死立场、公开担责，力度远强于普通 choose。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：在多个选项间亮明你的取舍方式与决心程度",
+    "base_intent_en": "Core Intent: Expressing how you weigh, compromise, or commit"
   }
 }

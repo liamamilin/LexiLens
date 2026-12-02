@@ -2,7 +2,11 @@
   "id": "take-phrasal",
   "category": "SD",
   "ru": "cross-ru",
-  "related_rus": ["work", "economy", "learning"],
+  "related_rus": [
+    "work",
+    "economy",
+    "learning"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "take",
@@ -29,7 +33,12 @@
       "example": {
         "en": "The indie tool really took off once teachers began sharing it.",
         "zh": "老师们开始互相推荐后，这个独立工具一下子就火了起来。"
-      }
+      },
+      "collocations": [
+        "flight takes off",
+        "take off your coat",
+        "career took off"
+      ]
     },
     {
       "word": "take on",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Be careful not to take on three major projects at once.",
         "zh": "小心别一口气同时扛下三个大项目。"
-      }
+      },
+      "collocations": [
+        "take on a challenge",
+        "take on extra work",
+        "take on a new role"
+      ]
     },
     {
       "word": "take over",
@@ -59,7 +73,12 @@
       "example": {
         "en": "I can take over the release notes while you are on vacation.",
         "zh": "你休假期间我可以接手来写发布说明。"
-      }
+      },
+      "collocations": [
+        "take over the project",
+        "take over the wheel",
+        "AI taking over"
+      ]
     },
     {
       "word": "take in",
@@ -74,14 +93,30 @@
       "example": {
         "en": "Pause for a minute — that is a lot of new data to take in.",
         "zh": "先停一分钟——这些新数据的信息量太大，需要消化一下。"
-      }
+      },
+      "collocations": [
+        "take in the view",
+        "a lot to take in",
+        "take in a stray cat"
+      ]
     }
   ],
   "links": {
-    "RU": ["job", "company"],
-    "SD": ["get-phrasal", "put-phrasal", "manage"],
-    "FW": ["work-prep"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "job",
+      "company"
+    ],
+    "SD": [
+      "get-phrasal",
+      "put-phrasal",
+      "manage"
+    ],
+    "FW": [
+      "work-prep"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "take 的四个方向感：off（向上起飞爆火）、on（扛在肩上）、over（接过方向盘）、in（收进心里慢慢消化）。"
   },
   "toy": {

@@ -2,7 +2,10 @@
   "id": "stand-the-test-of-time",
   "category": "Others",
   "ru": "history",
-  "related_rus": ["culture-arts", "values"],
+  "related_rus": [
+    "culture-arts",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "in the past",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Clear, simple design principles always stand the test of time.",
         "zh": "清晰简洁的设计原则总能经受住时间的考验。"
-      }
+      },
+      "collocations": [
+        "stand the test of time",
+        "classic designs stand the test of time",
+        "built to last"
+      ]
     },
     {
       "word": "in hindsight",
@@ -44,7 +52,12 @@
       "example": {
         "en": "In hindsight, tearing down the downtown tramway in the 1950s was a mistake.",
         "zh": "事后看来，上世纪五十年代拆除市中心有轨电车是个错误。"
-      }
+      },
+      "collocations": [
+        "in hindsight",
+        "with the benefit of hindsight",
+        "hindsight is 20/20"
+      ]
     },
     {
       "word": "ahead of its time",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Her 1972 electric-bike prototype was twenty years ahead of its time.",
         "zh": "她 1972 年设计的电动自行车原型领先了整整二十年。"
-      }
+      },
+      "collocations": [
+        "way ahead of its time",
+        "ahead of the curve",
+        "visionary and ahead of its time"
+      ]
     },
     {
       "word": "a thing of the past",
@@ -74,14 +92,33 @@
       "example": {
         "en": "Paper bus punch cards are nearly a thing of the past in most cities.",
         "zh": "在大多数城市，纸质公交打孔票几乎已经成为历史。"
-      }
+      },
+      "collocations": [
+        "a thing of the past",
+        "become a thing of the past",
+        "relic of the past"
+      ]
     }
   ],
   "links": {
-    "RU": ["period", "event", "heritage"],
-    "SD": ["record-past", "evolve", "remember-past"],
-    "FW": ["hist-prep", "hist-when"],
-    "Others": ["yes", "by-the-book"],
+    "RU": [
+      "period",
+      "event",
+      "heritage"
+    ],
+    "SD": [
+      "record-past",
+      "evolve",
+      "remember-past"
+    ],
+    "FW": [
+      "hist-prep",
+      "hist-when"
+    ],
+    "Others": [
+      "yes",
+      "by-the-book"
+    ],
     "notes_zh": "历史视角的四大点睛习语：历久弥新叫 stand the test of time，事后复盘叫 in hindsight，超前领先叫 ahead of its time，彻底淘汰叫 a thing of the past。"
   },
   "toy": {

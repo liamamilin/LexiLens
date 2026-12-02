@@ -2,7 +2,10 @@
   "id": "out-of-thin-air",
   "category": "Others",
   "ru": "matter-space",
-  "related_rus": ["language", "mind"],
+  "related_rus": [
+    "language",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "suddenly",
@@ -29,7 +32,12 @@
       "example": {
         "en": "You can't pull reliable statistics out of thin air — show the survey data.",
         "zh": "你不能凭空编出靠谱的统计数字——把调查数据拿出来。"
-      }
+      },
+      "collocations": [
+        "appear out of thin air",
+        "vanish into thin air",
+        "make numbers up out of thin air"
+      ]
     },
     {
       "word": "set in stone",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Our travel dates aren't set in stone yet, so feel free to suggest alternatives.",
         "zh": "我们的出行日期还没完全定死，欢迎随时提替代方案。"
-      }
+      },
+      "collocations": [
+        "not set in stone",
+        "nothing is set in stone",
+        "carved in stone"
+      ]
     },
     {
       "word": "tip of the iceberg",
@@ -59,7 +72,12 @@
       "example": {
         "en": "These three delayed shipments are just the tip of the iceberg at the port.",
         "zh": "这三批延误的货物只是港口积压问题的冰山一角。"
-      }
+      },
+      "collocations": [
+        "just the tip of the iceberg",
+        "only the tip of the iceberg",
+        "beneath the surface"
+      ]
     },
     {
       "word": "once in a blue moon",
@@ -74,14 +92,33 @@
       "example": {
         "en": "We live in different cities now, so we only catch up in person once in a blue moon.",
         "zh": "我们现在住在不同城市，所以极少能线下碰面叙旧。"
-      }
+      },
+      "collocations": [
+        "once in a blue moon",
+        "happens once in a blue moon",
+        "rare as a blue moon"
+      ]
     }
   ],
   "links": {
-    "RU": ["material", "space-scale", "light"],
-    "SD": ["shine", "measure-ms", "stretch"],
-    "FW": ["ms-prep", "ms-shape"],
-    "Others": ["stand-the-test-of-time", "yes"],
+    "RU": [
+      "material",
+      "space-scale",
+      "light"
+    ],
+    "SD": [
+      "shine",
+      "measure-ms",
+      "stretch"
+    ],
+    "FW": [
+      "ms-prep",
+      "ms-shape"
+    ],
+    "Others": [
+      "stand-the-test-of-time",
+      "yes"
+    ],
     "notes_zh": "物理与时空借来的四大金句：凭空出现叫 out of thin air，不可更改叫 set in stone，冰山一角叫 tip of the iceberg，极罕见叫 once in a blue moon。"
   },
   "toy": {

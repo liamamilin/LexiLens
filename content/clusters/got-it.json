@@ -2,7 +2,10 @@
   "id": "got-it",
   "category": "Others",
   "ru": "learning",
-  "related_rus": ["language", "work"],
+  "related_rus": [
+    "language",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "got it",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Ah, that makes total sense — 'by' is for actions and 'with' is for tools.",
         "zh": "啊，这下完全说得通了——by 配动作，with 配工具。"
-      }
+      },
+      "collocations": [
+        "that makes total sense",
+        "makes sense to me",
+        "now it makes sense"
+      ]
     },
     {
       "word": "rings a bell",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The word 'euphemism' rings a bell, though I forget its exact meaning.",
         "zh": "euphemism 这个词听着挺耳熟的，不过我忘了具体什么意思。"
-      }
+      },
+      "collocations": [
+        "that name rings a bell",
+        "doesn't ring a bell",
+        "vaguely rings a bell"
+      ]
     },
     {
       "word": "you lost me",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Wait, you lost me at the third example — could we back up a second?",
         "zh": "等等，第三个例子那儿我没跟上——能往回退一步吗？"
-      }
+      },
+      "collocations": [
+        "wait, you lost me",
+        "you lost me at the math part",
+        "sorry, you lost me there"
+      ]
     },
     {
       "word": "run that by me again",
@@ -74,13 +92,29 @@
       "example": {
         "en": "Could you run that by me again? I want to make sure I got the nuance right.",
         "zh": "能再给我顺一遍吗？我想确认自己把那个微差拿捏准了。"
-      }
+      },
+      "collocations": [
+        "run that by me again?",
+        "could you run that past me?",
+        "let me run this by you"
+      ]
     }
   ],
   "links": {
-    "RU": ["skill", "mistake", "method"],
-    "SD": ["understand", "learn"],
-    "Others": ["yes", "well", "i-think"],
+    "RU": [
+      "skill",
+      "mistake",
+      "method"
+    ],
+    "SD": [
+      "understand",
+      "learn"
+    ],
+    "Others": [
+      "yes",
+      "well",
+      "i-think"
+    ],
     "notes_zh": "学习与请教最高频的五句实时反馈：完全懂了（got it / makes sense）、有点耳熟（rings a bell）、没跟上礼貌叫停（you lost me / run that by me again）。"
   },
   "toy": {

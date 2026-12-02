@@ -2,7 +2,10 @@
   "id": "no-worries",
   "category": "Others",
   "ru": "relationships",
-  "related_rus": ["language", "daily-life"],
+  "related_rus": [
+    "language",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "you're welcome",
@@ -29,7 +32,12 @@
       "example": {
         "en": "\"Sorry I forgot to attach the file!\" — \"No worries, send it whenever.\"",
         "zh": "“抱歉刚才忘加附件了！”——“没事儿，随时发就行。”"
-      }
+      },
+      "collocations": [
+        "no worries at all",
+        "no worries, take your time",
+        "oh, no worries!"
+      ]
     },
     {
       "word": "no problem",
@@ -44,7 +52,12 @@
       "example": {
         "en": "\"Thanks for holding the elevator!\" — \"No problem!\"",
         "zh": "“谢谢帮我按住电梯！”——“没问题，小事！”"
-      }
+      },
+      "collocations": [
+        "no problem at all",
+        "sure, no problem",
+        "no problem whatsoever"
+      ]
     },
     {
       "word": "anytime",
@@ -59,7 +72,12 @@
       "example": {
         "en": "\"Thanks for walking me through the whole setup!\" — \"Anytime!\"",
         "zh": "“谢谢你带我把整套配置走了一遍！”——“随时找我！”"
-      }
+      },
+      "collocations": [
+        "anytime!",
+        "happy to help, anytime",
+        "call me anytime"
+      ]
     },
     {
       "word": "my pleasure",
@@ -74,13 +92,28 @@
       "example": {
         "en": "\"Thank you for hosting such a thoughtful dinner.\" — \"My pleasure.\"",
         "zh": "“谢谢您准备了这么用心的晚餐。”——“我的荣幸。”"
-      }
+      },
+      "collocations": [
+        "my pleasure!",
+        "it's truly my pleasure",
+        "the pleasure is mine"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "trust"],
-    "SD": ["support", "meet"],
-    "Others": ["yes", "excuse-me", "help-yourself"],
+    "RU": [
+      "friend",
+      "trust"
+    ],
+    "SD": [
+      "support",
+      "meet"
+    ],
+    "Others": [
+      "yes",
+      "excuse-me",
+      "help-yourself"
+    ],
     "notes_zh": "别每次都机械回复 You're welcome：朋友迟到或感谢用 no worries，日常顺手帮忙用 no problem，希望以后常联系用 anytime，正式优雅场合用 my pleasure。"
   },
   "toy": {

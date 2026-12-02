@@ -52,7 +52,12 @@
       "example": {
         "en": "He squinted at the tiny street sign in the bright afternoon sun.",
         "zh": "在刺眼的午后阳光下，他眯着眼辨认那个小小的路牌。"
-      }
+      },
+      "collocations": [
+        "squint at the screen",
+        "squint in the sunlight",
+        "squint to read"
+      ]
     },
     {
       "word": "peer",
@@ -67,7 +72,12 @@
       "example": {
         "en": "They peered through the foggy window to spot the harbor lights.",
         "zh": "他们凑在起雾的窗前仔细辨认港口的灯光。"
-      }
+      },
+      "collocations": [
+        "peer through the fog",
+        "peer into the room",
+        "peer over one's glasses"
+      ]
     },
     {
       "word": "stare",

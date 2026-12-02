@@ -2,7 +2,10 @@
   "id": "pitch-in-soc",
   "category": "Others",
   "ru": "society",
-  "related_rus": ["relationships", "daily-life"],
+  "related_rus": [
+    "relationships",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "welcome",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Kick off your shoes and make yourself at home while I put the kettle on.",
         "zh": "把鞋脱了就像在自己家一样别客气，我去烧壶水。"
-      }
+      },
+      "collocations": [
+        "make yourself at home",
+        "please, make yourself at home",
+        "feel right at home"
+      ]
     },
     {
       "word": "lend a hand",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Could you lend a hand carrying these folding chairs out to the yard?",
         "zh": "能搭把手把这些折叠椅搬到院子里吗？"
-      }
+      },
+      "collocations": [
+        "lend a hand",
+        "lend a helping hand",
+        "glad to lend a hand"
+      ]
     },
     {
       "word": "count me in",
@@ -59,7 +72,12 @@
       "example": {
         "en": "\"We're planting twenty street trees this Sunday.\" — \"Count me in!\"",
         "zh": "“这周日我们要沿街种二十棵树。”——“算我一个！”"
-      }
+      },
+      "collocations": [
+        "count me in!",
+        "definitely count me in",
+        "count me out this time"
+      ]
     },
     {
       "word": "keep an eye out",
@@ -74,14 +92,33 @@
       "example": {
         "en": "I'm expecting a delivery around noon — could you keep an eye out for it?",
         "zh": "我中午左右有个快递——能帮我留意一下吗？"
-      }
+      },
+      "collocations": [
+        "keep an eye out for",
+        "keep an eye on my bag",
+        "keep a close eye out"
+      ]
     }
   ],
   "links": {
-    "RU": ["neighbor", "group", "tradition"],
-    "SD": ["gather", "volunteer", "protest"],
-    "FW": ["soc-prep", "soc-who"],
-    "Others": ["help-yourself", "no-worries"],
+    "RU": [
+      "neighbor",
+      "group",
+      "tradition"
+    ],
+    "SD": [
+      "gather",
+      "volunteer",
+      "protest"
+    ],
+    "FW": [
+      "soc-prep",
+      "soc-who"
+    ],
+    "Others": [
+      "help-yourself",
+      "no-worries"
+    ],
     "notes_zh": "让社区氛围立刻暖起来的四大金句：迎客别客气用 make yourself at home，帮忙用 lend a hand，入伙用 count me in，托付照看用 keep an eye out。"
   },
   "toy": {

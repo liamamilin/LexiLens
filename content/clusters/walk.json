@@ -72,7 +72,12 @@
       "example": {
         "en": "He staggered back to camp with a heavy backpack.",
         "zh": "他背着沉重的背包踉踉跄跄地回到营地。"
-      }
+      },
+      "collocations": [
+        "stagger home",
+        "stagger under the weight",
+        "stagger back"
+      ]
     },
     {
       "word": "stride",
@@ -127,7 +132,12 @@
       "example": {
         "en": "We dashed across the street before the light turned red.",
         "zh": "红灯亮起前我们一口气冲过了马路。"
-      }
+      },
+      "collocations": [
+        "dash out the door",
+        "make a dash for it",
+        "dash across the street"
+      ]
     }
   ],
   "links": {

@@ -2,7 +2,10 @@
   "id": "back-to-the-drawing-board",
   "category": "Others",
   "ru": "science",
-  "related_rus": ["learning", "technology"],
+  "related_rus": [
+    "learning",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "try again",
@@ -29,7 +32,12 @@
       "example": {
         "en": "When the bridge model buckled at half load, the team went back to the drawing board.",
         "zh": "当桥梁模型在半载时就屈曲变形，团队立刻回到绘图板推倒重来。"
-      }
+      },
+      "collocations": [
+        "back to the drawing board",
+        "head back to the drawing board",
+        "start fresh"
+      ]
     },
     {
       "word": "rule of thumb",
@@ -44,7 +52,12 @@
       "example": {
         "en": "As a rule of thumb, pack one extra liter of water for every two hours in desert sun.",
         "zh": "按经验法则，在沙漠烈日下每徒步两小时就要多带一升水。"
-      }
+      },
+      "collocations": [
+        "good rule of thumb",
+        "as a rule of thumb",
+        "handy rule of thumb"
+      ]
     },
     {
       "word": "margin of error",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The survey carries a three-point margin of error on both sides.",
         "zh": "这项调查结果在正负两端各有三个百分点的误差范围。"
-      }
+      },
+      "collocations": [
+        "slim margin of error",
+        "within the margin of error",
+        "leave room for error"
+      ]
     },
     {
       "word": "eureka moment",
@@ -74,14 +92,33 @@
       "example": {
         "en": "Halfway through her morning jog, she had a eureka moment about the missing equation.",
         "zh": "晨跑到一半时，她对那个缺失的方程突然迎来了灵光乍现的顿悟。"
-      }
+      },
+      "collocations": [
+        "have a eureka moment",
+        "sudden eureka moment",
+        "breakthrough moment"
+      ]
     }
   ],
   "links": {
-    "RU": ["test", "evidence", "theory"],
-    "SD": ["observe-sci", "prove", "discover"],
-    "FW": ["sci-prep", "sci-cause"],
-    "Others": ["got-it", "yes"],
+    "RU": [
+      "test",
+      "evidence",
+      "theory"
+    ],
+    "SD": [
+      "observe-sci",
+      "prove",
+      "discover"
+    ],
+    "FW": [
+      "sci-prep",
+      "sci-cause"
+    ],
+    "Others": [
+      "got-it",
+      "yes"
+    ],
     "notes_zh": "科研与工程界的四大真实心法：挂了重来叫 back to the drawing board，实用经验叫 rule of thumb，承认波动叫 margin of error，顿悟突破叫 eureka moment。"
   },
   "toy": {

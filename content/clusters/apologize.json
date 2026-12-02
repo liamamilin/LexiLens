@@ -2,7 +2,11 @@
   "id": "apologize",
   "category": "SD",
   "ru": "relationships",
-  "related_rus": ["language", "work", "values"],
+  "related_rus": [
+    "language",
+    "work",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "sorry",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Oh, my bad — I sent you last week's link instead of the updated one.",
         "zh": "哎呀我的锅——我把上周的链接发给你了，没发新版。"
-      }
+      },
+      "collocations": [
+        "my bad, totally missed it",
+        "oops, my bad",
+        "my bad on the typo"
+      ]
     },
     {
       "word": "apologize",
@@ -44,7 +53,12 @@
       "example": {
         "en": "We sincerely apologize for the brief outage during tonight's release.",
         "zh": "对于今晚发布期间的短暂服务中断，我们诚挚致歉。"
-      }
+      },
+      "collocations": [
+        "sincerely apologize",
+        "apologize for the delay",
+        "owe you an apology"
+      ]
     },
     {
       "word": "own up",
@@ -59,7 +73,12 @@
       "example": {
         "en": "Teammates respect people who own up quickly and focus on the fix.",
         "zh": "队友们最尊重那些迅速坦承失误并专注解决问题的人。"
-      }
+      },
+      "collocations": [
+        "own up to a mistake",
+        "own up right away",
+        "respect someone who owns up"
+      ]
     },
     {
       "word": "make it up to",
@@ -74,14 +93,31 @@
       "example": {
         "en": "I hate canceling tonight — let me make it up to you with dinner Friday.",
         "zh": "真不忍心取消今晚的约——周五我请吃晚饭补偿你吧。"
-      }
+      },
+      "collocations": [
+        "make it up to you",
+        "let me make it up to you",
+        "make up for missing it"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "trust", "conflict"],
-    "SD": ["refuse", "make-phrasal"],
-    "FW": ["rel-prep"],
-    "Others": ["excuse-me", "no-worries"],
+    "RU": [
+      "friend",
+      "trust",
+      "conflict"
+    ],
+    "SD": [
+      "refuse",
+      "make-phrasal"
+    ],
+    "FW": [
+      "rel-prep"
+    ],
+    "Others": [
+      "excuse-me",
+      "no-worries"
+    ],
     "notes_zh": "道歉的四种分量：my bad（小疏忽自认）→ sorry（日常兜底）→ own up（不甩锅担责）→ apologize（正式郑重）→ make it up to（行动补救）。"
   },
   "toy": {
@@ -89,8 +125,16 @@
     "prompt_zh": "切换不同过错分量与关系亲疏，看看「道歉（sorry）」如何精准切换为「我的锅」「坦诚担责」「正式致歉」与「行动补偿」。",
     "prompt_en": "Mix stakes and formality to tune an apology from 'my bad' to 'apologize' and 'make it up to you'.",
     "meters": [
-      { "id": "formality", "label_zh": "正式度", "label_en": "Formality" },
-      { "id": "weight", "label_zh": "责任分量", "label_en": "Accountability" }
+      {
+        "id": "formality",
+        "label_zh": "正式度",
+        "label_en": "Formality"
+      },
+      {
+        "id": "weight",
+        "label_zh": "责任分量",
+        "label_en": "Accountability"
+      }
     ],
     "channels": [
       {
@@ -100,7 +144,10 @@
         "icon": "😅",
         "word": "my bad",
         "register": "Casual · 轻松自认",
-        "meters": { "formality": 18, "weight": 35 },
+        "meters": {
+          "formality": 18,
+          "weight": 35
+        },
         "reply_en": "Oops, my bad — I muted myself for the first ten seconds!",
         "reply_zh": "哎呀我的锅——前十秒我忘了开麦！",
         "note_zh": "小疏忽立刻认领，气氛轻松不紧绷。"
@@ -112,7 +159,10 @@
         "icon": "🧭",
         "word": "own up",
         "register": "Honest · 不甩锅",
-        "meters": { "formality": 65, "weight": 88 },
+        "meters": {
+          "formality": 65,
+          "weight": 88
+        },
         "reply_en": "I need to own up to skipping that edge-case check before merge.",
         "reply_zh": "我得坦率认责，合并代码前是我跳过了那个边界测试。",
         "note_zh": "主动扛责、不找借口，最赢得团队信任。"
@@ -124,7 +174,10 @@
         "icon": "📩",
         "word": "apologize",
         "register": "Formal · 郑重体面",
-        "meters": { "formality": 92, "weight": 85 },
+        "meters": {
+          "formality": 92,
+          "weight": 85
+        },
         "reply_en": "We sincerely apologize for the billing error and have issued a full refund.",
         "reply_zh": "对于账单错误我们诚挚致歉，并已为您办理全额退款。",
         "note_zh": "正式书面与对外沟通的黄金致歉动词。"
@@ -136,11 +189,16 @@
         "icon": "🎁",
         "word": "make it up to",
         "register": "Warm · 行动修复",
-        "meters": { "formality": 45, "weight": 90 },
+        "meters": {
+          "formality": 45,
+          "weight": 90
+        },
         "reply_en": "I'm so sorry I missed your recital — let me make it up to you this weekend.",
         "reply_zh": "真抱歉错过了你的演奏会——这个周末让我好好补偿你吧。",
         "note_zh": "用具体行动修补遗憾，比重复十遍 sorry 更暖心。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：把“对不起”说到恰如其分，既不敷衍也不矫情",
+    "base_intent_en": "Core Intent: Matching your apology to the weight of the mistake"
   }
 }

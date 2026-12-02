@@ -1,0 +1,177 @@
+{
+  "id": "few-little",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "economy",
+    "daily-life",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "few / little",
+    "phonetic": "/fjuː / ˈlɪtəl/",
+    "zh": "几乎没有 vs 还有一点（大词 · 数量态度锚点）",
+    "en_gloss": "Adding or dropping a single 'a' flips your tone from pessimistic ('almost none') to optimistic ('some, enough to help').",
+    "zh_gloss": "英语里最狡猾的一个字母之差：带 a（a few / a little）是乐观的“还有几个/还有一点”，去掉 a（few / little）立刻变成悲观的“几乎没有”。",
+    "example": {
+      "en": "We still have a little time left, though very few seats remain.",
+      "zh": "我们还有一点时间，不过剩下的座位已经寥寥无几了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "a few",
+      "phonetic": "/ə fjuː/",
+      "level": 1,
+      "zh": "有几个 / 一些（可数 · 肯定语气）",
+      "tag": "可数复数 · 足够聊胜于无",
+      "en_gloss": "A small but positive number of countable things ('some, a handful').",
+      "zh_gloss": "接可数名词复数，语气偏正向：“虽然不多，但好歹有几个”（I have a few friends here 我在这儿有几个朋友）。",
+      "collocations": [
+        "a few minutes",
+        "a few friends",
+        "a few tweaks"
+      ],
+      "when_to_use": "表达“还有几分钟”“改几个小地方就好”“我有几位朋友”。",
+      "when_awkward": "接不可数名词（不要说 a few water 或 a few advice）。",
+      "example": {
+        "en": "Give me a few minutes to double-check the numbers.",
+        "zh": "给我几分钟再核对一下这组数字。"
+      }
+    },
+    {
+      "word": "few",
+      "phonetic": "/fjuː/",
+      "level": 2,
+      "zh": "几乎没有 / 寥寥无几（可数 · 否定语气）",
+      "tag": "可数复数 · 强调稀缺遗憾",
+      "en_gloss": "Almost none of a countable group — carries a negative or disappointed tone.",
+      "zh_gloss": "少了那个 a，态度瞬间转冷：Few people noticed = 几乎没人注意到（比 a few 少了乐观感，常和 very 连用）。",
+      "collocations": [
+        "very few people",
+        "few options left",
+        "few exceptions"
+      ],
+      "when_to_use": "强调“几乎没人报名”“所剩无几”“罕见例外”。",
+      "when_awkward": "想礼貌说“我带了点小礼物”，千万别漏掉 a 说成 I brought few gifts。",
+      "example": {
+        "en": "Very few attendees stayed until the end of the three-hour panel.",
+        "zh": "几乎没有几位观众留到了三小时圆桌讨论的最后。"
+      }
+    },
+    {
+      "word": "a little",
+      "phonetic": "/ə ˈlɪtəl/",
+      "level": 1,
+      "zh": "有一点（不可数 · 肯定语气）",
+      "tag": "不可数名词 · 够用/舒缓",
+      "en_gloss": "A small but helpful amount of an uncountable noun (time, money, patience, milk).",
+      "zh_gloss": "接不可数名词，语气积极温和：a little patience（多一点耐心）、a little coffee（来一点咖啡）。",
+      "collocations": [
+        "a little time",
+        "a little help",
+        "a little patience"
+      ],
+      "when_to_use": "表示“还有点时间”“加一点糖”“稍微帮一下忙”。",
+      "when_awkward": "接可数复数（不要说 a little apples）。",
+      "example": {
+        "en": "With a little practice, those silent letters become second nature.",
+        "zh": "稍微练一练，那些不发音字母就会变成肌肉记忆。"
+      }
+    },
+    {
+      "word": "little",
+      "phonetic": "/ˈlɪtəl/",
+      "level": 2,
+      "zh": "几乎没有（不可数 · 否定语气）",
+      "tag": "不可数名词 · 紧迫/悲观",
+      "en_gloss": "Hardly any of an uncountable resource — signals scarcity or urgency.",
+      "zh_gloss": "去掉 a 后表示“所剩无几、快不够了”：There is little hope（几乎没希望了）、little room for error（几乎没有容错空间）。",
+      "collocations": [
+        "little hope",
+        "little time left",
+        "little room for error"
+      ],
+      "when_to_use": "提醒时间快耗尽、预算几乎为零、容错空间极小。",
+      "when_awkward": "别人问你需要帮忙吗，想说“帮一点点”却说成 little help。",
+      "example": {
+        "en": "We have little time left before the boarding gate closes.",
+        "zh": "离登机口关闭几乎没剩什么时间了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "money",
+      "period"
+    ],
+    "SD": [
+      "size-scale",
+      "increase"
+    ],
+    "FW": [
+      "still-yet-already",
+      "for-since-during"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
+    "notes_zh": "一字之差定悲喜：可数用 few，不可数用 little；带 a 是乐观“还有一点”，不带 a 是悲观“几乎没有”。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「a 字开关」，感受同一句话加上或去掉一个字母 a，说话人的心情如何从“还有希望”瞬间变成“几乎没戏”。",
+    "prompt_en": "Add or drop a single 'a' to flip a sentence from optimistic to scarce.",
+    "scenarios": [
+      {
+        "ru": "航班登机前（不可数：time）",
+        "ru_zh": "同样是看表，心情完全相反",
+        "clause_a_en": "Look at the clock:",
+        "clause_a_zh": "快看表：",
+        "switches": [
+          {
+            "word": "a little",
+            "zh_word": "a little（还有点时间，别慌）",
+            "tag": "乐观从容",
+            "clause_b_en": "We still have a little time to grab coffee.",
+            "clause_b_zh": "我们还有一点时间去买杯咖啡。",
+            "insight_zh": "带 a 传递从容感：不多，但够用。"
+          },
+          {
+            "word": "little",
+            "zh_word": "little（几乎没时间了，快跑）",
+            "tag": "紧迫预警",
+            "clause_b_en": "We have very little time left — let's run to the gate.",
+            "clause_b_zh": "我们几乎没剩什么时间了——快跑去登机口吧。",
+            "insight_zh": "去掉 a 立刻拉响警报：几乎耗尽。"
+          }
+        ]
+      },
+      {
+        "ru": "新城市社交（可数：friends）",
+        "ru_zh": "一句自我介绍，差一个 a 含义天壤之别",
+        "clause_a_en": "Since moving to Seattle,",
+        "clause_a_zh": "搬到西雅图以后，",
+        "switches": [
+          {
+            "word": "a few",
+            "zh_word": "a few（交到了几个朋友）",
+            "tag": "暖心肯定",
+            "clause_b_en": "I've made a few close friends at the climbing gym.",
+            "clause_b_zh": "我在攀岩馆交到了几个要好的朋友。",
+            "insight_zh": "a few 表示虽然不多但很开心。"
+          },
+          {
+            "word": "few",
+            "zh_word": "few（几乎没什么朋友）",
+            "tag": "孤单否定",
+            "clause_b_en": "I've made very few friends so far, so weekends feel quiet.",
+            "clause_b_zh": "我目前几乎没交到什么朋友，所以周末有点冷清。",
+            "insight_zh": "少了 a 就变成了倾诉孤单。"
+          }
+        ]
+      }
+    ]
+  }
+}

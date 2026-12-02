@@ -2,7 +2,10 @@
   "id": "encore",
   "category": "Others",
   "ru": "culture-arts",
-  "related_rus": ["language", "relationships"],
+  "related_rus": [
+    "language",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "great",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Bravo! That final violin cadenza brought the whole hall to its feet.",
         "zh": "太精彩了！最后那段小提琴华彩让全场观众起立鼓掌。"
-      }
+      },
+      "collocations": [
+        "bravo!",
+        "bravo on the performance",
+        "a huge bravo to the team"
+      ]
     },
     {
       "word": "encore",
@@ -44,7 +52,12 @@
       "example": {
         "en": "They saved their biggest hit for the second encore.",
         "zh": "他们把最火的那首代表作留到了第二次安可返场。"
-      }
+      },
+      "collocations": [
+        "call for an encore",
+        "encore performance",
+        "play an encore"
+      ]
     },
     {
       "word": "must-watch",
@@ -59,7 +72,12 @@
       "example": {
         "en": "If you enjoy design history, that short documentary is a must-watch.",
         "zh": "如果你喜欢设计史，那部短纪录片绝对是必看之作。"
-      }
+      },
+      "collocations": [
+        "an absolute must-watch",
+        "must-watch documentary",
+        "must-read book"
+      ]
     },
     {
       "word": "acquired taste",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Free jazz can be an acquired taste, though it's thrilling live.",
         "zh": "自由爵士算是个需要慢慢品的门类，不过听现场非常过瘾。"
-      }
+      },
+      "collocations": [
+        "an acquired taste",
+        "blue cheese is an acquired taste",
+        "definitely an acquired taste"
+      ]
     }
   ],
   "links": {
-    "RU": ["music", "movie", "art"],
-    "SD": ["review", "play"],
-    "FW": ["genre-style", "culture-prep"],
-    "Others": ["yes"],
+    "RU": [
+      "music",
+      "movie",
+      "art"
+    ],
+    "SD": [
+      "review",
+      "play"
+    ],
+    "FW": [
+      "genre-style",
+      "culture-prep"
+    ],
+    "Others": [
+      "yes"
+    ],
     "notes_zh": "观演后的高级反应话术：剧场喝彩喊 bravo，演唱会求返场喊 encore，强力安利用 must-watch，小众慢热委婉说 acquired taste。"
   },
   "toy": {

@@ -2,7 +2,10 @@
   "id": "out-of-office",
   "category": "Others",
   "ru": "work",
-  "related_rus": ["language", "relationships"],
+  "related_rus": [
+    "language",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "busy",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Sorry for the late reply — I've been swamped with audit prep all week.",
         "zh": "抱歉晚回——我这周一直被审计准备工作淹没了。"
-      }
+      },
+      "collocations": [
+        "totally swamped this week",
+        "swamped with emails",
+        "swamped at work"
+      ]
     },
     {
       "word": "on my plate",
@@ -44,7 +52,12 @@
       "example": {
         "en": "I'd love to help, though I already have three launches on my plate this month.",
         "zh": "我很想帮忙，不过这个月我手头已经排了三个上线项目。"
-      }
+      },
+      "collocations": [
+        "a lot on my plate",
+        "too much on my plate",
+        "take something off your plate"
+      ]
     },
     {
       "word": "circle back",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Let's circle back on the budget numbers once finance sends the update.",
         "zh": "等财务发来更新数据，我们再回头跟进预算数字。"
-      }
+      },
+      "collocations": [
+        "circle back next week",
+        "let's circle back on this",
+        "circle back after lunch"
+      ]
     },
     {
       "word": "out of office",
@@ -74,14 +92,33 @@
       "example": {
         "en": "I'll be out of office until Monday with limited access to email.",
         "zh": "我将休假至周一，期间查收邮件不便。"
-      }
+      },
+      "collocations": [
+        "out of office reply",
+        "set your OOO",
+        "out of office until Monday"
+      ]
     }
   ],
   "links": {
-    "RU": ["job", "boss", "meeting"],
-    "SD": ["manage", "cooperate", "quit"],
-    "FW": ["work-prep", "work-status"],
-    "Others": ["no-worries", "yes"],
+    "RU": [
+      "job",
+      "boss",
+      "meeting"
+    ],
+    "SD": [
+      "manage",
+      "cooperate",
+      "quit"
+    ],
+    "FW": [
+      "work-prep",
+      "work-status"
+    ],
+    "Others": [
+      "no-worries",
+      "yes"
+    ],
     "notes_zh": "告别生硬的 I'm busy：熟人诉苦用 swamped，委婉拒加塞用 on my plate，体面延后用 circle back，休假立边界用 out of office。"
   },
   "toy": {

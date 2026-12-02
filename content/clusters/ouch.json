@@ -2,7 +2,10 @@
   "id": "ouch",
   "category": "Others",
   "ru": "body",
-  "related_rus": ["health", "language"],
+  "related_rus": [
+    "health",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "ouch",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Phew, I caught the mug before it hit the floor!",
         "zh": "呼，好险！杯子砸到地上前我一把接住了！"
-      }
+      },
+      "collocations": [
+        "phew, that was close!",
+        "phew, made it in time",
+        "phew, what a relief"
+      ]
     },
     {
       "word": "whoa",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Whoa, watch your step — that tile is slippery!",
         "zh": "哇小心脚下——那块地砖很滑！"
-      }
+      },
+      "collocations": [
+        "whoa, slow down!",
+        "whoa, look at that view",
+        "whoa, hold on"
+      ]
     },
     {
       "word": "ugh",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Ugh, my socks are completely soaked from that puddle.",
         "zh": "呃，刚才踩进水坑，我袜子全湿透了。"
-      }
+      },
+      "collocations": [
+        "ugh, Monday mornings",
+        "ugh, I forgot my keys",
+        "ugh, not again"
+      ]
     },
     {
       "word": "yikes",
@@ -74,13 +92,30 @@
       "example": {
         "en": "Yikes, that sunburn looks painful — put some aloe on it.",
         "zh": "嘶，晒伤成这样看着都疼——赶紧涂点芦荟胶。"
-      }
+      },
+      "collocations": [
+        "yikes, that looks painful",
+        "yikes, look at the bill",
+        "yikes, awkward timing"
+      ]
     }
   ],
   "links": {
-    "RU": ["hand", "face", "pain"],
-    "SD": ["touch", "breathe", "hear"],
-    "Others": ["excuse-me", "yes", "well"],
+    "RU": [
+      "hand",
+      "face",
+      "pain"
+    ],
+    "SD": [
+      "touch",
+      "breathe",
+      "hear"
+    ],
+    "Others": [
+      "excuse-me",
+      "yes",
+      "well"
+    ],
     "notes_zh": "美剧和日常口语最地道的“身体本能拟声词”：痛喊 ouch、好险喊 phew、惊呼喊 whoa、嫌弃喊 ugh、替人捏汗喊 yikes。"
   },
   "toy": {

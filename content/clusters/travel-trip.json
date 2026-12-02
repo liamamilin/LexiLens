@@ -2,7 +2,11 @@
   "id": "travel-trip",
   "category": "RU",
   "ru": "city",
-  "related_rus": ["daily-life", "climate", "culture-arts"],
+  "related_rus": [
+    "daily-life",
+    "climate",
+    "culture-arts"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "trip",
@@ -29,7 +33,12 @@
       "example": {
         "en": "We booked a quiet cabin by the lake for a two-day getaway.",
         "zh": "我们在湖边订了一间安静的小木屋，准备来趟两天短途散心。"
-      }
+      },
+      "collocations": [
+        "weekend getaway",
+        "quick beach getaway",
+        "cozy cabin getaway"
+      ]
     },
     {
       "word": "itinerary",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Leave half a day blank on your itinerary just for wandering.",
         "zh": "在行程单上留出半天空白，专门用来随意漫步。"
-      }
+      },
+      "collocations": [
+        "packed itinerary",
+        "flexible itinerary",
+        "share the travel itinerary"
+      ]
     },
     {
       "word": "layover",
@@ -59,7 +73,12 @@
       "example": {
         "en": "A four-hour layover gave us enough time for ramen at the terminal.",
         "zh": "四小时的中转停留给了我们充足时间在航站楼里吃碗拉面。"
-      }
+      },
+      "collocations": [
+        "two-hour layover",
+        "overnight layover",
+        "short layover in Tokyo"
+      ]
     },
     {
       "word": "expedition",
@@ -74,14 +93,31 @@
       "example": {
         "en": "The botanical expedition documented twelve rare alpine mosses.",
         "zh": "这支植物科考远征队记录了十二种珍稀高山苔藓。"
-      }
+      },
+      "collocations": [
+        "mountain expedition",
+        "research expedition",
+        "Arctic expedition"
+      ]
     }
   ],
   "links": {
-    "RU": ["road", "building", "neighborhood"],
-    "SD": ["commute", "order-dining"],
-    "FW": ["city-prep", "size-scale"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "road",
+      "building",
+      "neighborhood"
+    ],
+    "SD": [
+      "commute",
+      "order-dining"
+    ],
+    "FW": [
+      "city-prep",
+      "size-scale"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "出行规模与环节：getaway（周末轻量散心）→ trip（通用旅行）→ itinerary（行程明细）→ layover（机场中转）→ expedition（硬核远征）。"
   },
   "toy": {

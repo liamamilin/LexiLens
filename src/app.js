@@ -190,6 +190,18 @@ function getToolkitMatches(query) {
       }
     }
   }
+  for (const g of state.toolkit.uk_us_pairs?.groups || []) {
+    for (const it of g.items || []) {
+      if (`${it.uk} ${it.us} ${it.zh} ${it.trap_zh}`.toLowerCase().includes(q)) {
+        hits.push({
+          tool: 'ukus',
+          badge: '🇬🇧🇺🇸 UK vs US',
+          title: `${it.uk} ↔ ${it.us}`,
+          sub: `${it.zh} · ${it.trap_zh}`,
+        });
+      }
+    }
+  }
   for (const b of state.toolkit.units_measures?.benchmarks || []) {
     if (`${b.imperial} ${b.metric} ${b.spoken} ${b.anchor_zh}`.toLowerCase().includes(q)) {
       hits.push({
@@ -401,7 +413,7 @@ function renderSeriesList(root) {
       <div class="hero-eyebrow">
         ${isEn ? `${state.series.length} Curated Tracks · Zero Redundancy` : `${state.series.length} 条精选学习路线 · 跨圈层零冗余策展`}
       </div>
-      <h1>${isEn ? 'Follow a curated track instead of guessing where to start.' : '不知道从 251 个词簇哪一关开始？直接挑一条精选系列开刷'}</h1>
+      <h1>${isEn ? 'Follow a curated track instead of guessing where to start.' : `不知道从 ${state.clusters.length} 个词簇哪一关开始？直接挑一条精选系列开刷`}</h1>
       <p>
         ${
           isEn
@@ -1235,7 +1247,7 @@ function navigate(view, param = null) {
     window.location.hash = '#/arena';
   } else if (view === 'toolkit') {
     setActiveSeries(null);
-    if (param && ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation'].includes(param)) {
+    if (param && ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation', 'ukus'].includes(param)) {
       state.activeTool = param;
     }
     window.location.hash = `#/toolkit/${state.activeTool}`;
@@ -1295,7 +1307,7 @@ function syncFromHash() {
     const sub = hash.replace('#/toolkit', '').replace(/^\//, '').trim();
     state.view = 'toolkit';
     state.activeSeriesId = null;
-    state.activeTool = ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation'].includes(sub) ? sub : 'dates';
+    state.activeTool = ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation', 'ukus'].includes(sub) ? sub : 'dates';
     return;
   }
   if (hash.startsWith('#/ru/')) {

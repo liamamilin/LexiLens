@@ -33,7 +33,12 @@
       "example": {
         "en": "He turned down a higher salary to stay with a team he trusted.",
         "zh": "为了留在信任的团队里，他婉拒了一份更高薪的邀约。"
-      }
+      },
+      "collocations": [
+        "turn down an offer",
+        "turn down the volume",
+        "turn down a request"
+      ]
     },
     {
       "word": "turn out",
@@ -48,7 +53,12 @@
       "example": {
         "en": "The rainy hike turned out to be the highlight of our whole trip.",
         "zh": "那场雨中徒步结果竟然成了我们整趟旅行最精彩的一段。"
-      }
+      },
+      "collocations": [
+        "turn out great",
+        "turns out that...",
+        "turn out better than expected"
+      ]
     },
     {
       "word": "turn up",
@@ -63,7 +73,12 @@
       "example": {
         "en": "Don't panic — your missing notebook will probably turn up under the sofa.",
         "zh": "别慌——你弄丢的笔记本多半会从沙发底下冒出来。"
-      }
+      },
+      "collocations": [
+        "turn up late",
+        "turn up the heat",
+        "keys turned up"
+      ]
     },
     {
       "word": "turn into",
@@ -78,7 +93,12 @@
       "example": {
         "en": "A weekend sketch slowly turned into a full living lexicon.",
         "zh": "一个周末的小草图慢慢演变成了一座完整的活词汇花园。"
-      }
+      },
+      "collocations": [
+        "turn into a habit",
+        "turn into a nightmare",
+        "turn ideas into action"
+      ]
     }
   ],
   "links": {

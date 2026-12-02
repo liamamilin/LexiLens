@@ -2,7 +2,11 @@
   "id": "order-dining",
   "category": "SD",
   "ru": "daily-life",
-  "related_rus": ["economy", "relationships", "city"],
+  "related_rus": [
+    "economy",
+    "relationships",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "order",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Let's grab a quick iced coffee before the afternoon session.",
         "zh": "下午场开始前，我们顺手买杯冰咖啡吧。"
-      }
+      },
+      "collocations": [
+        "grab a quick coffee",
+        "grab a bite to eat",
+        "grab a table"
+      ]
     },
     {
       "word": "reserve",
@@ -44,7 +53,12 @@
       "example": {
         "en": "I reserved a quiet corner table for four at seven o'clock.",
         "zh": "我订了一张七点钟的安静四人角落桌。"
-      }
+      },
+      "collocations": [
+        "reserve a table for four",
+        "reserve a window seat",
+        "reserved seating"
+      ]
     },
     {
       "word": "split the bill",
@@ -59,7 +73,12 @@
       "example": {
         "en": "Could we split the bill across two cards, please?",
         "zh": "请问我们可以把账单分两张卡刷吗？"
-      }
+      },
+      "collocations": [
+        "split the bill evenly",
+        "can we split the bill?",
+        "split the check"
+      ]
     },
     {
       "word": "send back",
@@ -74,14 +93,32 @@
       "example": {
         "en": "I hate to send this back, but the soup arrived completely cold.",
         "zh": "真不好意思麻烦退回重做，但这碗汤端上来时已经全凉了。"
-      }
+      },
+      "collocations": [
+        "send a cold dish back",
+        "politely send it back",
+        "send back the steak"
+      ]
     }
   ],
   "links": {
-    "RU": ["meal", "cup", "price"],
-    "SD": ["cook", "buy", "travel-trip"],
-    "FW": ["kitchen-prep"],
-    "Others": ["help-yourself", "on-the-house"],
+    "RU": [
+      "meal",
+      "cup",
+      "price"
+    ],
+    "SD": [
+      "cook",
+      "buy",
+      "travel-trip"
+    ],
+    "FW": [
+      "kitchen-prep"
+    ],
+    "Others": [
+      "help-yourself",
+      "on-the-house"
+    ],
     "notes_zh": "餐厅全流程地道动词：reserve（提前订位）→ grab（顺手快取）→ order（正式点单）→ send back（礼貌退菜）→ split the bill（AA 结账）。"
   },
   "toy": {
@@ -89,8 +126,16 @@
     "prompt_zh": "切换不同用餐与结账场景，看看「点单（order）」怎样变成更地道的「顺手买杯」「提前订座」「礼貌退菜」与「AA 平摊」。",
     "prompt_en": "Switch dining moments to sound natural when grabbing coffee, reserving tables, or splitting the bill.",
     "meters": [
-      { "id": "casualness", "label_zh": "随性度", "label_en": "Casualness" },
-      { "id": "directness", "label_zh": "明确度", "label_en": "Clarity" }
+      {
+        "id": "casualness",
+        "label_zh": "随性度",
+        "label_en": "Casualness"
+      },
+      {
+        "id": "directness",
+        "label_zh": "明确度",
+        "label_en": "Clarity"
+      }
     ],
     "channels": [
       {
@@ -100,7 +145,10 @@
         "icon": "☕",
         "word": "grab",
         "register": "Casual · 轻松自然",
-        "meters": { "casualness": 92, "directness": 75 },
+        "meters": {
+          "casualness": 92,
+          "directness": 75
+        },
         "reply_en": "Want to grab a quick noodle bowl around the corner?",
         "reply_zh": "要不要去拐角那家顺手吃碗面？",
         "note_zh": "日常约饭约咖啡最高频的松弛动词。"
@@ -112,7 +160,10 @@
         "icon": "📅",
         "word": "reserve",
         "register": "Polite · 提前锁定",
-        "meters": { "casualness": 35, "directness": 90 },
+        "meters": {
+          "casualness": 35,
+          "directness": 90
+        },
         "reply_en": "Hi, I'd like to reserve a patio table for three this Saturday at six.",
         "reply_zh": "您好，我想预订本周六晚六点的一张三人露台桌。",
         "note_zh": "打电话或发消息订座的标准礼貌开场。"
@@ -124,7 +175,10 @@
         "icon": "💳",
         "word": "split the bill",
         "register": "Everyday · 告别中式 AA",
-        "meters": { "casualness": 70, "directness": 92 },
+        "meters": {
+          "casualness": 70,
+          "directness": 92
+        },
         "reply_en": "Whenever you have a moment, could we split the bill three ways?",
         "reply_zh": "您方便的时候，可以把账单均分成三份结吗？",
         "note_zh": "母语者最自然的 AA 结账说法。"
@@ -136,11 +190,16 @@
         "icon": "🍽️",
         "word": "send back",
         "register": "Tactful · 客气但明确",
-        "meters": { "casualness": 25, "directness": 86 },
+        "meters": {
+          "casualness": 25,
+          "directness": 86
+        },
         "reply_en": "Excuse me — I hate to send back the pasta, but I asked for no nuts due to an allergy.",
         "reply_zh": "不好意思打扰——真不愿退菜，但我因为过敏点了不要坚果。",
         "note_zh": "先用 I hate to 缓冲，再清晰说明原因，既礼貌又管用。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：在咖啡馆与餐厅自然完成顺手买、订座、退菜与 AA",
+    "base_intent_en": "Core Intent: Handling café runs, bookings, returns, and splitting bills"
   }
 }

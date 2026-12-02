@@ -2,7 +2,10 @@
   "id": "food-texture",
   "category": "RU",
   "ru": "daily-life",
-  "related_rus": ["body", "agriculture"],
+  "related_rus": [
+    "body",
+    "agriculture"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "delicious",
@@ -24,7 +27,11 @@
       "tag": "外皮焦脆 · 煎烤油炸最配",
       "en_gloss": "Pleasantly thin, dry, and crunchy on the outside so it snaps when bitten.",
       "zh_gloss": "咬下去听得见“咔嚓”声的酥脆：炸鸡外皮、烤鸭皮、煎饺底部冰花、刚出炉的法棍外壳。",
-      "collocations": ["golden and crispy", "crispy skin", "crispy edges"],
+      "collocations": [
+        "golden and crispy",
+        "crispy skin",
+        "crispy edges"
+      ],
       "when_to_use": "夸炸鸡、薯条、烤吐司、锅贴底或烤猪皮。",
       "when_awkward": "夸一碗软糯红豆粥或奶油布丁，绝不能用 crispy。",
       "example": {
@@ -40,7 +47,11 @@
       "tag": "肉类与炖菜最高褒奖",
       "en_gloss": "Soft, juicy, and effortless to chew — never dry or tough.",
       "zh_gloss": "夸牛排、红烧肉、清蒸鱼、嫩芦笋“一点不柴、入口即化”的终极口感词。",
-      "collocations": ["juicy and tender", "fork-tender", "tender braised beef"],
+      "collocations": [
+        "juicy and tender",
+        "fork-tender",
+        "tender braised beef"
+      ],
       "when_to_use": "夸慢炖牛腩、嫩煎鸡胸、白切鸡或鲜嫩春笋。",
       "when_awkward": "形容饼干或薯片，饼干变软叫 soggy（返潮），不是 tender。",
       "example": {
@@ -56,7 +67,11 @@
       "tag": "面条、年糕、珍珠奶茶专属",
       "en_gloss": "Pleasantly springy and elastic to bite — or slightly tough when overcooked.",
       "zh_gloss": "手工拉面、韩式年糕、珍珠奶茶里的珍珠、美式软曲奇那种 Q 弹带韧劲的口感就是 chewy！",
-      "collocations": ["chewy noodles", "chewy boba", "chewy cookies"],
+      "collocations": [
+        "chewy noodles",
+        "chewy boba",
+        "chewy cookies"
+      ],
       "when_to_use": "夸手擀面筋道、麻薯年糕 Q 弹、软曲奇香韧。",
       "when_awkward": "夸嫩豆腐或慕斯蛋糕，用 silky / creamy 而不是 chewy。",
       "example": {
@@ -72,7 +87,11 @@
       "tag": "浓汤、甜品与牛油果标配",
       "en_gloss": "Rich, smooth, and velvety like thick cream.",
       "zh_gloss": "不只指含奶油，凡是口感像丝绒般绵密顺滑（南瓜浓汤、熟牛油果、芝士蛋糕、燕麦拿铁）都能用 creamy。",
-      "collocations": ["rich and creamy", "creamy soup", "creamy texture"],
+      "collocations": [
+        "rich and creamy",
+        "creamy soup",
+        "creamy texture"
+      ],
       "when_to_use": "夸浓汤、意面酱、熟透牛油果、冰淇淋或抹茶拿铁。",
       "when_awkward": "夸清汤萝卜或冰镇气泡水。",
       "example": {
@@ -82,10 +101,23 @@
     }
   ],
   "links": {
-    "RU": ["meal", "fish", "cup"],
-    "SD": ["cook", "taste", "order-dining"],
-    "FW": ["kitchen-prep"],
-    "Others": ["help-yourself", "in-season"],
+    "RU": [
+      "meal",
+      "fish",
+      "cup"
+    ],
+    "SD": [
+      "cook",
+      "taste",
+      "order-dining"
+    ],
+    "FW": [
+      "kitchen-prep"
+    ],
+    "Others": [
+      "help-yourself",
+      "in-season"
+    ],
     "notes_zh": "餐厅夸菜四件套：crispy（外皮酥脆）、tender（内里鲜嫩）、chewy（面点 Q 弹）、creamy（汤品绵密）。"
   },
   "toy": {
@@ -93,8 +125,16 @@
     "prompt_zh": "切换四道不同餐桌料理，告别千篇一律的「delicious」，用精准口感词夸到厨师心坎里。",
     "prompt_en": "Switch dishes to replace generic 'delicious' with vivid texture words: crispy, tender, chewy, and creamy.",
     "meters": [
-      { "id": "crunch", "label_zh": "酥脆/弹牙度", "label_en": "Bite / Crunch" },
-      { "id": "richness", "label_zh": "软糯/丰腴度", "label_en": "Softness / Richness" }
+      {
+        "id": "crunch",
+        "label_zh": "酥脆/弹牙度",
+        "label_en": "Bite / Crunch"
+      },
+      {
+        "id": "richness",
+        "label_zh": "软糯/丰腴度",
+        "label_en": "Softness / Richness"
+      }
     ],
     "channels": [
       {
@@ -104,7 +144,10 @@
         "icon": "🥟",
         "word": "crispy",
         "register": "Texture · 咔嚓酥脆",
-        "meters": { "crunch": 95, "richness": 35 },
+        "meters": {
+          "crunch": 95,
+          "richness": 35
+        },
         "reply_en": "Whoa, the crust on these dumplings is unbelievably crispy!",
         "reply_zh": "哇，这些煎饺的焦脆底简直脆得不可思议！",
         "note_zh": "表皮焦香一咬咔嚓响，首选 crispy。"
@@ -116,7 +159,10 @@
         "icon": "🍲",
         "word": "tender",
         "register": "Texture · 鲜嫩化渣",
-        "meters": { "crunch": 15, "richness": 88 },
+        "meters": {
+          "crunch": 15,
+          "richness": 88
+        },
         "reply_en": "This braised short rib is so tender you barely need a knife.",
         "reply_zh": "这道炖牛小排太嫩了，几乎都用不着刀切。",
         "note_zh": "夸肉类不柴不硬、多汁嫩滑的最高赞美。"
@@ -128,7 +174,10 @@
         "icon": "🍜",
         "word": "chewy",
         "register": "Texture · Q 弹筋道",
-        "meters": { "crunch": 65, "richness": 55 },
+        "meters": {
+          "crunch": 65,
+          "richness": 55
+        },
         "reply_en": "The handmade udon is wonderfully chewy and holds the broth so well.",
         "reply_zh": "这碗手工乌冬面特别筋道弹牙，挂汤极了。",
         "note_zh": "精准形容亚洲面点、年糕和珍珠的弹牙感。"
@@ -140,11 +189,16 @@
         "icon": "🍮",
         "word": "creamy",
         "register": "Texture · 丝滑绵密",
-        "meters": { "crunch": 10, "richness": 96 },
+        "meters": {
+          "crunch": 10,
+          "richness": 96
+        },
         "reply_en": "This mushroom risotto is rich, creamy, and not heavy at all.",
         "reply_zh": "这道蘑菇烩饭香浓绵密，而且一点都不腻。",
         "note_zh": "形容丝绒般顺滑醇厚的汤品、酱汁或甜点。"
       }
-    ]
+    ],
+    "base_intent_zh": "核心意图：用精准的口感词把“好吃”夸出画面感",
+    "base_intent_en": "Core Intent: Describing exact mouthfeel instead of generic 'delicious'"
   }
 }

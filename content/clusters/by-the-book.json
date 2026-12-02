@@ -2,7 +2,10 @@
   "id": "by-the-book",
   "category": "Others",
   "ru": "governance-law",
-  "related_rus": ["work", "society"],
+  "related_rus": [
+    "work",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "follow the rules",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The new safety inspector does everything strictly by the book.",
         "zh": "新来的安全检查员做什么事都严格照章办事。"
-      }
+      },
+      "collocations": [
+        "play it by the book",
+        "strictly by the book",
+        "do everything by the book"
+      ]
     },
     {
       "word": "red tape",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Cutting unnecessary red tape helped small clinics open months earlier.",
         "zh": "砍掉不必要的繁文缛节，让小诊所得以提前几个月开业。"
-      }
+      },
+      "collocations": [
+        "cut through red tape",
+        "endless red tape",
+        "bureaucratic red tape"
+      ]
     },
     {
       "word": "gray area",
@@ -59,7 +72,12 @@
       "example": {
         "en": "AI training rights still sit in a legal gray area in many jurisdictions.",
         "zh": "人工智能训练数据的版权归属在许多司法辖区仍处于法律灰色地带。"
-      }
+      },
+      "collocations": [
+        "legal gray area",
+        "fall into a gray area",
+        "ethical gray area"
+      ]
     },
     {
       "word": "above board",
@@ -74,14 +92,33 @@
       "example": {
         "en": "The city published every bid online to keep the contract above board.",
         "zh": "市政府把每份标书都公布在网上，确保这份合同光明正大、公开透明。"
-      }
+      },
+      "collocations": [
+        "completely above board",
+        "keep everything above board",
+        "open and above board"
+      ]
     }
   ],
   "links": {
-    "RU": ["rule", "right", "court"],
-    "SD": ["ban", "pass-law", "enforce"],
-    "FW": ["gov-modal", "gov-prep"],
-    "Others": ["out-of-office", "yes"],
+    "RU": [
+      "rule",
+      "right",
+      "court"
+    ],
+    "SD": [
+      "ban",
+      "pass-law",
+      "enforce"
+    ],
+    "FW": [
+      "gov-modal",
+      "gov-prep"
+    ],
+    "Others": [
+      "out-of-office",
+      "yes"
+    ],
     "notes_zh": "合规与治理的四大高频习惯语：照章办事叫 by the book，繁琐审批叫 red tape，模糊地带叫 gray area，公开透明叫 above board。"
   },
   "toy": {

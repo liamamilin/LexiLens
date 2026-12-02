@@ -171,6 +171,14 @@
         "feedback_ok_zh": "精准！用 acquaintance 礼貌又准确地划出了社交边界。",
         "feedback_ok_en": "Spot on! 'Acquaintance' sets a polite, accurate boundary.",
         "feedback_miss_zh": "焦距太近啦，往最远端拉一拉，找“点头之交”。"
+      },
+      {
+        "scenario_zh": "场景 2：公司改组时，你想介绍一位在关键提案上和你并肩作战、立场一致的“盟友”。",
+        "scenario_en": "Scenario 2: You want to describe a colleague who backs your proposal and stands on your side.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！ally 专指在目标或立场上并肩作战的“盟友”。",
+        "feedback_ok_en": "Spot on! 'Ally' captures a partner aligned around a shared goal.",
+        "feedback_miss_zh": "把焦距调到 2 档，找强调“目标绑定、并肩支持”的那个词。"
       }
     ]
   }

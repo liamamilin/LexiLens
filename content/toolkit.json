@@ -1658,5 +1658,269 @@
         ]
       }
     ]
+  },
+  "uk_us_pairs": {
+    "groups": [
+      {
+        "id": "food",
+        "title_zh": "1. 饮食与点单（最容易点错菜）",
+        "title_en": "1. Food & Dining",
+        "desc_zh": "在伦敦点 chips 端上来的是粗薯条，点 biscuit 给的是饼干——先避开这 8 个餐桌坑。",
+        "desc_en": "Avoid ordering surprises between London pubs and American diners.",
+        "items": [
+          {
+            "uk": "chips",
+            "us": "fries",
+            "zh": "炸薯条",
+            "trap_zh": "英国 chips 是粗薯条（fish and chips），美式薯片在英国叫 crisps！",
+            "example_en": "Could I get a side of chips — sorry, fries — with the burger?"
+          },
+          {
+            "uk": "crisps",
+            "us": "potato chips",
+            "zh": "袋装薯片",
+            "trap_zh": "在英国超市找薯片要看 crisps 货架，别去冷冻薯条区找 chips。",
+            "example_en": "He grabbed a bag of sea-salt crisps for the train ride."
+          },
+          {
+            "uk": "biscuit",
+            "us": "cookie",
+            "zh": "甜饼干",
+            "trap_zh": "美式 biscuit 是配肉汁吃的松软咸松饼，甜饼干美语叫 cookie。",
+            "example_en": "Would you like a chocolate biscuit with your afternoon tea?"
+          },
+          {
+            "uk": "aubergine",
+            "us": "eggplant",
+            "zh": "茄子",
+            "trap_zh": "英国菜谱几乎全写 aubergine（源自法语），北美菜单写 eggplant。",
+            "example_en": "We roasted sliced aubergine with olive oil and garlic."
+          },
+          {
+            "uk": "courgette",
+            "us": "zucchini",
+            "zh": "西葫芦",
+            "trap_zh": "英国用法语词 courgette，美国用意大利语词 zucchini。",
+            "example_en": "Add diced courgette to the pasta sauce for extra crunch."
+          },
+          {
+            "uk": "coriander",
+            "us": "cilantro",
+            "zh": "香菜",
+            "trap_zh": "美国只把香菜籽叫 coriander，新鲜香菜叶一律叫 cilantro。",
+            "example_en": "Could you hold the cilantro? I'm not a big fan."
+          },
+          {
+            "uk": "takeaway",
+            "us": "takeout",
+            "zh": "外带 / 外卖",
+            "trap_zh": "英国点外带说 get a takeaway，美国说 order takeout 或 to go。",
+            "example_en": "Let's grab a Thai takeaway on our way back home."
+          },
+          {
+            "uk": "bill",
+            "us": "check",
+            "zh": "餐厅账单",
+            "trap_zh": "英国结账说 Can we have the bill?，美国餐厅最常说 Check, please!。",
+            "example_en": "Excuse me, could we get the check whenever you have a moment?"
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "title_zh": "2. 出行、交通与街头问路",
+        "title_en": "2. City & Travel",
+        "desc_zh": "搭地铁、坐电梯、排队、加油与走人行道——英美几乎全套换词。",
+        "desc_en": "Subways, elevators, lines, gas stations, and sidewalks across the Atlantic.",
+        "items": [
+          {
+            "uk": "underground / Tube",
+            "us": "subway",
+            "zh": "地铁",
+            "trap_zh": "在英国 subway 指的是“过街地下通道”，地铁要说 the Tube 或 Underground！",
+            "example_en": "Take the Tube two stops east and get off at Holborn."
+          },
+          {
+            "uk": "lift",
+            "us": "elevator",
+            "zh": "电梯",
+            "trap_zh": "英国商场电梯标牌写 Lift，美国写 Elevator。",
+            "example_en": "The lift is out of order, so we'll have to take the stairs."
+          },
+          {
+            "uk": "queue",
+            "us": "line",
+            "zh": "排队 / 队伍",
+            "trap_zh": "英国人爱说 join the queue（排队），美国人说 wait in line。",
+            "example_en": "There's a huge queue outside the bakery every Sunday morning."
+          },
+          {
+            "uk": "petrol",
+            "us": "gas",
+            "zh": "汽油",
+            "trap_zh": "英国加油站叫 petrol station，美国叫 gas station。",
+            "example_en": "We need to stop for gas before hitting the highway."
+          },
+          {
+            "uk": "boot",
+            "us": "trunk",
+            "zh": "汽车后备箱",
+            "trap_zh": "英国说把行李放进 boot，美国说放进 trunk（引擎盖则是 bonnet vs hood）。",
+            "example_en": "Pop the trunk — I'll load the two suitcases in the back."
+          },
+          {
+            "uk": "motorway",
+            "us": "highway / freeway",
+            "zh": "高速公路",
+            "trap_zh": "英国高速路编号 M1/M25 叫 motorway，美国叫 highway 或 freeway。",
+            "example_en": "Traffic on the motorway usually clears up after seven."
+          },
+          {
+            "uk": "pavement",
+            "us": "sidewalk",
+            "zh": "人行道",
+            "trap_zh": "注意反差：美语 pavement 指车行沥青路面，人行道必须说 sidewalk！",
+            "example_en": "Please stay on the sidewalk when riding a scooter."
+          },
+          {
+            "uk": "roundabout",
+            "us": "traffic circle",
+            "zh": "环岛 / 转盘",
+            "trap_zh": "英国街头密布 roundabout，美国导航也常用 traffic circle 或 roundabout。",
+            "example_en": "Take the second exit at the roundabout."
+          }
+        ]
+      },
+      {
+        "id": "home",
+        "title_zh": "3. 居家、楼层与穿搭（高危尴尬区）",
+        "title_en": "3. Home & Clothes",
+        "desc_zh": "尤其警惕 pants（英式=内裤！）和 first floor（英式=二楼！），一不留神就闹笑话。",
+        "desc_en": "High-risk false friends like pants/trousers and ground/first floor.",
+        "items": [
+          {
+            "uk": "trousers",
+            "us": "pants",
+            "zh": "长裤",
+            "trap_zh": "头号尴尬坑！在英国 pants 指贴身内裤，夸人裤子好看在英国一定要说 trousers。",
+            "example_en": "These linen trousers are super breathable in summer."
+          },
+          {
+            "uk": "ground floor",
+            "us": "first floor",
+            "zh": "一楼（地面层）",
+            "trap_zh": "英国电梯 G 是 1 楼，按键 1（first floor）其实是中国和美国的 2 楼！",
+            "example_en": "The café is on the ground floor, right next to the lobby."
+          },
+          {
+            "uk": "flat",
+            "us": "apartment",
+            "zh": "公寓套房",
+            "trap_zh": "在英国租房看 flat，美国看 apartment（美语 flat 常指爆胎 flat tire）。",
+            "example_en": "They just rented a sunny two-bedroom flat near the park."
+          },
+          {
+            "uk": "jumper",
+            "us": "sweater",
+            "zh": "套头毛衣",
+            "trap_zh": "美语里的 jumper 指无袖背带连衣裙，毛衣要说 sweater。",
+            "example_en": "Bring a warm sweater — it gets chilly after sunset."
+          },
+          {
+            "uk": "trainers",
+            "us": "sneakers",
+            "zh": "运动鞋",
+            "trap_zh": "英国买运动鞋说 trainers，美国说 sneakers。",
+            "example_en": "I wore my most comfortable sneakers for the museum tour."
+          },
+          {
+            "uk": "rubbish / bin",
+            "us": "trash / trash can",
+            "zh": "垃圾 / 垃圾桶",
+            "trap_zh": "英国说 throw it in the bin（也用 rubbish 表示废话），美国说 trash / garbage。",
+            "example_en": "Could you toss this coffee cup in the trash can?"
+          },
+          {
+            "uk": "wardrobe",
+            "us": "closet",
+            "zh": "衣柜",
+            "trap_zh": "英国常用独立衣柜词 wardrobe，北美嵌入式衣帽间一律叫 closet。",
+            "example_en": "Hang your wet coat in the hall closet."
+          },
+          {
+            "uk": "curtains",
+            "us": "drapes / curtains",
+            "zh": "窗帘",
+            "trap_zh": "厚重落地窗帘在美国酒店常叫 drapes，日常窗帘两边都懂 curtains。",
+            "example_en": "Draw the curtains so the morning glare doesn't wake you up."
+          }
+        ]
+      },
+      {
+        "id": "daily",
+        "title_zh": "4. 购物、假期与日常高频词",
+        "title_en": "4. Shopping & Everyday Life",
+        "desc_zh": "药房、休假、秋天、足球与口头禅——看英剧和美剧立刻无障碍切换。",
+        "desc_en": "Pharmacies, vacations, seasons, and everyday spoken habits.",
+        "items": [
+          {
+            "uk": "chemist",
+            "us": "pharmacy / drugstore",
+            "zh": "药房",
+            "trap_zh": "英国街头 Boots 药妆店叫 chemist，美国去 CVS / Walgreens 叫 pharmacy。",
+            "example_en": "I need to pop into the pharmacy to pick up allergy drops."
+          },
+          {
+            "uk": "holiday",
+            "us": "vacation",
+            "zh": "度假 / 休假",
+            "trap_zh": "美国 holiday 专指法定节日（圣诞/感恩节），个人请假去玩叫 vacation。",
+            "example_en": "Are you taking a vacation anywhere warm this winter?"
+          },
+          {
+            "uk": "autumn",
+            "us": "fall",
+            "zh": "秋天",
+            "trap_zh": "英国和书面语偏爱 autumn，北美日常口语几乎全说 fall。",
+            "example_en": "The maple leaves turn bright crimson every fall."
+          },
+          {
+            "uk": "post",
+            "us": "mail",
+            "zh": "邮寄 / 邮件",
+            "trap_zh": "英国寄信叫 post a letter（邮编 postcode），美国叫 mail a letter（邮编 ZIP code）。",
+            "example_en": "Your new bank card should arrive in the mail by Thursday."
+          },
+          {
+            "uk": "timetable",
+            "us": "schedule",
+            "zh": "时刻表 / 日程表",
+            "trap_zh": "英国查火车班次看 timetable，美国一切课表/行程全用 schedule。",
+            "example_en": "Let's check the ferry schedule before we head to the pier."
+          },
+          {
+            "uk": "football",
+            "us": "soccer",
+            "zh": "足球",
+            "trap_zh": "在美国说 football 指的是美式橄榄球，11 人踢的圆足球叫 soccer。",
+            "example_en": "Millions of fans stayed up late to watch the World Cup soccer final."
+          },
+          {
+            "uk": "film / cinema",
+            "us": "movie / theater",
+            "zh": "电影 / 电影院",
+            "trap_zh": "英国去 cinema 看 film，美国去 movie theater 看 movie。",
+            "example_en": "Do you want to catch a movie at the theater tonight?"
+          },
+          {
+            "uk": "cheers",
+            "us": "thanks",
+            "zh": "谢谢 / 回见",
+            "trap_zh": "英国人不仅碰杯说 Cheers，顺手道谢、发邮件结尾也超爱用 Cheers!。",
+            "example_en": "Cheers for grabbing the door — see you tomorrow!"
+          }
+        ]
+      }
+    ]
   }
 }

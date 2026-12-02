@@ -172,6 +172,14 @@
         "feedback_ok_zh": "选得太准了！craft 自带“精心打磨、尊重细节”的灵魂。",
         "feedback_ok_en": "Perfect! 'Craft' carries care, patience, and pride in detail.",
         "feedback_miss_zh": "再调调焦距：ability 和 skill 略平淡，mastery 又太高不可攀了。"
+      },
+      {
+        "scenario_zh": "场景 2：一位大师拉了三十年大提琴，技艺已到“炉火纯青、化境级掌控”——用哪个词最贴切？",
+        "scenario_en": "Scenario 2: After thirty years of practice, a cellist reaches complete, effortless command.",
+        "target_level": 3,
+        "feedback_ok_zh": "到位！mastery 代表经年累月练出的巅峰掌控力。",
+        "feedback_ok_en": "Exact! 'Mastery' signals peak, seasoned command.",
+        "feedback_miss_zh": "把焦距拉到最顶档，找代表“炉火纯青”的巅峰小词。"
       }
     ]
   }

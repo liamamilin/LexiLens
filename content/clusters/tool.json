@@ -171,6 +171,14 @@
         "feedback_ok_zh": "太地道了！影视和极客圈管这种定制拼装套件就叫 rig。",
         "feedback_ok_en": "Spot on! A custom pro setup like that is a 'rig'.",
         "feedback_miss_zh": "再调调焦距：gadget 太像小玩具，apparatus 又太像化学实验室了。"
+      },
+      {
+        "scenario_zh": "场景 2：你在逛科技展，看到一个巴掌大、会自己折叠的小巧蓝牙翻译器——日常夸它好玩该叫什么？",
+        "scenario_en": "Scenario 2: At a tech expo, you spot a clever pocket-sized folding gadget.",
+        "target_level": 0,
+        "feedback_ok_zh": "地道！gadget 专门指这种小巧、新奇、讨喜的科技小玩意。",
+        "feedback_ok_en": "Spot on! 'Gadget' nails a clever, compact tech device.",
+        "feedback_miss_zh": "往广角轻量化方向调（0 档），找“科技小玩意”。"
       }
     ]
   }

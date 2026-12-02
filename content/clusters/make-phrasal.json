@@ -2,7 +2,11 @@
   "id": "make-phrasal",
   "category": "SD",
   "ru": "cross-ru",
-  "related_rus": ["language", "relationships", "daily-life"],
+  "related_rus": [
+    "language",
+    "relationships",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "make",
@@ -29,7 +33,12 @@
       "example": {
         "en": "They argued over the route at noon, but made up over dinner.",
         "zh": "他们中午还为路线吵了一架，晚饭时就和好如初了。"
-      }
+      },
+      "collocations": [
+        "make up an excuse",
+        "make up after a fight",
+        "make up your mind"
+      ]
     },
     {
       "word": "make out",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Through the thick mist, we could barely make out the harbor lighthouse.",
         "zh": "透过浓雾，我们勉强才能辨认出海港灯塔的轮廓。"
-      }
+      },
+      "collocations": [
+        "can't make out the sign",
+        "make out a voice",
+        "hard to make out"
+      ]
     },
     {
       "word": "make up for",
@@ -59,7 +73,12 @@
       "example": {
         "en": "Clear examples more than make up for a small vocabulary.",
         "zh": "清晰的例句完全足以弥补词汇量不大的短板。"
-      }
+      },
+      "collocations": [
+        "make up for lost time",
+        "make up for the delay",
+        "make up for a mistake"
+      ]
     },
     {
       "word": "make do with",
@@ -74,14 +93,30 @@
       "example": {
         "en": "We ran out of lemon, so we had to make do with a splash of vinegar.",
         "zh": "家里柠檬用完了，我们只好滴点醋凑合着提味。"
-      }
+      },
+      "collocations": [
+        "make do with leftovers",
+        "make do with less",
+        "make do with what we have"
+      ]
     }
   ],
   "links": {
-    "RU": ["story", "conflict"],
-    "SD": ["get-phrasal", "bring-phrasal", "apologize"],
-    "FW": ["but"],
-    "Others": ["no-worries"],
+    "RU": [
+      "story",
+      "conflict"
+    ],
+    "SD": [
+      "get-phrasal",
+      "bring-phrasal",
+      "apologize"
+    ],
+    "FW": [
+      "but"
+    ],
+    "Others": [
+      "no-worries"
+    ],
     "notes_zh": "make 短语四连：make up（编造/和好）、make out（雾里辨认）、make up for（诚心弥补）、make do with（就地凑合）。"
   },
   "toy": {

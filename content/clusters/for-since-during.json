@@ -1,0 +1,178 @@
+{
+  "id": "for-since-during",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "history",
+    "work",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "for / since / during",
+    "phonetic": "/fɔːr / sɪns / ˈdjʊərɪŋ/",
+    "zh": "持续 / 自从 / 在……期间（大词 · 时间介词锚点）",
+    "en_gloss": "Core time prepositions that separate length of time, starting point, event window, and hard deadlines.",
+    "zh_gloss": "中国学习者最容易混的四大时间介词：一段时长用 for，起点刻度用 since，某个事件期间用 during，最后期限用 by。",
+    "example": {
+      "en": "I have lived in this neighborhood for three years, ever since I changed jobs.",
+      "zh": "自从换工作以来，我已经在这个社区住了三年。"
+    }
+  },
+  "micros": [
+    {
+      "word": "for",
+      "phonetic": "/fɔːr/",
+      "level": 1,
+      "zh": "持续（多长时间）",
+      "tag": "接时间段 · 回答 How long",
+      "en_gloss": "Followed by a duration — minutes, days, weeks, or years.",
+      "zh_gloss": "后面必须接“长度”（for two hours / for five years / for ages），不能接具体年份或时刻。",
+      "collocations": [
+        "for two hours",
+        "for a few days",
+        "for the past year"
+      ],
+      "when_to_use": "交代持续了多久、租期多长、等待了多少分钟。",
+      "when_awkward": "后面接具体起点（不要说 for 2021 或 for Monday，应改为 since）。",
+      "example": {
+        "en": "We brainstormed for forty minutes before picking the final name.",
+        "zh": "我们在敲定最终名字前头脑风暴了四十分钟。"
+      }
+    },
+    {
+      "word": "since",
+      "phonetic": "/sɪns/",
+      "level": 1,
+      "zh": "自从（某个起点至今）",
+      "tag": "接时间点 · 配完成时",
+      "en_gloss": "Followed by a specific starting point in the past, usually paired with present perfect.",
+      "zh_gloss": "后面接“起点坐标”（since 2020 / since last Tuesday / since I moved here），主句常配 have done。",
+      "collocations": [
+        "since last year",
+        "ever since",
+        "since early morning"
+      ],
+      "when_to_use": "说明某件事从某个明确节点一直延续到现在。",
+      "when_awkward": "后面接时长（不要说 since three years，应改为 for three years）。",
+      "example": {
+        "en": "She has been writing this weekly newsletter since 2022.",
+        "zh": "她从 2022 年起就一直在写这份周刊通讯。"
+      }
+    },
+    {
+      "word": "during",
+      "phonetic": "/ˈdjʊərɪŋ/",
+      "level": 1,
+      "zh": "在……期间（某个事件/时段内）",
+      "tag": "接名词事件 · 回答 When",
+      "en_gloss": "Followed by a noun naming a period or event (the flight, summer, the meeting) — never a full clause.",
+      "zh_gloss": "后面一定接“名词”（during the flight / during the meeting）；如果后面要接完整句子，要换成 while。",
+      "collocations": [
+        "during the meeting",
+        "during peak hours",
+        "during the trip"
+      ],
+      "when_to_use": "说明一件事发生在会议、航班、假期或雨季当中。",
+      "when_awkward": "后面接完整从句（不要说 during I was sleeping，应改为 while）。",
+      "example": {
+        "en": "Please switch your phone to silent during the presentation.",
+        "zh": "演示期间请将手机调至静音。"
+      }
+    },
+    {
+      "word": "by",
+      "phonetic": "/baɪ/",
+      "level": 2,
+      "zh": "不晚于 / 在……之前（硬截止期）",
+      "tag": "截止红线 · 区别于 until",
+      "en_gloss": "Sets a deadline — the action must be completed at or before that time.",
+      "zh_gloss": "职场最关键的时间词：by Friday 意思是“周五前任一时刻交完就行”；而 until Friday 是“一直持续到周五才停”。",
+      "collocations": [
+        "by Friday",
+        "by the end of the day",
+        "by noon"
+      ],
+      "when_to_use": "定提交截止期、约定最晚回复时间。",
+      "when_awkward": "表示动作一直持续到几点（“我一直睡到十点”要用 until 10，不是 by 10）。",
+      "example": {
+        "en": "Could you share your feedback by 5 p.m. tomorrow?",
+        "zh": "明天下午五点前能把你的反馈发给我吗？"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "period",
+      "meeting"
+    ],
+    "SD": [
+      "commute",
+      "work-email"
+    ],
+    "FW": [
+      "still-yet-already",
+      "until-learn",
+      "med-time"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
+    "notes_zh": "时间介词四分法：时长用 for，起点用 since，事件名词用 during，硬截止期用 by。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「时间介词开关」，看一句话如何因 for / since / during / by 的切换精准锁定“多久、从哪起、在何时、几时截止”。",
+    "prompt_en": "Flip time prepositions to lock in duration, start point, event window, or deadline.",
+    "scenarios": [
+      {
+        "ru": "职场资历与项目周期",
+        "ru_zh": "区分“干了多久”与“从哪年起干”",
+        "clause_a_en": "Maya has led the product team",
+        "clause_a_zh": "Maya 带领产品团队已经",
+        "switches": [
+          {
+            "word": "for",
+            "zh_word": "for（持续时长）",
+            "tag": "接时间段",
+            "clause_b_en": "for nearly four years.",
+            "clause_b_zh": "将近四年了。",
+            "insight_zh": "看到 four years 这类长度，直接锁定 for。"
+          },
+          {
+            "word": "since",
+            "zh_word": "since（起始刻度）",
+            "tag": "接起点",
+            "clause_b_en": "since the spring of 2022.",
+            "clause_b_zh": "从 2022 年春天算起了。",
+            "insight_zh": "看到具体年份或季节起点，必须用 since。"
+          }
+        ]
+      },
+      {
+        "ru": "会议与交付节点",
+        "ru_zh": "区分“事件发生期间”与“最终截止红线”",
+        "clause_a_en": "Let's finalize the budget notes",
+        "clause_a_zh": "咱们把预算说明敲定一下",
+        "switches": [
+          {
+            "word": "during",
+            "zh_word": "during（在会议期间）",
+            "tag": "接事件名词",
+            "clause_b_en": "during tomorrow's morning sync.",
+            "clause_b_zh": "就在明天早上的例会期间。",
+            "insight_zh": "during 后接名词事件，表示“就在那场会里办完”。"
+          },
+          {
+            "word": "by",
+            "zh_word": "by（不晚于截止期）",
+            "tag": "硬截止线",
+            "clause_b_en": "by the end of the day on Thursday.",
+            "clause_b_zh": "不晚于周四下班前。",
+            "insight_zh": "by 划定最晚交卷红线，任何提前完成都算数。"
+          }
+        ]
+      }
+    ]
+  }
+}

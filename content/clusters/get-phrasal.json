@@ -2,7 +2,11 @@
   "id": "get-phrasal",
   "category": "SD",
   "ru": "cross-ru",
-  "related_rus": ["relationships", "language", "work"],
+  "related_rus": [
+    "relationships",
+    "language",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "get",
@@ -29,7 +33,12 @@
       "example": {
         "en": "It took her a month to get over that stubborn winter flu.",
         "zh": "她花了一个月才从那场顽固的冬季流感中彻底恢复。"
-      }
+      },
+      "collocations": [
+        "get over a cold",
+        "get over a breakup",
+        "get over the jet lag"
+      ]
     },
     {
       "word": "get by",
@@ -44,7 +53,12 @@
       "example": {
         "en": "With fifty essential phrases, you can easily get by on a short trip.",
         "zh": "掌握五十句核心表达，短途旅行就能轻松应付过去。"
-      }
+      },
+      "collocations": [
+        "get by on a budget",
+        "get by in Spanish",
+        "barely get by"
+      ]
     },
     {
       "word": "get across",
@@ -59,7 +73,12 @@
       "example": {
         "en": "A two-minute interactive toy gets the nuance across faster than a lecture.",
         "zh": "一个两分钟的交互玩具比长篇说教更能把细微差别讲透。"
-      }
+      },
+      "collocations": [
+        "get the point across",
+        "get your message across",
+        "get across clearly"
+      ]
     },
     {
       "word": "get along",
@@ -74,14 +93,31 @@
       "example": {
         "en": "The design and engineering teams get along remarkably well.",
         "zh": "设计团队和工程团队相处得格外融洽。"
-      }
+      },
+      "collocations": [
+        "get along well",
+        "get along with coworkers",
+        "hard to get along with"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "word"],
-    "SD": ["take-phrasal", "put-phrasal", "make-phrasal"],
-    "FW": ["but", "if"],
-    "Others": ["got-it"],
+    "RU": [
+      "friend",
+      "word"
+    ],
+    "SD": [
+      "take-phrasal",
+      "put-phrasal",
+      "make-phrasal"
+    ],
+    "FW": [
+      "but",
+      "if"
+    ],
+    "Others": [
+      "got-it"
+    ],
     "notes_zh": "同一个 get 换一个介词就彻底变意：get over（跨过低谷）、get by（勉强够用）、get across（传达到位）、get along（相处融洽）。"
   },
   "toy": {

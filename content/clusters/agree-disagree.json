@@ -1,0 +1,206 @@
+{
+  "id": "agree-disagree",
+  "category": "Others",
+  "ru": "relationships",
+  "related_rus": [
+    "work",
+    "language",
+    "values"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "agree / disagree",
+    "phonetic": "/əˈɡriː / ˌdɪsəˈɡriː/",
+    "zh": "同意 / 不同意（大词 · 立场回应锚点）",
+    "en_gloss": "Everyday ways to signal agreement or push back gracefully without sounding robotic or combative.",
+    "zh_gloss": "真实对话里很少有人干巴巴说 I agree / I disagree：母语者会按赞同度和社交分寸，在 totally、fair point、I see where you're coming from 与 agree to disagree 之间灵活切换。",
+    "example": {
+      "en": "Fair point — let's keep both options open until we see the test results.",
+      "zh": "有道理——在看到测试结果前，咱们把两个方案都保留着。"
+    }
+  },
+  "micros": [
+    {
+      "word": "totally",
+      "phonetic": "/ˈtoʊtəli/",
+      "level": 1,
+      "zh": "太赞同了 / 完全没错",
+      "tag": "热络力挺 · 秒接共鸣",
+      "en_gloss": "An enthusiastic, natural spoken way to show complete agreement.",
+      "zh_gloss": "比 I completely agree 轻松鲜活得多，朋友聊天和团队脑暴里一出口就显得很松弛有共鸣（也可说 100% / couldn't agree more）。",
+      "collocations": [
+        "totally agree",
+        "totally makes sense",
+        "I'm totally with you"
+      ],
+      "when_to_use": "深度认同朋友吐槽、立刻接住同事的好点子。",
+      "when_awkward": "非常庄重的学术答辩或法律证词里，换成 I fully concur / I agree completely。",
+      "example": {
+        "en": "Totally — a shorter checkout flow will save everyone so much frustration.",
+        "zh": "完全没错——把结账流程改短能省掉大家多少烦心事。"
+      }
+    },
+    {
+      "word": "fair point",
+      "phonetic": "/fer pɔɪnt/",
+      "level": 2,
+      "zh": "说得有道理 / 确实在理",
+      "tag": "大气让步 · 认可对方角度",
+      "en_gloss": "A gracious acknowledgment that the other person raised a valid argument.",
+      "zh_gloss": "被对方指出盲点时，不用尴尬硬扛，一句 Fair point（你这点说得在理）既显格局又瞬间化解火药味。",
+      "collocations": [
+        "fair point",
+        "that's a fair point",
+        "fair enough"
+      ],
+      "when_to_use": "辩论或评审中被对方提醒了重要细节、愿意部分采纳意见。",
+      "when_awkward": "其实你完全不同意、只是想敷衍打发对方时，别滥用 fair point。",
+      "example": {
+        "en": "Fair point — I hadn't factored in the weekend traffic.",
+        "zh": "说得有道理——我确实没把周末堵车算进去。"
+      }
+    },
+    {
+      "word": "I see where you're coming from",
+      "phonetic": "/aɪ siː wer jʊr ˈkʌmɪŋ frʌm/",
+      "level": 2,
+      "zh": "我理解你的出发点（但我要温和反驳了）",
+      "tag": "高情商反驳 · 先共情再转折",
+      "en_gloss": "Validates the other person's perspective before politely offering a different view.",
+      "zh_gloss": "外企和播客辩论里的黄金缓冲句：先告诉对方“我听懂你为什么这么想了”，再接上 but... 亮出你的不同看法，几乎不伤感情。",
+      "collocations": [
+        "I see where you're coming from, but",
+        "I get where you're coming from",
+        "from where I'm standing"
+      ],
+      "when_to_use": "需要反对同事、老板或伴侣的方案，但不想正面顶撞。",
+      "when_awkward": "说完这句直接沉默不接后续观点，会让对方一头雾水。",
+      "example": {
+        "en": "I see where you're coming from, though I worry the extra step might slow new users down.",
+        "zh": "我理解你的出发点，不过我担心多这一步可能会拖慢新用户。"
+      }
+    },
+    {
+      "word": "agree to disagree",
+      "phonetic": "/əˈɡriː tuː ˌdɪsəˈɡriː/",
+      "level": 2,
+      "zh": "求同存异 / 各自保留意见",
+      "tag": "体面休战 · 停止无休止争论",
+      "en_gloss": "A polite way to end a deadlock when neither side is going to change their mind.",
+      "zh_gloss": "双方各自有理、谁也说服不了谁时，笑着来一句 Let's agree to disagree，体面收场、留住友谊。",
+      "collocations": [
+        "agree to disagree",
+        "happy to agree to disagree",
+        "let's agree to disagree"
+      ],
+      "when_to_use": "审美偏好（比如香菜、电影评价）或无须立刻统一立场的观点分歧。",
+      "when_awkward": "必须立刻拍板二选一的生产故障或安全决策，不能“各自保留意见”。",
+      "example": {
+        "en": "On pineapple pizza, I think we'll just have to agree to disagree.",
+        "zh": "关于菠萝披萨这件事，咱们恐怕只能求同存异了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "friend",
+      "meeting",
+      "belief"
+    ],
+    "SD": [
+      "refuse",
+      "explain",
+      "choose"
+    ],
+    "FW": [
+      "but"
+    ],
+    "Others": [
+      "diplomatic-work",
+      "honest-hedging",
+      "i-think"
+    ],
+    "notes_zh": "立场表达四档位：热情力挺用 totally，认可盲点用 fair point，温和反驳用 I see where you're coming from，体面休战用 agree to disagree。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种讨论温度，告别生硬的 I agree / I disagree，把赞同与不同意见都说得有风度。",
+    "prompt_en": "Switch discussion stances to agree warmly, concede a point, or disagree with grace.",
+    "base_intent_zh": "核心意图：亮明赞同或分歧，同时稳住对话氛围",
+    "base_intent_en": "Core Intent: Voicing agreement or dissent while keeping rapport",
+    "meters": [
+      {
+        "id": "agreement",
+        "label_zh": "赞同程度",
+        "label_en": "Agreement"
+      },
+      {
+        "id": "diplomacy",
+        "label_zh": "沟通分寸感",
+        "label_en": "Tact"
+      }
+    ],
+    "channels": [
+      {
+        "id": "totally",
+        "label_zh": "力挺 · 完全共鸣",
+        "label_en": "Full Support",
+        "icon": "🙌",
+        "word": "totally",
+        "register": "Warm & Casual · 热情赞同",
+        "meters": {
+          "agreement": 98,
+          "diplomacy": 85
+        },
+        "reply_en": "Totally! Keeping the landing page focused on one clear action makes all the difference.",
+        "reply_zh": "完全没错！把首页聚焦在一个清晰动作上，效果天差地别。",
+        "note_zh": "自然接住对方思路，给足正向情绪价值。"
+      },
+      {
+        "id": "fair-point",
+        "label_zh": "认可 · 确实在理",
+        "label_en": "Valid Concession",
+        "icon": "🤝",
+        "word": "fair point",
+        "register": "Balanced · 大气接纳",
+        "meters": {
+          "agreement": 75,
+          "diplomacy": 92
+        },
+        "reply_en": "Fair point — we should definitely test the dark mode contrast before shipping.",
+        "reply_zh": "说得有道理——上线前我们确实该测一下深色模式的对比度。",
+        "note_zh": "被指出疏漏时最显专业胸怀的回应。"
+      },
+      {
+        "id": "coming-from",
+        "label_zh": "缓和 · 温和反驳",
+        "label_en": "Gentle Pushback",
+        "icon": "🧭",
+        "word": "I see where you're coming from",
+        "register": "Diplomatic · 先共情再转折",
+        "meters": {
+          "agreement": 35,
+          "diplomacy": 96
+        },
+        "reply_en": "I see where you're coming from, though I think keeping the free tier simple matters more right now.",
+        "reply_zh": "我理解你的出发点，不过我觉得眼下让免费版保持简洁更重要。",
+        "note_zh": "先认可动机，再讨论分歧，对方更容易听进去。"
+      },
+      {
+        "id": "disagree",
+        "label_zh": "休战 · 求同存异",
+        "label_en": "Friendly Truce",
+        "icon": "🕊️",
+        "word": "agree to disagree",
+        "register": "Graceful · 体面收场",
+        "meters": {
+          "agreement": 15,
+          "diplomacy": 90
+        },
+        "reply_en": "Haha, we're clearly on opposite teams on that ending — let's agree to disagree!",
+        "reply_zh": "哈哈，关于那个结局咱俩显然站对立面了——求同存异吧！",
+        "note_zh": "给无解的小争论按下体面暂停键。"
+      }
+    ]
+  }
+}

@@ -2,7 +2,10 @@
   "id": "excuse-me",
   "category": "Others",
   "ru": "body",
-  "related_rus": ["relationships", "language"],
+  "related_rus": [
+    "relationships",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "excuse me",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Oh, my bad! I didn't see your backpack on the floor.",
         "zh": "哎呀我的错！我没看见你放在地上的背包。"
-      }
+      },
+      "collocations": [
+        "my bad!",
+        "sorry, my bad",
+        "my bad, didn't see you"
+      ]
     },
     {
       "word": "coming through",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Hot soup, coming through — watch your elbows!",
         "zh": "热汤来啦，借过一下——小心胳膊肘！"
-      }
+      },
+      "collocations": [
+        "coming through!",
+        "hot coffee, coming through",
+        "excuse me, coming through"
+      ]
     },
     {
       "word": "pardon me",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Pardon me — I didn't mean to bump your chair.",
         "zh": "失礼了——我不是有意撞到您椅子的。"
-      }
+      },
+      "collocations": [
+        "pardon me, could you repeat that?",
+        "pardon me for interrupting",
+        "beg your pardon"
+      ]
     },
     {
       "word": "bless you",
@@ -74,13 +92,29 @@
       "example": {
         "en": "\"Achoo!\" — \"Bless you! Here's a tissue.\"",
         "zh": "“阿嚏！”——“保佑你！给你张纸巾。”"
-      }
+      },
+      "collocations": [
+        "bless you!",
+        "achoo — bless you!",
+        "bless your heart"
+      ]
     }
   ],
   "links": {
-    "Others": ["ouch", "yes", "well"],
-    "RU": ["hand", "foot", "face"],
-    "FW": ["through", "body-prep"],
+    "Others": [
+      "ouch",
+      "yes",
+      "well"
+    ],
+    "RU": [
+      "hand",
+      "foot",
+      "face"
+    ],
+    "FW": [
+      "through",
+      "body-prep"
+    ],
     "notes_zh": "和 ouch 互补：ouch 是身体疼时的本能发声，excuse me 家族是身体进入别人社交空间时的润滑剂。"
   },
   "toy": {

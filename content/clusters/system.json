@@ -177,6 +177,14 @@
         "feedback_ok_zh": "准确！可插拔、边界清晰的独立单元在工程里叫 module。",
         "feedback_ok_en": "Exact! A self-contained, swappable building block is a 'module'.",
         "feedback_miss_zh": "再看层级：feature 是用户可见的小功能，infrastructure 是底层大基建。"
+      },
+      {
+        "scenario_zh": "场景 2：城市升级电网、光纤网络与高铁枢纽，这类支撑全社会运转的“底层基础设施”怎么说？",
+        "scenario_en": "Scenario 2: Upgrading a city's power grid, fiber network, and rail hubs refers to what foundation?",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！infrastructure 既指城市基建，也常指大型软件的底层架构。",
+        "feedback_ok_en": "Exact! 'Infrastructure' covers both civic and cloud foundations.",
+        "feedback_miss_zh": "拉到最底层基建档（3 档），找“基础设施”。"
       }
     ]
   }

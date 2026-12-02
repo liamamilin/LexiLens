@@ -32,7 +32,12 @@
       "example": {
         "en": "Figs are only in season for a few brief weeks in late summer.",
         "zh": "无花果一年只在夏末短短几周里正应季。"
-      }
+      },
+      "collocations": [
+        "strawberries are in season",
+        "eat what's in season",
+        "out of season"
+      ]
     },
     {
       "word": "locally grown",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Buying locally grown greens supports nearby family farms.",
         "zh": "买本地种植的绿叶菜能直接支持附近的家庭农场。"
-      }
+      },
+      "collocations": [
+        "locally grown produce",
+        "locally sourced ingredients",
+        "support local growers"
+      ]
     },
     {
       "word": "farm-to-table",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The farm-to-table bistro rewrites its menu every week around new harvests.",
         "zh": "这家农场直达餐桌的小酒馆每周都会根据新收成重写菜单。"
-      }
+      },
+      "collocations": [
+        "farm-to-table restaurant",
+        "farm-to-table menu",
+        "fresh farm-to-table dining"
+      ]
     },
     {
       "word": "past its prime",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Those asparagus spears look a little past their prime — let's grab peas instead.",
         "zh": "那捆芦笋看着有点过季发老了——我们改买豌豆吧。"
-      }
+      },
+      "collocations": [
+        "past its prime",
+        "avocado is past its prime",
+        "in its prime"
+      ]
     }
   ],
   "links": {

@@ -1,0 +1,178 @@
+{
+  "id": "make-do",
+  "category": "SD",
+  "ru": "daily-life",
+  "related_rus": [
+    "work",
+    "learning",
+    "relationships"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "make vs do",
+    "phonetic": "/meɪk / duː/",
+    "zh": "做（创造产出 vs 执行任务）",
+    "en_gloss": "The classic verb pair: 'make' creates an outcome or decision, while 'do' performs a task, duty, or activity.",
+    "zh_gloss": "中文都叫“做”，但英语有清晰分工：make 偏向“造出结果、决定或变化”，do 偏向“执行任务、家务、研究或动作本身”。",
+    "example": {
+      "en": "Let's do a quick review first so we can make a confident decision.",
+      "zh": "咱们先快速复盘一下，好做出有把握的决定。"
+    }
+  },
+  "micros": [
+    {
+      "word": "make a decision",
+      "phonetic": "/meɪk ə dɪˈsɪʒən/",
+      "level": 1,
+      "zh": "做决定（产出拍板结果）",
+      "tag": "make 家族 · 决定/计划/承诺",
+      "en_gloss": "To reach a conclusion or choice after weighing options.",
+      "zh_gloss": "凡是“拍板产出”一个决定、计划、承诺或预约，英语全用 make（make a decision / plan / promise / appointment）。",
+      "collocations": [
+        "make a decision",
+        "make a plan",
+        "make an appointment"
+      ],
+      "when_to_use": "敲定方案、做选择、约牙医或会议。",
+      "when_awkward": "受中文直译影响说成 do a decision。",
+      "example": {
+        "en": "We need to make a decision on the venue before Friday.",
+        "zh": "我们得在周五前把场地定下来。"
+      }
+    },
+    {
+      "word": "make progress",
+      "phonetic": "/meɪk ˈprɒɡres/",
+      "level": 1,
+      "zh": "取得进展 / 犯错（产生成果或失误）",
+      "tag": "make 家族 · 进步/努力/失误",
+      "en_gloss": "To move forward toward a goal — part of the 'make' family for effort, progress, and mistakes.",
+      "zh_gloss": "进步（make progress）、努力（make an effort）、犯错（make a mistake）和赚钱（make money）全部归 make 管。",
+      "collocations": [
+        "make progress",
+        "make an effort",
+        "make a mistake"
+      ],
+      "when_to_use": "复盘学习进度、肯定团队推进、坦承失误。",
+      "when_awkward": "说成 do progress 或 do a mistake。",
+      "example": {
+        "en": "Even ten minutes a day helps you make steady progress.",
+        "zh": "哪怕每天只练十分钟，也能帮你稳步进步。"
+      }
+    },
+    {
+      "word": "do a favor",
+      "phonetic": "/duː ə ˈfeɪvər/",
+      "level": 1,
+      "zh": "帮个忙（执行善意举动）",
+      "tag": "do 家族 · 帮忙/尽力/伤害",
+      "en_gloss": "To perform a helpful act for someone — paired with 'do your best' and 'do harm'.",
+      "zh_gloss": "执行一种对人或对事的“作为”用 do：do someone a favor（帮个忙）、do your best（尽全力）、do more harm than good（弊大于利）。",
+      "collocations": [
+        "do me a favor",
+        "do your best",
+        "do the right thing"
+      ],
+      "when_to_use": "请朋友搭把手、鼓励别人尽力而为。",
+      "when_awkward": "说成 make me a favor。",
+      "example": {
+        "en": "Could you do me a favor and water the plants while I'm away?",
+        "zh": "我不在的时候能帮我个忙给花浇下水吗？"
+      }
+    },
+    {
+      "word": "do research",
+      "phonetic": "/duː rɪˈsɜːrtʃ/",
+      "level": 1,
+      "zh": "做调研 / 做家务（执行常规任务）",
+      "tag": "do 家族 · 调研/作业/家务",
+      "en_gloss": "To carry out systematic work, study, or routine chores (do research, do homework, do the dishes).",
+      "zh_gloss": "凡是“按部就班完成一项工作、调研、运动或家务”，一律用 do（do research / do the laundry / do business）。",
+      "collocations": [
+        "do research",
+        "do the dishes",
+        "do business"
+      ],
+      "when_to_use": "做市场调研、洗碗洗衣、和客户做生意。",
+      "when_awkward": "把“做调研”说成 make research（注意 research 本身也不可数）。",
+      "example": {
+        "en": "I always do some quick research before buying a new camera lens.",
+        "zh": "买新相机镜头前，我总会先做点快速功课。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "job",
+      "skill",
+      "money"
+    ],
+    "SD": [
+      "make-phrasal",
+      "decide",
+      "clean"
+    ],
+    "FW": [
+      "affect-effect"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
+    "notes_zh": "一句话记住 make vs do：造出决定/进步/钱/失误用 make；执行任务/家务/调研/帮忙用 do。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「make / do 搭配开关」，彻底告别中式直译，把“做决定、做功课、帮个忙、取得进展”一次说对。",
+    "prompt_en": "Flip between 'make' (outcomes) and 'do' (tasks and favors) to lock in native collocations.",
+    "scenarios": [
+      {
+        "ru": "职场推进项目",
+        "ru_zh": "先执行调研任务，再产出拍板决定",
+        "clause_a_en": "Before we launch in Japan,",
+        "clause_a_zh": "在日本上线之前，",
+        "switches": [
+          {
+            "word": "do research",
+            "zh_word": "do research（先做市场调研）",
+            "tag": "执行任务",
+            "clause_b_en": "we should do thorough user research first.",
+            "clause_b_zh": "我们应该先做扎实的用户调研。",
+            "insight_zh": "调研、功课、业务往来属于任务执行，用 do。"
+          },
+          {
+            "word": "make a decision",
+            "zh_word": "make a decision（再拍板做决定）",
+            "tag": "产出结果",
+            "clause_b_en": "we can make a clear decision on pricing.",
+            "clause_b_zh": "我们就能在定价上做出明确决定。",
+            "insight_zh": "决定、计划、预约属于产出新结果，用 make。"
+          }
+        ]
+      },
+      {
+        "ru": "日常求助与成长",
+        "ru_zh": "请人帮个忙 vs 自己取得稳步进展",
+        "clause_a_en": "Thanks for cheering me on —",
+        "clause_a_zh": "谢谢你一直给我打气——",
+        "switches": [
+          {
+            "word": "do a favor",
+            "zh_word": "do a favor（帮个小忙）",
+            "tag": "善意作为",
+            "clause_b_en": "could you do me a favor and proofread this paragraph?",
+            "clause_b_zh": "能帮我个忙校对一下这一段吗？",
+            "insight_zh": "“帮个忙”永远是 do someone a favor。"
+          },
+          {
+            "word": "make progress",
+            "zh_word": "make progress（取得进展）",
+            "tag": "成长产出",
+            "clause_b_en": "I finally feel like I'm making real progress.",
+            "clause_b_zh": "我终于感觉自己取得了实实在在的进步。",
+            "insight_zh": "进步和努力都用 make，不用 do。"
+          }
+        ]
+      }
+    ]
+  }
+}

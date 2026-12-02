@@ -2,7 +2,10 @@
   "id": "go-green",
   "category": "Others",
   "ru": "environment",
-  "related_rus": ["daily-life", "city"],
+  "related_rus": [
+    "daily-life",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "eco-friendly",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The neighborhood café went green by offering discounts for reusable tumblers.",
         "zh": "街角咖啡馆通过给自带随行杯打折来践行绿色环保。"
-      }
+      },
+      "collocations": [
+        "go green at home",
+        "companies going green",
+        "easy ways to go green"
+      ]
     },
     {
       "word": "carbon footprint",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Taking high-speed rail instead of short flights slashes your carbon footprint.",
         "zh": "改坐高铁代替短途航班能大幅削减你的碳足迹。"
-      }
+      },
+      "collocations": [
+        "shrink your carbon footprint",
+        "low carbon footprint",
+        "offset carbon emissions"
+      ]
     },
     {
       "word": "zero waste",
@@ -59,7 +72,12 @@
       "example": {
         "en": "A zero-waste grocery lets shoppers bring their own jars for oats and spices.",
         "zh": "零废弃杂货店允许顾客自带玻璃罐来散装购买燕麦和香料。"
-      }
+      },
+      "collocations": [
+        "zero-waste lifestyle",
+        "zero-waste grocery store",
+        "aim for zero waste"
+      ]
     },
     {
       "word": "tipping point",
@@ -74,14 +92,33 @@
       "example": {
         "en": "Climate scientists warn that melting permafrost could pass an irreversible tipping point.",
         "zh": "气候科学家警告，永冻土融化可能会跨过不可逆的临界点。"
-      }
+      },
+      "collocations": [
+        "reach a tipping point",
+        "climate tipping point",
+        "past the tipping point"
+      ]
     }
   ],
   "links": {
-    "RU": ["habitat", "pollution", "waste"],
-    "SD": ["protect-env", "recycle", "pollute"],
-    "FW": ["env-prep", "env-scale"],
-    "Others": ["in-the-wild", "yes"],
+    "RU": [
+      "habitat",
+      "pollution",
+      "waste"
+    ],
+    "SD": [
+      "protect-env",
+      "recycle",
+      "pollute"
+    ],
+    "FW": [
+      "env-prep",
+      "env-scale"
+    ],
+    "Others": [
+      "in-the-wild",
+      "yes"
+    ],
     "notes_zh": "绿色生活与气候讨论的四大高频词：开启环保行动叫 go green，排放账单叫 carbon footprint，不制造垃圾叫 zero waste，不可逆门槛叫 tipping point。"
   },
   "toy": {
