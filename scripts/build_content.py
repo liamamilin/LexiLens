@@ -18,6 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TAXONOMY_PATH = ROOT / "content" / "taxonomy.json"
+SERIES_PATH = ROOT / "content" / "series.json"
 CLUSTERS_DIR = ROOT / "content" / "clusters"
 MANIFEST_PATH = ROOT / "content" / "manifest.json"
 
@@ -161,6 +162,39 @@ def main() -> int:
                 if target not in parsed:
                     errors.append(f"{path.name}: broken link {cat} -> {target!r}")
 
+    # Curated series validation (strictly validated when present)
+    total_series = 0
+    if SERIES_PATH.exists():
+        try:
+            series_data = json.loads(SERIES_PATH.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"series.json: Invalid JSON ({exc})")
+            series_data = {}
+        series_list = series_data.get("series", [])
+        if not isinstance(series_list, list):
+            errors.append("series.json: 'series' must be a list")
+        else:
+            seen_sids: set[str] = set()
+            for s in series_list:
+                sid = s.get("id")
+                if not sid or sid in seen_sids:
+                    errors.append(f"series.json: missing or duplicate series id {sid!r}")
+                else:
+                    seen_sids.add(sid)
+                for req in ("title_zh", "title_en", "desc_zh", "desc_en", "sections"):
+                    if not s.get(req):
+                        errors.append(f"series.json ({sid}): missing {req}")
+                seen_in_series: set[str] = set()
+                for sec in s.get("sections", []):
+                    for cid in sec.get("cluster_ids", []):
+                        if cid not in parsed:
+                            errors.append(f"series.json ({sid}): unknown cluster_id {cid!r}")
+                        if cid in seen_in_series:
+                            errors.append(f"series.json ({sid}): duplicate cluster_id {cid!r} within series")
+                        seen_in_series.add(cid)
+                scan_english_fields(s, f"series[{sid}]", "series.json", errors)
+            total_series = len(series_list)
+
     if errors:
         print("Content validation FAILED:", file=sys.stderr)
         for err in errors:
@@ -173,10 +207,11 @@ def main() -> int:
         "version": taxonomy.get("version", "1.0"),
         "total_clusters": len(entries),
         "total_rus": len(valid_rus) - 1,
+        "total_series": total_series,
         "clusters": entries,
     }
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"OK: Deep-validated {len(entries)} clusters across {len(valid_rus) - 1} RUs -> {MANIFEST_PATH}")
+    print(f"OK: Deep-validated {len(entries)} clusters across {len(valid_rus) - 1} RUs & {total_series} series -> {MANIFEST_PATH}")
     return 0
 
 

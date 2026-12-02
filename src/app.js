@@ -7,13 +7,16 @@ import { getMasteredSet, toggleMastered, speakEnglish } from './utils.js';
 const state = {
   taxonomy: null,
   manifest: null,
+  series: [],
+  seriesMap: new Map(),
   clusters: [],
   clusterMap: new Map(),
   ruMap: new Map(),
   mastered: getMasteredSet(),
   autoSpeak: false,
-  view: 'playground', // 'playground' | 'map' | 'clusters' | 'cluster'
+  view: 'playground', // 'playground' | 'series' | 'series-detail' | 'map' | 'clusters' | 'cluster'
   activeClusterId: null,
+  activeSeriesId: null,
   filterCategory: 'ALL',
   filterRu: 'ALL',
   search: '',
@@ -49,15 +52,21 @@ function updateTopStats() {
 }
 
 async function loadData() {
-  const [taxRes, manRes] = await Promise.all([
+  const [taxRes, manRes, serRes] = await Promise.all([
     fetch('./content/taxonomy.json'),
     fetch('./content/manifest.json'),
+    fetch('./content/series.json').catch(() => null),
   ]);
   if (!taxRes.ok || !manRes.ok) {
     throw new Error('Failed to load taxonomy.json or manifest.json');
   }
   state.taxonomy = await taxRes.json();
   state.manifest = await manRes.json();
+  if (serRes && serRes.ok) {
+    const serData = await serRes.json();
+    state.series = serData.series || [];
+    state.series.forEach((s) => state.seriesMap.set(s.id, s));
+  }
 
   state.taxonomy.domains.forEach((domain) => {
     domain.rus.forEach((ru) => {
@@ -193,6 +202,7 @@ function renderPlayground(root) {
       <h2>${isEn ? 'Featured 2-Minute Playgrounds' : '精选 2 分钟交互入口（四大类代表）'}</h2>
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
         <button class="btn-ghost" id="random-play-btn">${isEn ? '🎲 Play 1 Random (2 min)' : '🎲 随机玩 1 个（2 分钟）'}</button>
+        <button class="btn-ghost" id="jump-series-btn">${isEn ? '📚 Curated Series →' : '📚 按精选系列刷 →'}</button>
         <button class="btn-ghost" id="jump-map-btn">${isEn ? 'Explore 5×25 RU Map →' : '探索 5×25 RU 地图 →'}</button>
         <button class="btn-primary" id="jump-all-btn">${isEn ? `All ${state.clusters.length} Clusters` : `查看全部 ${state.clusters.length} 个词簇`}</button>
       </div>
@@ -207,8 +217,12 @@ function renderPlayground(root) {
     const pool = state.clusters.filter((c) => !state.mastered.has(c.id));
     const list = pool.length > 0 ? pool : state.clusters;
     const pick = list[Math.floor(Math.random() * list.length)];
-    if (pick) navigate('cluster', pick.id);
+    if (pick) {
+      state.activeSeriesId = null;
+      navigate('cluster', pick.id);
+    }
   });
+  root.querySelector('#jump-series-btn')?.addEventListener('click', () => navigate('series'));
   root.querySelector('#jump-map-btn')?.addEventListener('click', () => navigate('map'));
   root.querySelector('#jump-all-btn')?.addEventListener('click', () => {
     state.filterRu = 'ALL';
@@ -225,6 +239,153 @@ function renderPlayground(root) {
   });
 
   bindClusterOpeners(root);
+}
+
+function getSeriesClusterIds(seriesObj) {
+  if (!seriesObj) return [];
+  return (seriesObj.sections || []).flatMap((sec) => sec.cluster_ids || []).filter((id) => state.clusterMap.has(id));
+}
+
+function renderSeriesList(root) {
+  const isEn = state.langMode === 'en';
+  root.innerHTML = `
+    <section class="hero" style="margin-bottom:22px;">
+      <div class="hero-eyebrow">
+        ${isEn ? `${state.series.length} Curated Tracks · Zero Redundancy` : `${state.series.length} 条精选学习路线 · 跨圈层零冗余策展`}
+      </div>
+      <h1>${isEn ? 'Follow a curated track instead of guessing where to start.' : '不知道从 251 个词簇哪一关开始？直接挑一条精选系列开刷'}</h1>
+      <p>
+        ${
+          isEn
+            ? 'Each series slices across the 5×25 RU map for a concrete goal — everyday survival, core essentials, high-frequency upgrades, prepositions, native idioms, or cross-domain polysemy.'
+            : '每个系列都直接串联 5×25 地图里的原生词簇：想先聊生活和天气就刷「日常生存」，想补语法短板就刷「介词与逻辑」，玩懂进度全站自动同步。'
+        }
+      </p>
+    </section>
+
+    <div class="series-grid">
+      ${state.series
+        .map((s) => {
+          const ids = getSeriesClusterIds(s);
+          const done = ids.filter((id) => state.mastered.has(id)).length;
+          const pct = ids.length ? Math.round((done / ids.length) * 100) : 0;
+          const previewWords = ids
+            .slice(0, 5)
+            .map((id) => state.clusterMap.get(id)?.macro?.word)
+            .filter(Boolean)
+            .join(' · ');
+          return `
+            <article class="series-card" data-open-series="${s.id}" style="--series-accent:${s.accent || '#2563eb'};">
+              <div class="series-card-top">
+                <span class="series-icon">${s.icon || '📚'}</span>
+                <span class="series-badge">${isEn ? s.badge_en : s.badge_zh}</span>
+              </div>
+              <h3 class="series-title">${isEn ? s.title_en : s.title_zh}</h3>
+              <p class="series-desc">${isEn ? s.desc_en : s.desc_zh}</p>
+              <div class="series-preview">${previewWords}…</div>
+              <div class="series-progress-wrap">
+                <div class="series-progress-meta">
+                  <span>${ids.length} ${isEn ? 'clusters' : '个词簇'} · ${(s.sections || []).length} ${isEn ? 'stages' : '个阶段'}</span>
+                  <strong>${done > 0 ? (isEn ? `${done}/${ids.length} (${pct}%)` : `已玩懂 ${done}/${ids.length} (${pct}%)`) : (isEn ? 'Start →' : '开始闯关 →')}</strong>
+                </div>
+                <div class="series-progress-track">
+                  <div class="series-progress-fill" style="width:${pct}%;"></div>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join('')}
+    </div>
+  `;
+
+  root.querySelectorAll('[data-open-series]').forEach((card) => {
+    card.addEventListener('click', () => {
+      state.activeSeriesId = card.dataset.openSeries;
+      navigate('series-detail', state.activeSeriesId);
+    });
+  });
+}
+
+function renderSeriesDetail(root) {
+  const s = state.seriesMap.get(state.activeSeriesId);
+  if (!s) {
+    navigate('series');
+    return;
+  }
+  const isEn = state.langMode === 'en';
+  const allIds = getSeriesClusterIds(s);
+  const doneCount = allIds.filter((id) => state.mastered.has(id)).length;
+  const pct = allIds.length ? Math.round((doneCount / allIds.length) * 100) : 0;
+  const nextUnplayedId = allIds.find((id) => !state.mastered.has(id)) || allIds[0];
+
+  root.innerHTML = `
+    <section class="domain-hero series-hero" style="--series-accent:${s.accent || '#2563eb'};">
+      <div class="domain-hero-top">
+        <button class="back-btn" id="back-to-series-btn">← ${isEn ? 'Back to All Series' : '返回全部精选系列'}</button>
+        <span class="series-badge">${isEn ? s.badge_en : s.badge_zh}</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+        <span style="font-size:30px;">${s.icon || '📚'}</span>
+        <h2 style="margin:0;">${isEn ? s.title_en : s.title_zh}</h2>
+      </div>
+      <p class="domain-hero-desc" style="margin-top:8px;">${isEn ? s.desc_en : s.desc_zh}</p>
+      <div class="series-hero-foot">
+        <div class="series-progress-wrap" style="flex:1; min-width:220px;">
+          <div class="series-progress-meta">
+            <span>${isEn ? `Track Progress: ${doneCount}/${allIds.length} mastered` : `闯关进度：已玩懂 ${doneCount} / ${allIds.length} 关`}</span>
+            <strong>${pct}%</strong>
+          </div>
+          <div class="series-progress-track">
+            <div class="series-progress-fill" style="width:${pct}%;"></div>
+          </div>
+        </div>
+        ${
+          nextUnplayedId
+            ? `<button class="btn-primary" id="continue-series-btn">${
+                doneCount === 0
+                  ? isEn
+                    ? '▶ Start First Cluster'
+                    : '▶ 开始第 1 关'
+                  : doneCount === allIds.length
+                  ? isEn
+                    ? '🎉 Replay From Start'
+                    : '🎉 已全通 · 重温第 1 关'
+                  : isEn
+                  ? '▶ Continue Next Cluster'
+                  : '▶ 继续下一关'
+              }</button>`
+            : ''
+        }
+      </div>
+    </section>
+
+    ${(s.sections || [])
+      .map((sec) => {
+        const list = (sec.cluster_ids || []).map((id) => state.clusterMap.get(id)).filter(Boolean);
+        if (list.length === 0) return '';
+        const secDone = list.filter((c) => state.mastered.has(c.id)).length;
+        return `
+          <section class="domain-group-section">
+            <div class="domain-group-head">
+              <h3 class="domain-group-title">
+                <span>${isEn ? sec.title_en : sec.title_zh}</span>
+                <span class="badge badge-stage">${secDone}/${list.length}</span>
+              </h3>
+              <span class="section-sub">${isEn ? sec.desc_en || '' : sec.desc_zh || ''}</span>
+            </div>
+            <div class="cluster-grid">${list.map(renderClusterCard).join('')}</div>
+          </section>
+        `;
+      })
+      .join('')}
+  `;
+
+  root.querySelector('#back-to-series-btn')?.addEventListener('click', () => navigate('series'));
+  root.querySelector('#continue-series-btn')?.addEventListener('click', () => {
+    if (nextUnplayedId) navigate('cluster', nextUnplayedId);
+  });
+  bindClusterOpeners(root, s.id);
 }
 
 function renderRuMap(root) {
@@ -442,10 +603,28 @@ function renderClusterStudio(root) {
   }
 
   const isMastered = state.mastered.has(c.id);
+  const activeSeries = state.activeSeriesId ? state.seriesMap.get(state.activeSeriesId) : null;
+  const seriesIds = activeSeries ? getSeriesClusterIds(activeSeries) : [];
+  const idxInSeries = activeSeries ? seriesIds.indexOf(c.id) : -1;
+  const nextInSeriesId = idxInSeries >= 0 && idxInSeries + 1 < seriesIds.length ? seriesIds[idxInSeries + 1] : null;
+  const backLabel = activeSeries
+    ? isEn
+      ? `← Back to ${activeSeries.title_en}`
+      : `← 返回「${activeSeries.title_zh}」`
+    : isEn
+    ? '← Back'
+    : '← 返回广场';
 
   root.innerHTML = `
     <div class="back-bar">
-      <button class="back-btn" id="back-to-prev">← ${isEn ? 'Back' : '返回广场'}</button>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <button class="back-btn" id="back-to-prev">${backLabel}</button>
+        ${
+          nextInSeriesId
+            ? `<button class="btn-primary" id="next-in-series-btn">${isEn ? `Next (${idxInSeries + 2}/${seriesIds.length}) →` : `下一关 (${idxInSeries + 2}/${seriesIds.length}) →`}</button>`
+            : ''
+        }
+      </div>
       <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
         <span class="badge badge-${c.category}">${c.category}</span>
         <span class="badge badge-stage">${isEn ? stage.en : stage.zh}</span>
@@ -566,7 +745,13 @@ function renderClusterStudio(root) {
     toyMount.innerHTML = `<p class="section-sub">该词簇仍处于种子阶段（seed），尚未挂载交互玩具。</p>`;
   }
 
-  root.querySelector('#back-to-prev').addEventListener('click', () => navigate('playground'));
+  root.querySelector('#back-to-prev').addEventListener('click', () => {
+    if (activeSeries) navigate('series-detail', activeSeries.id);
+    else navigate('playground');
+  });
+  root.querySelector('#next-in-series-btn')?.addEventListener('click', () => {
+    if (nextInSeriesId) navigate('cluster', nextInSeriesId);
+  });
   root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', () => {
     state.autoSpeak = !state.autoSpeak;
     renderClusterStudio(root);
@@ -595,9 +780,10 @@ function renderClusterStudio(root) {
   bindClusterOpeners(root);
 }
 
-function bindClusterOpeners(root) {
+function bindClusterOpeners(root, seriesContextId = null) {
   root.querySelectorAll('[data-open-cluster]').forEach((el) => {
     el.addEventListener('click', () => {
+      state.activeSeriesId = seriesContextId;
       state.activeClusterId = el.dataset.openCluster;
       navigate('cluster', state.activeClusterId);
     });
@@ -609,9 +795,17 @@ function navigate(view, param = null) {
   if (view === 'cluster' && param) {
     state.activeClusterId = param;
     window.location.hash = `#/cluster/${param}`;
+  } else if (view === 'series') {
+    state.activeSeriesId = null;
+    window.location.hash = '#/series';
+  } else if (view === 'series-detail' && param) {
+    state.activeSeriesId = param;
+    window.location.hash = `#/series/${param}`;
   } else if (view === 'map') {
+    state.activeSeriesId = null;
     window.location.hash = '#/map';
   } else if (view === 'clusters') {
+    state.activeSeriesId = null;
     if (param && state.ruMap.has(param)) {
       state.filterRu = param;
       window.location.hash = `#/ru/${param}`;
@@ -621,6 +815,7 @@ function navigate(view, param = null) {
       window.location.hash = '#/clusters';
     }
   } else {
+    state.activeSeriesId = null;
     window.location.hash = '#/';
   }
   render();
@@ -636,6 +831,19 @@ function syncFromHash() {
       state.activeClusterId = id;
       return;
     }
+  }
+  if (hash.startsWith('#/series/')) {
+    const sid = hash.replace('#/series/', '').trim();
+    if (state.seriesMap.has(sid)) {
+      state.view = 'series-detail';
+      state.activeSeriesId = sid;
+      return;
+    }
+  }
+  if (hash === '#/series') {
+    state.view = 'series';
+    state.activeSeriesId = null;
+    return;
   }
   if (hash.startsWith('#/ru/')) {
     const ruSlug = hash.replace('#/ru/', '').trim();
@@ -659,10 +867,12 @@ function syncFromHash() {
 function updateChromeLanguage() {
   const isEn = state.langMode === 'en';
   const tPlay = document.getElementById('tab-playground');
+  const tSeries = document.getElementById('tab-series');
   const tMap = document.getElementById('tab-map');
   const tClusters = document.getElementById('tab-clusters');
   const search = document.getElementById('search-input');
   if (tPlay) tPlay.textContent = isEn ? 'Playground' : '交互玩具';
+  if (tSeries) tSeries.textContent = isEn ? 'Series' : '精选系列';
   if (tMap) tMap.textContent = isEn ? '5×25 RU Map' : '5×25 RU 地图';
   if (tClusters) tClusters.textContent = isEn ? 'All Clusters' : '全部词簇';
   if (search) search.placeholder = isEn ? 'Search words or RUs…' : '搜大词、小词或 RU…';
@@ -674,11 +884,14 @@ function render() {
   if (!root || !state.taxonomy) return;
 
   updateChromeLanguage();
+  const activeNav = state.view === 'series-detail' ? 'series' : state.view;
   document.querySelectorAll('.nav-tab').forEach((tab) => {
-    tab.classList.toggle('active', tab.dataset.view === state.view);
+    tab.classList.toggle('active', tab.dataset.view === activeNav);
   });
 
   if (state.view === 'playground') renderPlayground(root);
+  else if (state.view === 'series') renderSeriesList(root);
+  else if (state.view === 'series-detail') renderSeriesDetail(root);
   else if (state.view === 'map') renderRuMap(root);
   else if (state.view === 'clusters') renderClustersList(root);
   else if (state.view === 'cluster') renderClusterStudio(root);

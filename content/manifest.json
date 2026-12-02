@@ -2,6 +2,7 @@
   "version": "1.0",
   "total_clusters": 251,
   "total_rus": 25,
+  "total_series": 6,
   "clusters": [
     {
       "id": "ad",

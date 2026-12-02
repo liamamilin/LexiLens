@@ -1,0 +1,209 @@
+{
+  "version": "1.0",
+  "series": [
+    {
+      "id": "everyday-life",
+      "icon": "☀️",
+      "accent": "#ea580c",
+      "badge_zh": "新手首选 · 生活全场景",
+      "badge_en": "Starter Track · Daily Life",
+      "title_zh": "日常生存与生活全场景",
+      "title_en": "Everyday Life & Survival",
+      "desc_zh": "把散落在 5 大圈层里的吃穿住用、天气气温、出行问路、购物买单与看病寒暄集中到一起，一进来就能先刷最贴近每天生活的表达。",
+      "desc_en": "Food, clothes, weather, commuting, shopping, and health — pulled from across all 5 rings into one practical everyday track.",
+      "sections": [
+        {
+          "title_zh": "1. 饮食与居家起居",
+          "title_en": "1. Food & Home",
+          "desc_zh": "从三餐烹饪、餐具穿衣到居家打扫与餐桌寒暄。",
+          "desc_en": "Meals, cooking, clothing, cleaning, and table etiquette.",
+          "cluster_ids": ["meal", "cook", "cup", "clothes", "wear", "clean", "daily-freq", "kitchen-prep", "help-yourself"]
+        },
+        {
+          "title_zh": "2. 天气、冷暖与出门预报",
+          "title_en": "2. Weather & Temperature",
+          "desc_zh": "聊冷热、刮风下雨、看天气预报与寒暄身体不适。",
+          "desc_en": "Talking about rain, wind, temperature, forecasts, and feeling off.",
+          "cluster_ids": ["rain", "wind", "storm", "freeze", "clear-up", "forecast", "climate-temp", "under-the-weather"]
+        },
+        {
+          "title_zh": "3. 城市出行、买单与就医",
+          "title_en": "3. Getting Around, Paying & Health",
+          "desc_zh": "指路通勤、逛市集买单、看病吃药的必备生存词。",
+          "desc_en": "Navigating the city, paying at shops, and handling minor illness.",
+          "cluster_ids": ["road", "commute", "city-prep", "right-around-the-corner", "price", "buy", "on-the-house", "doctor", "sick", "get-well"]
+        }
+      ]
+    },
+    {
+      "id": "core-essentials",
+      "icon": "🧭",
+      "accent": "#2563eb",
+      "badge_zh": "必会底座 · 30 关核心骨架",
+      "badge_en": "Core Essentials · 30 Clusters",
+      "title_zh": "必会底座：零障碍表达的最小骨架",
+      "title_en": "Core Essentials: The 30-Cluster Spine",
+      "desc_zh": "如果时间有限，先刷通这 30 关：涵盖 4 个跨领域通用枢纽 + 5 大圈层最底层的核心锚点，撑起日常与工作 80% 的基础沟通。",
+      "desc_en": "Short on time? Master these 30 foundational clusters spanning universal logical hubs and anchor words from every cognitive ring.",
+      "sections": [
+        {
+          "title_zh": "1. 跨领域万能枢纽（Cross-RU）",
+          "title_en": "1. Universal Cross-RU Hubs",
+          "desc_zh": "任何话题都绕不开的转折、条件、变化趋势与话语缓冲。",
+          "desc_en": "Contrast, condition, change, and conversational buffers used everywhere.",
+          "cluster_ids": ["but", "if", "increase", "well"]
+        },
+        {
+          "title_zh": "2. 人、感官与心智底座",
+          "title_en": "2. Self, Senses & Mind",
+          "desc_zh": "描述身体动作、健康感受、思考记忆与学习进步的基础锚点。",
+          "desc_en": "Core anchors for physical action, health, cognition, emotion, and learning.",
+          "cluster_ids": ["hand", "look", "walk", "pain", "thought", "know", "mood", "learn", "skill"]
+        },
+        {
+          "title_zh": "3. 连接、工作与社会运转",
+          "title_en": "3. Connection, Work & Society",
+          "desc_zh": "交朋友、讲清楚、谈工作、算预算与守规矩的核心词汇。",
+          "desc_en": "Key clusters for relationships, communication, work, money, and rules.",
+          "cluster_ids": ["friend", "word", "news", "job", "money", "group", "rule", "building", "period"]
+        },
+        {
+          "title_zh": "4. 自然、科技与价值判断",
+          "title_en": "4. Nature, Tech & Values",
+          "desc_zh": "谈论自然世界、科学证据、工具系统与个人立场的基础大词。",
+          "desc_en": "Foundational anchors across nature, science, technology, and ethics.",
+          "cluster_ids": ["animal", "waste", "power", "light", "test", "tool", "system", "belief"]
+        }
+      ]
+    },
+    {
+      "id": "high-freq-upgrades",
+      "icon": "✨",
+      "accent": "#059669",
+      "badge_zh": "高频升级 · 告别平庸大词",
+      "badge_en": "High-Frequency Upgrades",
+      "title_zh": "高频升级：把平庸大词换成精准表达",
+      "title_en": "High-Frequency Upgrades: Beyond Basic Words",
+      "desc_zh": "专治反复滥用 look / walk / say / think / happy / angry / good / fix 等万能平庸词。每一关都给你一把手术刀，把“能听懂”升级成“说得准”。",
+      "desc_en": "Stop overusing bland fallback words like look, walk, say, think, happy, and fix. Upgrade 30 high-frequency words into sharp, natural English.",
+      "sections": [
+        {
+          "title_zh": "1. 高频感官与肢体动作升级",
+          "title_en": "1. Senses & Everyday Actions",
+          "desc_zh": "别再全程 look / eat / speak / laugh / touch，换上自带画面感的小词。",
+          "desc_en": "Replace generic verbs of looking, eating, speaking, and moving with vivid precision.",
+          "cluster_ids": ["look", "hear", "eat", "speak", "laugh", "cry", "touch", "sleep", "tired", "cook"]
+        },
+        {
+          "title_zh": "2. 高频情绪、思维与观点升级",
+          "title_en": "2. Emotions, Thinking & Judgment",
+          "desc_zh": "把笼统的 happy / sad / angry / think / decide / good 拆出清晰颗粒度。",
+          "desc_en": "Move past basic feelings and vague opinions to nuanced emotional and cognitive terms.",
+          "cluster_ids": ["happy", "sad", "angry", "fear", "stress", "think", "decide", "explain", "praise", "moral-adj"]
+        },
+        {
+          "title_zh": "3. 高频工作、效率与科技升级",
+          "title_en": "3. Work, Growth & Tech",
+          "desc_zh": "在会议、复盘、产品沟通里告别泛泛的 manage / fix / modern / change。",
+          "desc_en": "Sharpen professional and technical verbs used daily in meetings and writing.",
+          "cluster_ids": ["manage", "cooperate", "quit", "evolve", "discover", "prove", "design-tech", "fix-tech", "tech-adj", "cutting-edge"]
+        }
+      ]
+    },
+    {
+      "id": "prepositions-logic",
+      "icon": "🔗",
+      "accent": "#7c3aed",
+      "badge_zh": "语法骨架 · 介词与逻辑专训",
+      "badge_en": "Grammar Spine · FW Gym",
+      "title_zh": "介词与逻辑骨架专训",
+      "title_en": "Prepositions & Logic Switch Gym",
+      "desc_zh": "中国学习者最容易失分的地方往往不是生僻词，而是介词搭配、-ed/-ing、say/tell、情态动词与逻辑连接词。用句子骨架开关一次彻底打通。",
+      "desc_en": "Master the hardest structural glue in English — prepositions, modals, -ed vs -ing, say vs tell, and logical connectors — via interactive switches.",
+      "sections": [
+        {
+          "title_zh": "1. 高频场景介词精练",
+          "title_en": "1. High-Frequency Scene Prepositions",
+          "desc_zh": "不再死背介词表，直接在身体、职场、消费、城市与科技句子里拨动开关。",
+          "desc_en": "Practice in / on / at / by / through / via inside real domain sentences.",
+          "cluster_ids": ["body-prep", "through", "health-prep", "feel-prep", "learn-prep", "work-prep", "econ-prep", "soc-prep", "gov-prep", "tech-prep"]
+        },
+        {
+          "title_zh": "2. 时间、频率与空间视角",
+          "title_en": "2. Time, Frequency & Spatial Framing",
+          "desc_zh": "精准区分 for / since / until、usually / hardly、there is / there are 与时代分期。",
+          "desc_en": "Nail duration, deadlines, frequency adverbs, and historical timelines.",
+          "cluster_ids": ["med-time", "until-learn", "daily-freq", "city-there", "hist-prep", "hist-when", "ms-prep", "values-prep"]
+        },
+        {
+          "title_zh": "3. 经典易混语法与逻辑连接",
+          "title_en": "3. Classic Traps & Logic Connectors",
+          "desc_zh": "集中攻克 -ed/-ing、say/tell、must not/don't have to、因果与让步转折。",
+          "desc_en": "Clear up stubborn traps like -ed/-ing, say/tell, legal modals, and causal logic.",
+          "cluster_ids": ["ed-ing", "say-tell", "lang-quote", "rel-who", "gov-modal", "though-mind", "why-mind", "sci-cause", "media-source"]
+        }
+      ]
+    },
+    {
+      "id": "pragmatics-idioms",
+      "icon": "💬",
+      "accent": "#d97706",
+      "badge_zh": "27 关全收 · 母语者活表达",
+      "badge_en": "All 27 Pragmatics & Idioms",
+      "title_zh": "地道口语与社交语用全集",
+      "title_en": "Speak Like a Native: Pragmatics & Idioms",
+      "desc_zh": "完整收录全站 27 个 Others 语用词簇：从日常借过、安抚、免单到职场婉拒、防剧透、言行一致，用语境调音台拿捏每一次说话的分寸。",
+      "desc_en": "All 27 pragmatic and idiomatic clusters in LexiLens — tune warmth, directness, and formality from casual favors to sharp workplace idioms.",
+      "sections": [
+        {
+          "title_zh": "1. 日常礼貌、共情与对话润滑剂",
+          "title_en": "1. Everyday Politeness & Social Buffers",
+          "desc_zh": "让日常对话立刻变得自然、松弛、不生硬的高频语用表达。",
+          "desc_en": "Natural responses for apologizing, agreeing, comforting, and softening tone.",
+          "cluster_ids": ["excuse-me", "ouch", "get-well", "i-think", "hang-in-there", "got-it", "help-yourself", "no-worries", "yes", "well"]
+        },
+        {
+          "title_zh": "2. 职场、消费与公共生活习语",
+          "title_en": "2. Workplace, Money & City Idioms",
+          "desc_zh": "在办公室、餐厅、社区和谈判桌上母语者脱口而出的地道短语。",
+          "desc_en": "Idioms native speakers actually use at work, cafés, and neighborhood chats.",
+          "cluster_ids": ["spoiler-alert", "encore", "out-of-office", "on-the-house", "pitch-in-soc", "by-the-book", "right-around-the-corner", "in-season", "stand-the-test-of-time"]
+        },
+        {
+          "title_zh": "3. 自然意象、科研与价值金句",
+          "title_en": "3. Nature, Innovation & Values Idioms",
+          "desc_zh": "用鲜活意象说出“推倒重来”“前沿科技”“言行一致”与“身体抱恙”。",
+          "desc_en": "Vivid expressions for setbacks, sustainability, breakthroughs, and integrity.",
+          "cluster_ids": ["in-the-wild", "go-green", "under-the-weather", "run-out-of", "out-of-thin-air", "back-to-the-drawing-board", "cutting-edge", "walk-the-talk"]
+        }
+      ]
+    },
+    {
+      "id": "polysemy-bridges",
+      "icon": "🌉",
+      "accent": "#db2777",
+      "badge_zh": "认知亮点 · 一词两花",
+      "badge_en": "Cognitive Bridges · Polysemy",
+      "title_zh": "一词多义与跨界隐喻网",
+      "title_en": "Polysemy & Cross-Domain Metaphor Bridges",
+      "desc_zh": "同一个英文词如何在不同圈层长出两朵花？把 glare（怒目/强光）、bitter（苦味/怨恨）、draft（穿堂风/法案）、hunch（驼背/直觉）等跨界词簇成对串起来玩。",
+      "desc_en": "See how one word blooms across two domains — from glare (angry stare / harsh light) and draft (cold breeze / draft bill) to hunch (slouch / gut feeling).",
+      "sections": [
+        {
+          "title_zh": "1. 从身体感官长出的情绪与心智隐喻",
+          "title_en": "1. Body Senses → Mind & Emotion",
+          "desc_zh": "glare（怒目→强光）、bitter（苦味→怨恨）、hunch（驼背→直觉）、march（迈步→游行）。",
+          "desc_en": "Watch physical sensation words stretch into light, bitterness, intuition, and protest.",
+          "cluster_ids": ["look", "light", "taste", "angry", "posture", "thought", "walk", "protest"]
+        },
+        {
+          "title_zh": "2. 从自然现象长出的制度、工程与资源隐喻",
+          "title_en": "2. Nature → Law, Tech & Resources",
+          "desc_zh": "draft（穿堂风→法案草案）、flood（洪水→漫灌）、blackout（断片→停电）、craft（手艺→精雕）、commit（决断→承诺）。",
+          "desc_en": "Trace how natural and physical words power law, energy, craftsmanship, and ethics.",
+          "cluster_ids": ["wind", "pass-law", "rain", "water-crop", "memory", "run-out-of", "skill", "create", "decide", "choose"]
+        }
+      ]
+    }
+  ]
+}
