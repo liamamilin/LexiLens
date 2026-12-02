@@ -2,7 +2,10 @@
   "id": "design-tech",
   "category": "SD",
   "ru": "technology",
-  "related_rus": ["work", "culture-arts"],
+  "related_rus": [
+    "work",
+    "culture-arts"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "design",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["tool", "system", "bug"],
-    "SD": ["fix-tech", "automate"],
-    "FW": ["tech-prep", "tech-adj"],
-    "Others": ["cutting-edge"],
+    "RU": [
+      "tool",
+      "system",
+      "bug"
+    ],
+    "SD": [
+      "fix-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-prep",
+      "tech-adj"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
     "notes_zh": "产品诞生的四步镜头：画蓝图叫 design，快速打样叫 prototype，严密造出可靠品叫 engineer，推向真实用户叫 deploy，扛住百万并发叫 scale。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "市政施工队今年秋天将在所有繁忙路口正式部署太阳能街道传感器。",
         "zoom_note_zh": "跨越实验室大门：正式在真实世界跑起来。",
         "zoom_note_en": "Live rollout to real users and real traffic."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想用两天时间先搭一个粗糙但能点得动的交互模型给用户试玩验证，选哪个动词？",
+        "scenario_en": "Scenario 1: Building a quick clickable mockup in two days to test with users.",
+        "target_level": 1,
+        "feedback_ok_zh": "很准！快速搭建可验证模型就是 prototype。",
+        "feedback_ok_en": "Right! 'Prototype' means building a fast, testable version.",
+        "feedback_miss_zh": "看准阶段：deploy 是正式部署上线，这里还在验证想法。"
       }
     ]
   }

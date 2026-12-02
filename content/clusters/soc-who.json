@@ -2,7 +2,10 @@
   "id": "soc-who",
   "category": "FW",
   "ru": "society",
-  "related_rus": ["language", "relationships"],
+  "related_rus": [
+    "language",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "everyone",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["group", "neighbor", "tradition"],
-    "SD": ["gather", "volunteer", "protest"],
-    "FW": ["soc-prep"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "group",
+      "neighbor",
+      "tradition"
+    ],
+    "SD": [
+      "gather",
+      "volunteer",
+      "protest"
+    ],
+    "FW": [
+      "soc-prep"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "集体代词防错铁律：everyone / nobody 永远配单数动词（is / knows），公众要带 the（the public），群体守望用 one another。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Mutual Care",
             "nuance_zh": "特别适合多人社区里的“守望相助、彼此照应”。",
             "nuance_en": "Warm reciprocal phrasing across a whole group."
+          }
+        ]
+      },
+      {
+        "ru": "公共讨论与相互扶持",
+        "ru_zh": "换一个主语，社区责任感立刻不同",
+        "clause_a_en": "After the storm, neighbors checked in on",
+        "clause_a_zh": "暴风雨过后，邻里们互相照看，",
+        "switches": [
+          {
+            "word": "one another",
+            "zh_word": "彼此/互相",
+            "tag": "双向互助",
+            "clause_b_en": "one another to make sure nobody lost heat.",
+            "clause_b_zh": "互相照应，确保没人断暖。",
+            "insight_zh": "多方彼此互助，用 one another 特别温暖。"
+          },
+          {
+            "word": "everyone",
+            "zh_word": "每一个人",
+            "tag": "全员覆盖",
+            "clause_b_en": "everyone on the block before nightfall.",
+            "clause_b_zh": "天黑前问候了整条街上的每一个人。",
+            "insight_zh": "everyone 强调整体无一遗漏。"
+          },
+          {
+            "word": "the public",
+            "zh_word": "社会公众",
+            "tag": "公共视角",
+            "clause_b_en": "and city crews kept the public updated hourly.",
+            "clause_b_zh": "市政团队也每小时向公众通报最新进展。",
+            "insight_zh": "面向全体市民或大众，正式表达用 the public。"
           }
         ]
       }

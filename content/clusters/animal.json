@@ -2,7 +2,10 @@
   "id": "animal",
   "category": "RU",
   "ru": "life",
-  "related_rus": ["environment", "science"],
+  "related_rus": [
+    "environment",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "animal",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["bird", "tree"],
-    "SD": ["adapt", "hunt", "breed"],
-    "FW": ["life-prep", "life-where"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "bird",
+      "tree"
+    ],
+    "SD": [
+      "adapt",
+      "hunt",
+      "breed"
+    ],
+    "FW": [
+      "life-prep",
+      "life-where"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "生物课四张核心名片：胎生哺乳叫 mammal，干燥鳞片叫 reptile，水陆双栖叫 amphibian，物种统称叫 species（单复同形）。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "保护一个关键物种就能稳住整片森林的食物网。",
         "zoom_note_zh": "最高科学精度（单复数同形：one species / many species）。",
         "zoom_note_en": "Exact biological unit — identical singular and plural form."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你在自然博物馆给孩子讲解青蛙既能在水里游又能在陆地上跳，选哪个科学分类词最精准？",
+        "scenario_en": "Scenario 1: Explaining at a museum why frogs live both in water and on land.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！水陆双栖的青蛙、蝾螈在生物学里叫 amphibian（两栖动物）。",
+        "feedback_ok_en": "Spot on! Frogs and salamanders are 'amphibians'.",
+        "feedback_miss_zh": "再调调焦距：animal 太宽泛，mammal 是恒温哺乳动物。"
       }
     ]
   }

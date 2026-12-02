@@ -2,7 +2,10 @@
   "id": "pass-law",
   "category": "SD",
   "ru": "governance-law",
-  "related_rus": ["society", "history"],
+  "related_rus": [
+    "society",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "pass",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["rule", "right", "court"],
-    "SD": ["ban", "enforce"],
-    "FW": ["gov-modal", "gov-prep"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "rule",
+      "right",
+      "court"
+    ],
+    "SD": [
+      "ban",
+      "enforce"
+    ],
+    "FW": [
+      "gov-modal",
+      "gov-prep"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "一部法律诞生的四步镜头：落笔起草（draft）→ 逐条修订（amend）→ 投票通过或遭否决（pass / veto）→ 正式颁布生效（enact）。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "一旦领导层正式颁布施行这部新隐私法，罚则将立即生效。",
         "zoom_note_zh": "终点落地：不再是纸面提案，而是拥有强制约束力的法律。",
         "zoom_note_en": "Final milestone — transforms a bill into binding law."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：法案还在委员会讨论阶段，议员们提出给第 4 条打个补丁、修订措辞，用哪个动词？",
+        "scenario_en": "Scenario 1: Lawmakers revise the wording of Section 4 before the final vote.",
+        "target_level": 1,
+        "feedback_ok_zh": "精准！对既有草案或条文进行修订打补丁叫 amend。",
+        "feedback_ok_en": "Right! Revising clauses in a bill or charter is to 'amend'.",
+        "feedback_miss_zh": "看清阶段：draft 是从零起草，enact 是已经正式颁布生效。"
       }
     ]
   }

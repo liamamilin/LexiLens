@@ -2,7 +2,10 @@
   "id": "sci-cause",
   "category": "FW",
   "ru": "science",
-  "related_rus": ["mind", "health"],
+  "related_rus": [
+    "mind",
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "cause",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["test", "evidence", "theory"],
-    "SD": ["observe-sci", "prove", "discover"],
-    "FW": ["sci-prep"],
-    "Others": ["back-to-the-drawing-board"],
+    "RU": [
+      "test",
+      "evidence",
+      "theory"
+    ],
+    "SD": [
+      "observe-sci",
+      "prove",
+      "discover"
+    ],
+    "FW": [
+      "sci-prep"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
     "notes_zh": "科学因果四把手术刀：同时波动叫 correlate with，多步引向叫 lead to，直接触发叫 cause，排除嫌疑叫 rule out。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Eliminate Suspect",
             "nuance_zh": "对照实验和排查故障的灵魂动作：逐个划掉假嫌疑。",
             "nuance_en": "Clears away false explanations systematically."
+          }
+        ]
+      },
+      {
+        "ru": "解读健康与科研新闻",
+        "ru_zh": "科学思维第一课：分清“相关”与“因果”",
+        "clause_a_en": "The ten-year study found that better sleep",
+        "clause_a_zh": "这项长达十年的研究发现，更好的睡眠",
+        "switches": [
+          {
+            "word": "correlate with",
+            "zh_word": "与……相关（严谨克制）",
+            "tag": "仅相关性",
+            "clause_b_en": "correlates with lower stress scores, though other habits matter too.",
+            "clause_b_zh": "与更低的压力评分相关，但其他习惯也有影响。",
+            "insight_zh": "还没证明直接因果前，科学家绝不乱说 cause，只说 correlate with。"
+          },
+          {
+            "word": "lead to",
+            "zh_word": "促成/导向（温和因果）",
+            "tag": "顺理成章",
+            "clause_b_en": "leads to sharper daytime focus in controlled trials.",
+            "clause_b_zh": "在对照试验中会带来更敏锐的日间专注力。",
+            "insight_zh": "比 cause 更柔和，强调一步步导向某种结果。"
+          },
+          {
+            "word": "rule out",
+            "zh_word": "排除……可能性",
+            "tag": "证伪排除",
+            "clause_b_en": "helped researchers rule out caffeine as the sole factor.",
+            "clause_b_zh": "帮助研究者排除了咖啡因作为唯一因素的可能。",
+            "insight_zh": "科研排除法最核心的短语就是 rule out。"
           }
         ]
       }

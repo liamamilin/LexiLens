@@ -2,7 +2,10 @@
   "id": "soil",
   "category": "RU",
   "ru": "agriculture",
-  "related_rus": ["environment", "matter-space"],
+  "related_rus": [
+    "environment",
+    "matter-space"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "soil",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["plant", "farm"],
-    "SD": ["grow-crop", "harvest", "water-crop"],
-    "FW": ["agri-prep", "agri-when"],
-    "Others": ["in-season"],
+    "RU": [
+      "plant",
+      "farm"
+    ],
+    "SD": [
+      "grow-crop",
+      "harvest",
+      "water-crop"
+    ],
+    "FW": [
+      "agri-prep",
+      "agri-when"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "脚下踩的“土”也有尊卑：鞋底灰土叫 dirt，活的耕作层叫 soil，枯叶发酵的黑金肥叫 compost，沙粘黄金配比叫 loam。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "秋天在果树周围铺上两英寸厚的腐熟堆肥。",
         "zoom_note_zh": "养分浓度最高：枯叶厨余重归土壤循环。",
         "zoom_note_en": "Pure recycled organic nutrition for the garden."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：园艺师把厨余果皮和落叶发酵成黑褐色、富含养分的有机肥料拌进花盆里，这叫什么？",
+        "scenario_en": "Scenario 1: Turning kitchen scraps and leaves into dark, nutrient-rich garden feed.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！厨余与落叶发酵成的黑色营养土就是 compost。",
+        "feedback_ok_en": "Right! Fermented organic matter for gardens is 'compost'.",
+        "feedback_miss_zh": "往右推一格：dirt 是没有生命养分视角的普通泥巴灰土。"
       }
     ]
   }

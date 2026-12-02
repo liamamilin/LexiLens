@@ -2,7 +2,10 @@
   "id": "measure-ms",
   "category": "SD",
   "ru": "matter-space",
-  "related_rus": ["science", "technology"],
+  "related_rus": [
+    "science",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "measure",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["space-scale", "material", "light"],
-    "SD": ["stretch", "shine"],
-    "FW": ["ms-prep", "ms-shape"],
-    "Others": ["out-of-thin-air"],
+    "RU": [
+      "space-scale",
+      "material",
+      "light"
+    ],
+    "SD": [
+      "stretch",
+      "shine"
+    ],
+    "FW": [
+      "ms-prep",
+      "ms-shape"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
     "notes_zh": "量化世界的四级精度：大致心算叫 estimate，拿秤称重叫 weigh，尺表实测叫 measure / gauge，代入公式精确推算叫 calculate。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "航天轨道团队把燃料燃烧时间精确计算到十分之一秒。",
         "zoom_note_zh": "最高数值精度：用公式和算力推导出确切答案。",
         "zoom_note_en": "Highest mathematical precision from formulas."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：搬家前手里没有卷尺，你目测沙发大概两米长，选哪个动词最诚实？",
+        "scenario_en": "Scenario 1: Guessing a sofa's length by eye without a tape measure.",
+        "target_level": 0,
+        "feedback_ok_zh": "没错！不靠工具做粗略目测估算用 estimate。",
+        "feedback_ok_en": "Yes! A rough mental guess without tools is an 'estimate'.",
+        "feedback_miss_zh": "往左拉一格：calculate 是精确公式推演，measure 需要尺表。"
       }
     ]
   }

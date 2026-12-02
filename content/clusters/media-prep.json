@@ -2,7 +2,10 @@
   "id": "media-prep",
   "category": "FW",
   "ru": "media",
-  "related_rus": ["language", "technology"],
+  "related_rus": [
+    "language",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "on",
@@ -63,10 +66,21 @@
     }
   ],
   "links": {
-    "RU": ["post", "news", "ad"],
-    "SD": ["share", "report"],
-    "FW": ["media-source"],
-    "Others": ["spoiler-alert"],
+    "RU": [
+      "post",
+      "news",
+      "ad"
+    ],
+    "SD": [
+      "share",
+      "report"
+    ],
+    "FW": [
+      "media-source"
+    ],
+    "Others": [
+      "spoiler-alert"
+    ],
     "notes_zh": "中文都说“在……上”，英文按介质分家：屏幕/电波/社媒用 on，纸媒正文用 in，传输通道用 via，多平台矩阵用 across。"
   },
   "toy": {
@@ -123,6 +137,38 @@
             "relation_en": "Multi-Platform",
             "nuance_zh": "想表达“到处都是、全网铺开”时，across 最有画面感。",
             "nuance_en": "Captures simultaneous spread over multiple networks."
+          }
+        ]
+      },
+      {
+        "ru": "内容发布与传播渠道",
+        "ru_zh": "精准区分平台、文章内部与跨渠道扩散",
+        "clause_a_en": "The interview went viral quickly",
+        "clause_a_zh": "这段采访迅速走红，",
+        "switches": [
+          {
+            "word": "on",
+            "zh_word": "在……平台/频道上",
+            "tag": "数字平台",
+            "clause_b_en": "short-video platforms and podcasts.",
+            "clause_b_zh": "在短视频平台和播客上。",
+            "insight_zh": "社交媒体、网站、电视广播前一律用 on。"
+          },
+          {
+            "word": "in",
+            "zh_word": "在……报刊文章里",
+            "tag": "平面正文",
+            "clause_b_en": "Sunday's print edition as well.",
+            "clause_b_zh": "同时也登上了周日的纸质版报纸。",
+            "insight_zh": "印刷在报纸、杂志或书本里用 in。"
+          },
+          {
+            "word": "across",
+            "zh_word": "横扫/传遍多个平台",
+            "tag": "全域扩散",
+            "clause_b_en": "design communities in five languages.",
+            "clause_b_zh": "传遍了五种语言的设计师社区。",
+            "insight_zh": "across 极有画面感地表达“跨平台/跨地区全面铺开”。"
           }
         ]
       }

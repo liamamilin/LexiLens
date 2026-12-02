@@ -2,7 +2,10 @@
   "id": "econ-prep",
   "category": "FW",
   "ru": "economy",
-  "related_rus": ["work", "daily-life"],
+  "related_rus": [
+    "work",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "on sale / in stock / in debt / at a discount",
@@ -63,10 +66,21 @@
     }
   ],
   "links": {
-    "RU": ["price", "money", "company"],
-    "SD": ["buy", "save"],
-    "FW": ["econ-scale"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "price",
+      "money",
+      "company"
+    ],
+    "SD": [
+      "buy",
+      "save"
+    ],
+    "FW": [
+      "econ-scale"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "购物与财务介词不迷路：打折/限预算用 on，有货/欠债用 in，按某折扣或成本价用 at。"
   },
   "toy": {
@@ -123,6 +137,38 @@
             "relation_en": "Exchange & Free",
             "nuance_zh": "表示“以……代价换取”或“持续多久”，用 for。",
             "nuance_en": "Used for price tags (for $10), 'for free', or duration."
+          }
+        ]
+      },
+      {
+        "ru": "门店消费与库存查询",
+        "ru_zh": "购物结账时最高频的介词短语",
+        "clause_a_en": "Good news — the linen jacket you liked is finally",
+        "clause_a_zh": "好消息——你喜欢的那件亚麻夹克终于",
+        "switches": [
+          {
+            "word": "in",
+            "zh_word": "有现货（in stock）",
+            "tag": "库存状态",
+            "clause_b_en": "stock in your size again.",
+            "clause_b_zh": "你的尺码重新有现货了。",
+            "insight_zh": "有现货 in stock，断货 out of stock。"
+          },
+          {
+            "word": "on",
+            "zh_word": "打折促销（on sale）",
+            "tag": "促销活动",
+            "clause_b_en": "sale for thirty percent off this weekend.",
+            "clause_b_zh": "本周末七折促销。",
+            "insight_zh": "商品打折固定说 on sale。"
+          },
+          {
+            "word": "at",
+            "zh_word": "以……折扣价（at a discount）",
+            "tag": "价格点位",
+            "clause_b_en": "a discount if you sign up for membership.",
+            "clause_b_zh": "注册会员就能享受折扣价。",
+            "insight_zh": "强调具体价格或折扣幅度，用 at。"
           }
         ]
       }

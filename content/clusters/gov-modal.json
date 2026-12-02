@@ -2,7 +2,10 @@
   "id": "gov-modal",
   "category": "FW",
   "ru": "governance-law",
-  "related_rus": ["language", "work"],
+  "related_rus": [
+    "language",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "must / may / shall / must not",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["rule", "right", "court"],
-    "SD": ["ban", "pass-law", "enforce"],
-    "FW": ["gov-prep"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "rule",
+      "right",
+      "court"
+    ],
+    "SD": [
+      "ban",
+      "pass-law",
+      "enforce"
+    ],
+    "FW": [
+      "gov-prep"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "读懂合同与条款的四把钥匙：may=有权可以，must=必须做到，shall=法条铁定强制，must not=绝对禁止（别与 don't have to 不必混淆）。"
   },
   "toy": {
@@ -134,6 +149,38 @@
             "relation_en": "Strict Prohibition",
             "nuance_zh": "零容忍禁令：绝不能翻译成“不必”。",
             "nuance_en": "Zero-tolerance prohibition — never means 'optional'."
+          }
+        ]
+      },
+      {
+        "ru": "航空登机与安全须知",
+        "ru_zh": "别把“不必做”和“严禁做”说反了",
+        "clause_a_en": "Before takeoff, passengers",
+        "clause_a_zh": "起飞前，乘客",
+        "switches": [
+          {
+            "word": "must",
+            "zh_word": "必须（强制要求）",
+            "tag": "安全铁律",
+            "clause_b_en": "fasten their seatbelts and stow tray tables.",
+            "clause_b_zh": "必须系好安全带并收起小桌板。",
+            "insight_zh": "安全规定里的硬性义务用 must。"
+          },
+          {
+            "word": "must not",
+            "zh_word": "严禁（红线禁止）",
+            "tag": "绝对红线",
+            "clause_b_en": "block the emergency exit aisle.",
+            "clause_b_zh": "严禁堵塞紧急出口通道。",
+            "insight_zh": "must not 是“绝对禁止”，语气极重！"
+          },
+          {
+            "word": "don't have to",
+            "zh_word": "不必（可做可不做）",
+            "tag": "免除义务",
+            "clause_b_en": "turn off phones if airplane mode is enabled.",
+            "clause_b_zh": "开启飞行模式后就不必关机了。",
+            "insight_zh": "最高频避坑：must 的“不需要”否定形式是 don't have to！"
           }
         ]
       }

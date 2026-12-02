@@ -2,7 +2,10 @@
   "id": "tech-prep",
   "category": "FW",
   "ru": "technology",
-  "related_rus": ["language", "media"],
+  "related_rus": [
+    "language",
+    "media"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "on / in / via / through",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["tool", "system", "bug"],
-    "SD": ["design-tech", "fix-tech", "automate"],
-    "FW": ["tech-adj"],
-    "Others": ["cutting-edge"],
+    "RU": [
+      "tool",
+      "system",
+      "bug"
+    ],
+    "SD": [
+      "design-tech",
+      "fix-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-adj"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
     "notes_zh": "数字世界介词口诀：设备屏幕系统用 on，云端代码菜单用 in，无线接口协议用 via，物理线缆流程用 through。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Physical Channel",
             "nuance_zh": "强调信号或数据沿着物理通道或流程穿过。",
             "nuance_en": "Follows data physically moving through cables or pipes."
+          }
+        ]
+      },
+      {
+        "ru": "软硬件排查与连接路径",
+        "ru_zh": "工程师每天说一百遍的四个技术介词",
+        "clause_a_en": "Your progress syncs automatically",
+        "clause_a_zh": "你的学习进度会自动同步，",
+        "switches": [
+          {
+            "word": "on",
+            "zh_word": "在……设备上",
+            "tag": "硬件终端",
+            "clause_b_en": "on both laptops and tablets.",
+            "clause_b_zh": "在笔记本电脑和平板设备上。",
+            "insight_zh": "手机、电脑、屏幕、网页前一律用 on。"
+          },
+          {
+            "word": "in",
+            "zh_word": "在……软件/浏览器里",
+            "tag": "运行容器",
+            "clause_b_en": "in any modern browser without plugins.",
+            "clause_b_zh": "在任意现代浏览器内，无需插件。",
+            "insight_zh": "指在某个 App、浏览器或代码文件内部，用 in。"
+          },
+          {
+            "word": "via",
+            "zh_word": "经由……协议/通道",
+            "tag": "传输路径",
+            "clause_b_en": "via an encrypted local link.",
+            "clause_b_zh": "经由加密的本地通道。",
+            "insight_zh": "说明数据或请求走哪条接口/协议通道，用 via。"
           }
         ]
       }

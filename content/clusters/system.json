@@ -2,7 +2,10 @@
   "id": "system",
   "category": "RU",
   "ru": "technology",
-  "related_rus": ["work", "science"],
+  "related_rus": [
+    "work",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "system",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["tool", "bug"],
-    "SD": ["design-tech", "fix-tech", "automate"],
-    "FW": ["tech-prep", "tech-adj"],
-    "Others": ["cutting-edge"],
+    "RU": [
+      "tool",
+      "bug"
+    ],
+    "SD": [
+      "design-tech",
+      "fix-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-prep",
+      "tech-adj"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
     "notes_zh": "软件与工程架构四层缩放：用户点得到的 feature → 独立拼装的 module → 通用 system → 生态底座 platform → 最底层基建 infrastructure。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "海底光缆构成了全球即时通讯背后隐形的基础设施。",
         "zoom_note_zh": "最深底座：支撑上层所有应用与平台的物理和网络基石。",
         "zoom_note_en": "Deepest foundation keeping everything else running."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：开发团队把支付功能拆成一个边界清晰、可以单独替换升级的独立单元，叫什么？",
+        "scenario_en": "Scenario 1: Separating billing into a self-contained, swappable code unit.",
+        "target_level": 1,
+        "feedback_ok_zh": "准确！可插拔、边界清晰的独立单元在工程里叫 module。",
+        "feedback_ok_en": "Exact! A self-contained, swappable building block is a 'module'.",
+        "feedback_miss_zh": "再看层级：feature 是用户可见的小功能，infrastructure 是底层大基建。"
       }
     ]
   }

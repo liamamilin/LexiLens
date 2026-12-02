@@ -2,7 +2,10 @@
   "id": "cooperate",
   "category": "SD",
   "ru": "work",
-  "related_rus": ["relationships", "language"],
+  "related_rus": [
+    "relationships",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "cooperate",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["meeting", "boss", "job"],
-    "SD": ["manage", "support", "explain"],
-    "FW": ["work-prep"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "meeting",
+      "boss",
+      "job"
+    ],
+    "SD": [
+      "manage",
+      "support",
+      "explain"
+    ],
+    "FW": [
+      "work-prep"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "合作不是只有 cooperate：热心搭把手叫 pitch in，对表排期叫 coordinate，平等深度共创叫 collaborate。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "博物馆邀请当地织布工匠共同参与策展那场纺织展。",
         "zoom_note_zh": "最高协同深度：平等共创出一方单独做不出的作品。",
         "zoom_note_en": "Deep, equal co-creation yielding something brand new."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你们团队和一位独立插画师要从零开始共同构思并打造一本新绘本，选哪个词最显深度共创？",
+        "scenario_en": "Scenario 1: Co-creating a brand-new illustrated book together with an artist.",
+        "target_level": 3,
+        "feedback_ok_zh": "太准了！深度共创、一起产出新作品用 collaborate 最地道。",
+        "feedback_ok_en": "Exact! 'Collaborate' highlights deep, creative co-production.",
+        "feedback_miss_zh": "再放大一格：coordinate 偏排期对齐，pitch in 只是顺手搭把手。"
       }
     ]
   }

@@ -2,7 +2,10 @@
   "id": "life-where",
   "category": "FW",
   "ru": "life",
-  "related_rus": ["environment", "agriculture"],
+  "related_rus": [
+    "environment",
+    "agriculture"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "wild",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["animal", "bird", "tree"],
-    "SD": ["adapt", "hunt", "breed"],
-    "FW": ["life-prep"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "animal",
+      "bird",
+      "tree"
+    ],
+    "SD": [
+      "adapt",
+      "hunt",
+      "breed"
+    ],
+    "FW": [
+      "life-prep"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "物种命运四档状态：亲人温顺叫 tame，自由野生叫 wild，危在旦夕叫 endangered，彻底清零叫 extinct。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Gone Forever",
             "nuance_zh": "不可逆的终点：地球上最后一个个体已消失。",
             "nuance_en": "Permanent disappearance — zero living individuals left."
+          }
+        ]
+      },
+      {
+        "ru": "野生动物保护等级",
+        "ru_zh": "从温顺驯化到濒危灭绝的状态刻度",
+        "clause_a_en": "Biologists warn that this island bird is now",
+        "clause_a_zh": "生物学家警告称，这种海岛鸟类如今已经",
+        "switches": [
+          {
+            "word": "wild",
+            "zh_word": "野生的",
+            "tag": "自然状态",
+            "clause_b_en": "and avoids all human settlements.",
+            "clause_b_zh": "完全野生，避开所有人类定居点。",
+            "insight_zh": "wild 是中性词，指未经驯化的自然状态。"
+          },
+          {
+            "word": "endangered",
+            "zh_word": "濒危的（红色警报）",
+            "tag": "存亡边缘",
+            "clause_b_en": "with fewer than three hundred pairs remaining.",
+            "clause_b_zh": "处于濒危状态，仅剩不足三百对。",
+            "insight_zh": "数量锐减、面临灭绝风险用 endangered。"
+          },
+          {
+            "word": "extinct",
+            "zh_word": "已灭绝的（不可逆）",
+            "tag": "彻底消失",
+            "clause_b_en": "— without new reserves, it could go extinct within decades.",
+            "clause_b_zh": "——如果不建新保护区，几十年内它可能彻底灭绝。",
+            "insight_zh": "extinct 意味着地球上再无一只存活个体。"
           }
         ]
       }

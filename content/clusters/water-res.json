@@ -2,7 +2,10 @@
   "id": "water-res",
   "category": "RU",
   "ru": "resources",
-  "related_rus": ["environment", "agriculture"],
+  "related_rus": [
+    "environment",
+    "agriculture"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "water",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["fuel", "power"],
-    "SD": ["consume", "generate", "mine"],
-    "FW": ["res-prep", "res-how"],
-    "Others": ["run-out-of"],
+    "RU": [
+      "fuel",
+      "power"
+    ],
+    "SD": [
+      "consume",
+      "generate",
+      "mine"
+    ],
+    "FW": [
+      "res-prep",
+      "res-how"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
     "notes_zh": "顺着水资源供应链往下潜：水龙头里叫 tap water，地上水缸叫 reservoir，浅层地下叫 groundwater，深层储水岩层叫 aquifer。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "深水井从地下三百英尺深的石灰岩含水层中抽取远古地下水。",
         "zoom_note_zh": "最深地质尺度：千年积攒下来的地下岩石储水海绵。",
         "zoom_note_en": "Deep underground rock sponge holding ancient water."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：地质学家钻探地下两百米，研究能供一座干旱城市长期取水的深层地下含水层，叫什么？",
+        "scenario_en": "Scenario 1: Studying a deep underground rock layer that stores freshwater for a dry city.",
+        "target_level": 3,
+        "feedback_ok_zh": "硬核精准！地下深层含水层专指 aquifer。",
+        "feedback_ok_en": "Exact! A deep underground water-bearing layer is an 'aquifer'.",
+        "feedback_miss_zh": "往最深处推一格：reservoir 是地表人工水库。"
       }
     ]
   }

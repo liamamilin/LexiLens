@@ -2,7 +2,10 @@
   "id": "water-crop",
   "category": "SD",
   "ru": "agriculture",
-  "related_rus": ["climate", "resources"],
+  "related_rus": [
+    "climate",
+    "resources"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "water",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["plant", "soil", "farm"],
-    "SD": ["grow-crop", "harvest"],
-    "FW": ["agri-prep", "agri-when"],
-    "Others": ["in-season"],
+    "RU": [
+      "plant",
+      "soil",
+      "farm"
+    ],
+    "SD": [
+      "grow-crop",
+      "harvest"
+    ],
+    "FW": [
+      "agri-prep",
+      "agri-when"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "给作物供水的四档水量：喷雾轻洒叫 sprinkle，居家正常浇叫 water，管道渠系规模化供水叫 irrigate，彻底淹过地表叫 flood。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "每年春天插秧前，农人都会往梯田稻田里放水漫灌。",
         "zoom_note_zh": "水量极值：水深盖过整个田面（水稻必需，旱作致命）。",
         "zoom_note_en": "Submerges the whole field — essential for rice, fatal for most crops."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：干旱地区的农场铺设了整套滴灌管道，按时给几百亩果树供水，选哪个专业动词？",
+        "scenario_en": "Scenario 1: Supplying water to hundreds of acres of orchards via drip pipes.",
+        "target_level": 2,
+        "feedback_ok_zh": "专业！通过渠道或滴灌系统给农田供水叫 irrigate。",
+        "feedback_ok_en": "Spot on! Supplying crops through channels or drip lines is to 'irrigate'.",
+        "feedback_miss_zh": "再调一格：sprinkle 是轻轻洒水，flood 是大水漫灌淹没。"
       }
     ]
   }

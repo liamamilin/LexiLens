@@ -2,7 +2,10 @@
   "id": "building",
   "category": "RU",
   "ru": "city",
-  "related_rus": ["daily-life", "history"],
+  "related_rus": [
+    "daily-life",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "building",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["road", "neighborhood"],
-    "SD": ["build", "move-in", "commute"],
-    "FW": ["city-prep", "city-there"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "road",
+      "neighborhood"
+    ],
+    "SD": [
+      "build",
+      "move-in",
+      "commute"
+    ],
+    "FW": [
+      "city-prep",
+      "city-there"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "建筑体量与意义四连跳：温馨小屋叫 cottage，城市套间叫 apartment，直插云霄叫 skyscraper，城市记忆符号叫 landmark。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "从街道仰望，停在在建摩天大楼顶端的塔吊显得格外渺小。",
         "zoom_note_zh": "垂直尺度极值：几十上百层，重塑整座城市的天际线。",
         "zoom_note_en": "Extreme vertical scale dominating the city skyline."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：周末你在乡间小路散步，看到一栋带烟囱和玫瑰篱笆的低矮石头小屋，用哪个词最地道？",
+        "scenario_en": "Scenario 1: Describing a cozy stone house with a garden fence in the countryside.",
+        "target_level": 0,
+        "feedback_ok_zh": "没错！乡村温馨小屋在英文里最地道的就是 cottage。",
+        "feedback_ok_en": "Right! A cozy countryside home is a 'cottage'.",
+        "feedback_miss_zh": "把焦距往左拉：apartment 是城市公寓，skyscraper 是摩天大楼。"
       }
     ]
   }

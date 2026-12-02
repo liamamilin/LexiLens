@@ -2,7 +2,10 @@
   "id": "city-prep",
   "category": "FW",
   "ru": "city",
-  "related_rus": ["language", "society"],
+  "related_rus": [
+    "language",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "on / at / in / across from",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["road", "building", "neighborhood"],
-    "SD": ["commute", "move-in", "build"],
-    "FW": ["city-there"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "road",
+      "building",
+      "neighborhood"
+    ],
+    "SD": [
+      "commute",
+      "move-in",
+      "build"
+    ],
+    "FW": [
+      "city-there"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "地址精度由粗到细：城市街区用 in，只有路名用 on，精确到门牌号用 at，隔街相望用 across from！"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Opposite Side",
             "nuance_zh": "最直观的口语指路法：借对面大建筑帮你定位。",
             "nuance_en": "Clear landmark anchor on the opposite side of the street."
+          }
+        ]
+      },
+      {
+        "ru": "约在城市地标见面",
+        "ru_zh": "用介词把约会地点说精准",
+        "clause_a_en": "Let's meet",
+        "clause_a_zh": "我们碰面吧，就在",
+        "switches": [
+          {
+            "word": "at",
+            "zh_word": "在具体某点",
+            "tag": "精确坐标",
+            "clause_b_en": "the north exit of the subway station.",
+            "clause_b_zh": "地铁站北口。",
+            "insight_zh": "精确到某个门牌号、路口或出入口，用 at。"
+          },
+          {
+            "word": "on",
+            "zh_word": "在某条街上",
+            "tag": "街道轴线",
+            "clause_b_en": "Maple Avenue near the bookshop.",
+            "clause_b_zh": "书店旁的枫树大道上。",
+            "insight_zh": "表达“在某某大街上”，美式英语固定用 on。"
+          },
+          {
+            "word": "across from",
+            "zh_word": "在……正对面",
+            "tag": "隔街相对",
+            "clause_b_en": "the central library plaza.",
+            "clause_b_zh": "中央图书馆广场的正对面。",
+            "insight_zh": "指路神器：一眼锁定马路对面。"
           }
         ]
       }

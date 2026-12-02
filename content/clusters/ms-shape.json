@@ -2,7 +2,10 @@
   "id": "ms-shape",
   "category": "FW",
   "ru": "matter-space",
-  "related_rus": ["science", "technology"],
+  "related_rus": [
+    "science",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "clear / solid",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["material", "light", "space-scale"],
-    "SD": ["shine", "measure-ms", "stretch"],
-    "FW": ["ms-prep"],
-    "Others": ["out-of-thin-air"],
+    "RU": [
+      "material",
+      "light",
+      "space-scale"
+    ],
+    "SD": [
+      "shine",
+      "measure-ms",
+      "stretch"
+    ],
+    "FW": [
+      "ms-prep"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
     "notes_zh": "物理材质四大属性：光线直透叫 transparent，彻底挡光叫 opaque，外实内空叫 hollow，挤得严严实实叫 dense。"
   },
   "toy": {
@@ -138,6 +153,38 @@
             "relation_en": "Tightly Packed",
             "nuance_zh": "既形容物质密度大，也形容浓雾、密林和人口稠密。",
             "nuance_en": "High mass per volume — also thick fog or crowds."
+          }
+        ]
+      },
+      {
+        "ru": "工业设计与材料质感",
+        "ru_zh": "精准描述材质的透光性与内部构造",
+        "clause_a_en": "The lamp's outer shell looks",
+        "clause_a_zh": "这盏台灯的外壳看起来",
+        "switches": [
+          {
+            "word": "transparent",
+            "zh_word": "完全透明的",
+            "tag": "清晰透视",
+            "clause_b_en": "so you can see the warm filament inside.",
+            "clause_b_zh": "完全透明，能看清里面温暖的灯丝。",
+            "insight_zh": "既指物理透明，也常引申为“公开透明”。"
+          },
+          {
+            "word": "opaque",
+            "zh_word": "不透光的",
+            "tag": "完全遮挡",
+            "clause_b_en": "— matte ceramic blocks all direct glare.",
+            "clause_b_zh": "是不透光的哑光陶瓷，挡住了所有直射眩光。",
+            "insight_zh": "transparent 的精准反义词就是 opaque。"
+          },
+          {
+            "word": "hollow",
+            "zh_word": "中空的",
+            "tag": "轻量化结构",
+            "clause_b_en": "and light because the aluminum base is hollow.",
+            "clause_b_zh": "因为铝制底座是中空的，所以拿起来很轻。",
+            "insight_zh": "描述内部空心结构用 hollow，实心厚重用 dense / solid。"
           }
         ]
       }

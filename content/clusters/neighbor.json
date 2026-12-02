@@ -2,7 +2,10 @@
   "id": "neighbor",
   "category": "RU",
   "ru": "society",
-  "related_rus": ["city", "relationships"],
+  "related_rus": [
+    "city",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "neighbor",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["group", "tradition"],
-    "SD": ["gather", "volunteer", "protest"],
-    "FW": ["soc-prep", "soc-who"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "group",
+      "tradition"
+    ],
+    "SD": [
+      "gather",
+      "volunteer",
+      "protest"
+    ],
+    "FW": [
+      "soc-prep",
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "从隔壁门到国家：素不相识叫 stranger，住隔壁叫 neighbor，长住这片区叫 resident，拥有公民身份与责任叫 citizen。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "即便在拥挤的城市里，陌生人的一个微笑也能点亮你的清晨。",
         "zoom_note_zh": "社交距离最远：虽然同处一座城，却彼此素未谋面。",
         "zoom_note_en": "Widest social distance — zero prior connection."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：市政公告面向全市所有拥有投票权并承担公共责任的合法公民发布，该用哪个词？",
+        "scenario_en": "Scenario 1: A city notice addressing people with civic rights and voting duties.",
+        "target_level": 2,
+        "feedback_ok_zh": "准确！带公共权利与责任含义的公民/市民是 citizen。",
+        "feedback_ok_en": "Exact! 'Citizen' carries civic rights and public responsibility.",
+        "feedback_miss_zh": "再调一格：neighbor 只是门对门的邻居。"
       }
     ]
   }

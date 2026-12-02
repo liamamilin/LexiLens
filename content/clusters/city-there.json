@@ -2,7 +2,10 @@
   "id": "city-there",
   "category": "FW",
   "ru": "city",
-  "related_rus": ["history", "language"],
+  "related_rus": [
+    "history",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "there is / there are",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["building", "neighborhood", "road"],
-    "SD": ["build", "move-in", "commute"],
-    "FW": ["city-prep"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "building",
+      "neighborhood",
+      "road"
+    ],
+    "SD": [
+      "build",
+      "move-in",
+      "commute"
+    ],
+    "FW": [
+      "city-prep"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "彻底戒掉中式英文 Here have ❌ 和 There will have ❌：现在有=there is/are，以前曾有=there used to be，未来会有=there will be！"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Planned Future",
             "nuance_zh": "防错铁律：将要有什么是 there will be，不是 there will have！",
             "nuance_en": "Never write 'there will have' — always 'there will be'."
+          }
+        ]
+      },
+      {
+        "ru": "老城区的变迁",
+        "ru_zh": "用 there be 串联过去、现在与未来",
+        "clause_a_en": "Right beside the river,",
+        "clause_a_zh": "紧挨着河岸，",
+        "switches": [
+          {
+            "word": "there used to be",
+            "zh_word": "过去曾有",
+            "tag": "怀旧过去",
+            "clause_b_en": "an old brick warehouse from the 1950s.",
+            "clause_b_zh": "过去曾有一座五十年代的老砖仓库。",
+            "insight_zh": "对比今昔变化时，there used to be 最自然。"
+          },
+          {
+            "word": "there is",
+            "zh_word": "现在有（单数）",
+            "tag": "当下存在",
+            "clause_b_en": "a quiet bike path lined with willows.",
+            "clause_b_zh": "现在有一条柳树成荫的安静骑行道。",
+            "insight_zh": "单数或不可数名词配 there is。"
+          },
+          {
+            "word": "there will be",
+            "zh_word": "未来将有",
+            "tag": "城市规划",
+            "clause_b_en": "a pedestrian footbridge opening next spring.",
+            "clause_b_zh": "明年春天将开通一座人行天桥。",
+            "insight_zh": "谈城市规划与未来蓝图，用 there will be。"
           }
         ]
       }

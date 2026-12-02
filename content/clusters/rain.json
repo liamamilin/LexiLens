@@ -2,7 +2,10 @@
   "id": "rain",
   "category": "RU",
   "ru": "climate",
-  "related_rus": ["environment", "agriculture"],
+  "related_rus": [
+    "environment",
+    "agriculture"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "rain",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["wind", "storm"],
-    "SD": ["forecast", "freeze", "clear-up"],
-    "FW": ["climate-prep", "climate-temp"],
-    "Others": ["under-the-weather"],
+    "RU": [
+      "wind",
+      "storm"
+    ],
+    "SD": [
+      "forecast",
+      "freeze",
+      "clear-up"
+    ],
+    "FW": [
+      "climate-prep",
+      "climate-temp"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
     "notes_zh": "雨势从轻到重四档镜头：细雾毛雨叫 drizzle，短时来去叫 shower，普通下雨叫 rain，倾盆倒水叫 downpour，漫上街道叫 flood。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "令人目盲的倾盆大雨砸在车顶上，司机们纷纷靠边停车。",
         "zoom_note_zh": "雨势极值：雨伞往往都挡不住的猛烈水柱。",
         "zoom_note_en": "Sudden, heavy drenching wall of water."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：刚走出地铁站，天上突然像倒水一样哗哗倾盆大雨，五秒就把伞打透了，用哪个词？",
+        "scenario_en": "Scenario 1: Stepping outside into a sudden, torrential wall of rain.",
+        "target_level": 3,
+        "feedback_ok_zh": "画面感拉满！如倒水般的倾盆大雨就是 downpour。",
+        "feedback_ok_en": "Vivid! Sudden, drenching rain is a 'downpour'.",
+        "feedback_miss_zh": "再往右推满：drizzle 是毛毛细雨，shower 是短时阵雨。"
       }
     ]
   }

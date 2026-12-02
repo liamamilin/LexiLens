@@ -134,6 +134,16 @@
         "zoom_note_zh": "最高沉淀度：摆脱信息流刷屏，建立长期订阅关系。",
         "zoom_note_en": "Highest permanence — curated long-form delivered directly to subscribers."
       }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想把一个复杂话题拆成 6 条首尾相连的连续推文讲透，英文里叫什么？",
+        "scenario_en": "Scenario 1: Breaking a complex topic into six connected social posts in a row.",
+        "target_level": 2,
+        "feedback_ok_zh": "太地道了！社交媒体上连续拆解的串推就叫 thread。",
+        "feedback_ok_en": "Spot on! A connected series of social posts is a 'thread'.",
+        "feedback_miss_zh": "再调一格：caption 只是单张照片下面的简短配文。"
+      }
     ]
   }
 }

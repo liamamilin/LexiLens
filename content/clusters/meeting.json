@@ -2,7 +2,10 @@
   "id": "meeting",
   "category": "RU",
   "ru": "work",
-  "related_rus": ["language", "relationships"],
+  "related_rus": [
+    "language",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "meeting",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["job", "boss"],
-    "SD": ["cooperate", "manage", "explain"],
-    "FW": ["work-prep", "work-status"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "job",
+      "boss"
+    ],
+    "SD": [
+      "cooperate",
+      "manage",
+      "explain"
+    ],
+    "FW": [
+      "work-prep",
+      "work-status"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "别让日历里只写着冷冰冰的 meeting：短平快同步叫 standup，撞点子叫 brainstorm，动手共创叫 workshop，高层大聚会叫 summit。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "政策制定者在日内瓦峰会上辩论了人工智能安全问题。",
         "zoom_note_zh": "最高层级与声量：跨机构、跨城市的重磅聚首。",
         "zoom_note_en": "Highest-stakes gathering of senior decision-makers."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：团队每天早上 9 点半围在一起站着花 10 分钟同步今天做什么、有什么卡点，叫什么会？",
+        "scenario_en": "Scenario 1: A quick 10-minute morning sync where everyone shares daily blockers.",
+        "target_level": 0,
+        "feedback_ok_zh": "太地道了！硅谷与研发团队的每日快节奏站会就叫 standup。",
+        "feedback_ok_en": "Spot on! A brief daily sync is a 'standup'.",
+        "feedback_miss_zh": "往左拉：summit 是行业高层峰会，workshop 是动手工作坊。"
       }
     ]
   }

@@ -2,7 +2,10 @@
   "id": "forecast",
   "category": "SD",
   "ru": "climate",
-  "related_rus": ["science", "media"],
+  "related_rus": [
+    "science",
+    "media"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "predict",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["wind", "rain", "storm"],
-    "SD": ["freeze", "clear-up"],
-    "FW": ["climate-prep", "climate-temp"],
-    "Others": ["under-the-weather"],
+    "RU": [
+      "wind",
+      "rain",
+      "storm"
+    ],
+    "SD": [
+      "freeze",
+      "clear-up"
+    ],
+    "FW": [
+      "climate-prep",
+      "climate-temp"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
     "notes_zh": "气象台工作链条四连拍：实况观测叫 observe，通用推演叫 predict，数据发布天气走势叫 forecast，危险避险拉响警报叫 warn。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "应急警报会在最高潮位到达前数小时提醒沿海居民避险。",
         "zoom_note_zh": "最高紧迫度：从“告诉你天气”升级为“保护生命安全”。",
         "zoom_note_en": "Urgent alert demanding immediate safety action."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：强台风三小时后登陆，气象局立刻发布紧急撤离警报，用哪个动词最有力？",
+        "scenario_en": "Scenario 1: Authorities issue an urgent alert telling residents to take shelter immediately.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！带有避险紧迫感的紧急警报必须用 warn。",
+        "feedback_ok_en": "Spot on! 'Warn' carries immediate urgency to stay safe.",
+        "feedback_miss_zh": "再放大一格：forecast 只是常规气象预报，缺少立刻避险的紧迫感。"
       }
     ]
   }

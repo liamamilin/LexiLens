@@ -2,7 +2,10 @@
   "id": "invest",
   "category": "SD",
   "ru": "economy",
-  "related_rus": ["work", "mind"],
+  "related_rus": [
+    "work",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "invest",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["money", "company", "price"],
-    "SD": ["save", "buy"],
-    "FW": ["econ-prep", "econ-scale"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "money",
+      "company",
+      "price"
+    ],
+    "SD": [
+      "save",
+      "buy"
+    ],
+    "FW": [
+      "econ-prep",
+      "econ-scale"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "同样是“把钱投出去”：直接出钱支持项目叫 fund，分散防雷叫 diversify，买保险防暴跌叫 hedge，赌短线波动叫 speculate。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "日内交易员常常在几小时内博弈微小的汇率波动。",
         "zoom_note_zh": "风险与心态彻底翻转：从长期建设变成押注短期价格波动。",
         "zoom_note_en": "High-risk short-term bet on price swings, not fundamentals."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：理财顾问建议你别把积蓄全押在一家公司，而是分散配置到债券、指数和现金里，用哪个词？",
+        "scenario_en": "Scenario 1: Spreading savings across bonds, index funds, and cash to lower risk.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！分散配置以降低单点风险的专业动词就是 diversify。",
+        "feedback_ok_en": "Exact! Spreading risk across asset types is to 'diversify'.",
+        "feedback_miss_zh": "别选成 speculate：那是高风险短线投机！"
       }
     ]
   }

@@ -2,7 +2,10 @@
   "id": "hist-prep",
   "category": "FW",
   "ru": "history",
-  "related_rus": ["language", "society"],
+  "related_rus": [
+    "language",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "in / during / by / since",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["period", "event", "heritage"],
-    "SD": ["record-past", "evolve", "remember-past"],
-    "FW": ["hist-when"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "period",
+      "event",
+      "heritage"
+    ],
+    "SD": [
+      "record-past",
+      "evolve",
+      "remember-past"
+    ],
+    "FW": [
+      "hist-when"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "历史时间轴四把尺：某年某世纪用 in，某事件期间用 during（不接句子），截止某年已完成用 by，从过去延续至今用 since。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Unbroken to Present",
             "nuance_zh": "看到 since + 过去时间点，主句立刻切到 has/have done。",
             "nuance_en": "Anchors an unbroken timeline straight into today."
+          }
+        ]
+      },
+      {
+        "ru": "博物馆展牌与年代说明",
+        "ru_zh": "分清 in / during / by / since 的时间精度",
+        "clause_a_en": "Hand-carved wooden bridges were common across the valley",
+        "clause_a_zh": "手工雕木桥曾遍布整片山谷，",
+        "switches": [
+          {
+            "word": "during",
+            "zh_word": "在……整个时期内",
+            "tag": "持续阶段",
+            "clause_b_en": "the late nineteenth century.",
+            "clause_b_zh": "在十九世纪末的整个时期里。",
+            "insight_zh": "during 强调动作贯穿某个历史阶段。"
+          },
+          {
+            "word": "by",
+            "zh_word": "到……为止（已完成）",
+            "tag": "截止节点",
+            "clause_b_en": "— though by 1930 most had been replaced with steel.",
+            "clause_b_zh": "——不过到 1930 年时大多数已被钢桥取代。",
+            "insight_zh": "by + 年份常与过去完成时连用，强调“到那时为止”。"
+          },
+          {
+            "word": "since",
+            "zh_word": "自……以来至今",
+            "tag": "延续至今",
+            "clause_b_en": "and the last surviving one has been protected since 1982.",
+            "clause_b_zh": "而仅存的最后一座自 1982 年起一直受到保护。",
+            "insight_zh": "since 锁定起点并一直延续到今天。"
           }
         ]
       }

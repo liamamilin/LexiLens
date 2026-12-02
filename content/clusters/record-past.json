@@ -2,7 +2,10 @@
   "id": "record-past",
   "category": "SD",
   "ru": "history",
-  "related_rus": ["media", "language"],
+  "related_rus": [
+    "media",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "record",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["period", "event", "heritage"],
-    "SD": ["evolve", "remember-past"],
-    "FW": ["hist-prep", "hist-when"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "period",
+      "event",
+      "heritage"
+    ],
+    "SD": [
+      "evolve",
+      "remember-past"
+    ],
+    "FW": [
+      "hist-prep",
+      "hist-when"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "留住历史的四重焦距：通用记录是 record，带证据留档是 document，按时间线长篇叙事是 chronicle，立碑设日庄重致敬是 commemorate。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "市政府种下三百棵樱花树来纪念那份条约的签署。",
         "zoom_note_zh": "超越文字档案：用仪式与公共空间把记忆刻进集体情感里。",
         "zoom_note_en": "Elevates memory into shared public honor."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：老城建城百年之际，市民举办庄重仪式并立碑铭记这段历史，选哪个动词？",
+        "scenario_en": "Scenario 1: Holding a solemn ceremony and unveiling a plaque for a centennial.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！庄重地纪念并集体铭记历史用 commemorate。",
+        "feedback_ok_en": "Exact! Honoring a historic event with a ceremony is to 'commemorate'.",
+        "feedback_miss_zh": "再放大一格：record 和 document 偏客观存档，缺少庄重纪念感。"
       }
     ]
   }

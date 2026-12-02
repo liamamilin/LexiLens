@@ -2,7 +2,10 @@
   "id": "env-prep",
   "category": "FW",
   "ru": "environment",
-  "related_rus": ["language", "life"],
+  "related_rus": [
+    "language",
+    "life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "from / into / on / to",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["habitat", "pollution", "waste"],
-    "SD": ["protect-env", "pollute", "recycle"],
-    "FW": ["env-scale"],
-    "Others": ["go-green"],
+    "RU": [
+      "habitat",
+      "pollution",
+      "waste"
+    ],
+    "SD": [
+      "protect-env",
+      "pollute",
+      "recycle"
+    ],
+    "FW": [
+      "env-scale"
+    ],
+    "Others": [
+      "go-green"
+    ],
     "notes_zh": "环保因果介词四连：免受伤害用 protect ... from，流入排放用 into，依赖能源用 rely on，对生态有害用 harmful to。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Harmful Target",
             "nuance_zh": "记住“对……有害/有毒”用 harmful to / toxic to。",
             "nuance_en": "Use 'to' with harmful, toxic, or beneficial."
+          }
+        ]
+      },
+      {
+        "ru": "生态保护与排放流向",
+        "ru_zh": "看清污染物去向与保护对象",
+        "clause_a_en": "New coastal rules keep industrial runoff",
+        "clause_a_zh": "新的海岸条例防止工业径流",
+        "switches": [
+          {
+            "word": "from",
+            "zh_word": "远离/免受……",
+            "tag": "隔离保护",
+            "clause_b_en": "reaching the coral reef.",
+            "clause_b_zh": "免于流入珊瑚礁区。",
+            "insight_zh": "keep / protect A from B 是环保句型铁骨架。"
+          },
+          {
+            "word": "into",
+            "zh_word": "排入……内部",
+            "tag": "流向进入",
+            "clause_b_en": "— previously it drained straight into the bay.",
+            "clause_b_zh": "——以前它可是直接排进海湾里的。",
+            "insight_zh": "污染物进入水体或土壤，用 into。"
+          },
+          {
+            "word": "on",
+            "zh_word": "对……造成影响",
+            "tag": "作用对象",
+            "clause_b_en": "and cut its impact on marine habitats.",
+            "clause_b_zh": "并大幅降低对海洋栖息地的影响。",
+            "insight_zh": "impact / effect 后面固定搭配 on。"
           }
         ]
       }

@@ -2,7 +2,10 @@
   "id": "gov-prep",
   "category": "FW",
   "ru": "governance-law",
-  "related_rus": ["language", "society"],
+  "related_rus": [
+    "language",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "under / against / by / in",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["rule", "right", "court"],
-    "SD": ["ban", "pass-law", "enforce"],
-    "FW": ["gov-modal"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "rule",
+      "right",
+      "court"
+    ],
+    "SD": [
+      "ban",
+      "pass-law",
+      "enforce"
+    ],
+    "FW": [
+      "gov-modal"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "法律介词不踩坑：依据某法管辖用 under，违反规定用 against，依法强制（required by law）用 by，出庭或合规状态用 in。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "In Court / In Compliance",
             "nuance_zh": "固定状态块：in court（在法庭）、in compliance（处于合规状态）。",
             "nuance_en": "State expressions: in court, in compliance, in custody."
+          }
+        ]
+      },
+      {
+        "ru": "公共政策与法规适用",
+        "ru_zh": "用介词精准表达“依据、受限于、反对”",
+        "clause_a_en": "Small local shops are protected",
+        "clause_a_zh": "本地小商户受到保护，",
+        "switches": [
+          {
+            "word": "under",
+            "zh_word": "在……法律框架下",
+            "tag": "法条管辖",
+            "clause_b_en": "the newly revised fair-competition act.",
+            "clause_b_zh": "依据新修订的公平竞争法案。",
+            "insight_zh": "under the law / under the policy 是法律英语标配。"
+          },
+          {
+            "word": "against",
+            "zh_word": "免受……侵害",
+            "tag": "抵御对象",
+            "clause_b_en": "sudden rent hikes during lease terms.",
+            "clause_b_zh": "免于在租期内遭遇突然涨租。",
+            "insight_zh": "protect against 明确指出防范的风险对象。"
+          },
+          {
+            "word": "by",
+            "zh_word": "由……机构执行",
+            "tag": "执行主体",
+            "clause_b_en": "an independent municipal review board.",
+            "clause_b_zh": "由独立的市政审查委员会负责落实。",
+            "insight_zh": "被动语态中引出执行主体，用 by。"
           }
         ]
       }

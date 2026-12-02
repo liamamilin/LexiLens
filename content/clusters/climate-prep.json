@@ -2,7 +2,10 @@
   "id": "climate-prep",
   "category": "FW",
   "ru": "climate",
-  "related_rus": ["daily-life", "city"],
+  "related_rus": [
+    "daily-life",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "in / under / below / above",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["rain", "wind", "storm"],
-    "SD": ["forecast", "freeze", "clear-up"],
-    "FW": ["climate-temp"],
-    "Others": ["under-the-weather"],
+    "RU": [
+      "rain",
+      "wind",
+      "storm"
+    ],
+    "SD": [
+      "forecast",
+      "freeze",
+      "clear-up"
+    ],
+    "FW": [
+      "climate-temp"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
     "notes_zh": "气象介词黄金律：雨中/树荫/太阳下用 in，伞下/天幕下用 under，温度计零上零下用 above / below！"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Warmer Than Benchmark",
             "nuance_zh": "比常年偏高（above average）、零度以上（above zero）全用 above。",
             "nuance_en": "Temperatures or averages higher than a threshold."
+          }
+        ]
+      },
+      {
+        "ru": "户外徒步与气象警告",
+        "ru_zh": "描述气温与天气下的行走状态",
+        "clause_a_en": "Hikers should pack extra layers when temperatures drop",
+        "clause_a_zh": "当气温降到这个位置时，徒步者应该多带几件衣服：",
+        "switches": [
+          {
+            "word": "below",
+            "zh_word": "低于……",
+            "tag": "低温预警",
+            "clause_b_en": "freezing after sunset.",
+            "clause_b_zh": "日落后降到冰点以下。",
+            "insight_zh": "温度刻度低于冰点或零度，固定用 below。"
+          },
+          {
+            "word": "above",
+            "zh_word": "高于……",
+            "tag": "升温对照",
+            "clause_b_en": "normal — actually, pack sunscreen instead!",
+            "clause_b_zh": "高于常年气温——那其实该带防晒霜了！",
+            "insight_zh": "above 与 below 构成温度刻度的清晰上下轴。"
+          },
+          {
+            "word": "in",
+            "zh_word": "在某种天气里",
+            "tag": "置身天气",
+            "clause_b_en": "heavy mountain fog and drizzle.",
+            "clause_b_zh": "置身浓重山雾与细雨之中。",
+            "insight_zh": "被雨、雾、雪包裹其中，用 in。"
           }
         ]
       }

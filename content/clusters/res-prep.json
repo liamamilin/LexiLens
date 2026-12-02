@@ -2,7 +2,10 @@
   "id": "res-prep",
   "category": "FW",
   "ru": "resources",
-  "related_rus": ["environment", "economy"],
+  "related_rus": [
+    "environment",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "from / by / off / out of",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["fuel", "power", "water-res"],
-    "SD": ["mine", "generate", "consume"],
-    "FW": ["res-how"],
-    "Others": ["run-out-of"],
+    "RU": [
+      "fuel",
+      "power",
+      "water-res"
+    ],
+    "SD": [
+      "mine",
+      "generate",
+      "consume"
+    ],
+    "FW": [
+      "res-how"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
     "notes_zh": "资源介词不混淆：原料变身用 made from，动力驱动用 powered by，脱离电网用 off the grid，耗尽见底用 out of。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Empty Reserve",
             "nuance_zh": "表示储备彻底归零，必须立刻补给。",
             "nuance_en": "Zero supply left — tank or battery is empty."
+          }
+        ]
+      },
+      {
+        "ru": "能源驱动与耗尽表达",
+        "ru_zh": "用介词讲清“靠什么驱动”和“耗尽了什么”",
+        "clause_a_en": "The remote island cabin runs entirely",
+        "clause_a_zh": "这座偏远海岛木屋完全",
+        "switches": [
+          {
+            "word": "off",
+            "zh_word": "靠……独立供电",
+            "tag": "离网驱动",
+            "clause_b_en": "rooftop solar panels and a wall battery.",
+            "clause_b_zh": "靠屋顶太阳能板和墙面电池独立供电。",
+            "insight_zh": "run off / live off the grid 是能源英语超地道搭配。"
+          },
+          {
+            "word": "from",
+            "zh_word": "提取自……来源",
+            "tag": "资源出处",
+            "clause_b_en": "— and collects rainwater directly from the eaves.",
+            "clause_b_zh": "——并且直接从屋檐收集雨水。",
+            "insight_zh": "标明资源采集来源，用 from。"
+          },
+          {
+            "word": "out of",
+            "zh_word": "用光耗尽",
+            "tag": "告急预警",
+            "clause_b_en": "so it rarely runs out of backup power.",
+            "clause_b_zh": "因此很少耗尽备用电力。",
+            "insight_zh": "run out of 是“用完、耗尽”的必备骨架。"
           }
         ]
       }

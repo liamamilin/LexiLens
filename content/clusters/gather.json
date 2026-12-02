@@ -2,7 +2,10 @@
   "id": "gather",
   "category": "SD",
   "ru": "society",
-  "related_rus": ["relationships", "culture-arts"],
+  "related_rus": [
+    "relationships",
+    "culture-arts"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "gather",
@@ -63,10 +66,23 @@
     }
   ],
   "links": {
-    "RU": ["group", "neighbor", "tradition"],
-    "SD": ["volunteer", "protest", "meet"],
-    "FW": ["soc-prep", "soc-who"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "group",
+      "neighbor",
+      "tradition"
+    ],
+    "SD": [
+      "volunteer",
+      "protest",
+      "meet"
+    ],
+    "FW": [
+      "soc-prep",
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "人群聚在一起的四种画风：中性聚集用 gather，端杯串场聊天叫 mingle，听令整齐列队叫 assemble，抱团声援造势叫 rally。"
   },
   "toy": {
@@ -117,6 +133,16 @@
         "sentence_zh": "风暴过后，志愿者们几小时内就能围绕明确目标迅速集结起来。",
         "zoom_note_zh": "情绪与凝聚力拉满：为了同一个信念拧成一股绳。",
         "zoom_note_en": "High-energy mobilization behind a shared cause."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：鸡尾酒会上没有固定座位，大家端着饮料自由走动、随意寒暄，用哪个动词最自然？",
+        "scenario_en": "Scenario 1: Guests walk around casually chatting with different people at a reception.",
+        "target_level": 0,
+        "feedback_ok_zh": "太地道了！在聚会上松弛地四处寒暄叫 mingle。",
+        "feedback_ok_en": "Natural! Moving around casually to chat at a party is 'mingle'.",
+        "feedback_miss_zh": "往左拉：assemble 太像列队集合，rally 则是抱团游行集结。"
       }
     ]
   }

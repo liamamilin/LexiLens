@@ -2,7 +2,10 @@
   "id": "climate-temp",
   "category": "FW",
   "ru": "climate",
-  "related_rus": ["daily-life", "body"],
+  "related_rus": [
+    "daily-life",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "cold / hot",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["rain", "wind", "storm"],
-    "SD": ["forecast", "freeze", "clear-up"],
-    "FW": ["climate-prep"],
-    "Others": ["under-the-weather"],
+    "RU": [
+      "rain",
+      "wind",
+      "storm"
+    ],
+    "SD": [
+      "forecast",
+      "freeze",
+      "clear-up"
+    ],
+    "FW": [
+      "climate-prep"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
     "notes_zh": "告别干瘪的 cold / hot：秋高气爽叫 crisp，凉飕飕加外套叫 chilly，湿热桑拿天叫 muggy，烈日炙烤叫 scorching。"
   },
   "toy": {
@@ -138,6 +153,38 @@
             "relation_en": "Blazing Heat",
             "nuance_zh": "极度高温：太阳火辣辣地烤着地面。",
             "nuance_en": "Extreme, blazing summer heat."
+          }
+        ]
+      },
+      {
+        "ru": "四季体感描述",
+        "ru_zh": "告别只会说 very cold / very hot",
+        "clause_a_en": "Step outside — the morning air feels",
+        "clause_a_zh": "走出门感受一下——清晨的空气感觉",
+        "switches": [
+          {
+            "word": "crisp",
+            "zh_word": "清冽爽朗的",
+            "tag": "秋晨褒义",
+            "clause_b_en": "and clear, perfect for a brisk walk.",
+            "clause_b_zh": "清冽爽朗，特别适合快走。",
+            "insight_zh": "crisp 专指凉而不湿、令人神清气爽的好天气。"
+          },
+          {
+            "word": "chilly",
+            "zh_word": "微凉嗖嗖的",
+            "tag": "需加外套",
+            "clause_b_en": "enough that you will want a light sweater.",
+            "clause_b_zh": "微凉得让你想套一件薄毛衣。",
+            "insight_zh": "比 freezing 温和得多，提醒加件外套最常用。"
+          },
+          {
+            "word": "muggy",
+            "zh_word": "闷热潮湿的",
+            "tag": "桑拿体感",
+            "clause_b_en": "even before eight o'clock in July.",
+            "clause_b_zh": "七月还没到八点就又闷又潮。",
+            "insight_zh": "高温+高湿的黏腻感，用 muggy 一词封神。"
           }
         ]
       }

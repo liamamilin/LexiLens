@@ -2,7 +2,10 @@
   "id": "sci-prep",
   "category": "FW",
   "ru": "science",
-  "related_rus": ["technology", "language"],
+  "related_rus": [
+    "technology",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "in / under / via / based on",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["test", "evidence", "theory"],
-    "SD": ["observe-sci", "prove", "discover"],
-    "FW": ["sci-cause"],
-    "Others": ["back-to-the-drawing-board"],
+    "RU": [
+      "test",
+      "evidence",
+      "theory"
+    ],
+    "SD": [
+      "observe-sci",
+      "prove",
+      "discover"
+    ],
+    "FW": [
+      "sci-cause"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
     "notes_zh": "论文与实验四件套：理论与实践对比用 in，受控实验条件用 under，仪器途径用 via，数据底座用 based on。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Evidence Foundation",
             "nuance_zh": "注意拼写：句首和句中都用过去分词 based on，不写 base on。",
             "nuance_en": "Always 'based on' (with -d) when citing evidence."
+          }
+        ]
+      },
+      {
+        "ru": "实验条件与结论依据",
+        "ru_zh": "论文里最高频的四个科研介词骨架",
+        "clause_a_en": "The alloy held its shape reliably",
+        "clause_a_zh": "这种合金可靠地保持了原有形状，",
+        "switches": [
+          {
+            "word": "under",
+            "zh_word": "在……实验条件下",
+            "tag": "压力/条件",
+            "clause_b_en": "extreme pressure and sub-zero temperatures.",
+            "clause_b_zh": "在极端压力和零下低温条件下。",
+            "insight_zh": "under pressure / under lab conditions 固定用 under。"
+          },
+          {
+            "word": "via",
+            "zh_word": "通过……检测手段",
+            "tag": "方法路径",
+            "clause_b_en": "as verified via high-speed laser imaging.",
+            "clause_b_zh": "通过高速激光成像得以验证。",
+            "insight_zh": "说明采用的技术手段或通道，用 via 简洁专业。"
+          },
+          {
+            "word": "based on",
+            "zh_word": "基于……数据",
+            "tag": "立论根基",
+            "clause_b_en": "based on forty independent stress tests.",
+            "clause_b_zh": "基于四十次独立压力测试。",
+            "insight_zh": "论文下结论前交代数据根基的标配短语。"
           }
         ]
       }

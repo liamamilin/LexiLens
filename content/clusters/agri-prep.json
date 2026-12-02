@@ -2,7 +2,10 @@
   "id": "agri-prep",
   "category": "FW",
   "ru": "agriculture",
-  "related_rus": ["daily-life", "environment"],
+  "related_rus": [
+    "daily-life",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "on / in / from / per",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["farm", "soil", "plant"],
-    "SD": ["grow-crop", "harvest", "water-crop"],
-    "FW": ["agri-when"],
-    "Others": ["in-season"],
+    "RU": [
+      "farm",
+      "soil",
+      "plant"
+    ],
+    "SD": [
+      "grow-crop",
+      "harvest",
+      "water-crop"
+    ],
+    "FW": [
+      "agri-when"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "农田介词一眼分清：在农场/枝头上用 on，在泥土/当季里用 in，溯源链条用 from，计算亩产用 per。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Rate Per Unit",
             "nuance_zh": "农业经济和气候报告的标配：per acre / per hectare。",
             "nuance_en": "Measures yield, water, or cost per unit of land."
+          }
+        ]
+      },
+      {
+        "ru": "市集与单价",
+        "ru_zh": "逛农夫市集问产地与斤价",
+        "clause_a_en": "These heirloom tomatoes are grown",
+        "clause_a_zh": "这些传统品种番茄产自",
+        "switches": [
+          {
+            "word": "on",
+            "zh_word": "在……农场",
+            "tag": "农场地表",
+            "clause_b_en": "a hillside family farm north of town.",
+            "clause_b_zh": "城北一座山坡家庭农场。",
+            "insight_zh": "在农场（farm）上劳作或种植，固定搭配用 on。"
+          },
+          {
+            "word": "in",
+            "zh_word": "在……土壤/温室里",
+            "tag": "介质内部",
+            "clause_b_en": "rich volcanic soil without synthetic sprays.",
+            "clause_b_zh": "未打化学药剂的肥沃火山土里。",
+            "insight_zh": "强调埋在土壤或温室内部空间，用 in。"
+          },
+          {
+            "word": "from",
+            "zh_word": "源自……",
+            "tag": "来源起点",
+            "clause_b_en": "seeds saved over three generations.",
+            "clause_b_zh": "代代留存了三代的种子。",
+            "insight_zh": "追溯种子或原料来源，用 from。"
           }
         ]
       }

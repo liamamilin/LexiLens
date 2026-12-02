@@ -133,6 +133,16 @@
         "zoom_note_zh": "动机截然不同：不是为了作品更好，而是为了不让受众看见。",
         "zoom_note_en": "Gatekeeping by authority — removes information rather than polishing it."
       }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：文章内容已经定稿，临发表前你只想逐字排查错别字和漏掉的逗号，用哪个词最精准？",
+        "scenario_en": "Scenario 1: Doing a final pass solely to catch typos and missing commas.",
+        "target_level": 1,
+        "feedback_ok_zh": "精准！定稿前专抓错别字和标点的扫雷叫 proofread。",
+        "feedback_ok_en": "Spot on! Checking a finished draft for typos is 'proofread'.",
+        "feedback_miss_zh": "再调调焦距：trim 是大段精简字数，censor 是审查删改。"
+      }
     ]
   }
 }

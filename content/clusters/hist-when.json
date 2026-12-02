@@ -2,7 +2,10 @@
   "id": "hist-when",
   "category": "FW",
   "ru": "history",
-  "related_rus": ["culture-arts", "city"],
+  "related_rus": [
+    "culture-arts",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "ancient / medieval / modern / contemporary",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["period", "event", "heritage"],
-    "SD": ["record-past", "evolve", "remember-past"],
-    "FW": ["hist-prep"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "period",
+      "event",
+      "heritage"
+    ],
+    "SD": [
+      "record-past",
+      "evolve",
+      "remember-past"
+    ],
+    "FW": [
+      "hist-prep"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "历史四断代一秒分清：数千年前文明用 ancient，城堡手抄本时代用 medieval，近现代工业以后用 modern，当下此时此刻或同代人用 contemporary。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Right Now / Same Era",
             "nuance_zh": "美术与建筑中特指“正在发生的当下”，比 modern 更新一步。",
             "nuance_en": "Current living generation — or sharing the same era."
+          }
+        ]
+      },
+      {
+        "ru": "艺术史与建筑分期",
+        "ru_zh": "精准切换四个历史时代形容词",
+        "clause_a_en": "The museum's west wing showcases",
+        "clause_a_zh": "博物馆西翼展出的是",
+        "switches": [
+          {
+            "word": "ancient",
+            "zh_word": "古代/上古的",
+            "tag": "远古文明",
+            "clause_b_en": "bronze vessels from three thousand years ago.",
+            "clause_b_zh": "三千年前的古代青铜器。",
+            "insight_zh": "ancient 对应遥远的古代文明。"
+          },
+          {
+            "word": "medieval",
+            "zh_word": "中世纪的",
+            "tag": "5–15 世纪",
+            "clause_b_en": "illuminated manuscripts and stone arches.",
+            "clause_b_zh": "中世纪泥金手抄本与石拱门。",
+            "insight_zh": "专指欧洲约公元 500–1500 年的中世纪。"
+          },
+          {
+            "word": "contemporary",
+            "zh_word": "当代的（活在当下）",
+            "tag": "此刻前沿",
+            "clause_b_en": "interactive installations by living artists.",
+            "clause_b_zh": "由在世艺术家创作的当代交互装置。",
+            "insight_zh": "区分 modern（现代派/近现代）与 contemporary（当下在世的当代）。"
           }
         ]
       }

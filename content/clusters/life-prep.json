@@ -2,7 +2,10 @@
   "id": "life-prep",
   "category": "FW",
   "ru": "life",
-  "related_rus": ["environment", "city"],
+  "related_rus": [
+    "environment",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "in / on / under / among",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["bird", "animal", "tree"],
-    "SD": ["adapt", "hunt", "breed"],
-    "FW": ["life-where"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "bird",
+      "animal",
+      "tree"
+    ],
+    "SD": [
+      "adapt",
+      "hunt",
+      "breed"
+    ],
+    "FW": [
+      "life-where"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "自然生境介词一眼定位：野外与水中用 in，陆地与枝头用 on，石底树皮用 under，草丛鸟群用 among。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Woven Within",
             "nuance_zh": "穿行于芦苇、花丛或同类群落之间，画面感极强。",
             "nuance_en": "Moving inside dense reeds, leaves, or a flock."
+          }
+        ]
+      },
+      {
+        "ru": "自然纪录片旁白",
+        "ru_zh": "精准描述动物藏身与栖息的空间位置",
+        "clause_a_en": "The snow leopard stays nearly invisible",
+        "clause_a_zh": "雪豹几乎完全隐身",
+        "switches": [
+          {
+            "word": "among",
+            "zh_word": "在……群物之间",
+            "tag": "融入群体",
+            "clause_b_en": "the pale gray boulders on the ridge.",
+            "clause_b_zh": "在山脊的浅灰色乱石堆之间。",
+            "insight_zh": "被三个以上物体环绕藏身其中，用 among。"
+          },
+          {
+            "word": "under",
+            "zh_word": "在……下方遮蔽",
+            "tag": "顶下藏身",
+            "clause_b_en": "an overhanging rock ledge during snowstorms.",
+            "clause_b_zh": "在暴风雪时躲在突出的岩壁下方。",
+            "insight_zh": "强调头顶有遮蔽物，用 under。"
+          },
+          {
+            "word": "in",
+            "zh_word": "在……生态域里",
+            "tag": "栖息环境",
+            "clause_b_en": "high alpine valleys above four thousand meters.",
+            "clause_b_zh": "在海拔四千米以上的高山峡谷里。",
+            "insight_zh": "大范围自然生境固定用 in。"
           }
         ]
       }

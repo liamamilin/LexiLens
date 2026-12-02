@@ -2,7 +2,10 @@
   "id": "res-how",
   "category": "FW",
   "ru": "resources",
-  "related_rus": ["economy", "environment"],
+  "related_rus": [
+    "economy",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "limited",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["fuel", "power", "water-res"],
-    "SD": ["mine", "generate", "consume"],
-    "FW": ["res-prep"],
-    "Others": ["run-out-of"],
+    "RU": [
+      "fuel",
+      "power",
+      "water-res"
+    ],
+    "SD": [
+      "mine",
+      "generate",
+      "consume"
+    ],
+    "FW": [
+      "res-prep"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
     "notes_zh": "资源禀赋四大定调词：眼前不够分叫 scarce，绰绰有余叫 abundant，地球总量有尽头叫 finite，未加工初态叫 raw。"
   },
   "toy": {
@@ -138,6 +153,38 @@
             "relation_en": "Unprocessed State",
             "nuance_zh": "只描述“还没被提纯加工过”，高频搭配 raw materials。",
             "nuance_en": "Natural state prior to refining or manufacturing."
+          }
+        ]
+      },
+      {
+        "ru": "能源与原材料供应评估",
+        "ru_zh": "分清稀缺、充沛、有限与未加工",
+        "clause_a_en": "In dry desert regions, clean groundwater is",
+        "clause_a_zh": "在干旱的沙漠地区，洁净地下水是",
+        "switches": [
+          {
+            "word": "scarce",
+            "zh_word": "极其稀缺的",
+            "tag": "供不应求",
+            "clause_b_en": "and must be budgeted drop by drop.",
+            "clause_b_zh": "极其稀缺，必须一滴一滴精打细算。",
+            "insight_zh": "比 limited 更有紧迫的短缺感。"
+          },
+          {
+            "word": "abundant",
+            "zh_word": "充沛丰富的",
+            "tag": "反义对照",
+            "clause_b_en": "— by contrast, solar energy there is abundant.",
+            "clause_b_zh": "——相比之下，那里的太阳能却极为充沛。",
+            "insight_zh": "scarce 的完美反义搭档就是 abundant。"
+          },
+          {
+            "word": "finite",
+            "zh_word": "终究有限的",
+            "tag": "物理上限",
+            "clause_b_en": "because deep aquifers are a finite reserve.",
+            "clause_b_zh": "因为深层含水层终究是有限储量。",
+            "insight_zh": "强调总量有天花板、不可无限再生，用 finite。"
           }
         ]
       }

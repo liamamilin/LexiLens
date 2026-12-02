@@ -1626,6 +1626,15 @@ button, input {
   border-radius: 6px;
 }
 
+.color-swatch {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid rgba(17, 24, 39, 0.16);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
 /* Footer */
 .footer {
   border-top: 1px solid var(--border);

@@ -2,7 +2,10 @@
   "id": "habitat",
   "category": "RU",
   "ru": "environment",
-  "related_rus": ["life", "climate"],
+  "related_rus": [
+    "life",
+    "climate"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "habitat",
@@ -63,10 +66,23 @@
     }
   ],
   "links": {
-    "RU": ["waste", "pollution", "tree"],
-    "SD": ["protect-env", "recycle", "pollute"],
-    "FW": ["env-prep", "env-scale"],
-    "Others": ["go-green"],
+    "RU": [
+      "waste",
+      "pollution",
+      "tree"
+    ],
+    "SD": [
+      "protect-env",
+      "recycle",
+      "pollute"
+    ],
+    "FW": [
+      "env-prep",
+      "env-scale"
+    ],
+    "Others": [
+      "go-green"
+    ],
     "notes_zh": "生态空间四重镜：具体小生境叫 wetland，物种家园叫 habitat，互相依存的关系网叫 ecosystem，整颗星球的生命层叫 biosphere。"
   },
   "toy": {
@@ -117,6 +133,16 @@
         "sentence_zh": "每一滴雨水都在地球这层薄薄的共享生物圈里循环。",
         "zoom_note_zh": "最高行星尺度：把整颗星球看作一个呼吸的整体。",
         "zoom_note_en": "Planetary scale — all life zones on Earth combined."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你想强调森林里树木、菌类、昆虫和气候彼此依赖构成的完整互动网络，选哪个词？",
+        "scenario_en": "Scenario 1: Describing how trees, fungi, insects, and climate interact as one web.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！强调万物相互依存的互动网络就是 ecosystem。",
+        "feedback_ok_en": "Spot on! 'Ecosystem' highlights the interconnected living web.",
+        "feedback_miss_zh": "再调一格：habitat 偏指单一物种的栖息家园。"
       }
     ]
   }

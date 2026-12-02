@@ -133,6 +133,16 @@
         "zoom_note_zh": "角色权重拉满：从“参与演出”变成“绝对主角”。",
         "zoom_note_en": "Spotlights top billing as the lead."
       }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：音乐会正式开演前一周，乐团每天在空无一人的排练厅反复磨合细节，用哪个词？",
+        "scenario_en": "Scenario 1: Practicing together in an empty hall the week before opening night.",
+        "target_level": 1,
+        "feedback_ok_zh": "地道！演出前的台下排练专指 rehearse。",
+        "feedback_ok_en": "Exact! Practicing ahead of a live show is to 'rehearse'.",
+        "feedback_miss_zh": "往左一格：perform 是面向观众的正式登台演出。"
+      }
     ]
   }
 }

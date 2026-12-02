@@ -2,7 +2,10 @@
   "id": "generate",
   "category": "SD",
   "ru": "resources",
-  "related_rus": ["technology", "city"],
+  "related_rus": [
+    "technology",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "generate",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["power", "fuel", "water-res"],
-    "SD": ["consume", "mine"],
-    "FW": ["res-prep", "res-how"],
-    "Others": ["run-out-of"],
+    "RU": [
+      "power",
+      "fuel",
+      "water-res"
+    ],
+    "SD": [
+      "consume",
+      "mine"
+    ],
+    "FW": [
+      "res-prep",
+      "res-how"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
     "notes_zh": "清洁电力从天上到插座的四步曲：捕获自然力叫 harness，转化出电能叫 generate，电池存起来叫 store，高压送到千家万户叫 transmit。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "升级后的铜芯电缆以极低损耗跨过山口输送电力。",
         "zoom_note_zh": "空间搬运工：把偏远电站的电送进城市插座。",
         "zoom_note_en": "Delivers electricity across vast distances to users."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：偏远高原的风电场发完电后，需要通过高压电网远距离输送到沿海城市，这步叫什么？",
+        "scenario_en": "Scenario 1: Sending electricity over high-voltage lines from wind farms to distant cities.",
+        "target_level": 3,
+        "feedback_ok_zh": "准确！电力经由电网远距离输送叫 transmit。",
+        "feedback_ok_en": "Right! Moving power across long-distance grids is 'transmit'.",
+        "feedback_miss_zh": "往右推到末端：store 是电池储能，harness 是捕获自然风力。"
       }
     ]
   }

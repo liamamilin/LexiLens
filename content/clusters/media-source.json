@@ -2,7 +2,10 @@
   "id": "media-source",
   "category": "FW",
   "ru": "media",
-  "related_rus": ["language", "governance-law"],
+  "related_rus": [
+    "language",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "according to",
@@ -63,10 +66,23 @@
     }
   ],
   "links": {
-    "RU": ["news", "ad", "word"],
-    "SD": ["report", "share", "edit"],
-    "FW": ["media-prep", "say-tell"],
-    "Others": ["spoiler-alert"],
+    "RU": [
+      "news",
+      "ad",
+      "word"
+    ],
+    "SD": [
+      "report",
+      "share",
+      "edit"
+    ],
+    "FW": [
+      "media-prep",
+      "say-tell"
+    ],
+    "Others": [
+      "spoiler-alert"
+    ],
     "notes_zh": "英文媒体最讲究“责任边界”：中性引述用 according to，留余地用 reportedly，涉争议防诽谤用 allegedly，私下吹风用 off the record。"
   },
   "toy": {
@@ -123,6 +139,38 @@
             "relation_en": "Confidential",
             "nuance_zh": "和它成对的是 on the record（可公开记录引用）。",
             "nuance_en": "Pair it with 'on the record' when someone agrees to be quoted."
+          }
+        ]
+      },
+      {
+        "ru": "财经与科技爆料报道",
+        "ru_zh": "用归因词拿捏消息的可靠程度",
+        "clause_a_en": "The hardware studio is preparing a lighter headset,",
+        "clause_a_zh": "这家硬件工作室正在筹备更轻的头显，",
+        "switches": [
+          {
+            "word": "according to",
+            "zh_word": "据……（明确信源）",
+            "tag": "具名出处",
+            "clause_b_en": "according to a public filing released today.",
+            "clause_b_zh": "根据今天公开的一份监管文件。",
+            "insight_zh": "有明确可查出处时，用 according to 最稳妥。"
+          },
+          {
+            "word": "reportedly",
+            "zh_word": "据传/据报道（尚未官宣）",
+            "tag": "留有余地",
+            "clause_b_en": "and it is reportedly launching before autumn.",
+            "clause_b_zh": "据传将在秋季前发布。",
+            "insight_zh": "媒体常用安全词：表示消息来自传闻，尚未获官方证实。"
+          },
+          {
+            "word": "off the record",
+            "zh_word": "私下不公开引用",
+            "tag": "新闻行规",
+            "clause_b_en": "an engineer confirmed off the record.",
+            "clause_b_zh": "一位工程师在非公开谈话中证实了这一点。",
+            "insight_zh": "新闻界铁律：off the record 意味着不能把名字写进报道。"
           }
         ]
       }

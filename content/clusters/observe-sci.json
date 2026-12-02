@@ -2,7 +2,10 @@
   "id": "observe-sci",
   "category": "SD",
   "ru": "science",
-  "related_rus": ["mind", "climate"],
+  "related_rus": [
+    "mind",
+    "climate"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "observe",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["test", "evidence", "theory"],
-    "SD": ["prove", "discover"],
-    "FW": ["sci-prep", "sci-cause"],
-    "Others": ["back-to-the-drawing-board"],
+    "RU": [
+      "test",
+      "evidence",
+      "theory"
+    ],
+    "SD": [
+      "prove",
+      "discover"
+    ],
+    "FW": [
+      "sci-prep",
+      "sci-cause"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
     "notes_zh": "科学之眼的四档聚焦：偶然瞥见异常叫 notice，客观静心观察叫 observe，长期连续盯梢叫 monitor，拆解样本找规律叫 analyze。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "研究人员分析数千条雷达回波，以绘制隐藏的河床地图。",
         "zoom_note_zh": "从“看见”进入“理解”：把复杂信号拆解出背后规律。",
         "zoom_note_en": "Breaks collected data apart to reveal hidden patterns."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：医院病房里的仪器 24 小时不间断追踪病人的心率曲线，用哪个动词最精准？",
+        "scenario_en": "Scenario 1: Tracking a patient's heart rate continuously over 24 hours.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！长时间、连续性地追踪动态变化用 monitor。",
+        "feedback_ok_en": "Spot on! Continuous tracking over time is to 'monitor'.",
+        "feedback_miss_zh": "再放大一格：notice 只是瞬间偶然察觉。"
       }
     ]
   }

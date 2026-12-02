@@ -2,7 +2,10 @@
   "id": "event",
   "category": "RU",
   "ru": "history",
-  "related_rus": ["society", "media"],
+  "related_rus": [
+    "society",
+    "media"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "event",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["period", "heritage"],
-    "SD": ["record-past", "evolve", "remember-past"],
-    "FW": ["hist-prep", "hist-when"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "period",
+      "heritage"
+    ],
+    "SD": [
+      "record-past",
+      "evolve",
+      "remember-past"
+    ],
+    "FW": [
+      "hist-prep",
+      "hist-when"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "历史节点的分量阶梯：突发插曲叫 incident，中性事件叫 event，阶段跨越叫 milestone，改向拐点叫 turning point，彻底洗牌叫 revolution。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "廉价电灯的普及悄然引发了城市夜生活的彻底革命。",
         "zoom_note_zh": "历史级颠覆：彻底改写旧有秩序与生活方式。",
         "zoom_note_en": "Fundamental transformation of an entire system."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：团队历时一年终于上线了首个 1.0 正式版，你想把它称作项目史上的重要里程碑，选哪个词？",
+        "scenario_en": "Scenario 1: Calling your first major 1.0 launch a turning point in project history.",
+        "target_level": 2,
+        "feedback_ok_zh": "没错！标记正向跨越的重要节点就是 milestone。",
+        "feedback_ok_en": "Exact! A major turning point worth marking is a 'milestone'.",
+        "feedback_miss_zh": "再选一次：incident 多指意外插曲或小事故。"
       }
     ]
   }

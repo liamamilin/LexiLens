@@ -122,6 +122,74 @@ function getRuClusters(ruSlug) {
   );
 }
 
+function getToolkitMatches(query) {
+  const q = query.trim().toLowerCase();
+  if (!q || !state.toolkit) return [];
+  const hits = [];
+
+  for (const fam of state.toolkit.irregular_verbs?.families || []) {
+    for (const v of fam.verbs || []) {
+      if (`${v.base} ${v.past} ${v.pp} ${v.zh}`.toLowerCase().includes(q)) {
+        hits.push({
+          tool: 'irregular',
+          badge: '⚡ Irregular',
+          title: `${v.base} → ${v.past} → ${v.pp}`,
+          sub: `${v.phonetic} · ${v.zh}`,
+        });
+      }
+    }
+  }
+  for (const c of state.toolkit.colors_directions?.colors || []) {
+    if (`${c.word} ${c.family} ${c.zh}`.toLowerCase().includes(q)) {
+      hits.push({
+        tool: 'colors',
+        badge: '🎨 Color',
+        title: c.word,
+        sub: `${c.zh} · ${c.tag}`,
+      });
+    }
+  }
+  for (const d of state.toolkit.colors_directions?.directions || []) {
+    if (`${d.phrase} ${d.zh}`.toLowerCase().includes(q)) {
+      hits.push({
+        tool: 'colors',
+        badge: '🗺️ Direction',
+        title: d.phrase,
+        sub: d.zh,
+      });
+    }
+  }
+  for (const b of state.toolkit.units_measures?.benchmarks || []) {
+    if (`${b.imperial} ${b.metric} ${b.spoken} ${b.anchor_zh}`.toLowerCase().includes(q)) {
+      hits.push({
+        tool: 'units',
+        badge: '📏 Units',
+        title: `${b.imperial} ≈ ${b.metric}`,
+        sub: b.spoken,
+      });
+    }
+  }
+  const dateHints = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday', 'january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december', '日期', '时间', '星期', '月份'];
+  if (dateHints.some((k) => k.includes(q) || q.includes(k))) {
+    hits.push({
+      tool: 'dates',
+      badge: '📅 Dates & Time',
+      title: 'Live Date & Clock Speaker + in/on/at',
+      sub: '日期、星期、月份与时间介词速查',
+    });
+  }
+  const numHints = ['thousand', 'million', 'billion', 'percent', 'quarter', '数字', '万', '亿', '分数', '序数'];
+  if (numHints.some((k) => k.includes(q) || q.includes(k))) {
+    hits.push({
+      tool: 'numbers',
+      badge: '🔢 Numbers',
+      title: 'Big Number Converter & Everyday Formats',
+      sub: '中英大数换算、序数词、分数与价格读法',
+    });
+  }
+  return hits.slice(0, 6);
+}
+
 function getFilteredClusters() {
   const q = state.search.trim().toLowerCase();
   return state.clusters.filter((c) => {
@@ -489,6 +557,7 @@ function renderRuMap(root) {
 function renderClustersList(root) {
   const isEn = state.langMode === 'en';
   const filtered = getFilteredClusters();
+  const toolkitHits = state.search.trim() ? getToolkitMatches(state.search) : [];
   const activeRuInfo = state.filterRu !== 'ALL' ? state.ruMap.get(state.filterRu) : null;
   const useGuidedSections = Boolean(activeRuInfo && state.filterCategory === 'ALL' && !state.search.trim());
 
@@ -531,8 +600,28 @@ function renderClustersList(root) {
     </div>
   `;
 
+  const toolkitHitsHtml = toolkitHits.length
+    ? `
+      <section class="links-panel" style="margin-top:0; margin-bottom:18px;">
+        <h3 style="margin:0 0 8px; font-size:15px;">🧰 ${isEn ? 'Matches from Language Toolkit' : '来自「基础工具箱」的匹配（点击直达）'}</h3>
+        <div class="link-chips" style="margin-top:0;">
+          ${toolkitHits
+            .map(
+              (h) => `
+            <button class="link-chip" data-open-toolkit="${h.tool}">
+              <span class="badge badge-FW">${h.badge}</span>
+              <span><strong>${h.title}</strong> · ${h.sub}</span>
+            </button>
+          `
+            )
+            .join('')}
+        </div>
+      </section>
+    `
+    : '';
+
   let contentHtml = '';
-  if (filtered.length === 0) {
+  if (filtered.length === 0 && toolkitHits.length === 0) {
     contentHtml = `
       <div class="hero" style="text-align:center;">
         <h3 style="margin-top:0;">${isEn ? 'No matching clusters' : '未找到匹配的词簇'}</h3>
@@ -582,10 +671,14 @@ function renderClustersList(root) {
           : ''
       }
     </div>
+    ${toolkitHitsHtml}
     ${contentHtml}
   `;
 
   root.querySelector('#back-to-map-btn')?.addEventListener('click', () => navigate('map'));
+  root.querySelectorAll('[data-open-toolkit]').forEach((btn) => {
+    btn.addEventListener('click', () => navigate('toolkit', btn.dataset.openToolkit));
+  });
 
   root.querySelectorAll('[data-cat]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -852,7 +945,7 @@ function navigate(view, param = null) {
     window.location.hash = `#/series/${param}`;
   } else if (view === 'toolkit') {
     setActiveSeries(null);
-    if (param && ['dates', 'numbers', 'irregular'].includes(param)) {
+    if (param && ['dates', 'numbers', 'units', 'colors', 'irregular'].includes(param)) {
       state.activeTool = param;
     }
     window.location.hash = `#/toolkit/${state.activeTool}`;
@@ -907,7 +1000,7 @@ function syncFromHash() {
     const sub = hash.replace('#/toolkit', '').replace(/^\//, '').trim();
     state.view = 'toolkit';
     state.activeSeriesId = null;
-    state.activeTool = ['dates', 'numbers', 'irregular'].includes(sub) ? sub : 'dates';
+    state.activeTool = ['dates', 'numbers', 'units', 'colors', 'irregular'].includes(sub) ? sub : 'dates';
     return;
   }
   if (hash.startsWith('#/ru/')) {

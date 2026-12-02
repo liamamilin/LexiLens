@@ -2,7 +2,10 @@
   "id": "work-prep",
   "category": "FW",
   "ru": "work",
-  "related_rus": ["language", "economy"],
+  "related_rus": [
+    "language",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "work for / at / on / in",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["job", "boss", "meeting"],
-    "SD": ["manage", "cooperate", "quit"],
-    "FW": ["work-status"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "job",
+      "boss",
+      "meeting"
+    ],
+    "SD": [
+      "manage",
+      "cooperate",
+      "quit"
+    ],
+    "FW": [
+      "work-status"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "一秒不卡壳：雇主用 for，机构地点用 at，手头项目用 on，行业部门用 in！"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Industry / Dept",
             "nuance_zh": "接大行当（in tech / in finance）或部门（in legal / in HR）。",
             "nuance_en": "Pairs with broad industries, departments, or cities."
+          }
+        ]
+      },
+      {
+        "ru": "职场自我介绍",
+        "ru_zh": "一句话分清你在哪家公司、做什么项目、在哪个行业",
+        "clause_a_en": "Right now I work",
+        "clause_a_zh": "我现在工作是",
+        "switches": [
+          {
+            "word": "for",
+            "zh_word": "就职于（雇主/团队）",
+            "tag": "雇主关系",
+            "clause_b_en": "for an independent publishing studio.",
+            "clause_b_zh": "就职于一家独立出版工作室。",
+            "insight_zh": "强调受雇于哪家公司或老板，用 work for。"
+          },
+          {
+            "word": "on",
+            "zh_word": "负责具体项目",
+            "tag": "具体任务",
+            "clause_b_en": "on interactive language learning tools.",
+            "clause_b_zh": "负责交互式语言学习工具项目。",
+            "insight_zh": "聊手头正在打磨的具体项目，必须用 work on。"
+          },
+          {
+            "word": "in",
+            "zh_word": "身处某个行业/部门",
+            "tag": "行业领域",
+            "clause_b_en": "in educational product design.",
+            "clause_b_zh": "身处教育产品设计领域。",
+            "insight_zh": "泛指所处行业或大部门，用 work in。"
           }
         ]
       }

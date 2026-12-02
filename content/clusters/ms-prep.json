@@ -2,7 +2,10 @@
   "id": "ms-prep",
   "category": "FW",
   "ru": "matter-space",
-  "related_rus": ["city", "history"],
+  "related_rus": [
+    "city",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "through / beyond / toward / throughout",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["light", "material", "space-scale"],
-    "SD": ["shine", "measure-ms", "stretch"],
-    "FW": ["ms-shape"],
-    "Others": ["out-of-thin-air"],
+    "RU": [
+      "light",
+      "material",
+      "space-scale"
+    ],
+    "SD": [
+      "shine",
+      "measure-ms",
+      "stretch"
+    ],
+    "FW": [
+      "ms-shape"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
     "notes_zh": "空间矢量四连拍：内部穿透用 through，越出边界用 beyond，朝向趋近用 toward，遍及全处全程用 throughout。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Everywhere Within",
             "nuance_zh": "空间上“无处不在”，时间上“从头到尾”。",
             "nuance_en": "In every single corner or across the whole duration."
+          }
+        ]
+      },
+      {
+        "ru": "光线与空间穿越",
+        "ru_zh": "用空间介词画出运动轨迹",
+        "clause_a_en": "Morning sunlight streamed",
+        "clause_a_zh": "清晨的阳光洒进来，",
+        "switches": [
+          {
+            "word": "through",
+            "zh_word": "穿过……内部",
+            "tag": "穿透介质",
+            "clause_b_en": "the tall glass skylights.",
+            "clause_b_zh": "穿过高大的玻璃天窗。",
+            "insight_zh": "从物体内部或孔洞穿过，用 through。"
+          },
+          {
+            "word": "throughout",
+            "zh_word": "遍布整个空间",
+            "tag": "无死角覆盖",
+            "clause_b_en": "and warmed every corner throughout the loft.",
+            "clause_b_zh": "温暖了整座阁楼的每一个角落。",
+            "insight_zh": "throughout = 从头到尾、遍布每一寸空间。"
+          },
+          {
+            "word": "beyond",
+            "zh_word": "越过……边界之外",
+            "tag": "超出视野",
+            "clause_b_en": "all the way to the hills beyond the harbor.",
+            "clause_b_zh": "一直照亮了海港之外的远山。",
+            "insight_zh": "beyond 表示越过某条界线进入更远处。"
           }
         ]
       }

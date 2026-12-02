@@ -2,7 +2,10 @@
   "id": "agri-when",
   "category": "FW",
   "ru": "agriculture",
-  "related_rus": ["daily-life", "health"],
+  "related_rus": [
+    "daily-life",
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "fresh",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["farm", "plant", "soil"],
-    "SD": ["harvest", "grow-crop", "cook"],
-    "FW": ["agri-prep"],
-    "Others": ["in-season"],
+    "RU": [
+      "farm",
+      "plant",
+      "soil"
+    ],
+    "SD": [
+      "harvest",
+      "grow-crop",
+      "cook"
+    ],
+    "FW": [
+      "agri-prep"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "挑食材四个必会形容词：今天刚摘叫 fresh，长熟甜了叫 ripe，无合成农药叫 organic，放干不脆叫 stale。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Past Freshness",
             "nuance_zh": "还没烂掉发臭，但已经失去刚出炉或刚采摘的鲜脆感。",
             "nuance_en": "Dry, flat, or tough — not yet spoiled or rotten."
+          }
+        ]
+      },
+      {
+        "ru": "水果与烘焙状态",
+        "ru_zh": "挑水果和看面包新鲜度",
+        "clause_a_en": "Check the peaches carefully to make sure they are",
+        "clause_a_zh": "仔细挑挑这些桃子，确保它们是",
+        "switches": [
+          {
+            "word": "ripe",
+            "zh_word": "熟透香甜的",
+            "tag": "最佳赏味",
+            "clause_b_en": "and fragrant right at the stem.",
+            "clause_b_zh": "熟透了而且果蒂处飘着香气。",
+            "insight_zh": "判断水果熟没熟，地道用词是 ripe 而不是 fresh。"
+          },
+          {
+            "word": "organic",
+            "zh_word": "有机种植的",
+            "tag": "种植方式",
+            "clause_b_en": "and certified by local growers.",
+            "clause_b_zh": "且经过本地农户有机认证。",
+            "insight_zh": "关注是否使用化学农药时用 organic。"
+          },
+          {
+            "word": "stale",
+            "zh_word": "放久发蔫的",
+            "tag": "反面避坑",
+            "clause_b_en": "— wait, stale is for old bread, not peaches!",
+            "clause_b_zh": "——等等，stale 用来形容放硬的面包，不用来形容烂水果！",
+            "insight_zh": "记住边界：面包饼干放久变干叫 stale，水果坏了叫 bruised 或 rotten。"
           }
         ]
       }

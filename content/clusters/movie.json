@@ -150,6 +150,16 @@
         "zoom_note_zh": "拉高审美视野：从“消遣大片”升级为“第七艺术”。",
         "zoom_note_en": "Elevates the frame from entertainment to visual art."
       }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：影评人盛赞这部电影中雨夜车站重逢的那一段单场戏拍得极美，该用哪个词？",
+        "scenario_en": "Scenario 1: Praising one unforgettable rain-soaked train station moment in a film.",
+        "target_level": 1,
+        "feedback_ok_zh": "精准！电影里的单场戏、名场面就叫 scene。",
+        "feedback_ok_en": "Right! A single memorable sequence in a film is a 'scene'.",
+        "feedback_miss_zh": "再看一眼：plot 是整部剧的剧情大纲，cinema 是电影艺术。"
+      }
     ]
   }
 }

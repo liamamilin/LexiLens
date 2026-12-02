@@ -148,6 +148,16 @@
         "zoom_note_zh": "最小时间窗口：新生命顶破蛋壳的那一刻。",
         "zoom_note_en": "Exact moment a chick breaks out into the world."
       }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：纪录片镜头正对准一枚企鹅蛋出现裂缝、小企鹅探出头的瞬间，用哪个动词最有画面感？",
+        "scenario_en": "Scenario 1: A wildlife documentary shows a chick breaking out of its shell.",
+        "target_level": 3,
+        "feedback_ok_zh": "太有画面感了！蛋壳裂开、幼鸟破壳而出的瞬间专指 hatch。",
+        "feedback_ok_en": "Exact! 'Hatch' captures the exact moment a chick emerges from its egg.",
+        "feedback_miss_zh": "再往微距推一格：nest 是搭窝，这里拍的是破壳瞬间。"
+      }
     ]
   }
 }

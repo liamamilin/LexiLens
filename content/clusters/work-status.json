@@ -2,7 +2,10 @@
   "id": "work-status",
   "category": "FW",
   "ru": "work",
-  "related_rus": ["daily-life", "technology"],
+  "related_rus": [
+    "daily-life",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "full-time",
@@ -63,10 +66,21 @@
     }
   ],
   "links": {
-    "RU": ["job", "boss", "meeting"],
-    "SD": ["manage", "quit"],
-    "FW": ["work-prep"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "job",
+      "boss",
+      "meeting"
+    ],
+    "SD": [
+      "manage",
+      "quit"
+    ],
+    "FW": [
+      "work-prep"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "看懂招聘启事上的工作制标签：标准坐班全职是 full-time，全居家是 remote，坐班加居家是 hybrid，随时待命救火是 on call。"
   },
   "toy": {
@@ -123,6 +137,38 @@
             "relation_en": "Emergency Standby",
             "nuance_zh": "强调紧急响应责任，常见于医疗、运维与安保。",
             "nuance_en": "Ready to respond immediately to urgent alerts."
+          }
+        ]
+      },
+      {
+        "ru": "招聘启事与办公模式",
+        "ru_zh": "看懂职位描述里的四种工作制",
+        "clause_a_en": "The engineering role is listed as",
+        "clause_a_zh": "这个工程岗位标明的工作模式是",
+        "switches": [
+          {
+            "word": "remote",
+            "zh_word": "全远程办公",
+            "tag": "不限地点",
+            "clause_b_en": "remote with flexible core hours.",
+            "clause_b_zh": "全远程办公，核心时间弹性安排。",
+            "insight_zh": "全程在家或异地办公叫 remote。"
+          },
+          {
+            "word": "hybrid",
+            "zh_word": "混合办公",
+            "tag": "居家+坐班",
+            "clause_b_en": "hybrid, with Tuesdays and Thursdays in the studio.",
+            "clause_b_zh": "混合办公，周二和周四到工作室协作。",
+            "insight_zh": "一周去几天办公室、其余居家就是 hybrid。"
+          },
+          {
+            "word": "on call",
+            "zh_word": "值班待命",
+            "tag": "应急响应",
+            "clause_b_en": "and includes one weekend on call per quarter.",
+            "clause_b_zh": "且每季度包含一个周末的值班待命。",
+            "insight_zh": "运维、医生等需要随时响应突发状况的值班状态叫 on call。"
           }
         ]
       }

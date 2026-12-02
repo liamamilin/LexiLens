@@ -2,7 +2,10 @@
   "id": "econ-scale",
   "category": "FW",
   "ru": "economy",
-  "related_rus": ["daily-life", "language"],
+  "related_rus": [
+    "daily-life",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "cheap",
@@ -78,10 +81,20 @@
     }
   ],
   "links": {
-    "RU": ["price", "money"],
-    "SD": ["buy", "save"],
-    "FW": ["econ-prep"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "price",
+      "money"
+    ],
+    "SD": [
+      "buy",
+      "save"
+    ],
+    "FW": [
+      "econ-prep"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "告别容易得罪人的 cheap：夸性价比用 affordable，礼貌说不贵用 inexpensive，吐槽智商税用 overpriced，珍贵到买不到用 priceless。"
   },
   "toy": {
@@ -138,6 +151,38 @@
             "relation_en": "Beyond Any Price",
             "nuance_zh": "注意：worthless 才是“一文不值”，priceless 是“珍贵到买不到”！",
             "nuance_en": "Means invaluable — never confuse with 'worthless'."
+          }
+        ]
+      },
+      {
+        "ru": "评价一件商品的价位",
+        "ru_zh": "比 cheap / expensive 更有分寸的商业评价",
+        "clause_a_en": "Compared to hotel restaurants, the neighborhood noodle shop is",
+        "clause_a_zh": "比起酒店餐厅，社区里的面馆",
+        "switches": [
+          {
+            "word": "affordable",
+            "zh_word": "负担得起的（褒义）",
+            "tag": "高性价比",
+            "clause_b_en": "without cutting corners on ingredients.",
+            "clause_b_zh": "价格亲民，而且食材毫不偷工减料。",
+            "insight_zh": "夸东西实惠体面，永远用 affordable 而不是 cheap。"
+          },
+          {
+            "word": "overpriced",
+            "zh_word": "溢价虚高的（吐槽）",
+            "tag": "不值这价",
+            "clause_b_en": "— wait, it is the hotel coffee that feels overpriced!",
+            "clause_b_zh": "——等等，贵得离谱的其实是酒店咖啡！",
+            "insight_zh": "overpriced 精准传达“贵得不值这个价”。"
+          },
+          {
+            "word": "priceless",
+            "zh_word": "无价之宝",
+            "tag": "情感价值",
+            "clause_b_en": "and the chef's handwritten recipes are truly priceless.",
+            "clause_b_zh": "而且老板手写的祖传配方真是无价之宝。",
+            "insight_zh": "注意：priceless 不是免费，而是珍贵到无法用钱衡量！"
           }
         ]
       }

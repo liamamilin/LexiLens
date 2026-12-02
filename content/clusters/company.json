@@ -2,7 +2,10 @@
   "id": "company",
   "category": "RU",
   "ru": "economy",
-  "related_rus": ["work", "society"],
+  "related_rus": [
+    "work",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "company",
@@ -78,10 +81,23 @@
     }
   ],
   "links": {
-    "RU": ["money", "price", "job"],
-    "SD": ["invest", "buy", "manage"],
-    "FW": ["econ-prep", "econ-scale"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "money",
+      "price",
+      "job"
+    ],
+    "SD": [
+      "invest",
+      "buy",
+      "manage"
+    ],
+    "FW": [
+      "econ-prep",
+      "econ-scale"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "商业主体的体量与角色阶梯：早期试错叫 startup，服务甲方叫 agency，大型规范集团叫 corporation，独占市场叫 monopoly。"
   },
   "toy": {
@@ -132,6 +148,16 @@
         "sentence_zh": "没有竞争对手时，垄断企业几乎可以毫无阻力地涨价。",
         "zoom_note_zh": "市场力量极值：不仅公司大，而且把整条赛道占满了。",
         "zoom_note_en": "Total market dominance with no real competitors."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你加入了一家只有 8 个人、刚拿到种子轮融资、正在快速试错的早期团队，怎么称呼它？",
+        "scenario_en": "Scenario 1: Describing an eight-person early-stage team testing its first product.",
+        "target_level": 0,
+        "feedback_ok_zh": "精准！灵活试错的初创公司就是 startup。",
+        "feedback_ok_en": "Yes! An early-stage venture testing new ideas is a 'startup'.",
+        "feedback_miss_zh": "往左拉一格：corporation 指庞大的大型股份企业。"
       }
     ]
   }

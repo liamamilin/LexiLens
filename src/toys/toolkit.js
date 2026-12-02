@@ -122,19 +122,19 @@ function timeToSpoken(h24, m) {
 
 export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeTool) {
   const isEn = langMode === 'en';
-  const tool = ['dates', 'numbers', 'irregular'].includes(activeTool) ? activeTool : 'dates';
+  const tool = ['dates', 'numbers', 'units', 'colors', 'irregular'].includes(activeTool) ? activeTool : 'dates';
 
   root.innerHTML = `
     <section class="hero" style="margin-bottom:20px;">
       <div class="hero-eyebrow">
-        ${isEn ? 'Language Toolkit · Closed Systems · Interactive Drills' : '基础工具箱 · 封闭规则系统 · 2 分钟交互速查'}
+        ${isEn ? 'Language Toolkit · 5 Interactive Everyday Drills' : '基础工具箱 · 5 大高频封闭系统交互速查'}
       </div>
-      <h1>${isEn ? 'Dates, Numbers & Irregular Verbs — learned by interaction, not rote tables.' : '日期、数字与不规则动词：别死背表格，直接上手玩熟'}</h1>
+      <h1>${isEn ? 'Dates, Numbers, Units, Colors & Irregular Verbs — interactive, not rote tables.' : '日期、数字、度量衡、颜色指路与不规则动词：直接上手玩熟'}</h1>
       <p>
         ${
           isEn
-            ? 'Everyday building blocks that do not belong inside semantic Macro→Micro clusters: live date & clock speakers, Chinese-to-English big-number converter, and 60 irregular verbs grouped by sound pattern.'
-            : '这里专门收纳不属于“大词→小词”的封闭基础系统：日期时刻实时播报、专治“万/亿”痛点的数字换算器，以及按音变家族分组的 60 个高频不规则动词。'
+            ? 'Everyday building blocks outside Macro→Micro clusters: live date & clock speaker, big-number converter, US/metric unit converter, color palette & street directions, and 60 irregular verbs by sound family.'
+            : '专门收纳日常高频封闭基础系统：日期时刻实时播报、专治“万/亿”的数字换算、英美度量衡实时换算、真实色板与指路方位，以及按音变家族分组的 60 个不规则动词。'
         }
       </p>
       <div class="toolkit-tabs">
@@ -142,7 +142,13 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
           📅 ${isEn ? 'Dates & Time' : '日期与时间'}
         </button>
         <button class="toolkit-tab ${tool === 'numbers' ? 'active' : ''}" data-tool="numbers">
-          🔢 ${isEn ? 'Numbers & Units' : '数字与换算'}
+          🔢 ${isEn ? 'Numbers' : '数字与换算'}
+        </button>
+        <button class="toolkit-tab ${tool === 'units' ? 'active' : ''}" data-tool="units">
+          📏 ${isEn ? 'US ↔ Metric' : '英美度量衡'}
+        </button>
+        <button class="toolkit-tab ${tool === 'colors' ? 'active' : ''}" data-tool="colors">
+          🎨 ${isEn ? 'Colors & Directions' : '颜色与指路'}
         </button>
         <button class="toolkit-tab ${tool === 'irregular' ? 'active' : ''}" data-tool="irregular">
           ⚡ ${isEn ? '60 Irregular Verbs' : '60 个不规则动词'}
@@ -160,6 +166,8 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
   const body = root.querySelector('#toolkit-body');
   if (tool === 'dates') renderDatesPanel(body, toolkitData?.dates_time, isEn);
   else if (tool === 'numbers') renderNumbersPanel(body, toolkitData?.numbers_units, isEn);
+  else if (tool === 'units') renderUnitsPanel(body, toolkitData?.units_measures, isEn);
+  else if (tool === 'colors') renderColorsPanel(body, toolkitData?.colors_directions, isEn);
   else renderIrregularPanel(body, toolkitData?.irregular_verbs, isEn);
 }
 
@@ -734,6 +742,246 @@ function renderIrregularPanel(container, data, isEn) {
   }
 
   paint();
+}
+
+function renderUnitsPanel(container, data, isEn) {
+  let mode = 'temp'; // 'temp' | 'dist' | 'weight' | 'vol' | 'height'
+  let val = 72;
+
+  const MODES = {
+    temp: {
+      label_zh: '🌡️ 温度 (°F ↔ °C)',
+      label_en: '🌡️ Temp (°F ↔ °C)',
+      unitIn: '°F',
+      unitOut: '°C',
+      min: -20,
+      max: 110,
+      step: 1,
+      def: 72,
+      convert: (v) => ((v - 32) * 5) / 9,
+      speak: (v) => `${v} degrees Fahrenheit`,
+      presets: [32, 50, 72, 86, 98.6],
+    },
+    dist: {
+      label_zh: '🛣️ 距离 (miles ↔ km)',
+      label_en: '🛣️ Distance (miles ↔ km)',
+      unitIn: 'miles',
+      unitOut: 'km',
+      min: 1,
+      max: 100,
+      step: 1,
+      def: 60,
+      convert: (v) => v * 1.60934,
+      speak: (v) => `${v} ${v === 1 ? 'mile' : 'miles'}`,
+      presets: [1, 5, 10, 30, 60],
+    },
+    weight: {
+      label_zh: '⚖️ 重量 (lb ↔ kg)',
+      label_en: '⚖️ Weight (lb ↔ kg)',
+      unitIn: 'lb',
+      unitOut: 'kg',
+      min: 1,
+      max: 250,
+      step: 1,
+      def: 10,
+      convert: (v) => v * 0.453592,
+      speak: (v) => `${v} ${v === 1 ? 'pound' : 'pounds'}`,
+      presets: [1, 5, 10, 50, 150],
+    },
+    vol: {
+      label_zh: '☕ 容量 (fl oz ↔ ml)',
+      label_en: '☕ Volume (fl oz ↔ ml)',
+      unitIn: 'fl oz',
+      unitOut: 'ml',
+      min: 1,
+      max: 64,
+      step: 1,
+      def: 16,
+      convert: (v) => v * 29.5735,
+      speak: (v) => `${v} fluid ounces`,
+      presets: [8, 12, 16, 20, 32],
+    },
+    height: {
+      label_zh: '📏 长度 (inches ↔ cm)',
+      label_en: '📏 Length (inches ↔ cm)',
+      unitIn: 'in',
+      unitOut: 'cm',
+      min: 1,
+      max: 84,
+      step: 1,
+      def: 14,
+      convert: (v) => v * 2.54,
+      speak: (v) => `${v} ${v === 1 ? 'inch' : 'inches'}`,
+      presets: [1, 6, 12, 14, 72],
+    },
+  };
+
+  function paint() {
+    const cfg = MODES[mode];
+    const out = cfg.convert(val);
+    const outStr = Number.isInteger(out) ? String(out) : out.toFixed(1).replace(/\.0$/, '');
+    const spoken = cfg.speak(val);
+    const benchmarks = data?.benchmarks || [];
+
+    container.innerHTML = `
+      <section class="toy-panel">
+        <div class="toy-panel-head">
+          <h2 class="toy-panel-title">📏 ${isEn ? 'Interactive US ↔ Metric Converter' : '英美度量衡与温度实时换算器'}</h2>
+        </div>
+        <div class="scenario-tabs" style="margin-top:10px;">
+          ${Object.entries(MODES)
+            .map(
+              ([k, m]) => `
+            <button class="scenario-tab ${k === mode ? 'active' : ''}" data-umode="${k}">
+              ${isEn ? m.label_en : m.label_zh}
+            </button>
+          `
+            )
+            .join('')}
+        </div>
+
+        <div class="toolkit-box">
+          <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:12px;">
+            <input type="range" id="tk-unit-range" class="zoom-slider" style="flex:1; min-width:180px;" min="${cfg.min}" max="${cfg.max}" step="${cfg.step}" value="${val}" />
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              ${cfg.presets
+                .map((p) => `<button class="btn-ghost ${val === p ? 'auto-speak-btn active' : ''}" data-upreset="${p}">${p} ${cfg.unitIn}</button>`)
+                .join('')}
+            </div>
+          </div>
+
+          <div class="toolkit-two-col">
+            <div class="toolkit-box" style="background:var(--surface);">
+              <span class="badge badge-RU">${isEn ? 'US / Imperial' : '英美常用单位'}</span>
+              <div class="tk-big-figure">${val} ${cfg.unitIn}</div>
+              <div class="tk-readout-row" style="margin-top:6px;">
+                <strong>${spoken}</strong>
+                <button class="speak-btn" data-speak="${escAttr(spoken)}">🔊</button>
+              </div>
+            </div>
+            <div class="toolkit-box" style="background:var(--surface);">
+              <span class="badge badge-SD">${isEn ? 'Metric Equivalent' : '公制换算结果'}</span>
+              <div class="tk-big-figure">${outStr} ${cfg.unitOut}</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="toy-panel">
+        <div class="toy-panel-head">
+          <h2 class="toy-panel-title">🧭 ${isEn ? 'Everyday Life Benchmarks' : '6 个一秒记住的日常体感锚点'}</h2>
+        </div>
+        <div class="micro-grid">
+          ${benchmarks
+            .map(
+              (b) => `
+            <div class="micro-card">
+              <div class="micro-head">
+                <span class="micro-word" style="font-size:18px;">${b.imperial}</span>
+                <span class="badge badge-SD">≈ ${b.metric}</span>
+              </div>
+              <div class="tk-readout-row">
+                <span class="section-sub">${b.spoken}</span>
+                <button class="speak-btn" data-speak="${escAttr(b.spoken)}">🔊</button>
+              </div>
+              <p style="margin:4px 0 0; font-size:13.5px; color:var(--ink-muted);">${isEn ? b.anchor_en : b.anchor_zh}</p>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+
+    container.querySelectorAll('[data-umode]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        mode = btn.dataset.umode;
+        val = MODES[mode].def;
+        paint();
+      });
+    });
+    container.querySelector('#tk-unit-range')?.addEventListener('input', (e) => {
+      val = Number(e.target.value);
+      paint();
+    });
+    container.querySelectorAll('[data-upreset]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        val = Number(btn.dataset.upreset);
+        paint();
+      });
+    });
+    bindSpeakButtons(container);
+  }
+
+  paint();
+}
+
+function renderColorsPanel(container, data, isEn) {
+  const colors = data?.colors || [];
+  const directions = data?.directions || [];
+
+  container.innerHTML = `
+    <section class="toy-panel">
+      <div class="toy-panel-head">
+        <h2 class="toy-panel-title">🎨 ${isEn ? 'Color Palette & Tone Words (Tap to Hear)' : '高级色板与质感词（比 red / blue 更地道的 12 个词）'}</h2>
+      </div>
+      <div class="micro-grid">
+        ${colors
+          .map(
+            (c) => `
+          <div class="micro-card">
+            <div class="micro-head">
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span class="color-swatch" style="background:${c.hex};"></span>
+                <span class="micro-word">${c.word}</span>
+                <button class="speak-btn" data-speak="${escAttr(c.word)}">🔊</button>
+              </div>
+              <span class="badge badge-stage">${c.family}</span>
+            </div>
+            ${isEn ? '' : `<div class="micro-meta">${c.zh} · ${c.tag}</div>`}
+            <div class="micro-example">
+              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <span>${c.example_en}</span>
+                <button class="speak-btn" data-speak="${escAttr(c.example_en)}">🔊</button>
+              </div>
+              ${isEn ? '' : `<div class="section-sub" style="margin-top:2px;">${c.example_zh}</div>`}
+            </div>
+          </div>
+        `
+          )
+          .join('')}
+      </div>
+    </section>
+
+    <section class="toy-panel">
+      <div class="toy-panel-head">
+        <h2 class="toy-panel-title">🗺️ ${isEn ? 'Street Directions & Orientation' : '问路与方位核心短语（点击即读）'}</h2>
+      </div>
+      <div class="micro-grid">
+        ${directions
+          .map(
+            (d) => `
+          <div class="micro-card">
+            <div class="micro-head">
+              <span class="micro-word" style="font-size:17px;">${d.phrase}</span>
+              <button class="speak-btn" data-speak="${escAttr(d.phrase)}">🔊</button>
+            </div>
+            ${isEn ? '' : `<div class="micro-meta">${d.zh}</div>`}
+            <div class="micro-example">
+              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <span>${d.example_en}</span>
+                <button class="speak-btn" data-speak="${escAttr(d.example_en)}">🔊</button>
+              </div>
+              ${isEn ? '' : `<div class="section-sub" style="margin-top:2px;">${d.example_zh}</div>`}
+            </div>
+          </div>
+        `
+          )
+          .join('')}
+      </div>
+    </section>
+  `;
+  bindSpeakButtons(container);
 }
 
 function bindSpeakButtons(root) {

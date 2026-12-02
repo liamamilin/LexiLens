@@ -2,7 +2,10 @@
   "id": "env-scale",
   "category": "FW",
   "ru": "environment",
-  "related_rus": ["resources", "economy"],
+  "related_rus": [
+    "resources",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "green",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["pollution", "waste", "habitat"],
-    "SD": ["protect-env", "recycle", "pollute"],
-    "FW": ["env-prep"],
-    "Others": ["go-green"],
+    "RU": [
+      "pollution",
+      "waste",
+      "habitat"
+    ],
+    "SD": [
+      "protect-env",
+      "recycle",
+      "pollute"
+    ],
+    "FW": [
+      "env-prep"
+    ],
+    "Others": [
+      "go-green"
+    ],
     "notes_zh": "绿色标签别混用：能源自然补给叫 renewable，长期不透支叫 sustainable，细菌能分解叫 biodegradable，带毒危险叫 toxic。"
   },
   "toy": {
@@ -138,6 +153,38 @@
             "relation_en": "Poisonous Hazard",
             "nuance_zh": "明确带毒、必须专门安全处置的危险品。",
             "nuance_en": "Poisonous to water, soil, and living cells."
+          }
+        ]
+      },
+      {
+        "ru": "评估包装与能源材料",
+        "ru_zh": "把泛泛的 green 换成专业环保词",
+        "clause_a_en": "The café switched to shipping boxes that are",
+        "clause_a_zh": "这家咖啡馆换用了新的快递包装盒，它们是",
+        "switches": [
+          {
+            "word": "biodegradable",
+            "zh_word": "可生物降解的",
+            "tag": "自然分解",
+            "clause_b_en": "and break down naturally in soil.",
+            "clause_b_zh": "能在土壤中自然分解的可降解材料。",
+            "insight_zh": "专门形容包装袋、餐具能被微生物分解。"
+          },
+          {
+            "word": "sustainable",
+            "zh_word": "可持续的",
+            "tag": "长期循环",
+            "clause_b_en": "and sourced from responsibly managed forests.",
+            "clause_b_zh": "来自可持续管理林场的环保原料。",
+            "insight_zh": "强调不透支未来资源的长期可持续性。"
+          },
+          {
+            "word": "toxic",
+            "zh_word": "有毒有害的",
+            "tag": "警示避坑",
+            "clause_b_en": "— replacing the old coatings that released toxic fumes.",
+            "clause_b_zh": "——替代了过去会释放有毒烟雾的旧涂层。",
+            "insight_zh": "点出环境或健康危害的精准反义词。"
           }
         ]
       }

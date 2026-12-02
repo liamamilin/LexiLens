@@ -2,7 +2,10 @@
   "id": "court",
   "category": "RU",
   "ru": "governance-law",
-  "related_rus": ["society", "history"],
+  "related_rus": [
+    "society",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "court",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["rule", "right"],
-    "SD": ["enforce", "pass-law", "ban"],
-    "FW": ["gov-modal", "gov-prep"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "rule",
+      "right"
+    ],
+    "SD": [
+      "enforce",
+      "pass-law",
+      "ban"
+    ],
+    "FW": [
+      "gov-modal",
+      "gov-prep"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "一宗案件在英文新闻里的完整时间线：预备听证（hearing）→ 正式开庭（trial）→ 最终裁决（verdict）→ 不服上诉（appeal）。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "记者们在法院台阶上守候最终裁决。",
         "zoom_note_zh": "结果揭晓（如果不服，下一步就是上诉 appeal）。",
         "zoom_note_en": "The binding final decision — or the trigger for an appeal."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：陪审团讨论了三天，终于回到法庭宣布最终裁决结果，这个节点叫什么？",
+        "scenario_en": "Scenario 1: The jury returns to announce the final decision after deliberation.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！一锤定音的最终裁决就是 verdict。",
+        "feedback_ok_en": "Spot on! The final formal decision in a trial is the 'verdict'.",
+        "feedback_miss_zh": "往右推到终点：hearing 是前期听证，trial 是审理过程。"
       }
     ]
   }

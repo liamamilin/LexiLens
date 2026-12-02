@@ -2,7 +2,10 @@
   "id": "right",
   "category": "RU",
   "ru": "governance-law",
-  "related_rus": ["society", "values"],
+  "related_rus": [
+    "society",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "right",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["rule", "court"],
-    "SD": ["ban", "pass-law", "enforce"],
-    "FW": ["gov-modal", "gov-prep"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "rule",
+      "court"
+    ],
+    "SD": [
+      "ban",
+      "pass-law",
+      "enforce"
+    ],
+    "FW": [
+      "gov-modal",
+      "gov-prep"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "一字之差定边界：天生受法律保护用 right，有条件可收回的资格用 privilege，免于干涉的空间用 freedom，按制度应得或“理所当然心态”用 entitlement。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "学术自由让研究者能够循着证据走，不受外界阻挠。",
         "zoom_note_zh": "最宏阔的边界词：强调不受不当限制的自主空间。",
         "zoom_note_en": "Broadest shield against unjust interference."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：驾照不是与生俱来的基本人权，只要严重酒驾就会被交管部门依法收回——这种有条件的资格叫什么？",
+        "scenario_en": "Scenario 1: A driving license can be revoked if you break safety rules — what is it called?",
+        "target_level": 0,
+        "feedback_ok_zh": "太透彻了！有条件授予、违规可收回的资格在法律英语里叫 privilege。",
+        "feedback_ok_en": "Sharp! Driving is a 'privilege' that can be revoked, not an unconditional right.",
+        "feedback_miss_zh": "往左拉一格：right 是不可随意剥夺的基本权利。"
       }
     ]
   }

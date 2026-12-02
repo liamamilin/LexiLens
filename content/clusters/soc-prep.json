@@ -2,7 +2,10 @@
   "id": "soc-prep",
   "category": "FW",
   "ru": "society",
-  "related_rus": ["language", "governance-law"],
+  "related_rus": [
+    "language",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "between / among / within / across",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["group", "neighbor", "tradition"],
-    "SD": ["gather", "volunteer", "protest"],
-    "FW": ["soc-who"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "group",
+      "neighbor",
+      "tradition"
+    ],
+    "SD": [
+      "gather",
+      "volunteer",
+      "protest"
+    ],
+    "FW": [
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "一秒选对不迷路：两方点对点用 between，融入大众群体用 among，锁在组织内部用 within，横跨全社会用 across。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Spanning All Groups",
             "nuance_zh": "穿透所有年龄、区域或阶层，表现“全面覆盖”。",
             "nuance_en": "Reaches over every segment of society."
+          }
+        ]
+      },
+      {
+        "ru": "社区协作与跨群体沟通",
+        "ru_zh": "精准区分两者之间、群体内部与跨界协作",
+        "clause_a_en": "Trust grows quickly when dialogue flows openly",
+        "clause_a_zh": "当对话坦诚流动时，信任就会迅速建立——",
+        "switches": [
+          {
+            "word": "between",
+            "zh_word": "在两方之间",
+            "tag": "双边关系",
+            "clause_b_en": "between tenants and building managers.",
+            "clause_b_zh": "在租户与物业经理两方之间。",
+            "insight_zh": "明确指代两方一对一关系，用 between。"
+          },
+          {
+            "word": "within",
+            "zh_word": "在群体内部",
+            "tag": "内部凝聚",
+            "clause_b_en": "within the neighborhood volunteer group.",
+            "clause_b_zh": "在社区志愿者小组内部。",
+            "insight_zh": "强调边界之内的内部运转，用 within。"
+          },
+          {
+            "word": "across",
+            "zh_word": "跨越不同群体",
+            "tag": "破圈连接",
+            "clause_b_en": "across different generations in the town.",
+            "clause_b_zh": "跨越镇上不同年龄层的居民。",
+            "insight_zh": "表达打破隔阂、跨越代际或文化，用 across。"
           }
         ]
       }

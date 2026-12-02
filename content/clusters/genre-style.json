@@ -2,7 +2,10 @@
   "id": "genre-style",
   "category": "FW",
   "ru": "culture-arts",
-  "related_rus": ["history", "language"],
+  "related_rus": [
+    "history",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "classic",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["art", "music", "movie"],
-    "SD": ["create", "review", "play"],
-    "FW": ["culture-prep"],
-    "Others": ["encore"],
+    "RU": [
+      "art",
+      "music",
+      "movie"
+    ],
+    "SD": [
+      "create",
+      "review",
+      "play"
+    ],
+    "FW": [
+      "culture-prep"
+    ],
+    "Others": [
+      "encore"
+    ],
     "notes_zh": "一秒分清中文里的“经典/复古/前卫”：历久弥新是 classic，真·老年份旧物是 vintage，今天新做的怀旧款是 retro，超前破界是 avant-garde。"
   },
   "toy": {
@@ -123,6 +138,38 @@
             "relation_en": "Experimental Frontier",
             "nuance_zh": "朝向未来的极客与先锋审美，刻意挑战大众舒适区。",
             "nuance_en": "Boundary-pushing art ahead of mainstream taste."
+          }
+        ]
+      },
+      {
+        "ru": "评价建筑、穿搭与音乐风格",
+        "ru_zh": "分清经典、复古与前卫",
+        "clause_a_en": "The boutique hotel's lobby design feels",
+        "clause_a_zh": "这家精品酒店的大堂设计感觉",
+        "switches": [
+          {
+            "word": "classic",
+            "zh_word": "历久弥新的经典",
+            "tag": "永不过时",
+            "clause_b_en": "with clean oak lines that never age.",
+            "clause_b_zh": "线条利落的橡木质感，怎么看都不过时。",
+            "insight_zh": "classic 强调经得起时间检验的标杆美感。"
+          },
+          {
+            "word": "vintage",
+            "zh_word": "有年代感的真古董",
+            "tag": "岁月质感",
+            "clause_b_en": "thanks to restored 1960s brass lamps.",
+            "clause_b_zh": "全靠那几盏修复的 1960 年代黄铜老台灯。",
+            "insight_zh": "vintage 多指真正留存下来的老物件或老酒。"
+          },
+          {
+            "word": "retro",
+            "zh_word": "现代仿古复古风",
+            "tag": "致敬潮流",
+            "clause_b_en": "with brand-new neon signs styled after the eighties.",
+            "clause_b_zh": "用全新制作的八十年代风霓虹灯牌营造复古感。",
+            "insight_zh": "retro 是今天新做的、刻意模仿旧时代潮流的风格。"
           }
         ]
       }

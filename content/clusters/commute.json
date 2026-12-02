@@ -2,7 +2,10 @@
   "id": "commute",
   "category": "SD",
   "ru": "city",
-  "related_rus": ["work", "daily-life"],
+  "related_rus": [
+    "work",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "commute",
@@ -63,10 +66,22 @@
     }
   ],
   "links": {
-    "RU": ["road", "neighborhood", "building"],
-    "SD": ["build", "move-in"],
-    "FW": ["city-prep", "city-there"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "road",
+      "neighborhood",
+      "building"
+    ],
+    "SD": [
+      "build",
+      "move-in"
+    ],
+    "FW": [
+      "city-prep",
+      "city-there"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "城市通勤方式随距离变化：家在隔壁用 walk，近郊同事拼车用 carpool，跨区多段地铁用 transfer，统称每日往返用 commute。"
   },
   "toy": {
@@ -117,6 +132,16 @@
         "sentence_zh": "通勤族要在市域铁路和本地公交之间换乘两次。",
         "zoom_note_zh": "空间跨度最大：需要多条交通线接力才能到达。",
         "zoom_note_en": "Longest, multi-leg journey switching transit lines."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：你和住在同一社区的两位同事轮流开车一起上下班省油钱，英文怎么说？",
+        "scenario_en": "Scenario 1: Sharing a daily drive to work with two neighbors to save fuel.",
+        "target_level": 2,
+        "feedback_ok_zh": "地道！上下班拼车顺风在英文里就是 carpool。",
+        "feedback_ok_en": "Spot on! Sharing the daily drive with coworkers is 'carpool'.",
+        "feedback_miss_zh": "再调一格：commute 泛指通勤，没体现“多人拼车”。"
       }
     ]
   }

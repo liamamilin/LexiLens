@@ -133,6 +133,16 @@
         "zoom_note_zh": "工业兜底环节：把废旧金属、纸张、玻璃送回工厂重新熔铸。",
         "zoom_note_en": "Industrial reprocessing back into raw materials."
       }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：环保 3R 原则里最优先的一步不是回收垃圾，而是自带水杯从源头少制造一次性塑料，对应哪个词？",
+        "scenario_en": "Scenario 1: Bringing a reusable bottle to avoid creating single-use waste in the first place.",
+        "target_level": 0,
+        "feedback_ok_zh": "满分！源头减量（reduce）永远排在 reuse 和 recycle 之前。",
+        "feedback_ok_en": "Spot on! 'Reduce' is the top priority before reuse or recycle.",
+        "feedback_miss_zh": "往左拉到源头：compost 是堆肥，recycle 是垃圾产生后的打碎再造。"
+      }
     ]
   }
 }

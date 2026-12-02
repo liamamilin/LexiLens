@@ -2,7 +2,10 @@
   "id": "space-scale",
   "category": "RU",
   "ru": "matter-space",
-  "related_rus": ["science", "city"],
+  "related_rus": [
+    "science",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "space",
@@ -78,10 +81,22 @@
     }
   ],
   "links": {
-    "RU": ["light", "material"],
-    "SD": ["shine", "measure-ms", "stretch"],
-    "FW": ["ms-prep", "ms-shape"],
-    "Others": ["out-of-thin-air"],
+    "RU": [
+      "light",
+      "material"
+    ],
+    "SD": [
+      "shine",
+      "measure-ms",
+      "stretch"
+    ],
+    "FW": [
+      "ms-prep",
+      "ms-shape"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
     "notes_zh": "从微观到宏观的五级宇宙尺：原子 atom → 沙粒 grain → 空间 space → 地平线 horizon → 宇宙 the universe。"
   },
   "toy": {
@@ -132,6 +147,16 @@
         "sentence_zh": "遥远恒星的光芒穿越膨胀的宇宙，历经数十亿年才抵达我们眼前。",
         "zoom_note_zh": "最大尺度极值：包含一切星系、空间与时间。",
         "zoom_note_en": "Total expanse of all galaxies, time, and space."
+      }
+    ],
+    "challenges": [
+      {
+        "scenario_zh": "场景 1：傍晚站在海边远眺，海水与晚霞交界的那条遥远天际线，用哪个词？",
+        "scenario_en": "Scenario 1: The distant line where the ocean meets the sunset sky.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！大地或海面视野尽头的天际线就是 horizon。",
+        "feedback_ok_en": "Yes! Where earth or sea meets the sky is the 'horizon'.",
+        "feedback_miss_zh": "再调调焦距：grain 是一粒沙，universe 是整个宇宙。"
       }
     ]
   }
