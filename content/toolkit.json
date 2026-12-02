@@ -1,0 +1,257 @@
+{
+  "version": "1.0",
+  "dates_time": {
+    "prepositions": [
+      {
+        "prep": "at",
+        "title_zh": "at · 精确到“点”",
+        "title_en": "at · Exact Points in Time",
+        "rule_zh": "用于具体时刻（几点几分）、固定时间点（noon, midnight, dawn）以及习惯搭配 at night / at the weekend。",
+        "rule_en": "Use 'at' for clock times, precise moments (noon, midnight), and fixed phrases like 'at night'.",
+        "examples": [
+          { "en": "The train leaves at 8:15 sharp.", "zh": "火车 8 点 15 分准时发车。" },
+          { "en": "Let's grab coffee at noon or catch up at night.", "zh": "我们中午喝杯咖啡，或者晚上再聊。" }
+        ],
+        "pitfall_zh": "避坑：不能说 at Monday 或 at May；哪怕只是说“在早晨”，也用 in the morning，唯独“在夜里”用 at night。"
+      },
+      {
+        "prep": "on",
+        "title_zh": "on · 具体到“某一天”",
+        "title_en": "on · Specific Days & Dates",
+        "rule_zh": "只要落到具体某一天（星期几、几月几日、节日当天，或者被限定过的某天早/中/晚），统统用 on。",
+        "rule_en": "Use 'on' for days of the week, calendar dates, holidays with 'Day', and modified parts of a specific day.",
+        "examples": [
+          { "en": "Our workshop starts on Friday, May 3rd.", "zh": "我们的工作坊将在 5 月 3 日周五开始。" },
+          { "en": "She flew in on a rainy Monday morning.", "zh": "她在一个下雨的周一早晨飞抵这里。" }
+        ],
+        "pitfall_zh": "避坑：看到 morning 别条件反射用 in——只要前面加了具体哪天或形容词（on Tuesday morning / on a cold evening），立刻改用 on！"
+      },
+      {
+        "prep": "in",
+        "title_zh": "in · 装进“时间段/容器”",
+        "title_en": "in · Longer Periods & Containers",
+        "rule_zh": "用于月份、季节、年份、世纪、泛指的早/中/晚，以及表示“多久之后”（in ten minutes）。",
+        "rule_en": "Use 'in' for months, seasons, years, decades, general parts of the day, and future spans ('in 10 minutes').",
+        "examples": [
+          { "en": "The garden looks its best in April and in autumn.", "zh": "花园在四月和秋天最美。" },
+          { "en": "I'll call you back in twenty minutes.", "zh": "我二十分钟后给你回电话。" }
+        ],
+        "pitfall_zh": "避坑：next / last / this / every 前面不加任何介词！直接说 next Friday、last month、this morning（绝不说 on next Friday）。"
+      }
+    ],
+    "quiz": [
+      {
+        "sentence_en": "The museum opens ___ 9:30 AM.",
+        "sentence_zh": "博物馆上午 9:30 开门。",
+        "answer": "at",
+        "explain_zh": "具体时刻（精确到点）一律用 at。"
+      },
+      {
+        "sentence_en": "We have a design review ___ Wednesday afternoon.",
+        "sentence_zh": "我们周三下午有一场设计评审。",
+        "answer": "on",
+        "explain_zh": "限定到具体某天的下午，必须用 on。"
+      },
+      {
+        "sentence_en": "Most cherry trees bloom ___ early April.",
+        "sentence_zh": "大多数樱花树在四月初绽放。",
+        "answer": "in",
+        "explain_zh": "月份属于时间段容器，用 in。"
+      },
+      {
+        "sentence_en": "Let's meet again ___ next Tuesday.",
+        "sentence_zh": "我们下周二再见面吧。",
+        "answer": "∅ (不填)",
+        "explain_zh": "next / last / this / every 前面不加介词！"
+      }
+    ]
+  },
+  "numbers_units": {
+    "categories": [
+      {
+        "id": "ordinals",
+        "title_zh": "序数词（第几 / 日期）",
+        "title_en": "Ordinals (1st, 2nd, 3rd…)",
+        "note_zh": "1/2/3 特殊变形（first, second, third）；注意 fifth、eighth、ninth、twelfth 的拼写缩减，以及 21st 读 twenty-first。",
+        "note_en": "Watch irregular spellings: fifth, eighth, ninth, twelfth, and compound endings like 21st (twenty-first).",
+        "items": [
+          { "symbol": "1st", "spoken": "first", "example_en": "This is my first time visiting Kyoto.", "example_zh": "这是我第一次来京都。" },
+          { "symbol": "2nd", "spoken": "second", "example_en": "Take the second exit on the right.", "example_zh": "在右边第二个出口下。" },
+          { "symbol": "3rd", "spoken": "third", "example_en": "Our studio is on the third floor.", "example_zh": "我们的工作室在三楼。" },
+          { "symbol": "5th", "spoken": "fifth", "example_en": "She finished fifth out of eighty runners.", "example_zh": "她在八十名跑者中获得第五名。" },
+          { "symbol": "12th", "spoken": "twelfth", "example_en": "The festival falls on May twelfth.", "example_zh": "这个节日在五月十二日。" },
+          { "symbol": "21st", "spoken": "twenty-first", "example_en": "We live in the twenty-first century.", "example_zh": "我们生活在二十一世纪。" }
+        ]
+      },
+      {
+        "id": "fractions",
+        "title_zh": "分数与小数",
+        "title_en": "Fractions & Decimals",
+        "note_zh": "分数口诀「分子基数词，分母序数词，分子大于 1 分母加 s」；小数点读 point，小数点后逐位单读。",
+        "note_en": "Fractions use cardinal + ordinal (plural when numerator > 1). Decimals read 'point' followed by single digits.",
+        "items": [
+          { "symbol": "1/2", "spoken": "a half / one half", "example_en": "Add half a cup of warm water.", "example_zh": "加半杯温水。" },
+          { "symbol": "1/4", "spoken": "a quarter / one fourth", "example_en": "A quarter of the seats are still open.", "example_zh": "还有四分之一的座位空着。" },
+          { "symbol": "3/4", "spoken": "three quarters / three fourths", "example_en": "Three quarters of the team voted yes.", "example_zh": "四分之三的团队成员投了赞成票。" },
+          { "symbol": "2/3", "spoken": "two thirds", "example_en": "Two thirds of the budget goes to research.", "example_zh": "三分之二的预算用于研发。" },
+          { "symbol": "0.5", "spoken": "zero point five / point five", "example_en": "The lens weighs just zero point five kilograms.", "example_zh": "这颗镜头仅重 0.5 公斤。" },
+          { "symbol": "3.14", "spoken": "three point one four", "example_en": "Pi is roughly three point one four.", "example_zh": "圆周率大约是 3.14。" }
+        ]
+      },
+      {
+        "id": "percent",
+        "title_zh": "百分比、倍数与温度",
+        "title_en": "Percentages, Multiples & Temp",
+        "note_zh": "percent 永远不加 s；两倍常用 double / twice，三倍起用 three times；零下常用 minus 或 below zero。",
+        "note_en": "'Percent' stays singular. Use 'twice' or 'double' for 2x, and 'minus' or 'below zero' for sub-zero temperatures.",
+        "items": [
+          { "symbol": "25%", "spoken": "twenty-five percent", "example_en": "All winter coats are twenty-five percent off.", "example_zh": "所有冬装外套打七五折（减 25%）。" },
+          { "symbol": "0.8%", "spoken": "zero point eight percent", "example_en": "Inflation edged down by zero point eight percent.", "example_zh": "通胀率小幅回落了 0.8%。" },
+          { "symbol": "2×", "spoken": "twice / double", "example_en": "The new chip is twice as fast as last year's.", "example_zh": "新款芯片速度是去年的两倍。" },
+          { "symbol": "3×", "spoken": "three times", "example_en": "This battery lasts three times longer.", "example_zh": "这块电池续航长三倍。" },
+          { "symbol": "-5°C", "spoken": "minus five degrees Celsius", "example_en": "It dropped to minus five degrees overnight.", "example_zh": "夜间气温降到了零下五度。" },
+          { "symbol": "72°F", "spoken": "seventy-two degrees Fahrenheit", "example_en": "Keep the thermostat around seventy-two degrees.", "example_zh": "把恒温器保持在华氏 72 度左右。" }
+        ]
+      },
+      {
+        "id": "daily-codes",
+        "title_zh": "价格、房间号与电话（0 读 oh）",
+        "title_en": "Prices, Rooms & Phone Codes",
+        "note_zh": "标价常省去 dollars/cents 直接报两段数字（$19.99 → nineteen ninety-nine）；房间号和电话里的 0 口语读 oh。",
+        "note_en": "Spoken prices often drop 'dollars' ($19.99 = nineteen ninety-nine). Zero in rooms and phone numbers is usually 'oh'.",
+        "items": [
+          { "symbol": "$19.99", "spoken": "nineteen ninety-nine", "example_en": "That paperback is nineteen ninety-nine.", "example_zh": "那本平装书 19.99 美元。" },
+          { "symbol": "$4.50", "spoken": "four fifty", "example_en": "An oat latte here is four fifty.", "example_zh": "这里一杯燕麦拿铁 4 块 5。" },
+          { "symbol": "Room 305", "spoken": "Room three oh five", "example_en": "Check in at Room three oh five upstairs.", "example_zh": "请到楼上 305 房间签到。" },
+          { "symbol": "Flight 708", "spoken": "Flight seven oh eight", "example_en": "Flight seven oh eight is now boarding at Gate B4.", "example_zh": "708 次航班正在 B4 登机口登机。" },
+          { "symbol": "555-0192", "spoken": "five five five, oh one nine two", "example_en": "My extension ends in oh one nine two.", "example_zh": "我的分机号尾号是 0192。" },
+          { "symbol": "1998 / 2005", "spoken": "nineteen ninety-eight / two thousand and five", "example_en": "The lab opened in nineteen ninety-eight and expanded in two thousand five.", "example_zh": "实验室于 1998 年成立，2005 年扩建。" }
+        ]
+      }
+    ]
+  },
+  "irregular_verbs": {
+    "families": [
+      {
+        "id": "aaa",
+        "title_zh": "1. AAA 不变形家族",
+        "title_en": "1. AAA · No-Change Family",
+        "pattern": "cut → cut → cut",
+        "desc_zh": "三态拼写完全不变！唯一陷阱是 read：拼写不变，但过去式与过去分词读音变成 /red/（和红色 red 同音）。",
+        "desc_en": "Identical spelling across all three forms. Watch 'read': spelling stays the same, but pronunciation shifts to /red/.",
+        "verbs": [
+          { "base": "cut", "past": "cut", "pp": "cut", "phonetic": "/kʌt/", "zh": "切 / 削减", "ex_base": "Cut the carrots into thin slices.", "ex_past": "We cut the launch delay in half.", "ex_pp": "They have cut unnecessary steps from the flow." },
+          { "base": "put", "past": "put", "pp": "put", "phonetic": "/pʊt/", "zh": "放 / 表达", "ex_base": "Put your keys in the ceramic bowl.", "ex_past": "She put her notebook on the desk.", "ex_pp": "He has put years of craft into this book." },
+          { "base": "set", "past": "set", "pp": "set", "phonetic": "/set/", "zh": "设定 / 放置", "ex_base": "Set a timer for twenty minutes.", "ex_past": "The team set a realistic deadline.", "ex_pp": "We have set clear standards for quality." },
+          { "base": "let", "past": "let", "pp": "let", "phonetic": "/let/", "zh": "让 / 允许", "ex_base": "Let the soup simmer for ten minutes.", "ex_past": "They let us test the early prototype.", "ex_pp": "She has never let a teammate down." },
+          { "base": "hit", "past": "hit", "pp": "hit", "phonetic": "/hɪt/", "zh": "击中 / 达到", "ex_base": "Hit the spacebar to pause playback.", "ex_past": "The storm hit the coast before dawn.", "ex_pp": "Daily visits have hit a new high." },
+          { "base": "cost", "past": "cost", "pp": "cost", "phonetic": "/kɒst/", "zh": "花费 / 代价", "ex_base": "Good tools cost less in the long run.", "ex_past": "That mistake cost us two whole days.", "ex_pp": "The repairs have cost over five hundred dollars." },
+          { "base": "hurt", "past": "hurt", "pp": "hurt", "phonetic": "/hɜːrt/", "zh": "弄痛 / 伤害", "ex_base": "Tight shoes hurt after a long walk.", "ex_past": "He hurt his ankle while hiking.", "ex_pp": "Nothing has hurt their friendship." },
+          { "base": "quit", "past": "quit", "pp": "quit", "phonetic": "/kwɪt/", "zh": "辞职 / 停止", "ex_base": "Never quit right before a breakthrough.", "ex_past": "She quit her agency job to teach.", "ex_pp": "He has quit drinking coffee after noon." },
+          { "base": "shut", "past": "shut", "pp": "shut", "phonetic": "/ʃʌt/", "zh": "关闭", "ex_base": "Shut the window before the rain starts.", "ex_past": "The bakery shut early after selling out.", "ex_pp": "They have shut down the old server." },
+          { "base": "read", "past": "read", "pp": "read", "phonetic": "/riːd/ → /red/", "zh": "阅读（读音变 red！）", "ex_base": "I read two chapters before bed.", "ex_past": "She read the entire manual last night.", "ex_pp": "Have you read this essay yet?" }
+        ]
+      },
+      {
+        "id": "iau",
+        "title_zh": "2. i → a → u 阶梯变音家族",
+        "title_en": "2. i → a → u Vowel Ladder",
+        "pattern": "sing → sang → sung",
+        "desc_zh": "元音按 i → a → u 像下楼梯一样规律滑落，张嘴跟着节奏念两遍就能形成肌肉记忆。",
+        "desc_en": "The vowel steps cleanly from i → a → u. Say the trio aloud once and the rhythm sticks.",
+        "verbs": [
+          { "base": "begin", "past": "began", "pp": "begun", "phonetic": "/bɪˈɡɪn/", "zh": "开始", "ex_base": "Classes begin at nine sharp.", "ex_past": "The rain began just as we arrived.", "ex_pp": "The festival has already begun." },
+          { "base": "drink", "past": "drank", "pp": "drunk", "phonetic": "/drɪŋk/", "zh": "喝", "ex_base": "Drink plenty of water on flights.", "ex_past": "We drank iced oolong on the porch.", "ex_pp": "Someone has drunk all the cold brew." },
+          { "base": "ring", "past": "rang", "pp": "rung", "phonetic": "/rɪŋ/", "zh": "响铃 / 致电", "ex_base": "The bell rings every hour.", "ex_past": "Her phone rang during the movie.", "ex_pp": "The alarm has rung three times." },
+          { "base": "sing", "past": "sang", "pp": "sung", "phonetic": "/sɪŋ/", "zh": "唱", "ex_base": "Birds sing right before sunrise.", "ex_past": "The crowd sang the chorus together.", "ex_pp": "She has sung on stages worldwide." },
+          { "base": "sink", "past": "sank", "pp": "sunk", "phonetic": "/sɪŋk/", "zh": "下沉", "ex_base": "Heavy stones sink immediately.", "ex_past": "The sun sank behind the ridge.", "ex_pp": "The news has finally sunk in." },
+          { "base": "swim", "past": "swam", "pp": "swum", "phonetic": "/swɪm/", "zh": "游泳", "ex_base": "I swim thirty laps twice a week.", "ex_past": "They swam across the quiet bay.", "ex_pp": "She has swum in the Pacific Ocean." },
+          { "base": "shrink", "past": "shrank", "pp": "shrunk", "phonetic": "/ʃrɪŋk/", "zh": "缩水 / 缩小", "ex_base": "Wool sweaters shrink in hot water.", "ex_past": "Our margin of error shrank dramatically.", "ex_pp": "The file size has shrunk by half." },
+          { "base": "run", "past": "ran", "pp": "run", "phonetic": "/rʌn/", "zh": "跑 / 运行（u-a-u）", "ex_base": "The script runs in two seconds.", "ex_past": "She ran five kilometers before work.", "ex_pp": "We have run out of printer paper." }
+        ]
+      },
+      {
+        "id": "ought",
+        "title_zh": "3. -ought / -aught 强收尾家族",
+        "title_en": "3. -ought / -aught Family",
+        "pattern": "buy → bought → bought",
+        "desc_zh": "过去式与过去分词完全相同，统一以 /ɔːt/ 收尾：只有 catch / teach 拼 -aught，其余拼 -ought。",
+        "desc_en": "Past and participle match with an /-ɔːt/ ending: only 'catch' and 'teach' use -aught; the rest use -ought.",
+        "verbs": [
+          { "base": "buy", "past": "bought", "pp": "bought", "phonetic": "/baɪ/ → /bɔːt/", "zh": "买", "ex_base": "Buy fresh peaches while they are in season.", "ex_past": "I bought a sturdy backpack yesterday.", "ex_pp": "We have bought all the groceries." },
+          { "base": "bring", "past": "brought", "pp": "brought", "phonetic": "/brɪŋ/ → /brɔːt/", "zh": "带来", "ex_base": "Bring a light jacket for the evening.", "ex_past": "She brought homemade dumplings to share.", "ex_pp": "That update has brought faster search." },
+          { "base": "think", "past": "thought", "pp": "thought", "phonetic": "/θɪŋk/ → /θɔːt/", "zh": "思考 / 认为", "ex_base": "Think twice before deleting that branch.", "ex_past": "I thought the demo went smoothly.", "ex_pp": "Have you thought about the next step?" },
+          { "base": "fight", "past": "fought", "pp": "fought", "phonetic": "/faɪt/ → /fɔːt/", "zh": "对抗 / 争取", "ex_base": "Vaccines help the body fight viruses.", "ex_past": "Residents fought to keep the library open.", "ex_pp": "They have fought hard for fair rules." },
+          { "base": "seek", "past": "sought", "pp": "sought", "phonetic": "/siːk/ → /sɔːt/", "zh": "寻求", "ex_base": "Always seek primary sources first.", "ex_past": "She sought advice from an experienced editor.", "ex_pp": "That craft is highly sought after." },
+          { "base": "catch", "past": "caught", "pp": "caught", "phonetic": "/kætʃ/ → /kɔːt/", "zh": "抓住 / 赶上", "ex_base": "Hurry if you want to catch the ferry.", "ex_past": "The test caught a subtle bug.", "ex_pp": "He has caught a mild cold." },
+          { "base": "teach", "past": "taught", "pp": "taught", "phonetic": "/tiːtʃ/ → /tɔːt/", "zh": "教导", "ex_base": "Good examples teach faster than rules.", "ex_past": "My grandmother taught me how to cook.", "ex_pp": "She has taught design for ten years." }
+        ]
+      },
+      {
+        "id": "short-t",
+        "title_zh": "4. 长元音收短 + t/d 家族",
+        "title_en": "4. Shortened Vowel + t/d",
+        "pattern": "sleep → slept → slept",
+        "desc_zh": "原形里的长元音 /iː/ 一到过去式和过去分词就收短成 /e/，过去式与过去分词完全一致。",
+        "desc_en": "The long /iː/ vowel shortens to /e/, and the past and participle forms are identical.",
+        "verbs": [
+          { "base": "sleep", "past": "slept", "pp": "slept", "phonetic": "/sliːp/ → /slept/", "zh": "睡觉", "ex_base": "Try to sleep eight hours tonight.", "ex_past": "I slept straight through the storm.", "ex_pp": "He has barely slept since Tuesday." },
+          { "base": "keep", "past": "kept", "pp": "kept", "phonetic": "/kiːp/ → /kept/", "zh": "保持 / 遵守", "ex_base": "Keep the interface clean and calm.", "ex_past": "She kept every promise she made.", "ex_pp": "We have kept the original notes." },
+          { "base": "feel", "past": "felt", "pp": "felt", "phonetic": "/fiːl/ → /felt/", "zh": "感觉", "ex_base": "I feel refreshed after that walk.", "ex_past": "The room felt warm and welcoming.", "ex_pp": "Everyone has felt stuck at some point." },
+          { "base": "leave", "past": "left", "pp": "left", "phonetic": "/liːv/ → /left/", "zh": "离开 / 留下", "ex_base": "Leave a short note on the fridge.", "ex_past": "The bus left five minutes ago.", "ex_pp": "Only two slices are left." },
+          { "base": "meet", "past": "met", "pp": "met", "phonetic": "/miːt/ → /met/", "zh": "遇见 / 满足", "ex_base": "Let's meet by the south gate.", "ex_past": "We met at a neighborhood bookshop.", "ex_pp": "The release has met every safety bar." },
+          { "base": "feed", "past": "fed", "pp": "fed", "phonetic": "/fiːd/ → /fed/", "zh": "喂养 / 输入", "ex_base": "Don't feed wild birds bread.", "ex_past": "She fed the stray cat outside.", "ex_pp": "We have fed clean data into the model." },
+          { "base": "mean", "past": "meant", "pp": "meant", "phonetic": "/miːn/ → /ment/", "zh": "意味着 / 打算", "ex_base": "What does this idiom mean?", "ex_past": "I meant to send the link earlier.", "ex_pp": "Your support has meant a lot to us." },
+          { "base": "deal", "past": "dealt", "pp": "dealt", "phonetic": "/diːl/ → /delt/", "zh": "处理 / 应对", "ex_base": "Deal with the root cause first.", "ex_past": "She dealt with the outage calmly.", "ex_pp": "We have dealt with tougher bugs." },
+          { "base": "lead", "past": "led", "pp": "led", "phonetic": "/liːd/ → /led/", "zh": "引领 / 导致", "ex_base": "Curiosity leads to better questions.", "ex_past": "He led the design sprint last month.", "ex_pp": "That clue has led us to the answer." },
+          { "base": "build", "past": "built", "pp": "built", "phonetic": "/bɪld/ → /bɪlt/", "zh": "建造（d→t）", "ex_base": "Build small tools that solve real pain.", "ex_past": "They built the cabin by hand.", "ex_pp": "She has built a thriving community." },
+          { "base": "send", "past": "sent", "pp": "sent", "phonetic": "/send/ → /sent/", "zh": "发送（d→t）", "ex_base": "Send the draft when you are ready.", "ex_past": "I sent the updated files an hour ago.", "ex_pp": "We have sent out all the invites." },
+          { "base": "spend", "past": "spent", "pp": "spent", "phonetic": "/spend/ → /spent/", "zh": "花费（d→t）", "ex_base": "Spend two minutes playing each toy.", "ex_past": "We spent Sunday morning at the market.", "ex_pp": "He has spent a decade studying optics." }
+        ]
+      },
+      {
+        "id": "ew-own",
+        "title_zh": "5. -ew / -own 展开家族",
+        "title_en": "5. -ew / -own Family",
+        "pattern": "grow → grew → grown",
+        "desc_zh": "过去式统一变 -ew（读 /uː/），过去分词统一在原形末尾加 -n，画面感极强。",
+        "desc_en": "Past tense ends in -ew (/uː/), and past participle adds -n to the base form.",
+        "verbs": [
+          { "base": "grow", "past": "grew", "pp": "grown", "phonetic": "/ɡroʊ/", "zh": "生长 / 增长", "ex_base": "Herbs grow quickly on a sunny sill.", "ex_past": "The project grew from ten to 251 clusters.", "ex_pp": "The neighborhood has grown much greener." },
+          { "base": "know", "past": "knew", "pp": "known", "phonetic": "/noʊ/", "zh": "知道 / 认识", "ex_base": "Know when to zoom in and when not to.", "ex_past": "She knew the shortcut by heart.", "ex_pp": "I have known him since college." },
+          { "base": "throw", "past": "threw", "pp": "thrown", "phonetic": "/θroʊ/", "zh": "扔 / 抛出", "ex_base": "Throw the peels into the compost bin.", "ex_past": "He threw a Frisbee across the lawn.", "ex_pp": "The script has thrown an unexpected error." },
+          { "base": "blow", "past": "blew", "pp": "blown", "phonetic": "/bloʊ/", "zh": "吹", "ex_base": "Cool breezes blow off the bay.", "ex_past": "A sudden gust blew my hat away.", "ex_pp": "The storm has blown down two branches." },
+          { "base": "fly", "past": "flew", "pp": "flown", "phonetic": "/flaɪ/", "zh": "飞 / 乘飞机", "ex_base": "Geese fly south every autumn.", "ex_past": "We flew into Lisbon early Tuesday.", "ex_pp": "Have you ever flown over the Alps?" },
+          { "base": "draw", "past": "drew", "pp": "drawn", "phonetic": "/drɔː/", "zh": "画 / 吸引", "ex_base": "Draw a quick diagram on the board.", "ex_past": "The exhibit drew crowds all weekend.", "ex_pp": "She has drawn a clear boundary." },
+          { "base": "show", "past": "showed", "pp": "shown", "phonetic": "/ʃoʊ/", "zh": "展示（过去式规则）", "ex_base": "Show real examples instead of jargon.", "ex_past": "The compass showed the exact nuance.", "ex_pp": "Studies have shown strong retention." }
+        ]
+      },
+      {
+        "id": "core-essential",
+        "title_zh": "6. 最高频核心不规则动词（日常必会）",
+        "title_en": "6. Core High-Frequency Essentials",
+        "pattern": "go → went → gone / choose → chose → chosen",
+        "desc_zh": "英语里出场率最高的 16 个核心骨架动词——覆盖 80% 日常造句，值得练到脱口而出。",
+        "desc_en": "The 16 highest-frequency irregular verbs in everyday English — drill until automatic.",
+        "verbs": [
+          { "base": "go", "past": "went", "pp": "gone", "phonetic": "/ɡoʊ/", "zh": "去 / 变成", "ex_base": "Let's go for a walk after dinner.", "ex_past": "We went to the farmers' market early.", "ex_pp": "Where has the afternoon gone?" },
+          { "base": "come", "past": "came", "pp": "come", "phonetic": "/kʌm/", "zh": "来", "ex_base": "Come join us at the corner table.", "ex_past": "An idea came to her on the train.", "ex_pp": "Spring has finally come." },
+          { "base": "see", "past": "saw", "pp": "seen", "phonetic": "/siː/", "zh": "看见 / 明白", "ex_base": "I see what you mean now.", "ex_past": "We saw a heron by the pond.", "ex_pp": "Have you seen the new series view?" },
+          { "base": "make", "past": "made", "pp": "made", "phonetic": "/meɪk/", "zh": "制作 / 使得", "ex_base": "Make one clear point per slide.", "ex_past": "She made fresh pasta from scratch.", "ex_pp": "You have made steady progress." },
+          { "base": "take", "past": "took", "pp": "taken", "phonetic": "/teɪk/", "zh": "拿 / 花费", "ex_base": "Take your time with each toy.", "ex_past": "It took five minutes to fix.", "ex_pp": "He has taken great photos of the city." },
+          { "base": "give", "past": "gave", "pp": "given", "phonetic": "/ɡɪv/", "zh": "给", "ex_base": "Give the reader a concrete anchor.", "ex_past": "She gave a calm, crisp answer.", "ex_pp": "We have given this a lot of thought." },
+          { "base": "get", "past": "got", "pp": "gotten / got", "phonetic": "/ɡet/", "zh": "得到 / 变得", "ex_base": "Get some rest before the flight.", "ex_past": "I got the gist right away.", "ex_pp": "The evenings have gotten cooler." },
+          { "base": "say", "past": "said", "pp": "said", "phonetic": "/seɪ/ → /sed/", "zh": "说", "ex_base": "Say the phrase out loud twice.", "ex_past": "She said the layout felt much cleaner.", "ex_pp": "Enough has been said about that." },
+          { "base": "tell", "past": "told", "pp": "told", "phonetic": "/tel/ → /toʊld/", "zh": "告诉 / 讲述", "ex_base": "Tell me which track you prefer.", "ex_past": "He told a hilarious story at dinner.", "ex_pp": "I have told everyone about the café." },
+          { "base": "speak", "past": "spoke", "pp": "spoken", "phonetic": "/spiːk/", "zh": "说话 / 演讲", "ex_base": "Speak slowly and stress key words.", "ex_past": "She spoke with quiet conviction.", "ex_pp": "We have spoken to three designers." },
+          { "base": "write", "past": "wrote", "pp": "written", "phonetic": "/raɪt/", "zh": "写", "ex_base": "Write short, punchy examples.", "ex_past": "He wrote a script to check every file.", "ex_pp": "She has written two interactive books." },
+          { "base": "break", "past": "broke", "pp": "broken", "phonetic": "/breɪk/", "zh": "打破 / 损坏", "ex_base": "Don't break the build right before launch.", "ex_past": "The mug broke on the tile floor.", "ex_pp": "That record has never been broken." },
+          { "base": "choose", "past": "chose", "pp": "chosen", "phonetic": "/tʃuːz/", "zh": "选择", "ex_base": "Choose the sharper word for the scene.", "ex_past": "They chose clarity over jargon.", "ex_pp": "We have chosen six core tracks." },
+          { "base": "eat", "past": "ate", "pp": "eaten", "phonetic": "/iːt/", "zh": "吃", "ex_base": "Eat something warm before heading out.", "ex_past": "We ate grilled salmon by the harbor.", "ex_pp": "Have you eaten lunch yet?" },
+          { "base": "wear", "past": "wore", "pp": "worn", "phonetic": "/wer/", "zh": "穿戴 / 磨损", "ex_base": "Wear comfortable shoes for the walk.", "ex_past": "She wore a linen shirt in the heat.", "ex_pp": "The stone steps have worn smooth." },
+          { "base": "forget", "past": "forgot", "pp": "forgotten", "phonetic": "/fərˈɡet/", "zh": "忘记", "ex_base": "Don't forget to push to main.", "ex_past": "I forgot my umbrella on the bus.", "ex_pp": "She has never forgotten that kindness." }
+        ]
+      }
+    ]
+  }
+}

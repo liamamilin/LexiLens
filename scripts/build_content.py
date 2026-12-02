@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TAXONOMY_PATH = ROOT / "content" / "taxonomy.json"
 SERIES_PATH = ROOT / "content" / "series.json"
+TOOLKIT_PATH = ROOT / "content" / "toolkit.json"
 CLUSTERS_DIR = ROOT / "content" / "clusters"
 MANIFEST_PATH = ROOT / "content" / "manifest.json"
 
@@ -203,15 +204,44 @@ def main() -> int:
 
     entries.sort(key=lambda e: (STAGE_ORDER.get(e["status"], 9), CAT_ORDER.get(e["category"], 9), e["id"]))
 
+    # Toolkit validation (dates, numbers, irregular verbs)
+    total_irregular_verbs = 0
+    if TOOLKIT_PATH.exists():
+        try:
+            tk_data = json.loads(TOOLKIT_PATH.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"toolkit.json: Invalid JSON ({exc})")
+            tk_data = {}
+        seen_verbs: set[str] = set()
+        for fam in tk_data.get("irregular_verbs", {}).get("families", []):
+            fid = fam.get("id")
+            for v in fam.get("verbs", []):
+                base = v.get("base", "").strip().lower()
+                if not base or base in seen_verbs:
+                    errors.append(f"toolkit.json ({fid}): missing or duplicate verb {base!r}")
+                else:
+                    seen_verbs.add(base)
+                for req in ("past", "pp", "phonetic", "zh", "ex_base", "ex_past", "ex_pp"):
+                    if not v.get(req):
+                        errors.append(f"toolkit.json ({fid}/{base}): missing {req}")
+        scan_english_fields(tk_data, "toolkit", "toolkit.json", errors)
+        total_irregular_verbs = len(seen_verbs)
+        if errors:
+            print("Content validation FAILED:", file=sys.stderr)
+            for err in errors:
+                print(f"  - {err}", file=sys.stderr)
+            return 1
+
     manifest = {
         "version": taxonomy.get("version", "1.0"),
         "total_clusters": len(entries),
         "total_rus": len(valid_rus) - 1,
         "total_series": total_series,
+        "total_irregular_verbs": total_irregular_verbs,
         "clusters": entries,
     }
     MANIFEST_PATH.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"OK: Deep-validated {len(entries)} clusters across {len(valid_rus) - 1} RUs & {total_series} series -> {MANIFEST_PATH}")
+    print(f"OK: Deep-validated {len(entries)} clusters across {len(valid_rus) - 1} RUs, {total_series} series & {total_irregular_verbs} irregular verbs -> {MANIFEST_PATH}")
     return 0
 
 

@@ -2,6 +2,7 @@ import { renderZoomLens } from './toys/zoomLens.js';
 import { renderDirectionCompass } from './toys/directionCompass.js';
 import { renderLogicSwitch } from './toys/logicSwitch.js';
 import { renderContextMixer } from './toys/contextMixer.js';
+import { renderToolkit } from './toys/toolkit.js';
 import { getMasteredSet, toggleMastered, speakEnglish } from './utils.js';
 
 const state = {
@@ -9,6 +10,8 @@ const state = {
   manifest: null,
   series: [],
   seriesMap: new Map(),
+  toolkit: null,
+  activeTool: 'dates',
   clusters: [],
   clusterMap: new Map(),
   ruMap: new Map(),
@@ -76,10 +79,11 @@ function updateTopStats() {
 }
 
 async function loadData() {
-  const [taxRes, manRes, serRes] = await Promise.all([
+  const [taxRes, manRes, serRes, tkRes] = await Promise.all([
     fetch('./content/taxonomy.json'),
     fetch('./content/manifest.json'),
     fetch('./content/series.json').catch(() => null),
+    fetch('./content/toolkit.json').catch(() => null),
   ]);
   if (!taxRes.ok || !manRes.ok) {
     throw new Error('Failed to load taxonomy.json or manifest.json');
@@ -90,6 +94,9 @@ async function loadData() {
     const serData = await serRes.json();
     state.series = serData.series || [];
     state.series.forEach((s) => state.seriesMap.set(s.id, s));
+  }
+  if (tkRes && tkRes.ok) {
+    state.toolkit = await tkRes.json();
   }
 
   state.taxonomy.domains.forEach((domain) => {
@@ -227,6 +234,7 @@ function renderPlayground(root) {
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
         <button class="btn-ghost" id="random-play-btn">${isEn ? '🎲 Play 1 Random (2 min)' : '🎲 随机玩 1 个（2 分钟）'}</button>
         <button class="btn-ghost" id="jump-series-btn">${isEn ? '📚 Curated Series →' : '📚 按精选系列刷 →'}</button>
+        <button class="btn-ghost" id="jump-toolkit-btn">${isEn ? '🧰 Language Toolkit →' : '🧰 基础工具箱 →'}</button>
         <button class="btn-ghost" id="jump-map-btn">${isEn ? 'Explore 5×25 RU Map →' : '探索 5×25 RU 地图 →'}</button>
         <button class="btn-primary" id="jump-all-btn">${isEn ? `All ${state.clusters.length} Clusters` : `查看全部 ${state.clusters.length} 个词簇`}</button>
       </div>
@@ -247,6 +255,7 @@ function renderPlayground(root) {
     }
   });
   root.querySelector('#jump-series-btn')?.addEventListener('click', () => navigate('series'));
+  root.querySelector('#jump-toolkit-btn')?.addEventListener('click', () => navigate('toolkit', 'dates'));
   root.querySelector('#jump-map-btn')?.addEventListener('click', () => navigate('map'));
   root.querySelector('#jump-all-btn')?.addEventListener('click', () => {
     state.filterRu = 'ALL';
@@ -841,6 +850,12 @@ function navigate(view, param = null) {
   } else if (view === 'series-detail' && param) {
     setActiveSeries(param);
     window.location.hash = `#/series/${param}`;
+  } else if (view === 'toolkit') {
+    setActiveSeries(null);
+    if (param && ['dates', 'numbers', 'irregular'].includes(param)) {
+      state.activeTool = param;
+    }
+    window.location.hash = `#/toolkit/${state.activeTool}`;
   } else if (view === 'map') {
     setActiveSeries(null);
     window.location.hash = '#/map';
@@ -888,6 +903,13 @@ function syncFromHash() {
     state.activeSeriesId = null;
     return;
   }
+  if (hash.startsWith('#/toolkit')) {
+    const sub = hash.replace('#/toolkit', '').replace(/^\//, '').trim();
+    state.view = 'toolkit';
+    state.activeSeriesId = null;
+    state.activeTool = ['dates', 'numbers', 'irregular'].includes(sub) ? sub : 'dates';
+    return;
+  }
   if (hash.startsWith('#/ru/')) {
     const ruSlug = hash.replace('#/ru/', '').trim();
     if (state.ruMap.has(ruSlug)) {
@@ -911,11 +933,13 @@ function updateChromeLanguage() {
   const isEn = state.langMode === 'en';
   const tPlay = document.getElementById('tab-playground');
   const tSeries = document.getElementById('tab-series');
+  const tToolkit = document.getElementById('tab-toolkit');
   const tMap = document.getElementById('tab-map');
   const tClusters = document.getElementById('tab-clusters');
   const search = document.getElementById('search-input');
   if (tPlay) tPlay.textContent = isEn ? 'Playground' : '交互玩具';
   if (tSeries) tSeries.textContent = isEn ? 'Series' : '精选系列';
+  if (tToolkit) tToolkit.textContent = isEn ? 'Toolkit' : '基础工具箱';
   if (tMap) tMap.textContent = isEn ? '5×25 RU Map' : '5×25 RU 地图';
   if (tClusters) tClusters.textContent = isEn ? 'All Clusters' : '全部词簇';
   if (search) search.placeholder = isEn ? 'Search words or RUs…' : '搜大词、小词或 RU…';
@@ -935,6 +959,11 @@ function render() {
   if (state.view === 'playground') renderPlayground(root);
   else if (state.view === 'series') renderSeriesList(root);
   else if (state.view === 'series-detail') renderSeriesDetail(root);
+  else if (state.view === 'toolkit') {
+    renderToolkit(root, state.toolkit, state.langMode, state.activeTool, (nextTool) => {
+      navigate('toolkit', nextTool);
+    });
+  }
   else if (state.view === 'map') renderRuMap(root);
   else if (state.view === 'clusters') renderClustersList(root);
   else if (state.view === 'cluster') renderClusterStudio(root);

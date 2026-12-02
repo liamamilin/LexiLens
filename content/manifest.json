@@ -3,6 +3,7 @@
   "total_clusters": 251,
   "total_rus": 25,
   "total_series": 6,
+  "total_irregular_verbs": 60,
   "clusters": [
     {
       "id": "ad",
