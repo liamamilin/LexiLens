@@ -3,7 +3,8 @@ import { renderDirectionCompass } from './toys/directionCompass.js';
 import { renderLogicSwitch } from './toys/logicSwitch.js';
 import { renderContextMixer } from './toys/contextMixer.js';
 import { renderToolkit } from './toys/toolkit.js';
-import { getMasteredSet, toggleMastered, markMastered, speakEnglish, getSpeechRate, toggleSpeechRate } from './utils.js';
+import { renderArena } from './toys/arena.js';
+import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, speakEnglish, getSpeechRate, toggleSpeechRate, burstConfetti } from './utils.js';
 
 const state = {
   taxonomy: null,
@@ -16,6 +17,11 @@ const state = {
   clusterMap: new Map(),
   ruMap: new Map(),
   mastered: getMasteredSet(),
+  starred: getStarredSet(),
+  onlyStarred: false,
+  clozeMode: false,
+  clozeSelectedWord: null,
+  clozeSolved: new Set(),
   autoSpeak: false,
   view: 'playground', // 'playground' | 'series' | 'series-detail' | 'map' | 'clusters' | 'cluster'
   activeClusterId: null,
@@ -206,6 +212,7 @@ function getToolkitMatches(query) {
 function getFilteredClusters() {
   const q = state.search.trim().toLowerCase();
   return state.clusters.filter((c) => {
+    if (state.onlyStarred && !state.starred.has(c.id)) return false;
     if (state.filterCategory !== 'ALL' && c.category !== state.filterCategory) return false;
     if (state.filterRu !== 'ALL') {
       const inRu = c.ru === state.filterRu || (c.related_rus || []).includes(state.filterRu);
@@ -251,6 +258,7 @@ function renderClusterCard(c) {
     .join(' / ');
 
   const isDone = state.mastered.has(c.id);
+  const isStar = state.starred.has(c.id);
 
   return `
     <article class="cluster-card" data-open-cluster="${c.id}">
@@ -258,6 +266,7 @@ function renderClusterCard(c) {
         <span class="badge badge-${c.category}">${c.category}</span>
         <div style="display:flex; gap:6px; align-items:center;">
           ${isDone ? `<span class="badge badge-done">✓ ${isEn ? 'Played' : '已玩懂'}</span>` : ''}
+          <button class="star-btn ${isStar ? 'active' : ''}" data-star-id="${c.id}" title="${isEn ? 'Star / Bookmark' : '收藏词簇'}">${isStar ? '★' : '☆'}</button>
           <span class="badge badge-stage">${isEn ? stage.en : stage.zh}</span>
         </div>
       </div>
@@ -313,7 +322,8 @@ function renderPlayground(root) {
     <div class="section-head">
       <h2>${isEn ? 'Featured 2-Minute Playgrounds' : '精选 2 分钟交互入口（四大类代表）'}</h2>
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        <button class="btn-ghost" id="random-play-btn">${isEn ? '🎲 Play 1 Random (2 min)' : '🎲 随机玩 1 个（2 分钟）'}</button>
+        <button class="btn-primary" id="jump-arena-btn">${isEn ? '⚡ 2-Min Quiz Arena' : '⚡ 2 分钟快刷竞技场'}</button>
+        <button class="btn-ghost" id="random-play-btn">${isEn ? '🎲 Play 1 Random' : '🎲 随机玩 1 个'}</button>
         <button class="btn-ghost" id="jump-series-btn">${isEn ? '📚 Curated Series →' : '📚 按精选系列刷 →'}</button>
         <button class="btn-ghost" id="jump-toolkit-btn">${isEn ? '🧰 Language Toolkit →' : '🧰 基础工具箱 →'}</button>
         <button class="btn-ghost" id="jump-map-btn">${isEn ? 'Explore 5×25 RU Map →' : '探索 5×25 RU 地图 →'}</button>
@@ -335,6 +345,7 @@ function renderPlayground(root) {
       navigate('cluster', pick.id);
     }
   });
+  root.querySelector('#jump-arena-btn')?.addEventListener('click', () => navigate('arena'));
   root.querySelector('#jump-series-btn')?.addEventListener('click', () => navigate('series'));
   root.querySelector('#jump-toolkit-btn')?.addEventListener('click', () => navigate('toolkit', 'dates'));
   root.querySelector('#jump-map-btn')?.addEventListener('click', () => navigate('map'));
@@ -547,6 +558,7 @@ function renderRuMap(root) {
                 </div>
                 <span class="ru-tile-en">${ru.slug}</span>
                 <span class="ru-tile-hint">${ru.hint}</span>
+                <div class="ru-mini-bar"><div class="ru-mini-bar-fill" style="width:${linked.length ? Math.round((doneCount / linked.length) * 100) : 0}%; background:${domain.accent};"></div></div>
               </button>
             `;
             })
@@ -592,11 +604,47 @@ function renderRuMap(root) {
     bindClusterOpeners(crossSec, null);
   }
 
-  root.querySelectorAll('[data-open-ru]').forEach((btn) => {
+  // Live cross-ring relationship hover highlight on 5x25 RU map
+  const relatedMap = new Map();
+  state.clusters.forEach((c) => {
+    if (c.ru && c.ru !== 'cross-ru') {
+      if (!relatedMap.has(c.ru)) relatedMap.set(c.ru, new Set());
+      (c.related_rus || []).forEach((r) => {
+        if (r !== c.ru && r !== 'cross-ru') {
+          relatedMap.get(c.ru).add(r);
+          if (!relatedMap.has(r)) relatedMap.set(r, new Set());
+          relatedMap.get(r).add(c.ru);
+        }
+      });
+    }
+  });
+  const ruTiles = [...root.querySelectorAll('[data-open-ru]')];
+  ruTiles.forEach((btn) => {
+    const slug = btn.dataset.openRu;
+    btn.addEventListener('mouseenter', () => {
+      const rels = relatedMap.get(slug) || new Set();
+      ruTiles.forEach((t) => {
+        const ts = t.dataset.openRu;
+        if (ts === slug) {
+          t.classList.remove('is-dimmed');
+        } else if (rels.has(ts)) {
+          t.classList.add('is-related');
+          t.classList.remove('is-dimmed');
+        } else {
+          t.classList.add('is-dimmed');
+          t.classList.remove('is-related');
+        }
+      });
+    });
+    btn.addEventListener('mouseleave', () => {
+      ruTiles.forEach((t) => {
+        t.classList.remove('is-related', 'is-dimmed');
+      });
+    });
     btn.addEventListener('click', () => {
-      state.filterRu = btn.dataset.openRu;
+      state.filterRu = slug;
       state.filterCategory = 'ALL';
-      navigate('clusters', btn.dataset.openRu);
+      navigate('clusters', slug);
     });
   });
 }
@@ -712,6 +760,9 @@ function renderClustersList(root) {
       `
         )
         .join('')}
+      <button class="filter-chip ${state.onlyStarred ? 'active' : ''}" id="toggle-starred-filter">
+        ★ ${isEn ? `Starred (${state.starred.size})` : `仅看收藏 (${state.starred.size})`}
+      </button>
       ${
         state.filterRu !== 'ALL'
           ? `<button class="filter-chip" id="clear-ru-filter">✕ ${isEn ? 'Show all RUs' : `查看全站词簇`}</button>`
@@ -734,6 +785,11 @@ function renderClustersList(root) {
     });
   });
 
+  root.querySelector('#toggle-starred-filter')?.addEventListener('click', () => {
+    state.onlyStarred = !state.onlyStarred;
+    render();
+  });
+
   const clearRuBtn = root.querySelector('#clear-ru-filter');
   if (clearRuBtn) {
     clearRuBtn.addEventListener('click', () => {
@@ -747,6 +803,7 @@ function renderClustersList(root) {
     resetBtn.addEventListener('click', () => {
       state.filterRu = 'ALL';
       state.filterCategory = 'ALL';
+      state.onlyStarred = false;
       state.search = '';
       document.getElementById('search-input').value = '';
       navigate('clusters');
@@ -821,6 +878,9 @@ function renderClusterStudio(root) {
         <button class="btn-ghost auto-speak-btn ${state.autoSpeak ? 'active' : ''}" id="toggle-autospeak-btn">
           ${state.autoSpeak ? (isEn ? '🔊 Auto-Speak: ON' : '🔊 切换即读：开') : (isEn ? '🔇 Auto-Speak: OFF' : '🔇 切换即读：关')}
         </button>
+        <button class="btn-ghost star-btn-lg ${state.starred.has(c.id) ? 'active' : ''}" id="toggle-star-btn">
+          ${state.starred.has(c.id) ? (isEn ? '★ Starred' : '★ 已收藏') : (isEn ? '☆ Star' : '☆ 收藏')}
+        </button>
         <button class="mastery-btn ${isMastered ? 'done' : ''}" id="toggle-mastery-btn">
           ${isMastered ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? 'Mark as Mastered' : '标记为已玩懂')}
         </button>
@@ -847,22 +907,54 @@ function renderClusterStudio(root) {
 
     <div class="section-head">
       <h2>${isEn ? `Micro Words under "${c.macro.word}"` : `挂靠在「${c.macro.word}」下的精准小词（${c.micros.length}）`}</h2>
-      <span class="section-sub">${isEn ? 'When to zoom in — and when not to' : '知道什么时候用，更要知道什么时候别乱用'}</span>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span class="section-sub">${isEn ? 'Keys: ←/→ toy · Space speak · M done · S star' : '快捷键：←/→ 切玩具 · Space 朗读 · M 打卡 · S 收藏'}</span>
+        <button class="btn-ghost ${state.clozeMode ? 'auto-speak-btn active' : ''}" id="toggle-cloze-btn">
+          ${state.clozeMode ? (isEn ? '🧠 Exit Cloze Drill' : '🧠 退出挖空自测') : (isEn ? '🧠 Cloze Active Recall' : '🧠 开启挖空自测')}
+        </button>
+      </div>
     </div>
+
+    ${
+      state.clozeMode
+        ? `
+      <div class="cloze-bank">
+        <span class="section-sub">${isEn ? 'Step 1: Pick a word pill, then click the matching blank below:' : '第 1 步：点选下面一个词胶囊，再点下方对应的例句空格填入：'}</span>
+        <div class="cloze-pills">
+          ${[...c.micros]
+            .sort((a, b) => a.word.localeCompare(b.word))
+            .map((m) => {
+              const solved = state.clozeSolved.has(m.word);
+              const selected = state.clozeSelectedWord === m.word;
+              return `<button class="cloze-pill ${solved ? 'solved' : ''} ${selected ? 'selected' : ''}" data-cloze-pick="${escAttr(m.word)}" ${solved ? 'disabled' : ''}>${solved ? '✓ ' : ''}${m.word}</button>`;
+            })
+            .join('')}
+        </div>
+      </div>
+    `
+        : ''
+    }
 
     <div class="micro-grid">
       ${c.micros
-        .map(
-          (m, idx) => `
-        <div class="micro-card">
+        .map((m, idx) => {
+          const isHidden = state.clozeMode && !state.clozeSolved.has(m.word);
+          const cleanW = m.word.replace(/\s*\(.*?\)/g, '').trim();
+          const escW = cleanW.replace(/[.*+?^${}()|[\]\]/g, '\$&');
+          const masked = isHidden
+            ? m.example.en.replace(new RegExp(`\b${escW}\w*`, 'i'), '________')
+            : m.example.en;
+          const displayEx = isHidden && masked === m.example.en ? `${m.example.en.replace(/\S+/, '________')}` : masked;
+          return `
+        <div class="micro-card ${state.clozeMode && !isHidden ? 'cloze-card-done' : ''}">
           <div class="micro-head">
             <div style="display:flex; align-items:center; gap:6px;">
-              <span class="micro-word">${m.word}</span>
-              <button class="speak-btn" data-speak="${escAttr(m.word)}" title="朗读">🔊</button>
+              <span class="micro-word">${isHidden ? '???' : m.word}</span>
+              ${isHidden ? '' : `<button class="speak-btn" data-speak="${escAttr(m.word)}" title="${isEn ? 'Speak' : '朗读'}">🔊</button>`}
             </div>
             <span class="badge badge-micro">L${m.level || 2} · ${m.tag || ''}</span>
           </div>
-          <div class="micro-meta">${m.phonetic || ''} ${isEn ? '' : `· ${m.zh}`}</div>
+          <div class="micro-meta">${isHidden ? (isEn ? 'Pick matching word from bank above' : '请从上方词胶囊选词填入') : `${m.phonetic || ''} ${isEn ? '' : `· ${m.zh}`}`}</div>
           <p style="margin:2px 0; font-size:14px;">${isEn ? m.en_gloss : m.zh_gloss}</p>
           ${
             !isEn && (m.when_to_use || m.when_awkward)
@@ -875,22 +967,31 @@ function renderClusterStudio(root) {
               : ''
           }
           <div class="micro-example">
-            <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap;">
-              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-                <span>${m.example.en}</span>
-                <button class="speak-btn" data-speak="${escAttr(m.example.en)}" title="朗读例句">🔊</button>
+            ${
+              isHidden
+                ? `
+              <button class="cloze-blank-btn" data-cloze-slot="${escAttr(m.word)}">${displayEx}</button>
+              ${isEn ? '' : `<div style="color:var(--ink-subtle); font-size:12.5px; margin-top:4px;">${m.example.zh}</div>`}
+            `
+                : `
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap;">
+                <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                  <span>${m.example.en}</span>
+                  <button class="speak-btn" data-speak="${escAttr(m.example.en)}" title="${isEn ? 'Speak example' : '朗读例句'}">🔊</button>
+                </div>
+                <button class="compare-toggle-btn" data-compare-idx="${idx}">${isEn ? 'vs Macro' : '🔄 对比大词'}</button>
               </div>
-              <button class="compare-toggle-btn" data-compare-idx="${idx}">${isEn ? 'vs Macro' : '🔄 对比大词'}</button>
-            </div>
-            ${isEn ? '' : `<div style="color:var(--ink-subtle); font-size:12.5px; margin-top:2px;">${m.example.zh}</div>`}
-            <div class="compare-macro-box" id="compare-box-${idx}" hidden>
-              <div><strong>${isEn ? 'Macro fallback' : '大词兜底说法'} (${c.macro.word}):</strong> ${c.macro.example.en}</div>
-              ${isEn ? '' : `<div style="color:var(--ink-subtle); margin-top:2px;">${c.macro.example.zh}</div>`}
-            </div>
+              ${isEn ? '' : `<div style="color:var(--ink-subtle); font-size:12.5px; margin-top:2px;">${m.example.zh}</div>`}
+              <div class="compare-macro-box" id="compare-box-${idx}" hidden>
+                <div><strong>${isEn ? 'Macro fallback' : '大词兜底说法'} (${c.macro.word}):</strong> ${c.macro.example.en}</div>
+                ${isEn ? '' : `<div style="color:var(--ink-subtle); margin-top:2px;">${c.macro.example.zh}</div>`}
+              </div>
+            `
+            }
           </div>
         </div>
-      `
-        )
+      `;
+        })
         .join('')}
     </div>
 
@@ -1004,10 +1105,53 @@ function renderClusterStudio(root) {
     const pick = list[Math.floor(Math.random() * list.length)];
     if (pick) navigate('cluster', pick.id);
   });
-  root.querySelector('#toggle-mastery-btn')?.addEventListener('click', () => {
+  root.querySelector('#toggle-star-btn')?.addEventListener('click', () => {
+    const nowStar = toggleStarred(c.id);
+    if (nowStar) state.starred.add(c.id);
+    else state.starred.delete(c.id);
+    renderClusterStudio(root);
+  });
+  root.querySelector('#toggle-cloze-btn')?.addEventListener('click', () => {
+    state.clozeMode = !state.clozeMode;
+    state.clozeSelectedWord = null;
+    state.clozeSolved = new Set();
+    renderClusterStudio(root);
+  });
+  root.querySelectorAll('[data-cloze-pick]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.clozeSelectedWord = btn.dataset.clozePick;
+      renderClusterStudio(root);
+    });
+  });
+  root.querySelectorAll('[data-cloze-slot]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (!state.clozeSelectedWord) {
+        btn.classList.add('shake');
+        setTimeout(() => btn.classList.remove('shake'), 350);
+        return;
+      }
+      const targetWord = btn.dataset.clozeSlot;
+      if (state.clozeSelectedWord === targetWord) {
+        state.clozeSolved.add(targetWord);
+        state.clozeSelectedWord = null;
+        const mObj = c.micros.find((x) => x.word === targetWord);
+        if (mObj?.example?.en) speakEnglish(mObj.example.en);
+        burstConfetti(btn);
+        renderClusterStudio(root);
+      } else {
+        btn.classList.add('shake');
+        setTimeout(() => btn.classList.remove('shake'), 350);
+      }
+    });
+  });
+  root.querySelector('#toggle-mastery-btn')?.addEventListener('click', (e) => {
     const nowDone = toggleMastered(c.id);
-    if (nowDone) state.mastered.add(c.id);
-    else state.mastered.delete(c.id);
+    if (nowDone) {
+      state.mastered.add(c.id);
+      burstConfetti(e.currentTarget);
+    } else {
+      state.mastered.delete(c.id);
+    }
     updateTopStats();
     renderClusterStudio(root);
   });
@@ -1029,9 +1173,22 @@ function renderClusterStudio(root) {
 }
 
 function bindClusterOpeners(root, seriesContextId = null) {
+  root.querySelectorAll('[data-star-id]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const id = btn.dataset.starId;
+      const nowStar = toggleStarred(id);
+      if (nowStar) state.starred.add(id);
+      else state.starred.delete(id);
+      render();
+    });
+  });
   root.querySelectorAll('[data-open-cluster]').forEach((el) => {
     el.addEventListener('click', () => {
       setActiveSeries(seriesContextId);
+      state.clozeMode = false;
+      state.clozeSelectedWord = null;
+      state.clozeSolved = new Set();
       state.activeClusterId = el.dataset.openCluster;
       navigate('cluster', state.activeClusterId);
     });
@@ -1049,6 +1206,9 @@ function navigate(view, param = null) {
   } else if (view === 'series-detail' && param) {
     setActiveSeries(param);
     window.location.hash = `#/series/${param}`;
+  } else if (view === 'arena') {
+    setActiveSeries(null);
+    window.location.hash = '#/arena';
   } else if (view === 'toolkit') {
     setActiveSeries(null);
     if (param && ['dates', 'numbers', 'units', 'colors', 'irregular'].includes(param)) {
@@ -1102,6 +1262,11 @@ function syncFromHash() {
     state.activeSeriesId = null;
     return;
   }
+  if (hash === '#/arena') {
+    state.view = 'arena';
+    state.activeSeriesId = null;
+    return;
+  }
   if (hash.startsWith('#/toolkit')) {
     const sub = hash.replace('#/toolkit', '').replace(/^\//, '').trim();
     state.view = 'toolkit';
@@ -1132,12 +1297,14 @@ function updateChromeLanguage() {
   const isEn = state.langMode === 'en';
   const tPlay = document.getElementById('tab-playground');
   const tSeries = document.getElementById('tab-series');
+  const tArena = document.getElementById('tab-arena');
   const tToolkit = document.getElementById('tab-toolkit');
   const tMap = document.getElementById('tab-map');
   const tClusters = document.getElementById('tab-clusters');
   const search = document.getElementById('search-input');
   if (tPlay) tPlay.textContent = isEn ? 'Playground' : '交互玩具';
   if (tSeries) tSeries.textContent = isEn ? 'Series' : '精选系列';
+  if (tArena) tArena.textContent = isEn ? '⚡ Arena' : '⚡ 竞技场';
   if (tToolkit) tToolkit.textContent = isEn ? 'Toolkit' : '基础工具箱';
   if (tMap) tMap.textContent = isEn ? '5×25 RU Map' : '5×25 RU 地图';
   if (tClusters) tClusters.textContent = isEn ? 'All Clusters' : '全部词簇';
@@ -1158,6 +1325,9 @@ function render() {
   if (state.view === 'playground') renderPlayground(root);
   else if (state.view === 'series') renderSeriesList(root);
   else if (state.view === 'series-detail') renderSeriesDetail(root);
+  else if (state.view === 'arena') {
+    renderArena(root, state, (cid) => navigate('cluster', cid));
+  }
   else if (state.view === 'toolkit') {
     renderToolkit(root, state.toolkit, state.langMode, state.activeTool, (nextTool) => {
       navigate('toolkit', nextTool);
@@ -1197,6 +1367,47 @@ function bindGlobalControls() {
   window.addEventListener('hashchange', () => {
     syncFromHash();
     render();
+  });
+
+  // Keyboard shortcuts inside Cluster Studio
+  window.addEventListener('keydown', (e) => {
+    const tag = (e.target?.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    if (state.view !== 'cluster') return;
+    const c = state.clusterMap.get(state.activeClusterId);
+    if (!c) return;
+    const key = e.key.toLowerCase();
+    if (key === 'm') {
+      document.getElementById('toggle-mastery-btn')?.click();
+    } else if (key === 's') {
+      document.getElementById('toggle-star-btn')?.click();
+    } else if (key === 'r') {
+      document.getElementById('toggle-rate-btn')?.click();
+    } else if (e.code === 'Space') {
+      e.preventDefault();
+      speakEnglish(c.macro?.example?.en || c.macro?.word);
+    } else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      const delta = e.key === 'ArrowRight' ? 1 : -1;
+      const toyRoot = document.getElementById('toy-mount');
+      if (!toyRoot) return;
+      const slider = toyRoot.querySelector('.zoom-slider');
+      if (slider) {
+        const nextVal = Math.min(Number(slider.max), Math.max(Number(slider.min), Number(slider.value) + delta));
+        slider.value = String(nextVal);
+        slider.dispatchEvent(new Event('input', { bubbles: true }));
+        return;
+      }
+      const btnGroups = ['.switch-btn', '.channel-btn'];
+      for (const sel of btnGroups) {
+        const btns = [...toyRoot.querySelectorAll(sel)];
+        if (btns.length > 1) {
+          const cur = btns.findIndex((b) => b.classList.contains('active'));
+          const next = (cur + delta + btns.length) % btns.length;
+          btns[next]?.click();
+          return;
+        }
+      }
+    }
   });
 }
 
