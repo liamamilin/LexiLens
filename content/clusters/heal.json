@@ -2,7 +2,10 @@
   "id": "heal",
   "category": "SD",
   "ru": "health",
-  "related_rus": ["body", "psychology"],
+  "related_rus": [
+    "body",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "heal",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Cool aloe gel soothed her sunburned shoulders within minutes.",
         "zh": "冰凉的芦荟胶几分钟内就舒缓了她晒伤的肩膀。"
-      }
+      },
+      "collocations": [
+        "soothe a sore throat",
+        "soothing music",
+        "soothe nerves"
+      ]
     },
     {
       "word": "relieve",
@@ -44,7 +52,12 @@
       "example": {
         "en": "A warm compress can relieve tension in tight neck muscles.",
         "zh": "热敷可以缓解紧绷颈部肌肉的压力。"
-      }
+      },
+      "collocations": [
+        "relieve pain",
+        "relieve stress",
+        "pain relief"
+      ]
     },
     {
       "word": "recover",
@@ -59,7 +72,12 @@
       "example": {
         "en": "It took her a full month to recover from the winter flu.",
         "zh": "她花了整整一个月才从冬季流感中完全恢复元气。"
-      }
+      },
+      "collocations": [
+        "recover quickly",
+        "full recovery",
+        "recover data"
+      ]
     },
     {
       "word": "cure",
@@ -74,13 +92,29 @@
       "example": {
         "en": "A seven-day course of antibiotics cured the infection completely.",
         "zh": "七天疗程的抗生素彻底根治了这次感染。"
-      }
+      },
+      "collocations": [
+        "cure an infection",
+        "prevention vs cure",
+        "no magic cure"
+      ]
     }
   ],
   "links": {
-    "RU": ["medicine", "illness", "injury", "pain"],
-    "SD": ["sick", "fit"],
-    "FW": ["health-prep", "med-time"],
+    "RU": [
+      "medicine",
+      "illness",
+      "injury",
+      "pain"
+    ],
+    "SD": [
+      "sick",
+      "fit"
+    ],
+    "FW": [
+      "health-prep",
+      "med-time"
+    ],
     "notes_zh": "英文医疗写作最讲究分寸：舒缓表面用 soothe，减轻症状用 relieve，人恢复元气用 recover，只有彻底拔除病根才敢用 cure。"
   },
   "toy": {
@@ -96,11 +130,56 @@
     "template_en": "The treatment was designed to {verb} the condition.",
     "template_zh": "这套方案旨在{zh_verb}当前状况。",
     "points": [
-      { "word": "soothe", "past": "soothe", "zh_verb": "温和舒缓表面不适", "x": 16, "y": 20, "tier": "micro", "note_zh": "轻柔镇静表层干痒、红肿或情绪，立竿见影但不治本。", "note_en": "Gentle surface calming without curing the root." },
-      { "word": "relieve", "past": "relieve", "zh_verb": "借助药物有效缓解痛感", "x": 28, "y": 78, "tier": "micro", "note_zh": "通过止痛药或理疗显著压低症状，让身体舒服下来。", "note_en": "Reduces pain or pressure measurably." },
-      { "word": "heal", "past": "heal", "zh_verb": "自然愈合修复（通用）", "x": 54, "y": 46, "tier": "macro", "note_zh": "原点大词：涵盖伤口长好与心理时间治愈。", "note_en": "Neutral macro anchor for mending and recovery." },
-      { "word": "recover", "past": "help recover", "zh_verb": "让人逐步恢复正常元气", "x": 80, "y": 28, "tier": "micro", "note_zh": "重在人体整体机能回到健康基线，需要时间和休息。", "note_en": "Gradual return to normal strength and health." },
-      { "word": "cure", "past": "cure", "zh_verb": "从根源上彻底治愈", "x": 92, "y": 88, "tier": "micro", "note_zh": "医学最高标准：病因被彻底清除，不再复发。", "note_en": "Complete medical eradication of the illness." }
+      {
+        "word": "soothe",
+        "past": "soothe",
+        "zh_verb": "温和舒缓表面不适",
+        "x": 16,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "轻柔镇静表层干痒、红肿或情绪，立竿见影但不治本。",
+        "note_en": "Gentle surface calming without curing the root."
+      },
+      {
+        "word": "relieve",
+        "past": "relieve",
+        "zh_verb": "借助药物有效缓解痛感",
+        "x": 28,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "通过止痛药或理疗显著压低症状，让身体舒服下来。",
+        "note_en": "Reduces pain or pressure measurably."
+      },
+      {
+        "word": "heal",
+        "past": "heal",
+        "zh_verb": "自然愈合修复（通用）",
+        "x": 54,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "原点大词：涵盖伤口长好与心理时间治愈。",
+        "note_en": "Neutral macro anchor for mending and recovery."
+      },
+      {
+        "word": "recover",
+        "past": "help recover",
+        "zh_verb": "让人逐步恢复正常元气",
+        "x": 80,
+        "y": 28,
+        "tier": "micro",
+        "note_zh": "重在人体整体机能回到健康基线，需要时间和休息。",
+        "note_en": "Gradual return to normal strength and health."
+      },
+      {
+        "word": "cure",
+        "past": "cure",
+        "zh_verb": "从根源上彻底治愈",
+        "x": 92,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "医学最高标准：病因被彻底清除，不再复发。",
+        "note_en": "Complete medical eradication of the illness."
+      }
     ]
   }
 }

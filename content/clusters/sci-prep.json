@@ -32,7 +32,12 @@
       "example": {
         "en": "In theory the battery charges in ten minutes, though in practice heat slows it down.",
         "zh": "理论上电池十分钟就能充满，不过实际使用中发热会让速度变慢。"
-      }
+      },
+      "collocations": [
+        "works in theory",
+        "harder in practice",
+        "put into practice"
+      ]
     },
     {
       "word": "under (conditions / pressure)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Water boils well below 100 °C under thin high-altitude air pressure.",
         "zh": "在稀薄的高海拔气压下，水远低于一百摄氏度就会沸腾。"
-      }
+      },
+      "collocations": [
+        "under normal conditions",
+        "calm under pressure",
+        "under review"
+      ]
     },
     {
       "word": "based on / via",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Based on satellite images captured via radar, the ice shelf thinned by two meters.",
         "zh": "基于雷达捕获的卫星图像，该冰架变薄了两米。"
-      }
+      },
+      "collocations": [
+        "based on evidence",
+        "tested via trials",
+        "based on a true story"
+      ]
     }
   ],
   "links": {

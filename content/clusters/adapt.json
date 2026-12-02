@@ -2,7 +2,10 @@
   "id": "adapt",
   "category": "SD",
   "ru": "life",
-  "related_rus": ["climate", "environment"],
+  "related_rus": [
+    "climate",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "adapt",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Arctic terns migrate from pole to pole every year.",
         "zh": "北极燕鸥每年都会在南北极之间长途迁徙。"
-      }
+      },
+      "collocations": [
+        "migrate south",
+        "seasonal migration",
+        "migrate data"
+      ]
     },
     {
       "word": "hibernate",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Groundhogs hibernate underground until warmer March soil wakes them.",
         "zh": "土拨鼠在地下冬眠，直到三月暖和起来的泥土唤醒它们。"
-      }
+      },
+      "collocations": [
+        "hibernate for winter",
+        "bears hibernate",
+        "hibernation mode"
+      ]
     },
     {
       "word": "camouflage",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Snowshoe hares turn pure white in winter to camouflage against snowdrifts.",
         "zh": "雪鞋兔一到冬天就会换成纯白毛色，在雪堆里完美伪装隐身。"
-      }
+      },
+      "collocations": [
+        "natural camouflage",
+        "blend in with camouflage",
+        "camouflage pattern"
+      ]
     },
     {
       "word": "perish",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Without enough autumn berries, weak cubs can perish during deep freezes.",
         "zh": "如果秋天没有吃到足够的浆果，体弱的幼崽可能在严寒中夭折。"
-      }
+      },
+      "collocations": [
+        "perish in the storm",
+        "perishable goods",
+        "adapt or perish"
+      ]
     }
   ],
   "links": {
-    "RU": ["animal", "bird", "tree"],
-    "SD": ["hunt", "breed"],
-    "FW": ["life-prep", "life-where"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "animal",
+      "bird",
+      "tree"
+    ],
+    "SD": [
+      "hunt",
+      "breed"
+    ],
+    "FW": [
+      "life-prep",
+      "life-where"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "严冬生存的五种结局：扛不住叫 perish，原地低功耗待机叫 hibernate，换保护色硬扛叫 camouflage，灵活调整叫 adapt，千里南飞叫 migrate。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "When harsh winter freezes the northern marsh, small creatures either {verb}.",
     "template_zh": "当严冬冰封北方沼泽时，小生物们要么{zh_verb}。",
     "points": [
-      { "word": "perish", "past": "perish", "zh_verb": "因熬不过严寒而消亡", "x": 14, "y": 78, "tier": "micro", "note_zh": "适应失败的沉重结局：未能挺过极端环境。", "note_en": "Fails to survive harsh conditions." },
-      { "word": "hibernate", "past": "hibernate", "zh_verb": "钻进洞穴原地冬眠", "x": 28, "y": 16, "tier": "micro", "note_zh": "主动关机降耗：原地不动睡过冬天。", "note_en": "Sleeps through winter in place at minimal energy." },
-      { "word": "adapt", "past": "adapt", "zh_verb": "慢慢适应变化（通用）", "x": 62, "y": 46, "tier": "macro", "note_zh": "通用大词：涵盖生理与行为各种调整。", "note_en": "Universal anchor for adjusting to new conditions." },
-      { "word": "camouflage", "past": "camouflage", "zh_verb": "换上白色保护色隐身", "x": 78, "y": 24, "tier": "micro", "note_zh": "留在原地但改变外表，融入冰雪背景。", "note_en": "Stays local while matching the winter background." },
-      { "word": "migrate", "past": "migrate", "zh_verb": "成群结队向南长途迁徙", "x": 92, "y": 88, "tier": "micro", "note_zh": "最高机动性：用空间换春天。", "note_en": "Travels thousands of miles to warmer habitats." }
+      {
+        "word": "perish",
+        "past": "perish",
+        "zh_verb": "因熬不过严寒而消亡",
+        "x": 14,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "适应失败的沉重结局：未能挺过极端环境。",
+        "note_en": "Fails to survive harsh conditions."
+      },
+      {
+        "word": "hibernate",
+        "past": "hibernate",
+        "zh_verb": "钻进洞穴原地冬眠",
+        "x": 28,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "主动关机降耗：原地不动睡过冬天。",
+        "note_en": "Sleeps through winter in place at minimal energy."
+      },
+      {
+        "word": "adapt",
+        "past": "adapt",
+        "zh_verb": "慢慢适应变化（通用）",
+        "x": 62,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "通用大词：涵盖生理与行为各种调整。",
+        "note_en": "Universal anchor for adjusting to new conditions."
+      },
+      {
+        "word": "camouflage",
+        "past": "camouflage",
+        "zh_verb": "换上白色保护色隐身",
+        "x": 78,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "留在原地但改变外表，融入冰雪背景。",
+        "note_en": "Stays local while matching the winter background."
+      },
+      {
+        "word": "migrate",
+        "past": "migrate",
+        "zh_verb": "成群结队向南长途迁徙",
+        "x": 92,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "最高机动性：用空间换春天。",
+        "note_en": "Travels thousands of miles to warmer habitats."
+      }
     ]
   }
 }

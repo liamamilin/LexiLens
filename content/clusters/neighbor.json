@@ -32,7 +32,12 @@
       "example": {
         "en": "Local residents voted to turn the empty lot into a pocket park.",
         "zh": "当地居民投票决定把那块空地改造成口袋公园。"
-      }
+      },
+      "collocations": [
+        "local resident",
+        "permanent resident",
+        "medical resident"
+      ]
     },
     {
       "word": "citizen",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Informed citizens are the backbone of any healthy city.",
         "zh": "了解公共事务的市民是任何健康城市的脊梁。"
-      }
+      },
+      "collocations": [
+        "senior citizen",
+        "digital citizen",
+        "fellow citizens"
+      ]
     },
     {
       "word": "stranger",
@@ -62,7 +72,12 @@
       "example": {
         "en": "A kind stranger handed me an umbrella at the bus stop.",
         "zh": "一位好心的陌生人在公交站递给了我一把伞。"
-      }
+      },
+      "collocations": [
+        "complete stranger",
+        "kindness of strangers",
+        "no stranger to"
+      ]
     }
   ],
   "links": {

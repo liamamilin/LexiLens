@@ -32,7 +32,12 @@
       "example": {
         "en": "Giant pandas live far longer in protected reserves than in fragmented woods.",
         "zh": "大熊猫在受保护的保护区里比在破碎林地里活得长久得多。"
-      }
+      },
+      "collocations": [
+        "thrive in the wild",
+        "deep in the forest",
+        "breathe under water"
+      ]
     },
     {
       "word": "on (land / a branch / the reef)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Two kingfishers perched quietly on an overhanging willow branch.",
         "zh": "两只翠鸟安静地停在垂向水面的柳枝上。"
-      }
+      },
+      "collocations": [
+        "walk on land",
+        "perch on a branch",
+        "coral on the reef"
+      ]
     },
     {
       "word": "under / among",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Salamanders stay cool under damp logs, while fireflies blink among tall ferns.",
         "zh": "蝾螈躲在潮湿的枯木下乘凉，而萤火虫在茂密的蕨类丛中闪烁。"
-      }
+      },
+      "collocations": [
+        "among the pines",
+        "under the canopy",
+        "hidden among leaves"
+      ]
     }
   ],
   "links": {

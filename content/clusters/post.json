@@ -32,7 +32,12 @@
       "example": {
         "en": "The photo is great, and the witty caption makes it even better.",
         "zh": "照片很棒，机智的配文更是点睛之笔。"
-      }
+      },
+      "collocations": [
+        "write a caption",
+        "closed captions",
+        "photo caption"
+      ]
     },
     {
       "word": "thread",
@@ -47,7 +52,12 @@
       "example": {
         "en": "He broke down the entire policy change in a ten-part thread.",
         "zh": "他用一条十连发的串推把整个政策变动拆解得清清楚楚。"
-      }
+      },
+      "collocations": [
+        "long thread",
+        "lose the thread",
+        "email thread"
+      ]
     },
     {
       "word": "newsletter",
@@ -62,7 +72,12 @@
       "example": {
         "en": "I read her Sunday newsletter with my morning coffee every week.",
         "zh": "我每周都会配着早咖啡读她的周日订阅通讯。"
-      }
+      },
+      "collocations": [
+        "weekly newsletter",
+        "subscribe to a newsletter",
+        "launch a newsletter"
+      ]
     }
   ],
   "links": {

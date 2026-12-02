@@ -32,7 +32,12 @@
       "example": {
         "en": "Coastal wetlands absorb storm surges far better than concrete seawalls.",
         "zh": "滨海湿地吸收风暴潮冲击的能力远胜过水泥海堤。"
-      }
+      },
+      "collocations": [
+        "coastal wetland",
+        "protect wetlands",
+        "wetland habitat"
+      ]
     },
     {
       "word": "ecosystem",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Removing top predators can throw an entire forest ecosystem out of balance.",
         "zh": "移除顶级捕食者可能会让整片森林生态系统失去平衡。"
-      }
+      },
+      "collocations": [
+        "fragile ecosystem",
+        "tech ecosystem",
+        "balanced ecosystem"
+      ]
     },
     {
       "word": "biosphere",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Oceans and forests work together to keep Earth's biosphere breathable.",
         "zh": "海洋与森林共同协作，维持着地球生物圈的可呼吸环境。"
-      }
+      },
+      "collocations": [
+        "Earth's biosphere",
+        "biosphere reserve",
+        "entire biosphere"
+      ]
     }
   ],
   "links": {

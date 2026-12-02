@@ -2,7 +2,11 @@
   "id": "meaning",
   "category": "RU",
   "ru": "values",
-  "related_rus": ["mind", "psychology", "history"],
+  "related_rus": [
+    "mind",
+    "psychology",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "meaning",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Never measure your self-worth solely by weekly metrics.",
         "zh": "永远不要只用每周的数据指标来衡量自己的价值。"
-      }
+      },
+      "collocations": [
+        "well worth it",
+        "net worth",
+        "for what it's worth"
+      ]
     },
     {
       "word": "purpose",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Teaching gave her daily routine a clear sense of purpose.",
         "zh": "教书让她每天的日常有了清晰的目标感。"
-      }
+      },
+      "collocations": [
+        "sense of purpose",
+        "on purpose",
+        "serve a purpose"
+      ]
     },
     {
       "word": "significance",
@@ -59,7 +73,12 @@
       "example": {
         "en": "They only grasped the significance of the archive years later.",
         "zh": "他们直到多年后才真正理解那批档案的深远意义。"
-      }
+      },
+      "collocations": [
+        "cultural significance",
+        "statistical significance",
+        "deep significance"
+      ]
     },
     {
       "word": "fulfillment",
@@ -74,14 +93,30 @@
       "example": {
         "en": "Crafting something useful brings a quiet fulfillment that applause cannot match.",
         "zh": "做出真正有用的东西会带来一种掌声无法替代的沉静满足。"
-      }
+      },
+      "collocations": [
+        "personal fulfillment",
+        "order fulfillment",
+        "creative fulfillment"
+      ]
     }
   ],
   "links": {
-    "RU": ["belief", "ethics"],
-    "SD": ["choose", "judge"],
-    "FW": ["values-prep", "moral-adj"],
-    "Others": ["walk-the-talk"],
+    "RU": [
+      "belief",
+      "ethics"
+    ],
+    "SD": [
+      "choose",
+      "judge"
+    ],
+    "FW": [
+      "values-prep",
+      "moral-adj"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "意义的不同维度：meaning（通用意义）→ worth（内在分量）→ purpose（向前的使命感）→ fulfillment（活出价值后的深层充实）。"
   },
   "toy": {

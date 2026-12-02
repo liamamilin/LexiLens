@@ -32,7 +32,12 @@
       "example": {
         "en": "Three local foundations teamed up to fund the community clinic.",
         "zh": "三家当地基金会联合出资资助了这家社区诊所。"
-      }
+      },
+      "collocations": [
+        "seed fund",
+        "emergency fund",
+        "fund a project"
+      ]
     },
     {
       "word": "diversify",
@@ -47,7 +52,12 @@
       "example": {
         "en": "A balanced portfolio diversifies across stocks, bonds, and cash.",
         "zh": "均衡的投资组合会把资金分散配置在股票、债券和现金中。"
-      }
+      },
+      "collocations": [
+        "diversify your portfolio",
+        "diversify income",
+        "well-diversified"
+      ]
     },
     {
       "word": "hedge",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Airlines often hedge fuel costs months ahead to stabilize ticket pricing.",
         "zh": "航空公司常会提前数月对冲燃油成本，以稳定票价。"
-      }
+      },
+      "collocations": [
+        "hedge your bets",
+        "inflation hedge",
+        "hedge against risk"
+      ]
     },
     {
       "word": "speculate",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Never speculate with emergency cash you might need next month.",
         "zh": "千万别拿你下个月可能要用的应急现金去短线投机。"
-      }
+      },
+      "collocations": [
+        "wild speculation",
+        "speculate on crypto",
+        "purely speculative"
+      ]
     }
   ],
   "links": {

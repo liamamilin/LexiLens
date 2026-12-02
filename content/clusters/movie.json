@@ -32,7 +32,12 @@
       "example": {
         "en": "The quiet train station scene says more than any dialogue.",
         "zh": "那场安静的火车站戏份胜过千言万语。"
-      }
+      },
+      "collocations": [
+        "opening scene",
+        "behind the scenes",
+        "make a scene"
+      ]
     },
     {
       "word": "plot",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The visuals were stunning, though the plot felt predictable.",
         "zh": "画面惊艳，不过剧情走向有点好猜。"
-      }
+      },
+      "collocations": [
+        "plot twist",
+        "thin plot",
+        "lose the plot"
+      ]
     },
     {
       "word": "sequel",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Rarely does a sequel match the freshness of the original.",
         "zh": "续集很少能保留原作那种惊艳的新鲜感。"
-      }
+      },
+      "collocations": [
+        "worthy sequel",
+        "box-office sequel",
+        "spiritual sequel"
+      ]
     },
     {
       "word": "cinema",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Slow-paced framing turns ordinary streets into unforgettable cinema.",
         "zh": "克制的长镜头把普通街道拍成了令人难忘的电影艺术。"
-      }
+      },
+      "collocations": [
+        "independent cinema",
+        "classic cinema",
+        "night at the cinema"
+      ]
     }
   ],
   "links": {

@@ -32,7 +32,12 @@
       "example": {
         "en": "A ripe peach should smell fragrant at the stem and give slightly when pressed.",
         "zh": "熟透的桃子果蒂处应该有清香，轻按微软。"
-      }
+      },
+      "collocations": [
+        "ripe tomatoes",
+        "perfectly ripe",
+        "pick when ripe"
+      ]
     },
     {
       "word": "organic",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Local organic growers use compost and ladybugs instead of chemical sprays.",
         "zh": "当地有机种植户用堆肥和瓢虫代替化学喷剂。"
-      }
+      },
+      "collocations": [
+        "organic produce",
+        "certified organic",
+        "organic farming"
+      ]
     },
     {
       "word": "stale",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Don't throw away stale sourdough — slice it up for crunchy garlic croutons.",
         "zh": "放干了的酸面包别扔——切片烤成香脆蒜香面包丁正合适。"
-      }
+      },
+      "collocations": [
+        "stale bread",
+        "taste stale",
+        "gone stale"
+      ]
     }
   ],
   "links": {

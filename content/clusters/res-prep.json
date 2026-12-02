@@ -32,7 +32,12 @@
       "example": {
         "en": "These running shoes feature soles made partly from recycled ocean rubber.",
         "zh": "这双跑鞋的鞋底部分由回收海洋橡胶制成。"
-      }
+      },
+      "collocations": [
+        "made from recycled glass",
+        "derived from plants",
+        "learn from"
+      ]
     },
     {
       "word": "powered by",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Every ferry in the fjord is now powered by quiet lithium batteries.",
         "zh": "峡湾里的每一艘渡轮如今都由安静的锂电池驱动。"
-      }
+      },
+      "collocations": [
+        "powered by solar",
+        "powered by curiosity",
+        "battery-powered"
+      ]
     },
     {
       "word": "off / out of",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Don't drive past the last desert station if you're nearly out of fuel.",
         "zh": "如果快没油了，千万别错过沙漠里最后一个加油站。"
-      }
+      },
+      "collocations": [
+        "run out of battery",
+        "live off the grid",
+        "made out of oak"
+      ]
     }
   ],
   "links": {

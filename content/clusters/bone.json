@@ -31,7 +31,12 @@
       "example": {
         "en": "Good chair support keeps your spine aligned during long coding sessions.",
         "zh": "好的座椅支撑能在长时间写代码时让脊柱保持笔直。"
-      }
+      },
+      "collocations": [
+        "chills down my spine",
+        "straighten your spine",
+        "book spine"
+      ]
     },
     {
       "word": "rib",
@@ -46,7 +51,12 @@
       "example": {
         "en": "He bruised a rib after sliding on the wet basketball court.",
         "zh": "他在湿滑的篮球场上滑倒后撞伤了一根肋骨。"
-      }
+      },
+      "collocations": [
+        "spare ribs",
+        "crack a rib",
+        "rib cage"
+      ]
     },
     {
       "word": "vertebra",
@@ -61,7 +71,12 @@
       "example": {
         "en": "Roll back up slowly, stacking one vertebra at a time.",
         "zh": "慢慢卷身坐直，像叠积木一样一节一节把椎骨立起来。"
-      }
+      },
+      "collocations": [
+        "cervical vertebra",
+        "lumbar vertebrae",
+        "slipped disc"
+      ]
     }
   ],
   "links": {

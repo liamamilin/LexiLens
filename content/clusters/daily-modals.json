@@ -1,0 +1,207 @@
+{
+  "id": "daily-modals",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "relationships"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "must / should / might",
+    "phonetic": "/mʌst / ʃʊd / maɪt/",
+    "zh": "必须 / 应该 / 可能（大词 · 日常情态锚点）",
+    "en_gloss": "Everyday modal verbs that tune obligation, friendly advice, and speculation without sounding bossy.",
+    "zh_gloss": "日常沟通里情态动词决定语气软硬：个人强烈想做（must）、客观不得不做（have to）、真心劝你最好（had better）、以及留有余地的猜测（might）。",
+    "example": {
+      "en": "You don't have to rush, though you might want to bring an umbrella just in case.",
+      "zh": "你不用急着赶，不过最好还是带把伞以防万一。"
+    }
+  },
+  "micros": [
+    {
+      "word": "have to",
+      "phonetic": "/hæv tuː/",
+      "level": 1,
+      "zh": "不得不 / 得（客观规定或现实需要）",
+      "tag": "日常最高频 · 否定为 don't have to",
+      "en_gloss": "External necessity or rule; crucially, 'don't have to' means 'no need', NOT 'forbidden'.",
+      "zh_gloss": "日常口语里比 must 更常用；特别注意否定式 don't have to 意思是“不必/不用”，不是“禁止”！",
+      "collocations": [
+        "have to leave early",
+        "don't have to worry",
+        "had to reschedule"
+      ],
+      "when_to_use": "解释因为开会、赶车、规定而不得不做某事，或安慰对方“不用麻烦”。",
+      "when_awkward": "把“禁止抽烟”说成 You don't have to smoke（应改为 must not / can't）。",
+      "example": {
+        "en": "You don't have to print the ticket — the QR code on your phone works fine.",
+        "zh": "你不用把票打印出来——直接扫手机二维码就行。"
+      }
+    },
+    {
+      "word": "should",
+      "phonetic": "/ʃʊd/",
+      "level": 1,
+      "zh": "应该 / 按理说（建议与合理预期）",
+      "tag": "温和建议 · 比 must 礼貌得多",
+      "en_gloss": "Friendly recommendation or reasonable expectation ('ought to').",
+      "zh_gloss": "给朋友提建议、分享好餐厅（You should totally try their ramen!）以及推测“按理说应该到了”。",
+      "collocations": [
+        "should be fine",
+        "should try",
+        "shouldn't take long"
+      ],
+      "when_to_use": "安利好东西、给温和建议、估算大概所需时间。",
+      "when_awkward": "面对必须强制执行的消防禁令时，用 should 会显得太软。",
+      "example": {
+        "en": "The package should arrive by Thursday afternoon.",
+        "zh": "包裹按理说周四下午前应该能到。"
+      }
+    },
+    {
+      "word": "had better",
+      "phonetic": "/hæd ˈbetər/",
+      "level": 2,
+      "zh": "最好还是……（否则会吃亏）",
+      "tag": "带后果预警 · 口语缩略为 'd better",
+      "en_gloss": "Stronger than 'should' — warns that ignoring the advice could lead to a concrete problem.",
+      "zh_gloss": "不是普通“最好”，而是隐含“不照做可能会出岔子”（We'd better leave now 再不走就堵车了）；一般只用于平级或自言自语，少对上司说。",
+      "collocations": [
+        "we'd better hurry",
+        "you'd better check",
+        "had better not"
+      ],
+      "when_to_use": "赶车提醒、天气突变提醒带伞、临近截止提醒检查。",
+      "when_awkward": "对老板或客户说 You'd better approve this today 会像在威胁对方。",
+      "example": {
+        "en": "We'd better head to the station now if we want seats together.",
+        "zh": "如果想坐在一起，咱们最好现在就去车站。"
+      }
+    },
+    {
+      "word": "might",
+      "phonetic": "/maɪt/",
+      "level": 1,
+      "zh": "也许 / 没准儿（留余地的推测与委婉建议）",
+      "tag": "低确定性 · 也作礼貌提醒",
+      "en_gloss": "Expresses modest possibility (~30–40%) or softens a suggestion ('you might want to...').",
+      "zh_gloss": "既能表示“今晚可能会下雨”，还能构成外企超好用的委婉提醒句型：You might want to double-check that figure（你也许想再核对一下那个数字）。",
+      "collocations": [
+        "might want to",
+        "might as well",
+        "might rain later"
+      ],
+      "when_to_use": "不打保票的猜测、高情商提醒同事检查细节。",
+      "when_awkward": "明知 100% 确定会发生的事还说 It might happen 会显得底气不足。",
+      "example": {
+        "en": "You might want to save a local copy before running the update.",
+        "zh": "运行更新前，你或许先在本地存个备份会比较稳妥。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "rule",
+      "meeting"
+    ],
+    "SD": [
+      "diplomatic-work",
+      "decide"
+    ],
+    "FW": [
+      "gov-modal",
+      "if"
+    ],
+    "Others": [
+      "honest-hedging"
+    ],
+    "notes_zh": "日常情态四档温度：客观需要/不必用 have to / don't have to，温和安利用 should，带后果提醒用 had better，委婉留余地用 might。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种日常与职场建议场景，感受从“不必强求”到“不走就来不及”的情态语气梯度。",
+    "prompt_en": "Switch modal verbs to tune advice from gentle options to urgent nudges.",
+    "base_intent_zh": "核心意图：用情态动词拿捏义务、建议与提醒的语气分寸",
+    "base_intent_en": "Core Intent: Tuning obligation, advice, and possibility gracefully",
+    "meters": [
+      {
+        "id": "urgency",
+        "label_zh": "紧迫强制度",
+        "label_en": "Urgency"
+      },
+      {
+        "id": "warmth",
+        "label_zh": "委婉友好度",
+        "label_en": "Warmth"
+      }
+    ],
+    "channels": [
+      {
+        "id": "donthaveto",
+        "label_zh": "松绑 · 完全不必",
+        "label_en": "No Need",
+        "icon": "🌿",
+        "word": "don't have to",
+        "register": "Reassuring · 贴心减压",
+        "meters": {
+          "urgency": 10,
+          "warmth": 94
+        },
+        "reply_en": "You don't have to stay on the call if your part is done — feel free to drop off!",
+        "reply_zh": "如果负责的部分过完了，你完全不必一直挂在会上——随时可以下线！",
+        "note_zh": "解除心理压力的万能句，注意绝不是“禁止”。",
+        "note_en": "Removes pressure cleanly — means 'optional', not 'forbidden'."
+      },
+      {
+        "id": "might",
+        "label_zh": "委婉 · 顺口提醒",
+        "label_en": "Gentle Nudge",
+        "icon": "💡",
+        "word": "might",
+        "register": "Tactful · 高情商建议",
+        "meters": {
+          "urgency": 38,
+          "warmth": 92
+        },
+        "reply_en": "You might want to check the contrast on dark backgrounds before sharing.",
+        "reply_zh": "发出去前，你也许可以顺便看一眼深色背景下的对比度。",
+        "note_zh": "You might want to... 是跨国协作里最受好评的提醒句型。",
+        "note_en": "'You might want to...' gives helpful feedback without sounding bossy."
+      },
+      {
+        "id": "should",
+        "label_zh": "建议 · 真心推荐",
+        "label_en": "Solid Advice",
+        "icon": "👍",
+        "word": "should",
+        "register": "Helpful · 合理建议",
+        "meters": {
+          "urgency": 62,
+          "warmth": 86
+        },
+        "reply_en": "You should definitely book the window seat on the morning train.",
+        "reply_zh": "坐早班火车你真的应该订个靠窗座。",
+        "note_zh": "热情推荐或理性预期都用 should。",
+        "note_en": "Natural for enthusiastic tips and reasonable expectations."
+      },
+      {
+        "id": "hadbetter",
+        "label_zh": "预警 · 再不走就晚了",
+        "label_en": "Urgent Warning",
+        "icon": "⏰",
+        "word": "had better",
+        "register": "Urgent · 后果提示",
+        "meters": {
+          "urgency": 90,
+          "warmth": 64
+        },
+        "reply_en": "We'd better leave now, or we'll hit rush-hour traffic on the bridge.",
+        "reply_zh": "咱们最好现在就出发，不然在桥上就要撞上晚高峰堵车了。",
+        "note_zh": "隐含“不照做就会有麻烦”，适合平级提醒。",
+        "note_en": "Carries an implicit 'or else' warning — best among peers."
+      }
+    ]
+  }
+}

@@ -32,7 +32,12 @@
       "example": {
         "en": "Hang the wet towels in the sun so they dry before evening.",
         "zh": "把湿毛巾挂在太阳底下，傍晚前就能晒干。"
-      }
+      },
+      "collocations": [
+        "sit in the shade",
+        "walk in the rain",
+        "dry in the sun"
+      ]
     },
     {
       "word": "below (freezing / zero)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Wrap outdoor faucets whenever overnight lows dip below freezing.",
         "zh": "只要夜间最低温跌破冰点，就把室外水龙头包好防冻。"
-      }
+      },
+      "collocations": [
+        "drop below freezing",
+        "ten below zero",
+        "below average"
+      ]
     },
     {
       "word": "under / above",
@@ -62,7 +72,12 @@
       "example": {
         "en": "We ate lunch under clear blue skies once temperatures rose above fifteen degrees.",
         "zh": "气温升到十五度以上后，我们在晴朗蓝天下吃了午饭。"
-      }
+      },
+      "collocations": [
+        "above sea level",
+        "under sunny skies",
+        "above 30°C"
+      ]
     }
   ],
   "links": {

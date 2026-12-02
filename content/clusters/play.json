@@ -32,7 +32,12 @@
       "example": {
         "en": "The quartet rehearsed for four hours before the doors opened.",
         "zh": "观众入场前，四重奏乐团排练了整整四个小时。"
-      }
+      },
+      "collocations": [
+        "rehearse a speech",
+        "dress rehearsal",
+        "well-rehearsed"
+      ]
     },
     {
       "word": "perform",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The band will perform three new songs during tonight's set.",
         "zh": "乐队今晚的演出曲目里会现场表演三首新歌。"
-      }
+      },
+      "collocations": [
+        "perform live",
+        "high-performing",
+        "perform well"
+      ]
     },
     {
       "word": "star in",
@@ -62,7 +72,12 @@
       "example": {
         "en": "She is set to star in an adaptation of the classic novel.",
         "zh": "她确定将在那部经典小说的改编电影中领衔主演。"
-      }
+      },
+      "collocations": [
+        "star in a film",
+        "starring role",
+        "rising star"
+      ]
     }
   ],
   "links": {

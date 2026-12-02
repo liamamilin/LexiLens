@@ -32,7 +32,12 @@
       "example": {
         "en": "Flag that server bug during tomorrow's morning standup.",
         "zh": "明天早上的站会记得把那个服务器漏洞提出来。"
-      }
+      },
+      "collocations": [
+        "daily standup",
+        "15-minute standup",
+        "quick standup sync"
+      ]
     },
     {
       "word": "brainstorm",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Let's book a whiteboard room for a thirty-minute brainstorm.",
         "zh": "我们订个带白板的会议室，开三十分钟头脑风暴吧。"
-      }
+      },
+      "collocations": [
+        "brainstorm ideas",
+        "group brainstorm",
+        "brainstorming session"
+      ]
     },
     {
       "word": "workshop",
@@ -62,7 +72,12 @@
       "example": {
         "en": "By the end of the workshop, every team had a working prototype.",
         "zh": "工作坊结束时，每个小组都做出了可运行的原型。"
-      }
+      },
+      "collocations": [
+        "hands-on workshop",
+        "design workshop",
+        "run a workshop"
+      ]
     },
     {
       "word": "summit",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Founders from forty cities gathered for the clean-tech summit.",
         "zh": "来自四十座城市的创始人齐聚这场清洁科技峰会。"
-      }
+      },
+      "collocations": [
+        "climate summit",
+        "annual summit",
+        "reach the summit"
+      ]
     }
   ],
   "links": {

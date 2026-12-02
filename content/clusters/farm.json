@@ -2,7 +2,10 @@
   "id": "farm",
   "category": "RU",
   "ru": "agriculture",
-  "related_rus": ["daily-life", "economy"],
+  "related_rus": [
+    "daily-life",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "farm",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Every October, families visit the hillside apple orchard to pick Honeycrisps.",
         "zh": "每年十月，家家户户都会去山坡苹果园采摘脆苹果。"
-      }
+      },
+      "collocations": [
+        "apple orchard",
+        "fruit orchard",
+        "autumn orchard"
+      ]
     },
     {
       "word": "vineyard",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Morning mist drifted slowly across the terraced vineyard.",
         "zh": "晨雾缓缓飘过层层梯田般的葡萄园。"
-      }
+      },
+      "collocations": [
+        "hillside vineyard",
+        "tour a vineyard",
+        "local vineyard"
+      ]
     },
     {
       "word": "ranch",
@@ -59,7 +72,12 @@
       "example": {
         "en": "His grandparents ran a cattle ranch in eastern Montana for forty years.",
         "zh": "他的祖父母在蒙大拿州东部经营了一座养牛牧场四十年。"
-      }
+      },
+      "collocations": [
+        "cattle ranch",
+        "dude ranch",
+        "ranch dressing"
+      ]
     },
     {
       "word": "greenhouse",
@@ -74,14 +92,31 @@
       "example": {
         "en": "The heated greenhouse keeps fresh basil growing even during January snow.",
         "zh": "即便在一月大雪天里，恒温温室也能让新鲜罗勒继续生长。"
-      }
+      },
+      "collocations": [
+        "glass greenhouse",
+        "greenhouse gases",
+        "grow in a greenhouse"
+      ]
     }
   ],
   "links": {
-    "RU": ["plant", "soil"],
-    "SD": ["grow-crop", "harvest", "water-crop"],
-    "FW": ["agri-prep", "agri-when"],
-    "Others": ["in-season"],
+    "RU": [
+      "plant",
+      "soil"
+    ],
+    "SD": [
+      "grow-crop",
+      "harvest",
+      "water-crop"
+    ],
+    "FW": [
+      "agri-prep",
+      "agri-when"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "农场地貌一眼分清：果树林叫 orchard，葡萄架叫 vineyard，放牧牛羊叫 ranch，控温大棚叫 greenhouse。"
   },
   "toy": {

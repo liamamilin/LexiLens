@@ -32,7 +32,12 @@
       "example": {
         "en": "New leather shoes always rub against my right heel at first.",
         "zh": "新皮鞋一开始总磨我的右脚后跟。"
-      }
+      },
+      "collocations": [
+        "blister on my heel",
+        "high heels",
+        "head over heels"
+      ]
     },
     {
       "word": "ankle",
@@ -47,7 +52,12 @@
       "example": {
         "en": "He rolled his ankle stepping off the uneven curb.",
         "zh": "他在不平的路沿踩空，把脚踝崴了一下。"
-      }
+      },
+      "collocations": [
+        "twist my ankle",
+        "sprained ankle",
+        "ankle-deep"
+      ]
     },
     {
       "word": "sole",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Thick rubber soles kept our feet dry on the rainy trail.",
         "zh": "厚实的橡胶鞋底让我们在雨天步道上双脚保持干爽。"
-      }
+      },
+      "collocations": [
+        "rubber sole",
+        "arch and sole",
+        "worn-down soles"
+      ]
     },
     {
       "word": "arch",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Good arch support makes standing all day much easier on your knees.",
         "zh": "好的足弓支撑能让你站一整天时膝盖轻松得多。"
-      }
+      },
+      "collocations": [
+        "high arch",
+        "arch support",
+        "foot arch"
+      ]
     }
   ],
   "links": {

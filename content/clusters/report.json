@@ -2,7 +2,10 @@
   "id": "report",
   "category": "SD",
   "ru": "media",
-  "related_rus": ["language", "society"],
+  "related_rus": [
+    "language",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "report",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She spent three years covering climate policy in Brussels.",
         "zh": "她在布鲁塞尔跟踪报道了三年气候政策。"
-      }
+      },
+      "collocations": [
+        "cover a story",
+        "live coverage",
+        "cover all bases"
+      ]
     },
     {
       "word": "investigate",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Reporters spent six months investigating the toxic spill.",
         "zh": "记者花了六个月深入调查那起有毒物质泄漏事件。"
-      }
+      },
+      "collocations": [
+        "investigate a claim",
+        "investigative journalism",
+        "thoroughly investigate"
+      ]
     },
     {
       "word": "exaggerate",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Tabloids often exaggerate minor setbacks into full-blown scandals.",
         "zh": "小报常常把小风波渲染成惊天丑闻。"
-      }
+      },
+      "collocations": [
+        "wildly exaggerate",
+        "without exaggeration",
+        "tend to exaggerate"
+      ]
     },
     {
       "word": "fabricate",
@@ -74,14 +92,32 @@
       "example": {
         "en": "The outlet retracted the story after discovering the writer fabricated quotes.",
         "zh": "发现作者捏造引语后，该媒体撤回了整篇报道。"
-      }
+      },
+      "collocations": [
+        "fabricate evidence",
+        "completely fabricated",
+        "metal fabrication"
+      ]
     }
   ],
   "links": {
-    "RU": ["news", "ad", "story"],
-    "SD": ["edit", "explain", "share"],
-    "FW": ["media-source", "say-tell"],
-    "Others": ["spoiler-alert"],
+    "RU": [
+      "news",
+      "ad",
+      "story"
+    ],
+    "SD": [
+      "edit",
+      "explain",
+      "share"
+    ],
+    "FW": [
+      "media-source",
+      "say-tell"
+    ],
+    "Others": [
+      "spoiler-alert"
+    ],
     "notes_zh": "报道动作决定可信度：现场跟进叫 cover，深挖真相叫 investigate，把小事吹大叫 exaggerate，彻底编假叫 fabricate。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "In the feature piece, the newsroom chose to {verb} the whole incident.",
     "template_zh": "在那篇报道里，编辑部决定把整件事{zh_verb}。",
     "points": [
-      { "word": "fabricate", "past": "fabricate", "zh_verb": "凭空捏造出来", "x": 12, "y": 84, "tier": "micro", "note_zh": "彻底造假：从零编造引语、数据和事件。", "note_en": "Zero truth — completely invents facts from scratch." },
-      { "word": "exaggerate", "past": "exaggerate", "zh_verb": "夸大渲染了一番", "x": 28, "y": 52, "tier": "micro", "note_zh": "真底假壳：有一分事实吹成十分惊悚。", "note_en": "Stretches a real grain of truth way out of proportion." },
-      { "word": "report", "past": "report", "zh_verb": "客观报道了出来（通用）", "x": 54, "y": 42, "tier": "macro", "note_zh": "中心基准：把听到的事写出来，不标明核实深度。", "note_en": "Neutral baseline — states what happened without signaling depth." },
-      { "word": "cover", "past": "cover", "zh_verb": "派出记者现场跟踪采写", "x": 76, "y": 54, "tier": "micro", "note_zh": "专业跟进：在现场持续追踪一条新闻线。", "note_en": "Active beat journalism on the ground." },
-      { "word": "investigate", "past": "investigate", "zh_verb": "顺藤摸瓜深入调查到底", "x": 88, "y": 86, "tier": "micro", "note_zh": "最高核实度：翻证掘底，把隐藏真相挖出来。", "note_en": "Deepest verification — uncovers hidden records and motives." }
+      {
+        "word": "fabricate",
+        "past": "fabricate",
+        "zh_verb": "凭空捏造出来",
+        "x": 12,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "彻底造假：从零编造引语、数据和事件。",
+        "note_en": "Zero truth — completely invents facts from scratch."
+      },
+      {
+        "word": "exaggerate",
+        "past": "exaggerate",
+        "zh_verb": "夸大渲染了一番",
+        "x": 28,
+        "y": 52,
+        "tier": "micro",
+        "note_zh": "真底假壳：有一分事实吹成十分惊悚。",
+        "note_en": "Stretches a real grain of truth way out of proportion."
+      },
+      {
+        "word": "report",
+        "past": "report",
+        "zh_verb": "客观报道了出来（通用）",
+        "x": 54,
+        "y": 42,
+        "tier": "macro",
+        "note_zh": "中心基准：把听到的事写出来，不标明核实深度。",
+        "note_en": "Neutral baseline — states what happened without signaling depth."
+      },
+      {
+        "word": "cover",
+        "past": "cover",
+        "zh_verb": "派出记者现场跟踪采写",
+        "x": 76,
+        "y": 54,
+        "tier": "micro",
+        "note_zh": "专业跟进：在现场持续追踪一条新闻线。",
+        "note_en": "Active beat journalism on the ground."
+      },
+      {
+        "word": "investigate",
+        "past": "investigate",
+        "zh_verb": "顺藤摸瓜深入调查到底",
+        "x": 88,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "最高核实度：翻证掘底，把隐藏真相挖出来。",
+        "note_en": "Deepest verification — uncovers hidden records and motives."
+      }
     ]
   }
 }

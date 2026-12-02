@@ -33,7 +33,12 @@
       "example": {
         "en": "She stood up to defend the whistleblower's right to speak.",
         "zh": "她站出来捍卫吹哨人发声的权利。"
-      }
+      },
+      "collocations": [
+        "defend a thesis",
+        "defend your choice",
+        "indefensible"
+      ]
     },
     {
       "word": "rationalize",
@@ -48,7 +53,12 @@
       "example": {
         "en": "It is easy to rationalize cutting corners when deadlines loom.",
         "zh": "截止日期逼近时，人很容易为偷工减料找借口合理化。"
-      }
+      },
+      "collocations": [
+        "rationalize a mistake",
+        "post-hoc rationalization",
+        "try to rationalize"
+      ]
     },
     {
       "word": "uphold",
@@ -63,7 +73,12 @@
       "example": {
         "en": "Independent editors work to uphold standards even when stories are unpopular.",
         "zh": "独立编辑即使在报道不受欢迎时也努力坚守专业标准。"
-      }
+      },
+      "collocations": [
+        "uphold standards",
+        "uphold a ruling",
+        "uphold values"
+      ]
     },
     {
       "word": "advocate",
@@ -78,7 +93,12 @@
       "example": {
         "en": "She has long advocated for open-access educational materials.",
         "zh": "她长期以来一直倡导开放获取的教育资源。"
-      }
+      },
+      "collocations": [
+        "advocate for users",
+        "strong advocate",
+        "devil's advocate"
+      ]
     }
   ],
   "links": {

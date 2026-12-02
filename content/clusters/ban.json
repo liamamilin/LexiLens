@@ -2,7 +2,10 @@
   "id": "ban",
   "category": "SD",
   "ru": "governance-law",
-  "related_rus": ["society", "environment"],
+  "related_rus": [
+    "society",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "ban",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The park restricts drone flights to protect nesting birds in spring.",
         "zh": "公园在春季限制无人机飞行，以保护筑巢的鸟类。"
-      }
+      },
+      "collocations": [
+        "restrict access",
+        "speed restrictions",
+        "strictly restricted"
+      ]
     },
     {
       "word": "suspend",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Ferry service was suspended until the harbor fog cleared.",
         "zh": "轮渡服务暂时停航，直到海港大雾散去。"
-      }
+      },
+      "collocations": [
+        "suspend an account",
+        "temporarily suspended",
+        "suspend service"
+      ]
     },
     {
       "word": "prohibit",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Federal law prohibits employers from retaliating against whistleblowers.",
         "zh": "联邦法律明令禁止雇主对吹哨人进行报复。"
-      }
+      },
+      "collocations": [
+        "strictly prohibited",
+        "prohibit smoking",
+        "law prohibits"
+      ]
     },
     {
       "word": "legalize",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Several cities moved to legalize backyard accessory cottages to ease housing shortages.",
         "zh": "几座城市开始立法允许合法加建后院附属小屋，以缓解住房短缺。"
-      }
+      },
+      "collocations": [
+        "legalize ridesharing",
+        "push to legalize",
+        "fully legalized"
+      ]
     }
   ],
   "links": {
-    "RU": ["rule", "right", "court"],
-    "SD": ["pass-law", "enforce"],
-    "FW": ["gov-modal", "gov-prep"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "rule",
+      "right",
+      "court"
+    ],
+    "SD": [
+      "pass-law",
+      "enforce"
+    ],
+    "FW": [
+      "gov-modal",
+      "gov-prep"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "管制力度的五档推子：开绿灯合法化叫 legalize，设限留余地叫 restrict，临时叫停叫 suspend，口语封禁叫 ban，正式法条严禁叫 prohibit。"
   },
   "toy": {

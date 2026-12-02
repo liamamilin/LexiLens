@@ -2,7 +2,10 @@
   "id": "illness",
   "category": "RU",
   "ru": "health",
-  "related_rus": ["body", "psychology"],
+  "related_rus": [
+    "body",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "illness",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Clean the scrape right away to prevent a skin infection.",
         "zh": "立刻清洗擦伤处，防止皮肤感染。"
-      }
+      },
+      "collocations": [
+        "ear infection",
+        "viral infection",
+        "prevent infection"
+      ]
     },
     {
       "word": "chronic disease",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Daily walking helps lower the risk of chronic disease.",
         "zh": "每天散步有助于降低患慢性病的风险。"
-      }
+      },
+      "collocations": [
+        "manage chronic disease",
+        "chronic fatigue",
+        "chronic condition"
+      ]
     },
     {
       "word": "syndrome",
@@ -59,14 +72,31 @@
       "example": {
         "en": "An ergonomic mouse eased her wrist pain from carpal tunnel syndrome.",
         "zh": "人体工学鼠标缓解了她腕管综合征带来的手腕疼痛。"
-      }
+      },
+      "collocations": [
+        "imposter syndrome",
+        "carpal tunnel syndrome",
+        "burnout syndrome"
+      ]
     }
   ],
   "links": {
-    "RU": ["pain", "medicine", "doctor"],
-    "SD": ["sick", "heal"],
-    "FW": ["health-prep", "med-time"],
-    "Others": ["get-well"],
+    "RU": [
+      "pain",
+      "medicine",
+      "doctor"
+    ],
+    "SD": [
+      "sick",
+      "heal"
+    ],
+    "FW": [
+      "health-prep",
+      "med-time"
+    ],
+    "Others": [
+      "get-well"
+    ],
     "notes_zh": "英文里别把所有不舒服都叫 disease：日常泛指用 illness，病原体发炎用 infection，长期慢病用 chronic disease。"
   },
   "toy": {

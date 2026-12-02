@@ -32,7 +32,12 @@
       "example": {
         "en": "Thanks to clear signage, the marathon finished without a single incident.",
         "zh": "多亏了清晰的指引牌，马拉松全程平安完赛，未发生任何意外事端。"
-      }
+      },
+      "collocations": [
+        "minor incident",
+        "isolated incident",
+        "without incident"
+      ]
     },
     {
       "word": "milestone",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Opening the hundredth public library branch was a proud milestone.",
         "zh": "第一百座公立图书馆分馆落成是一个值得自豪的里程碑。"
-      }
+      },
+      "collocations": [
+        "major milestone",
+        "reach a milestone",
+        "project milestone"
+      ]
     },
     {
       "word": "turning point",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The invention of movable type marked a turning point in literacy.",
         "zh": "活字印刷术的发明标志着人类识字率的历史性转折点。"
-      }
+      },
+      "collocations": [
+        "critical turning point",
+        "reach a turning point",
+        "historic turning point"
+      ]
     },
     {
       "word": "revolution",
@@ -77,7 +92,12 @@
       "example": {
         "en": "The agricultural revolution reshaped where and how humans settled.",
         "zh": "农业革命重塑了人类的定居地点与生活方式。"
-      }
+      },
+      "collocations": [
+        "industrial revolution",
+        "digital revolution",
+        "quiet revolution"
+      ]
     }
   ],
   "links": {

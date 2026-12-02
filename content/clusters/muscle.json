@@ -2,7 +2,10 @@
   "id": "muscle",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["health", "learning"],
+  "related_rus": [
+    "health",
+    "learning"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "muscle",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Keep your core engaged while holding the plank for sixty seconds.",
         "zh": "做六十秒平板支撑时，全程收紧你的核心肌群。"
-      }
+      },
+      "collocations": [
+        "core strength",
+        "core values",
+        "apple core"
+      ]
     },
     {
       "word": "tendon",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Warming up your calves protects your Achilles tendon during sprints.",
         "zh": "冲刺前把小腿热身充分，能有效保护跟腱。"
-      }
+      },
+      "collocations": [
+        "Achilles tendon",
+        "pull a tendon",
+        "tendonitis"
+      ]
     },
     {
       "word": "ligament",
@@ -59,13 +72,27 @@
       "example": {
         "en": "A sharp twist on the court tore a ligament in his right knee.",
         "zh": "球场上一次急转扭伤撕裂了他右膝的一条韧带。"
-      }
+      },
+      "collocations": [
+        "torn ligament",
+        "knee ligament",
+        "ligament strain"
+      ]
     }
   ],
   "links": {
-    "RU": ["bone", "posture", "pain"],
-    "SD": ["walk", "touch"],
-    "Others": ["ouch"],
+    "RU": [
+      "bone",
+      "posture",
+      "pain"
+    ],
+    "SD": [
+      "walk",
+      "touch"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "健身和看运动医学最容易混的两个词，一句话秒分：连着「肌肉和骨头」传力的是 tendon（肌腱），绑住「骨头和骨头」稳关节的是 ligament（韧带）。"
   },
   "toy": {

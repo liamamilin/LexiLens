@@ -32,7 +32,12 @@
       "example": {
         "en": "Reliable public transit keeps city life affordable for young families.",
         "zh": "可靠的公共交通让年轻家庭在城市里的生活成本负担得起。"
-      }
+      },
+      "collocations": [
+        "affordable housing",
+        "affordable price",
+        "budget-friendly"
+      ]
     },
     {
       "word": "inexpensive",
@@ -47,7 +52,12 @@
       "example": {
         "en": "A handwritten card is an inexpensive gesture people keep for years.",
         "zh": "一张手写贺卡是花钱不多、却能让人珍藏多年的心意。"
-      }
+      },
+      "collocations": [
+        "inexpensive gift",
+        "simple and inexpensive",
+        "inexpensive lunch"
+      ]
     },
     {
       "word": "overpriced",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Skip the airport cafés — the sandwiches are tiny and wildly overpriced.",
         "zh": "别去机场咖啡馆了——三明治小得可怜，价格还虚高得离谱。"
-      }
+      },
+      "collocations": [
+        "way overpriced",
+        "overpriced coffee",
+        "touristy and overpriced"
+      ]
     },
     {
       "word": "priceless",
@@ -77,7 +92,12 @@
       "example": {
         "en": "The look on her face when she opened the letter was priceless.",
         "zh": "她拆开信封时脸上的表情真是无价。"
-      }
+      },
+      "collocations": [
+        "priceless memory",
+        "priceless painting",
+        "absolutely priceless"
+      ]
     }
   ],
   "links": {

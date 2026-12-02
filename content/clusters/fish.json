@@ -91,7 +91,12 @@
       "example": {
         "en": "He landed a five-pound largemouth bass near the reeds.",
         "zh": "他在芦苇丛边钓起了一条五磅重的大口黑鲈。"
-      }
+      },
+      "collocations": [
+        "catch a largemouth bass",
+        "freshwater bass",
+        "sea bass"
+      ]
     }
   ],
   "links": {

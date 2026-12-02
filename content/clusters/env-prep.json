@@ -32,7 +32,12 @@
       "example": {
         "en": "Thick mangrove belts protect coastal villages from monsoon storm surges.",
         "zh": "茂密的红树林带保护沿海村庄免受季风风暴潮侵袭。"
-      }
+      },
+      "collocations": [
+        "protect wildlife from",
+        "protect skin from sun",
+        "shield from"
+      ]
     },
     {
       "word": "into (rivers / oceans / landfills)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Rainwater washes tire dust off highways directly into nearby salmon streams.",
         "zh": "雨水把高速公路上的轮胎粉尘直接冲入附近的鲑鱼溪流。"
-      }
+      },
+      "collocations": [
+        "dump into rivers",
+        "flow into the ocean",
+        "end up in landfills"
+      ]
     },
     {
       "word": "harmful to / rely on",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Pesticides harmful to wild bees threaten crops that rely on natural pollination.",
         "zh": "对野蜂有害的杀虫剂威胁着依赖自然授粉的农作物。"
-      }
+      },
+      "collocations": [
+        "harmful to marine life",
+        "rely on solar",
+        "dependent on"
+      ]
     }
   ],
   "links": {

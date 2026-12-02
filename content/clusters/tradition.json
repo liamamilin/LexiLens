@@ -2,7 +2,10 @@
   "id": "tradition",
   "category": "RU",
   "ru": "society",
-  "related_rus": ["history", "culture-arts"],
+  "related_rus": [
+    "history",
+    "culture-arts"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "tradition",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Leaving my phone in another room broke my late-night scrolling habit.",
         "zh": "把手机留在另一个房间，改掉了我熬夜刷手机的习惯。"
-      }
+      },
+      "collocations": [
+        "daily habit",
+        "break a habit",
+        "out of habit"
+      ]
     },
     {
       "word": "custom",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Taking off your shoes indoors is a common custom across many countries.",
         "zh": "进屋脱鞋在许多国家都是很普遍的风俗习惯。"
-      }
+      },
+      "collocations": [
+        "local custom",
+        "custom-made",
+        "go through customs"
+      ]
     },
     {
       "word": "ritual",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Grinding fresh beans every morning became her favorite quiet ritual.",
         "zh": "每天早上现磨咖啡豆成了她最喜欢的安静仪式。"
-      }
+      },
+      "collocations": [
+        "morning coffee ritual",
+        "bedtime ritual",
+        "daily ritual"
+      ]
     },
     {
       "word": "norm",
@@ -74,14 +92,30 @@
       "example": {
         "en": "Flexible hours have quietly become the norm across tech studios.",
         "zh": "弹性工作制已经悄然成为科技工作室的常态。"
-      }
+      },
+      "collocations": [
+        "new norm",
+        "social norm",
+        "above the norm"
+      ]
     }
   ],
   "links": {
-    "RU": ["group", "neighbor"],
-    "SD": ["gather", "volunteer"],
-    "FW": ["soc-prep", "soc-who"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "group",
+      "neighbor"
+    ],
+    "SD": [
+      "gather",
+      "volunteer"
+    ],
+    "FW": [
+      "soc-prep",
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "中文都叫“习惯/传统”，英文按尺度切分：个人反复做叫 habit，地方礼俗叫 custom，代代相传叫 tradition，固定仪式感叫 ritual，社会默认规则叫 norm。"
   },
   "toy": {

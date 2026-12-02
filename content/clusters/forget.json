@@ -2,7 +2,9 @@
   "id": "forget",
   "category": "SD",
   "ru": "mind",
-  "related_rus": ["psychology"],
+  "related_rus": [
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "forget",
@@ -29,7 +31,12 @@
       "example": {
         "en": "It's easy to overlook subtle prepositions when rushing a draft.",
         "zh": "赶草稿时，很容易疏忽漏看细微的介词用法。"
-      }
+      },
+      "collocations": [
+        "easy to overlook",
+        "overlook a detail",
+        "overlook the bay"
+      ]
     },
     {
       "word": "blank",
@@ -44,7 +51,12 @@
       "example": {
         "en": "I know that word well, yet I completely blanked on it during the interview.",
         "zh": "那个词我明明很熟，可面试时脑子一下空白完全卡住了。"
-      }
+      },
+      "collocations": [
+        "mind went blank",
+        "blank out on a name",
+        "draw a blank"
+      ]
     },
     {
       "word": "misplace",
@@ -59,7 +71,12 @@
       "example": {
         "en": "I seem to have misplaced my reading glasses again.",
         "zh": "我好像又把老花镜随手乱放找不着了。"
-      }
+      },
+      "collocations": [
+        "misplace my keys",
+        "misplaced phone",
+        "easy to misplace"
+      ]
     },
     {
       "word": "repress",
@@ -74,13 +91,26 @@
       "example": {
         "en": "People often repress painful childhood memories for years.",
         "zh": "人们常常会把痛苦的童年记忆压抑尘封好多年。"
-      }
+      },
+      "collocations": [
+        "repress a memory",
+        "repress feelings",
+        "repressed anger"
+      ]
     }
   ],
   "links": {
-    "RU": ["memory", "thought"],
-    "SD": ["think", "know"],
-    "Others": ["i-think"],
+    "RU": [
+      "memory",
+      "thought"
+    ],
+    "SD": [
+      "think",
+      "know"
+    ],
+    "Others": [
+      "i-think"
+    ],
     "notes_zh": "和 memory 镜像互补：漏看细节是 overlook，随手放错地方是 misplace，临场卡壳空白是 blank，潜意识刻意封存是 repress。"
   },
   "toy": {
@@ -96,11 +126,56 @@
     "template_en": "Under pressure, it's easy to {verb} something important.",
     "template_zh": "在压力之下，人很容易{zh_verb}重要的东西。",
     "points": [
-      { "word": "overlook", "past": "overlook", "zh_verb": "粗心疏忽漏看", "x": 18, "y": 24, "tier": "micro", "note_zh": "就在眼皮底下却没注意到，常见于审校与检查。", "note_en": "Missed right in front of your eyes." },
-      { "word": "misplace", "past": "misplace", "zh_verb": "随手放错地方找不着", "x": 40, "y": 14, "tier": "micro", "note_zh": "专门用于钥匙、眼镜等实物一时忘了放哪儿。", "note_en": "Set a physical item down and forget where." },
-      { "word": "forget", "past": "forget", "zh_verb": "忘记（通用）", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：涵盖忘事、忘词、忘带东西。", "note_en": "Neutral macro anchor for failing to remember." },
-      { "word": "blank", "past": "blank out on", "zh_verb": "临场大脑一片空白卡住", "x": 80, "y": 74, "tier": "micro", "note_zh": "明明知道却突然断电卡壳，常见于紧张或面试。", "note_en": "Sudden mental freeze under pressure." },
-      { "word": "repress", "past": "repress", "zh_verb": "下意识强行压抑封存", "x": 90, "y": 90, "tier": "micro", "note_zh": "心理层面的主动屏蔽，回避痛苦记忆或情绪。", "note_en": "Unconsciously burying painful memories." }
+      {
+        "word": "overlook",
+        "past": "overlook",
+        "zh_verb": "粗心疏忽漏看",
+        "x": 18,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "就在眼皮底下却没注意到，常见于审校与检查。",
+        "note_en": "Missed right in front of your eyes."
+      },
+      {
+        "word": "misplace",
+        "past": "misplace",
+        "zh_verb": "随手放错地方找不着",
+        "x": 40,
+        "y": 14,
+        "tier": "micro",
+        "note_zh": "专门用于钥匙、眼镜等实物一时忘了放哪儿。",
+        "note_en": "Set a physical item down and forget where."
+      },
+      {
+        "word": "forget",
+        "past": "forget",
+        "zh_verb": "忘记（通用）",
+        "x": 50,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "原点大词：涵盖忘事、忘词、忘带东西。",
+        "note_en": "Neutral macro anchor for failing to remember."
+      },
+      {
+        "word": "blank",
+        "past": "blank out on",
+        "zh_verb": "临场大脑一片空白卡住",
+        "x": 80,
+        "y": 74,
+        "tier": "micro",
+        "note_zh": "明明知道却突然断电卡壳，常见于紧张或面试。",
+        "note_en": "Sudden mental freeze under pressure."
+      },
+      {
+        "word": "repress",
+        "past": "repress",
+        "zh_verb": "下意识强行压抑封存",
+        "x": 90,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "心理层面的主动屏蔽，回避痛苦记忆或情绪。",
+        "note_en": "Unconsciously burying painful memories."
+      }
     ]
   }
 }

@@ -2,7 +2,10 @@
   "id": "review",
   "category": "SD",
   "ru": "culture-arts",
-  "related_rus": ["media", "language"],
+  "related_rus": [
+    "media",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "review",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I can't recommend that documentary enough — start with episode one.",
         "zh": "我强烈安利那部纪录片——从第一集看起就行。"
-      }
+      },
+      "collocations": [
+        "highly recommend",
+        "personally recommend",
+        "word-of-mouth recommendation"
+      ]
     },
     {
       "word": "rave about",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Audiences have been raving about the lead actress's stage presence.",
         "zh": "观众一直在盛赞女主角惊人的舞台气场。"
-      }
+      },
+      "collocations": [
+        "rave reviews",
+        "rave about the ramen",
+        "critics raved"
+      ]
     },
     {
       "word": "critique",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The essay critiques the trilogy's pacing without dismissing its ambition.",
         "zh": "这篇文章专业剖析了三部曲的节奏问题，同时肯定了它的野心。"
-      }
+      },
+      "collocations": [
+        "constructive critique",
+        "design critique",
+        "offer a critique"
+      ]
     },
     {
       "word": "pan",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Critics panned the remake for stripping away the original's humor.",
         "zh": "影评人狠批这部翻拍版把原作的幽默感剥离得一干二净。"
-      }
+      },
+      "collocations": [
+        "critics panned it",
+        "widely panned",
+        "pan across"
+      ]
     }
   ],
   "links": {
-    "RU": ["movie", "art", "music"],
-    "SD": ["create", "play", "report"],
-    "FW": ["genre-style"],
-    "Others": ["encore", "spoiler-alert"],
+    "RU": [
+      "movie",
+      "art",
+      "music"
+    ],
+    "SD": [
+      "create",
+      "play",
+      "report"
+    ],
+    "FW": [
+      "genre-style"
+    ],
+    "Others": [
+      "encore",
+      "spoiler-alert"
+    ],
     "notes_zh": "艺评态度四象限：温和安利是 recommend，狂热吹爆是 rave about，专业拆解是 critique，狠批差评是 pan。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "After opening night, critics were quick to {verb} the film.",
     "template_zh": "首映夜过后，影评人很快就对这部电影{zh_verb}。",
     "points": [
-      { "word": "pan", "past": "pan", "zh_verb": "给出了毫不留情的狠批", "x": 14, "y": 42, "tier": "micro", "note_zh": "鲜明负评：影评圈专指“猛批差评”。", "note_en": "Sharp, public thumbs-down from reviewers." },
-      { "word": "critique", "past": "critique", "zh_verb": "进行了有理有据的深度剖析", "x": 38, "y": 88, "tier": "micro", "note_zh": "高专业度：拆解优劣，重在分析而非发泄。", "note_en": "Thoughtful, structured artistic evaluation." },
-      { "word": "review", "past": "review", "zh_verb": "写了一篇常规评价（通用）", "x": 52, "y": 52, "tier": "macro", "note_zh": "中心基准：好坏深浅都不预先站队。", "note_en": "Neutral umbrella for any formal or casual evaluation." },
-      { "word": "recommend", "past": "recommend", "zh_verb": "真诚地推荐给观众", "x": 76, "y": 24, "tier": "micro", "note_zh": "友好实用：觉得值得一看，直接安利。", "note_en": "Warm, practical thumbs-up for friends." },
-      { "word": "rave about", "past": "rave about", "zh_verb": "兴奋地狂热盛赞", "x": 90, "y": 68, "tier": "micro", "note_zh": "最高正面情绪：惊艳到逢人就夸。", "note_en": "Overflowing enthusiasm and praise." }
+      {
+        "word": "pan",
+        "past": "pan",
+        "zh_verb": "给出了毫不留情的狠批",
+        "x": 14,
+        "y": 42,
+        "tier": "micro",
+        "note_zh": "鲜明负评：影评圈专指“猛批差评”。",
+        "note_en": "Sharp, public thumbs-down from reviewers."
+      },
+      {
+        "word": "critique",
+        "past": "critique",
+        "zh_verb": "进行了有理有据的深度剖析",
+        "x": 38,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "高专业度：拆解优劣，重在分析而非发泄。",
+        "note_en": "Thoughtful, structured artistic evaluation."
+      },
+      {
+        "word": "review",
+        "past": "review",
+        "zh_verb": "写了一篇常规评价（通用）",
+        "x": 52,
+        "y": 52,
+        "tier": "macro",
+        "note_zh": "中心基准：好坏深浅都不预先站队。",
+        "note_en": "Neutral umbrella for any formal or casual evaluation."
+      },
+      {
+        "word": "recommend",
+        "past": "recommend",
+        "zh_verb": "真诚地推荐给观众",
+        "x": 76,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "友好实用：觉得值得一看，直接安利。",
+        "note_en": "Warm, practical thumbs-up for friends."
+      },
+      {
+        "word": "rave about",
+        "past": "rave about",
+        "zh_verb": "兴奋地狂热盛赞",
+        "x": 90,
+        "y": 68,
+        "tier": "micro",
+        "note_zh": "最高正面情绪：惊艳到逢人就夸。",
+        "note_en": "Overflowing enthusiasm and praise."
+      }
     ]
   }
 }

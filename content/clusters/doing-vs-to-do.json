@@ -1,0 +1,181 @@
+{
+  "id": "doing-vs-to-do",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "learning"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "stop doing / to do",
+    "phonetic": "/stɒp ˈduːɪŋ / tuː duː/",
+    "zh": "做过 vs 去做（大词 · 动名词与不定式锚点）",
+    "en_gloss": "Verbs like 'stop', 'remember', 'forget', and 'try' completely change meaning depending on '-ing' vs 'to + verb'.",
+    "zh_gloss": "英语语法里最神奇的分岔路口：同一个动词后面接 doing（表示已经发生/体验过的动作）还是 to do（表示还没做、打算去做的动作），意思完全反过来！",
+    "example": {
+      "en": "I stopped checking my phone and stopped to grab a coffee on the way.",
+      "zh": "我不再刷手机了，并在路上停下来顺手买了杯咖啡。"
+    }
+  },
+  "micros": [
+    {
+      "word": "stop doing",
+      "phonetic": "/stɒp ˈduːɪŋ/",
+      "level": 1,
+      "zh": "停止做某事（戒掉/不再继续）",
+      "tag": "doing = 正在做的事停下来",
+      "en_gloss": "To quit or cease an ongoing action ('stop scrolling', 'stop worrying').",
+      "zh_gloss": "把原本一直在做的动作彻底刹住：stop smoking（戒烟）、stop complaining（别抱怨了）。",
+      "collocations": [
+        "stop scrolling",
+        "stop worrying",
+        "stop talking"
+      ],
+      "when_to_use": "提醒自己别再熬夜、劝朋友别再胡思乱想。",
+      "when_awkward": "想表达“停下脚步去买杯咖啡”，千万别说 stop buying coffee（那变成戒咖啡了！）。",
+      "example": {
+        "en": "Let's stop guessing and actually test it with five users.",
+        "zh": "咱们别再瞎猜了，直接找五个用户实测一下。"
+      }
+    },
+    {
+      "word": "stop to do",
+      "phonetic": "/stɒp tuː duː/",
+      "level": 1,
+      "zh": "停下来去做另一件事（目的）",
+      "tag": "to do = 停步的目的",
+      "en_gloss": "To pause what you are doing in order to do something else.",
+      "zh_gloss": "停下当前走路或工作，去干另一件新事：stop to tie my shoe（停下来系鞋带）、stop to say hi（驻足打招呼）。",
+      "collocations": [
+        "stop to grab coffee",
+        "stop to think",
+        "stop to admire the view"
+      ],
+      "when_to_use": "散步时停下来看夕阳、开车中途停下来加油。",
+      "when_awkward": "在表达“别再刷手机”时误用成 stop to scroll。",
+      "example": {
+        "en": "We stopped to watch the street musician on our walk home.",
+        "zh": "回家的路上我们停下脚步听街头艺人演奏。"
+      }
+    },
+    {
+      "word": "remember doing",
+      "phonetic": "/rɪˈmembər ˈduːɪŋ/",
+      "level": 2,
+      "zh": "记得曾经做过（回忆过去）",
+      "tag": "doing = 过去已发生",
+      "en_gloss": "To have a memory of something you already did in the past (compare: 'remember to do' = don't forget a future task).",
+      "zh_gloss": "大脑里浮现出“之前做过这件事”的画面（I remember locking the door 我记得我锁过门了）；而“别忘了待会儿去锁门”是 remember to lock。",
+      "collocations": [
+        "remember meeting",
+        "remember seeing",
+        "remember to lock"
+      ],
+      "when_to_use": "回忆童年趣事、确认自己确实寄过那封信。",
+      "when_awkward": "叮嘱室友“记得出门关灯”时说 Remember turning off（必须用 Remember to turn off）。",
+      "example": {
+        "en": "I clearly remember locking the front door before we left.",
+        "zh": "我清清楚楚记得出门前把前门锁上了。"
+      }
+    },
+    {
+      "word": "try doing",
+      "phonetic": "/traɪ ˈduːɪŋ/",
+      "level": 2,
+      "zh": "试着做做看（换个法子实验）",
+      "tag": "doing = 当作实验尝试",
+      "en_gloss": "To experiment with a method to see if it works (compare: 'try to do' = make an effort at something hard).",
+      "zh_gloss": "电脑卡了别人建议“试试重启呗”叫 try restarting（轻巧试一试）；拼尽全力想把重箱子抬起来叫 try to lift。",
+      "collocations": [
+        "try restarting",
+        "try adding",
+        "try to finish"
+      ],
+      "when_to_use": "给出实用小偏方、建议换个思路试试看。",
+      "when_awkward": "把“我努力赶上末班车”说成 I tried catching（应改为 tried to catch）。",
+      "example": {
+        "en": "If the page freezes, try refreshing once or clearing the cache.",
+        "zh": "如果页面卡住，试着刷新一次或清一下缓存。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "memory",
+      "learn"
+    ],
+    "SD": [
+      "remember-past",
+      "choose"
+    ],
+    "FW": [
+      "ed-ing",
+      "still-yet-already"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
+    "notes_zh": "一句话秒懂 -ing vs to do：-ing 代表“已经做了 / 正在进行的动作”，to do 代表“还没做、接下来要去做的目的”。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「-ing / to do 开关」，亲眼看同一句动词仅仅换了尾巴，意思如何彻底反转。",
+    "prompt_en": "Flip between '-ing' and 'to + verb' to see meaning completely pivot.",
+    "scenarios": [
+      {
+        "ru": "下班路上（stop doing vs to do）",
+        "ru_zh": "同样是 stop + coffee，一个戒掉、一个买一杯",
+        "clause_a_en": "On my way home from work,",
+        "clause_a_zh": "下班回家的路上，",
+        "switches": [
+          {
+            "word": "stop doing",
+            "zh_word": "stopped drinking（戒掉了）",
+            "tag": "彻底停止",
+            "clause_b_en": "I stopped drinking iced coffee after 4 p.m. so I can sleep.",
+            "clause_b_zh": "我戒掉了下午四点后喝冰咖啡的习惯，好睡个好觉。",
+            "insight_zh": "stop + doing 表示把原先的习惯刹停。",
+            "insight_en": "'-ing' ends an ongoing habit."
+          },
+          {
+            "word": "stop to do",
+            "zh_word": "stopped to grab（停下来买）",
+            "tag": "驻足目的",
+            "clause_b_en": "I stopped to grab a warm herbal tea at the corner café.",
+            "clause_b_zh": "我在街角咖啡馆停下来顺手买了杯热花草茶。",
+            "insight_zh": "stop + to do 表示停下赶路去干另一件事。",
+            "insight_en": "'to + verb' states the purpose for pausing."
+          }
+        ]
+      },
+      {
+        "ru": "出门检查（remember doing vs to do）",
+        "ru_zh": "回忆“锁过了” vs 叮嘱“待会儿别忘锁”",
+        "clause_a_en": "Before heading to the airport,",
+        "clause_a_zh": "去机场之前，",
+        "switches": [
+          {
+            "word": "remember doing",
+            "zh_word": "remember locking（记得锁过了）",
+            "tag": "回想过去",
+            "clause_b_en": "I distinctly remember locking the balcony window.",
+            "clause_b_zh": "我清清楚楚记得自己已经把阳台窗户锁好了。",
+            "insight_zh": "doing 指向已经发生的记忆画面。",
+            "insight_en": "Recalls a completed past action."
+          },
+          {
+            "word": "remember to do",
+            "zh_word": "remember to lock（别忘了去锁）",
+            "tag": "提醒未来",
+            "clause_b_en": "please remember to lock the front door on your way out.",
+            "clause_b_zh": "出门时请千万记得把前门锁上。",
+            "insight_zh": "to do 指向还没发生的待办事项。",
+            "insight_en": "Reminds someone of an upcoming task."
+          }
+        ]
+      }
+    ]
+  }
+}

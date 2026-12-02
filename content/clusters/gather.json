@@ -32,7 +32,12 @@
       "example": {
         "en": "Give guests twenty minutes to grab coffee and mingle before the panel starts.",
         "zh": "圆桌开始前先留二十分钟，让大家端杯咖啡自由寒暄。"
-      }
+      },
+      "collocations": [
+        "mingle with guests",
+        "mix and mingle",
+        "mingle at a mixer"
+      ]
     },
     {
       "word": "assemble",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Students assembled in the main hall for the morning awards.",
         "zh": "学生们在大礼堂集合参加早上的颁奖典礼。"
-      }
+      },
+      "collocations": [
+        "assemble furniture",
+        "assemble a team",
+        "easy to assemble"
+      ]
     },
     {
       "word": "rally",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Hundreds of locals rallied to save the historic neighborhood cinema.",
         "zh": "数百名当地居民集结起来，声援保住那家老社区影院。"
-      }
+      },
+      "collocations": [
+        "rally support",
+        "market rally",
+        "community rally"
+      ]
     }
   ],
   "links": {

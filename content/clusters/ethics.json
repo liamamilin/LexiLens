@@ -2,7 +2,11 @@
   "id": "ethics",
   "category": "RU",
   "ru": "values",
-  "related_rus": ["governance-law", "society", "science"],
+  "related_rus": [
+    "governance-law",
+    "society",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "ethics",
@@ -29,7 +33,12 @@
       "example": {
         "en": "His personal morals kept him from taking credit for a teammate's work.",
         "zh": "他的个人道德底线让他绝不会抢占队友的功劳。"
-      }
+      },
+      "collocations": [
+        "high morals",
+        "moral compass",
+        "moral dilemma"
+      ]
     },
     {
       "word": "principle",
@@ -44,7 +53,12 @@
       "example": {
         "en": "She turned down the sponsorship on principle.",
         "zh": "出于原则，她拒绝了那笔赞助。"
-      }
+      },
+      "collocations": [
+        "matter of principle",
+        "stick to principles",
+        "in principle"
+      ]
     },
     {
       "word": "virtue",
@@ -59,7 +73,12 @@
       "example": {
         "en": "Intellectual humility is a rare virtue in heated debates.",
         "zh": "在激烈争论中，智识上的谦逊是一种难得的美德。"
-      }
+      },
+      "collocations": [
+        "patience is a virtue",
+        "civic virtue",
+        "by virtue of"
+      ]
     },
     {
       "word": "integrity",
@@ -74,14 +93,31 @@
       "example": {
         "en": "Journalists protect their integrity by verifying sources before publishing.",
         "zh": "记者通过在发表前核实信源来守护自己的职业操守。"
-      }
+      },
+      "collocations": [
+        "personal integrity",
+        "data integrity",
+        "act with integrity"
+      ]
     }
   ],
   "links": {
-    "RU": ["belief", "meaning"],
-    "SD": ["choose", "judge", "justify"],
-    "FW": ["values-prep", "moral-adj"],
-    "Others": ["walk-the-talk"],
+    "RU": [
+      "belief",
+      "meaning"
+    ],
+    "SD": [
+      "choose",
+      "judge",
+      "justify"
+    ],
+    "FW": [
+      "values-prep",
+      "moral-adj"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "从个人私德（morals）→ 公共伦理（ethics）→ 可执行的底线（principle）→ 压力下不裂变的完整品格（integrity）。"
   },
   "toy": {

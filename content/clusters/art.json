@@ -2,7 +2,10 @@
   "id": "art",
   "category": "RU",
   "ru": "culture-arts",
-  "related_rus": ["media", "history"],
+  "related_rus": [
+    "media",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "art",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She carried a pocket notebook for quick street sketches.",
         "zh": "她随身带一本袖珍本子，随时画街景速写。"
-      }
+      },
+      "collocations": [
+        "quick pencil sketch",
+        "sketch out an idea",
+        "sketchbook"
+      ]
     },
     {
       "word": "portrait",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The portrait captures a rare quietness in the subject's eyes.",
         "zh": "这幅肖像画捕捉到了画中人眼神里罕见的宁静。"
-      }
+      },
+      "collocations": [
+        "self-portrait",
+        "paint a portrait",
+        "portrait mode"
+      ]
     },
     {
       "word": "sculpture",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Sunlight shifted the shadows across the bronze sculpture all afternoon.",
         "zh": "整个下午，阳光让青铜雕塑上的光影不断流转。"
-      }
+      },
+      "collocations": [
+        "marble sculpture",
+        "modern sculpture",
+        "sculpture garden"
+      ]
     },
     {
       "word": "masterpiece",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Many critics consider the mural her undisputed masterpiece.",
         "zh": "许多评论家认为那幅壁画是她公认的传世杰作。"
-      }
+      },
+      "collocations": [
+        "timeless masterpiece",
+        "literary masterpiece",
+        "absolute masterpiece"
+      ]
     }
   ],
   "links": {
-    "RU": ["music", "movie"],
-    "SD": ["create", "review", "play"],
-    "FW": ["genre-style", "culture-prep"],
-    "Others": ["encore"],
+    "RU": [
+      "music",
+      "movie"
+    ],
+    "SD": [
+      "create",
+      "review",
+      "play"
+    ],
+    "FW": [
+      "genre-style",
+      "culture-prep"
+    ],
+    "Others": [
+      "encore"
+    ],
     "notes_zh": "视觉艺术的四个切面：随手起稿叫 sketch，聚焦人物叫 portrait，三维立体叫 sculpture，登峰造极叫 masterpiece。"
   },
   "toy": {

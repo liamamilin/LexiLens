@@ -2,7 +2,10 @@
   "id": "material",
   "category": "RU",
   "ru": "matter-space",
-  "related_rus": ["science", "resources"],
+  "related_rus": [
+    "science",
+    "resources"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "matter",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Lake water turns completely solid once deep winter freezes the surface.",
         "zh": "深冬封冻湖面后，湖水就会变成完全坚硬的固体。"
-      }
+      },
+      "collocations": [
+        "solid oak",
+        "rock-solid",
+        "solid foundation"
+      ]
     },
     {
       "word": "liquid",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Airport security limits carry-on liquid bottles to 100 milliliters each.",
         "zh": "机场安检规定随身携带的液体瓶每瓶不得超过 100 毫升。"
-      }
+      },
+      "collocations": [
+        "liquid assets",
+        "liquid soap",
+        "stay liquid"
+      ]
     },
     {
       "word": "gas",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Helium is a light gas that lifts weather balloons miles into the sky.",
         "zh": "氦气是一种轻质气体，能把气象气球托举到数英里高的天空。"
-      }
+      },
+      "collocations": [
+        "greenhouse gas",
+        "natural gas",
+        "step on the gas"
+      ]
     },
     {
       "word": "vapor",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Warm ocean air holds far more water vapor than cold winter air.",
         "zh": "温暖的海风比寒冷的冬日空气能容纳多得多的水汽。"
-      }
+      },
+      "collocations": [
+        "water vapor",
+        "vapor trail",
+        "evaporate into vapor"
+      ]
     }
   ],
   "links": {
-    "RU": ["light", "space-scale"],
-    "SD": ["shine", "measure-ms", "stretch"],
-    "FW": ["ms-prep", "ms-shape"],
-    "Others": ["out-of-thin-air"],
+    "RU": [
+      "light",
+      "space-scale"
+    ],
+    "SD": [
+      "shine",
+      "measure-ms",
+      "stretch"
+    ],
+    "FW": [
+      "ms-prep",
+      "ms-shape"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
     "notes_zh": "物质存在形态一线排开：有形坚硬是 solid，流动顺滑是 liquid，弥漫扩散是 gas，常温蒸发的水汽是 vapor，统称 matter。"
   },
   "toy": {

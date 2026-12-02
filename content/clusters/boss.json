@@ -2,7 +2,10 @@
   "id": "boss",
   "category": "RU",
   "ru": "work",
-  "related_rus": ["relationships", "governance-law"],
+  "related_rus": [
+    "relationships",
+    "governance-law"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "boss",
@@ -29,7 +32,12 @@
       "example": {
         "en": "My manager gave me clear feedback during our weekly one-on-one.",
         "zh": "我直属经理在每周一对一沟通时给了我非常清晰的反馈。"
-      }
+      },
+      "collocations": [
+        "project manager",
+        "hiring manager",
+        "talk to the manager"
+      ]
     },
     {
       "word": "supervisor",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Please ask your shift supervisor to sign the safety checklist.",
         "zh": "请让你的当班主管在安全检查表上签字。"
-      }
+      },
+      "collocations": [
+        "shift supervisor",
+        "direct supervisor",
+        "under supervision"
+      ]
     },
     {
       "word": "mentor",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Having a candid mentor made my first year in engineering far less daunting.",
         "zh": "有一位坦诚的导师，让我做工程师的第一年没那么发怵。"
-      }
+      },
+      "collocations": [
+        "career mentor",
+        "find a mentor",
+        "peer mentoring"
+      ]
     },
     {
       "word": "executive",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Several executives attended the town hall to answer tough questions.",
         "zh": "几位高管出席了全员大会，回答了尖锐的提问。"
-      }
+      },
+      "collocations": [
+        "chief executive",
+        "executive summary",
+        "executive decision"
+      ]
     }
   ],
   "links": {
-    "RU": ["job", "meeting"],
-    "SD": ["manage", "cooperate", "quit"],
-    "FW": ["work-prep", "work-status"],
-    "Others": ["out-of-office"],
+    "RU": [
+      "job",
+      "meeting"
+    ],
+    "SD": [
+      "manage",
+      "cooperate",
+      "quit"
+    ],
+    "FW": [
+      "work-prep",
+      "work-status"
+    ],
+    "Others": [
+      "out-of-office"
+    ],
     "notes_zh": "别把所有上级都叫 boss：正式汇报用 manager，盯一线执行或论文用 supervisor，带成长引路用 mentor，决策高层叫 executive。"
   },
   "toy": {

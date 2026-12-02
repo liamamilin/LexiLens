@@ -31,7 +31,12 @@
       "example": {
         "en": "It was just a minor scrape on her elbow, nothing serious.",
         "zh": "只是手肘蹭破了点皮，没什么大碍。"
-      }
+      },
+      "collocations": [
+        "knee scrape",
+        "minor scrape",
+        "scrape by"
+      ]
     },
     {
       "word": "sprain",
@@ -46,7 +51,12 @@
       "example": {
         "en": "An ankle sprain kept him off the basketball court for three weeks.",
         "zh": "一次脚踝扭伤让他三周没法上篮球场。"
-      }
+      },
+      "collocations": [
+        "ankle sprain",
+        "sprained wrist",
+        "mild sprain"
+      ]
     },
     {
       "word": "fracture",
@@ -61,7 +71,12 @@
       "example": {
         "en": "The X-ray revealed a hairline fracture in his collarbone.",
         "zh": "X 光片显示他的锁骨有一处轻微骨裂。"
-      }
+      },
+      "collocations": [
+        "hairline fracture",
+        "stress fracture",
+        "bone fracture"
+      ]
     },
     {
       "word": "concussion",
@@ -76,7 +91,12 @@
       "example": {
         "en": "Helmets cut the risk of a serious concussion if you fall.",
         "zh": "摔倒时，头盔能大幅降低严重脑震荡的风险。"
-      }
+      },
+      "collocations": [
+        "mild concussion",
+        "concussion protocol",
+        "suffer a concussion"
+      ]
     }
   ],
   "links": {

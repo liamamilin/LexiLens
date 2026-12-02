@@ -2,7 +2,10 @@
   "id": "tone",
   "category": "RU",
   "ru": "language",
-  "related_rus": ["psychology", "relationships"],
+  "related_rus": [
+    "psychology",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "tone",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Interactive toys let you feel every tiny nuance between macro and micro words.",
         "zh": "交互玩具能让你亲手摸到大小词之间每一丝微妙差别。"
-      }
+      },
+      "collocations": [
+        "subtle nuance",
+        "catch the nuance",
+        "full of nuance"
+      ]
     },
     {
       "word": "sarcasm",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Sarcasm rarely translates well over Slack — write what you actually mean.",
         "zh": "反讽在工作聊天软件里极容易翻车——直接把真实意思写清楚更好。"
-      }
+      },
+      "collocations": [
+        "dry sarcasm",
+        "drip with sarcasm",
+        "detect sarcasm"
+      ]
     },
     {
       "word": "subtext",
@@ -59,14 +72,32 @@
       "example": {
         "en": "The surface reply sounded polite, yet the subtext was a clear refusal.",
         "zh": "表面回复听起来很礼貌，但潜台词是明确的拒绝。"
-      }
+      },
+      "collocations": [
+        "read the subtext",
+        "hidden subtext",
+        "emotional subtext"
+      ]
     }
   ],
   "links": {
-    "RU": ["word", "story"],
-    "SD": ["explain", "praise", "ask"],
-    "FW": ["say-tell", "lang-quote"],
-    "Others": ["yes", "well"],
+    "RU": [
+      "word",
+      "story"
+    ],
+    "SD": [
+      "explain",
+      "praise",
+      "ask"
+    ],
+    "FW": [
+      "say-tell",
+      "lang-quote"
+    ],
+    "Others": [
+      "yes",
+      "well"
+    ],
     "notes_zh": "听懂英语不只看字面：从表层声音（voice）聚焦到语气（tone），再拆出微差（nuance）和字面底下的潜台词（subtext）。"
   },
   "toy": {

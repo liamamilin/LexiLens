@@ -2,7 +2,10 @@
   "id": "save",
   "category": "SD",
   "ru": "economy",
-  "related_rus": ["daily-life", "psychology"],
+  "related_rus": [
+    "daily-life",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "save",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She deposited half of her freelance check straight into savings.",
         "zh": "她把自由职业支票的一半直接存进了储蓄账户。"
-      }
+      },
+      "collocations": [
+        "security deposit",
+        "direct deposit",
+        "deposit a check"
+      ]
     },
     {
       "word": "stash",
@@ -44,7 +52,12 @@
       "example": {
         "en": "He always stashes an extra twenty-dollar bill inside his passport cover.",
         "zh": "他总是在护照夹里藏一张二十美元的备用钞票。"
-      }
+      },
+      "collocations": [
+        "stash cash away",
+        "secret stash",
+        "stash snacks"
+      ]
     },
     {
       "word": "cut back",
@@ -59,7 +72,12 @@
       "example": {
         "en": "We cut back on impulse delivery orders and noticed the difference immediately.",
         "zh": "我们削减了冲动点的外卖，效果立竿见影。"
-      }
+      },
+      "collocations": [
+        "cut back on sugar",
+        "cut back spending",
+        "cutbacks"
+      ]
     },
     {
       "word": "squander",
@@ -74,14 +92,31 @@
       "example": {
         "en": "He squandered his entire inheritance in less than two years.",
         "zh": "他在不到两年时间里把继承的遗产挥霍一空。"
-      }
+      },
+      "collocations": [
+        "squander a lead",
+        "squander time",
+        "squander savings"
+      ]
     }
   ],
   "links": {
-    "RU": ["money", "price", "company"],
-    "SD": ["invest", "buy"],
-    "FW": ["econ-prep", "econ-scale"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "money",
+      "price",
+      "company"
+    ],
+    "SD": [
+      "invest",
+      "buy"
+    ],
+    "FW": [
+      "econ-prep",
+      "econ-scale"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "守住现金流的四种姿态：主动节流叫 cut back，藏进私房小金库叫 stash，正规存银行叫 deposit，反面败光叫 squander。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "With her year-end bonus, she chose to {verb}.",
     "template_zh": "拿到年终奖后，她决定{zh_verb}。",
     "points": [
-      { "word": "squander", "past": "squander it", "zh_verb": "肆意挥霍一空", "x": 12, "y": 64, "tier": "micro", "note_zh": "极致反义：把钱和机会白白糟蹋掉。", "note_en": "Foolishly wastes a valuable sum or windfall." },
-      { "word": "cut back", "past": "cut back on extras", "zh_verb": "趁机削减日常多余开支", "x": 66, "y": 24, "tier": "micro", "note_zh": "从支出端节流：砍掉不必要的消费习惯。", "note_en": "Trims non-essential spending from the budget." },
-      { "word": "save", "past": "save it", "zh_verb": "存起来（通用）", "x": 68, "y": 54, "tier": "macro", "note_zh": "日常大词：最顺口的“省钱/攒钱”。", "note_en": "Everyday anchor for keeping or economizing money." },
-      { "word": "stash", "past": "stash it away", "zh_verb": "悄悄藏进应急小金库", "x": 86, "y": 16, "tier": "micro", "note_zh": "私密带画面感：塞进安全角落以备不时之需。", "note_en": "Tucks cash away in a private emergency spot." },
-      { "word": "deposit", "past": "deposit it", "zh_verb": "正规存进银行账户", "x": 90, "y": 86, "tier": "micro", "note_zh": "正式金融动作：资金落入银行账户。", "note_en": "Formal banking action placing funds in an account." }
+      {
+        "word": "squander",
+        "past": "squander it",
+        "zh_verb": "肆意挥霍一空",
+        "x": 12,
+        "y": 64,
+        "tier": "micro",
+        "note_zh": "极致反义：把钱和机会白白糟蹋掉。",
+        "note_en": "Foolishly wastes a valuable sum or windfall."
+      },
+      {
+        "word": "cut back",
+        "past": "cut back on extras",
+        "zh_verb": "趁机削减日常多余开支",
+        "x": 66,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "从支出端节流：砍掉不必要的消费习惯。",
+        "note_en": "Trims non-essential spending from the budget."
+      },
+      {
+        "word": "save",
+        "past": "save it",
+        "zh_verb": "存起来（通用）",
+        "x": 68,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "日常大词：最顺口的“省钱/攒钱”。",
+        "note_en": "Everyday anchor for keeping or economizing money."
+      },
+      {
+        "word": "stash",
+        "past": "stash it away",
+        "zh_verb": "悄悄藏进应急小金库",
+        "x": 86,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "私密带画面感：塞进安全角落以备不时之需。",
+        "note_en": "Tucks cash away in a private emergency spot."
+      },
+      {
+        "word": "deposit",
+        "past": "deposit it",
+        "zh_verb": "正规存进银行账户",
+        "x": 90,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "正式金融动作：资金落入银行账户。",
+        "note_en": "Formal banking action placing funds in an account."
+      }
     ]
   }
 }

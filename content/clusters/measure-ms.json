@@ -32,7 +32,12 @@
       "example": {
         "en": "Astronomers estimate that our galaxy holds over a hundred billion stars.",
         "zh": "天文学家估算我们的银河系拥有超过一千亿颗恒星。"
-      }
+      },
+      "collocations": [
+        "rough estimate",
+        "ballpark estimate",
+        "underestimate"
+      ]
     },
     {
       "word": "weigh",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Bakers weigh flour on a digital scale instead of scooping by volume.",
         "zh": "面包师用电子秤称量面粉，而不是按体积舀取。"
-      }
+      },
+      "collocations": [
+        "weigh options",
+        "weigh luggage",
+        "weigh in on"
+      ]
     },
     {
       "word": "gauge",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Pilots glance at fuel gauges before every short-hop takeoff.",
         "zh": "飞行员每次短途起飞前都会扫一眼燃油表。"
-      }
+      },
+      "collocations": [
+        "gauge interest",
+        "pressure gauge",
+        "hard to gauge"
+      ]
     },
     {
       "word": "calculate",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Navigators calculate ship speed by timing distance between coastal beacons.",
         "zh": "航海员通过计算海岸灯标之间的航行时间来推算船速。"
-      }
+      },
+      "collocations": [
+        "calculate the cost",
+        "calculated risk",
+        "quick calculation"
+      ]
     }
   ],
   "links": {

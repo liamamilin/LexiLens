@@ -1,9 +1,9 @@
 {
   "version": "1.0",
-  "total_clusters": 286,
+  "total_clusters": 290,
   "total_rus": 25,
   "total_series": 8,
-  "total_irregular_verbs": 90,
+  "total_irregular_verbs": 120,
   "clusters": [
     {
       "id": "ad",
@@ -1842,6 +1842,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "daily-modals",
+      "file": "daily-modals.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "must / should / might",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "doing-vs-to-do",
+      "file": "doing-vs-to-do.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "stop doing / to do",
+      "toy": "logic-switch"
+    },
+    {
       "id": "econ-prep",
       "file": "econ-prep.json",
       "category": "FW",
@@ -2082,6 +2100,15 @@
       "ru": "matter-space",
       "status": "evergreen",
       "macro": "clear / solid",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "on-time-in-time",
+      "file": "on-time-in-time.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "on time / in time",
       "toy": "logic-switch"
     },
     {
@@ -2505,6 +2532,15 @@
       "ru": "relationships",
       "status": "evergreen",
       "macro": "hello / bye",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "so-neither-reply",
+      "file": "so-neither-reply.json",
+      "category": "Others",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "me too / me neither",
       "toy": "context-mixer"
     },
     {

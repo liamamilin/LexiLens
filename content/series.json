@@ -335,7 +335,8 @@
             "ms-prep",
             "values-prep",
             "still-yet-already",
-            "for-since-during"
+            "for-since-during",
+            "on-time-in-time"
           ]
         },
         {
@@ -352,7 +353,9 @@
             "though-mind",
             "why-mind",
             "sci-cause",
-            "media-source"
+            "media-source",
+            "doing-vs-to-do",
+            "daily-modals"
           ]
         }
       ]
@@ -361,12 +364,12 @@
       "id": "pragmatics-idioms",
       "icon": "💬",
       "accent": "#d97706",
-      "badge_zh": "34 关全收 · 母语者活表达",
-      "badge_en": "All 34 Pragmatics & Idioms",
+      "badge_zh": "35 关全收 · 母语者活表达",
+      "badge_en": "All 35 Pragmatics & Idioms",
       "title_zh": "地道口语与社交语用全集",
       "title_en": "Speak Like a Native: Pragmatics & Idioms",
-      "desc_zh": "完整收录全站 34 个 Others 语用词簇：从寒暄告别、赞同致谢、远程视频会议到职场潜台词与生动习语，用语境调音台拿捏每一次说话的分寸。",
-      "desc_en": "All 34 pragmatic and idiomatic clusters in LexiLens — from small talk and video calls to diplomatic workplace English.",
+      "desc_zh": "完整收录全站 35 个 Others 语用词簇：从寒暄告别、接话共鸣、赞同致谢、远程视频会议到职场潜台词与生动习语，用语境调音台拿捏每一次说话的分寸。",
+      "desc_en": "All 35 pragmatic and idiomatic clusters in LexiLens — from small talk, reply echoes, and video calls to diplomatic workplace English.",
       "sections": [
         {
           "title_zh": "1. 日常礼貌、共情与对话润滑剂",
@@ -388,7 +391,8 @@
             "honest-hedging",
             "agree-disagree",
             "thank-compliment",
-            "small-talk"
+            "small-talk",
+            "so-neither-reply"
           ]
         },
         {

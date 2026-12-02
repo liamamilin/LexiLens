@@ -2,7 +2,10 @@
   "id": "tired",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["health", "work"],
+  "related_rus": [
+    "health",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "tired",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The warm afternoon sun in the train made everyone drowsy.",
         "zh": "火车上暖洋洋的午后阳光让每个人都昏昏欲睡。"
-      }
+      },
+      "collocations": [
+        "feel drowsy",
+        "drowsy afternoon",
+        "non-drowsy formula"
+      ]
     },
     {
       "word": "drained",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Four back-to-back client calls left me completely drained.",
         "zh": "连着四场客户电话打下来，我整个人彻底被掏空了。"
-      }
+      },
+      "collocations": [
+        "emotionally drained",
+        "battery drained",
+        "feel completely drained"
+      ]
     },
     {
       "word": "weary",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Weary travelers lined up quietly at the midnight baggage claim.",
         "zh": "舟车劳顿的旅客们在午夜行李转盘前安静地排着队。"
-      }
+      },
+      "collocations": [
+        "road-weary",
+        "grow weary of",
+        "weary traveler"
+      ]
     },
     {
       "word": "exhausted",
@@ -74,13 +92,27 @@
       "example": {
         "en": "By the time we finished moving boxes upstairs, everyone was exhausted.",
         "zh": "等我们把箱子全搬上楼，所有人都精疲力竭了。"
-      }
+      },
+      "collocations": [
+        "utterly exhausted",
+        "exhausted options",
+        "mentally exhausted"
+      ]
     }
   ],
   "links": {
-    "SD": ["sleep", "breathe", "walk"],
-    "RU": ["muscle", "pain"],
-    "Others": ["ouch"],
+    "SD": [
+      "sleep",
+      "breathe",
+      "walk"
+    ],
+    "RU": [
+      "muscle",
+      "pain"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "告别只会说 very tired：犯困用 drowsy，被社交/会议掏空用 drained，长期劳顿用 weary，彻底累瘫用 exhausted。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "By nine o'clock, she felt {verb}.",
     "template_zh": "到了九点钟，她觉得自己{zh_verb}。",
     "points": [
-      { "word": "drowsy", "past": "pleasantly drowsy", "zh_verb": "眼皮打架、昏昏欲睡", "x": 20, "y": 16, "tier": "micro", "note_zh": "困意主导，想立刻闭眼打个盹。", "note_en": "Sleepy, heavy-eyed, ready to nod off." },
-      { "word": "tired", "past": "a bit tired", "zh_verb": "有点累（通用）", "x": 46, "y": 46, "tier": "macro", "note_zh": "原点大词：日常百搭，不细分困还是心累。", "note_en": "Neutral everyday anchor for needing rest." },
-      { "word": "weary", "past": "travel-weary", "zh_verb": "长途劳顿、满身倦意", "x": 66, "y": 64, "tier": "micro", "note_zh": "长期奔波或反复拉锯积累出的深层疲倦。", "note_en": "Worn down by long endurance or repetition." },
-      { "word": "drained", "past": "emotionally drained", "zh_verb": "像电池归零般被彻底掏空", "x": 82, "y": 88, "tier": "micro", "note_zh": "偏重精神与情绪耗竭，连话都不想多说。", "note_en": "Mentally and emotionally emptied out." },
-      { "word": "exhausted", "past": "completely exhausted", "zh_verb": "精疲力竭、彻底累瘫了", "x": 92, "y": 38, "tier": "micro", "note_zh": "身心体力双双见底，疲劳最高级。", "note_en": "Total physical and mental burnout." }
+      {
+        "word": "drowsy",
+        "past": "pleasantly drowsy",
+        "zh_verb": "眼皮打架、昏昏欲睡",
+        "x": 20,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "困意主导，想立刻闭眼打个盹。",
+        "note_en": "Sleepy, heavy-eyed, ready to nod off."
+      },
+      {
+        "word": "tired",
+        "past": "a bit tired",
+        "zh_verb": "有点累（通用）",
+        "x": 46,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "原点大词：日常百搭，不细分困还是心累。",
+        "note_en": "Neutral everyday anchor for needing rest."
+      },
+      {
+        "word": "weary",
+        "past": "travel-weary",
+        "zh_verb": "长途劳顿、满身倦意",
+        "x": 66,
+        "y": 64,
+        "tier": "micro",
+        "note_zh": "长期奔波或反复拉锯积累出的深层疲倦。",
+        "note_en": "Worn down by long endurance or repetition."
+      },
+      {
+        "word": "drained",
+        "past": "emotionally drained",
+        "zh_verb": "像电池归零般被彻底掏空",
+        "x": 82,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "偏重精神与情绪耗竭，连话都不想多说。",
+        "note_en": "Mentally and emotionally emptied out."
+      },
+      {
+        "word": "exhausted",
+        "past": "completely exhausted",
+        "zh_verb": "精疲力竭、彻底累瘫了",
+        "x": 92,
+        "y": 38,
+        "tier": "micro",
+        "note_zh": "身心体力双双见底，疲劳最高级。",
+        "note_en": "Total physical and mental burnout."
+      }
     ]
   }
 }

@@ -2,7 +2,10 @@
   "id": "story",
   "category": "RU",
   "ru": "language",
-  "related_rus": ["media", "history"],
+  "related_rus": [
+    "media",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "story",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She opened her talk with a funny anecdote about ordering sea bass abroad.",
         "zh": "她用一段在国外点海鲈鱼的有趣小插曲开启了演讲。"
-      }
+      },
+      "collocations": [
+        "funny anecdote",
+        "personal anecdote",
+        "open with an anecdote"
+      ]
     },
     {
       "word": "metaphor",
@@ -44,7 +52,12 @@
       "example": {
         "en": "A 'living garden' is a clear metaphor for a website that grows cluster by cluster.",
         "zh": "“生长的花园”是一个再清晰不过的隐喻，形容按词簇持续生长的网站。"
-      }
+      },
+      "collocations": [
+        "vivid metaphor",
+        "mixed metaphor",
+        "extended metaphor"
+      ]
     },
     {
       "word": "cliché",
@@ -59,13 +72,28 @@
       "example": {
         "en": "Cut empty clichés like 'think outside the box' and show a real example instead.",
         "zh": "删掉“跳出框框思考”这种空洞陈词滥调，直接举一个真实例子。"
-      }
+      },
+      "collocations": [
+        "avoid clichés",
+        "movie cliché",
+        "total cliché"
+      ]
     }
   ],
   "links": {
-    "RU": ["word", "tone", "news"],
-    "SD": ["explain", "praise"],
-    "FW": ["lang-quote", "say-tell"],
+    "RU": [
+      "word",
+      "tone",
+      "news"
+    ],
+    "SD": [
+      "explain",
+      "praise"
+    ],
+    "FW": [
+      "lang-quote",
+      "say-tell"
+    ],
     "notes_zh": "打磨表达质感必备四件套：一句陈述（statement）→ 完整叙事（story）→ 真实小插曲（anecdote）→ 画面隐喻（metaphor），同时坚决避开陈词滥调（cliché）。"
   },
   "toy": {

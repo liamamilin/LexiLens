@@ -2,7 +2,10 @@
   "id": "remember-past",
   "category": "SD",
   "ru": "history",
-  "related_rus": ["mind", "media"],
+  "related_rus": [
+    "mind",
+    "media"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "remember",
@@ -29,7 +32,12 @@
       "example": {
         "en": "A new biography revisits the forgotten role of female codebreakers.",
         "zh": "一部新传记重新审视了女性密码破译员被遗忘的贡献。"
-      }
+      },
+      "collocations": [
+        "revisit old notes",
+        "revisit a decision",
+        "worth revisiting"
+      ]
     },
     {
       "word": "honor",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The botanical garden named its new glasshouse to honor the chief botanist.",
         "zh": "植物园以首席植物学家的名字命名新建的玻璃温室，以示致敬。"
-      }
+      },
+      "collocations": [
+        "honor a tradition",
+        "guest of honor",
+        "word of honor"
+      ]
     },
     {
       "word": "distort",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Selective editing can easily distort what witnesses actually said.",
         "zh": "选择性剪辑很容易歪曲目击者当时真正说过的话。"
-      }
+      },
+      "collocations": [
+        "distort the facts",
+        "distorted view",
+        "audio distortion"
+      ]
     },
     {
       "word": "erase",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Tearing down every old street sign risks erasing the neighborhood's past.",
         "zh": "拆掉所有老路牌可能会抹去这片街区的过往记忆。"
-      }
+      },
+      "collocations": [
+        "erase a mistake",
+        "erase boundaries",
+        "hard to erase"
+      ]
     }
   ],
   "links": {
-    "RU": ["period", "event", "heritage"],
-    "SD": ["record-past", "evolve"],
-    "FW": ["hist-prep", "hist-when"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "period",
+      "event",
+      "heritage"
+    ],
+    "SD": [
+      "record-past",
+      "evolve"
+    ],
+    "FW": [
+      "hist-prep",
+      "hist-when"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "对待历史记忆的五种态度：庄重致敬是 honor，客观重新审视是 revisit，普通记住是 remember，故意拧歪是 distort，彻底抹掉是 erase。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "Decades later, textbooks and speeches would {verb} that winter.",
     "template_zh": "几十年后，教科书和演讲会{zh_verb}那个冬天。",
     "points": [
-      { "word": "erase", "past": "erase", "zh_verb": "把关于它的记录彻底抹去", "x": 12, "y": 86, "tier": "micro", "note_zh": "归零消音：假装那段历史从未发生。", "note_en": "Wipes out all official trace of the past." },
-      { "word": "distort", "past": "distort", "zh_verb": "为了立场刻意歪曲真相", "x": 24, "y": 46, "tier": "micro", "note_zh": "扭曲变形：保留外壳却改写因果与细节。", "note_en": "Twists real facts into a biased shape." },
-      { "word": "remember", "past": "remember", "zh_verb": "平实地记住（通用）", "x": 54, "y": 24, "tier": "macro", "note_zh": "中性基准：只是没忘掉。", "note_en": "Neutral baseline for keeping something in mind." },
-      { "word": "revisit", "past": "revisit", "zh_verb": "带着新史料重新审视", "x": 78, "y": 58, "tier": "micro", "note_zh": "求真复盘：用新视角再次打量过去。", "note_en": "Re-examines the past with fresh perspective." },
-      { "word": "honor", "past": "honor", "zh_verb": "以敬意庄重纪念致敬", "x": 90, "y": 90, "tier": "micro", "note_zh": "最高敬意：公开铭记与礼赞先辈贡献。", "note_en": "Deep public respect and solemn tribute." }
+      {
+        "word": "erase",
+        "past": "erase",
+        "zh_verb": "把关于它的记录彻底抹去",
+        "x": 12,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "归零消音：假装那段历史从未发生。",
+        "note_en": "Wipes out all official trace of the past."
+      },
+      {
+        "word": "distort",
+        "past": "distort",
+        "zh_verb": "为了立场刻意歪曲真相",
+        "x": 24,
+        "y": 46,
+        "tier": "micro",
+        "note_zh": "扭曲变形：保留外壳却改写因果与细节。",
+        "note_en": "Twists real facts into a biased shape."
+      },
+      {
+        "word": "remember",
+        "past": "remember",
+        "zh_verb": "平实地记住（通用）",
+        "x": 54,
+        "y": 24,
+        "tier": "macro",
+        "note_zh": "中性基准：只是没忘掉。",
+        "note_en": "Neutral baseline for keeping something in mind."
+      },
+      {
+        "word": "revisit",
+        "past": "revisit",
+        "zh_verb": "带着新史料重新审视",
+        "x": 78,
+        "y": 58,
+        "tier": "micro",
+        "note_zh": "求真复盘：用新视角再次打量过去。",
+        "note_en": "Re-examines the past with fresh perspective."
+      },
+      {
+        "word": "honor",
+        "past": "honor",
+        "zh_verb": "以敬意庄重纪念致敬",
+        "x": 90,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "最高敬意：公开铭记与礼赞先辈贡献。",
+        "note_en": "Deep public respect and solemn tribute."
+      }
     ]
   }
 }

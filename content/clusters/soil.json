@@ -32,7 +32,12 @@
       "example": {
         "en": "Kick the dry dirt off your boots before stepping onto the porch.",
         "zh": "走上木廊前，把靴子上的干泥土抖掉。"
-      }
+      },
+      "collocations": [
+        "dirt road",
+        "dig in the dirt",
+        "dirt cheap"
+      ]
     },
     {
       "word": "compost",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Adding homemade compost every spring doubled our strawberry yield.",
         "zh": "每年春天加点自制堆肥，让我们的草莓产量翻了一倍。"
-      }
+      },
+      "collocations": [
+        "rich compost",
+        "garden compost",
+        "compost heap"
+      ]
     },
     {
       "word": "loam",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Root vegetables like carrots grow straightest in deep sandy loam.",
         "zh": "像胡萝卜这样的根茎类蔬菜，在深厚的沙质壤土里长得最笔直。"
-      }
+      },
+      "collocations": [
+        "fertile loam",
+        "sandy loam",
+        "rich dark loam"
+      ]
     }
   ],
   "links": {

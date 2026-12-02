@@ -2,7 +2,11 @@
   "id": "judge",
   "category": "SD",
   "ru": "values",
-  "related_rus": ["governance-law", "mind", "psychology"],
+  "related_rus": [
+    "governance-law",
+    "mind",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "judge",
@@ -29,7 +33,12 @@
       "example": {
         "en": "Taking a quiet walk helped him reflect on what he actually valued.",
         "zh": "安静散步帮他反思了自己真正看重的是什么。"
-      }
+      },
+      "collocations": [
+        "reflect on the year",
+        "deep reflection",
+        "reflect well on"
+      ]
     },
     {
       "word": "evaluate",
@@ -44,7 +53,12 @@
       "example": {
         "en": "Let's evaluate the policy by its real-world outcomes, not its slogans.",
         "zh": "让我们用现实结果而不是口号来评估这项政策。"
-      }
+      },
+      "collocations": [
+        "evaluate options",
+        "performance evaluation",
+        "objectively evaluate"
+      ]
     },
     {
       "word": "condemn",
@@ -59,7 +73,12 @@
       "example": {
         "en": "Community leaders came together to condemn the falsified report.",
         "zh": "社区领袖一致谴责那份造假报告。"
-      }
+      },
+      "collocations": [
+        "strongly condemn",
+        "widely condemned",
+        "condemn violence"
+      ]
     },
     {
       "word": "reconcile",
@@ -74,14 +93,31 @@
       "example": {
         "en": "Every growing city must reconcile rapid development with heritage preservation.",
         "zh": "每座成长中的城市都必须调和快速发展与遗产保护之间的张力。"
-      }
+      },
+      "collocations": [
+        "reconcile differences",
+        "reconcile accounts",
+        "hard to reconcile"
+      ]
     }
   ],
   "links": {
-    "RU": ["belief", "ethics", "meaning"],
-    "SD": ["choose", "justify"],
-    "FW": ["values-prep", "moral-adj"],
-    "Others": ["walk-the-talk"],
+    "RU": [
+      "belief",
+      "ethics",
+      "meaning"
+    ],
+    "SD": [
+      "choose",
+      "justify"
+    ],
+    "FW": [
+      "values-prep",
+      "moral-adj"
+    ],
+    "Others": [
+      "walk-the-talk"
+    ],
     "notes_zh": "价值判断的四种姿态：向内看（reflect）→ 中性评判（judge）→ 按标准冷静打分（evaluate）→ 严正划清底线（condemn）。"
   },
   "toy": {

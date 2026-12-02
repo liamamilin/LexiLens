@@ -2,7 +2,9 @@
   "id": "bird",
   "category": "RU",
   "ru": "life",
-  "related_rus": ["environment"],
+  "related_rus": [
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "bird",
@@ -29,7 +31,12 @@
       "example": {
         "en": "A pair of sparrows hopped across the patio hunting for crumbs.",
         "zh": "一对麻雀在露台上蹦跳着寻找面包屑。"
-      }
+      },
+      "collocations": [
+        "house sparrow",
+        "chirping sparrows",
+        "small as a sparrow"
+      ]
     },
     {
       "word": "hawk",
@@ -44,7 +51,12 @@
       "example": {
         "en": "A red-tailed hawk circled effortlessly above the ridge.",
         "zh": "一只红尾鹰在山脊上空毫不费力地盘旋。"
-      }
+      },
+      "collocations": [
+        "sharp-eyed hawk",
+        "red-tailed hawk",
+        "watch like a hawk"
+      ]
     },
     {
       "word": "heron",
@@ -59,14 +71,34 @@
       "example": {
         "en": "A great blue heron stood frozen in the reeds, waiting for a fish.",
         "zh": "一只大蓝鹭静立在芦苇荡里，一动不动地等着鱼游过来。"
-      }
+      },
+      "collocations": [
+        "great blue heron",
+        "heron by the pond",
+        "graceful heron"
+      ]
     }
   ],
   "links": {
-    "RU": ["animal", "tree", "fish", "plant", "wind"],
-    "SD": ["adapt", "hunt", "breed"],
-    "FW": ["life-prep", "life-where"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "animal",
+      "tree",
+      "fish",
+      "plant",
+      "wind"
+    ],
+    "SD": [
+      "adapt",
+      "hunt",
+      "breed"
+    ],
+    "FW": [
+      "life-prep",
+      "life-where"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "就像 fish → bass 一样，从 wildlife → bird → hawk → red-tailed hawk，2 分钟就能看清自然物种词汇的缩放层级。"
   },
   "toy": {

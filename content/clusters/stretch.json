@@ -2,7 +2,10 @@
   "id": "stretch",
   "category": "SD",
   "ru": "matter-space",
-  "related_rus": ["body", "technology"],
+  "related_rus": [
+    "body",
+    "technology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "stretch",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Steel coil springs compress smoothly under heavy train cars.",
         "zh": "钢制螺旋弹簧在沉重的火车车厢下平稳压缩。"
-      }
+      },
+      "collocations": [
+        "compress a file",
+        "air compression",
+        "cold compress"
+      ]
     },
     {
       "word": "bend",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Young bamboo stalks bend nearly to the ground in typhoons without breaking.",
         "zh": "台风来袭时，年轻的竹竿弯到几乎贴地却不会折断。"
-      }
+      },
+      "collocations": [
+        "bend the rules",
+        "around the bend",
+        "bend over backwards"
+      ]
     },
     {
       "word": "expand",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Steel bridge beams expand slightly on scorching summer afternoons.",
         "zh": "钢制桥梁在炙热的夏日午后会轻微热胀伸长。"
-      }
+      },
+      "collocations": [
+        "expand your vocabulary",
+        "rapid expansion",
+        "expand horizons"
+      ]
     },
     {
       "word": "shatter",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Frozen glass bottles shatter instantly if boiling water is poured inside.",
         "zh": "冰冻的玻璃瓶如果直接倒进开水，会瞬间炸裂成碎片。"
-      }
+      },
+      "collocations": [
+        "shatter glass",
+        "shatter a record",
+        "shattered expectations"
+      ]
     }
   ],
   "links": {
-    "RU": ["material", "space-scale", "light"],
-    "SD": ["measure-ms", "shine"],
-    "FW": ["ms-prep", "ms-shape"],
-    "Others": ["out-of-thin-air"],
+    "RU": [
+      "material",
+      "space-scale",
+      "light"
+    ],
+    "SD": [
+      "measure-ms",
+      "shine"
+    ],
+    "FW": [
+      "ms-prep",
+      "ms-shape"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
     "notes_zh": "物质受力的五种结局：受压变紧叫 compress，弯而不折叫 bend，拉长延展叫 stretch，四周胀大叫 expand，脆裂成碴叫 shatter。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "Under heavy pressure in the lab, the test bar started to {verb}.",
     "template_zh": "在实验室的高压测试下，那根测试棒开始{zh_verb}。",
     "points": [
-      { "word": "compress", "past": "compress", "zh_verb": "受压向内紧缩变短", "x": 16, "y": 24, "tier": "micro", "note_zh": "向内挤紧：体积或长度明显缩小。", "note_en": "Squeezes inward into smaller volume." },
-      { "word": "bend", "past": "bend", "zh_verb": "顺势弯曲改变角度", "x": 30, "y": 54, "tier": "micro", "note_zh": "柔韧形变：弯出弧度但不断裂。", "note_en": "Curves smoothly without snapping." },
-      { "word": "shatter", "past": "shatter", "zh_verb": "达到极限轰然碎成无数片", "x": 20, "y": 90, "tier": "micro", "note_zh": "脆性破坏极限：彻底崩碎无法恢复。", "note_en": "Violent brittle collapse into sharp fragments." },
-      { "word": "stretch", "past": "stretch", "zh_verb": "被拉长延展（通用）", "x": 78, "y": 26, "tier": "macro", "note_zh": "单向拉长：常见于弹性材料与肌肉拉伸。", "note_en": "Pulls longer without breaking." },
-      { "word": "expand", "past": "expand", "zh_verb": "受热或受压向四周膨胀变大", "x": 88, "y": 82, "tier": "micro", "note_zh": "全向扩张：体积与尺寸全面变大。", "note_en": "Grows outward in size or volume." }
+      {
+        "word": "compress",
+        "past": "compress",
+        "zh_verb": "受压向内紧缩变短",
+        "x": 16,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "向内挤紧：体积或长度明显缩小。",
+        "note_en": "Squeezes inward into smaller volume."
+      },
+      {
+        "word": "bend",
+        "past": "bend",
+        "zh_verb": "顺势弯曲改变角度",
+        "x": 30,
+        "y": 54,
+        "tier": "micro",
+        "note_zh": "柔韧形变：弯出弧度但不断裂。",
+        "note_en": "Curves smoothly without snapping."
+      },
+      {
+        "word": "shatter",
+        "past": "shatter",
+        "zh_verb": "达到极限轰然碎成无数片",
+        "x": 20,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "脆性破坏极限：彻底崩碎无法恢复。",
+        "note_en": "Violent brittle collapse into sharp fragments."
+      },
+      {
+        "word": "stretch",
+        "past": "stretch",
+        "zh_verb": "被拉长延展（通用）",
+        "x": 78,
+        "y": 26,
+        "tier": "macro",
+        "note_zh": "单向拉长：常见于弹性材料与肌肉拉伸。",
+        "note_en": "Pulls longer without breaking."
+      },
+      {
+        "word": "expand",
+        "past": "expand",
+        "zh_verb": "受热或受压向四周膨胀变大",
+        "x": 88,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "全向扩张：体积与尺寸全面变大。",
+        "note_en": "Grows outward in size or volume."
+      }
     ]
   }
 }

@@ -2,7 +2,10 @@
   "id": "understand",
   "category": "SD",
   "ru": "learning",
-  "related_rus": ["mind", "language"],
+  "related_rus": [
+    "mind",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "understand",
@@ -29,7 +32,12 @@
       "example": {
         "en": "New players catch on within thirty seconds of dragging the compass.",
         "zh": "新玩家拖动罗盘三十秒内就能摸到门道。"
-      }
+      },
+      "collocations": [
+        "catch on quickly",
+        "trend catching on",
+        "slow to catch on"
+      ]
     },
     {
       "word": "click",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The moment she flipped 'whereas', the whole difference finally clicked.",
         "zh": "她拨动 whereas 的那一刻，全部差别终于咔哒一下彻底通了。"
-      }
+      },
+      "collocations": [
+        "finally clicked",
+        "hit it off and click",
+        "click into place"
+      ]
     },
     {
       "word": "grasp",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Visual models help learners grasp abstract grammar rules quickly.",
         "zh": "可视化模型能帮学习者快速抓住抽象的语法规律。"
-      }
+      },
+      "collocations": [
+        "grasp the concept",
+        "within reach / grasp",
+        "quick grasp"
+      ]
     },
     {
       "word": "internalize",
@@ -74,13 +92,28 @@
       "example": {
         "en": "You truly own a word only after you internalize when not to use it.",
         "zh": "只有当你把“什么时候不该用它”也彻底内化了，才算真正拥有这个词。"
-      }
+      },
+      "collocations": [
+        "internalize a habit",
+        "internalize feedback",
+        "deeply internalized"
+      ]
     }
   ],
   "links": {
-    "RU": ["skill", "method", "mistake"],
-    "SD": ["learn", "practice", "know"],
-    "Others": ["got-it"],
+    "RU": [
+      "skill",
+      "method",
+      "mistake"
+    ],
+    "SD": [
+      "learn",
+      "practice",
+      "know"
+    ],
+    "Others": [
+      "got-it"
+    ],
     "notes_zh": "领悟的四个台阶：刚开窍（catch on）→ 咔哒顿悟（click）→ 抓牢本质（grasp）→ 化作本能（internalize）。"
   },
   "toy": {

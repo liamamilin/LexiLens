@@ -32,7 +32,12 @@
       "example": {
         "en": "The island deer are surprisingly tame and walk right up to hikers.",
         "zh": "这座岛上的鹿群出奇地温顺，会径直走到徒步者身边。"
-      }
+      },
+      "collocations": [
+        "tame a wild horse",
+        "tame inflation",
+        "tame color palette"
+      ]
     },
     {
       "word": "endangered",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Strict fishing bans helped the endangered sea turtle population slowly rebound.",
         "zh": "严格的禁渔令帮助濒危海龟种群数量缓缓回升。"
-      }
+      },
+      "collocations": [
+        "endangered species",
+        "critically endangered",
+        "endangered habitat"
+      ]
     },
     {
       "word": "extinct",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The flightless dodo went extinct less than a century after sailors arrived.",
         "zh": "不会飞的渡渡鸟在海员抵达后不到一个世纪就彻底灭绝了。"
-      }
+      },
+      "collocations": [
+        "go extinct",
+        "extinct volcano",
+        "on the brink of extinction"
+      ]
     }
   ],
   "links": {

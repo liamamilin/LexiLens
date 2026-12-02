@@ -2,7 +2,10 @@
   "id": "cry",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["psychology", "relationships"],
+  "related_rus": [
+    "psychology",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "cry",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I almost teared up reading the handwritten thank-you card.",
         "zh": "读到手写感谢卡时，我眼眶差点就湿润了。"
-      }
+      },
+      "collocations": [
+        "start to tear up",
+        "tear up at movies",
+        "eyes tearing up"
+      ]
     },
     {
       "word": "sniffle",
@@ -44,7 +52,12 @@
       "example": {
         "en": "You could hear quiet sniffles across the cinema as the credits rolled.",
         "zh": "片尾字幕升起时，影院里能听见此起彼伏轻声抽鼻子的声音。"
-      }
+      },
+      "collocations": [
+        "sniffle through a cold",
+        "quiet sniffles",
+        "tissue for sniffles"
+      ]
     },
     {
       "word": "weep",
@@ -59,7 +72,12 @@
       "example": {
         "en": "She sat by the window and wept quietly for a long time.",
         "zh": "她坐在窗边，安安静静地流了很久的眼泪。"
-      }
+      },
+      "collocations": [
+        "weep with joy",
+        "quietly weep",
+        "weeping willow"
+      ]
     },
     {
       "word": "sob",
@@ -74,13 +92,26 @@
       "example": {
         "en": "He buried his face in his hands and sobbed uncontrollably.",
         "zh": "他把脸埋进双手里，失声痛哭起来。"
-      }
+      },
+      "collocations": [
+        "sob uncontrollably",
+        "break down sobbing",
+        "choked sobs"
+      ]
     }
   ],
   "links": {
-    "RU": ["face", "fear"],
-    "SD": ["laugh", "breathe"],
-    "Others": ["ouch"],
+    "RU": [
+      "face",
+      "fear"
+    ],
+    "SD": [
+      "laugh",
+      "breathe"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "和 laugh 形成镜像：按「情绪崩溃强度」×「声音是否克制」就能 2 分钟分清 tear up / sniffle / weep / sob。"
   },
   "toy": {
@@ -96,11 +127,56 @@
     "template_en": "At the airport gate, she {verb}.",
     "template_zh": "在机场登机口，她{zh_verb}。",
     "points": [
-      { "word": "tear up", "past": "teared up", "zh_verb": "瞬间眼眶泛红湿润了", "x": 16, "y": 16, "tier": "micro", "note_zh": "泪花在眼眶里打转，克制而动人。", "note_en": "Eyes glistening with tears, holding it together." },
-      { "word": "sniffle", "past": "sniffled quietly", "zh_verb": "悄悄抽了抽鼻子", "x": 30, "y": 64, "tier": "micro", "note_zh": "有轻微吸鼻子的声响，情绪克制但藏不住。", "note_en": "Small audible sniffs while trying to stay composed." },
-      { "word": "cry", "past": "cried", "zh_verb": "哭了出来（通用）", "x": 54, "y": 54, "tier": "macro", "note_zh": "原点大词：日常最自然，涵盖所有流泪状态。", "note_en": "Neutral macro anchor for shedding tears." },
-      { "word": "weep", "past": "wept silently", "zh_verb": "安静而深沉地默默垂泪", "x": 86, "y": 20, "tier": "micro", "note_zh": "极深的悲伤或感动，但声音克制、泪流不止。", "note_en": "Deep, steady, quiet sorrow or joy." },
-      { "word": "sob", "past": "sobbed hard", "zh_verb": "肩膀颤抖着失声抽泣", "x": 92, "y": 90, "tier": "micro", "note_zh": "情绪彻底决堤，上气不接下气地剧烈抽泣。", "note_en": "Loud, gasping, uncontrollable crying." }
+      {
+        "word": "tear up",
+        "past": "teared up",
+        "zh_verb": "瞬间眼眶泛红湿润了",
+        "x": 16,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "泪花在眼眶里打转，克制而动人。",
+        "note_en": "Eyes glistening with tears, holding it together."
+      },
+      {
+        "word": "sniffle",
+        "past": "sniffled quietly",
+        "zh_verb": "悄悄抽了抽鼻子",
+        "x": 30,
+        "y": 64,
+        "tier": "micro",
+        "note_zh": "有轻微吸鼻子的声响，情绪克制但藏不住。",
+        "note_en": "Small audible sniffs while trying to stay composed."
+      },
+      {
+        "word": "cry",
+        "past": "cried",
+        "zh_verb": "哭了出来（通用）",
+        "x": 54,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "原点大词：日常最自然，涵盖所有流泪状态。",
+        "note_en": "Neutral macro anchor for shedding tears."
+      },
+      {
+        "word": "weep",
+        "past": "wept silently",
+        "zh_verb": "安静而深沉地默默垂泪",
+        "x": 86,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "极深的悲伤或感动，但声音克制、泪流不止。",
+        "note_en": "Deep, steady, quiet sorrow or joy."
+      },
+      {
+        "word": "sob",
+        "past": "sobbed hard",
+        "zh_verb": "肩膀颤抖着失声抽泣",
+        "x": 92,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "情绪彻底决堤，上气不接下气地剧烈抽泣。",
+        "note_en": "Loud, gasping, uncontrollable crying."
+      }
     ]
   }
 }

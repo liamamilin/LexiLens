@@ -32,7 +32,12 @@
       "example": {
         "en": "The full transcript was published in Sunday's newspaper.",
         "zh": "完整文字实录刊登在周日的报纸上。"
-      }
+      },
+      "collocations": [
+        "in the news",
+        "in print",
+        "in the headlines"
+      ]
     },
     {
       "word": "via",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Viewers around the world tuned in via the official livestream.",
         "zh": "全球观众通过官方网络直播收看了这场活动。"
-      }
+      },
+      "collocations": [
+        "send via email",
+        "stream via Wi-Fi",
+        "book via an app"
+      ]
     },
     {
       "word": "across",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The campaign launched across five platforms on the same morning.",
         "zh": "这场宣发同一天早上在五个平台上同步上线。"
-      }
+      },
+      "collocations": [
+        "across platforms",
+        "across social media",
+        "across time zones"
+      ]
     }
   ],
   "links": {

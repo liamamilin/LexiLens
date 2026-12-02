@@ -32,7 +32,12 @@
       "example": {
         "en": "Wind and solar are now the cheapest sources of new renewable power.",
         "zh": "风能和太阳能如今已是新增可再生电力中最便宜的来源。"
-      }
+      },
+      "collocations": [
+        "renewable energy",
+        "renewable source",
+        "100% renewable"
+      ]
     },
     {
       "word": "sustainable",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Sustainable forestry plants two saplings for every mature tree harvested.",
         "zh": "可持续林业每采伐一棵成树，就会补种两棵树苗。"
-      }
+      },
+      "collocations": [
+        "sustainable fashion",
+        "sustainable growth",
+        "long-term sustainability"
+      ]
     },
     {
       "word": "biodegradable",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The festival switched from foam cups to biodegradable plant-fiber bowls.",
         "zh": "音乐节把泡沫塑料杯换成了可生物降解的植物纤维碗。"
-      }
+      },
+      "collocations": [
+        "biodegradable packaging",
+        "compostable and biodegradable",
+        "break down naturally"
+      ]
     },
     {
       "word": "toxic",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Old batteries contain toxic metals and must never go into household trash.",
         "zh": "废旧电池含有有毒重金属，绝不能扔进普通生活垃圾桶。"
-      }
+      },
+      "collocations": [
+        "toxic waste",
+        "toxic fumes",
+        "toxic workplace"
+      ]
     }
   ],
   "links": {

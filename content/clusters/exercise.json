@@ -2,7 +2,10 @@
   "id": "exercise",
   "category": "SD",
   "ru": "health",
-  "related_rus": ["body", "daily-life"],
+  "related_rus": [
+    "body",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "exercise",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Take five minutes to stretch your calves and lower back after running.",
         "zh": "跑完步花五分钟拉伸一下小腿和下背部。"
-      }
+      },
+      "collocations": [
+        "morning stretch",
+        "stretch your legs",
+        "warm-up stretch"
+      ]
     },
     {
       "word": "jog",
@@ -44,7 +52,12 @@
       "example": {
         "en": "We went for a slow morning jog along the quiet canal.",
         "zh": "早上我们沿着安静的运河边慢跑了一圈。"
-      }
+      },
+      "collocations": [
+        "light jog",
+        "jog around the park",
+        "jog my memory"
+      ]
     },
     {
       "word": "lift",
@@ -59,7 +72,12 @@
       "example": {
         "en": "She prefers to lift heavy weights twice a week and swim on Fridays.",
         "zh": "她喜欢每周两次大重量力量训练，周五去游泳。"
-      }
+      },
+      "collocations": [
+        "lift weights",
+        "heavy lifting",
+        "give someone a lift"
+      ]
     },
     {
       "word": "sprint",
@@ -74,13 +92,29 @@
       "example": {
         "en": "He sprinted the final hundred meters to beat the closing gate.",
         "zh": "他最后一百米全力冲刺，赶在闸门关闭前跑了过去。"
-      }
+      },
+      "collocations": [
+        "final sprint",
+        "two-week sprint",
+        "full sprint"
+      ]
     }
   ],
   "links": {
-    "RU": ["muscle", "bone", "heart", "injury"],
-    "SD": ["fit", "walk", "breathe"],
-    "FW": ["health-prep"],
+    "RU": [
+      "muscle",
+      "bone",
+      "heart",
+      "injury"
+    ],
+    "SD": [
+      "fit",
+      "walk",
+      "breathe"
+    ],
+    "FW": [
+      "health-prep"
+    ],
     "notes_zh": "和 muscle、heart 直接联动：用「强度高低」×「偏有氧心肺还是偏抗阻/柔韧」一画，stretch / jog / lift / sprint 一目了然。"
   },
   "toy": {
@@ -96,11 +130,56 @@
     "template_en": "On Tuesday evenings, he likes to {verb} for half an hour.",
     "template_zh": "周二晚上，他喜欢花半小时{zh_verb}。",
     "points": [
-      { "word": "stretch", "past": "stretch gently", "zh_verb": "轻柔地拉伸放松筋骨", "x": 16, "y": 22, "tier": "micro", "note_zh": "低心率、拉开僵硬关节与肌肉，恢复必备。", "note_en": "Low-heart-rate mobility and muscle release." },
-      { "word": "jog", "past": "jog easily", "zh_verb": "轻松慢跑刷个有氧", "x": 38, "y": 76, "tier": "micro", "note_zh": "中等心肺有氧，呼吸平稳、适合减压。", "note_en": "Steady, conversational aerobic running." },
-      { "word": "exercise", "past": "exercise", "zh_verb": "锻炼身体（通用）", "x": 50, "y": 48, "tier": "macro", "note_zh": "原点大词：泛指任何锻炼，不挑形式。", "note_en": "Neutral macro anchor for working out." },
-      { "word": "lift", "past": "lift weights", "zh_verb": "举铁做力量抗阻训练", "x": 78, "y": 24, "tier": "micro", "note_zh": "高负荷抗阻，主攻肌肉力量与骨骼强韧。", "note_en": "High-resistance strength and bone-building work." },
-      { "word": "sprint", "past": "sprint intervals", "zh_verb": "高强度全力冲刺间歇跑", "x": 92, "y": 86, "tier": "micro", "note_zh": "心率飙到顶格的短时爆发，也指研发冲刺周期。", "note_en": "Maximum-effort bursts of speed." }
+      {
+        "word": "stretch",
+        "past": "stretch gently",
+        "zh_verb": "轻柔地拉伸放松筋骨",
+        "x": 16,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "低心率、拉开僵硬关节与肌肉，恢复必备。",
+        "note_en": "Low-heart-rate mobility and muscle release."
+      },
+      {
+        "word": "jog",
+        "past": "jog easily",
+        "zh_verb": "轻松慢跑刷个有氧",
+        "x": 38,
+        "y": 76,
+        "tier": "micro",
+        "note_zh": "中等心肺有氧，呼吸平稳、适合减压。",
+        "note_en": "Steady, conversational aerobic running."
+      },
+      {
+        "word": "exercise",
+        "past": "exercise",
+        "zh_verb": "锻炼身体（通用）",
+        "x": 50,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "原点大词：泛指任何锻炼，不挑形式。",
+        "note_en": "Neutral macro anchor for working out."
+      },
+      {
+        "word": "lift",
+        "past": "lift weights",
+        "zh_verb": "举铁做力量抗阻训练",
+        "x": 78,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "高负荷抗阻，主攻肌肉力量与骨骼强韧。",
+        "note_en": "High-resistance strength and bone-building work."
+      },
+      {
+        "word": "sprint",
+        "past": "sprint intervals",
+        "zh_verb": "高强度全力冲刺间歇跑",
+        "x": 92,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "心率飙到顶格的短时爆发，也指研发冲刺周期。",
+        "note_en": "Maximum-effort bursts of speed."
+      }
     ]
   }
 }

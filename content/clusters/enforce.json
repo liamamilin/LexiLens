@@ -2,7 +2,10 @@
   "id": "enforce",
   "category": "SD",
   "ru": "governance-law",
-  "related_rus": ["work", "society"],
+  "related_rus": [
+    "work",
+    "society"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "enforce",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Every local restaurant must comply with the new food-labeling rule.",
         "zh": "每家本地餐厅都必须遵守新的食品标签规定。"
-      }
+      },
+      "collocations": [
+        "comply with rules",
+        "strictly comply",
+        "full compliance"
+      ]
     },
     {
       "word": "waive",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The clerk agreed to waive the late fee since it was our first mistake.",
         "zh": "鉴于我们是初犯，职员同意免除这笔滞纳金。"
-      }
+      },
+      "collocations": [
+        "waive the fee",
+        "waive a requirement",
+        "fee waiver"
+      ]
     },
     {
       "word": "repeal",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Voters backed a ballot measure to repeal the outdated zoning law.",
         "zh": "选民支持了一项废除过时分区法规的公投提案。"
-      }
+      },
+      "collocations": [
+        "repeal a law",
+        "vote to repeal",
+        "repeal old rules"
+      ]
     },
     {
       "word": "crack down on",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Inspectors launched a campaign to crack down on counterfeit tickets.",
         "zh": "监管人员发起专项行动，严厉打击假票倒卖。"
-      }
+      },
+      "collocations": [
+        "crack down on fraud",
+        "crackdown on speeding",
+        "strict crackdown"
+      ]
     }
   ],
   "links": {
-    "RU": ["rule", "right", "court"],
-    "SD": ["ban", "pass-law", "manage"],
-    "FW": ["gov-modal", "gov-prep"],
-    "Others": ["by-the-book"],
+    "RU": [
+      "rule",
+      "right",
+      "court"
+    ],
+    "SD": [
+      "ban",
+      "pass-law",
+      "manage"
+    ],
+    "FW": [
+      "gov-modal",
+      "gov-prep"
+    ],
+    "Others": [
+      "by-the-book"
+    ],
     "notes_zh": "规矩落地的五种姿势：彻底废除叫 repeal，个案免除叫 waive，自觉遵守叫 comply with，常规执行叫 enforce，重拳整治叫 crack down on。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "Instead of ignoring the parking rule, the city decided to {verb} it.",
     "template_zh": "市政府没有对这条停车规定置之不理，而是决定{zh_verb}。",
     "points": [
-      { "word": "waive", "past": "waive", "zh_verb": "对首次违规破例豁免", "x": 16, "y": 24, "tier": "micro", "note_zh": "个案网开一面：规则还在，但这次免罚。", "note_en": "Drops the penalty for one special case." },
-      { "word": "repeal", "past": "repeal", "zh_verb": "干脆立法彻底废除", "x": 14, "y": 86, "tier": "micro", "note_zh": "制度级撤回：把旧规矩从根本上删掉。", "note_en": "Erases the rule from the books permanently." },
-      { "word": "comply with", "past": "comply with", "zh_verb": "要求所有部门自觉遵守", "x": 62, "y": 26, "tier": "micro", "note_zh": "从受众侧发力：老老实实照章合规。", "note_en": "Focuses on following the rule willingly." },
-      { "word": "enforce", "past": "enforce", "zh_verb": "照章严格执行（通用）", "x": 74, "y": 58, "tier": "macro", "note_zh": "执法大词：派人巡查开单，确保落地。", "note_en": "Standard active enforcement of existing rules." },
-      { "word": "crack down on", "past": "crack down on", "zh_verb": "展开专项行动重拳整治", "x": 90, "y": 90, "tier": "micro", "note_zh": "最高执法烈度：集中重拳打击违规者。", "note_en": "Sudden, severe enforcement sweep." }
+      {
+        "word": "waive",
+        "past": "waive",
+        "zh_verb": "对首次违规破例豁免",
+        "x": 16,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "个案网开一面：规则还在，但这次免罚。",
+        "note_en": "Drops the penalty for one special case."
+      },
+      {
+        "word": "repeal",
+        "past": "repeal",
+        "zh_verb": "干脆立法彻底废除",
+        "x": 14,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "制度级撤回：把旧规矩从根本上删掉。",
+        "note_en": "Erases the rule from the books permanently."
+      },
+      {
+        "word": "comply with",
+        "past": "comply with",
+        "zh_verb": "要求所有部门自觉遵守",
+        "x": 62,
+        "y": 26,
+        "tier": "micro",
+        "note_zh": "从受众侧发力：老老实实照章合规。",
+        "note_en": "Focuses on following the rule willingly."
+      },
+      {
+        "word": "enforce",
+        "past": "enforce",
+        "zh_verb": "照章严格执行（通用）",
+        "x": 74,
+        "y": 58,
+        "tier": "macro",
+        "note_zh": "执法大词：派人巡查开单，确保落地。",
+        "note_en": "Standard active enforcement of existing rules."
+      },
+      {
+        "word": "crack down on",
+        "past": "crack down on",
+        "zh_verb": "展开专项行动重拳整治",
+        "x": 90,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "最高执法烈度：集中重拳打击违规者。",
+        "note_en": "Sudden, severe enforcement sweep."
+      }
     ]
   }
 }

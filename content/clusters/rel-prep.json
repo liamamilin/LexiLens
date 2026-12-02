@@ -2,7 +2,10 @@
   "id": "rel-prep",
   "category": "FW",
   "ru": "relationships",
-  "related_rus": ["psychology", "work"],
+  "related_rus": [
+    "psychology",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "to / with / between",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Even after moving abroad, he stayed very close to his younger sister.",
         "zh": "即使搬到国外之后，他和妹妹依然非常亲近。"
-      }
+      },
+      "collocations": [
+        "close to my family",
+        "kind to strangers",
+        "loyal to friends"
+      ]
     },
     {
       "word": "with (get along with / honest with)",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Being honest with each other early prevents tiny friction from growing.",
         "zh": "早点彼此坦诚相待，就能防止小摩擦越滚越大。"
-      }
+      },
+      "collocations": [
+        "get along with everyone",
+        "honest with you",
+        "patient with kids"
+      ]
     },
     {
       "word": "between (trust between / rift between)",
@@ -59,13 +72,29 @@
       "example": {
         "en": "Just between you and me, I think the surprise gift will make her day.",
         "zh": "就你我知道啊，我觉得这份惊喜礼物一定会让她开心一整天。"
-      }
+      },
+      "collocations": [
+        "trust between partners",
+        "bond between siblings",
+        "bridge between"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "trust", "conflict"],
-    "SD": ["meet", "argue", "support"],
-    "FW": ["rel-who", "feel-prep"],
+    "RU": [
+      "friend",
+      "trust",
+      "conflict"
+    ],
+    "SD": [
+      "meet",
+      "argue",
+      "support"
+    ],
+    "FW": [
+      "rel-who",
+      "feel-prep"
+    ],
     "notes_zh": "一句话防错：对待态度/结婚用 to（kind to / married to），面对面相处用 with（get along with），两人之间的纽带或裂痕用 between！"
   },
   "toy": {

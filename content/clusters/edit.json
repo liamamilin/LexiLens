@@ -32,7 +32,12 @@
       "example": {
         "en": "Trimming the first two paragraphs gave the article a much faster hook.",
         "zh": "删掉前两段冗余后，文章开头的抓人感强多了。"
-      }
+      },
+      "collocations": [
+        "trim the fat",
+        "trim a video",
+        "trim down"
+      ]
     },
     {
       "word": "proofread",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Always proofread the headline twice — typos there are the hardest to miss.",
         "zh": "标题一定要校对两遍，那里的错别字最显眼。"
-      }
+      },
+      "collocations": [
+        "proofread carefully",
+        "quick proofread",
+        "proofread before sending"
+      ]
     },
     {
       "word": "censor",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The documentary was heavily censored before its theatrical release.",
         "zh": "那部纪录片在院线上映前遭到了大幅删减审查。"
-      }
+      },
+      "collocations": [
+        "censor content",
+        "heavy censorship",
+        "self-censor"
+      ]
     }
   ],
   "links": {

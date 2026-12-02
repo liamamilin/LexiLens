@@ -2,7 +2,10 @@
   "id": "trust",
   "category": "RU",
   "ru": "relationships",
-  "related_rus": ["psychology", "work"],
+  "related_rus": [
+    "psychology",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "trust",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Years of working side by side built an easy familiarity between them.",
         "zh": "多年并肩共事在他们之间建立起轻松的熟稔感。"
-      }
+      },
+      "collocations": [
+        "build familiarity",
+        "sense of familiarity",
+        "familiar with"
+      ]
     },
     {
       "word": "rapport",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Good listeners build genuine rapport within the first five minutes.",
         "zh": "善于倾听的人在头五分钟内就能建立起真诚的沟通默契。"
-      }
+      },
+      "collocations": [
+        "build rapport",
+        "instant rapport",
+        "warm rapport"
+      ]
     },
     {
       "word": "loyalty",
@@ -59,14 +72,30 @@
       "example": {
         "en": "Quiet loyalty shows up most clearly when things get tough.",
         "zh": "安静的忠诚往往在最艰难的时刻才看得最清楚。"
-      }
+      },
+      "collocations": [
+        "brand loyalty",
+        "fierce loyalty",
+        "earn loyalty"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "conflict"],
-    "SD": ["support", "meet"],
-    "FW": ["rel-prep", "rel-who"],
-    "Others": ["no-worries"],
+    "RU": [
+      "friend",
+      "conflict"
+    ],
+    "SD": [
+      "support",
+      "meet"
+    ],
+    "FW": [
+      "rel-prep",
+      "rel-who"
+    ],
+    "Others": [
+      "no-worries"
+    ],
     "notes_zh": "英文把人与人的连接分得很细：面熟顺眼是 familiarity，聊得同频是 rapport，放心托付是 trust，逆境不散是 loyalty。"
   },
   "toy": {

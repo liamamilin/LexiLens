@@ -2,7 +2,10 @@
   "id": "skin",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["health", "daily-life"],
+  "related_rus": [
+    "health",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "skin",
@@ -29,7 +32,12 @@
       "example": {
         "en": "A dusting of freckles appeared across her nose every summer.",
         "zh": "每年夏天她的鼻梁上都会冒出一层淡淡的小雀斑。"
-      }
+      },
+      "collocations": [
+        "cute freckles",
+        "sun-kissed freckles",
+        "freckled nose"
+      ]
     },
     {
       "word": "scar",
@@ -44,7 +52,12 @@
       "example": {
         "en": "He still has a faint scar above his eyebrow from a childhood bike fall.",
         "zh": "他眉骨上方还留着小时候骑车摔跤的一道淡疤。"
-      }
+      },
+      "collocations": [
+        "faint scar",
+        "emotional scar",
+        "leave a scar"
+      ]
     },
     {
       "word": "blister",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Breaking in stiff hiking boots gave me a blister on each heel.",
         "zh": "穿硬邦邦的新徒步鞋磨合，把我的两个脚后跟都磨出了水泡。"
-      }
+      },
+      "collocations": [
+        "foot blister",
+        "blistering heat",
+        "get a blister"
+      ]
     },
     {
       "word": "pore",
@@ -74,13 +92,26 @@
       "example": {
         "en": "Warm steam helps open clogged pores before cleansing.",
         "zh": "洁面前的温热蒸汽有助于打开堵塞的毛孔。"
-      }
+      },
+      "collocations": [
+        "clogged pores",
+        "pore over a book",
+        "tighten pores"
+      ]
     }
   ],
   "links": {
-    "RU": ["face", "hand", "pain"],
-    "SD": ["touch"],
-    "Others": ["ouch"],
+    "RU": [
+      "face",
+      "hand",
+      "pain"
+    ],
+    "SD": [
+      "touch"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "从整层 skin 一路放大到疤痕（scar）、水泡（blister）与微观毛孔（pore），护肤、看病和人物描写一下精准很多。"
   },
   "toy": {

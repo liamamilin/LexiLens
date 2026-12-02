@@ -2,7 +2,10 @@
   "id": "ad",
   "category": "RU",
   "ru": "media",
-  "related_rus": ["economy", "language"],
+  "related_rus": [
+    "economy",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "ad",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The Super Bowl commercial cost millions for thirty seconds.",
         "zh": "那支三十秒的超级碗插播广告烧掉了数百万美元。"
-      }
+      },
+      "collocations": [
+        "TV commercial",
+        "commercial break",
+        "air a commercial"
+      ]
     },
     {
       "word": "sponsor",
@@ -44,7 +52,12 @@
       "example": {
         "en": "This episode is brought to you by our longtime sponsor.",
         "zh": "本期节目由我们的长期赞助商呈献。"
-      }
+      },
+      "collocations": [
+        "title sponsor",
+        "sponsored post",
+        "find a sponsor"
+      ]
     },
     {
       "word": "clickbait",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Don't fall for that clickbait — the article says nothing new.",
         "zh": "别上那个标题党的当了，点进去根本没新东西。"
-      }
+      },
+      "collocations": [
+        "clickbait headline",
+        "pure clickbait",
+        "avoid clickbait"
+      ]
     },
     {
       "word": "propaganda",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Critical readers learn to separate verified reporting from propaganda.",
         "zh": "有判断力的读者会学会把核实报道和洗脑宣传区分开。"
-      }
+      },
+      "collocations": [
+        "political propaganda",
+        "spread propaganda",
+        "state propaganda"
+      ]
     }
   ],
   "links": {
-    "RU": ["news", "post", "word"],
-    "SD": ["report", "share", "praise"],
-    "FW": ["media-source"],
-    "Others": ["spoiler-alert"],
+    "RU": [
+      "news",
+      "post",
+      "word"
+    ],
+    "SD": [
+      "report",
+      "share",
+      "praise"
+    ],
+    "FW": [
+      "media-source"
+    ],
+    "Others": [
+      "spoiler-alert"
+    ],
     "notes_zh": "同样是“想说服你”的信息，按商业插播、原生赞助、骗点击、系统洗脑四层拆开，瞬间看穿媒体背后的意图。"
   },
   "toy": {

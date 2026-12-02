@@ -2,7 +2,10 @@
   "id": "stress",
   "category": "RU",
   "ru": "psychology",
-  "related_rus": ["health", "work"],
+  "related_rus": [
+    "health",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "stress",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Stepping away from the news for a week eased his morning anxiety.",
         "zh": "停看新闻一周后，他早晨的焦虑感减轻了不少。"
-      }
+      },
+      "collocations": [
+        "social anxiety",
+        "ease anxiety",
+        "anxious feeling"
+      ]
     },
     {
       "word": "overwhelm",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Breaking a giant goal into tiny steps stops overwhelm before it starts.",
         "zh": "把大目标拆成小步骤，就能从源头止住那种不堪重负感。"
-      }
+      },
+      "collocations": [
+        "sensory overwhelm",
+        "feel overwhelmed",
+        "total overwhelm"
+      ]
     },
     {
       "word": "trauma",
@@ -59,14 +72,32 @@
       "example": {
         "en": "Steady support from trusted friends helps people heal from past trauma.",
         "zh": "来自信任好友的稳定支持，有助于人们从过往心理创伤中走出。"
-      }
+      },
+      "collocations": [
+        "past trauma",
+        "heal from trauma",
+        "emotional trauma"
+      ]
     }
   ],
   "links": {
-    "RU": ["mood", "fear", "pain"],
-    "SD": ["cope", "angry", "sad"],
-    "FW": ["feel-prep", "ed-ing"],
-    "Others": ["hang-in-there"],
+    "RU": [
+      "mood",
+      "fear",
+      "pain"
+    ],
+    "SD": [
+      "cope",
+      "angry",
+      "sad"
+    ],
+    "FW": [
+      "feel-prep",
+      "ed-ing"
+    ],
+    "Others": [
+      "hang-in-there"
+    ],
     "notes_zh": "区分现代人最常说的三种压迫感：外部推力叫 pressure，内部绷紧叫 stress，停不下来的未来担忧叫 anxiety，事情堆爆卡机叫 overwhelm。"
   },
   "toy": {

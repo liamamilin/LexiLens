@@ -2,7 +2,10 @@
   "id": "support",
   "category": "SD",
   "ru": "relationships",
-  "related_rus": ["work", "psychology"],
+  "related_rus": [
+    "work",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "help",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Good teammates always look out for each other before deadlines.",
         "zh": "好队友总会在截止日期前互相留心照应。"
-      }
+      },
+      "collocations": [
+        "look out for each other",
+        "look out for scams",
+        "on the lookout"
+      ]
     },
     {
       "word": "back up",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Thank you for backing me up during that tough design review.",
         "zh": "谢谢你在那场尖锐的设计评审会上公开力挺我。"
-      }
+      },
+      "collocations": [
+        "back up your files",
+        "back me up",
+        "traffic backed up"
+      ]
     },
     {
       "word": "stand by",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Real friends stand by you long after the celebration ends.",
         "zh": "真正的朋友会在热闹散场很久之后依然守在你身旁。"
-      }
+      },
+      "collocations": [
+        "stand by a friend",
+        "standby mode",
+        "stand by your word"
+      ]
     },
     {
       "word": "mentor",
@@ -74,14 +92,31 @@
       "example": {
         "en": "She spent years mentoring young writers in the community.",
         "zh": "她花了好几年时间在社区里悉心带教年轻作者。"
-      }
+      },
+      "collocations": [
+        "mentor juniors",
+        "great mentor",
+        "reverse mentoring"
+      ]
     }
   ],
   "links": {
-    "RU": ["trust", "friend"],
-    "SD": ["meet", "cope"],
-    "FW": ["rel-who", "rel-prep"],
-    "Others": ["no-worries", "hang-in-there"],
+    "RU": [
+      "trust",
+      "friend"
+    ],
+    "SD": [
+      "meet",
+      "cope"
+    ],
+    "FW": [
+      "rel-who",
+      "rel-prep"
+    ],
+    "Others": [
+      "no-worries",
+      "hang-in-there"
+    ],
     "notes_zh": "支持别人的层次感：日常搭把手是 help，暗中留心护着是 look out for，会议室公开撑腰是 back up，低谷不离不弃是 stand by，长期引路是 mentor。"
   },
   "toy": {

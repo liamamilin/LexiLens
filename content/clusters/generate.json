@@ -32,7 +32,12 @@
       "example": {
         "en": "Tidal dams harness powerful ocean currents twice every day.",
         "zh": "潮汐大坝每天两次捕获并利用澎湃的海流发电。"
-      }
+      },
+      "collocations": [
+        "harness wind power",
+        "harness AI",
+        "harness momentum"
+      ]
     },
     {
       "word": "store",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Grid-scale batteries store noon sunshine to light up evening kitchens.",
         "zh": "电网级电池把正午的阳光储存起来，用来点亮夜晚的厨房。"
-      }
+      },
+      "collocations": [
+        "store energy",
+        "battery storage",
+        "store locally"
+      ]
     },
     {
       "word": "transmit",
@@ -62,7 +72,12 @@
       "example": {
         "en": "High-voltage lines transmit clean hydro power hundreds of miles to coastal cities.",
         "zh": "高压输电线把清洁水电输送到数百英里外的沿海城市。"
-      }
+      },
+      "collocations": [
+        "transmit signals",
+        "transmit data",
+        "power transmission"
+      ]
     }
   ],
   "links": {

@@ -2,7 +2,10 @@
   "id": "automate",
   "category": "SD",
   "ru": "technology",
-  "related_rus": ["work", "economy"],
+  "related_rus": [
+    "work",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "automate",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Restarting the Wi-Fi router cleared the dropped connection in thirty seconds.",
         "zh": "重启 Wi-Fi 路由器三十秒就治好了断连问题。"
-      }
+      },
+      "collocations": [
+        "restart the app",
+        "hit restart",
+        "fresh restart"
+      ]
     },
     {
       "word": "sync",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Notes sync across my phone and laptop the moment Wi-Fi reconnects.",
         "zh": "只要一连上 Wi-Fi，笔记就会在我的手机和笔记本之间同步。"
-      }
+      },
+      "collocations": [
+        "sync across devices",
+        "auto-sync",
+        "out of sync"
+      ]
     },
     {
       "word": "optimize",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Compressing large icons optimized the landing page to load under one second.",
         "zh": "压缩大图后，首页被优化到一秒内即可加载完毕。"
-      }
+      },
+      "collocations": [
+        "optimize performance",
+        "optimize for mobile",
+        "workflow optimization"
+      ]
     },
     {
       "word": "shut down",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Security teams shut down the compromised server before data could leak.",
         "zh": "安全团队在数据可能泄露前果断关停了被入侵的服务器。"
-      }
+      },
+      "collocations": [
+        "shut down the server",
+        "shut down for maintenance",
+        "force shut down"
+      ]
     }
   ],
   "links": {
-    "RU": ["system", "tool", "bug"],
-    "SD": ["design-tech", "fix-tech"],
-    "FW": ["tech-prep", "tech-adj"],
-    "Others": ["cutting-edge"],
+    "RU": [
+      "system",
+      "tool",
+      "bug"
+    ],
+    "SD": [
+      "design-tech",
+      "fix-tech"
+    ],
+    "FW": [
+      "tech-prep",
+      "tech-adj"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
     "notes_zh": "运维与运行的五种动作：停机止损叫 shut down，重启救场叫 restart，多端对齐叫 sync，无人值守叫 automate，榨出极限性能叫 optimize。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "When traffic tripled overnight, the engineering team had to {verb} the system.",
     "template_zh": "当流量一夜之间翻了三倍时，工程团队必须将系统{zh_verb}。",
     "points": [
-      { "word": "shut down", "past": "shut down", "zh_verb": "紧急停机下线以防雪崩", "x": 14, "y": 82, "tier": "micro", "note_zh": "最果断刹车：直接断电或下线止损。", "note_en": "Hard stop — takes the service offline safely." },
-      { "word": "restart", "past": "restart", "zh_verb": "快速重启清空卡死状态", "x": 22, "y": 20, "tier": "micro", "note_zh": "基础急救：关掉再开，重置内存与连接。", "note_en": "Basic reset to clear stuck processes." },
-      { "word": "sync", "past": "sync", "zh_verb": "跨节点同步对齐状态", "x": 64, "y": 24, "tier": "micro", "note_zh": "多端一致：让所有副本保持同一份最新真相。", "note_en": "Keeps distributed nodes aligned." },
-      { "word": "automate", "past": "automate", "zh_verb": "配置自动扩容（通用）", "x": 82, "y": 60, "tier": "macro", "note_zh": "告别手工盯屏：让规则自动响应流量。", "note_en": "Lets software handle scaling automatically." },
-      { "word": "optimize", "past": "optimize", "zh_verb": "深度调优压榨每一毫秒", "x": 92, "y": 90, "tier": "micro", "note_zh": "最高工程精度：降低延迟、省下算力成本。", "note_en": "Peak efficiency — fastest response at lowest cost." }
+      {
+        "word": "shut down",
+        "past": "shut down",
+        "zh_verb": "紧急停机下线以防雪崩",
+        "x": 14,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "最果断刹车：直接断电或下线止损。",
+        "note_en": "Hard stop — takes the service offline safely."
+      },
+      {
+        "word": "restart",
+        "past": "restart",
+        "zh_verb": "快速重启清空卡死状态",
+        "x": 22,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "基础急救：关掉再开，重置内存与连接。",
+        "note_en": "Basic reset to clear stuck processes."
+      },
+      {
+        "word": "sync",
+        "past": "sync",
+        "zh_verb": "跨节点同步对齐状态",
+        "x": 64,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "多端一致：让所有副本保持同一份最新真相。",
+        "note_en": "Keeps distributed nodes aligned."
+      },
+      {
+        "word": "automate",
+        "past": "automate",
+        "zh_verb": "配置自动扩容（通用）",
+        "x": 82,
+        "y": 60,
+        "tier": "macro",
+        "note_zh": "告别手工盯屏：让规则自动响应流量。",
+        "note_en": "Lets software handle scaling automatically."
+      },
+      {
+        "word": "optimize",
+        "past": "optimize",
+        "zh_verb": "深度调优压榨每一毫秒",
+        "x": 92,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "最高工程精度：降低延迟、省下算力成本。",
+        "note_en": "Peak efficiency — fastest response at lowest cost."
+      }
     ]
   }
 }

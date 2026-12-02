@@ -2,7 +2,10 @@
   "id": "hear",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["language", "mind"],
+  "related_rus": [
+    "language",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "hear",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She put her phone face down to listen without distraction.",
         "zh": "她把手机扣在桌上，心无旁骛地认真倾听。"
-      }
+      },
+      "collocations": [
+        "listen closely",
+        "active listening",
+        "listen to a podcast"
+      ]
     },
     {
       "word": "overhear",
@@ -44,7 +52,12 @@
       "example": {
         "en": "I couldn't help overhearing their plan at the next table.",
         "zh": "我在邻桌实在没忍住，无意间听到了他们的计划。"
-      }
+      },
+      "collocations": [
+        "overhear a conversation",
+        "couldn't help overhearing",
+        "overheard on the train"
+      ]
     },
     {
       "word": "eavesdrop",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Stop eavesdropping behind the door and come join the conversation.",
         "zh": "别躲在门后偷听了，进来一起聊吧。"
-      }
+      },
+      "collocations": [
+        "eavesdrop on",
+        "caught eavesdropping",
+        "no eavesdropping"
+      ]
     },
     {
       "word": "tune out",
@@ -74,13 +92,27 @@
       "example": {
         "en": "Once she puts on headphones, she tunes out the whole office.",
         "zh": "她一戴上耳机，就把整个办公室的嘈杂声全屏蔽了。"
-      }
+      },
+      "collocations": [
+        "tune out the noise",
+        "tune out during class",
+        "tune out distractions"
+      ]
     }
   ],
   "links": {
-    "RU": ["face", "word"],
-    "SD": ["speak", "look"],
-    "Others": ["ouch", "well"],
+    "RU": [
+      "face",
+      "word"
+    ],
+    "SD": [
+      "speak",
+      "look"
+    ],
+    "Others": [
+      "ouch",
+      "well"
+    ],
     "notes_zh": "听觉小词的黄金二分法：「主动还是被动」×「想要接收还是屏蔽/偷听」——2 分钟彻底告别 hear 和 listen 混用。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "Sitting by the window, he {verb} the whole exchange.",
     "template_zh": "坐在窗边，他{zh_verb}整段对话。",
     "points": [
-      { "word": "tune out", "past": "tuned out", "zh_verb": "自动屏蔽过滤掉了", "x": 76, "y": 14, "tier": "micro", "note_zh": "主动把大脑频道切走，任凭声音当背景音。", "note_en": "Actively blocking out noise or chatter." },
-      { "word": "hear", "past": "heard", "zh_verb": "自然听见了", "x": 38, "y": 44, "tier": "macro", "note_zh": "原点大词：声音传进耳朵，不强调是否刻意。", "note_en": "Neutral macro anchor for sound reaching your ears." },
-      { "word": "overhear", "past": "overheard", "zh_verb": "无意间恰好听到了", "x": 16, "y": 72, "tier": "micro", "note_zh": "被动撞见别人的私下对话，毫无偷听意图。", "note_en": "Accidental catch of a nearby private chat." },
-      { "word": "listen", "past": "listened closely to", "zh_verb": "全神贯注倾听了", "x": 76, "y": 72, "tier": "micro", "note_zh": "光明正大、主动投入注意力的认真倾听。", "note_en": "Open, deliberate, attentive listening." },
-      { "word": "eavesdrop", "past": "eavesdropped on", "zh_verb": "偷偷摸摸竖耳偷听了", "x": 92, "y": 92, "tier": "micro", "note_zh": "刻意且隐蔽地偷听不该自己听的私密对话。", "note_en": "Secret, intentional spying on a private talk." }
+      {
+        "word": "tune out",
+        "past": "tuned out",
+        "zh_verb": "自动屏蔽过滤掉了",
+        "x": 76,
+        "y": 14,
+        "tier": "micro",
+        "note_zh": "主动把大脑频道切走，任凭声音当背景音。",
+        "note_en": "Actively blocking out noise or chatter."
+      },
+      {
+        "word": "hear",
+        "past": "heard",
+        "zh_verb": "自然听见了",
+        "x": 38,
+        "y": 44,
+        "tier": "macro",
+        "note_zh": "原点大词：声音传进耳朵，不强调是否刻意。",
+        "note_en": "Neutral macro anchor for sound reaching your ears."
+      },
+      {
+        "word": "overhear",
+        "past": "overheard",
+        "zh_verb": "无意间恰好听到了",
+        "x": 16,
+        "y": 72,
+        "tier": "micro",
+        "note_zh": "被动撞见别人的私下对话，毫无偷听意图。",
+        "note_en": "Accidental catch of a nearby private chat."
+      },
+      {
+        "word": "listen",
+        "past": "listened closely to",
+        "zh_verb": "全神贯注倾听了",
+        "x": 76,
+        "y": 72,
+        "tier": "micro",
+        "note_zh": "光明正大、主动投入注意力的认真倾听。",
+        "note_en": "Open, deliberate, attentive listening."
+      },
+      {
+        "word": "eavesdrop",
+        "past": "eavesdropped on",
+        "zh_verb": "偷偷摸摸竖耳偷听了",
+        "x": 92,
+        "y": 92,
+        "tier": "micro",
+        "note_zh": "刻意且隐蔽地偷听不该自己听的私密对话。",
+        "note_en": "Secret, intentional spying on a private talk."
+      }
     ]
   }
 }

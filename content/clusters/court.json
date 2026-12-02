@@ -32,7 +32,12 @@
       "example": {
         "en": "The judge scheduled a preliminary hearing for next Tuesday morning.",
         "zh": "法官把预审听证会定在了下周二上午。"
-      }
+      },
+      "collocations": [
+        "public hearing",
+        "court hearing",
+        "fair hearing"
+      ]
     },
     {
       "word": "trial",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The patent trial lasted three weeks before closing arguments began.",
         "zh": "这场专利庭审持续了三周才进入结案陈词阶段。"
-      }
+      },
+      "collocations": [
+        "jury trial",
+        "on trial",
+        "trial and error"
+      ]
     },
     {
       "word": "verdict",
@@ -62,7 +72,12 @@
       "example": {
         "en": "After six hours of deliberation, the jury returned a unanimous verdict.",
         "zh": "经过六小时合议，陪审团作出了全体一致的裁决。"
-      }
+      },
+      "collocations": [
+        "reach a verdict",
+        "guilty verdict",
+        "final verdict"
+      ]
     },
     {
       "word": "appeal",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Her legal team filed an appeal within forty-eight hours of the ruling.",
         "zh": "她的律师团队在裁决作出四十八小时内就递交了上诉。"
-      }
+      },
+      "collocations": [
+        "file an appeal",
+        "win on appeal",
+        "court of appeals"
+      ]
     }
   ],
   "links": {

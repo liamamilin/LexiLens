@@ -2,7 +2,10 @@
   "id": "heart",
   "category": "RU",
   "ru": "body",
-  "related_rus": ["health", "psychology"],
+  "related_rus": [
+    "health",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "heart",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She pressed two fingers to her wrist to check her pulse after the sprint.",
         "zh": "冲刺跑完后，她用两根手指按在手腕上测了测脉搏。"
-      }
+      },
+      "collocations": [
+        "check your pulse",
+        "racing pulse",
+        "finger on the pulse"
+      ]
     },
     {
       "word": "heartbeat",
@@ -44,7 +52,12 @@
       "example": {
         "en": "If they offered me that studio role again, I'd say yes in a heartbeat.",
         "zh": "如果他们再给我一次那个工作室的机会，我会毫不犹豫立刻答应。"
-      }
+      },
+      "collocations": [
+        "skip a heartbeat",
+        "steady heartbeat",
+        "in a heartbeat"
+      ]
     },
     {
       "word": "artery",
@@ -59,13 +72,27 @@
       "example": {
         "en": "Regular brisk walking helps keep your arteries healthy and flexible.",
         "zh": "规律快走有助于保持动脉健康有弹性。"
-      }
+      },
+      "collocations": [
+        "main artery",
+        "coronary artery",
+        "clogged arteries"
+      ]
     }
   ],
   "links": {
-    "RU": ["bone", "muscle", "pain"],
-    "SD": ["breathe", "tired"],
-    "FW": ["through"],
+    "RU": [
+      "bone",
+      "muscle",
+      "pain"
+    ],
+    "SD": [
+      "breathe",
+      "tired"
+    ],
+    "FW": [
+      "through"
+    ],
     "notes_zh": "补齐身体内部循环系统：从胸腔（chest）→ 心脏（heart）→ 脉搏（pulse）→ 动脉血管（artery），兼顾医学与高频习语。"
   },
   "toy": {

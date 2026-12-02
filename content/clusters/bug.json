@@ -2,7 +2,10 @@
   "id": "bug",
   "category": "RU",
   "ru": "technology",
-  "related_rus": ["work", "science"],
+  "related_rus": [
+    "work",
+    "science"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "bug",
@@ -29,7 +32,12 @@
       "example": {
         "en": "A brief audio glitch muted the first five seconds of the livestream.",
         "zh": "一次短暂的音频小故障让直播前五秒没有声音。"
-      }
+      },
+      "collocations": [
+        "minor visual glitch",
+        "audio glitch",
+        "fix a glitch"
+      ]
     },
     {
       "word": "crash",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Opening forty high-res photos at once made the editor crash.",
         "zh": "同时打开四十张高清照片直接让编辑器崩溃闪退了。"
-      }
+      },
+      "collocations": [
+        "app crash",
+        "system crash",
+        "crash report"
+      ]
     },
     {
       "word": "outage",
@@ -59,14 +72,31 @@
       "example": {
         "en": "A misconfigured router triggered a two-hour cloud outage across three continents.",
         "zh": "一台配置错误的路由器引发了横跨三大洲的两小时云服务宕机。"
-      }
+      },
+      "collocations": [
+        "power outage",
+        "server outage",
+        "widespread outage"
+      ]
     }
   ],
   "links": {
-    "RU": ["tool", "system"],
-    "SD": ["fix-tech", "design-tech", "automate"],
-    "FW": ["tech-prep", "tech-adj"],
-    "Others": ["cutting-edge"],
+    "RU": [
+      "tool",
+      "system"
+    ],
+    "SD": [
+      "fix-tech",
+      "design-tech",
+      "automate"
+    ],
+    "FW": [
+      "tech-prep",
+      "tech-adj"
+    ],
+    "Others": [
+      "cutting-edge"
+    ],
     "notes_zh": "技术故障的四级警报：偶发小闪烁叫 glitch，代码逻辑错叫 bug，单机闪退死机叫 crash，全网大面积掉线叫 outage。"
   },
   "toy": {

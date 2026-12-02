@@ -2,7 +2,10 @@
   "id": "plant",
   "category": "RU",
   "ru": "agriculture",
-  "related_rus": ["life", "environment"],
+  "related_rus": [
+    "life",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "plant",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Late frost can easily damage tender tomato seedlings.",
         "zh": "倒春寒很容易冻伤娇嫩的番茄幼苗。"
-      }
+      },
+      "collocations": [
+        "tender seedling",
+        "plant seedlings",
+        "nurture a seedling"
+      ]
     },
     {
       "word": "crop",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Steady spring rain promises a strong wheat crop this year.",
         "zh": "充沛的春雨预示着今年小麦会迎来好收成。"
-      }
+      },
+      "collocations": [
+        "cash crop",
+        "bumper crop",
+        "crop rotation"
+      ]
     },
     {
       "word": "weed",
@@ -59,14 +72,33 @@
       "example": {
         "en": "We spent Saturday morning pulling weeds from the vegetable patch.",
         "zh": "我们周六一整个上午都在菜地里拔杂草。"
-      }
+      },
+      "collocations": [
+        "pull weeds",
+        "grow like a weed",
+        "in the weeds"
+      ]
     }
   ],
   "links": {
-    "RU": ["farm", "soil", "wind", "fish"],
-    "SD": ["grow-crop", "harvest", "water-crop"],
-    "FW": ["agri-prep", "agri-when"],
-    "Others": ["in-season"],
+    "RU": [
+      "farm",
+      "soil",
+      "wind",
+      "fish"
+    ],
+    "SD": [
+      "grow-crop",
+      "harvest",
+      "water-crop"
+    ],
+    "FW": [
+      "agri-prep",
+      "agri-when"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "同一个绿色植物，在人类农业视角下按“角色”分化成 seedling（幼苗）、crop（庄稼）和 weed（杂草）。"
   },
   "toy": {

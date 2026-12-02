@@ -2,7 +2,10 @@
   "id": "medicine",
   "category": "RU",
   "ru": "health",
-  "related_rus": ["science", "daily-life"],
+  "related_rus": [
+    "science",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "medicine",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Warm honey and lemon is a classic home remedy for a scratchy throat.",
         "zh": "温蜂蜜柠檬水是缓解喉咙干痒的经典居家良方。"
-      }
+      },
+      "collocations": [
+        "home remedy",
+        "herbal remedy",
+        "legal remedy"
+      ]
     },
     {
       "word": "prescription",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The pharmacist asked for my prescription before handing over the drops.",
         "zh": "药剂师在把滴眼液交给我之前，先核对了我的处方。"
-      }
+      },
+      "collocations": [
+        "fill a prescription",
+        "prescription glasses",
+        "over-the-counter vs prescription"
+      ]
     },
     {
       "word": "antibiotic",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Finish the entire antibiotic course even if you feel better on day three.",
         "zh": "哪怕第三天觉得好多了，也要把整个抗生素疗程吃完。"
-      }
+      },
+      "collocations": [
+        "course of antibiotics",
+        "antibiotic resistance",
+        "prescribe antibiotics"
+      ]
     },
     {
       "word": "dose",
@@ -74,13 +92,27 @@
       "example": {
         "en": "Check the label so you don't accidentally take a double dose.",
         "zh": "核对一下标签，免得不小心吃成双倍剂量。"
-      }
+      },
+      "collocations": [
+        "daily dose",
+        "small dose",
+        "booster dose"
+      ]
     }
   ],
   "links": {
-    "RU": ["illness", "doctor", "pain"],
-    "SD": ["heal", "sick"],
-    "FW": ["med-time"],
+    "RU": [
+      "illness",
+      "doctor",
+      "pain"
+    ],
+    "SD": [
+      "heal",
+      "sick"
+    ],
+    "FW": [
+      "med-time"
+    ],
     "notes_zh": "海外看病买药必备缩放链：居家舒缓（remedy）→ 通用药物（medicine）→ 处方门槛（prescription）→ 精确药理与剂量（antibiotic / dose）。"
   },
   "toy": {

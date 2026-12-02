@@ -32,7 +32,12 @@
       "example": {
         "en": "Driving on public roads is a licensed privilege, not an unconditional right.",
         "zh": "在公共道路上开车是一项持证资格，而非无条件的权利。"
-      }
+      },
+      "collocations": [
+        "rare privilege",
+        "check your privilege",
+        "driving is a privilege"
+      ]
     },
     {
       "word": "freedom",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Press freedom lets journalists ask tough questions without fear.",
         "zh": "新闻自由让记者能够毫无畏惧地提出尖锐问题。"
-      }
+      },
+      "collocations": [
+        "freedom of speech",
+        "creative freedom",
+        "taste of freedom"
+      ]
     },
     {
       "word": "entitlement",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Social Security is an earned entitlement workers pay into for decades.",
         "zh": "社会保障是劳动者缴费数十年后依法享有的既得权益。"
-      }
+      },
+      "collocations": [
+        "sense of entitlement",
+        "legal entitlement",
+        "entitled attitude"
+      ]
     }
   ],
   "links": {

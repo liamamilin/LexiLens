@@ -32,7 +32,12 @@
       "example": {
         "en": "We spent Sunday listening to piano pieces by Debussy.",
         "zh": "我们整个周日都在听德彪西创作的钢琴曲。"
-      }
+      },
+      "collocations": [
+        "painted by hand",
+        "directed by",
+        "inspired by"
+      ]
     },
     {
       "word": "on",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The rare manuscripts are on display until October.",
         "zh": "那些珍稀手稿将一直展出到十月。"
-      }
+      },
+      "collocations": [
+        "on stage",
+        "on display",
+        "on tour"
+      ]
     },
     {
       "word": "at",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The documentary premiered at the Sundance Film Festival.",
         "zh": "那部纪录片在圣丹斯电影节首映。"
-      }
+      },
+      "collocations": [
+        "at the museum",
+        "at the opening",
+        "at the festival"
+      ]
     }
   ],
   "links": {

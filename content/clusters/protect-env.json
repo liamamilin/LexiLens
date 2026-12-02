@@ -2,7 +2,10 @@
   "id": "protect-env",
   "category": "SD",
   "ru": "environment",
-  "related_rus": ["governance-law", "life"],
+  "related_rus": [
+    "governance-law",
+    "life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "protect",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Switching to native desert plants helps households conserve half their water.",
         "zh": "改种本土耐旱植物能帮家庭节约一半的用水量。"
-      }
+      },
+      "collocations": [
+        "conserve water",
+        "conserve wildlife",
+        "energy conservation"
+      ]
     },
     {
       "word": "preserve",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The trust bought the valley to preserve its ancient redwoods forever.",
         "zh": "该公益信托买下了这座山谷，以永久原样保存那里的古老红杉林。"
-      }
+      },
+      "collocations": [
+        "preserve wetlands",
+        "well-preserved",
+        "historic preservation"
+      ]
     },
     {
       "word": "restore",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Removing the concrete channel helped restore the winding creek in three years.",
         "zh": "拆除水泥护渠后，蜿蜒的小溪在三年内就恢复了生机。"
-      }
+      },
+      "collocations": [
+        "restore habitats",
+        "restore balance",
+        "ecosystem restoration"
+      ]
     },
     {
       "word": "exploit",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Industrial fleets continued to exploit deep-sea reefs until quotas passed.",
         "zh": "在配额法案通过前，工业捕捞船队一直在过度掠夺深海礁区。"
-      }
+      },
+      "collocations": [
+        "exploit resources",
+        "over-exploit",
+        "commercial exploitation"
+      ]
     }
   ],
   "links": {
-    "RU": ["habitat", "waste", "pollution"],
-    "SD": ["recycle", "pollute"],
-    "FW": ["env-prep", "env-scale"],
-    "Others": ["go-green"],
+    "RU": [
+      "habitat",
+      "waste",
+      "pollution"
+    ],
+    "SD": [
+      "recycle",
+      "pollute"
+    ],
+    "FW": [
+      "env-prep",
+      "env-scale"
+    ],
+    "Others": [
+      "go-green"
+    ],
     "notes_zh": "对待自然的五种姿态：掠夺透支叫 exploit，原样封存叫 preserve，通用守护叫 protect，省着可持续用叫 conserve，破损后动手修复叫 restore。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "Faced with the fragile coastal marsh, lawmakers voted to {verb} it.",
     "template_zh": "面对脆弱的滨海沼泽，立法者投票决定将其{zh_verb}。",
     "points": [
-      { "word": "exploit", "past": "exploit", "zh_verb": "开发索取短期收益", "x": 12, "y": 78, "tier": "micro", "note_zh": "掠夺性开发：透支生态换取短期产出。", "note_en": "Extracts short-term gain regardless of damage." },
-      { "word": "preserve", "past": "preserve", "zh_verb": "划出红线原样封存", "x": 74, "y": 16, "tier": "micro", "note_zh": "尽量少碰：让原始自然保持原本模样。", "note_en": "Locks away untouched nature as is." },
-      { "word": "protect", "past": "protect", "zh_verb": "立法保护起来（通用）", "x": 66, "y": 48, "tier": "macro", "note_zh": "通用大词：挡住外来破坏与污染。", "note_en": "Neutral umbrella for shielding from harm." },
-      { "word": "conserve", "past": "conserve", "zh_verb": "科学省用、可持续管护", "x": 86, "y": 60, "tier": "micro", "note_zh": "平衡使用与留存：细水长流、拒绝浪费。", "note_en": "Wise, sustainable use that prevents waste." },
-      { "word": "restore", "past": "restore", "zh_verb": "动手清淤复绿进行生态修复", "x": 92, "y": 90, "tier": "micro", "note_zh": "最强主动修复：把受损生态拉回健康状态。", "note_en": "Active rebuilding of damaged ecosystems." }
+      {
+        "word": "exploit",
+        "past": "exploit",
+        "zh_verb": "开发索取短期收益",
+        "x": 12,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "掠夺性开发：透支生态换取短期产出。",
+        "note_en": "Extracts short-term gain regardless of damage."
+      },
+      {
+        "word": "preserve",
+        "past": "preserve",
+        "zh_verb": "划出红线原样封存",
+        "x": 74,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "尽量少碰：让原始自然保持原本模样。",
+        "note_en": "Locks away untouched nature as is."
+      },
+      {
+        "word": "protect",
+        "past": "protect",
+        "zh_verb": "立法保护起来（通用）",
+        "x": 66,
+        "y": 48,
+        "tier": "macro",
+        "note_zh": "通用大词：挡住外来破坏与污染。",
+        "note_en": "Neutral umbrella for shielding from harm."
+      },
+      {
+        "word": "conserve",
+        "past": "conserve",
+        "zh_verb": "科学省用、可持续管护",
+        "x": 86,
+        "y": 60,
+        "tier": "micro",
+        "note_zh": "平衡使用与留存：细水长流、拒绝浪费。",
+        "note_en": "Wise, sustainable use that prevents waste."
+      },
+      {
+        "word": "restore",
+        "past": "restore",
+        "zh_verb": "动手清淤复绿进行生态修复",
+        "x": 92,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "最强主动修复：把受损生态拉回健康状态。",
+        "note_en": "Active rebuilding of damaged ecosystems."
+      }
     ]
   }
 }

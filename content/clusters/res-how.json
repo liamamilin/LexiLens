@@ -32,7 +32,12 @@
       "example": {
         "en": "Clean drinking water grows scarce during long desert summers.",
         "zh": "在漫长的沙漠夏季，洁净饮用水变得格外稀缺。"
-      }
+      },
+      "collocations": [
+        "scarce resources",
+        "water scarcity",
+        "make yourself scarce"
+      ]
     },
     {
       "word": "abundant",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Iceland enjoys abundant geothermal heat right beneath its volcanic soil.",
         "zh": "冰岛的火山土壤下方拥有极其丰沛的地热能。"
-      }
+      },
+      "collocations": [
+        "abundant sunshine",
+        "abundant supply",
+        "in abundance"
+      ]
     },
     {
       "word": "finite",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Phosphorus used in farm fertilizer is a finite mineral mined from ancient rock.",
         "zh": "农业化肥用的磷是从古老岩层中开采的有限矿物。"
-      }
+      },
+      "collocations": [
+        "finite time",
+        "finite budget",
+        "finite planet"
+      ]
     },
     {
       "word": "raw",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Recycling aluminum saves ninety-five percent of the energy needed to process raw ore.",
         "zh": "回收铝材比冶炼原始铝矿石节省了百分之九十五的能源。"
-      }
+      },
+      "collocations": [
+        "raw materials",
+        "raw talent",
+        "raw feedback"
+      ]
     }
   ],
   "links": {

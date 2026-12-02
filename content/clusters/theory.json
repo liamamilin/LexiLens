@@ -2,7 +2,10 @@
   "id": "theory",
   "category": "RU",
   "ru": "science",
-  "related_rus": ["mind", "values"],
+  "related_rus": [
+    "mind",
+    "values"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "theory",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Without checking the thermometer, any estimate is just a wild guess.",
         "zh": "不看温度计的话，任何估算都只是瞎猜。"
-      }
+      },
+      "collocations": [
+        "educated guess",
+        "wild guess",
+        "your guess is as good as mine"
+      ]
     },
     {
       "word": "hypothesis",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Our hypothesis is that shaded soil loses half as much moisture by noon.",
         "zh": "我们的假说是：遮荫土壤到正午时流失的水分只有暴晒土的一半。"
-      }
+      },
+      "collocations": [
+        "test a hypothesis",
+        "working hypothesis",
+        "prove a hypothesis"
+      ]
     },
     {
       "word": "law",
@@ -59,14 +72,31 @@
       "example": {
         "en": "Newton's law of cooling predicts how fast hot tea reaches room temperature.",
         "zh": "牛顿冷却定律能预测热茶降到室温的速度有多快。"
-      }
+      },
+      "collocations": [
+        "Newton's law",
+        "rule of law",
+        "by law"
+      ]
     }
   ],
   "links": {
-    "RU": ["test", "evidence"],
-    "SD": ["observe-sci", "prove", "discover"],
-    "FW": ["sci-prep", "sci-cause"],
-    "Others": ["back-to-the-drawing-board"],
+    "RU": [
+      "test",
+      "evidence"
+    ],
+    "SD": [
+      "observe-sci",
+      "prove",
+      "discover"
+    ],
+    "FW": [
+      "sci-prep",
+      "sci-cause"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
     "notes_zh": "科学认知四级台阶：随口一说叫 guess，待实验验证叫 hypothesis，海量证据支撑的解释框架叫 theory，恒定定量公式叫 law。"
   },
   "toy": {

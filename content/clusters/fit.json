@@ -2,7 +2,9 @@
   "id": "fit",
   "category": "SD",
   "ru": "health",
-  "related_rus": ["body"],
+  "related_rus": [
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "fit",
@@ -29,7 +31,12 @@
       "example": {
         "en": "Though his voice sounded frail after surgery, his spirits were high.",
         "zh": "术后他的声音听起来虽有些虚弱，精神头却很足。"
-      }
+      },
+      "collocations": [
+        "frail health",
+        "look frail",
+        "frail frame"
+      ]
     },
     {
       "word": "sluggish",
@@ -44,7 +51,12 @@
       "example": {
         "en": "Skipping morning water always leaves me feeling sluggish by noon.",
         "zh": "早上不喝水，到了中午我总会觉得浑身沉重没精神。"
-      }
+      },
+      "collocations": [
+        "feel sluggish",
+        "sluggish morning",
+        "sluggish economy"
+      ]
     },
     {
       "word": "agile",
@@ -59,7 +71,12 @@
       "example": {
         "en": "Trail runners need agile footwork over loose rocks.",
         "zh": "越野跑者在碎石路上需要敏捷灵活的脚步。"
-      }
+      },
+      "collocations": [
+        "agile movement",
+        "agile team",
+        "stay agile"
+      ]
     },
     {
       "word": "resilient",
@@ -74,13 +91,28 @@
       "example": {
         "en": "Consistent sleep builds a resilient immune system over winter.",
         "zh": "规律睡眠能在整个冬天锻造出强韧的免疫系统。"
-      }
+      },
+      "collocations": [
+        "resilient mindset",
+        "resilient supply chain",
+        "remarkably resilient"
+      ]
     }
   ],
   "links": {
-    "RU": ["muscle", "bone", "illness"],
-    "SD": ["exercise", "heal", "tired"],
-    "FW": ["but"],
+    "RU": [
+      "muscle",
+      "bone",
+      "illness"
+    ],
+    "SD": [
+      "exercise",
+      "heal",
+      "tired"
+    ],
+    "FW": [
+      "but"
+    ],
     "notes_zh": "健康体魄不只看“壮不壮”：从虚弱（frail）、沉重迟缓（sluggish）到健康（fit），再分化出灵巧敏捷（agile）和抗压回弹（resilient）。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "After two months of steady training, he felt remarkably {verb}.",
     "template_zh": "规律训练两个月后，他感觉整个人状态{zh_verb}。",
     "points": [
-      { "word": "frail", "past": "frail", "zh_verb": "单薄虚弱、经不起折腾", "x": 14, "y": 22, "tier": "micro", "note_zh": "体能极低且脆弱，常见于大病初愈或高龄。", "note_en": "Delicate, weak, and easily exhausted." },
-      { "word": "sluggish", "past": "sluggish", "zh_verb": "像灌了铅般迟缓没劲", "x": 24, "y": 72, "tier": "micro", "note_zh": "底子未必差，但当下代谢慢、提不起神。", "note_en": "Heavy, slow, and low on spark." },
-      { "word": "fit", "past": "fit", "zh_verb": "健康硬朗（通用）", "x": 54, "y": 52, "tier": "macro", "note_zh": "原点大词：体能在线、日常活动毫不费力。", "note_en": "Neutral macro anchor for good physical shape." },
-      { "word": "resilient", "past": "resilient", "zh_verb": "抗造有韧性、受累后回弹极快", "x": 88, "y": 28, "tier": "micro", "note_zh": "耐力与恢复力拉满，扛得住压力也抗得住换季。", "note_en": "Tough recovery power that bounces back fast." },
-      { "word": "agile", "past": "agile", "zh_verb": "身手敏捷、反应轻快灵活", "x": 82, "y": 84, "tier": "micro", "note_zh": "轻盈、灵活、变向与思维切换都极快。", "note_en": "Quick, light, and effortlessly adaptable." }
+      {
+        "word": "frail",
+        "past": "frail",
+        "zh_verb": "单薄虚弱、经不起折腾",
+        "x": 14,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "体能极低且脆弱，常见于大病初愈或高龄。",
+        "note_en": "Delicate, weak, and easily exhausted."
+      },
+      {
+        "word": "sluggish",
+        "past": "sluggish",
+        "zh_verb": "像灌了铅般迟缓没劲",
+        "x": 24,
+        "y": 72,
+        "tier": "micro",
+        "note_zh": "底子未必差，但当下代谢慢、提不起神。",
+        "note_en": "Heavy, slow, and low on spark."
+      },
+      {
+        "word": "fit",
+        "past": "fit",
+        "zh_verb": "健康硬朗（通用）",
+        "x": 54,
+        "y": 52,
+        "tier": "macro",
+        "note_zh": "原点大词：体能在线、日常活动毫不费力。",
+        "note_en": "Neutral macro anchor for good physical shape."
+      },
+      {
+        "word": "resilient",
+        "past": "resilient",
+        "zh_verb": "抗造有韧性、受累后回弹极快",
+        "x": 88,
+        "y": 28,
+        "tier": "micro",
+        "note_zh": "耐力与恢复力拉满，扛得住压力也抗得住换季。",
+        "note_en": "Tough recovery power that bounces back fast."
+      },
+      {
+        "word": "agile",
+        "past": "agile",
+        "zh_verb": "身手敏捷、反应轻快灵活",
+        "x": 82,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "轻盈、灵活、变向与思维切换都极快。",
+        "note_en": "Quick, light, and effortlessly adaptable."
+      }
     ]
   }
 }

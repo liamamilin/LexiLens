@@ -2,7 +2,10 @@
   "id": "hunt",
   "category": "SD",
   "ru": "life",
-  "related_rus": ["daily-life", "body"],
+  "related_rus": [
+    "daily-life",
+    "body"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "hunt",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Elk grazed peacefully along the misty meadow at sunrise.",
         "zh": "日出时分，马鹿在薄雾笼罩的草甸上悠闲吃草。"
-      }
+      },
+      "collocations": [
+        "cattle graze",
+        "graze on grass",
+        "graze on snacks"
+      ]
     },
     {
       "word": "forage",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Black bears forage for wild blueberries throughout late summer.",
         "zh": "整个夏末，黑熊都在林间四处觅食野生蓝莓。"
-      }
+      },
+      "collocations": [
+        "forage for mushrooms",
+        "forage in the woods",
+        "urban foraging"
+      ]
     },
     {
       "word": "stalk",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The tiger stalked through tall reeds without rustling a single leaf.",
         "zh": "老虎穿过高高的芦苇丛悄声潜行，连一片叶子都没惊动。"
-      }
+      },
+      "collocations": [
+        "lion stalking prey",
+        "celery stalk",
+        "stalk on social media"
+      ]
     },
     {
       "word": "scavenge",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Crows and foxes scavenge along quiet roadsides after dusk.",
         "zh": "黄昏后，乌鸦和狐狸会在安静的路边寻找残食。"
-      }
+      },
+      "collocations": [
+        "scavenge for scraps",
+        "scavenger hunt",
+        "scavenging birds"
+      ]
     }
   ],
   "links": {
-    "RU": ["animal", "bird", "tree"],
-    "SD": ["adapt", "breed"],
-    "FW": ["life-prep", "life-where"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "animal",
+      "bird",
+      "tree"
+    ],
+    "SD": [
+      "adapt",
+      "breed"
+    ],
+    "FW": [
+      "life-prep",
+      "life-where"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "自然界的五种开饭方式：低头啃草叫 graze，翻找果虫叫 forage，捡漏打扫叫 scavenge，压低潜行叫 stalk，追击捕获叫 hunt。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "At twilight across the tall savanna grass, different animals emerge to {verb}.",
     "template_zh": "黄昏时分，草原的高草丛间，不同的动物现身开始{zh_verb}。",
     "points": [
-      { "word": "graze", "past": "graze", "zh_verb": "低头悠闲地啃食青草", "x": 14, "y": 16, "tier": "micro", "note_zh": "零攻击性：牛羊鹿群慢悠悠吃草。", "note_en": "Peaceful plant-eating across open grass." },
-      { "word": "forage", "past": "forage", "zh_verb": "在草木间四处翻找果子虫子", "x": 30, "y": 48, "tier": "micro", "note_zh": "林下探索：翻土、找浆果、掏坚果。", "note_en": "Active searching for berries, nuts, and roots." },
-      { "word": "scavenge", "past": "scavenge", "zh_verb": "顺着气味捡食残余", "x": 22, "y": 82, "tier": "micro", "note_zh": "自然界清道夫：专门清理剩肉残骸。", "note_en": "Feeds on remains left by other hunters." },
-      { "word": "stalk", "past": "stalk", "zh_verb": "压低身子悄声潜行逼近", "x": 86, "y": 88, "tier": "micro", "note_zh": "出击前最屏息的潜伏跟踪，张力拉满。", "note_en": "Silent, tense creeping right before the pounce." },
-      { "word": "hunt", "past": "hunt", "zh_verb": "追踪捕猎（通用）", "x": 84, "y": 46, "tier": "macro", "note_zh": "捕食通用大词：涵盖追踪、追逐与捕获。", "note_en": "Universal anchor for chasing and catching prey." }
+      {
+        "word": "graze",
+        "past": "graze",
+        "zh_verb": "低头悠闲地啃食青草",
+        "x": 14,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "零攻击性：牛羊鹿群慢悠悠吃草。",
+        "note_en": "Peaceful plant-eating across open grass."
+      },
+      {
+        "word": "forage",
+        "past": "forage",
+        "zh_verb": "在草木间四处翻找果子虫子",
+        "x": 30,
+        "y": 48,
+        "tier": "micro",
+        "note_zh": "林下探索：翻土、找浆果、掏坚果。",
+        "note_en": "Active searching for berries, nuts, and roots."
+      },
+      {
+        "word": "scavenge",
+        "past": "scavenge",
+        "zh_verb": "顺着气味捡食残余",
+        "x": 22,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "自然界清道夫：专门清理剩肉残骸。",
+        "note_en": "Feeds on remains left by other hunters."
+      },
+      {
+        "word": "stalk",
+        "past": "stalk",
+        "zh_verb": "压低身子悄声潜行逼近",
+        "x": 86,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "出击前最屏息的潜伏跟踪，张力拉满。",
+        "note_en": "Silent, tense creeping right before the pounce."
+      },
+      {
+        "word": "hunt",
+        "past": "hunt",
+        "zh_verb": "追踪捕猎（通用）",
+        "x": 84,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "捕食通用大词：涵盖追踪、追逐与捕获。",
+        "note_en": "Universal anchor for chasing and catching prey."
+      }
     ]
   }
 }

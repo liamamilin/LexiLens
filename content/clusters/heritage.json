@@ -2,7 +2,10 @@
   "id": "heritage",
   "category": "RU",
   "ru": "history",
-  "related_rus": ["culture-arts", "city"],
+  "related_rus": [
+    "culture-arts",
+    "city"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "heritage",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Archaeologists uncovered bronze cooking artifacts dating back three thousand years.",
         "zh": "考古学家发掘出了三千年前的青铜炊具文物。"
-      }
+      },
+      "collocations": [
+        "ancient artifact",
+        "cultural artifact",
+        "museum artifacts"
+      ]
     },
     {
       "word": "monument",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Wreaths are laid at the stone monument every November morning.",
         "zh": "每年十一月的清晨，人们都会向这座石砌纪念碑敬献花圈。"
-      }
+      },
+      "collocations": [
+        "historic monument",
+        "national monument",
+        "stone monument"
+      ]
     },
     {
       "word": "archive",
@@ -59,7 +72,12 @@
       "example": {
         "en": "She spent three weeks reading ship logs in the harbor archive.",
         "zh": "她在海港档案馆里花了三周时间翻阅航海日志。"
-      }
+      },
+      "collocations": [
+        "digital archive",
+        "news archive",
+        "archive old emails"
+      ]
     },
     {
       "word": "legacy",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Free neighborhood libraries remain the mayor's most enduring legacy.",
         "zh": "免费的社区图书馆依然是那位市长留下的最持久的遗产。"
-      }
+      },
+      "collocations": [
+        "lasting legacy",
+        "legacy code",
+        "leave a legacy"
+      ]
     }
   ],
   "links": {
-    "RU": ["period", "event"],
-    "SD": ["record-past", "evolve", "remember-past"],
-    "FW": ["hist-prep", "hist-when"],
-    "Others": ["stand-the-test-of-time"],
+    "RU": [
+      "period",
+      "event"
+    ],
+    "SD": [
+      "record-past",
+      "evolve",
+      "remember-past"
+    ],
+    "FW": [
+      "hist-prep",
+      "hist-when"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
     "notes_zh": "过去留给今天的四种载体：手造小实物叫 artifact，宏伟纪念建筑叫 monument，纸质文献库叫 archive，无形深远影响叫 legacy。"
   },
   "toy": {

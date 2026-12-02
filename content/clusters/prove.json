@@ -2,7 +2,10 @@
   "id": "prove",
   "category": "SD",
   "ru": "science",
-  "related_rus": ["governance-law", "mind"],
+  "related_rus": [
+    "governance-law",
+    "mind"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "prove",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Two independent labs must verify the temperature readings before publication.",
         "zh": "论文发表前，必须由两家独立实验室复核验证这些温度读数。"
-      }
+      },
+      "collocations": [
+        "verify your email",
+        "independently verify",
+        "fact-verification"
+      ]
     },
     {
       "word": "confirm",
@@ -44,7 +52,12 @@
       "example": {
         "en": "High-resolution scans confirmed the presence of water ice in lunar craters.",
         "zh": "高分辨率扫描证实了月球陨石坑中存在水冰。"
-      }
+      },
+      "collocations": [
+        "confirm a booking",
+        "confirm attendance",
+        "confirmed rumor"
+      ]
     },
     {
       "word": "challenge",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Deep-sea vents challenged the old belief that all life depends on sunlight.",
         "zh": "深海热泉挑战了“所有生命都依赖阳光”的旧观念。"
-      }
+      },
+      "collocations": [
+        "challenge an assumption",
+        "face a challenge",
+        "up for a challenge"
+      ]
     },
     {
       "word": "disprove",
@@ -74,14 +92,31 @@
       "example": {
         "en": "One clean negative control was enough to disprove the contamination rumor.",
         "zh": "仅仅一个干净的阴性对照实验就足以推翻污染传闻。"
-      }
+      },
+      "collocations": [
+        "disprove a myth",
+        "hard to disprove",
+        "scientifically disproved"
+      ]
     }
   ],
   "links": {
-    "RU": ["test", "evidence", "theory"],
-    "SD": ["observe-sci", "discover"],
-    "FW": ["sci-prep", "sci-cause"],
-    "Others": ["back-to-the-drawing-board"],
+    "RU": [
+      "test",
+      "evidence",
+      "theory"
+    ],
+    "SD": [
+      "observe-sci",
+      "discover"
+    ],
+    "FW": [
+      "sci-prep",
+      "sci-cause"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
     "notes_zh": "科学检验五重奏：证伪推翻叫 disprove，理性发问叫 challenge，复核对齐叫 verify，印证强化叫 confirm，铁证确立叫 prove。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "After repeating the experiment twelve times, the team could finally {verb} the early claim.",
     "template_zh": "把实验重复了十二遍之后，团队终于能够对早期的说法予以{zh_verb}。",
     "points": [
-      { "word": "disprove", "past": "disprove", "zh_verb": "彻底证伪并推翻", "x": 12, "y": 88, "tier": "micro", "note_zh": "一锤否决：拿出反例证明原说法不成立。", "note_en": "Shows conclusively that a claim is false." },
-      { "word": "challenge", "past": "challenge", "zh_verb": "提出有理有据的质疑", "x": 24, "y": 32, "tier": "micro", "note_zh": "打开缺口：指出旧解释的漏洞，但未必全盘推翻。", "note_en": "Questions accepted views with fresh evidence." },
-      { "word": "verify", "past": "verify", "zh_verb": "逐项复核验证真伪", "x": 62, "y": 24, "tier": "micro", "note_zh": "严谨核对：确保数字、步骤与来源真实可复现。", "note_en": "Double-checks accuracy and repeatability." },
-      { "word": "confirm", "past": "confirm", "zh_verb": "用新结果进一步证实", "x": 76, "y": 60, "tier": "micro", "note_zh": "强化定论：新证据印证了早先的判断。", "note_en": "Adds solid proof to an earlier expectation." },
-      { "word": "prove", "past": "prove", "zh_verb": "铁证确立证明（通用）", "x": 92, "y": 90, "tier": "macro", "note_zh": "最高正面裁决：无可辩驳地证明成立。", "note_en": "Decisively establishes truth." }
+      {
+        "word": "disprove",
+        "past": "disprove",
+        "zh_verb": "彻底证伪并推翻",
+        "x": 12,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "一锤否决：拿出反例证明原说法不成立。",
+        "note_en": "Shows conclusively that a claim is false."
+      },
+      {
+        "word": "challenge",
+        "past": "challenge",
+        "zh_verb": "提出有理有据的质疑",
+        "x": 24,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "打开缺口：指出旧解释的漏洞，但未必全盘推翻。",
+        "note_en": "Questions accepted views with fresh evidence."
+      },
+      {
+        "word": "verify",
+        "past": "verify",
+        "zh_verb": "逐项复核验证真伪",
+        "x": 62,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "严谨核对：确保数字、步骤与来源真实可复现。",
+        "note_en": "Double-checks accuracy and repeatability."
+      },
+      {
+        "word": "confirm",
+        "past": "confirm",
+        "zh_verb": "用新结果进一步证实",
+        "x": 76,
+        "y": 60,
+        "tier": "micro",
+        "note_zh": "强化定论：新证据印证了早先的判断。",
+        "note_en": "Adds solid proof to an earlier expectation."
+      },
+      {
+        "word": "prove",
+        "past": "prove",
+        "zh_verb": "铁证确立证明（通用）",
+        "x": 92,
+        "y": 90,
+        "tier": "macro",
+        "note_zh": "最高正面裁决：无可辩驳地证明成立。",
+        "note_en": "Decisively establishes truth."
+      }
     ]
   }
 }

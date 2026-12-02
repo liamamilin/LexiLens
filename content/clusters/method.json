@@ -2,7 +2,10 @@
   "id": "method",
   "category": "RU",
   "ru": "learning",
-  "related_rus": ["science", "work"],
+  "related_rus": [
+    "science",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "method",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Here is a two-second trick for telling 'bored' and 'boring' apart.",
         "zh": "这里有个两秒钟分清 bored 和 boring 的小窍门。"
-      }
+      },
+      "collocations": [
+        "neat trick",
+        "do the trick",
+        "tips and tricks"
+      ]
     },
     {
       "word": "strategy",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Mastering fallback macro words first is a smart speaking strategy.",
         "zh": "先掌握兜底大词，是一个非常聪明的口语策略。"
-      }
+      },
+      "collocations": [
+        "growth strategy",
+        "exit strategy",
+        "long-term strategy"
+      ]
     },
     {
       "word": "principle",
@@ -59,13 +72,29 @@
       "example": {
         "en": "Active recall is a core learning principle behind every toy on this site.",
         "zh": "主动提取，是这个网站每一个玩具背后的核心学习原则。"
-      }
+      },
+      "collocations": [
+        "first principles",
+        "guiding principle",
+        "core principle"
+      ]
     }
   ],
   "links": {
-    "RU": ["skill", "mistake", "focus"],
-    "SD": ["learn", "practice", "understand"],
-    "FW": ["learn-prep", "until-learn"],
+    "RU": [
+      "skill",
+      "mistake",
+      "focus"
+    ],
+    "SD": [
+      "learn",
+      "practice",
+      "understand"
+    ],
+    "FW": [
+      "learn-prep",
+      "until-learn"
+    ],
     "notes_zh": "高手学习把四层分得很清：单点救急用 trick（窍门），日常执行靠 method（方法），资源取舍靠 strategy（策略），长期不变的是 principle（原则）。"
   },
   "toy": {

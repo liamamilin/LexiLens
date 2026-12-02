@@ -2,7 +2,10 @@
   "id": "mistake",
   "category": "RU",
   "ru": "learning",
-  "related_rus": ["mind", "psychology"],
+  "related_rus": [
+    "mind",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "mistake",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Saying 'he' instead of 'she' was just a quick slip of the tongue.",
         "zh": "把她误说成他，只是嘴瓢口误了一下。"
-      }
+      },
+      "collocations": [
+        "Freudian slip",
+        "slip of the tongue",
+        "let it slip"
+      ]
     },
     {
       "word": "gap",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Diagnostic quizzes quickly reveal any hidden gap in your foundation.",
         "zh": "摸底小测能很快暴露你基础里隐藏的知识缺口。"
-      }
+      },
+      "collocations": [
+        "bridge the gap",
+        "generation gap",
+        "skill gap"
+      ]
     },
     {
       "word": "misconception",
@@ -59,14 +72,31 @@
       "example": {
         "en": "Thinking 'boring' means 'bored' is a classic grammar misconception.",
         "zh": "以为 boring 就是“感到无聊”，是一个经典的语法误区。"
-      }
+      },
+      "collocations": [
+        "common misconception",
+        "clear up a misconception",
+        "popular misconception"
+      ]
     }
   ],
   "links": {
-    "RU": ["skill", "method", "memory"],
-    "SD": ["learn", "practice", "understand"],
-    "FW": ["learn-prep"],
-    "Others": ["got-it"],
+    "RU": [
+      "skill",
+      "method",
+      "memory"
+    ],
+    "SD": [
+      "learn",
+      "practice",
+      "understand"
+    ],
+    "FW": [
+      "learn-prep"
+    ],
+    "Others": [
+      "got-it"
+    ],
     "notes_zh": "学习复盘最怕把所有错都统称为 mistake：手滑口误是 slip，没学过是 gap，底层理解反了才是 misconception。"
   },
   "toy": {

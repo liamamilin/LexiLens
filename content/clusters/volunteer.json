@@ -2,7 +2,10 @@
   "id": "volunteer",
   "category": "SD",
   "ru": "society",
-  "related_rus": ["relationships", "environment"],
+  "related_rus": [
+    "relationships",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "volunteer for",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Dozens of families donated winter coats to the shelter drive.",
         "zh": "几十户家庭向收容所募捐活动捐赠了冬衣。"
-      }
+      },
+      "collocations": [
+        "donate to charity",
+        "donate blood",
+        "generous donation"
+      ]
     },
     {
       "word": "champion",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Local teachers championed free breakfast programs for every primary school.",
         "zh": "当地教师们极力倡导为每所小学提供免费早餐项目。"
-      }
+      },
+      "collocations": [
+        "champion a cause",
+        "local champion",
+        "world champion"
+      ]
     },
     {
       "word": "organize",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Two retired nurses organized the neighborhood blood-pressure clinic.",
         "zh": "两位退休护士牵头组织了社区血压义诊。"
-      }
+      },
+      "collocations": [
+        "organize an event",
+        "well-organized",
+        "stay organized"
+      ]
     },
     {
       "word": "ignore",
@@ -74,14 +92,32 @@
       "example": {
         "en": "City planners could no longer ignore the flooded underpass.",
         "zh": "城市规划者再也无法对积水的地下通道视而不见了。"
-      }
+      },
+      "collocations": [
+        "hard to ignore",
+        "ignore a warning",
+        "safely ignore"
+      ]
     }
   ],
   "links": {
-    "RU": ["group", "neighbor", "tradition"],
-    "SD": ["gather", "protest", "support"],
-    "FW": ["soc-prep", "soc-who"],
-    "Others": ["pitch-in-soc"],
+    "RU": [
+      "group",
+      "neighbor",
+      "tradition"
+    ],
+    "SD": [
+      "gather",
+      "protest",
+      "support"
+    ],
+    "FW": [
+      "soc-prep",
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc"
+    ],
     "notes_zh": "面对社区公共议题的五种姿态：冷眼无视是 ignore，捐钱捐物是 donate to，亲身出力是 volunteer for，公开站台发声是 champion，牵头落地是 organize。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "When the neighborhood library needed help, locals chose to {verb} it.",
     "template_zh": "当社区图书馆需要帮助时，当地居民选择{zh_verb}。",
     "points": [
-      { "word": "ignore", "past": "ignore", "zh_verb": "冷眼旁观、不闻不问", "x": 12, "y": 48, "tier": "micro", "note_zh": "零参与度：刻意回避或无视公共需求。", "note_en": "Detached refusal to pay attention or help." },
-      { "word": "donate to", "past": "donate to", "zh_verb": "慷慨捐款捐书支持", "x": 62, "y": 16, "tier": "micro", "note_zh": "以资金或物资方式支持，不必亲自到场。", "note_en": "Supports through money or goods." },
-      { "word": "volunteer for", "past": "volunteer for", "zh_verb": "报名当志愿者出力（通用）", "x": 74, "y": 54, "tier": "macro", "note_zh": "核心锚点：亲自投入时间与劳动服务社区。", "note_en": "Hands-on unpaid time and effort." },
-      { "word": "champion", "past": "champion", "zh_verb": "公开站台为它发声力挺", "x": 66, "y": 86, "tier": "micro", "note_zh": "公共倡导者：用影响力和声音推动改变。", "note_en": "Publicly defends and promotes the cause." },
-      { "word": "organize", "past": "organize", "zh_verb": "牵头组织筹办整场募捐", "x": 92, "y": 86, "tier": "micro", "note_zh": "最高卷入度：从零把人手与流程搭起来。", "note_en": "Takes full ownership to mobilize others." }
+      {
+        "word": "ignore",
+        "past": "ignore",
+        "zh_verb": "冷眼旁观、不闻不问",
+        "x": 12,
+        "y": 48,
+        "tier": "micro",
+        "note_zh": "零参与度：刻意回避或无视公共需求。",
+        "note_en": "Detached refusal to pay attention or help."
+      },
+      {
+        "word": "donate to",
+        "past": "donate to",
+        "zh_verb": "慷慨捐款捐书支持",
+        "x": 62,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "以资金或物资方式支持，不必亲自到场。",
+        "note_en": "Supports through money or goods."
+      },
+      {
+        "word": "volunteer for",
+        "past": "volunteer for",
+        "zh_verb": "报名当志愿者出力（通用）",
+        "x": 74,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "核心锚点：亲自投入时间与劳动服务社区。",
+        "note_en": "Hands-on unpaid time and effort."
+      },
+      {
+        "word": "champion",
+        "past": "champion",
+        "zh_verb": "公开站台为它发声力挺",
+        "x": 66,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "公共倡导者：用影响力和声音推动改变。",
+        "note_en": "Publicly defends and promotes the cause."
+      },
+      {
+        "word": "organize",
+        "past": "organize",
+        "zh_verb": "牵头组织筹办整场募捐",
+        "x": 92,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "最高卷入度：从零把人手与流程搭起来。",
+        "note_en": "Takes full ownership to mobilize others."
+      }
     ]
   }
 }

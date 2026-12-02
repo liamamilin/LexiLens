@@ -2,7 +2,10 @@
   "id": "argue",
   "category": "SD",
   "ru": "relationships",
-  "related_rus": ["psychology", "language"],
+  "related_rus": [
+    "psychology",
+    "language"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "argue",
@@ -29,7 +32,12 @@
       "example": {
         "en": "The two siblings bickered over the front passenger seat all morning.",
         "zh": "兄妹俩整个上午都在为了谁坐副驾驶座斗嘴。"
-      }
+      },
+      "collocations": [
+        "bicker over chores",
+        "endless bickering",
+        "bicker like siblings"
+      ]
     },
     {
       "word": "debate",
@@ -44,7 +52,12 @@
       "example": {
         "en": "The team debated the pros and cons of rewriting the script calmly.",
         "zh": "团队冷静地辩论了重写脚本的利弊。"
-      }
+      },
+      "collocations": [
+        "heated debate",
+        "spark a debate",
+        "open for debate"
+      ]
     },
     {
       "word": "clash",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The two directors clashed openly over the final release date.",
         "zh": "两位总监就最终发布日期公开产生了激烈交锋。"
-      }
+      },
+      "collocations": [
+        "clash over policy",
+        "culture clash",
+        "personality clash"
+      ]
     },
     {
       "word": "feud",
@@ -74,13 +92,27 @@
       "example": {
         "en": "A pointless neighborhood feud over a fence dragged on for five years.",
         "zh": "邻里间围绕一道篱笆的毫无意义的积怨竟然拖了五年。"
-      }
+      },
+      "collocations": [
+        "family feud",
+        "long-running feud",
+        "bitter feud"
+      ]
     }
   ],
   "links": {
-    "RU": ["conflict", "trust"],
-    "SD": ["angry", "speak"],
-    "FW": ["rel-prep", "but"],
+    "RU": [
+      "conflict",
+      "trust"
+    ],
+    "SD": [
+      "angry",
+      "speak"
+    ],
+    "FW": [
+      "rel-prep",
+      "but"
+    ],
     "notes_zh": "吵架分清质感：鸡毛蒜皮斗嘴是 bicker，理性讲道理是 debate，针锋相对撞火花是 clash，记仇多年是 feud。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "For twenty minutes, the two sides {verb} over the new plan.",
     "template_zh": "整整二十分钟，双方围绕新方案{zh_verb}。",
     "points": [
-      { "word": "bicker", "past": "bickered", "zh_verb": "为鸡毛蒜皮斗起了嘴", "x": 18, "y": 20, "tier": "micro", "note_zh": "琐碎、高频、不伤大雅的日常拌嘴。", "note_en": "Petty back-and-forth over trivial details." },
-      { "word": "debate", "past": "debated", "zh_verb": "摆事实讲道理地理性辩论了一番", "x": 22, "y": 82, "tier": "micro", "note_zh": "高理性、低火药味，用论据交锋。", "note_en": "Structured, respectful exchange of arguments." },
-      { "word": "argue", "past": "argued", "zh_verb": "争论了起来（通用）", "x": 52, "y": 50, "tier": "macro", "note_zh": "原点大词：日常吵架与讲道理都通吃。", "note_en": "Neutral macro anchor for disagreement." },
-      { "word": "clash", "past": "clashed sharply", "zh_verb": "针锋相对发生了激烈正面碰撞", "x": 86, "y": 84, "tier": "micro", "note_zh": "高烈度正面撞火花，互不相让。", "note_en": "Sharp, uncompromising head-on collision." },
-      { "word": "feud", "past": "feuded bitterly", "zh_verb": "结下宿怨长期敌对拆台", "x": 90, "y": 22, "tier": "micro", "note_zh": "持续很久的深层怨恨与敌对状态。", "note_en": "Long-running, bitter hostility." }
+      {
+        "word": "bicker",
+        "past": "bickered",
+        "zh_verb": "为鸡毛蒜皮斗起了嘴",
+        "x": 18,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "琐碎、高频、不伤大雅的日常拌嘴。",
+        "note_en": "Petty back-and-forth over trivial details."
+      },
+      {
+        "word": "debate",
+        "past": "debated",
+        "zh_verb": "摆事实讲道理地理性辩论了一番",
+        "x": 22,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "高理性、低火药味，用论据交锋。",
+        "note_en": "Structured, respectful exchange of arguments."
+      },
+      {
+        "word": "argue",
+        "past": "argued",
+        "zh_verb": "争论了起来（通用）",
+        "x": 52,
+        "y": 50,
+        "tier": "macro",
+        "note_zh": "原点大词：日常吵架与讲道理都通吃。",
+        "note_en": "Neutral macro anchor for disagreement."
+      },
+      {
+        "word": "clash",
+        "past": "clashed sharply",
+        "zh_verb": "针锋相对发生了激烈正面碰撞",
+        "x": 86,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "高烈度正面撞火花，互不相让。",
+        "note_en": "Sharp, uncompromising head-on collision."
+      },
+      {
+        "word": "feud",
+        "past": "feuded bitterly",
+        "zh_verb": "结下宿怨长期敌对拆台",
+        "x": 90,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "持续很久的深层怨恨与敌对状态。",
+        "note_en": "Long-running, bitter hostility."
+      }
     ]
   }
 }

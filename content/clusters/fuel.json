@@ -2,7 +2,10 @@
   "id": "fuel",
   "category": "RU",
   "ru": "resources",
-  "related_rus": ["economy", "environment"],
+  "related_rus": [
+    "economy",
+    "environment"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "fuel",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Global crude prices dipped below seventy dollars a barrel.",
         "zh": "国际原油价格跌破每桶七十美元。"
-      }
+      },
+      "collocations": [
+        "crude oil",
+        "crude estimate",
+        "unrefined crude"
+      ]
     },
     {
       "word": "biofuel",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Airlines are testing sustainable biofuel blends on long-haul routes.",
         "zh": "航空公司正在长途航线上测试可持续生物燃料混合油。"
-      }
+      },
+      "collocations": [
+        "clean biofuel",
+        "algae biofuel",
+        "blend with biofuel"
+      ]
     },
     {
       "word": "reserve",
@@ -59,14 +72,33 @@
       "example": {
         "en": "The country tapped its strategic fuel reserves to stabilize supply.",
         "zh": "该国动用了战略燃料储备以稳定供应。"
-      }
+      },
+      "collocations": [
+        "oil reserves",
+        "cash reserve",
+        "in reserve"
+      ]
     }
   ],
   "links": {
-    "RU": ["power", "water-res", "money", "waste"],
-    "SD": ["mine", "generate", "consume"],
-    "FW": ["res-prep", "res-how"],
-    "Others": ["run-out-of"],
+    "RU": [
+      "power",
+      "water-res",
+      "money",
+      "waste"
+    ],
+    "SD": [
+      "mine",
+      "generate",
+      "consume"
+    ],
+    "FW": [
+      "res-prep",
+      "res-how"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
     "notes_zh": "能源词汇按「供应链位置」缩放：energy（总能源）→ fuel（燃料）→ crude（原油）→ reserve（战略储量）。"
   },
   "toy": {

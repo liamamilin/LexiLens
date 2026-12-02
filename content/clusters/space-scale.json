@@ -32,7 +32,12 @@
       "example": {
         "en": "Every water molecule links two hydrogen atoms to one oxygen atom.",
         "zh": "每一个水分子都把两个氢原子和一个氧原子连在一起。"
-      }
+      },
+      "collocations": [
+        "split an atom",
+        "hydrogen atom",
+        "every single atom"
+      ]
     },
     {
       "word": "grain",
@@ -47,7 +52,12 @@
       "example": {
         "en": "A single grain of beach sand holds tiny polished crystals of quartz.",
         "zh": "仅仅一粒海滩沙子里就藏着微小的抛光石英晶体。"
-      }
+      },
+      "collocations": [
+        "grain of salt",
+        "grain of sand",
+        "against the grain"
+      ]
     },
     {
       "word": "horizon",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Sailboats looked like tiny white triangles along the blue horizon.",
         "zh": "帆船在蔚蓝的天际海平线上看着就像一个个小小的白色三角形。"
-      }
+      },
+      "collocations": [
+        "on the horizon",
+        "broaden your horizons",
+        "distant horizon"
+      ]
     },
     {
       "word": "universe",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Telescopes peering deeper into space reveal galaxies formed early in the universe.",
         "zh": "望远镜向太空深处凝望，揭示出宇宙早期形成的星系。"
-      }
+      },
+      "collocations": [
+        "expanding universe",
+        "parallel universe",
+        "across the universe"
+      ]
     }
   ],
   "links": {

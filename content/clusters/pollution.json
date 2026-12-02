@@ -2,7 +2,10 @@
   "id": "pollution",
   "category": "RU",
   "ru": "environment",
-  "related_rus": ["city", "health"],
+  "related_rus": [
+    "city",
+    "health"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "pollution",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Mountain breezes finally blew away three days of heavy summer smog.",
         "zh": "山风终于吹散了持续三天的严重夏季雾霾。"
-      }
+      },
+      "collocations": [
+        "heavy smog",
+        "smog alert",
+        "urban smog"
+      ]
     },
     {
       "word": "runoff",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Planting grassy buffer strips along streams traps fertilizer runoff before it hits the bay.",
         "zh": "在溪流旁种植草本缓冲带，能在化肥径流进入海湾前将其截留。"
-      }
+      },
+      "collocations": [
+        "stormwater runoff",
+        "agricultural runoff",
+        "polluted runoff"
+      ]
     },
     {
       "word": "microplastics",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Washing-machine filters help catch synthetic microplastics before they reach rivers.",
         "zh": "洗衣机滤网能在合成纤维微塑料流入河流前将其截留。"
-      }
+      },
+      "collocations": [
+        "ocean microplastics",
+        "filter out microplastics",
+        "microplastic fibers"
+      ]
     },
     {
       "word": "contamination",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Testing the old well early prevented chemical contamination from spreading.",
         "zh": "及早检测那口老井防止了化学污染进一步扩散。"
-      }
+      },
+      "collocations": [
+        "water contamination",
+        "avoid contamination",
+        "lead contamination"
+      ]
     }
   ],
   "links": {
-    "RU": ["waste", "habitat"],
-    "SD": ["pollute", "protect-env", "recycle"],
-    "FW": ["env-prep", "env-scale"],
-    "Others": ["go-green"],
+    "RU": [
+      "waste",
+      "habitat"
+    ],
+    "SD": [
+      "pollute",
+      "protect-env",
+      "recycle"
+    ],
+    "FW": [
+      "env-prep",
+      "env-scale"
+    ],
+    "Others": [
+      "go-green"
+    ],
     "notes_zh": "污染的四种真实面孔：城市大气灰霾叫 smog，雨水冲刷带毒入河叫 runoff，碎进食物链叫 microplastics，渗入洁净水土叫 contamination。"
   },
   "toy": {

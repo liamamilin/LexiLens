@@ -2,7 +2,10 @@
   "id": "harvest",
   "category": "SD",
   "ru": "agriculture",
-  "related_rus": ["daily-life", "economy"],
+  "related_rus": [
+    "daily-life",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "harvest",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Sow spinach seeds two weeks before the last spring frost.",
         "zh": "在春季最后一次霜冻前两周播下菠菜种子。"
-      }
+      },
+      "collocations": [
+        "sow seeds",
+        "reap what you sow",
+        "sow goodwill"
+      ]
     },
     {
       "word": "prune",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Pruning fruit trees in late winter boosts air flow and summer sweetness.",
         "zh": "冬末修剪果树能改善通风，让夏天的果子更甜。"
-      }
+      },
+      "collocations": [
+        "prune roses",
+        "prune branches",
+        "prune old code"
+      ]
     },
     {
       "word": "pick",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Pick blackberries early in the morning while they are still cool and firm.",
         "zh": "趁着清晨还凉爽饱满时去摘黑莓。"
-      }
+      },
+      "collocations": [
+        "pick fresh berries",
+        "apple picking",
+        "cherry-pick"
+      ]
     },
     {
       "word": "preserve",
@@ -74,14 +92,32 @@
       "example": {
         "en": "We preserved extra summer plums as spiced jam for winter mornings.",
         "zh": "我们把多出来的夏日李子熬成了香料果酱，留着冬天早上吃。"
-      }
+      },
+      "collocations": [
+        "fruit preserves",
+        "preserve flavor",
+        "well-preserved"
+      ]
     }
   ],
   "links": {
-    "RU": ["plant", "farm", "soil"],
-    "SD": ["grow-crop", "water-crop", "cook"],
-    "FW": ["agri-prep", "agri-when"],
-    "Others": ["in-season"],
+    "RU": [
+      "plant",
+      "farm",
+      "soil"
+    ],
+    "SD": [
+      "grow-crop",
+      "water-crop",
+      "cook"
+    ],
+    "FW": [
+      "agri-prep",
+      "agri-when"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "农事四季动作链：春耕撒种叫 sow，冬春剪枝叫 prune，手摘鲜果叫 pick，大田收割叫 harvest，加工留香叫 preserve。"
   },
   "toy": {
@@ -97,11 +133,56 @@
     "template_en": "Each season brings a different rhythm as farmers {verb}.",
     "template_zh": "每个季节都有不同的农忙节奏，农人会适时{zh_verb}。",
     "points": [
-      { "word": "prune", "past": "prune", "zh_verb": "修剪多余枝条以利结果", "x": 18, "y": 24, "tier": "micro", "note_zh": "精准做减法：用剪刀打理每一棵果树。", "note_en": "Selective hand-trimming for healthier growth." },
-      { "word": "sow", "past": "sow", "zh_verb": "在春土里撒下种子", "x": 20, "y": 82, "tier": "micro", "note_zh": "全年起点：大面积播种开启生长季。", "note_en": "Opening move — scatters seeds across fields." },
-      { "word": "pick", "past": "pick", "zh_verb": "用手轻巧采摘鲜果", "x": 76, "y": 16, "tier": "micro", "note_zh": "手摘鲜果：保留表皮娇嫩与鲜度。", "note_en": "Gentle hand-plucking of ripe berries or fruit." },
-      { "word": "harvest", "past": "harvest", "zh_verb": "收割整季收成（通用）", "x": 78, "y": 58, "tier": "macro", "note_zh": "收获大词：大田粮食与规模化采收。", "note_en": "Core term for gathering a full season's crop." },
-      { "word": "preserve", "past": "preserve", "zh_verb": "加工熬酱保鲜过冬", "x": 90, "y": 90, "tier": "micro", "note_zh": "跨越季节：把丰收成果锁进罐子里。", "note_en": "Extends harvest life via canning, drying, or curing." }
+      {
+        "word": "prune",
+        "past": "prune",
+        "zh_verb": "修剪多余枝条以利结果",
+        "x": 18,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "精准做减法：用剪刀打理每一棵果树。",
+        "note_en": "Selective hand-trimming for healthier growth."
+      },
+      {
+        "word": "sow",
+        "past": "sow",
+        "zh_verb": "在春土里撒下种子",
+        "x": 20,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "全年起点：大面积播种开启生长季。",
+        "note_en": "Opening move — scatters seeds across fields."
+      },
+      {
+        "word": "pick",
+        "past": "pick",
+        "zh_verb": "用手轻巧采摘鲜果",
+        "x": 76,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "手摘鲜果：保留表皮娇嫩与鲜度。",
+        "note_en": "Gentle hand-plucking of ripe berries or fruit."
+      },
+      {
+        "word": "harvest",
+        "past": "harvest",
+        "zh_verb": "收割整季收成（通用）",
+        "x": 78,
+        "y": 58,
+        "tier": "macro",
+        "note_zh": "收获大词：大田粮食与规模化采收。",
+        "note_en": "Core term for gathering a full season's crop."
+      },
+      {
+        "word": "preserve",
+        "past": "preserve",
+        "zh_verb": "加工熬酱保鲜过冬",
+        "x": 90,
+        "y": 90,
+        "tier": "micro",
+        "note_zh": "跨越季节：把丰收成果锁进罐子里。",
+        "note_en": "Extends harvest life via canning, drying, or curing."
+      }
     ]
   }
 }

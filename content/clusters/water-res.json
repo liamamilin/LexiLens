@@ -32,7 +32,12 @@
       "example": {
         "en": "Carrying a reusable bottle saves money when local tap water is safe to drink.",
         "zh": "当当地自来水可以安全直饮时，自带水壶能省下不少钱。"
-      }
+      },
+      "collocations": [
+        "drink tap water",
+        "filtered tap water",
+        "turn on the tap"
+      ]
     },
     {
       "word": "reservoir",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Winter snowmelt refilled the mountain reservoir to ninety percent capacity.",
         "zh": "冬季融雪把山区水库重新蓄满到了百分之九十的库容。"
-      }
+      },
+      "collocations": [
+        "mountain reservoir",
+        "water reservoir",
+        "deep reservoir"
+      ]
     },
     {
       "word": "groundwater",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Permeable sidewalks let rain soak back down to recharge groundwater.",
         "zh": "透水人行道让雨水渗回地下，补充地下水。"
-      }
+      },
+      "collocations": [
+        "pump groundwater",
+        "protect groundwater",
+        "groundwater level"
+      ]
     },
     {
       "word": "aquifer",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Farmers across the dry plains depend heavily on the ancient Ogallala aquifer.",
         "zh": "干旱平原上的农民高度依赖古老的奥加拉拉含水层。"
-      }
+      },
+      "collocations": [
+        "underground aquifer",
+        "deplete an aquifer",
+        "freshwater aquifer"
+      ]
     }
   ],
   "links": {

@@ -1,0 +1,211 @@
+{
+  "id": "so-neither-reply",
+  "category": "Others",
+  "ru": "relationships",
+  "related_rus": [
+    "daily-life",
+    "language",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "me too / me neither",
+    "phonetic": "/miː tuː / miː ˈniːðər/",
+    "zh": "我也是 / 我也不（大词 · 接话共鸣锚点）",
+    "en_gloss": "Natural short responses for echoing positive or negative statements, or showing attentive surprise ('Do you?' / 'Did you?').",
+    "zh_gloss": "别人说完一句话，别只会干干回一句 Me too：否定句要用 Me neither / Neither do I，肯定句进阶说 So do I，想表示惊讶捧场还可以用一句反问尾音 Did you? / Have you?。",
+    "example": {
+      "en": "\"I haven't tried the new bakery yet.\" — \"Me neither! Let's go after lunch.\"",
+      "zh": "“我还没去尝过新开的面包店呢。”——“我也没有！咱们午饭后去吧。”"
+    }
+  },
+  "micros": [
+    {
+      "word": "so do I",
+      "phonetic": "/soʊ duː aɪ/",
+      "level": 2,
+      "zh": "我也是（肯定句共鸣 · 倒装）",
+      "tag": "配肯定句 · 对应前句助动词",
+      "en_gloss": "Echoes a positive statement using the matching auxiliary ('So am I', 'So did I', 'So have I').",
+      "zh_gloss": "比普通 Me too 更有语言质感，关键是助动词要对齐前一句：I love jazz → So do I；I'm starving → So am I；I've been there → So have I。",
+      "collocations": [
+        "so do I",
+        "so am I",
+        "so have I"
+      ],
+      "when_to_use": "赞同或呼应对方刚说的喜好、经历或当前状态。",
+      "when_awkward": "对方说的是否定句（I don't like cilantro）时绝不能回 So do I。",
+      "example": {
+        "en": "\"I really enjoy working in quiet cafés.\" — \"So do I!\"",
+        "zh": "“我特别喜欢在安静的咖啡馆里工作。”——“我也是！”"
+      }
+    },
+    {
+      "word": "me neither",
+      "phonetic": "/miː ˈniːðər/",
+      "level": 1,
+      "zh": "我也没 / 我也不（否定句共鸣）",
+      "tag": "配否定句 · 绝不说 Me too!",
+      "en_gloss": "The natural spoken way to echo a negative statement (formal/emphatic cousin: 'Neither do I' / 'Neither have I').",
+      "zh_gloss": "中国学习者最容易脱口出错的瞬间：别人说 I didn't sleep well（我没睡好），回 Me too 其实是语法错，必须说 Me neither 或 Neither did I！",
+      "collocations": [
+        "me neither",
+        "neither do I",
+        "neither have I"
+      ],
+      "when_to_use": "对方说“我没去过 / 我不喜欢 / 我忘了”时立刻附和。",
+      "when_awkward": "把“我也没吃早饭”回成 Me too!。",
+      "example": {
+        "en": "\"I didn't catch his last name.\" — \"Me neither, let's check the invite.\"",
+        "zh": "“我没听清他的姓。”——“我也没有，咱们看看会议邀请吧。”"
+      }
+    },
+    {
+      "word": "do you? / really?",
+      "phonetic": "/duː juː / ˈriːəli/",
+      "level": 2,
+      "zh": "是吗？/ 真的啊？（捧场追问尾音）",
+      "tag": "英美聊天高频 · 让对话不停",
+      "en_gloss": "Short reply questions ('Do you?', 'Did you?', 'Have you?') that show active listening without interrupting.",
+      "zh_gloss": "英文聊天最显高情商的“接话捧场词”：对方说 I bake sourdough every Sunday，回一句 Oh, do you?（哦，真的吗？），比冷冰冰一个 Oh 亲切十倍。",
+      "collocations": [
+        "oh, do you?",
+        "did you really?",
+        "have you now?"
+      ],
+      "when_to_use": "对朋友分享的新爱好、经历表示好奇与捧场。",
+      "when_awkward": "用降调冷漠地说 Really? 会像在质疑对方说谎，记得尾音微微上扬。",
+      "example": {
+        "en": "\"I ran a half-marathon last month.\" — \"Did you? That's awesome!\"",
+        "zh": "“我上个月跑了个半马。”——“真的吗？太厉害了！”"
+      }
+    },
+    {
+      "word": "same here",
+      "phonetic": "/seɪm hɪr/",
+      "level": 1,
+      "zh": "我这边也一样（百搭口语）",
+      "tag": "轻松百搭 · 肯定否定都能接",
+      "en_gloss": "A breezy, versatile response meaning 'it's the same for me too'.",
+      "zh_gloss": "如果一时反应不过来助动词该用 do / am / have，或者遇到既肯定又带抱怨的句子，一句 Same here! 最自然百搭。",
+      "collocations": [
+        "same here",
+        "same here, honestly",
+        "pretty much the same here"
+      ],
+      "when_to_use": "聊天气、加班、共同困扰或一致的周末安排。",
+      "when_awkward": "非常正式的演讲或学术访谈里少用，日常聊天怎么用都顺。",
+      "example": {
+        "en": "\"I'm wiped out after all those back-to-back calls.\" — \"Same here!\"",
+        "zh": "“连着开完这么多会我都累瘫了。”——“我这边也一样！”"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "friend",
+      "word"
+    ],
+    "SD": [
+      "small-talk",
+      "agree-disagree"
+    ],
+    "FW": [
+      "well"
+    ],
+    "Others": [
+      "thank-compliment",
+      "honest-hedging"
+    ],
+    "notes_zh": "接话共鸣四件套：肯定附和用 so do I / same here，否定附和用 me neither，捧场好奇用 do you? / did you?。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "prompt_zh": "切换四种朋友闲聊接话瞬间，告别只会干回一句 Me too 的冷场。",
+    "prompt_en": "Switch conversational echoes to agree with positives, negatives, or show active curiosity.",
+    "base_intent_zh": "核心意图：精准接住对方的话茬，自然传递共鸣或好奇",
+    "base_intent_en": "Core Intent: Echoing statements and keeping dialogue flowing effortlessly",
+    "meters": [
+      {
+        "id": "rapport",
+        "label_zh": "对话共鸣度",
+        "label_en": "Rapport"
+      },
+      {
+        "id": "precision",
+        "label_zh": "语法地道度",
+        "label_en": "Precision"
+      }
+    ],
+    "channels": [
+      {
+        "id": "same",
+        "label_zh": "百搭 · 我也一样",
+        "label_en": "Versatile Echo",
+        "icon": "🤝",
+        "word": "same here",
+        "register": "Casual · 轻松百搭",
+        "meters": {
+          "rapport": 90,
+          "precision": 88
+        },
+        "prompt_q_en": "\"I could really use a strong espresso right now.\"",
+        "reply_en": "Same here — let's walk over to the roastery down the street.",
+        "reply_zh": "我也是——咱们走去街角那家烘焙咖啡店吧。",
+        "note_zh": "不用纠结时态助动词，怎么接都自然。",
+        "note_en": "Zero grammar friction and instantly friendly."
+      },
+      {
+        "id": "sodoi",
+        "label_zh": "肯定 · 精准倒装",
+        "label_en": "Positive Echo",
+        "icon": "✨",
+        "word": "so do I",
+        "register": "Crisp · 对齐助动词",
+        "meters": {
+          "rapport": 92,
+          "precision": 96
+        },
+        "prompt_q_en": "\"I prefer trains over short flights whenever possible.\"",
+        "reply_en": "So do I — way more legroom and zero airport security lines.",
+        "reply_zh": "我也是——腿部空间大得多，还不用排机场安检。",
+        "note_zh": "前句用一般现在实义动词，立刻对上 So do I。",
+        "note_en": "Matches the verb tense of the first speaker smoothly."
+      },
+      {
+        "id": "neither",
+        "label_zh": "否定 · 绝不用 Me too",
+        "label_en": "Negative Echo",
+        "icon": "🚫",
+        "word": "me neither",
+        "register": "Natural · 否定共鸣",
+        "meters": {
+          "rapport": 92,
+          "precision": 98
+        },
+        "prompt_q_en": "\"I haven't finished reading that long article yet.\"",
+        "reply_en": "Me neither — let's summarize the key takeaways together tomorrow.",
+        "reply_zh": "我也还没看完——明天咱们一起把要点梳理一下吧。",
+        "note_zh": "前句是否定（haven't / don't / didn't），一定要用 Me neither。",
+        "note_en": "Always use 'me neither' (or 'neither have I') after a negative."
+      },
+      {
+        "id": "doyou",
+        "label_zh": "捧场 · 好奇追问",
+        "label_en": "Active Listening",
+        "icon": "💬",
+        "word": "do you?",
+        "register": "Attentive · 递出话筒",
+        "meters": {
+          "rapport": 96,
+          "precision": 92
+        },
+        "prompt_q_en": "\"I actually roast my own coffee beans on weekends.\"",
+        "reply_en": "Oh, do you? How did you get into home roasting?",
+        "reply_zh": "哦，真的吗？你是怎么入坑自己烘豆子的？",
+        "note_zh": "短反问接一个开放问题，瞬间把聊天聊活。",
+        "note_en": "Echo question + open follow-up keeps the conversation alive."
+      }
+    ]
+  }
+}

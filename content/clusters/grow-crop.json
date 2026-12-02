@@ -2,7 +2,10 @@
   "id": "grow-crop",
   "category": "SD",
   "ru": "agriculture",
-  "related_rus": ["life", "climate"],
+  "related_rus": [
+    "life",
+    "climate"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "grow",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Radish seeds usually sprout within four days of warm watering.",
         "zh": "萝卜种子浇温水后通常四天内就会发芽。"
-      }
+      },
+      "collocations": [
+        "bean sprouts",
+        "seeds sprout",
+        "ideas sprouting"
+      ]
     },
     {
       "word": "thrive",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Olive trees thrive in dry, rocky Mediterranean summers.",
         "zh": "橄榄树在干燥多石的地中海夏季里长得格外繁茂。"
-      }
+      },
+      "collocations": [
+        "thrive in sunlight",
+        "thriving community",
+        "thrive under pressure"
+      ]
     },
     {
       "word": "ripen",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Peaches ripen sweetest when left on the tree through August sun.",
         "zh": "桃子在八月的阳光下留在树上自然成熟，甜度最高。"
-      }
+      },
+      "collocations": [
+        "ripen on the vine",
+        "bananas ripen",
+        "time to ripen"
+      ]
     },
     {
       "word": "wither",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Without shade cloth, tender lettuce leaves quickly wither in midday heat.",
         "zh": "没有遮阳网的话，娇嫩的生菜叶在正午烈日下很快就会枯萎。"
-      }
+      },
+      "collocations": [
+        "plants wither",
+        "wither away",
+        "withering heat"
+      ]
     }
   ],
   "links": {
-    "RU": ["plant", "soil", "farm"],
-    "SD": ["harvest", "water-crop"],
-    "FW": ["agri-prep", "agri-when"],
-    "Others": ["in-season"],
+    "RU": [
+      "plant",
+      "soil",
+      "farm"
+    ],
+    "SD": [
+      "harvest",
+      "water-crop"
+    ],
+    "FW": [
+      "agri-prep",
+      "agri-when"
+    ],
+    "Others": [
+      "in-season"
+    ],
     "notes_zh": "作物一生的五个关键节点：发芽破土是 sprout，普通生长是 grow，长得极旺是 thrive，转甜变熟是 ripen，失水凋零是 wither。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "After the early spring rain, the young vines began to {verb}.",
     "template_zh": "早春一场雨后，年轻的葡萄藤开始{zh_verb}。",
     "points": [
-      { "word": "wither", "past": "wither", "zh_verb": "因随后寒潮而卷叶枯萎", "x": 12, "y": 78, "tier": "micro", "note_zh": "生命力急剧流失：干瘪、失水、走向凋零。", "note_en": "Shrivels and loses vitality under stress." },
-      { "word": "sprout", "past": "sprout", "zh_verb": "纷纷抽出嫩绿的新芽", "x": 76, "y": 16, "tier": "micro", "note_zh": "生命起点：第一声破土而出。", "note_en": "First burst of tiny shoots from dormancy." },
-      { "word": "grow", "past": "grow", "zh_verb": "稳步生长（通用）", "x": 58, "y": 46, "tier": "macro", "note_zh": "通用大词：只说在长，不标明旺不旺。", "note_en": "Neutral baseline for getting larger." },
-      { "word": "thrive", "past": "thrive", "zh_verb": "趁着好水土蓬勃疯长", "x": 92, "y": 54, "tier": "micro", "note_zh": "生命力极值：状态好到挡不住。", "note_en": "Peak vigor and healthy expansion." },
-      { "word": "ripen", "past": "ripen", "zh_verb": "慢慢挂果并转甜成熟", "x": 80, "y": 88, "tier": "micro", "note_zh": "发育终点：果实上色变甜，准备收获。", "note_en": "Final stage — fruit reaches full sweetness." }
+      {
+        "word": "wither",
+        "past": "wither",
+        "zh_verb": "因随后寒潮而卷叶枯萎",
+        "x": 12,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "生命力急剧流失：干瘪、失水、走向凋零。",
+        "note_en": "Shrivels and loses vitality under stress."
+      },
+      {
+        "word": "sprout",
+        "past": "sprout",
+        "zh_verb": "纷纷抽出嫩绿的新芽",
+        "x": 76,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "生命起点：第一声破土而出。",
+        "note_en": "First burst of tiny shoots from dormancy."
+      },
+      {
+        "word": "grow",
+        "past": "grow",
+        "zh_verb": "稳步生长（通用）",
+        "x": 58,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "通用大词：只说在长，不标明旺不旺。",
+        "note_en": "Neutral baseline for getting larger."
+      },
+      {
+        "word": "thrive",
+        "past": "thrive",
+        "zh_verb": "趁着好水土蓬勃疯长",
+        "x": 92,
+        "y": 54,
+        "tier": "micro",
+        "note_zh": "生命力极值：状态好到挡不住。",
+        "note_en": "Peak vigor and healthy expansion."
+      },
+      {
+        "word": "ripen",
+        "past": "ripen",
+        "zh_verb": "慢慢挂果并转甜成熟",
+        "x": 80,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "发育终点：果实上色变甜，准备收获。",
+        "note_en": "Final stage — fruit reaches full sweetness."
+      }
     ]
   }
 }

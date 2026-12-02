@@ -2,7 +2,10 @@
   "id": "tree",
   "category": "RU",
   "ru": "life",
-  "related_rus": ["environment", "agriculture"],
+  "related_rus": [
+    "environment",
+    "agriculture"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "tree",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Fresh pine needles carpeted the mountain trail after the wind.",
         "zh": "大风过后，新鲜的松针铺满了山间小径。"
-      }
+      },
+      "collocations": [
+        "tall pine",
+        "pine needles",
+        "pine scent"
+      ]
     },
     {
       "word": "oak",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Squirrels buried acorns beneath the two-hundred-year-old oak.",
         "zh": "松鼠们把橡子埋在了那棵两百岁的老橡树底下。"
-      }
+      },
+      "collocations": [
+        "sturdy oak",
+        "solid oak table",
+        "mighty oak"
+      ]
     },
     {
       "word": "willow",
@@ -59,7 +72,12 @@
       "example": {
         "en": "A weeping willow dipped its pale green branches over the quiet pond.",
         "zh": "一棵垂柳把淡绿色的枝条轻拂过宁静的池塘。"
-      }
+      },
+      "collocations": [
+        "weeping willow",
+        "willow by the river",
+        "slender willow"
+      ]
     },
     {
       "word": "shrub",
@@ -74,14 +92,32 @@
       "example": {
         "en": "Flowering shrubs along the fence drew dozens of bumblebees.",
         "zh": "篱笆旁开花的灌木丛引来了几十只大黄蜂。"
-      }
+      },
+      "collocations": [
+        "flowering shrub",
+        "trim the shrubs",
+        "evergreen shrub"
+      ]
     }
   ],
   "links": {
-    "RU": ["animal", "bird", "plant"],
-    "SD": ["adapt", "breed", "hunt"],
-    "FW": ["life-prep", "life-where"],
-    "Others": ["in-the-wild"],
+    "RU": [
+      "animal",
+      "bird",
+      "plant"
+    ],
+    "SD": [
+      "adapt",
+      "breed",
+      "hunt"
+    ],
+    "FW": [
+      "life-prep",
+      "life-where"
+    ],
+    "Others": [
+      "in-the-wild"
+    ],
     "notes_zh": "认出风景里的四类木本植物：低矮分枝叫 shrub，针叶常青叫 pine，粗壮硬木叫 oak，临水垂枝叫 willow。"
   },
   "toy": {

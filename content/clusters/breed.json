@@ -32,7 +32,12 @@
       "example": {
         "en": "Wild bees pollinate nearly three-quarters of our orchard blossoms.",
         "zh": "野生蜜蜂为果园近四分之三的花朵完成了授粉。"
-      }
+      },
+      "collocations": [
+        "bees pollinate flowers",
+        "cross-pollinate ideas",
+        "open-pollinated"
+      ]
     },
     {
       "word": "nest",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Ospreys return to the exact same riverside platform to nest every April.",
         "zh": "每年四月，鹗都会回到河边同一座平台上筑巢。"
-      }
+      },
+      "collocations": [
+        "build a nest",
+        "empty nest",
+        "cozy nest"
+      ]
     },
     {
       "word": "hatch",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Baby sea turtles hatch at night and follow moonlight toward the surf.",
         "zh": "小海龟在夜里破壳而出，循着月光爬向海浪。"
-      }
+      },
+      "collocations": [
+        "eggs hatch",
+        "hatch a plan",
+        "freshly hatched"
+      ]
     },
     {
       "word": "bloom",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Desert wildflowers bloom overnight after rare March rainstorms.",
         "zh": "三月难得的暴雨过后，沙漠野花一夜之间竞相盛放。"
-      }
+      },
+      "collocations": [
+        "cherry blossoms bloom",
+        "in full bloom",
+        "late bloomer"
+      ]
     }
   ],
   "links": {

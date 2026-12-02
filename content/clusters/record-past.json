@@ -32,7 +32,12 @@
       "example": {
         "en": "Photographers spent a decade documenting the disappearing fishing villages.",
         "zh": "摄影师花了十年时间用影像详实记录正在消失的渔村。"
-      }
+      },
+      "collocations": [
+        "document the process",
+        "well-documented",
+        "historical document"
+      ]
     },
     {
       "word": "chronicle",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The three-volume book chronicles the rise and fall of the Silk Road oasis.",
         "zh": "这部三卷本著作按编年顺序记述了这座丝绸之路绿洲的兴衰。"
-      }
+      },
+      "collocations": [
+        "chronicle a journey",
+        "family chronicle",
+        "vividly chronicle"
+      ]
     },
     {
       "word": "commemorate",
@@ -62,7 +72,12 @@
       "example": {
         "en": "A brass plaque on the station wall commemorates the volunteers of 1953.",
         "zh": "车站墙上的一块铜牌纪念着 1953 年的那批志愿者。"
-      }
+      },
+      "collocations": [
+        "commemorate an anniversary",
+        "commemorative plaque",
+        "commemorate a milestone"
+      ]
     }
   ],
   "links": {

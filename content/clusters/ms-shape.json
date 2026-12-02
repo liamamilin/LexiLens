@@ -32,7 +32,12 @@
       "example": {
         "en": "Museum display cases use ultra-clear, transparent glass to stop reflections.",
         "zh": "博物馆展柜采用超白透明玻璃来消除反光。"
-      }
+      },
+      "collocations": [
+        "transparent pricing",
+        "crystal transparent",
+        "semi-transparent"
+      ]
     },
     {
       "word": "opaque",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Store olive oil in dark, opaque glass bottles so sunlight doesn't spoil it.",
         "zh": "把橄榄油装在不透光的深色玻璃瓶里，以免阳光晒坏。"
-      }
+      },
+      "collocations": [
+        "opaque glass",
+        "opaque policy",
+        "totally opaque"
+      ]
     },
     {
       "word": "hollow",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Birds evolved hollow bones that stay remarkably strong without weighing them down.",
         "zh": "鸟类演化出了中空骨骼，既极其坚固又不会拖累体重。"
-      }
+      },
+      "collocations": [
+        "hollow log",
+        "hollow victory",
+        "ring hollow"
+      ]
     },
     {
       "word": "dense",
@@ -77,7 +92,12 @@
       "example": {
         "en": "Ironwood is so dense that a fresh block sinks straight to the bottom of a pond.",
         "zh": "铁木密度极高，一块新砍的木头扔进池塘会直接沉底。"
-      }
+      },
+      "collocations": [
+        "dense fog",
+        "nutrient-dense",
+        "densely populated"
+      ]
     }
   ],
   "links": {

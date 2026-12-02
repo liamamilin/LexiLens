@@ -2,7 +2,10 @@
   "id": "neighborhood",
   "category": "RU",
   "ru": "city",
-  "related_rus": ["society", "economy"],
+  "related_rus": [
+    "society",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "neighborhood",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Parking downtown on weekday mornings is almost impossible.",
         "zh": "工作日早上在市中心找车位几乎是不可能的。"
-      }
+      },
+      "collocations": [
+        "downtown cafés",
+        "head downtown",
+        "bustling downtown"
+      ]
     },
     {
       "word": "midtown",
@@ -44,7 +52,12 @@
       "example": {
         "en": "They moved their studio to midtown so clients could reach it by train.",
         "zh": "他们把工作室搬到了中城区，方便客户坐火车直达。"
-      }
+      },
+      "collocations": [
+        "midtown office",
+        "midtown traffic",
+        "quiet midtown block"
+      ]
     },
     {
       "word": "suburb",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Many families move to the suburbs for a backyard and quieter streets.",
         "zh": "许多家庭搬到近郊，是为了有个后院和更安静的街道。"
-      }
+      },
+      "collocations": [
+        "leafy suburb",
+        "live in the suburbs",
+        "suburban commute"
+      ]
     },
     {
       "word": "outskirts",
@@ -74,14 +92,31 @@
       "example": {
         "en": "The wholesale flower market sits on the eastern outskirts of the city.",
         "zh": "大型花卉批发市场位于城市东郊的最外缘。"
-      }
+      },
+      "collocations": [
+        "on the outskirts",
+        "city outskirts",
+        "outskirts of Kyoto"
+      ]
     }
   ],
   "links": {
-    "RU": ["road", "building"],
-    "SD": ["commute", "move-in", "build"],
-    "FW": ["city-prep", "city-there"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "road",
+      "building"
+    ],
+    "SD": [
+      "commute",
+      "move-in",
+      "build"
+    ],
+    "FW": [
+      "city-prep",
+      "city-there"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "一张城市空间切片图：心脏地带是 downtown，中段过渡带是 midtown，外围宜居住宅带是 suburbs，最外圈边缘是 outskirts。"
   },
   "toy": {

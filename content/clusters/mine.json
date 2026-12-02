@@ -2,7 +2,10 @@
   "id": "mine",
   "category": "SD",
   "ru": "resources",
-  "related_rus": ["economy", "matter-space"],
+  "related_rus": [
+    "economy",
+    "matter-space"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "mine",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Crews stopped drilling for oil near the fragile coastal marsh.",
         "zh": "施工队停止了在脆弱滨海沼泽附近的石油钻探。"
-      }
+      },
+      "collocations": [
+        "drill for oil",
+        "safety drill",
+        "fire drill"
+      ]
     },
     {
       "word": "extract",
@@ -44,7 +52,12 @@
       "example": {
         "en": "New filters can extract lithium from salty geothermal brine with far less water.",
         "zh": "新滤膜能用少得多的水从高盐地热卤水中提取锂。"
-      }
+      },
+      "collocations": [
+        "extract data",
+        "vanilla extract",
+        "extract minerals"
+      ]
     },
     {
       "word": "refine",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Coastal refineries refine raw crude into jet fuel, diesel, and plastics.",
         "zh": "沿海炼油厂把原油精炼成航空燃油、柴油和塑料原料。"
-      }
+      },
+      "collocations": [
+        "refine your pitch",
+        "refined sugar",
+        "refine the workflow"
+      ]
     },
     {
       "word": "smelt",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Hydroelectric dams provide cheap power to smelt aluminum cleanly.",
         "zh": "水电站提供廉价电力，用于更清洁地熔炼铝材。"
-      }
+      },
+      "collocations": [
+        "smelt iron",
+        "smelting plant",
+        "smelted ore"
+      ]
     }
   ],
   "links": {
-    "RU": ["fuel", "power", "water-res"],
-    "SD": ["generate", "consume"],
-    "FW": ["res-prep", "res-how"],
-    "Others": ["run-out-of"],
+    "RU": [
+      "fuel",
+      "power",
+      "water-res"
+    ],
+    "SD": [
+      "generate",
+      "consume"
+    ],
+    "FW": [
+      "res-prep",
+      "res-how"
+    ],
+    "Others": [
+      "run-out-of"
+    ],
     "notes_zh": "矿产与能源的五步工业链：打深井找油气叫 drill for，挖固体矿叫 mine，分离有效成分叫 extract，去杂提纯叫 refine，高炉融出纯金属叫 smelt。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "To turn raw mountain ore into battery-grade metal, crews first had to {verb} it.",
     "template_zh": "为了把山里的原矿变成电池级金属，团队需要将其{zh_verb}。",
     "points": [
-      { "word": "mine", "past": "mine", "zh_verb": "从矿坑里开采挖出（通用）", "x": 16, "y": 20, "tier": "macro", "note_zh": "采矿通用大词：露天或井下挖出固体矿石。", "note_en": "Standard mechanical digging of solid ore." },
-      { "word": "drill for", "past": "drill for", "zh_verb": "打深井钻探寻找", "x": 20, "y": 84, "tier": "micro", "note_zh": "垂直钻孔：专攻地下油气、卤水与地热。", "note_en": "Bores deep wells for oil, gas, or brine." },
-      { "word": "extract", "past": "extract", "zh_verb": "从混合物中萃取分离", "x": 54, "y": 54, "tier": "micro", "note_zh": "桥梁动词：把目标成分从矿岩或盐水里分离出来。", "note_en": "Pulls target elements out of ore or liquid." },
-      { "word": "smelt", "past": "smelt", "zh_verb": "送入高炉高温熔炼", "x": 84, "y": 88, "tier": "micro", "note_zh": "烈火高炉：靠极端高温把金属从矿石里烧出来。", "note_en": "Melts metallic ore at extreme furnace heat." },
-      { "word": "refine", "past": "refine", "zh_verb": "精炼去杂提升纯度", "x": 90, "y": 32, "tier": "micro", "note_zh": "终端提纯：去掉最后杂质，变成工业成品原料。", "note_en": "Purifies raw oil or metal to exact commercial grade." }
+      {
+        "word": "mine",
+        "past": "mine",
+        "zh_verb": "从矿坑里开采挖出（通用）",
+        "x": 16,
+        "y": 20,
+        "tier": "macro",
+        "note_zh": "采矿通用大词：露天或井下挖出固体矿石。",
+        "note_en": "Standard mechanical digging of solid ore."
+      },
+      {
+        "word": "drill for",
+        "past": "drill for",
+        "zh_verb": "打深井钻探寻找",
+        "x": 20,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "垂直钻孔：专攻地下油气、卤水与地热。",
+        "note_en": "Bores deep wells for oil, gas, or brine."
+      },
+      {
+        "word": "extract",
+        "past": "extract",
+        "zh_verb": "从混合物中萃取分离",
+        "x": 54,
+        "y": 54,
+        "tier": "micro",
+        "note_zh": "桥梁动词：把目标成分从矿岩或盐水里分离出来。",
+        "note_en": "Pulls target elements out of ore or liquid."
+      },
+      {
+        "word": "smelt",
+        "past": "smelt",
+        "zh_verb": "送入高炉高温熔炼",
+        "x": 84,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "烈火高炉：靠极端高温把金属从矿石里烧出来。",
+        "note_en": "Melts metallic ore at extreme furnace heat."
+      },
+      {
+        "word": "refine",
+        "past": "refine",
+        "zh_verb": "精炼去杂提升纯度",
+        "x": 90,
+        "y": 32,
+        "tier": "micro",
+        "note_zh": "终端提纯：去掉最后杂质，变成工业成品原料。",
+        "note_en": "Purifies raw oil or metal to exact commercial grade."
+      }
     ]
   }
 }

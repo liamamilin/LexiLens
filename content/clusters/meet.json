@@ -2,7 +2,10 @@
   "id": "meet",
   "category": "SD",
   "ru": "relationships",
-  "related_rus": ["city", "daily-life"],
+  "related_rus": [
+    "city",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "meet",
@@ -29,7 +32,12 @@
       "example": {
         "en": "I bumped into my college roommate at the farmer's market yesterday.",
         "zh": "昨天我在农夫市集偶遇了我的大学室友。"
-      }
+      },
+      "collocations": [
+        "bump into an old friend",
+        "bumped into each other",
+        "unexpectedly bump into"
+      ]
     },
     {
       "word": "catch up",
@@ -44,7 +52,12 @@
       "example": {
         "en": "It's been ages — let's grab coffee this Friday and catch up!",
         "zh": "好久不见了——这周五喝杯咖啡好好叙叙旧吧！"
-      }
+      },
+      "collocations": [
+        "catch up over lunch",
+        "catch up on sleep",
+        "long overdue catch-up"
+      ]
     },
     {
       "word": "hang out",
@@ -59,7 +72,12 @@
       "example": {
         "en": "We just hung out on the rooftop watching the sunset until dark.",
         "zh": "我们就这么在天台上待着看日落，一直聊到天黑。"
-      }
+      },
+      "collocations": [
+        "hang out at the park",
+        "chill hangout",
+        "hang out with friends"
+      ]
     },
     {
       "word": "reunite",
@@ -74,14 +92,30 @@
       "example": {
         "en": "Ten years after graduation, the whole studio team reunited in Lisbon.",
         "zh": "毕业十年后，整个工作室团队在里斯本重逢团聚。"
-      }
+      },
+      "collocations": [
+        "reunite after years",
+        "family reunion",
+        "reunited at last"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "trust"],
-    "SD": ["support", "walk"],
-    "FW": ["rel-prep", "rel-who"],
-    "Others": ["no-worries"],
+    "RU": [
+      "friend",
+      "trust"
+    ],
+    "SD": [
+      "support",
+      "walk"
+    ],
+    "FW": [
+      "rel-prep",
+      "rel-who"
+    ],
+    "Others": [
+      "no-worries"
+    ],
     "notes_zh": "约人见面别只会说 meet：街上偶遇是 bump into，纯陪伴瞎逛是 hang out，约老友聊近况是 catch up，久别团圆是 reunite。"
   },
   "toy": {
@@ -97,11 +131,56 @@
     "template_en": "Next Saturday, I'm hoping to {verb} my old college friends.",
     "template_zh": "下周六，我希望能和大学老友们{zh_verb}。",
     "points": [
-      { "word": "bump into", "past": "bump into", "zh_verb": "街头惊喜偶遇", "x": 14, "y": 24, "tier": "micro", "note_zh": "零计划、纯巧合的迎面撞见。", "note_en": "Purely accidental public encounter." },
-      { "word": "hang out", "past": "hang out with", "zh_verb": "毫无压力地待在一起闲逛", "x": 32, "y": 16, "tier": "micro", "note_zh": "不设议程、纯图自在陪伴消磨时光。", "note_en": "Unstructured, relaxed hanging around." },
-      { "word": "meet", "past": "meet", "zh_verb": "见个面（通用）", "x": 52, "y": 50, "tier": "macro", "note_zh": "原点大词：约定碰面或初次相识通用。", "note_en": "Neutral macro anchor for getting together." },
-      { "word": "catch up", "past": "catch up with", "zh_verb": "喝杯咖啡好好聊聊近况", "x": 66, "y": 78, "tier": "micro", "note_zh": "专门用来把许久未见的空白故事补齐。", "note_en": "Swapping life updates after time apart." },
-      { "word": "reunite", "past": "reunite with", "zh_verb": "久别重逢、热闹团聚", "x": 90, "y": 86, "tier": "micro", "note_zh": "长久分离后的重磅团聚，充满仪式与感慨。", "note_en": "Emotional coming-together after long separation." }
+      {
+        "word": "bump into",
+        "past": "bump into",
+        "zh_verb": "街头惊喜偶遇",
+        "x": 14,
+        "y": 24,
+        "tier": "micro",
+        "note_zh": "零计划、纯巧合的迎面撞见。",
+        "note_en": "Purely accidental public encounter."
+      },
+      {
+        "word": "hang out",
+        "past": "hang out with",
+        "zh_verb": "毫无压力地待在一起闲逛",
+        "x": 32,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "不设议程、纯图自在陪伴消磨时光。",
+        "note_en": "Unstructured, relaxed hanging around."
+      },
+      {
+        "word": "meet",
+        "past": "meet",
+        "zh_verb": "见个面（通用）",
+        "x": 52,
+        "y": 50,
+        "tier": "macro",
+        "note_zh": "原点大词：约定碰面或初次相识通用。",
+        "note_en": "Neutral macro anchor for getting together."
+      },
+      {
+        "word": "catch up",
+        "past": "catch up with",
+        "zh_verb": "喝杯咖啡好好聊聊近况",
+        "x": 66,
+        "y": 78,
+        "tier": "micro",
+        "note_zh": "专门用来把许久未见的空白故事补齐。",
+        "note_en": "Swapping life updates after time apart."
+      },
+      {
+        "word": "reunite",
+        "past": "reunite with",
+        "zh_verb": "久别重逢、热闹团聚",
+        "x": 90,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "长久分离后的重磅团聚，充满仪式与感慨。",
+        "note_en": "Emotional coming-together after long separation."
+      }
     ]
   }
 }

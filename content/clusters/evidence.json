@@ -32,7 +32,12 @@
       "example": {
         "en": "Tiny scratches on fossil teeth gave researchers a clue about ancient diets.",
         "zh": "化石牙齿上的细微划痕为研究者提供了关于远古食谱的线索。"
-      }
+      },
+      "collocations": [
+        "vital clue",
+        "haven't a clue",
+        "piece together clues"
+      ]
     },
     {
       "word": "data",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Raw sensor data only becomes useful evidence once outliers are checked.",
         "zh": "原始传感器数据只有经过异常值核查后，才能成为有用的证据。"
-      }
+      },
+      "collocations": [
+        "raw data",
+        "data-driven",
+        "back it up with data"
+      ]
     },
     {
       "word": "proof",
@@ -62,7 +72,12 @@
       "example": {
         "en": "In geometry, a single counterexample defeats an entire attempted proof.",
         "zh": "在几何学中，只要一个反例就能推翻整套试探性证明。"
-      }
+      },
+      "collocations": [
+        "solid proof",
+        "living proof",
+        "burden of proof"
+      ]
     }
   ],
   "links": {

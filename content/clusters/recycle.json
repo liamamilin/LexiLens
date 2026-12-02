@@ -32,7 +32,12 @@
       "example": {
         "en": "Refillable soap bottles reduce single-use plastic waste far more than recycling alone.",
         "zh": "可重复灌装的洗手液瓶在减少一次性塑料垃圾方面，比单纯回收有效得多。"
-      }
+      },
+      "collocations": [
+        "reduce waste",
+        "reduce your footprint",
+        "significantly reduce"
+      ]
     },
     {
       "word": "reuse",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Glass jam jars are sturdy enough to reuse for dry spices and screws.",
         "zh": "玻璃果酱罐很结实，洗干净可以直接用来装干香料和螺丝钉。"
-      }
+      },
+      "collocations": [
+        "reuse glass jars",
+        "reusable tote",
+        "reduce, reuse, recycle"
+      ]
     },
     {
       "word": "compost",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Our café composts all espresso grounds and shares the soil with community gardens.",
         "zh": "我们咖啡馆把所有意式浓缩咖啡渣拿去堆肥，再把花土分给社区花园。"
-      }
+      },
+      "collocations": [
+        "compost food scraps",
+        "compost bin",
+        "backyard compost"
+      ]
     }
   ],
   "links": {

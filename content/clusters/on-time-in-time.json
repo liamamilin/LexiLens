@@ -1,0 +1,181 @@
+{
+  "id": "on-time-in-time",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "city"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "on time / in time",
+    "phonetic": "/ɒn taɪm / ɪn taɪm/",
+    "zh": "准点 vs 来得及（大词 · 时间节点锚点）",
+    "en_gloss": "Two look-alike time phrases: 'on time' means punctual by the clock, while 'in time' means soon enough before it is too late.",
+    "zh_gloss": "一字之差经常说混：按时刻表“准点不晚”是 on time；赶在截止或错过前“来得及”是 in time；另外还可以用 ahead of schedule（提前）和 behind schedule（延误）。",
+    "example": {
+      "en": "The flight took off on time, and we reached the gate just in time.",
+      "zh": "航班准点起飞，我们也刚好赶在关舱门前到了登机口。"
+    }
+  },
+  "micros": [
+    {
+      "word": "on time",
+      "phonetic": "/ɒn taɪm/",
+      "level": 1,
+      "zh": "准点 / 按时（不早不晚踩点）",
+      "tag": "对照时刻表 · 守时",
+      "en_gloss": "Punctual — happening at the exact scheduled clock time.",
+      "zh_gloss": "火车、会议、交稿“按预定时间点”发生，用 on time（right on time 准得一分不差）。",
+      "collocations": [
+        "right on time",
+        "arrive on time",
+        "finish on time"
+      ],
+      "when_to_use": "评价航班准点、赞扬同事从不迟到、按期交作业。",
+      "when_awkward": "惊险踩线“差一点就赶不上了”时，要用 just in time 而非 just on time。",
+      "example": {
+        "en": "Our weekly design sync always starts and ends right on time.",
+        "zh": "我们的每周设计例会总是准点开始、准点结束。"
+      }
+    },
+    {
+      "word": "in time",
+      "phonetic": "/ɪn taɪm/",
+      "level": 1,
+      "zh": "来得及 / 赶上（没错过机会）",
+      "tag": "对照截止线 · 救场",
+      "en_gloss": "Soon enough before a deadline or disaster — often paired with 'just in time' or 'in time for'.",
+      "zh_gloss": "不强调卡死几分几秒，强调“赶在关门/下雨/开演前勉强来得及”（just in time 刚好赶上）。",
+      "collocations": [
+        "just in time",
+        "in time for dinner",
+        "make it in time"
+      ],
+      "when_to_use": "赶上末班车、在暴雨前回到家、及时发现并修掉故障。",
+      "when_awkward": "说“9 点的火车 9 点整准时发车”时用 on time，不用 in time。",
+      "example": {
+        "en": "We got indoors just in time before the downpour started.",
+        "zh": "我们在倾盆大雨落下来前刚好赶进了屋里。"
+      }
+    },
+    {
+      "word": "ahead of schedule",
+      "phonetic": "/əˈhed əv ˈskedʒuːl/",
+      "level": 2,
+      "zh": "提前于计划（比预期早）",
+      "tag": "职场加分 · 项目交付",
+      "en_gloss": "Completed or arriving earlier than planned.",
+      "zh_gloss": "比干巴巴说 early 更专业体面，适合项目上线、工程完工或航班早到。",
+      "collocations": [
+        "ahead of schedule",
+        "two days ahead of schedule",
+        "way ahead of schedule"
+      ],
+      "when_to_use": "汇报项目提前上线、工程提前收尾。",
+      "when_awkward": "朋友约喝咖啡早到了五分钟，日常直接说 I'm a few minutes early 就行。",
+      "example": {
+        "en": "The bridge renovation wrapped up three weeks ahead of schedule.",
+        "zh": "大桥翻修工程比原计划提前三周完工了。"
+      }
+    },
+    {
+      "word": "behind schedule",
+      "phonetic": "/bɪˈhaɪnd ˈskedʒuːl/",
+      "level": 2,
+      "zh": "落后于进度 / 延误",
+      "tag": "委婉报延 · 替代 late",
+      "en_gloss": "Running later than the planned timeline.",
+      "zh_gloss": "项目或火车比计划晚了，不说 We are late，专业团队说 We're running slightly behind schedule。",
+      "collocations": [
+        "behind schedule",
+        "running behind schedule",
+        "fall behind schedule"
+      ],
+      "when_to_use": "同步项目延期风险、说明列车晚点。",
+      "when_awkward": "个人早上睡过头迟到，直接说 I'm running late。",
+      "example": {
+        "en": "Supply delays pushed the hardware launch two weeks behind schedule.",
+        "zh": "供应链延误让硬件发布比原计划推迟了两周。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "period",
+      "commute"
+    ],
+    "SD": [
+      "airport-hotel",
+      "work-email"
+    ],
+    "FW": [
+      "for-since-during",
+      "still-yet-already"
+    ],
+    "Others": [
+      "diplomatic-work"
+    ],
+    "notes_zh": "时间节点四象限：准点用 on time，惊险赶上用 in time，提前用 ahead of schedule，延误用 behind schedule。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「时间节点开关」，分清“准点（on time）”“压线赶上（in time）”与项目提前/延误。",
+    "prompt_en": "Flip time-node phrases to separate punctuality, narrow saves, and schedule shifts.",
+    "scenarios": [
+      {
+        "ru": "机场赶飞机",
+        "ru_zh": "航班准点起飞 vs 人差点没赶上",
+        "clause_a_en": "That morning at the airport was intense:",
+        "clause_a_zh": "那天早上在机场真是惊心动魄：",
+        "switches": [
+          {
+            "word": "on time",
+            "zh_word": "on time（航班准点）",
+            "tag": "踩点起飞",
+            "clause_b_en": "The flight boarded right on time at 8:00.",
+            "clause_b_zh": "航班 8 点整准点开始登机。",
+            "insight_zh": "按时刻表准时运行用 on time。",
+            "insight_en": "'On time' measures against the official clock schedule."
+          },
+          {
+            "word": "in time",
+            "zh_word": "just in time（压线赶上）",
+            "tag": "惊险救场",
+            "clause_b_en": "We sprinted through security and reached the gate just in time.",
+            "clause_b_zh": "我们冲过安检，刚好赶在关门前到了登机口。",
+            "insight_zh": "赶在来不及之前到达用 in time。",
+            "insight_en": "'In time' means early enough to avoid missing out."
+          }
+        ]
+      },
+      {
+        "ru": "项目进度汇报",
+        "ru_zh": "提前交付 vs 略微延误",
+        "clause_a_en": "Looking at our Q3 product roadmap,",
+        "clause_a_zh": "对照第三季度产品路线图，",
+        "switches": [
+          {
+            "word": "ahead of schedule",
+            "zh_word": "ahead of schedule（提前完成）",
+            "tag": "超前交付",
+            "clause_b_en": "the mobile redesign finished four days ahead of schedule.",
+            "clause_b_zh": "移动端改版比计划提前四天完成了。",
+            "insight_zh": "比原定里程碑更早完成用 ahead of schedule。",
+            "insight_en": "Signals finishing earlier than the planned milestone."
+          },
+          {
+            "word": "behind schedule",
+            "zh_word": "behind schedule（进度延后）",
+            "tag": "延误预警",
+            "clause_b_en": "the payment migration is running slightly behind schedule.",
+            "clause_b_zh": "支付系统迁移目前进度略微滞后。",
+            "insight_zh": "职场汇报延期最稳重的专业表达。",
+            "insight_en": "Professional way to flag a timeline slip."
+          }
+        ]
+      }
+    ]
+  }
+}

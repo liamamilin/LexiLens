@@ -2,7 +2,10 @@
   "id": "shine",
   "category": "SD",
   "ru": "matter-space",
-  "related_rus": ["climate", "culture-arts"],
+  "related_rus": [
+    "climate",
+    "culture-arts"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "shine",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Fresh snow crystals sparkle like crushed glass under crisp morning sun.",
         "zh": "新鲜的雪晶在清冽的晨光下像碎玻璃一样晶莹闪烁。"
-      }
+      },
+      "collocations": [
+        "sparkling water",
+        "eyes sparkle",
+        "stars sparkle"
+      ]
     },
     {
       "word": "shimmer",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Silver moonlight shimmered gently across the quiet harbor ripples.",
         "zh": "银色的月光在宁静海港的涟漪上轻轻荡漾闪动。"
-      }
+      },
+      "collocations": [
+        "shimmering lake",
+        "heat shimmer",
+        "silk shimmer"
+      ]
     },
     {
       "word": "reflect",
@@ -59,7 +72,12 @@
       "example": {
         "en": "Still morning lakes reflect pine peaks like a flawless sheet of glass.",
         "zh": "清晨平静的湖面像一面无瑕的玻璃一样倒映出松林山峰。"
-      }
+      },
+      "collocations": [
+        "reflect sunlight",
+        "reflect on life",
+        "mirror reflection"
+      ]
     },
     {
       "word": "fade",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Pink sunset colors began to fade into deep indigo above the hills.",
         "zh": "山峦上空的粉色晚霞开始渐渐褪色，融入深靛蓝的夜色。"
-      }
+      },
+      "collocations": [
+        "fade away",
+        "colors fade",
+        "never fades"
+      ]
     }
   ],
   "links": {
-    "RU": ["light", "material", "space-scale"],
-    "SD": ["measure-ms", "stretch"],
-    "FW": ["ms-prep", "ms-shape"],
-    "Others": ["out-of-thin-air"],
+    "RU": [
+      "light",
+      "material",
+      "space-scale"
+    ],
+    "SD": [
+      "measure-ms",
+      "stretch"
+    ],
+    "FW": [
+      "ms-prep",
+      "ms-shape"
+    ],
+    "Others": [
+      "out-of-thin-air"
+    ],
     "notes_zh": "光影动作五连拍：渐暗退场叫 fade，镜面照回叫 reflect，稳定发亮叫 shine，柔波轻荡叫 shimmer，碎亮闪烁叫 sparkle。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "As evening fell over the harbor, the water surface began to {verb}.",
     "template_zh": "当夜幕降临海港时，水面开始{zh_verb}。",
     "points": [
-      { "word": "fade", "past": "fade", "zh_verb": "随着天黑渐渐黯淡下去", "x": 14, "y": 20, "tier": "micro", "note_zh": "亮度持续下降，直到隐入夜色。", "note_en": "Steadily loses light and color." },
-      { "word": "reflect", "past": "reflect", "zh_verb": "像镜子般清晰倒映岸边灯光", "x": 28, "y": 72, "tier": "micro", "note_zh": "自己不发光，却把光线和倒影准确照回来。", "note_en": "Mirrors incoming light cleanly." },
-      { "word": "shine", "past": "shine", "zh_verb": "泛起明亮的光泽（通用）", "x": 64, "y": 46, "tier": "macro", "note_zh": "发光大词：稳定、直接、明亮。", "note_en": "Steady, clear brightness." },
-      { "word": "shimmer", "past": "shimmer", "zh_verb": "随着水波泛起柔和的丝绸微光", "x": 74, "y": 22, "tier": "micro", "note_zh": "柔美晃动：像月光在涟漪上轻颤。", "note_en": "Soft, silky wavering light." },
-      { "word": "sparkle", "past": "sparkle", "zh_verb": "跳跃着碎银般的晶莹星芒", "x": 90, "y": 88, "tier": "micro", "note_zh": "最灵动闪耀：无数明亮小光点此起彼伏。", "note_en": "Lively, crisp flashes of tiny bright points." }
+      {
+        "word": "fade",
+        "past": "fade",
+        "zh_verb": "随着天黑渐渐黯淡下去",
+        "x": 14,
+        "y": 20,
+        "tier": "micro",
+        "note_zh": "亮度持续下降，直到隐入夜色。",
+        "note_en": "Steadily loses light and color."
+      },
+      {
+        "word": "reflect",
+        "past": "reflect",
+        "zh_verb": "像镜子般清晰倒映岸边灯光",
+        "x": 28,
+        "y": 72,
+        "tier": "micro",
+        "note_zh": "自己不发光，却把光线和倒影准确照回来。",
+        "note_en": "Mirrors incoming light cleanly."
+      },
+      {
+        "word": "shine",
+        "past": "shine",
+        "zh_verb": "泛起明亮的光泽（通用）",
+        "x": 64,
+        "y": 46,
+        "tier": "macro",
+        "note_zh": "发光大词：稳定、直接、明亮。",
+        "note_en": "Steady, clear brightness."
+      },
+      {
+        "word": "shimmer",
+        "past": "shimmer",
+        "zh_verb": "随着水波泛起柔和的丝绸微光",
+        "x": 74,
+        "y": 22,
+        "tier": "micro",
+        "note_zh": "柔美晃动：像月光在涟漪上轻颤。",
+        "note_en": "Soft, silky wavering light."
+      },
+      {
+        "word": "sparkle",
+        "past": "sparkle",
+        "zh_verb": "跳跃着碎银般的晶莹星芒",
+        "x": 90,
+        "y": 88,
+        "tier": "micro",
+        "note_zh": "最灵动闪耀：无数明亮小光点此起彼伏。",
+        "note_en": "Lively, crisp flashes of tiny bright points."
+      }
     ]
   }
 }

@@ -55,6 +55,24 @@
           }
         ],
         "pitfall_zh": "避坑：next / last / this / every 前面不加任何介词！直接说 next Friday、last month、this morning（绝不说 on next Friday）。"
+      },
+      {
+        "prep": "∅ (零介词)",
+        "title_zh": "∅ · 绝对不能加介词的词",
+        "title_en": "∅ · Zero-Preposition Time Words",
+        "rule_zh": "只要时间词前面带了 this / next / last / every，或者是 today / tomorrow / yesterday，前面一律不加 in / on / at！",
+        "rule_en": "Never add in, on, or at before today, tomorrow, yesterday, or phrases starting with this, next, last, or every.",
+        "examples": [
+          {
+            "en": "Let's sync next Tuesday — no 'on' needed.",
+            "zh": "我们下周二同步一下——前面千万别加 on。"
+          },
+          {
+            "en": "I go for a brisk walk every morning.",
+            "zh": "我每天早上都会去快走一圈。"
+          }
+        ],
+        "pitfall_zh": "避坑：中国学习者最常脱口而出 on yesterday / on next Friday / in this week，全部把介词删掉就对了！"
       }
     ],
     "quiz": [
@@ -81,6 +99,113 @@
         "sentence_zh": "我们下周二再见面吧。",
         "answer": "∅ (不填)",
         "explain_zh": "next / last / this / every 前面不加介词！"
+      },
+      {
+        "sentence_en": "Let's meet ___ this coming Thursday.",
+        "sentence_zh": "我们这周四碰个面吧。",
+        "answer": "∅ (不填)",
+        "explain_zh": "前面有 this / next / last / every 时一律不加介词。"
+      },
+      {
+        "sentence_en": "The express train arrived right ___ time at 8:00.",
+        "sentence_zh": "特快列车 8 点整准点进站。",
+        "answer": "on",
+        "explain_zh": "准点用 on time，压线赶上用 in time（本题首空考“准点”）。"
+      }
+    ],
+    "relative_expressions": [
+      {
+        "id": "relative",
+        "title_zh": "1. 相对时间与“过几天”",
+        "title_en": "1. Relative Days & Future Spans",
+        "items": [
+          {
+            "phrase": "the day after tomorrow",
+            "zh": "后天（前天: the day before yesterday）",
+            "note_zh": "千万别说成 after tomorrow，中间必须有 the day。",
+            "example_en": "Our design review is the day after tomorrow."
+          },
+          {
+            "phrase": "this coming Friday",
+            "zh": "即将到来的这个周五",
+            "note_zh": "说 next Friday 常让人分不清是这周还是下周，加个 coming 秒清晰！",
+            "example_en": "Are you free for lunch this coming Friday?"
+          },
+          {
+            "phrase": "in two weeks",
+            "zh": "两周后（从现在算起）",
+            "note_zh": "从此刻往后推算“多久之后”用 in + 时长；讲过去故事里的“两周后”才用 two weeks later。",
+            "example_en": "The new cohort starts in two weeks."
+          },
+          {
+            "phrase": "a couple of days ago",
+            "zh": "前几天 / 两三天前",
+            "note_zh": "口语里指“两三天”几乎全用 a couple of，比 two days 更松弛自然。",
+            "example_en": "I bumped into Maya a couple of days ago."
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "title_zh": "2. 准点、赶上与频率",
+        "title_en": "2. Punctuality & Frequency",
+        "items": [
+          {
+            "phrase": "on time vs. in time",
+            "zh": "准点不晚 vs. 赶上了（没错过）",
+            "note_zh": "飞机 8:00 起飞 8:00 走叫 on time；你 7:55 气喘吁吁赶到登机口叫 just in time！",
+            "example_en": "The train left on time, and we made it just in time."
+          },
+          {
+            "phrase": "ahead of schedule",
+            "zh": "提前完成（反义: behind schedule）",
+            "note_zh": "比 early 更专业，适合项目汇报与航班提前落地。",
+            "example_en": "Thanks to the team, we shipped two days ahead of schedule."
+          },
+          {
+            "phrase": "from time to time",
+            "zh": "时不时 / 偶尔",
+            "note_zh": "比 sometimes 更有节奏感，口语和写作都很地道。",
+            "example_en": "We still grab ramen together from time to time."
+          },
+          {
+            "phrase": "for ages",
+            "zh": "好久好久（地道口语）",
+            "note_zh": "夸张表示“等了好半天 / 很久没见”，别只会说 for a long time。",
+            "example_en": "I haven't seen you in person for ages!"
+          }
+        ]
+      },
+      {
+        "id": "decades",
+        "title_zh": "3. 时段、年代与世纪读法",
+        "title_en": "3. Dayparts, Decades & Centuries",
+        "items": [
+          {
+            "phrase": "at dawn / at dusk",
+            "zh": "在黎明 / 在黄昏",
+            "note_zh": "和 at noon / at midnight 一样属于精确点，全部用 at。",
+            "example_en": "The fishermen head out at dawn and return at dusk."
+          },
+          {
+            "phrase": "in the 1990s",
+            "zh": "在二十世纪九十年代",
+            "note_zh": "读作 in the nineteen nineties，可简写为 in the '90s；2000–2009 常读 the two thousands。",
+            "example_en": "Pixel art games boomed in the 1990s."
+          },
+          {
+            "phrase": "in the early 21st century",
+            "zh": "在 21 世纪初",
+            "note_zh": "世纪一定要用序数词（twenty-first），且必须加定冠词 the。",
+            "example_en": "Remote work surged in the early twenty-first century."
+          },
+          {
+            "phrase": "at the moment / in a moment",
+            "zh": "眼下此刻 vs. 马上就来",
+            "note_zh": "at the moment = right now；in a moment = 过一小会儿（别混用）。",
+            "example_en": "She's on another call at the moment, but will join in a moment."
+          }
+        ]
       }
     ]
   },
@@ -434,6 +559,46 @@
             "ex_base": "I read two chapters before bed.",
             "ex_past": "She read the entire manual last night.",
             "ex_pp": "Have you read this essay yet?"
+          },
+          {
+            "base": "bet",
+            "past": "bet",
+            "pp": "bet",
+            "phonetic": "/bet/",
+            "zh": "打赌 / 敢说",
+            "ex_base": "I bet you'll love this café.",
+            "ex_past": "She bet on the underdog team.",
+            "ex_pp": "Have you ever bet on a friendly game?"
+          },
+          {
+            "base": "burst",
+            "past": "burst",
+            "pp": "burst",
+            "phonetic": "/bɜːrst/",
+            "zh": "爆裂 / 突然爆发",
+            "ex_base": "Don't let the water pipe burst.",
+            "ex_past": "Everyone burst out laughing at the joke.",
+            "ex_pp": "The bubble has finally burst."
+          },
+          {
+            "base": "split",
+            "past": "split",
+            "pp": "split",
+            "phonetic": "/splɪt/",
+            "zh": "分裂 / 平摊",
+            "ex_base": "Let's split the bill evenly.",
+            "ex_past": "They split the project into two phases.",
+            "ex_pp": "The team has split into smaller squads."
+          },
+          {
+            "base": "spread",
+            "past": "spread",
+            "pp": "spread",
+            "phonetic": "/spred/",
+            "zh": "传播 / 涂抹",
+            "ex_base": "Spread warm butter on the toast.",
+            "ex_past": "Word spread quickly across campus.",
+            "ex_pp": "The news has spread around the office."
           }
         ]
       },
@@ -734,6 +899,96 @@
             "ex_base": "Spend two minutes playing each toy.",
             "ex_past": "We spent Sunday morning at the market.",
             "ex_pp": "He has spent a decade studying optics."
+          },
+          {
+            "base": "burn",
+            "past": "burned / burnt",
+            "pp": "burned / burnt",
+            "phonetic": "/bɜːrn/",
+            "zh": "燃烧 / 烤焦",
+            "ex_base": "Watch the garlic so it doesn't burn.",
+            "ex_past": "I accidentally burned the toast.",
+            "ex_pp": "The cabin fire had burned down overnight."
+          },
+          {
+            "base": "dream",
+            "past": "dreamed / dreamt",
+            "pp": "dreamed / dreamt",
+            "phonetic": "/driːm/",
+            "zh": "做梦 / 梦想",
+            "ex_base": "I often dream about traveling by train.",
+            "ex_past": "She dreamed of launching her own studio.",
+            "ex_pp": "We've dreamed of visiting Kyoto for years."
+          },
+          {
+            "base": "learn",
+            "past": "learned / learnt",
+            "pp": "learned / learnt",
+            "phonetic": "/lɜːrn/",
+            "zh": "学习 / 得知",
+            "ex_base": "Kids learn languages by playing.",
+            "ex_past": "I learned a lot from that postmortem.",
+            "ex_pp": "She has learned three instruments so far."
+          },
+          {
+            "base": "lean",
+            "past": "leaned / leant",
+            "pp": "leaned / leant",
+            "phonetic": "/liːn/",
+            "zh": "倚靠 / 倾向",
+            "ex_base": "Don't lean against the wet paint.",
+            "ex_past": "He leaned forward to hear better.",
+            "ex_pp": "We've always leaned toward simple design."
+          },
+          {
+            "base": "leap",
+            "past": "leaped / leapt",
+            "pp": "leaped / leapt",
+            "phonetic": "/liːp/",
+            "zh": "跳跃 / 骤增",
+            "ex_base": "Look before you leap.",
+            "ex_past": "The cat leapt onto the sunlit windowsill.",
+            "ex_pp": "Demand has leaped this quarter."
+          },
+          {
+            "base": "smell",
+            "past": "smelled / smelt",
+            "pp": "smelled / smelt",
+            "phonetic": "/smel/",
+            "zh": "闻起来 / 嗅到",
+            "ex_base": "Fresh croissants smell amazing.",
+            "ex_past": "The kitchen smelled like roasted coffee.",
+            "ex_pp": "I've never smelled rain so crisp."
+          },
+          {
+            "base": "spell",
+            "past": "spelled / spelt",
+            "pp": "spelled / spelt",
+            "phonetic": "/spel/",
+            "zh": "拼写",
+            "ex_base": "How do you spell your last name?",
+            "ex_past": "I spelled the street name wrong.",
+            "ex_pp": "Make sure every name is spelled right."
+          },
+          {
+            "base": "spill",
+            "past": "spilled / spilt",
+            "pp": "spilled / spilt",
+            "phonetic": "/spɪl/",
+            "zh": "洒出 / 溢出",
+            "ex_base": "Careful not to spill your tea.",
+            "ex_past": "He spilled iced latte on his notebook.",
+            "ex_pp": "Don't cry over spilt milk."
+          },
+          {
+            "base": "sweep",
+            "past": "swept",
+            "pp": "swept",
+            "phonetic": "/swiːp/",
+            "zh": "打扫 / 席卷",
+            "ex_base": "Please sweep the balcony floor.",
+            "ex_past": "A sudden gust swept across the plaza.",
+            "ex_pp": "They have swept the leaves off the porch."
           }
         ]
       },
@@ -984,6 +1239,66 @@
             "ex_base": "Don't forget to push to main.",
             "ex_past": "I forgot my umbrella on the bus.",
             "ex_pp": "She has never forgotten that kindness."
+          },
+          {
+            "base": "be",
+            "past": "was / were",
+            "pp": "been",
+            "phonetic": "/biː/",
+            "zh": "是 / 存在（第一高频）",
+            "ex_base": "Try to be on time for the demo.",
+            "ex_past": "We were thrilled with the turnout.",
+            "ex_pp": "Have you ever been to Lisbon?"
+          },
+          {
+            "base": "do",
+            "past": "did",
+            "pp": "done",
+            "phonetic": "/duː/",
+            "zh": "做 / 执行",
+            "ex_base": "Let's do a quick sound check.",
+            "ex_past": "She did a great job hosting the call.",
+            "ex_pp": "We've done everything on the checklist."
+          },
+          {
+            "base": "have",
+            "past": "had",
+            "pp": "had",
+            "phonetic": "/hæv/",
+            "zh": "有 / 吃 / 经历",
+            "ex_base": "Have a safe trip back home!",
+            "ex_past": "We had tacos near the pier.",
+            "ex_pp": "I've had enough coffee for today."
+          },
+          {
+            "base": "become",
+            "past": "became",
+            "pp": "become",
+            "phonetic": "/bɪˈkʌm/",
+            "zh": "变成 / 成为",
+            "ex_base": "Silent letters become easy with practice.",
+            "ex_past": "The café became our weekend spot.",
+            "ex_pp": "Remote work has become the norm."
+          },
+          {
+            "base": "hear",
+            "past": "heard",
+            "pp": "heard",
+            "phonetic": "/hɪr/",
+            "zh": "听见 / 听说",
+            "ex_base": "Can you hear me clearly now?",
+            "ex_past": "I heard the thunder roll in.",
+            "ex_pp": "Haven't heard back from them yet."
+          },
+          {
+            "base": "lie",
+            "past": "lay",
+            "pp": "lain",
+            "phonetic": "/laɪ/",
+            "zh": "躺 / 位于（区别 lay）",
+            "ex_base": "Lie down and rest for ten minutes.",
+            "ex_past": "The dog lay quietly by the door.",
+            "ex_pp": "The town has lain in the valley for centuries."
           }
         ]
       },
@@ -1144,6 +1459,86 @@
             "ex_base": "Soft morning rays shine through the skylight.",
             "ex_past": "The sun shone brightly after the shower.",
             "ex_pp": "Her calm leadership has shone all year."
+          },
+          {
+            "base": "dig",
+            "past": "dug",
+            "pp": "dug",
+            "phonetic": "/dɪɡ/",
+            "zh": "挖掘 / 深挖",
+            "ex_base": "Let's dig into the root cause.",
+            "ex_past": "We dug up some old travel photos.",
+            "ex_pp": "The crew has dug a new garden bed."
+          },
+          {
+            "base": "flee",
+            "past": "fled",
+            "pp": "fled",
+            "phonetic": "/fliː/",
+            "zh": "逃离 / 避开",
+            "ex_base": "Birds flee south before winter.",
+            "ex_past": "Tourists fled indoors when hail hit.",
+            "ex_pp": "Many residents have fled the storm zone."
+          },
+          {
+            "base": "shoot",
+            "past": "shot",
+            "pp": "shot",
+            "phonetic": "/ʃuːt/",
+            "zh": "拍摄 / 射击 / 投篮",
+            "ex_base": "Let's shoot a quick demo video.",
+            "ex_past": "She shot all the portraits in natural light.",
+            "ex_pp": "That scene was shot in one take."
+          },
+          {
+            "base": "slide",
+            "past": "slid",
+            "pp": "slid",
+            "phonetic": "/slaɪd/",
+            "zh": "滑动 / 溜进",
+            "ex_base": "Slide the lens to zoom in.",
+            "ex_past": "The glass slid across the wet counter.",
+            "ex_pp": "Sales have slid slightly this month."
+          },
+          {
+            "base": "speed",
+            "past": "sped",
+            "pp": "sped",
+            "phonetic": "/spiːd/",
+            "zh": "疾驰 / 加速",
+            "ex_base": "Don't speed in a school zone.",
+            "ex_past": "The express train sped past the platform.",
+            "ex_pp": "New tools have sped up our workflow."
+          },
+          {
+            "base": "strike",
+            "past": "struck",
+            "pp": "struck",
+            "phonetic": "/straɪk/",
+            "zh": "敲击 / 罢工 / 突然想到",
+            "ex_base": "Ideas often strike during a walk.",
+            "ex_past": "A lightning bolt struck the old oak.",
+            "ex_pp": "A compromise has finally been struck."
+          },
+          {
+            "base": "swing",
+            "past": "swung",
+            "pp": "swung",
+            "phonetic": "/swɪŋ/",
+            "zh": "摆动 / 挥动",
+            "ex_base": "Swing by whenever you're in town.",
+            "ex_past": "The door swung open in the wind.",
+            "ex_pp": "Public opinion has swung in favor."
+          },
+          {
+            "base": "weep",
+            "past": "wept",
+            "pp": "wept",
+            "phonetic": "/wiːp/",
+            "zh": "哭泣 / 落泪",
+            "ex_base": "Movies like that make people weep.",
+            "ex_past": "She wept tears of relief at the news.",
+            "ex_pp": "He has wept quietly in the back row."
           }
         ]
       },
@@ -1304,8 +1699,113 @@
             "ex_base": "Forgive small slip-ups when people own up.",
             "ex_past": "She forgave the delay right away.",
             "ex_pp": "All past misunderstandings are forgiven."
+          },
+          {
+            "base": "forbid",
+            "past": "forbade",
+            "pp": "forbidden",
+            "phonetic": "/fərˈbɪd/",
+            "zh": "禁止",
+            "ex_base": "Museum rules forbid flash photography.",
+            "ex_past": "The doctor forbade heavy lifting for a week.",
+            "ex_pp": "Smoking is strictly forbidden inside."
+          },
+          {
+            "base": "withdraw",
+            "past": "withdrew",
+            "pp": "withdrawn",
+            "phonetic": "/wɪðˈdrɔː/",
+            "zh": "撤回 / 取款",
+            "ex_base": "I need to withdraw cash at the ATM.",
+            "ex_past": "She withdrew her earlier comment.",
+            "ex_pp": "The team has withdrawn from the match."
+          },
+          {
+            "base": "swell",
+            "past": "swelled",
+            "pp": "swollen",
+            "phonetic": "/swel/",
+            "zh": "肿胀 / 膨胀",
+            "ex_base": "Ankle sprains often swell overnight.",
+            "ex_past": "The river swelled after heavy rain.",
+            "ex_pp": "My twisted ankle is still swollen."
           }
         ]
+      }
+    ],
+    "pp_uses": [
+      {
+        "id": "perfect",
+        "title_zh": "1. 完成时态（have / has / had + PP）",
+        "title_en": "1. Perfect Tenses (have + PP)",
+        "rule_zh": "表达“已经做过 / 至今为止的经历 / 刚完成”，助动词 have 后面必须跟过去分词（第三列），绝不能用过去式！",
+        "rule_en": "Always pair have/has/had with the Past Participle (column 3) — never the simple past.",
+        "examples": [
+          {
+            "en": "Have you ever spoken in front of a big crowd? (NOT spoke)",
+            "zh": "你曾在很多人面前演讲过吗？（不能用 spoke）"
+          },
+          {
+            "en": "She has already written three drafts.",
+            "zh": "她已经写了三稿了。"
+          }
+        ]
+      },
+      {
+        "id": "passive",
+        "title_zh": "2. 被动语态（be + PP）",
+        "title_en": "2. Passive Voice (be + PP)",
+        "rule_zh": "主语是动作的“承受者”时（被打破、被偷、被建造），用 is / was / been + 过去分词。",
+        "rule_en": "Use am/is/are/was/were/been + Past Participle when the subject receives the action.",
+        "examples": [
+          {
+            "en": "The studio window was broken during the storm.",
+            "zh": "工作室的窗户在暴风雨中被打碎了。"
+          },
+          {
+            "en": "This film was shot entirely on location in Kyoto.",
+            "zh": "这部电影完全是在京都实地取景拍摄的。"
+          }
+        ]
+      },
+      {
+        "id": "adjective",
+        "title_zh": "3. 当形容词用（PP 做定语或表语）",
+        "title_en": "3. Participles as Adjectives",
+        "rule_zh": "很多过去分词直接化身高频形容词，表示“已完成的状态”或“人的感受”（区别于 -ing 表示令人……）。",
+        "rule_en": "Many past participles work directly as adjectives describing completed states or feelings.",
+        "examples": [
+          {
+            "en": "She left a handwritten note beside the boiled water.",
+            "zh": "她在烧开的水旁边留了一张手写便条。"
+          },
+          {
+            "en": "That café is well-known, though my ankle is still swollen.",
+            "zh": "那家咖啡馆很出名，不过我的脚踝还肿着。"
+          }
+        ]
+      }
+    ],
+    "tricky_twins": [
+      {
+        "pair": "lie (lay, lain) vs. lay (laid, laid)",
+        "zh": "“躺” vs “放置/下蛋”",
+        "trap_zh": "头号大坑！自己“躺下”是 lie → lay → lain；把东西“放平”是 lay → laid → laid（必须接宾语）。"
+      },
+      {
+        "pair": "hang: hung vs. hanged",
+        "zh": "悬挂 vs 绞刑",
+        "trap_zh": "挂画、挂衣服、闲逛一律用 hung（hung a picture）；只有法律史上的“处以绞刑”才用规则变化 hanged。"
+      },
+      {
+        "pair": "got vs. gotten (US vs UK)",
+        "zh": "美式 gotten vs 英式 got",
+        "trap_zh": "美式英语区分 I've got（拥有 = have）和 I've gotten（收到/变得）；英式统一只用 got。"
+      },
+      {
+        "pair": "burned/burnt · learned/learnt · dreamed/dreamt",
+        "zh": "美式 -ed vs 英式 -t",
+        "trap_zh": "burn、dream、learn、lean、leap、smell、spell、spill 在美语偏爱规则 -ed，英式常保留 -t（做定语如 burnt toast 两边都常用）。"
       }
     ]
   },

@@ -2,7 +2,10 @@
   "id": "conflict",
   "category": "RU",
   "ru": "relationships",
-  "related_rus": ["psychology", "work"],
+  "related_rus": [
+    "psychology",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "conflict",
@@ -29,7 +32,12 @@
       "example": {
         "en": "Clear shared checklists remove daily friction between roommates.",
         "zh": "清晰的共用清单能消除室友之间的日常小摩擦。"
-      }
+      },
+      "collocations": [
+        "team friction",
+        "reduce friction",
+        "points of friction"
+      ]
     },
     {
       "word": "rift",
@@ -44,7 +52,12 @@
       "example": {
         "en": "An unspoken misunderstanding slowly widened into a painful rift.",
         "zh": "一个没说开的误会慢慢扩大成了一道痛心的裂痕。"
-      }
+      },
+      "collocations": [
+        "deepening rift",
+        "heal a rift",
+        "create a rift"
+      ]
     },
     {
       "word": "estrangement",
@@ -59,14 +72,29 @@
       "example": {
         "en": "Years of estrangement ended with one honest phone call.",
         "zh": "多年的疏远断联，在一通坦诚的电话后画上了句号。"
-      }
+      },
+      "collocations": [
+        "years of estrangement",
+        "painful estrangement",
+        "grow estranged"
+      ]
     }
   ],
   "links": {
-    "RU": ["friend", "trust"],
-    "SD": ["argue", "support"],
-    "FW": ["rel-prep"],
-    "Others": ["no-worries"],
+    "RU": [
+      "friend",
+      "trust"
+    ],
+    "SD": [
+      "argue",
+      "support"
+    ],
+    "FW": [
+      "rel-prep"
+    ],
+    "Others": [
+      "no-worries"
+    ],
     "notes_zh": "关系变质的四级缩放：日常磨人小别扭（friction）→ 摆上台面的矛盾（conflict）→ 裂开一条深缝（rift）→ 彻底变陌生人（estrangement）。"
   },
   "toy": {

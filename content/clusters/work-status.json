@@ -32,7 +32,12 @@
       "example": {
         "en": "Our engineering team has been fully remote since 2020.",
         "zh": "我们的工程团队自 2020 年起就实行全员远程办公。"
-      }
+      },
+      "collocations": [
+        "work remote",
+        "fully remote team",
+        "remote-first"
+      ]
     },
     {
       "word": "hybrid",
@@ -47,7 +52,12 @@
       "example": {
         "en": "They switched to a hybrid schedule: Tuesdays and Thursdays in the office.",
         "zh": "他们改成了混合办公制：每周二和周四回办公室。"
-      }
+      },
+      "collocations": [
+        "hybrid schedule",
+        "hybrid work model",
+        "three days in office, two remote"
+      ]
     },
     {
       "word": "on call",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Every backend engineer takes a one-week on-call rotation each quarter.",
         "zh": "每位后端工程师每季度都会轮值一周线上待命。"
-      }
+      },
+      "collocations": [
+        "on call this weekend",
+        "doctor on call",
+        "on-call rotation"
+      ]
     }
   ],
   "links": {

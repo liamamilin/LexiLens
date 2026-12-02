@@ -2,7 +2,10 @@
   "id": "breathe",
   "category": "SD",
   "ru": "body",
-  "related_rus": ["health", "psychology"],
+  "related_rus": [
+    "health",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "breathe",
@@ -29,7 +32,12 @@
       "example": {
         "en": "She sighed with relief when the deployment finally turned green.",
         "zh": "部署终于变绿通过时，她长舒了一口气。"
-      }
+      },
+      "collocations": [
+        "sigh of relief",
+        "heavy sigh",
+        "breathe a sigh"
+      ]
     },
     {
       "word": "exhale",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Inhale for four counts, hold, then exhale slowly through your mouth.",
         "zh": "吸气数四拍，停顿一下，再用嘴缓缓呼气。"
-      }
+      },
+      "collocations": [
+        "inhale and exhale",
+        "slow exhale",
+        "exhale deeply"
+      ]
     },
     {
       "word": "gasp",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The whole audience gasped when the magician vanished onstage.",
         "zh": "魔术师在台上凭空消失时，全场观众倒吸了一口凉气。"
-      }
+      },
+      "collocations": [
+        "gasp for air",
+        "gasp in surprise",
+        "last gasp"
+      ]
     },
     {
       "word": "pant",
@@ -74,13 +92,27 @@
       "example": {
         "en": "He reached the top of the steep hill, panting and grinning.",
         "zh": "他气喘吁吁却满脸笑容地登上了陡坡顶端。"
-      }
+      },
+      "collocations": [
+        "pant after a sprint",
+        "dog panting",
+        "out of breath"
+      ]
     }
   ],
   "links": {
-    "RU": ["face", "heart", "pain"],
-    "SD": ["walk", "look"],
-    "Others": ["ouch"],
+    "RU": [
+      "face",
+      "heart",
+      "pain"
+    ],
+    "SD": [
+      "walk",
+      "look"
+    ],
+    "Others": [
+      "ouch"
+    ],
     "notes_zh": "呼吸动作和情绪、体能强绑定：用「吸/呼速度」×「放松还是应激」就能 2 分钟把 sigh / exhale / gasp / pant 全装进直觉。"
   },
   "toy": {
@@ -96,11 +128,56 @@
     "template_en": "She paused at the doorway and {verb}.",
     "template_zh": "她在门口停下脚步，{zh_verb}。",
     "points": [
-      { "word": "exhale", "past": "exhaled steadily", "zh_verb": "稳稳地缓缓呼出一口气", "x": 18, "y": 18, "tier": "micro", "note_zh": "有意识、平稳、可控地呼气，常见于冥想与调整状态。", "note_en": "Deliberate, calm, steady release of air." },
-      { "word": "sigh", "past": "sighed softly", "zh_verb": "轻轻长舒了一口气", "x": 26, "y": 54, "tier": "micro", "note_zh": "带着明显情绪（释然、疲惫或无奈）的悠长叹气。", "note_en": "Audible long breath carrying relief or weariness." },
-      { "word": "breathe", "past": "breathed quietly", "zh_verb": "平静地呼吸着", "x": 48, "y": 44, "tier": "macro", "note_zh": "原点大词：中性通用，不带情绪或体能起伏。", "note_en": "Neutral macro origin for breathing." },
-      { "word": "gasp", "past": "gasped aloud", "zh_verb": "猛地倒吸了一口凉气", "x": 86, "y": 86, "tier": "micro", "note_zh": "突如其来的瞬间猛吸，常因震惊、惊恐或冰冷刺激。", "note_en": "Sudden, sharp intake of breath from shock." },
-      { "word": "pant", "past": "panted heavily", "zh_verb": "上气不接下气地喘着粗气", "x": 90, "y": 40, "tier": "micro", "note_zh": "连续短促急促地喘气，典型于剧烈奔跑或爬坡之后。", "note_en": "Short, rapid breaths after hard physical effort." }
+      {
+        "word": "exhale",
+        "past": "exhaled steadily",
+        "zh_verb": "稳稳地缓缓呼出一口气",
+        "x": 18,
+        "y": 18,
+        "tier": "micro",
+        "note_zh": "有意识、平稳、可控地呼气，常见于冥想与调整状态。",
+        "note_en": "Deliberate, calm, steady release of air."
+      },
+      {
+        "word": "sigh",
+        "past": "sighed softly",
+        "zh_verb": "轻轻长舒了一口气",
+        "x": 26,
+        "y": 54,
+        "tier": "micro",
+        "note_zh": "带着明显情绪（释然、疲惫或无奈）的悠长叹气。",
+        "note_en": "Audible long breath carrying relief or weariness."
+      },
+      {
+        "word": "breathe",
+        "past": "breathed quietly",
+        "zh_verb": "平静地呼吸着",
+        "x": 48,
+        "y": 44,
+        "tier": "macro",
+        "note_zh": "原点大词：中性通用，不带情绪或体能起伏。",
+        "note_en": "Neutral macro origin for breathing."
+      },
+      {
+        "word": "gasp",
+        "past": "gasped aloud",
+        "zh_verb": "猛地倒吸了一口凉气",
+        "x": 86,
+        "y": 86,
+        "tier": "micro",
+        "note_zh": "突如其来的瞬间猛吸，常因震惊、惊恐或冰冷刺激。",
+        "note_en": "Sudden, sharp intake of breath from shock."
+      },
+      {
+        "word": "pant",
+        "past": "panted heavily",
+        "zh_verb": "上气不接下气地喘着粗气",
+        "x": 90,
+        "y": 40,
+        "tier": "micro",
+        "note_zh": "连续短促急促地喘气，典型于剧烈奔跑或爬坡之后。",
+        "note_en": "Short, rapid breaths after hard physical effort."
+      }
     ]
   }
 }

@@ -32,7 +32,12 @@
       "example": {
         "en": "Nobody wants another noisy highway cutting through the neighborhood.",
         "zh": "没有哪个人希望再有一条吵闹的高速公路穿过社区。"
-      }
+      },
+      "collocations": [
+        "nobody knows",
+        "nobody's perfect",
+        "second to nobody"
+      ]
     },
     {
       "word": "the public",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The botanical garden opens to the public free of charge on Fridays.",
         "zh": "植物园每周五向公众免费开放。"
-      }
+      },
+      "collocations": [
+        "open to the public",
+        "general public",
+        "public opinion"
+      ]
     },
     {
       "word": "one another",
@@ -62,7 +72,12 @@
       "example": {
         "en": "During the power outage, neighbors checked on one another with flashlights.",
         "zh": "停电期间，邻居们打着手电筒互相探望照应。"
-      }
+      },
+      "collocations": [
+        "help one another",
+        "respect one another",
+        "check on one another"
+      ]
     }
   ],
   "links": {

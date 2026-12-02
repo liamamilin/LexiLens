@@ -2,7 +2,10 @@
   "id": "build",
   "category": "SD",
   "ru": "city",
-  "related_rus": ["work", "history"],
+  "related_rus": [
+    "work",
+    "history"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "build on",
@@ -29,7 +32,12 @@
       "example": {
         "en": "We renovated the 1970s kitchen without knocking down any load-bearing walls.",
         "zh": "我们翻新了那间七十年代的厨房，没拆任何承重墙。"
-      }
+      },
+      "collocations": [
+        "renovate an apartment",
+        "newly renovated",
+        "kitchen renovation"
+      ]
     },
     {
       "word": "restore",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Craftspeople spent two years restoring the theater's original plaster ceiling.",
         "zh": "工匠们花了两年时间把剧院原有的石膏穹顶修复如初。"
-      }
+      },
+      "collocations": [
+        "restore an old theater",
+        "restore power",
+        "restore to original"
+      ]
     },
     {
       "word": "expand",
@@ -59,7 +72,12 @@
       "example": {
         "en": "The museum will expand next year with a sunlit sculpture wing.",
         "zh": "博物馆明年将扩建一座采光充足的雕塑新馆。"
-      }
+      },
+      "collocations": [
+        "expand the team",
+        "expand into new markets",
+        "room to expand"
+      ]
     },
     {
       "word": "demolish",
@@ -74,14 +92,31 @@
       "example": {
         "en": "Crews demolished the abandoned warehouse to make room for a public plaza.",
         "zh": "施工队拆除了废弃仓库，为公共广场腾出空间。"
-      }
+      },
+      "collocations": [
+        "demolish an old building",
+        "scheduled for demolition",
+        "completely demolished"
+      ]
     }
   ],
   "links": {
-    "RU": ["building", "road", "neighborhood"],
-    "SD": ["move-in", "commute"],
-    "FW": ["city-prep", "city-there"],
-    "Others": ["right-around-the-corner"],
+    "RU": [
+      "building",
+      "road",
+      "neighborhood"
+    ],
+    "SD": [
+      "move-in",
+      "commute"
+    ],
+    "FW": [
+      "city-prep",
+      "city-there"
+    ],
+    "Others": [
+      "right-around-the-corner"
+    ],
     "notes_zh": "城市更新五种动作：推平清零叫 demolish，修旧如旧叫 restore，换新升级叫 renovate，加盖扩容叫 expand，从零新建叫 build。"
   },
   "toy": {
@@ -97,11 +132,56 @@
     "template_en": "Faced with the aging 1920s theater site, the city chose to {verb} it.",
     "template_zh": "面对这座建于 1920 年代的老剧院地块，市政府决定{zh_verb}。",
     "points": [
-      { "word": "restore", "past": "restore", "zh_verb": "请工匠修旧如旧地原貌修复", "x": 34, "y": 16, "tier": "micro", "note_zh": "最敬畏历史：按当年工艺恢复原汁原味。", "note_en": "Brings back original historic character intact." },
-      { "word": "demolish", "past": "demolish", "zh_verb": "彻底拆除推平腾出空地", "x": 14, "y": 82, "tier": "micro", "note_zh": "彻底清零：不留旧结构，推平重来。", "note_en": "Tears the old structure down completely." },
-      { "word": "build on", "past": "build on", "zh_verb": "在上面新建（通用）", "x": 58, "y": 54, "tier": "macro", "note_zh": "营造大词：泛指新建楼房或设施。", "note_en": "Neutral default for constructing new structures." },
-      { "word": "renovate", "past": "renovate", "zh_verb": "保留外壳做现代化翻新", "x": 82, "y": 84, "tier": "micro", "note_zh": "旧瓶装新酒：保留主体，内部彻底焕新。", "note_en": "Modernizes interiors while keeping the frame." },
-      { "word": "expand", "past": "expand", "zh_verb": "向旁加建新翼扩容", "x": 90, "y": 38, "tier": "micro", "note_zh": "体量生长：在原有基础上扩大面积与容量。", "note_en": "Adds new wings, floors, or capacity." }
+      {
+        "word": "restore",
+        "past": "restore",
+        "zh_verb": "请工匠修旧如旧地原貌修复",
+        "x": 34,
+        "y": 16,
+        "tier": "micro",
+        "note_zh": "最敬畏历史：按当年工艺恢复原汁原味。",
+        "note_en": "Brings back original historic character intact."
+      },
+      {
+        "word": "demolish",
+        "past": "demolish",
+        "zh_verb": "彻底拆除推平腾出空地",
+        "x": 14,
+        "y": 82,
+        "tier": "micro",
+        "note_zh": "彻底清零：不留旧结构，推平重来。",
+        "note_en": "Tears the old structure down completely."
+      },
+      {
+        "word": "build on",
+        "past": "build on",
+        "zh_verb": "在上面新建（通用）",
+        "x": 58,
+        "y": 54,
+        "tier": "macro",
+        "note_zh": "营造大词：泛指新建楼房或设施。",
+        "note_en": "Neutral default for constructing new structures."
+      },
+      {
+        "word": "renovate",
+        "past": "renovate",
+        "zh_verb": "保留外壳做现代化翻新",
+        "x": 82,
+        "y": 84,
+        "tier": "micro",
+        "note_zh": "旧瓶装新酒：保留主体，内部彻底焕新。",
+        "note_en": "Modernizes interiors while keeping the frame."
+      },
+      {
+        "word": "expand",
+        "past": "expand",
+        "zh_verb": "向旁加建新翼扩容",
+        "x": 90,
+        "y": 38,
+        "tier": "micro",
+        "note_zh": "体量生长：在原有基础上扩大面积与容量。",
+        "note_en": "Adds new wings, floors, or capacity."
+      }
     ]
   }
 }

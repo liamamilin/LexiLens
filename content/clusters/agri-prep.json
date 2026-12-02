@@ -32,7 +32,12 @@
       "example": {
         "en": "Growing up on a small dairy farm taught her to wake before sunrise.",
         "zh": "在一座小奶牛场长大的经历教会了她日出前就起床。"
-      }
+      },
+      "collocations": [
+        "work on a farm",
+        "raise cattle on a ranch",
+        "life on the farm"
+      ]
     },
     {
       "word": "in (soil / season)",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Sweet corn is finally in season at the Saturday farmers' market.",
         "zh": "周六农夫市集上的甜玉米终于到应季的时候了。"
-      }
+      },
+      "collocations": [
+        "rich soil",
+        "peaches in season",
+        "grow in sandy soil"
+      ]
     },
     {
       "word": "from ... to ... / per",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Drip irrigation boosted wheat yield per acre by twenty percent.",
         "zh": "滴灌技术让每英亩小麦产量提高了百分之二十。"
-      }
+      },
+      "collocations": [
+        "farm to table",
+        "tons per acre",
+        "from seed to harvest"
+      ]
     }
   ],
   "links": {

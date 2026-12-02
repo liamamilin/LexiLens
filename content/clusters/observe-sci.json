@@ -32,7 +32,12 @@
       "example": {
         "en": "Lab assistants noticed that molds near the window stopped bacteria from spreading.",
         "zh": "实验助理注意到窗边的霉菌阻止了细菌扩散。"
-      }
+      },
+      "collocations": [
+        "barely notice",
+        "short notice",
+        "take notice of"
+      ]
     },
     {
       "word": "monitor",
@@ -47,7 +52,12 @@
       "example": {
         "en": "Seismic sensors monitor tiny tremors beneath the volcano every second.",
         "zh": "地震传感器每秒都在监测火山下方的微小震颤。"
-      }
+      },
+      "collocations": [
+        "monitor progress",
+        "heart monitor",
+        "closely monitor"
+      ]
     },
     {
       "word": "analyze",
@@ -62,7 +72,12 @@
       "example": {
         "en": "Chemists analyzed water samples from twelve wells to pinpoint the mineral source.",
         "zh": "化学家分析了十二口水井的水样，以精准锁定矿物质来源。"
-      }
+      },
+      "collocations": [
+        "analyze data",
+        "analyze trends",
+        "over-analyze"
+      ]
     }
   ],
   "links": {

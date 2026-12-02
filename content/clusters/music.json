@@ -2,7 +2,10 @@
   "id": "music",
   "category": "RU",
   "ru": "culture-arts",
-  "related_rus": ["language", "psychology"],
+  "related_rus": [
+    "language",
+    "psychology"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "music",
@@ -29,7 +32,12 @@
       "example": {
         "en": "That simple piano melody stayed in my head all week.",
         "zh": "那段简单的钢琴旋律在我脑海里盘旋了一整周。"
-      }
+      },
+      "collocations": [
+        "catchy melody",
+        "hum a melody",
+        "sweet melody"
+      ]
     },
     {
       "word": "groove",
@@ -44,7 +52,12 @@
       "example": {
         "en": "Once the bass kicked in, the whole room locked into the groove.",
         "zh": "贝斯一进来，整个房间都跟着律动摇摆起来。"
-      }
+      },
+      "collocations": [
+        "find your groove",
+        "funky groove",
+        "back in the groove"
+      ]
     },
     {
       "word": "symphony",
@@ -59,14 +72,32 @@
       "example": {
         "en": "Beethoven's Ninth Symphony still gives audiences chills.",
         "zh": "贝多芬第九交响曲至今仍让听众起鸡皮疙瘩。"
-      }
+      },
+      "collocations": [
+        "Beethoven's symphony",
+        "symphony orchestra",
+        "urban symphony"
+      ]
     }
   ],
   "links": {
-    "RU": ["movie", "art", "story"],
-    "SD": ["play", "create", "review"],
-    "FW": ["genre-style", "culture-prep"],
-    "Others": ["encore"],
+    "RU": [
+      "movie",
+      "art",
+      "story"
+    ],
+    "SD": [
+      "play",
+      "create",
+      "review"
+    ],
+    "FW": [
+      "genre-style",
+      "culture-prep"
+    ],
+    "Others": [
+      "encore"
+    ],
     "notes_zh": "聊艺术时别只会说 good music——聚焦到 melody（旋律）、groove（律动）或 symphony（交响结构），表达立刻有品位。"
   },
   "toy": {

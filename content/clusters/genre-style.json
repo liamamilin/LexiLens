@@ -32,7 +32,12 @@
       "example": {
         "en": "She collects vintage film cameras from the 1960s.",
         "zh": "她专门收藏上世纪六十年代的老式胶片相机。"
-      }
+      },
+      "collocations": [
+        "vintage camera",
+        "vintage jacket",
+        "vintage charm"
+      ]
     },
     {
       "word": "retro",
@@ -47,7 +52,12 @@
       "example": {
         "en": "The brand's new speaker has a playful retro dial.",
         "zh": "这个品牌的新音箱配了一个俏皮的复古旋钮。"
-      }
+      },
+      "collocations": [
+        "retro aesthetic",
+        "retro vibe",
+        "retro console"
+      ]
     },
     {
       "word": "avant-garde",
@@ -62,7 +72,12 @@
       "example": {
         "en": "The gallery specializes in avant-garde sound installations.",
         "zh": "这家画廊专攻前卫实验声音装置。"
-      }
+      },
+      "collocations": [
+        "avant-garde cinema",
+        "avant-garde fashion",
+        "experimental and avant-garde"
+      ]
     }
   ],
   "links": {
