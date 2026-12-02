@@ -40,13 +40,37 @@ function escAttr(s) {
   return String(s || '').replace(/"/g, '&quot;');
 }
 
+function setActiveSeries(sid) {
+  state.activeSeriesId = sid || null;
+  try {
+    if (state.activeSeriesId) sessionStorage.setItem('lexilens_active_series', state.activeSeriesId);
+    else sessionStorage.removeItem('lexilens_active_series');
+  } catch (_) {}
+}
+
+function getSavedSeriesForCluster(clusterId) {
+  try {
+    const sid = sessionStorage.getItem('lexilens_active_series');
+    if (sid && state.seriesMap.has(sid)) {
+      const ids = getSeriesClusterIds(state.seriesMap.get(sid));
+      if (ids.includes(clusterId)) return sid;
+    }
+  } catch (_) {}
+  return null;
+}
+
 function updateTopStats() {
   const statsEl = document.getElementById('garden-stats');
   if (statsEl) {
+    const isEn = state.langMode === 'en';
     const done = state.mastered.size;
     statsEl.textContent =
       done > 0
-        ? `${state.clusters.length} 词簇 · 已玩懂 ${done}/${state.clusters.length}`
+        ? isEn
+          ? `${state.clusters.length} Clusters · ${done}/${state.clusters.length} Played`
+          : `${state.clusters.length} 词簇 · 已玩懂 ${done}/${state.clusters.length}`
+        : isEn
+        ? `${state.clusters.length} Clusters · ${state.ruMap.size} RUs`
         : `${state.clusters.length} 词簇 · ${state.ruMap.size} RU`;
   }
 }
@@ -248,6 +272,17 @@ function getSeriesClusterIds(seriesObj) {
 
 function renderSeriesList(root) {
   const isEn = state.langMode === 'en';
+  if (!state.series.length) {
+    root.innerHTML = `
+      <div class="hero" style="text-align:center;">
+        <h2 style="margin-top:0;">${isEn ? 'No curated series available yet' : '暂无精选系列数据'}</h2>
+        <p style="margin:0 auto 14px;">${isEn ? 'Explore the 5×25 RU Map or All Clusters directly.' : '你可以先直接浏览 5×25 RU 地图或全部词簇。'}</p>
+        <button class="btn-primary" id="fallback-map-btn">${isEn ? 'Open 5×25 RU Map' : '打开 5×25 RU 地图'}</button>
+      </div>
+    `;
+    root.querySelector('#fallback-map-btn')?.addEventListener('click', () => navigate('map'));
+    return;
+  }
   root.innerHTML = `
     <section class="hero" style="margin-bottom:22px;">
       <div class="hero-eyebrow">
@@ -417,7 +452,7 @@ function renderRuMap(root) {
                 <div class="ru-tile-top">
                   <span class="ru-tile-zh">${isEn ? ru.en : ru.zh}</span>
                   <span class="ru-count ${linked.length === 0 ? 'empty' : ''}">
-                    ${linked.length > 0 ? (doneCount > 0 ? `✓ ${doneCount}/${linked.length}` : `${linked.length} 词簇`) : '待生长'}
+                    ${linked.length > 0 ? (doneCount > 0 ? `✓ ${doneCount}/${linked.length}` : isEn ? `${linked.length} clusters` : `${linked.length} 词簇`) : isEn ? 'Upcoming' : '待生长'}
                   </span>
                 </div>
                 <span class="ru-tile-en">${ru.slug}</span>
@@ -492,7 +527,7 @@ function renderClustersList(root) {
     contentHtml = `
       <div class="hero" style="text-align:center;">
         <h3 style="margin-top:0;">${isEn ? 'No matching clusters' : '未找到匹配的词簇'}</h3>
-        <p style="margin:0 auto 14px;">试试换个关键词，或者清空筛选条件查看全部已有词簇。</p>
+        <p style="margin:0 auto 14px;">${isEn ? 'Try another keyword or clear filters to browse all clusters.' : '试试换个关键词，或者清空筛选条件查看全部已有词簇。'}</p>
         <button class="btn-primary" id="reset-filters-btn">${isEn ? 'Show all clusters' : '查看全部已有词簇'}</button>
       </div>
     `;
@@ -622,6 +657,8 @@ function renderClusterStudio(root) {
         ${
           nextInSeriesId
             ? `<button class="btn-primary" id="next-in-series-btn">${isEn ? `Next (${idxInSeries + 2}/${seriesIds.length}) →` : `下一关 (${idxInSeries + 2}/${seriesIds.length}) →`}</button>`
+            : activeSeries && idxInSeries === seriesIds.length - 1
+            ? `<button class="btn-primary" id="finish-series-btn">${isEn ? '🎉 Finish Track · View Progress' : '🎉 本系列最后一关 · 查看进度'}</button>`
             : ''
         }
       </div>
@@ -649,7 +686,7 @@ function renderClusterStudio(root) {
       <p style="margin:10px 0 6px; color:var(--ink-muted);">${isEn ? c.macro.en_gloss : c.macro.zh_gloss}</p>
       <div style="font-size:14px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
         <strong>${c.macro.example.en}</strong>
-        <button class="speak-btn" data-speak="${escAttr(c.macro.example.en)}" title="朗读例句">🔊 例句</button>
+        <button class="speak-btn" data-speak="${escAttr(c.macro.example.en)}" title="${isEn ? 'Speak example' : '朗读例句'}">🔊 ${isEn ? 'Example' : '例句'}</button>
         ${isEn ? '' : `<span style="color:var(--ink-subtle);">${c.macro.example.zh}</span>`}
       </div>
     </section>
@@ -752,6 +789,9 @@ function renderClusterStudio(root) {
   root.querySelector('#next-in-series-btn')?.addEventListener('click', () => {
     if (nextInSeriesId) navigate('cluster', nextInSeriesId);
   });
+  root.querySelector('#finish-series-btn')?.addEventListener('click', () => {
+    if (activeSeries) navigate('series-detail', activeSeries.id);
+  });
   root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', () => {
     state.autoSpeak = !state.autoSpeak;
     renderClusterStudio(root);
@@ -783,7 +823,7 @@ function renderClusterStudio(root) {
 function bindClusterOpeners(root, seriesContextId = null) {
   root.querySelectorAll('[data-open-cluster]').forEach((el) => {
     el.addEventListener('click', () => {
-      state.activeSeriesId = seriesContextId;
+      setActiveSeries(seriesContextId);
       state.activeClusterId = el.dataset.openCluster;
       navigate('cluster', state.activeClusterId);
     });
@@ -796,16 +836,16 @@ function navigate(view, param = null) {
     state.activeClusterId = param;
     window.location.hash = `#/cluster/${param}`;
   } else if (view === 'series') {
-    state.activeSeriesId = null;
+    setActiveSeries(null);
     window.location.hash = '#/series';
   } else if (view === 'series-detail' && param) {
-    state.activeSeriesId = param;
+    setActiveSeries(param);
     window.location.hash = `#/series/${param}`;
   } else if (view === 'map') {
-    state.activeSeriesId = null;
+    setActiveSeries(null);
     window.location.hash = '#/map';
   } else if (view === 'clusters') {
-    state.activeSeriesId = null;
+    setActiveSeries(null);
     if (param && state.ruMap.has(param)) {
       state.filterRu = param;
       window.location.hash = `#/ru/${param}`;
@@ -829,6 +869,9 @@ function syncFromHash() {
     if (state.clusterMap.has(id)) {
       state.view = 'cluster';
       state.activeClusterId = id;
+      if (!state.activeSeriesId) {
+        state.activeSeriesId = getSavedSeriesForCluster(id);
+      }
       return;
     }
   }

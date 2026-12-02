@@ -1488,6 +1488,22 @@ button, input {
 }
 
 @media (max-width: 780px) {
+  .topbar-inner {
+    gap: 10px;
+  }
+  .nav-tabs {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    overflow-x: auto;
+  }
+  .nav-tab {
+    flex: 1;
+    text-align: center;
+    padding: 6px 8px;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
   .category-strip {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1500,6 +1516,9 @@ button, input {
     grid-template-columns: repeat(2, 1fr);
   }
   .search-input {
-    width: 140px;
+    width: 135px;
+  }
+  .search-input:focus {
+    width: 165px;
   }
 }
