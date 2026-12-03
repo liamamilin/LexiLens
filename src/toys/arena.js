@@ -50,6 +50,7 @@ function buildToolkitQuestions(toolkit, count, isEn) {
       speakText: it.us.split('/')[0].trim(),
       exampleEn: it.example_en,
       explainZh: it.trap_zh,
+      explainEn: `UK "${it.uk}" ↔ US "${it.us}" (${it.zh}).`,
       options,
     });
   });
@@ -71,6 +72,7 @@ function buildToolkitQuestions(toolkit, count, isEn) {
       speakText: `${v.base}, ${v.past}, ${v.pp}`,
       exampleEn: v.ex_past,
       explainZh: `${v.base} → ${v.past} → ${v.pp}（${v.phonetic}）`,
+      explainEn: `${v.base} → ${v.past} → ${v.pp} (${v.phonetic})`,
       options: shuffle([{ word: ans, zh: v.zh }, ...distractors]),
     });
   });
@@ -90,6 +92,7 @@ function buildToolkitQuestions(toolkit, count, isEn) {
       speakText: speakWord,
       exampleEn: it.example_en,
       explainZh: `${it.phonetic} · ${it.trap_zh}`,
+      explainEn: `Pronounced ${it.phonetic} — watch silent letters or stress shift.`,
       options: shuffle([
         { word: it.word, zh: it.zh },
         ...distractors.map((d) => ({ word: d.word, zh: d.zh })),
@@ -110,6 +113,7 @@ function buildToolkitQuestions(toolkit, count, isEn) {
       speakText: q.answer,
       exampleEn: q.explain_en || q.prompt_en || '',
       explainZh: q.explain_zh || '',
+      explainEn: q.explain_en || '',
       options: shuffle(opts),
     });
   });
@@ -128,6 +132,7 @@ function buildToolkitQuestions(toolkit, count, isEn) {
       speakText: p.quiz_en.replace('____', p.word),
       exampleEn: p.quiz_en.replace('____', p.word),
       explainZh: `${p.core_zh} · ${p.trap_zh}`,
+      explainEn: `Spatial core of "${p.word}": ${p.core_en}`,
       options: shuffle([
         { word: p.word, zh: p.core_zh },
         ...distractors.map((d) => ({ word: d.word, zh: d.core_zh })),
@@ -149,6 +154,7 @@ function buildToolkitQuestions(toolkit, count, isEn) {
       speakText: tr.sentence_en,
       exampleEn: tr.sentence_en,
       explainZh: tr.chain_zh,
+      explainEn: tr.chain_en,
       options: shuffle(opts),
     });
   });
@@ -409,34 +415,41 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
             </button>
           </div>
 
-          <div class="filter-bar" style="margin-top:12px;">
-            <button class="filter-chip ${sourceMode === 'all' ? 'active' : ''}" data-src="all">
-              🌐 ${isEn ? `All Clusters (${state.clusters.length})` : `全站词簇 (${state.clusters.length})`}
-            </button>
-            <button class="filter-chip ${sourceMode === 'toolkit' ? 'active' : ''}" data-src="toolkit">
-              🧰 ${isEn ? `Toolkit Traps (${tkCount})` : `工具箱排雷 (${tkCount})`}
-            </button>
-            <button class="filter-chip ${sourceMode === 'due' ? 'active' : ''}" data-src="due">
-              ⏰ ${isEn ? `Due Review (${dueCount})` : `到期复习 (${dueCount})`}
-            </button>
-            <button class="filter-chip ${sourceMode === 'mistakes' ? 'active' : ''}" data-src="mistakes">
-              🔥 ${isEn ? `Weak Spots (${mistakeCount})` : `弱项清零 (${mistakeCount})`}
-            </button>
-            <button class="filter-chip ${sourceMode === 'starred' ? 'active' : ''}" data-src="starred">
-              ⭐ ${isEn ? `My Starred (${starCount})` : `我的收藏夹 (${starCount})`}
-            </button>
-            <button class="filter-chip ${sourceMode === 'mastered' ? 'active' : ''}" data-src="mastered">
-              ✓ ${isEn ? `Review Mastered (${doneCount})` : `已玩懂复习 (${doneCount})`}
-            </button>
-            ${state.series
-              .map(
-                (s) => `
-              <button class="filter-chip ${sourceMode === s.id ? 'active' : ''}" data-src="${s.id}">
-                ${s.icon || '📚'} ${isEn ? s.title_en.split(':')[0] : s.title_zh.split('：')[0]}
+          <div style="margin-top:12px;">
+            <div class="section-sub" style="font-weight:700; margin-bottom:6px;">🎯 ${isEn ? 'Smart Review Pools' : '智能复习池'}</div>
+            <div class="filter-bar" style="margin-bottom:10px;">
+              <button class="filter-chip ${sourceMode === 'all' ? 'active' : ''}" data-src="all">
+                🌐 ${isEn ? `All Clusters (${state.clusters.length})` : `全站词簇 (${state.clusters.length})`}
               </button>
-            `
-              )
-              .join('')}
+              <button class="filter-chip ${sourceMode === 'toolkit' ? 'active' : ''}" data-src="toolkit">
+                🧰 ${isEn ? `Toolkit Traps (${tkCount})` : `工具箱排雷 (${tkCount})`}
+              </button>
+              <button class="filter-chip ${sourceMode === 'due' ? 'active' : ''}" data-src="due">
+                ⏰ ${isEn ? `Due Review (${dueCount})` : `到期复习 (${dueCount})`}
+              </button>
+              <button class="filter-chip ${sourceMode === 'mistakes' ? 'active' : ''}" data-src="mistakes">
+                🔥 ${isEn ? `Weak Spots (${mistakeCount})` : `弱项清零 (${mistakeCount})`}
+              </button>
+              <button class="filter-chip ${sourceMode === 'starred' ? 'active' : ''}" data-src="starred">
+                ⭐ ${isEn ? `My Starred (${starCount})` : `我的收藏夹 (${starCount})`}
+              </button>
+              <button class="filter-chip ${sourceMode === 'mastered' ? 'active' : ''}" data-src="mastered">
+                ✓ ${isEn ? `Review Mastered (${doneCount})` : `已玩懂复习 (${doneCount})`}
+              </button>
+            </div>
+
+            <div class="section-sub" style="font-weight:700; margin-bottom:6px;">📚 ${isEn ? 'Curated Tracks' : '按精选系列专刷'}</div>
+            <div class="filter-bar" style="margin-bottom:0;">
+              ${state.series
+                .map(
+                  (s) => `
+                <button class="filter-chip ${sourceMode === s.id ? 'active' : ''}" data-src="${s.id}">
+                  ${s.icon || '📚'} ${isEn ? s.title_en.split(':')[0] : s.title_zh.split('：')[0]}
+                </button>
+              `
+                )
+                .join('')}
+            </div>
           </div>
 
           <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:14px; padding-top:14px; border-top:1px dashed var(--border);">
@@ -446,7 +459,8 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
               <button class="switch-btn ${roundSize === 10 ? 'active' : ''}" data-size="10">10 ${isEn ? 'Q' : '题加练'}</button>
               <span class="section-sub" style="margin-left:8px;">${isEn ? 'Mode:' : '作答方式：'}</span>
               <button class="switch-btn ${answerMode === 'choice' ? 'active' : ''}" data-amode="choice">⚡ ${isEn ? '4-Choice' : '4 选 1'}</button>
-              <button class="switch-btn ${answerMode === 'typing' ? 'active' : ''}" data-amode="typing">✍️ ${isEn ? 'Active Typing' : '主动拼写'}</button>
+              <button class="switch-btn ${answerMode === 'typing' && sourceMode !== 'toolkit' ? 'active' : ''}" data-amode="typing" ${sourceMode === 'toolkit' ? 'disabled style="opacity:0.45; cursor:not-allowed;"' : ''}>✍️ ${isEn ? 'Active Typing' : '主动拼写'}</button>
+              ${sourceMode === 'toolkit' ? `<span class="section-sub">${isEn ? '(Toolkit uses 4-Choice)' : '（工具箱固定 4 选 1）'}</span>` : ''}
             </div>
             <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
               <button class="btn-ghost" id="arena-diag-btn" title="${isEn ? '6-question diagnostic across all 5 dimensions' : '横跨五大维度定位当前认知缺口，推荐最适合你的切入路线'}">
@@ -472,6 +486,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       root.querySelectorAll('[data-src]').forEach((btn) => {
         btn.addEventListener('click', () => {
           sourceMode = btn.dataset.src;
+          if (sourceMode === 'toolkit') answerMode = 'choice';
           paint();
         });
       });
@@ -494,7 +509,8 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     }
 
     if (phase === 'summary') {
-      const acc = questions.length ? Math.round((score / questions.length) * 100) : 0;
+      const denom = isBlitz ? history.length : questions.length;
+      const acc = denom ? Math.round((score / denom) * 100) : 0;
       const wrongItems = history.filter((h) => !h.ok);
       const missedDims = isDiagnostic ? [...new Set(wrongItems.map((h) => h.q.diagDim).filter(Boolean))] : [];
       const diagBoxHtml = isDiagnostic
@@ -520,8 +536,8 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
 
       root.innerHTML = `
         <section class="toy-panel" style="text-align:center;">
-          <div class="hero-eyebrow">${isDiagnostic ? (isEn ? '🧭 Diagnostic Complete' : '🧭 认知起点诊断完成') : (isEn ? '🏁 Sprint Complete' : '🏁 本局挑战完成')}</div>
-          <h1 style="margin:8px 0 6px; font-size:32px;">${score} / ${questions.length} (${acc}%)</h1>
+          <div class="hero-eyebrow">${isDiagnostic ? (isEn ? '🧭 Diagnostic Complete' : '🧭 认知起点诊断完成') : isBlitz ? (isEn ? '⏱️ 60s Blitz Complete' : '⏱️ 60 秒限时冲刺完成') : (isEn ? '🏁 Sprint Complete' : '🏁 本局挑战完成')}</div>
+          <h1 style="margin:8px 0 6px; font-size:32px;">${score} / ${denom} (${acc}%)</h1>
           <p class="section-sub" style="margin:0 0 12px;">
             ${isEn ? `Best Combo: ${maxCombo}× · Time: ${elapsedSec}s` : `最高连击：${maxCombo} 连击 · 用时：${elapsedSec} 秒`}
           </p>
@@ -565,7 +581,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
         </section>
       `;
 
-      root.querySelector('#arena-replay-btn')?.addEventListener('click', () => (isDiagnostic ? startDiagnostic() : startRound()));
+      root.querySelector('#arena-replay-btn')?.addEventListener('click', () => (isDiagnostic ? startDiagnostic() : isBlitz ? startBlitz() : startRound()));
       root.querySelector('#arena-retry-wrong-btn')?.addEventListener('click', () => {
         const wrongQs = history.filter((h) => !h.ok).map((h) => h.q);
         if (wrongQs.length > 0) launchWithQuestions(wrongQs, false);
@@ -629,7 +645,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       promptHtml = `
         <div>
           <p class="section-sub" style="margin:0 0 6px;">${isEn ? 'Which word below would sound AWKWARD or wrong in this situation?' : '下面哪个词用在这个场景里会「明显违和 / 踩坑」？'}</p>
-          <div class="arena-prompt-card">⚠️ ${q.target.when_awkward}</div>
+          <div class="arena-prompt-card">⚠️ ${isEn ? (q.target.when_awkward_en || q.target.en_gloss || q.target.when_awkward) : q.target.when_awkward}</div>
         </div>
       `;
     } else {
@@ -657,6 +673,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       }
     }
     const ansExplainZh = isTk ? q.explainZh : q.target.when_to_use || q.target.when_awkward || '';
+    const ansExplainEn = isTk ? (q.explainEn || q.exampleEn || '') : (q.target.when_to_use_en || q.target.en_gloss || '');
 
     root.innerHTML = `
       <section class="toy-panel">
@@ -734,7 +751,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
               <button class="speak-btn" id="arena-speak-ans">🔊</button>
               ${isEn || !ansExampleZh ? '' : `<div class="section-sub" style="margin-top:2px;">${ansExampleZh}</div>`}
               ${contrastNote ? `<div class="cloze-diag" style="margin-top:6px;">${contrastNote}</div>` : ''}
-              ${!isEn && ansExplainZh ? `<div class="section-sub" style="margin-top:4px;"><strong>正解解析：</strong>${ansExplainZh}</div>` : ''}
+              ${isEn ? (ansExplainEn ? `<div class="section-sub" style="margin-top:4px;"><strong>Why it fits:</strong> ${ansExplainEn}</div>` : '') : (ansExplainZh ? `<div class="section-sub" style="margin-top:4px;"><strong>正解解析：</strong>${ansExplainZh}</div>` : '')}
             </div>
           </div>
         `
