@@ -114,6 +114,45 @@ function buildToolkitQuestions(toolkit, count, isEn) {
     });
   });
 
+  // 5. Spatial Prepositions (16)
+  const prepAll = toolkit.prepositions_lab?.items || [];
+  prepAll.forEach((p) => {
+    const distractors = shuffle(prepAll.filter((x) => x.word !== p.word)).slice(0, 3);
+    bank.push({
+      type: 'toolkit-prep',
+      tool: 'prepositions',
+      badge: '📦 Spatial Preposition',
+      promptEn: `Pick the spatial preposition that fits: "${p.quiz_en}"`,
+      promptZh: `根据空间原型选介词：${p.quiz_en}（提示：${p.quiz_cue_zh}）`,
+      answer: p.word,
+      speakText: p.quiz_en.replace('____', p.word),
+      exampleEn: p.quiz_en.replace('____', p.word),
+      explainZh: `${p.core_zh} · ${p.trap_zh}`,
+      options: shuffle([
+        { word: p.word, zh: p.core_zh },
+        ...distractors.map((d) => ({ word: d.word, zh: d.core_zh })),
+      ]),
+    });
+  });
+
+  // 6. Unseen Metaphor Transfer Drills (8)
+  (toolkit.prepositions_lab?.transfer_drills || []).forEach((tr) => {
+    const opts = (isEn ? tr.options_en : tr.options_zh).map((txt) => ({ word: txt, zh: '' }));
+    const ansText = (isEn ? tr.options_en : tr.options_zh)[tr.answer_idx];
+    bank.push({
+      type: 'toolkit-transfer',
+      tool: 'prepositions',
+      badge: '🚀 Unseen Transfer',
+      promptEn: `Deduce "${tr.phrase}" from the spatial core of "${tr.prep}": ${tr.sentence_en}`,
+      promptZh: `陌生短语推演：结合「${tr.prep}」的空间原型，推演「${tr.phrase}」在句中的意思：${tr.sentence_en}`,
+      answer: ansText,
+      speakText: tr.sentence_en,
+      exampleEn: tr.sentence_en,
+      explainZh: tr.chain_zh,
+      options: shuffle(opts),
+    });
+  });
+
   return shuffle(bank).slice(0, Math.min(count, bank.length));
 }
 
@@ -343,7 +382,9 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       (state.toolkit?.uk_us_pairs?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0) +
       irrCount +
       (state.toolkit?.pronunciation_traps?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0) +
-      (state.toolkit?.dates_time?.quiz?.length || 0);
+      (state.toolkit?.dates_time?.quiz?.length || 0) +
+      (state.toolkit?.prepositions_lab?.items?.length || 0) +
+      (state.toolkit?.prepositions_lab?.transfer_drills?.length || 0);
     const activeCount = sourceMode === 'toolkit' ? tkCount : pool.length;
 
     if (phase === 'lobby') {
@@ -354,8 +395,8 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
           <p>
             ${
               isEn
-                ? `Mixes live drills straight from all ${state.clusters.length} clusters plus ${tkCount} Language Toolkit traps (UK/US, Pronunciation, Dates & ${irrCount} Irregular Verbs).`
-                : `直接从全站 ${state.clusters.length} 个词簇与 ${tkCount} 道工具箱排雷题（发音排雷 / 英美对照 / 时间介词 / ${irrCount} 个不规则动词）实时出题，答错即刻弹出解析并直达对应玩具。`
+                ? `Mixes live drills straight from all ${state.clusters.length} clusters plus ${tkCount} Language Toolkit traps (UK/US, Pronunciation, Dates, Spatial Prepositions & ${irrCount} Irregular Verbs).`
+                : `直接从全站 ${state.clusters.length} 个词簇与 ${tkCount} 道工具箱排雷题（发音排雷 / 英美对照 / 空间介词与迁移 / ${irrCount} 个不规则动词）实时出题，答错即刻弹出解析并直达对应玩具。`
             }
           </p>
         </section>
