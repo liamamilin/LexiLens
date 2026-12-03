@@ -2035,3 +2035,119 @@ button, input {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* 3-Step Calibration Strip, Interactive Mixer Sliders, Rewrite Sandbox & Typing Drill */
+.meter-slider {
+  width: 100%;
+  cursor: pointer;
+  margin-top: 2px;
+}
+
+.calib-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.calib-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-subtle);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  transition: all 0.2s ease;
+}
+
+.calib-step.done {
+  background: var(--sd-bg);
+  color: var(--sd);
+}
+
+.rewrite-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  margin-bottom: 22px;
+}
+
+.rewrite-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.rewrite-input {
+  flex: 1;
+  min-width: 190px;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  outline: none;
+}
+
+.rewrite-input:focus {
+  border-color: var(--ru);
+}
+
+.cloze-diag {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--others-bg);
+  border-left: 3px solid var(--others);
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.irr-drill-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+
+.irr-input {
+  width: 165px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  outline: none;
+}
+
+.irr-input:focus {
+  border-color: var(--ru);
+}
+
+.irr-input.ok {
+  border-color: var(--sd);
+  background: var(--sd-bg);
+  color: var(--sd);
+}
+
+.irr-input.miss {
+  border-color: #dc2626;
+  background: rgba(220, 38, 38, 0.08);
+}

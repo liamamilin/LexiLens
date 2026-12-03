@@ -1,4 +1,4 @@
-import { speakEnglish, getSpeechRate, toggleSpeechRate, burstConfetti } from '../utils.js';
+import { speakEnglish, getSpeechRate, toggleSpeechRate, getMistakeSet, addMistake, removeMistake, burstConfetti } from '../utils.js';
 
 function shuffle(arr) {
   const copy = [...arr];
@@ -236,6 +236,10 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
   let isDiagnostic = false;
 
   function getPool() {
+    if (sourceMode === 'mistakes') {
+      const mSet = getMistakeSet();
+      return state.clusters.filter((c) => mSet.has(c.id));
+    }
     if (sourceMode === 'starred') {
       return state.clusters.filter((c) => state.starred.has(c.id));
     }
@@ -285,6 +289,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     const pool = getPool();
     const starCount = state.starred.size;
     const doneCount = state.mastered.size;
+    const mistakeCount = getMistakeSet().size;
     const irrCount = (state.toolkit?.irregular_verbs?.families || []).reduce((s, f) => s + (f.verbs?.length || 0), 0);
     const tkCount =
       (state.toolkit?.uk_us_pairs?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0) +
@@ -321,6 +326,9 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
             </button>
             <button class="filter-chip ${sourceMode === 'toolkit' ? 'active' : ''}" data-src="toolkit">
               🧰 ${isEn ? `Toolkit Traps (${tkCount})` : `工具箱排雷 (${tkCount})`}
+            </button>
+            <button class="filter-chip ${sourceMode === 'mistakes' ? 'active' : ''}" data-src="mistakes">
+              🔥 ${isEn ? `Weak Spots (${mistakeCount})` : `弱项清零 (${mistakeCount})`}
             </button>
             <button class="filter-chip ${sourceMode === 'starred' ? 'active' : ''}" data-src="starred">
               ⭐ ${isEn ? `My Starred (${starCount})` : `我的收藏夹 (${starCount})`}
@@ -528,7 +536,16 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     const isCorrect = answeredWord === q.answer;
     const ansExampleEn = isTk ? q.exampleEn : q.target.example?.en || '';
     const ansExampleZh = isTk ? '' : q.target.example?.zh || '';
-    const ansExplainZh = isTk ? q.explainZh : q.target.when_awkward || '';
+    let contrastNote = '';
+    if (answeredWord && !isCorrect && !isTk && q.cluster?.micros) {
+      const pickedMicro = q.cluster.micros.find((m) => m.word === answeredWord);
+      if (pickedMicro) {
+        contrastNote = isEn
+          ? `Why not "${pickedMicro.word}"? ${pickedMicro.en_gloss}`
+          : `为什么不选「${pickedMicro.word}」？它适用于：${pickedMicro.when_to_use || pickedMicro.zh_gloss}`;
+      }
+    }
+    const ansExplainZh = isTk ? q.explainZh : q.target.when_to_use || q.target.when_awkward || '';
 
     root.innerHTML = `
       <section class="toy-panel">
@@ -587,7 +604,8 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
               <strong>${ansExampleEn}</strong>
               <button class="speak-btn" id="arena-speak-ans">🔊</button>
               ${isEn || !ansExampleZh ? '' : `<div class="section-sub" style="margin-top:2px;">${ansExampleZh}</div>`}
-              ${!isEn && ansExplainZh ? `<div class="section-sub" style="margin-top:4px;"><strong>解析：</strong>${ansExplainZh}</div>` : ''}
+              ${contrastNote ? `<div class="cloze-diag" style="margin-top:6px;">${contrastNote}</div>` : ''}
+              ${!isEn && ansExplainZh ? `<div class="section-sub" style="margin-top:4px;"><strong>正解解析：</strong>${ansExplainZh}</div>` : ''}
             </div>
           </div>
         `
@@ -613,10 +631,12 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
           score += 1;
           combo += 1;
           if (combo > maxCombo) maxCombo = combo;
+          if (!isTk && q.cluster?.id) removeMistake(q.cluster.id);
           burstConfetti(btn);
           speakEnglish(ansExampleEn || q.answer);
         } else {
           combo = 0;
+          if (!isTk && q.cluster?.id) addMistake(q.cluster.id);
         }
         history.push({ q, ok });
         paint();

@@ -4,9 +4,14 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
   let activeIdx = Math.min(1, steps.length - 1);
   let challengeIdx = 0;
   let challengeFeedback = null;
+  let missCount = 0;
+  let revealed = false;
 
   const isEnOnly = langMode === 'en';
   const onWord = typeof opts.onSelectWord === 'function' ? opts.onSelectWord : () => {};
+  const onExplore = typeof opts.onExplore === 'function' ? opts.onExplore : () => {};
+  const onPass = typeof opts.onPassChallenge === 'function' ? opts.onPassChallenge : () => {};
+  const onMiss = typeof opts.onMissChallenge === 'function' ? opts.onMissChallenge : () => {};
 
   function highlightWord(sentence, word) {
     const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -25,6 +30,7 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
         : '#2563eb';
 
     const challenge = toy.challenges && toy.challenges[challengeIdx];
+    const targetStep = challenge ? steps.find((s) => s.level === challenge.target_level) : null;
 
     container.innerHTML = `
       <div class="toy-panel-head">
@@ -94,6 +100,11 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
               ${isEnOnly ? `Lock in "${step.word}"` : `就用当前焦距「${step.word}」`}
             </button>
             ${
+              missCount > 0 && !revealed && (!challengeFeedback || !challengeFeedback.ok) && targetStep
+                ? `<button class="btn-ghost" id="reveal-zoom-btn">${isEnOnly ? 'Reveal Answer' : '实在卡住 · 揭晓答案'}</button>`
+                : ''
+            }
+            ${
               challengeFeedback
                 ? `<span class="challenge-feedback ${challengeFeedback.ok ? 'ok' : 'miss'}">${challengeFeedback.text}</span>`
                 : ''
@@ -110,6 +121,7 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
       slider.addEventListener('input', (e) => {
         activeIdx = Number(e.target.value);
         challengeFeedback = null;
+        onExplore();
         onWord(steps[activeIdx].word);
         render();
       });
@@ -119,6 +131,7 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
       btn.addEventListener('click', () => {
         activeIdx = Number(btn.dataset.step);
         challengeFeedback = null;
+        onExplore();
         onWord(steps[activeIdx].word);
         render();
       });
@@ -127,26 +140,58 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
     const checkBtn = container.querySelector('#check-zoom-btn');
     if (checkBtn && challenge) {
       checkBtn.addEventListener('click', () => {
-        const isCorrect = steps[activeIdx].level === challenge.target_level;
-        challengeFeedback = {
-          ok: isCorrect,
-          text: isCorrect
-            ? isEnOnly
-              ? challenge.feedback_ok_en
-              : challenge.feedback_ok_zh
-            : isEnOnly
-            ? challenge.feedback_miss_en || 'Close — try adjusting the lens for a better fit.'
-            : challenge.feedback_miss_zh,
-        };
+        const cur = steps[activeIdx];
+        const isCorrect = cur.level === challenge.target_level;
+        if (isCorrect) {
+          revealed = true;
+          onPass();
+          challengeFeedback = {
+            ok: true,
+            text: isEnOnly ? challenge.feedback_ok_en : challenge.feedback_ok_zh,
+          };
+        } else {
+          missCount += 1;
+          onMiss();
+          const dirHintZh = cur.level < challenge.target_level
+            ? `「${cur.word}」焦距偏宽了，往右推近一点再试！`
+            : `「${cur.word}」焦距偏窄/过细了，往左拉宽一点再试！`;
+          const dirHintEn = cur.level < challenge.target_level
+            ? `"${cur.word}" is too broad — zoom in to the right and try again.`
+            : `"${cur.word}" is too narrow — zoom out to the left and try again.`;
+          const baseMissZh = challenge.feedback_miss_zh || '';
+          const baseMissEn = challenge.feedback_miss_en || '';
+          challengeFeedback = {
+            ok: false,
+            text: isEnOnly
+              ? `${dirHintEn}${baseMissEn ? ` (${baseMissEn})` : ''}`
+              : `${dirHintZh}${baseMissZh ? `（提示：${baseMissZh}）` : ''}`,
+          };
+        }
         render();
       });
     }
+
+    container.querySelector('#reveal-zoom-btn')?.addEventListener('click', () => {
+      if (!targetStep) return;
+      revealed = true;
+      const tIdx = steps.findIndex((s) => s.level === challenge.target_level);
+      if (tIdx >= 0) activeIdx = tIdx;
+      challengeFeedback = {
+        ok: false,
+        text: isEnOnly
+          ? `Target: "${targetStep.word}" — ${challenge.feedback_ok_en || targetStep.insight_en}`
+          : `校准答案：「${targetStep.word}」——${challenge.feedback_ok_zh || targetStep.insight_zh}`,
+      };
+      render();
+    });
 
     const nextBtn = container.querySelector('#next-challenge-btn');
     if (nextBtn) {
       nextBtn.addEventListener('click', () => {
         challengeIdx = (challengeIdx + 1) % toy.challenges.length;
         challengeFeedback = null;
+        missCount = 0;
+        revealed = false;
         render();
       });
     }

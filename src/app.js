@@ -4,7 +4,7 @@ import { renderLogicSwitch } from './toys/logicSwitch.js';
 import { renderContextMixer } from './toys/contextMixer.js';
 import { renderToolkit } from './toys/toolkit.js';
 import { renderArena } from './toys/arena.js';
-import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, speakEnglish, getSpeechRate, toggleSpeechRate, getSpeechAccent, toggleSpeechAccent, getTheme, applyTheme, toggleTheme, getLastClusterId, setLastClusterId, exportProgressJson, importProgressJson, burstConfetti } from './utils.js';
+import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, addMistake, removeMistake, speakEnglish, getSpeechRate, toggleSpeechRate, getSpeechAccent, toggleSpeechAccent, getTheme, applyTheme, toggleTheme, getLastClusterId, setLastClusterId, exportProgressJson, importProgressJson, burstConfetti } from './utils.js';
 
 const state = {
   taxonomy: null,
@@ -22,6 +22,13 @@ const state = {
   clozeMode: false,
   clozeSelectedWord: null,
   clozeSolved: new Set(),
+  clozeDiag: '',
+  calib: { clusterId: null, explore: false, blindPass: false, producePass: false },
+  rewriteIdx: 0,
+  rewriteInput: '',
+  rewriteFeedback: '',
+  rewriteOk: false,
+  rewriteMissCount: 0,
   autoSpeak: false,
   modelFirst: (() => { try { return localStorage.getItem('vocab_garden_model_first_v1') === '1'; } catch { return false; } })(),
   microsRevealed: false,
@@ -949,6 +956,15 @@ function renderClusterStudio(root) {
   }
 
   setLastClusterId(c.id);
+  if (state.calib.clusterId !== c.id) {
+    state.calib = { clusterId: c.id, explore: false, blindPass: false, producePass: false };
+    state.rewriteIdx = 0;
+    state.rewriteInput = '';
+    state.rewriteFeedback = '';
+    state.rewriteOk = false;
+    state.rewriteMissCount = 0;
+    state.clozeDiag = '';
+  }
   const isEn = state.langMode === 'en';
   const stage = STAGE_LABEL[c.status] || STAGE_LABEL.seed;
   const ruInfo = state.ruMap.get(c.ru);
@@ -1032,7 +1048,44 @@ function renderClusterStudio(root) {
       </div>
     </section>
 
+    <div class="calib-bar" id="calib-bar">
+      <span class="section-sub" style="font-weight:700;">${isEn ? 'Mastery Loop:' : '3 步自动打卡闭环：'}</span>
+      <span class="calib-step ${state.calib.explore || isMastered ? 'done' : ''}" id="calib-step-1">${state.calib.explore || isMastered ? '✓' : '①'} ${isEn ? 'Explore Model' : '探索交互模型'}</span>
+      <span class="calib-step ${state.calib.blindPass || isMastered ? 'done' : ''}" id="calib-step-2">${state.calib.blindPass || isMastered ? '✓' : '②'} ${isEn ? 'Pass 15s Check' : '通过 15 秒盲测'}</span>
+      <span class="calib-step ${state.calib.producePass || isMastered ? 'done' : ''}" id="calib-step-3">${state.calib.producePass || isMastered ? '✓' : '③'} ${isEn ? 'Cloze or Rewrite' : '完成挖空/一句升级'}</span>
+    </div>
+
     <section class="toy-panel" id="toy-mount"></section>
+
+    ${(() => {
+      if (!c.micros || c.micros.length === 0) return '';
+      const targetM = c.micros[state.rewriteIdx % c.micros.length];
+      const cleanW = targetM.word.replace(/\s*\(.*?\)/g, '').trim();
+      const escW = cleanW.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const maskedSentence = targetM.example?.en
+        ? targetM.example.en.replace(new RegExp(`\\b${escW}\\w*`, 'i'), '________')
+        : '';
+      const finalMasked = maskedSentence === targetM.example?.en ? `${targetM.example?.en} (____)` : maskedSentence;
+      return `
+        <section class="rewrite-panel">
+          <div class="toy-panel-head" style="margin-bottom:4px;">
+            <h3 class="toy-panel-title" style="font-size:16px;">✍️ ${isEn ? '30-Second Active Upgrade Sandbox' : '30 秒主动产出沙盒 · 亲手填出精准小词'}</h3>
+            <button class="btn-ghost" id="next-rewrite-btn">${isEn ? 'Switch Prompt' : '换一句'}</button>
+          </div>
+          <div class="section-sub" style="margin-bottom:6px;">
+            ${isEn ? `Upgrade beyond "${c.macro.word}" — cue: ${targetM.en_gloss}` : `别用笼统大词「${c.macro.word}」，根据语境亲自拼出更精准的小词（线索：${targetM.zh} · ${targetM.when_to_use || ''}）`}
+          </div>
+          <div style="font-size:16px; font-weight:700; margin-bottom:2px;">${state.rewriteOk ? targetM.example?.en : finalMasked}</div>
+          ${isEn ? '' : `<div class="section-sub">${targetM.example?.zh || ''}</div>`}
+          <div class="rewrite-row">
+            <input type="text" id="rewrite-input" class="rewrite-input" value="${escAttr(state.rewriteInput)}" placeholder="${isEn ? 'Type the exact micro word and press Enter…' : '输入精准小词，按回车校验…'}" autocomplete="off" spellcheck="false" />
+            <button class="btn-primary" id="check-rewrite-btn">${isEn ? 'Check (Enter)' : '校验 (Enter)'}</button>
+            ${state.rewriteMissCount > 0 && !state.rewriteOk ? `<button class="btn-ghost" id="reveal-rewrite-btn">${isEn ? 'Reveal' : '揭晓答案'}</button>` : ''}
+          </div>
+          ${state.rewriteFeedback ? `<div class="challenge-feedback ${state.rewriteOk ? 'ok' : 'miss'}" style="margin-top:8px;">${state.rewriteFeedback}</div>` : ''}
+        </section>
+      `;
+    })()}
 
     <div class="section-head">
       <h2>${isEn ? `Micro Words under "${c.macro.word}"` : `挂靠在「${c.macro.word}」下的精准小词（${c.micros.length}）`}</h2>
@@ -1062,6 +1115,7 @@ function renderClusterStudio(root) {
             })
             .join('')}
         </div>
+        ${state.clozeDiag ? `<div class="cloze-diag">${state.clozeDiag}</div>` : ''}
       </div>
     `
         : ''
@@ -1200,9 +1254,47 @@ function renderClusterStudio(root) {
     </section>
   `;
 
+  const syncCalibUi = (triggerEl = null) => {
+    const s1 = root.querySelector('#calib-step-1');
+    const s2 = root.querySelector('#calib-step-2');
+    const s3 = root.querySelector('#calib-step-3');
+    if (s1 && state.calib.explore) { s1.classList.add('done'); s1.textContent = isEn ? '✓ Explore Model' : '✓ 探索交互模型'; }
+    if (s2 && state.calib.blindPass) { s2.classList.add('done'); s2.textContent = isEn ? '✓ Pass 15s Check' : '✓ 通过 15 秒盲测'; }
+    if (s3 && state.calib.producePass) { s3.classList.add('done'); s3.textContent = isEn ? '✓ Cloze or Rewrite' : '✓ 完成挖空/一句升级'; }
+    if (state.calib.blindPass && state.calib.producePass && !state.mastered.has(c.id)) {
+      markMastered(c.id);
+      removeMistake(c.id);
+      state.mastered.add(c.id);
+      updateTopStats();
+      burstConfetti(triggerEl || root.querySelector('#calib-bar'));
+      const mBtn = root.querySelector('#toggle-mastery-btn');
+      if (mBtn) {
+        mBtn.classList.add('done');
+        mBtn.textContent = isEn ? '✓ Mastered' : '✓ 已玩懂';
+      }
+    }
+  };
+
   const toyOpts = {
     onSelectWord: (text) => {
       if (state.autoSpeak) speakEnglish(text);
+    },
+    onExplore: () => {
+      if (!state.calib.explore) {
+        state.calib.explore = true;
+        syncCalibUi();
+      }
+    },
+    onPassChallenge: () => {
+      state.calib.explore = true;
+      state.calib.blindPass = true;
+      removeMistake(c.id);
+      syncCalibUi();
+    },
+    onMissChallenge: () => {
+      state.calib.explore = true;
+      addMistake(c.id);
+      syncCalibUi();
     },
   };
 
@@ -1278,10 +1370,68 @@ function renderClusterStudio(root) {
     state.microsRevealed = true;
     renderClusterStudio(root);
   });
+  const checkRewrite = () => {
+    if (!c.micros || c.micros.length === 0) return;
+    const targetM = c.micros[state.rewriteIdx % c.micros.length];
+    const rawIn = (root.querySelector('#rewrite-input')?.value || '').trim();
+    state.rewriteInput = rawIn;
+    const norm = (s) => s.toLowerCase().replace(/[^a-z0-9'\s-]/g, '').replace(/\s+/g, ' ').trim();
+    const cleanTarget = norm(targetM.word.replace(/\s*\(.*?\)/g, ''));
+    const userVal = norm(rawIn);
+    const exLower = (targetM.example?.en || '').toLowerCase();
+    const firstWord = cleanTarget.split(/[\s/]+/)[0];
+    const isHit = userVal && (
+      userVal === cleanTarget ||
+      cleanTarget.split('/').map((x) => x.trim()).includes(userVal) ||
+      (userVal.length >= 3 && firstWord.length >= 3 && userVal.startsWith(firstWord.slice(0, Math.min(4, firstWord.length))) && exLower.includes(userVal))
+    );
+    if (isHit) {
+      state.rewriteOk = true;
+      state.calib.producePass = true;
+      state.rewriteFeedback = isEn
+        ? `✓ Sharp upgrade! "${targetM.word}" fits cleanly here.`
+        : `✓ 升级成功！「${targetM.word}」精准替换了平庸大词「${c.macro.word}」！`;
+      if (targetM.example?.en) speakEnglish(targetM.example.en);
+      syncCalibUi(root.querySelector('#check-rewrite-btn'));
+    } else {
+      state.rewriteMissCount += 1;
+      addMistake(c.id);
+      const hintLetter = cleanTarget.slice(0, 2);
+      state.rewriteFeedback = isEn
+        ? `Not quite — starts with "${hintLetter}…" (${targetM.en_gloss}). Try typing it again!`
+        : `还没命中——提示：以「${hintLetter}…」开头，表示「${targetM.zh}」，再试着拼一次！`;
+    }
+    renderClusterStudio(root);
+  };
+  root.querySelector('#check-rewrite-btn')?.addEventListener('click', checkRewrite);
+  root.querySelector('#rewrite-input')?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      checkRewrite();
+    }
+  });
+  root.querySelector('#reveal-rewrite-btn')?.addEventListener('click', () => {
+    const targetM = c.micros[state.rewriteIdx % c.micros.length];
+    state.rewriteOk = true;
+    state.rewriteInput = targetM.word;
+    state.rewriteFeedback = isEn
+      ? `Answer: "${targetM.word}" — ${targetM.en_gloss}`
+      : `参考升级词：「${targetM.word}」（${targetM.zh}）`;
+    renderClusterStudio(root);
+  });
+  root.querySelector('#next-rewrite-btn')?.addEventListener('click', () => {
+    state.rewriteIdx = (state.rewriteIdx + 1) % Math.max(1, c.micros.length);
+    state.rewriteInput = '';
+    state.rewriteFeedback = '';
+    state.rewriteOk = false;
+    state.rewriteMissCount = 0;
+    renderClusterStudio(root);
+  });
   root.querySelector('#toggle-cloze-btn')?.addEventListener('click', () => {
     state.clozeMode = !state.clozeMode;
     state.clozeSelectedWord = null;
     state.clozeSolved = new Set();
+    state.clozeDiag = '';
     renderClusterStudio(root);
   });
   root.querySelectorAll('[data-cloze-pick]').forEach((btn) => {
@@ -1301,13 +1451,26 @@ function renderClusterStudio(root) {
       if (state.clozeSelectedWord === targetWord) {
         state.clozeSolved.add(targetWord);
         state.clozeSelectedWord = null;
+        state.clozeDiag = '';
         const mObj = c.micros.find((x) => x.word === targetWord);
         if (mObj?.example?.en) speakEnglish(mObj.example.en);
+        if (state.clozeSolved.size >= c.micros.length) {
+          state.calib.producePass = true;
+          syncCalibUi(btn);
+        }
         burstConfetti(btn);
         renderClusterStudio(root);
       } else {
+        const pickedM = c.micros.find((x) => x.word === state.clozeSelectedWord);
+        const targetM = c.micros.find((x) => x.word === targetWord);
+        state.clozeDiag = isEn
+          ? `Why not "${pickedM?.word}" here? "${pickedM?.word}" means: ${pickedM?.en_gloss || ''}. Look for a word fitting: ${targetM?.en_gloss || ''}`
+          : `为什么不填「${pickedM?.word}」？它指「${pickedM?.zh}」（适用：${pickedM?.when_to_use || pickedM?.zh_gloss}），而这句语境需要的是「${targetM?.when_to_use || targetM?.zh}」。再换一个空格试试！`;
         btn.classList.add('shake');
-        setTimeout(() => btn.classList.remove('shake'), 350);
+        setTimeout(() => {
+          btn.classList.remove('shake');
+          renderClusterStudio(root);
+        }, 320);
       }
     });
   });

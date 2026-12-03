@@ -17,10 +17,14 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
   let blindMode = false;
   let blindPoolIdx = 0;
   let blindRevealed = false;
+  let blindMissCount = 0;
   let blindFeedback = null;
 
   const isEnOnly = langMode === 'en';
   const onWord = typeof opts.onSelectWord === 'function' ? opts.onSelectWord : () => {};
+  const onExplore = typeof opts.onExplore === 'function' ? opts.onExplore : () => {};
+  const onPass = typeof opts.onPassChallenge === 'function' ? opts.onPassChallenge : () => {};
+  const onMiss = typeof opts.onMissChallenge === 'function' ? opts.onMissChallenge : () => {};
 
   const axisLabel = (raw) => {
     if (!isEnOnly) return raw;
@@ -70,6 +74,11 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
           <button class="btn-primary" id="lock-blind-btn">
             ${isEnOnly ? 'Lock In Position' : '锁定当前位置'}
           </button>
+          ${
+            blindMissCount > 0 && !blindRevealed
+              ? `<button class="btn-ghost" id="reveal-blind-btn">${isEnOnly ? 'Reveal Answer' : '实在卡住 · 揭晓答案'}</button>`
+              : ''
+          }
           <button class="btn-ghost" id="next-blind-btn">
             ${isEnOnly ? 'Next Prompt' : '换一题'}
           </button>
@@ -79,7 +88,7 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
           blindFeedback
             ? `<div class="challenge-feedback ${blindFeedback.ok ? 'ok' : 'miss'}" style="margin-top:12px;">
                  ${blindFeedback.text}
-                 ${blindRevealed ? `<div style="margin-top:6px; color:var(--ink); font-weight:500;">${toy.template_en.replace('{verb}', `<mark>${current.past || current.word}</mark>`)}</div>` : ''}
+                 ${blindRevealed ? `<div style="margin-top:6px; color:var(--ink); font-weight:500;">${toy.template_en.replace('{verb}', `<mark>${target.past || target.word}</mark>`)}</div>` : ''}
                </div>`
             : `<div class="section-sub" style="margin-top:12px;">${isEnOnly ? 'Drag the puck to the ? dot matching the prompt, then click Lock In.' : '把圆点拖到符合该语气的「?」位置上，点击锁定检验直觉。'}</div>`
         }
@@ -90,40 +99,65 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
         const t = points[targetIdx];
         const c = points[activeIdx];
         const ok = activeIdx === targetIdx;
-        blindRevealed = true;
-        const dx = t.x - c.x;
-        const dy = t.y - c.y;
-        const axisHintsZh = [];
-        const axisHintsEn = [];
-        if (Math.abs(dx) >= 12) {
-          const dirZh = dx > 0 ? axisLabel(toy.axes.x_high_zh) : axisLabel(toy.axes.x_low_zh);
-          axisHintsZh.push(`横轴往「${dirZh}」方向收一收`);
-          axisHintsEn.push(`shift horizontally toward "${dirZh}"`);
-        }
-        if (Math.abs(dy) >= 12) {
-          const dirZh = dy > 0 ? axisLabel(toy.axes.y_high_zh) : axisLabel(toy.axes.y_low_zh);
-          axisHintsZh.push(`纵轴往「${dirZh}」方向调一调`);
-          axisHintsEn.push(`shift vertically toward "${dirZh}"`);
-        }
-        const diagZh = axisHintsZh.length ? `（${axisHintsZh.join('，')}）` : '';
-        const diagEn = axisHintsEn.length ? ` (${axisHintsEn.join(' and ')})` : '';
-        blindFeedback = {
-          ok,
-          text: ok
-            ? isEnOnly
+        if (ok) {
+          blindRevealed = true;
+          onPass();
+          onWord(t.word);
+          blindFeedback = {
+            ok: true,
+            text: isEnOnly
               ? `Spot on! "${t.word}" fits that exact spot.`
-              : `精准命中！就是「${t.word}」——位置和语气完全吻合！`
-            : isEnOnly
-            ? `That spot is "${c.word}". To reach "${t.word}"${diagEn}: ${t.note_en}`
-            : `你点到了「${c.word}」${diagZh}；目标「${t.word}」在那里：${t.note_zh}`,
+              : `精准命中！就是「${t.word}」——位置和语气完全吻合！`,
+          };
+        } else {
+          blindMissCount += 1;
+          onMiss();
+          const dx = t.x - c.x;
+          const dy = t.y - c.y;
+          const axisHintsZh = [];
+          const axisHintsEn = [];
+          if (Math.abs(dx) >= 12) {
+            const dirZh = dx > 0 ? axisLabel(toy.axes.x_high_zh) : axisLabel(toy.axes.x_low_zh);
+            axisHintsZh.push(`横轴往「${dirZh}」方向收一收`);
+            axisHintsEn.push(`shift horizontally toward "${dirZh}"`);
+          }
+          if (Math.abs(dy) >= 12) {
+            const dirZh = dy > 0 ? axisLabel(toy.axes.y_high_zh) : axisLabel(toy.axes.y_low_zh);
+            axisHintsZh.push(`纵轴往「${dirZh}」方向调一调`);
+            axisHintsEn.push(`shift vertically toward "${dirZh}"`);
+          }
+          const diagZh = axisHintsZh.length ? axisHintsZh.join('，') : '离目标很近了，换隔壁那个点试试';
+          const diagEn = axisHintsEn.length ? axisHintsEn.join(' and ') : 'very close — try an adjacent dot';
+          blindFeedback = {
+            ok: false,
+            text: isEnOnly
+              ? `That spot is "${c.word}" (${c.note_en}). Keep adjusting: ${diagEn}, then lock in again!`
+              : `这个点是「${c.word}」（${c.note_zh}）。还没命中——${diagZh}，再拖一次试试！`,
+          };
+        }
+        renderFull();
+      });
+
+      readout.querySelector('#reveal-blind-btn')?.addEventListener('click', () => {
+        const targetIdx = getTargetIdx();
+        const t = points[targetIdx];
+        activeIdx = targetIdx;
+        puckX = t.x;
+        puckY = t.y;
+        blindRevealed = true;
+        blindFeedback = {
+          ok: false,
+          text: isEnOnly
+            ? `Answer: "${t.word}" — ${t.note_en}`
+            : `校准答案：「${t.word}」——${t.note_zh}`,
         };
-        if (ok) onWord(t.word);
         renderFull();
       });
 
       readout.querySelector('#next-blind-btn')?.addEventListener('click', () => {
         blindPoolIdx += 1;
         blindRevealed = false;
+        blindMissCount = 0;
         blindFeedback = null;
         renderFull();
       });
@@ -162,6 +196,7 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
       el.classList.toggle('active', Number(el.dataset.idx) === activeIdx);
     });
     if (triggerSpeak && !blindMode) {
+      onExplore();
       onWord(points[activeIdx].word);
     }
     renderReadout();
@@ -209,6 +244,7 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
     container.querySelector('#toggle-blind-btn')?.addEventListener('click', () => {
       blindMode = !blindMode;
       blindRevealed = false;
+      blindMissCount = 0;
       blindFeedback = null;
       renderFull();
     });

@@ -1,5 +1,6 @@
 const STORAGE_KEY = 'vocab_garden_mastered_v1';
 const STAR_KEY = 'vocab_garden_starred_v1';
+const MISTAKE_KEY = 'vocab_garden_mistakes_v1';
 const RATE_KEY = 'vocab_garden_speech_rate_v1';
 const ACCENT_KEY = 'vocab_garden_speech_accent_v1';
 const THEME_KEY = 'vocab_garden_theme_v1';
@@ -62,6 +63,42 @@ export function toggleStarred(clusterId) {
     // ignore
   }
   return set.has(clusterId);
+}
+
+export function getMistakeSet() {
+  try {
+    const raw = localStorage.getItem(MISTAKE_KEY);
+    if (!raw) return new Set();
+    const arr = JSON.parse(raw);
+    return new Set(Array.isArray(arr) ? arr : []);
+  } catch {
+    return new Set();
+  }
+}
+
+export function addMistake(clusterId) {
+  if (!clusterId) return getMistakeSet();
+  const set = getMistakeSet();
+  set.add(clusterId);
+  try {
+    localStorage.setItem(MISTAKE_KEY, JSON.stringify([...set]));
+  } catch {
+    // ignore
+  }
+  return set;
+}
+
+export function removeMistake(clusterId) {
+  if (!clusterId) return getMistakeSet();
+  const set = getMistakeSet();
+  if (set.delete(clusterId)) {
+    try {
+      localStorage.setItem(MISTAKE_KEY, JSON.stringify([...set]));
+    } catch {
+      // ignore
+    }
+  }
+  return set;
 }
 
 export function getSpeechRate() {
@@ -154,10 +191,11 @@ export function exportProgressJson() {
   return JSON.stringify(
     {
       app: 'LexiLens',
-      version: 1,
+      version: 2,
       exportedAt: new Date().toISOString(),
       mastered: [...getMasteredSet()],
       starred: [...getStarredSet()],
+      mistakes: [...getMistakeSet()],
       speechRate: getSpeechRate(),
       speechAccent: getSpeechAccent(),
       lastClusterId: getLastClusterId(),
@@ -174,6 +212,9 @@ export function importProgressJson(raw) {
   }
   localStorage.setItem(STORAGE_KEY, JSON.stringify([...new Set(parsed.mastered)]));
   localStorage.setItem(STAR_KEY, JSON.stringify([...new Set(parsed.starred)]));
+  if (Array.isArray(parsed.mistakes)) {
+    localStorage.setItem(MISTAKE_KEY, JSON.stringify([...new Set(parsed.mistakes)]));
+  }
   if (parsed.lastClusterId) localStorage.setItem(LAST_CLUSTER_KEY, String(parsed.lastClusterId));
   return {
     masteredCount: parsed.mastered.length,

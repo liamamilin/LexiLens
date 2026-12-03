@@ -6,9 +6,14 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
   let testMode = false;
   let testTargetIdx = 0;
   let testPickedIdx = null;
+  let testMissCount = 0;
+  let testRevealed = false;
 
   const isEnOnly = langMode === 'en';
   const onWord = typeof opts.onSelectWord === 'function' ? opts.onSelectWord : () => {};
+  const onExplore = typeof opts.onExplore === 'function' ? opts.onExplore : () => {};
+  const onPass = typeof opts.onPassChallenge === 'function' ? opts.onPassChallenge : () => {};
+  const onMiss = typeof opts.onMissChallenge === 'function' ? opts.onMissChallenge : () => {};
 
   function maskHinge(sentence, word) {
     const escaped = String(word || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -18,11 +23,14 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
 
   function render() {
     const sc = scenarios[scenarioIdx];
-    const targetSw = sc.switches[testTargetIdx % sc.switches.length] || sc.switches[0];
-    const activeSwIdx = testMode ? (testPickedIdx !== null ? testPickedIdx : testTargetIdx % sc.switches.length) : switchIdx;
-    const sw = testMode && testPickedIdx === null ? targetSw : (sc.switches[activeSwIdx] || sc.switches[0]);
+    const targetPos = testTargetIdx % sc.switches.length;
+    const targetSw = sc.switches[targetPos] || sc.switches[0];
+    const isCorrect = testMode && testPickedIdx !== null && testPickedIdx === targetPos;
+    const showFull = !testMode || isCorrect || testRevealed;
+    const activeSwIdx = testMode ? (showFull ? targetPos : (testPickedIdx !== null ? testPickedIdx : targetPos)) : switchIdx;
+    const sw = sc.switches[activeSwIdx] || sc.switches[0];
 
-    const rawTilt = testMode && testPickedIdx === null ? 0 : (Number.isFinite(sw.tilt) ? sw.tilt : (activeSwIdx % 2 === 0 ? -38 : 38));
+    const rawTilt = !showFull ? 0 : (Number.isFinite(sw.tilt) ? sw.tilt : (activeSwIdx % 2 === 0 ? -38 : 38));
     const angle = Math.max(-16, Math.min(16, (rawTilt / 100) * 18));
     const isStandalone = sc.clause_a_en.trim().endsWith(':');
     const joiner = sc.join !== undefined ? sc.join : cluster.id === 'but' ? ', ' : ' ';
@@ -35,7 +43,7 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
         : `<span class="scale-hinge">${word}</span> ${sentence}`;
     };
 
-    const showMasked = testMode && testPickedIdx === null;
+    const showMasked = !showFull;
     const sentenceHtml = showMasked
       ? isStandalone
         ? `<p class="zoom-sentence-zh" style="margin:0 0 8px;">${isEnOnly ? sc.clause_a_en : sc.clause_a_zh}</p>
@@ -49,8 +57,6 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
       : `<p class="scale-sentence">
            <span>${sc.clause_a_en}${joiner}</span><span class="scale-hinge">${sw.word}</span> <span>${sw.clause_b_en}</span>
          </p>`;
-
-    const isCorrect = testMode && testPickedIdx !== null && testPickedIdx === (testTargetIdx % sc.switches.length);
 
     container.innerHTML = `
       <div class="toy-panel-head">
@@ -82,7 +88,10 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
             ? `<div class="blind-banner" style="background:var(--fw-bg); border-color:var(--fw); margin-bottom:14px;">
                  <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
                    <strong>${isEnOnly ? 'Predict which switch completes this logic:' : '🎯 先根据逻辑关系盲选一个开关，再看天平校准：'}</strong>
-                   <button class="btn-ghost" id="next-logic-test-btn">${isEnOnly ? 'Next prompt' : '换一题'}</button>
+                   <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                     ${testMissCount > 0 && !showFull ? `<button class="btn-ghost" id="reveal-logic-btn">${isEnOnly ? 'Reveal' : '揭晓答案'}</button>` : ''}
+                     <button class="btn-ghost" id="next-logic-test-btn">${isEnOnly ? 'Next prompt' : '换一题'}</button>
+                   </div>
                  </div>
                  ${!isEnOnly && targetSw.clause_b_zh ? `<div class="section-sub" style="margin-top:4px;">目标语义：${targetSw.clause_b_zh}</div>` : ''}
                  ${isEnOnly && (targetSw.relation_en || targetSw.tag) ? `<div class="section-sub" style="margin-top:4px;">Target cue: ${targetSw.relation_en || targetSw.tag}</div>` : ''}
@@ -125,16 +134,20 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
 
         ${
           testMode
-            ? testPickedIdx !== null
+            ? testPickedIdx !== null || testRevealed
               ? `<div class="challenge-feedback ${isCorrect ? 'ok' : 'miss'}" style="margin-top:14px;">
                    ${
                      isCorrect
                        ? isEnOnly
                          ? `Spot on! "${targetSw.word}" — ${targetSw.nuance_en || targetSw.insight_en || ''}`
                          : `✓ 精准命中！用「${targetSw.word}」——${targetSw.nuance_zh || targetSw.insight_zh || ''}`
+                       : testRevealed
+                       ? isEnOnly
+                         ? `Answer: "${targetSw.word}" — ${targetSw.nuance_en || targetSw.insight_en || ''}`
+                         : `校准答案：「${targetSw.word}」——${targetSw.nuance_zh || targetSw.insight_zh || ''}`
                        : isEnOnly
-                       ? `Not quite — you picked "${sw.word}", but this context needs "${targetSw.word}": ${targetSw.nuance_en || targetSw.insight_en || ''}`
-                       : `再校准一下：你选的「${sw.word}」对应「${sw.nuance_zh || sw.insight_zh || ''}」；而这里需要「${targetSw.word}」——${targetSw.nuance_zh || targetSw.insight_zh || ''}`
+                       ? `Not quite — "${sw.word}" signals: ${sw.nuance_en || sw.insight_en || 'a different logic'}. Try another switch!`
+                       : `再校准一次：你选的「${sw.word}」表达的是「${sw.nuance_zh || sw.insight_zh || '另一种逻辑关系'}」，不符合目标语义，换一个开关试试！`
                    }
                  </div>`
               : `<div class="section-sub" style="margin-top:12px; text-align:center;">${isEnOnly ? 'Click one switch above to test your prediction.' : '点击上方任意一个开关，验证你的逻辑直觉。'}</div>`
@@ -148,11 +161,20 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
     container.querySelector('#toggle-logic-test-btn')?.addEventListener('click', () => {
       testMode = !testMode;
       testPickedIdx = null;
+      testMissCount = 0;
+      testRevealed = false;
+      render();
+    });
+
+    container.querySelector('#reveal-logic-btn')?.addEventListener('click', () => {
+      testRevealed = true;
       render();
     });
 
     container.querySelector('#next-logic-test-btn')?.addEventListener('click', () => {
       testPickedIdx = null;
+      testMissCount = 0;
+      testRevealed = false;
       if (testTargetIdx + 1 >= sc.switches.length && scenarios.length > 1) {
         scenarioIdx = (scenarioIdx + 1) % scenarios.length;
         testTargetIdx = 0;
@@ -168,6 +190,8 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
         switchIdx = 0;
         testPickedIdx = null;
         testTargetIdx = 0;
+        testMissCount = 0;
+        testRevealed = false;
         render();
       });
     });
@@ -178,8 +202,16 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
         if (testMode) {
           testPickedIdx = idx;
           onWord(sc.switches[idx].word);
+          if (idx === targetPos) {
+            testRevealed = true;
+            onPass();
+          } else {
+            testMissCount += 1;
+            onMiss();
+          }
         } else {
           switchIdx = idx;
+          onExplore();
           onWord(sc.switches[idx].word);
         }
         render();

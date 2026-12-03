@@ -666,7 +666,7 @@ function renderNumbersPanel(container, data, isEn) {
 
 function renderIrregularPanel(container, data, isEn) {
   const families = data?.families || [];
-  const allVerbs = families.flatMap((f) => f.verbs.map((v) => ({ ...v, familyId: f.id, familyTitle: isEn ? f.title_en : f.title_zh })));
+  const allVerbs = families.flatMap((f) => f.verbs.map((v) => ({ ...v, familyId: f.id, familyTitle: isEn ? f.title_en : f.title_zh, familyPattern: f.pattern, familyDesc: isEn ? f.desc_en : f.desc_zh })));
   const ppUses = data?.pp_uses || [];
   const twins = data?.tricky_twins || [];
 
@@ -709,6 +709,12 @@ function renderIrregularPanel(container, data, isEn) {
   let drillMode = false;
   let drillIdx = 0;
   let drillRevealed = false;
+  let drillPastIn = '';
+  let drillPpIn = '';
+  let drillPastState = '';
+  let drillPpState = '';
+  let drillFeedback = '';
+  let drillMissCount = 0;
 
   function getFiltered() {
     const q = searchQ.trim().toLowerCase();
@@ -841,9 +847,9 @@ function renderIrregularPanel(container, data, isEn) {
           drillMode && drillVerb
             ? `
           <div class="toolkit-box" style="text-align:center; padding:28px 20px;">
-            <span class="badge badge-FW">${drillVerb.familyTitle}</span>
+            <span class="badge badge-FW">${drillVerb.familyTitle} · ${drillVerb.familyPattern}</span>
             <div style="font-size:36px; font-weight:800; margin:12px 0 4px;">${drillVerb.base}</div>
-            <div class="section-sub" style="margin-bottom:16px;">${drillVerb.phonetic}${isEn ? '' : ` · ${drillVerb.zh}`}</div>
+            <div class="section-sub" style="margin-bottom:12px;">${drillVerb.phonetic}${isEn ? '' : ` · ${drillVerb.zh}`}</div>
             ${
               drillRevealed
                 ? `
@@ -851,17 +857,24 @@ function renderIrregularPanel(container, data, isEn) {
                 ${drillVerb.base} → ${drillVerb.past} → ${drillVerb.pp}
                 <button class="speak-btn" data-speak="${escAttr(`${drillVerb.base}, ${drillVerb.past}, ${drillVerb.pp}`)}">🔊</button>
               </div>
-              <div style="font-size:14.5px; color:var(--ink-muted); margin-bottom:16px;">
+              <div style="font-size:14.5px; color:var(--ink-muted); margin-bottom:14px;">
                 <div><strong>Past:</strong> ${drillVerb.ex_past}</div>
                 <div style="margin-top:4px;"><strong>PP:</strong> ${drillVerb.ex_pp}</div>
               </div>
             `
-                : `<p class="section-sub" style="margin-bottom:16px;">${isEn ? 'Say the Past & Past Participle aloud, then reveal!' : '先在心里说出它的过去式和过去分词，再翻牌核对！'}</p>`
+                : `
+              <div class="irr-drill-inputs">
+                <input type="text" id="drill-past-input" class="irr-input ${drillPastState}" value="${escAttr(drillPastIn)}" placeholder="${isEn ? 'Past Simple (col 2)' : '输入过去式 (第2列)'}" autocomplete="off" spellcheck="false" />
+                <input type="text" id="drill-pp-input" class="irr-input ${drillPpState}" value="${escAttr(drillPpIn)}" placeholder="${isEn ? 'Past Participle (col 3)' : '输入过去分词 (第3列)'}" autocomplete="off" spellcheck="false" />
+              </div>
+              ${drillFeedback ? `<div class="challenge-feedback ${drillPastState === 'ok' && drillPpState === 'ok' ? 'ok' : 'miss'}" style="margin-bottom:12px;">${drillFeedback}</div>` : `<p class="section-sub" style="margin:0 0 14px;">${isEn ? 'Type Past & Past Participle and press Enter to check!' : '亲手输入过去式与过去分词，按回车立刻校验音变规律！'}</p>`}
+            `
             }
             <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
               ${
                 !drillRevealed
-                  ? `<button class="btn-primary" id="reveal-drill-btn">${isEn ? 'Reveal Answer' : '翻牌看答案'}</button>`
+                  ? `<button class="btn-primary" id="check-drill-btn">${isEn ? 'Check Spelling (Enter)' : '校验拼写 (Enter)'}</button>
+                     ${drillMissCount > 0 ? `<button class="btn-ghost" id="reveal-drill-btn">${isEn ? 'Reveal Answer' : '实在想不出 · 揭晓答案'}</button>` : ''}`
                   : `<button class="btn-primary" id="next-drill-btn">${isEn ? 'Next Random Verb →' : '下一题（随机抽取）→'}</button>`
               }
             </div>
@@ -943,6 +956,7 @@ function renderIrregularPanel(container, data, isEn) {
     container.querySelector('#toggle-drill-btn')?.addEventListener('click', () => {
       drillMode = !drillMode;
       drillRevealed = false;
+      drillPastIn = ''; drillPpIn = ''; drillPastState = ''; drillPpState = ''; drillFeedback = ''; drillMissCount = 0;
       drillIdx = Math.floor(Math.random() * Math.max(1, filtered.length));
       paint();
     });
@@ -972,6 +986,40 @@ function renderIrregularPanel(container, data, isEn) {
         }
       });
     }
+    const checkIrrDrill = () => {
+      if (!drillVerb) return;
+      const pVal = (container.querySelector('#drill-past-input')?.value || '').trim().toLowerCase();
+      const ppVal = (container.querySelector('#drill-pp-input')?.value || '').trim().toLowerCase();
+      drillPastIn = pVal;
+      drillPpIn = ppVal;
+      const validPasts = drillVerb.past.toLowerCase().split('/').map((x) => x.trim());
+      const validPps = drillVerb.pp.toLowerCase().split('/').map((x) => x.trim());
+      const pOk = validPasts.includes(pVal);
+      const ppOk = validPps.includes(ppVal);
+      drillPastState = pOk ? 'ok' : 'miss';
+      drillPpState = ppOk ? 'ok' : 'miss';
+      if (pOk && ppOk) {
+        drillRevealed = true;
+        drillFeedback = '';
+        speakEnglish(`${drillVerb.base}, ${drillVerb.past}, ${drillVerb.pp}`);
+      } else {
+        drillMissCount += 1;
+        const missed = !pOk && !ppOk ? (isEn ? 'Both Past and PP' : '过去式与过去分词') : !pOk ? (isEn ? 'Past Simple' : '过去式') : (isEn ? 'Past Participle' : '过去分词');
+        drillFeedback = isEn
+          ? `${missed} need adjustment — pattern cue: ${drillVerb.familyPattern} (${drillVerb.familyDesc}). Try again!`
+          : `${missed}还没拼对——参考所属音变家族「${drillVerb.familyPattern}」（${drillVerb.familyDesc}），再试一次！`;
+      }
+      paint();
+    };
+    container.querySelector('#check-drill-btn')?.addEventListener('click', checkIrrDrill);
+    ['#drill-past-input', '#drill-pp-input'].forEach((sel) => {
+      container.querySelector(sel)?.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          checkIrrDrill();
+        }
+      });
+    });
     container.querySelector('#reveal-drill-btn')?.addEventListener('click', () => {
       drillRevealed = true;
       paint();
@@ -979,6 +1027,12 @@ function renderIrregularPanel(container, data, isEn) {
     container.querySelector('#next-drill-btn')?.addEventListener('click', () => {
       drillIdx = Math.floor(Math.random() * Math.max(1, filtered.length));
       drillRevealed = false;
+      drillPastIn = '';
+      drillPpIn = '';
+      drillPastState = '';
+      drillPpState = '';
+      drillFeedback = '';
+      drillMissCount = 0;
       paint();
     });
     bindSpeakButtons(container);
