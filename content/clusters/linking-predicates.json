@@ -1,0 +1,182 @@
+{
+  "id": "linking-predicates",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "body",
+    "mind",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "sound / turn / end up (linking)",
+    "phonetic": "/saʊnd/ /tɜːrn/",
+    "zh": "系动词与状态谓语（大词 · 告别只会用 is 和 become）",
+    "en_gloss": "Replaces flat 'is' and 'become' with vivid sensory and state-change linking predicates (sound, feel, turn, stay, end up).",
+    "zh_gloss": "很多学习者写谓语只会用 is / become，但老外日常极爱用感官系动词（sound great / feel off）和变化系动词（turn cold / stay calm / end up doing），一句话自带画面和结果。",
+    "example": {
+      "en": "That plan sounds solid, though the weather might turn chilly by evening.",
+      "zh": "那个计划听起来很靠谱，不过傍晚天气可能会转凉。"
+    }
+  },
+  "micros": [
+    {
+      "word": "sound / look / feel + adj",
+      "phonetic": "/saʊnd/ /lʊk/ /fiːl/",
+      "level": 1,
+      "zh": "听起来/看起来/摸起来（感官系动词）",
+      "tag": "接形容词 · 不接副词",
+      "en_gloss": "Connects the subject directly to an adjective describing how it appears to the senses — never use an '-ly' adverb here.",
+      "zh_gloss": "老外最高频回应之一：Sounds great! / Looks good! / Feels soft! 注意后面接**形容词**（feel bad，不是 feel badly）。",
+      "collocations": [
+        "sounds good to me",
+        "looks promising",
+        "feels a bit off"
+      ],
+      "when_to_use": "评价一个提议（sounds great）、菜的味道（tastes fresh）、织物手感（feels smooth）。",
+      "when_awkward": "把“这听起来不错”说成 This is good（太干巴）或 This sounds well（用形容词 good/great）。",
+      "example": {
+        "en": "The idea sounds simple, and the fabric feels surprisingly light.",
+        "zh": "这个点子听起来很简单，而且这面料摸起来轻得让人意外。"
+      }
+    },
+    {
+      "word": "turn / go / grow + adj",
+      "phonetic": "/tɜːrn/ /ɡəʊ/",
+      "level": 2,
+      "zh": "变得……（颜色/变质/渐进变化）",
+      "tag": "比 become 更具象 · 各有分工",
+      "en_gloss": "Native alternatives to 'become': 'turn' for colors/weather, 'go' for negative shifts (go bad/wrong), 'grow' for gradual change.",
+      "zh_gloss": "别什么变化都用 become：树叶变黄/天转冷用 turn（turn yellow / turn cold），食物变质/事情出岔子用 go（go bad / go wrong），慢慢变强或熟悉用 grow。",
+      "collocations": [
+        "turn pale",
+        "go wrong",
+        "grow impatient"
+      ],
+      "when_to_use": "描述天气突变、牛奶变酸（go sour）、人群慢慢安静下来（grow quiet）。",
+      "when_awkward": "说“牛奶变酸了”用 The milk became bad（老外直接说 went bad / went sour）。",
+      "example": {
+        "en": "The leaves turn bright amber in October, and the evenings grow crisp.",
+        "zh": "十月树叶会变成亮琥珀色，傍晚也渐渐转凉。"
+      }
+    },
+    {
+      "word": "stay / remain + adj",
+      "phonetic": "/steɪ/ /rɪˈmeɪn/",
+      "level": 1,
+      "zh": "一直保持……（稳住某种状态）",
+      "tag": "抗变化 · 稳态谓语",
+      "en_gloss": "Shows that a state holds steady despite pressure or time ('stay calm', 'stay open', 'remain unclear').",
+      "zh_gloss": "表达“顶住压力保持某种状态”用 stay（口语常用）或 remain（偏正式）：stay calm / stay sharp / remain open。",
+      "collocations": [
+        "stay calm",
+        "stay curious",
+        "remain unchanged"
+      ],
+      "when_to_use": "提醒自己冷静、保持专注，或说明商店营业到很晚（stays open until 10）。",
+      "when_awkward": "写成 keep calmly（系动词后同样接形容词，不接副词）。",
+      "example": {
+        "en": "The neighborhood bookstore stays open until ten on weekends.",
+        "zh": "社区书店周末会一直营业到晚上十点。"
+      }
+    },
+    {
+      "word": "end up + -ing / adj",
+      "phonetic": "/end ʌp/",
+      "level": 2,
+      "zh": "结果到头来竟然……（意外结局谓语）",
+      "tag": "老外口语神词 · 故事收尾",
+      "en_gloss": "Expresses an unexpected or unplanned final outcome — one of the most common predicates in spoken English.",
+      "zh_gloss": "讲故事和聊日常的顶级高频谓语！表示“原本没打算那样，结果到头来……”，后面接 -ing、形容词或地点：We ended up walking home。",
+      "collocations": [
+        "ended up staying",
+        "end up paying more",
+        "ended up in"
+      ],
+      "when_to_use": "计划赶不上变化：本来只想喝杯咖啡，结果聊了三小时（ended up talking for three hours）。",
+      "when_awkward": "后面错接 to do（不要说 ended up to stay，必须说 ended up staying）。",
+      "example": {
+        "en": "We meant to browse for ten minutes, but we ended up staying two hours.",
+        "zh": "我们本来只想逛十分钟，结果到头来待了两个小时。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "mood",
+      "taste"
+    ],
+    "SD": [
+      "evolve",
+      "cope"
+    ],
+    "FW": [
+      "english-subjects",
+      "light-verbs",
+      "predicate-patterns"
+    ],
+    "Others": [
+      "yes"
+    ],
+    "notes_zh": "把平淡的 is 换成 sound/feel/stay，把生硬的 become 换成 turn/go/grow，故事收尾用 end up + doing。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「系动词谓语开关」，听同一个场景怎么用 sound / turn / stay / end up 告别平淡的 is 和 become。",
+    "prompt_en": "Flip linking predicates to replace bland 'is/become' with vivid sensory, state-change, and outcome verbs.",
+    "scenarios": [
+      {
+        "ru": "评价提议与应对变化",
+        "ru_zh": "sound + adj vs turn / go + adj",
+        "clause_a_en": "Planning an autumn weekend hike:",
+        "clause_a_zh": "计划一次秋日周末徒步：",
+        "switches": [
+          {
+            "word": "sound / look / feel + adj",
+            "zh_word": "sounds great（听起来很棒）",
+            "tag": "感官回应",
+            "clause_b_en": "That ridge trail sounds amazing, and the forecast looks clear.",
+            "clause_b_zh": "那条山脊步道听起来太棒了，而且天气预报看起来很晴朗。",
+            "insight_zh": "sounds / looks 直接把感官画面带进来，后面接形容词。",
+            "insight_en": "Sensory linking verbs take adjectives directly ('sounds amazing')."
+          },
+          {
+            "word": "turn / go / grow + adj",
+            "zh_word": "turn chilly（转凉）",
+            "tag": "动态变化",
+            "clause_b_en": "Just pack a windbreaker in case the ridge turns chilly.",
+            "clause_b_zh": "记得带件防风外套，以防山脊上突然转凉。",
+            "insight_zh": "天气和颜色变化地道用 turn，比 becomes chilly 更自然。",
+            "insight_en": "'turn chilly' sounds far more natural than 'become chilly'."
+          }
+        ]
+      },
+      {
+        "ru": "稳住状态与意外结局",
+        "ru_zh": "stay + adj vs end up + -ing",
+        "clause_a_en": "Recapping a busy product launch day:",
+        "clause_a_zh": "复盘忙碌的产品上线日：",
+        "switches": [
+          {
+            "word": "stay / remain + adj",
+            "zh_word": "stayed calm（一直保持冷静）",
+            "tag": "稳住状态",
+            "clause_b_en": "Even when traffic spiked, the whole team stayed calm.",
+            "clause_b_zh": "哪怕流量暴涨，整个团队也一直保持冷静。",
+            "insight_zh": "stay + 形容词强调“在波动中稳住状态”。",
+            "insight_en": "'stay + adjective' highlights holding steady under pressure."
+          },
+          {
+            "word": "end up + -ing / adj",
+            "zh_word": "ended up celebrating（结果到头来……）",
+            "tag": "意外收尾",
+            "clause_b_en": "We thought we'd debug all night, but we ended up celebrating at seven.",
+            "clause_b_zh": "我们以为要通宵修 bug，结果七点就去庆祝了。",
+            "insight_zh": "end up + -ing 是老外讲反转结局的头号口语谓语。",
+            "insight_en": "'ended up + -ing' nails an unexpected final outcome."
+          }
+        ]
+      }
+    ]
+  }
+}

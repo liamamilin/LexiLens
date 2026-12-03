@@ -1,0 +1,180 @@
+{
+  "id": "native-fillers",
+  "category": "Others",
+  "ru": "cross-ru",
+  "related_rus": [
+    "language",
+    "relationships",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "I mean / kind of (fillers)",
+    "phonetic": "/aɪ miːn/",
+    "zh": "老外口语润滑剂（大词 · 思考缓冲与自然修正）",
+    "en_gloss": "Everyday spoken softeners and pacing tools ('I mean', 'kind of', 'actually', 'you know') that make real conversation sound human rather than robotic.",
+    "zh_gloss": "课本很少教、但老外每聊三句话就会用一次的口语润滑剂：用来缓和语气（kind of）、补充解释（I mean）、礼貌纠正（actually）和拉近共鸣（you know）。",
+    "example": {
+      "en": "I mean, it's kind of pricey, though the sound quality is actually worth it.",
+      "zh": "我是说，它确实有点小贵，不过音质其实挺值的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "I mean",
+      "phonetic": "/aɪ miːn/",
+      "level": 1,
+      "zh": "我是说 / 我的意思是（补充或柔和修正）",
+      "tag": "口语头号起手式 · 降压解释",
+      "en_gloss": "Clarifies, softens, or slightly walks back what you just said — used constantly to sound conversational rather than blunt.",
+      "zh_gloss": "说错半句想拉回来、或者想补充理由时，顺口加一句 I mean，语气立刻松弛下来，绝不生硬。",
+      "collocations": [
+        "I mean, sure",
+        "I mean, honestly",
+        "if you know what I mean"
+      ],
+      "when_to_use": "日常聊天里补充说明、柔和表达不同意见或给自己争取半秒思考时间。",
+      "when_awkward": "在正式书面报告或学术论文里写 I mean。",
+      "example": {
+        "en": "I mean, we could ship Friday, or we could take the weekend to polish it.",
+        "zh": "我是说，咱们周五发也行，或者留个周末再打磨一下。"
+      }
+    },
+    {
+      "word": "kind of / sort of",
+      "phonetic": "/kaɪnd əv/",
+      "level": 1,
+      "zh": "有点儿 / 算是吧（柔和降档器）",
+      "tag": "避免话说太满 · 听起来像 kinda",
+      "en_gloss": "Softens an adjective or claim so it doesn't sound extreme or harsh (often pronounced 'kinda' / 'sorta').",
+      "zh_gloss": "老外最怕把话说太绝，所以在形容词前加个 kind of（口语连读成 kinda）：kind of tired / sort of complicated，瞬间礼貌又松弛。",
+      "collocations": [
+        "kind of busy",
+        "sort of makes sense",
+        "kind of a big deal"
+      ],
+      "when_to_use": "委婉指出问题（It's kind of confusing）或谦虚回应。",
+      "when_awkward": "需要给出斩钉截铁的承诺或安全指令时，别用 kind of 削弱确定性。",
+      "example": {
+        "en": "This layout is kind of crowded on a smaller phone screen.",
+        "zh": "这个排版在小屏手机上显得稍微有点挤。"
+      }
+    },
+    {
+      "word": "actually",
+      "phonetic": "/ˈæktʃuəli/",
+      "level": 1,
+      "zh": "其实 / 说起来（轻量转折与礼貌纠偏）",
+      "tag": "柔性纠偏 · 别带傲慢重音",
+      "en_gloss": "Gently corrects an assumption or adds a surprising detail — keep your tone light so it doesn't sound condescending.",
+      "zh_gloss": "既能礼貌纠偏（Actually, it starts at three），也能引出意外惊喜（It's actually really fun）。注意语气放轻，重读会像杠精。",
+      "collocations": [
+        "actually, I think",
+        "it's actually pretty good",
+        "not actually"
+      ],
+      "when_to_use": "温柔纠正时间/事实误解，或夸某个原本没抱期待的东西出乎意料地好。",
+      "when_awkward": "每句话开头都重重地说 Actually...（容易让人觉得爱抬杠）。",
+      "example": {
+        "en": "I thought the hike would be brutal, but it was actually super relaxing.",
+        "zh": "我以为这趟徒步会很虐，结果其实特别放松。"
+      }
+    },
+    {
+      "word": "basically",
+      "phonetic": "/ˈbeɪsɪkli/",
+      "level": 2,
+      "zh": "说白了 / 简单来讲（提炼核心）",
+      "tag": "口语总结 · 一句话抓重点",
+      "en_gloss": "Signals that you are boiling a complicated topic down to its simplest core takeaway.",
+      "zh_gloss": "解释复杂技术或冗长经过前，用 Basically 告诉听众“别慌，我一句话给你讲透核心”。",
+      "collocations": [
+        "so basically",
+        "it's basically",
+        "basically means"
+      ],
+      "when_to_use": "给非技术同事解释原理、快速总结会议结论。",
+      "when_awkward": "在十句话里重复五次 basically，会显得词汇单调。",
+      "example": {
+        "en": "So basically, the tool lets you test your intuition before reading rules.",
+        "zh": "说白了，这个工具就是让你先测直觉、再看规则。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "word",
+      "tone"
+    ],
+    "SD": [
+      "explain",
+      "speak"
+    ],
+    "FW": [
+      "well",
+      "discourse-flow"
+    ],
+    "Others": [
+      "honest-hedging",
+      "vague-stuff"
+    ],
+    "notes_zh": "这 4 个词是老外口语的“减震器”：I mean 补充，kind of 缓和，actually 纠偏，basically 提炼。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "base_intent_zh": "口语缓冲与节奏调节",
+    "base_intent_en": "Spoken Softening & Pacing",
+    "prompt_zh": "拨动「口语润滑剂调音台」，感受同一层意思加上 I mean / kind of / actually / basically 后语气有多自然。",
+    "prompt_en": "Dial between everyday spoken softeners to hear how native speakers pace, hedge, and summarize naturally.",
+    "meters": [
+      { "id": "warmth", "label_zh": "口语松弛度", "label_en": "Relaxed Flow" },
+      { "id": "formality", "label_zh": "清晰聚焦度", "label_en": "Clarity Focus" }
+    ],
+    "channels": [
+      {
+        "word": "I mean",
+        "label_zh": "补充解释 · 降压起手",
+        "label_en": "Soft Clarification",
+        "meters": { "warmth": 88, "formality": 45 },
+        "prompt_q_en": "Do you think we should rewrite the whole page?",
+        "reply_en": "I mean, the core structure works — we just need tighter spacing.",
+        "reply_zh": "我是说，核心结构挺好的——咱们把间距收紧一点就行。",
+        "tip_zh": "用 I mean 起手，把反对意见变成温和的补充建议。",
+        "tip_en": "'I mean' turns pushback into a relaxed clarification."
+      },
+      {
+        "word": "kind of",
+        "label_zh": "柔和降档 · 不把话说绝",
+        "label_en": "Gentle Hedge",
+        "meters": { "warmth": 82, "formality": 35 },
+        "prompt_q_en": "How did the new espresso roast taste?",
+        "reply_en": "It was kind of smoky at first, though the finish grew on me.",
+        "reply_zh": "第一口有点偏烟熏味，不过回甘我还挺喜欢的。",
+        "tip_zh": "kind of 放在批评性形容词前，避免显得挑剔刺耳。",
+        "tip_en": "'kind of' softens a critique so it lands gently."
+      },
+      {
+        "word": "actually",
+        "label_zh": "轻柔纠偏 · 意外反转",
+        "label_en": "Gentle Twist",
+        "meters": { "warmth": 72, "formality": 65 },
+        "prompt_q_en": "Isn't the museum closed on Tuesdays?",
+        "reply_en": "Actually, they just switched to closing on Mondays this month.",
+        "reply_zh": "其实他们这个月刚改成周一闭馆了。",
+        "tip_zh": "语气放轻说 Actually，礼貌更新事实而不让对方尴尬。",
+        "tip_en": "Spoken lightly, 'actually' updates a fact without sounding smug."
+      },
+      {
+        "word": "basically",
+        "label_zh": "提炼重点 · 一句说白",
+        "label_en": "Core Summary",
+        "meters": { "warmth": 68, "formality": 75 },
+        "prompt_q_en": "Wait, how does the spaced review schedule decide what's due?",
+        "reply_en": "Basically, anything you get right stretches out to 3, 7, then 14 days.",
+        "reply_zh": "说白了，答对的词间隔会拉长到 3 天、7 天、14 天。",
+        "tip_zh": "Basically 是把技术细节翻译成人话的最好开场。",
+        "tip_en": "'Basically' signals a crisp plain-English summary."
+      }
+    ]
+  }
+}

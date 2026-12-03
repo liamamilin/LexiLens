@@ -1,0 +1,183 @@
+{
+  "id": "predicate-patterns",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "language",
+    "work",
+    "mind"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "Predicate (SVO / SVOC)",
+    "phonetic": "/ˈpredɪkət/",
+    "zh": "英语核心谓语骨架（大词 · 动作如何带出对象与结果）",
+    "en_gloss": "Masters the high-leverage English predicate frames — direct SVO, double-object (send sb sth), and resultative SVOC ('make/keep/find sth + adj').",
+    "zh_gloss": "想把英语句子说得像母语者一样利落，关键在「谓语骨架」：特别是老外极高频的 **SVOC 宾补结构**（make it easier / keep the door open / find it helpful），一句话直接把动作和结果焊在一起。",
+    "example": {
+      "en": "Short interactive demos make complex concepts much easier to grasp.",
+      "zh": "简短的交互演示让复杂概念好懂得多。"
+    }
+  },
+  "micros": [
+    {
+      "word": "make / keep + obj + adj",
+      "phonetic": "/meɪk .../",
+      "level": 1,
+      "zh": "让某物变得/保持某种状态（SVOC 结果补语）",
+      "tag": "一句打包结果 · 极简有力",
+      "en_gloss": "Packs both action and resulting state into one compact predicate: 'make it simple', 'keep me posted', 'leave it open'.",
+      "zh_gloss": "中式英语常拆成两句，老外直接用「动词 + 宾语 + 形容词/分词」一句搞定：keep it brief（长话短说）、make things clear（把话说透）、keep me posted（随时同步我）。",
+      "collocations": [
+        "keep it simple",
+        "keep me posted",
+        "make it easier"
+      ],
+      "when_to_use": "职场沟通、写文档、提建议时，把“做了什么+变成怎样”压成一句。",
+      "when_awkward": "把形容词错写成副词（说 keep it simply 错了，修饰 it 的状态必须用形容词 simple）。",
+      "example": {
+        "en": "Please keep me posted if anything changes before Friday.",
+        "zh": "周五前如果有任何变动，请随时同步我。"
+      }
+    },
+    {
+      "word": "find + it + adj + to do",
+      "phonetic": "/faɪnd ɪt/",
+      "level": 2,
+      "zh": "觉得做某事怎么样（形式宾语 it）",
+      "tag": "地道主观评价 · 替代 I think",
+      "en_gloss": "Uses 'find it + adjective + to do' to express firsthand experience far more naturally than 'I think doing X is...'.",
+      "zh_gloss": "别总用 I think it is hard to...，老外表达切身体验首选：I find it much easier to remember words in context（我觉得在语境里记词容易多了）。",
+      "collocations": [
+        "find it hard to",
+        "find it helpful to",
+        "find it surprising that"
+      ],
+      "when_to_use": "分享学习体验、产品使用感受、个人习惯反馈。",
+      "when_awkward": "漏掉形式宾语 it（不要说 I find hard to focus，必须有 it：I find it hard to focus）。",
+      "example": {
+        "en": "I find it way easier to focus with my phone in another room.",
+        "zh": "我发现把手机放另一个房间，专注起来容易多了。"
+      }
+    },
+    {
+      "word": "send / give + sb + sth",
+      "phonetic": "/send/",
+      "level": 1,
+      "zh": "双宾语谓语（把某物递/发/教给某人）",
+      "tag": "人前物后 · 省掉介词",
+      "en_gloss": "Places the recipient right after the verb for smooth spoken rhythm ('send me the link', 'save us time').",
+      "zh_gloss": "口语里把“人”紧贴动词放前面最顺耳：send me the link / buy her a coffee / save us an hour（注意 explain 不能用双宾语，只能说 explain it to me！）。",
+      "collocations": [
+        "send me the link",
+        "save us time",
+        "do me a favor"
+      ],
+      "when_to_use": "发文件、买咖啡、省时间、帮个忙。",
+      "when_awkward": "对 explain / suggest / recommend 误用双宾语（绝不能说 explain me this，必须说 explain this to me）。",
+      "example": {
+        "en": "That shortcut saved our team hours of manual checking.",
+        "zh": "那个快捷方式帮我们团队省了好几个小时的手动核对。"
+      }
+    },
+    {
+      "word": "get + sth + across / done",
+      "phonetic": "/ɡet/",
+      "level": 2,
+      "zh": "推动达成结果（口语万能推进谓语）",
+      "tag": "口语推进感 · 达成目标",
+      "en_gloss": "Uses 'get + object + result' to emphasize actually achieving a finish line ('get the point across', 'get the room ready').",
+      "zh_gloss": "老外口语里用 get + 宾语 + 结果状态，自带“搞定、推进到位”的干脆感：get the slides ready / get the message across。",
+      "collocations": [
+        "get it ready",
+        "get the point across",
+        "get things moving"
+      ],
+      "when_to_use": "催进度、推进落地、把观点讲透。",
+      "when_awkward": "在极正式学术论文中过多使用 get（书面可换为 ensure / convey）。",
+      "example": {
+        "en": "A single live diagram gets the core idea across faster than three paragraphs.",
+        "zh": "一张动态图示比三段文字更快把核心意思讲透。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "word",
+      "work-email"
+    ],
+    "SD": [
+      "explain",
+      "cooperate"
+    ],
+    "FW": [
+      "english-subjects",
+      "light-verbs",
+      "linking-predicates",
+      "causative-passive"
+    ],
+    "Others": [
+      "got-it"
+    ],
+    "notes_zh": "四大高频谓语骨架：SVOC 打包结果（keep it simple）、形式宾语（find it helpful to）、双宾语（save us time），以及口语推进（get it ready）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「谓语骨架开关」，看一句话怎么通过 SVOC、形式宾语 it 和双宾语把“动作 + 结果”干脆地焊在一起。",
+    "prompt_en": "Flip between core English predicate frames to pack actions, recipients, and results into crisp sentences.",
+    "scenarios": [
+      {
+        "ru": "职场协作与体验反馈",
+        "ru_zh": "make/keep + obj + adj vs find it + adj + to do",
+        "clause_a_en": "Giving feedback on a new workflow:",
+        "clause_a_zh": "对一套新工作流给反馈：",
+        "switches": [
+          {
+            "word": "make / keep + obj + adj",
+            "zh_word": "keep it simple（保持简洁）",
+            "tag": "SVOC 宾补",
+            "clause_b_en": "Auto-saving drafts keeps the whole editing flow stress-free.",
+            "clause_b_zh": "自动保存草稿让整个编辑流程毫无压力。",
+            "insight_zh": "keeps + 宾语 + 形容词 stress-free，一句话直接交代动作与结果。",
+            "insight_en": "'keeps + object + adjective' welds action and outcome together."
+          },
+          {
+            "word": "find + it + adj + to do",
+            "zh_word": "find it easy to（切身觉得……）",
+            "tag": "形式宾语 it",
+            "clause_b_en": "New teammates find it much easier to jump right in.",
+            "clause_b_zh": "新同事切身觉得上手快多了。",
+            "insight_zh": "find it + 形容词 + to do，比 I think it is easy 更地道自然。",
+            "insight_en": "'find it + adj + to do' expresses firsthand experience smoothly."
+          }
+        ]
+      },
+      {
+        "ru": "省时与高效推进",
+        "ru_zh": "双宾语 vs get + obj + 结果",
+        "clause_a_en": "Wrapping up before a live demo:",
+        "clause_a_zh": "现场演示前的最后准备：",
+        "switches": [
+          {
+            "word": "send / give + sb + sth",
+            "zh_word": "saved us an hour（帮我们省了一小时）",
+            "tag": "双宾语",
+            "clause_b_en": "Your checklist saved us a full hour of last-minute troubleshooting.",
+            "clause_b_zh": "你的检查清单帮我们省了整整一小时的临场排错。",
+            "insight_zh": "saved + us + an hour 双宾语结构，紧凑又地道。",
+            "insight_en": "Double-object 'saved us an hour' flows effortlessly."
+          },
+          {
+            "word": "get + sth + across / done",
+            "zh_word": "get the room ready（把场地准备好）",
+            "tag": "推进到位",
+            "clause_b_en": "Let's get the projector ready five minutes early.",
+            "clause_b_zh": "咱们提前五分钟把投影仪调好吧。",
+            "insight_zh": "get + 宾语 + ready，口语里推进落地的最强句式。",
+            "insight_en": "'get + object + ready' emphasizes reaching the ready state."
+          }
+        ]
+      }
+    ]
+  }
+}

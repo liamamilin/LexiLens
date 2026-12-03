@@ -835,6 +835,20 @@ function renderClustersList(root) {
       </div>
       <h2>${isEn ? `${activeRuInfo.en} (${activeRuInfo.slug})` : `${activeRuInfo.zh} · ${activeRuInfo.en}`}</h2>
       <p class="domain-hero-desc">${isEn ? `Seed anchor: ${activeRuInfo.hint}` : `${activeRuInfo.desc_zh} · 示范线索：${activeRuInfo.hint}`}</p>
+      ${(() => {
+        const ruEntities = grouped.get('RU') || [];
+        if (ruEntities.length === 0) return '';
+        return `
+          <div style="margin:0 0 12px; padding:10px 14px; background:var(--bg); border:1px solid var(--border); border-radius:12px;">
+            <div class="section-sub" style="font-weight:700; margin-bottom:6px;">🌳 ${isEn ? `Core Subjects / Entities in ${activeRuInfo.en} (${ruEntities.length})` : `本域核心 Subject（可讨论对象实体树 · ${ruEntities.length} 个锚点）`}</div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              ${ruEntities
+                .map((ec) => `<button class="colloc-chip" data-open-cluster="${ec.id}"><strong>${ec.macro.word}</strong>${isEn ? '' : ` · ${ec.macro.zh.split('（')[0]}`}</button>`)
+                .join('')}
+            </div>
+          </div>
+        `;
+      })()}
       <div class="domain-jump-row">
         ${catOrder
           .map((catId) => {

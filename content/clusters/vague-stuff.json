@@ -1,0 +1,180 @@
+{
+  "id": "vague-stuff",
+  "category": "Others",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "language",
+    "relationships"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "stuff / a bunch of (vague)",
+    "phonetic": "/stʌf/",
+    "zh": "老外高频模糊指代词（大词 · 日常打包神器）",
+    "en_gloss": "Everyday native umbrella words ('stuff', 'a bunch of', 'or something', 'that kind of thing') used when exact precision would sound stiff.",
+    "zh_gloss": "中国学生常被训练成“必须说出精确名词”，但老外日常聊杂事、打包行李、举例时，每天都在用 stuff / a bunch of / or something / that kind of thing——不用细数清单，聊天瞬间松弛。",
+    "example": {
+      "en": "I have a bunch of errands and laundry stuff to wrap up before noon.",
+      "zh": "中午前我还有一堆杂事和洗衣服之类的活要收尾。"
+    }
+  },
+  "micros": [
+    {
+      "word": "stuff",
+      "phonetic": "/stʌf/",
+      "level": 1,
+      "zh": "东西 / 杂事 / 那类玩意（不可数万能词）",
+      "tag": "永远不可数 · 替代 things",
+      "en_gloss": "Casual uncountable umbrella for belongings, tasks, topics, or material — never add an '-s' ('stuffs' is wrong!).",
+      "zh_gloss": "比 things 更地道松弛，行李、工作杂事、专业领域都能装（my stuff / work stuff / good stuff）。铁律：stuff 永远不可数，绝不加 s！",
+      "collocations": [
+        "grab my stuff",
+        "good stuff",
+        "that kind of stuff"
+      ],
+      "when_to_use": "收拾东西、聊一堆杂事、夸某人专业扎实（She really knows her stuff）。",
+      "when_awkward": "写出 many stuffs（应说 a lot of stuff），或在正式法律/学术报告里用 stuff。",
+      "example": {
+        "en": "Let me grab my stuff and I'll meet you downstairs in two minutes.",
+        "zh": "我拿一下东西，两分钟后楼下见。"
+      }
+    },
+    {
+      "word": "a bunch of",
+      "phonetic": "/ə bʌntʃ əv/",
+      "level": 1,
+      "zh": "一大堆 / 好几个（口语替代 a lot of）",
+      "tag": "可数不可数通吃 · 极地道",
+      "en_gloss": "Natural spoken alternative to 'many' or 'a lot of' for people, tasks, or ideas ('a bunch of friends', 'a bunch of emails').",
+      "zh_gloss": "告别只会说 many / a lot of！老外日常说“好几个朋友”“一堆邮件”最常脱口而出 a bunch of friends / a bunch of emails。",
+      "collocations": [
+        "a bunch of friends",
+        "a bunch of times",
+        "thanks a bunch"
+      ],
+      "when_to_use": "日常聊天里说数量不少的人、事、消息或点子。",
+      "when_awkward": "在正式财务报表或学术论文里写 a bunch of（正式场合改用 numerous / several）。",
+      "example": {
+        "en": "We tried a bunch of layouts before landing on this clean grid.",
+        "zh": "我们试了好几版布局，最后定在了这个干净的网格上。"
+      }
+    },
+    {
+      "word": "or something",
+      "phonetic": "/ɔːr ˈsʌmθɪŋ/",
+      "level": 1,
+      "zh": "什么的 / 或者别的也行（给对方留余地）",
+      "tag": "句尾软化 · 邀请不压迫",
+      "en_gloss": "Tacked onto the end of a suggestion or estimate to keep it open-ended and zero-pressure ('Want to grab ramen or something?').",
+      "zh_gloss": "约人吃饭或给建议时，在句尾轻飘飘加一句 or something，立刻显得随和没压迫感：Want to grab coffee or something?（要不要喝杯咖啡什么的？）",
+      "collocations": [
+        "coffee or something",
+        "ten minutes or something",
+        "something like that"
+      ],
+      "when_to_use": "随口约人、给大概估算，表示“不一定要这个，别的也行”。",
+      "when_awkward": "在明确下达截止时间或严肃确认事实时加 or something。",
+      "example": {
+        "en": "Want to grab tacos or something after the workshop wraps up?",
+        "zh": "工作坊结束后要不要去吃个塔可什么的？"
+      }
+    },
+    {
+      "word": "that kind of thing",
+      "phonetic": "/ðæt kaɪnd əv θɪŋ/",
+      "level": 2,
+      "zh": "那一类的事（替代生硬的 etc.）",
+      "tag": "口语版 etc. · 自然收尾",
+      "en_gloss": "The natural spoken equivalent of 'etc.' after giving one or two concrete examples.",
+      "zh_gloss": "口语里老外很少干巴巴地念 et cetera，举完一两个例子顺口用 that kind of thing / stuff like that 收尾，自然极了。",
+      "collocations": [
+        "that kind of thing",
+        "stuff like that",
+        "and all that"
+      ],
+      "when_to_use": "列举爱好、工作内容、日常琐事时自然收尾。",
+      "when_awkward": "前面还没举具体例子就直接说 that kind of thing（对方会一头雾水）。",
+      "example": {
+        "en": "On weekends I mostly hike, cook, read — that kind of thing.",
+        "zh": "周末我一般就徒步、做饭、看看书，诸如此类吧。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "word",
+      "daily-errands"
+    ],
+    "SD": [
+      "choose",
+      "gather"
+    ],
+    "FW": [
+      "few-little",
+      "quantifiers-distributives"
+    ],
+    "Others": [
+      "native-fillers",
+      "small-talk"
+    ],
+    "notes_zh": "日常聊天不必句句精确到小数点：stuff（不可数）装杂物、a bunch of 替 a lot of、or something 软化邀请、that kind of thing 替代口语里的 etc.。"
+  },
+  "toy": {
+    "type": "context-mixer",
+    "base_intent_zh": "日常模糊打包与松弛收尾",
+    "base_intent_en": "Casual Umbrella & Open-Ended Phrasing",
+    "prompt_zh": "拨动「模糊指代调音台」，听老外怎么用 stuff / a bunch of / or something / that kind of thing 让日常对话瞬间松弛。",
+    "prompt_en": "Switch between everyday vague expressions to hear how native speakers avoid sounding stiff in casual chat.",
+    "meters": [
+      { "id": "warmth", "label_zh": "日常松弛度", "label_en": "Casual Warmth" },
+      { "id": "formality", "label_zh": "信息具体度", "label_en": "Specificity" }
+    ],
+    "channels": [
+      {
+        "word": "stuff",
+        "label_zh": "万能打包 · 杂物/琐事",
+        "label_en": "All-Purpose Umbrella",
+        "meters": { "warmth": 85, "formality": 25 },
+        "prompt_q_en": "Ready to head out to the airport?",
+        "reply_en": "Almost — just throwing my charger and travel stuff into my bag.",
+        "reply_zh": "快了——把充电器和出门杂物塞包里就行。",
+        "tip_zh": "记住 stuff 永远不可数，绝不加 s。",
+        "tip_en": "'stuff' is always uncountable — never 'stuffs'."
+      },
+      {
+        "word": "a bunch of",
+        "label_zh": "口语量化 · 一大堆",
+        "label_en": "Casual Quantity",
+        "meters": { "warmth": 82, "formality": 40 },
+        "prompt_q_en": "Did anyone send feedback on the prototype?",
+        "reply_en": "Yeah, we got a bunch of super helpful notes this morning.",
+        "reply_zh": "嗯，今天早上收到了一大堆特别有用的反馈。",
+        "tip_zh": "a bunch of 在口语里几乎完美替代 a lot of / many。",
+        "tip_en": "'a bunch of' sounds much more conversational than 'many'."
+      },
+      {
+        "word": "or something",
+        "label_zh": "开放邀请 · 零压迫感",
+        "label_en": "Zero-Pressure Invite",
+        "meters": { "warmth": 92, "formality": 30 },
+        "prompt_q_en": "What are you up to after work today?",
+        "reply_en": "Nothing much — want to grab noodles or something nearby?",
+        "reply_zh": "没什么安排——要不要在附近吃碗面什么的？",
+        "tip_zh": "句尾加 or something，让对方觉得拒绝或改主意都很轻松。",
+        "tip_en": "Ending with 'or something' keeps invitations relaxed and open."
+      },
+      {
+        "word": "that kind of thing",
+        "label_zh": "口语省略 · 替 etc.",
+        "label_en": "Spoken Etcetera",
+        "meters": { "warmth": 78, "formality": 50 },
+        "prompt_q_en": "What kind of side projects do you enjoy building?",
+        "reply_en": "Mostly language apps, visual explainers — that kind of thing.",
+        "reply_zh": "主要是语言应用、可视化图解那一类的吧。",
+        "tip_zh": "口语里比念 etc. 自然十倍的优雅收尾。",
+        "tip_en": "'that kind of thing' is the natural spoken version of 'etc.'."
+      }
+    ]
+  }
+}

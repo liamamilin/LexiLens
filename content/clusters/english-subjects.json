@@ -1,0 +1,181 @@
+{
+  "id": "english-subjects",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "language",
+    "mind",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "Subject (who/what acts)",
+    "phonetic": "/ˈsʌbdʒɪkt/",
+    "zh": "英语主语选择（大词 · 人称 vs 无灵主语 vs 形式主语 It）",
+    "en_gloss": "Shows how native English picks sentence subjects — frequently letting events, objects, or dummy 'It' take the subject slot instead of always starting with 'I / We'.",
+    "zh_gloss": "中英文最大分水岭之一：中文习惯“人做主语”（我因为堵车迟到了），地道英语极常用“事件/物品做主语（无灵主语）”或“形式主语 It”，让句子瞬间紧凑地道。",
+    "example": {
+      "en": "Heavy traffic delayed our flight, so it took us three extra hours to arrive.",
+      "zh": "严重堵车耽误了我们的行程，结果多花了三个小时才到。"
+    }
+  },
+  "micros": [
+    {
+      "word": "inanimate subject",
+      "phonetic": "/ɪnˈænɪmət ˈsʌbdʒɪkt/",
+      "level": 2,
+      "zh": "无灵主语（让事件/时间/物品当主语）",
+      "tag": "老外最常用 · 告别句句 I/We",
+      "en_gloss": "Lets a non-human cause (traffic, a glance, the data, the weather) act directly as the grammatical subject.",
+      "zh_gloss": "别总说 I was late because of traffic，直接让原因当主语：Traffic kept me late / The data shows / A quick glance told me everything。",
+      "collocations": [
+        "traffic delayed us",
+        "the notice says",
+        "the data suggests"
+      ],
+      "when_to_use": "汇报数据、解释迟到原因、转述牌子或邮件内容时，让事物本身做主语最地道。",
+      "when_awkward": "把简单日常个人感受硬拗成夸张无灵主语（日常说 I'm tired 比 Fatigue conquered me 自然得多）。",
+      "example": {
+        "en": "A quick look at the dashboard revealed where the bottleneck was.",
+        "zh": "扫一眼仪表盘就立刻看出了瓶颈在哪。"
+      }
+    },
+    {
+      "word": "dummy It (It takes / It seems)",
+      "phonetic": "/ɪt/",
+      "level": 1,
+      "zh": "形式主语 It（先稳住句首，再放真正主语）",
+      "tag": "头轻脚重 · 英语黄金节奏",
+      "en_gloss": "Uses 'It' as a placeholder subject so heavy actions or clauses can land smoothly at the end of the sentence.",
+      "zh_gloss": "英语讨厌“头重脚轻”，所以常用 It 占住主语位，把真正的动作留到后面：It takes 20 minutes to walk there / It makes sense to start small。",
+      "collocations": [
+        "it takes time to",
+        "it makes sense to",
+        "it seems that"
+      ],
+      "when_to_use": "说耗时（It takes...）、天气/距离、以及评价做某事怎么样（It helps to...）。",
+      "when_awkward": "说“我花了两小时”错说成 I took two hours to finish（应说 It took me two hours，或 I spent two hours）。",
+      "example": {
+        "en": "It takes about fifteen minutes to walk from the station to the studio.",
+        "zh": "从车站走到工作室大概要十五分钟。"
+      }
+    },
+    {
+      "word": "There is / There's",
+      "phonetic": "/ðeər ɪz/",
+      "level": 1,
+      "zh": "存在主语（引出新出现的对象/现象）",
+      "tag": "引入新信息 · 区别于 have",
+      "en_gloss": "Introduces something new into the conversation rather than claiming ownership with 'have'.",
+      "zh_gloss": "表达“某处有某物 / 存在某个问题”一律用 There is/are，绝不用 have（不要说 Here has a cafe 或 Our team has a bug）。",
+      "collocations": [
+        "there's a catch",
+        "there's no need to",
+        "there seems to be"
+      ],
+      "when_to_use": "指出空间里有什么、方案里有什么隐患（There's a small catch）。",
+      "when_awkward": "受中文“这里有”影响直译成 Here has... 或 Today has a meeting。",
+      "example": {
+        "en": "There's a quiet bakery right across from the library.",
+        "zh": "图书馆正对面有一家很安静的面包店。"
+      }
+    },
+    {
+      "word": "gerund subject (-ing)",
+      "phonetic": "/ˈdʒerənd/",
+      "level": 2,
+      "zh": "动名词做主语（把一整件事打包当主语）",
+      "tag": "动作名词化 · 单数谓语",
+      "en_gloss": "Turns an action or habit into a single topic-subject (e.g., 'Walking every morning clears my head').",
+      "zh_gloss": "想把“做某件事”当成讨论对象放在句首，动词必须加 -ing 变成动名词，且谓语用单数：Learning in context sticks much longer。",
+      "collocations": [
+        "getting enough sleep",
+        "working from home",
+        "saying no"
+      ],
+      "when_to_use": "讨论习惯、方法或某件事带来的结果。",
+      "when_awkward": "直接把动词原形放句首当主语（不要说 Walk every day is healthy，必须说 Walking）。",
+      "example": {
+        "en": "Reading aloud for five minutes really sharpens your ear.",
+        "zh": "每天大声朗读五分钟真的能把耳朵练敏锐。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "word",
+      "thought"
+    ],
+    "SD": [
+      "explain"
+    ],
+    "FW": [
+      "city-there",
+      "doing-vs-to-do",
+      "predicate-patterns"
+    ],
+    "Others": [
+      "discourse-flow"
+    ],
+    "notes_zh": "别句句都用 I/We 开头：试试让原因做无灵主语（Traffic delayed us）、用 It 稳住句首（It takes...），或用 -ing 把动作打包成主语。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「英语主语开关」，看同一件事从“人做主语”切到“无灵主语 / 形式主语 It / 动名词主语”后，句子怎么瞬间变地道。",
+    "prompt_en": "Flip the Subject switch to see how native English shifts from 'I/We' to inanimate subjects, dummy 'It', and '-ing' subjects.",
+    "scenarios": [
+      {
+        "ru": "解释迟到与耗时",
+        "ru_zh": "无灵主语 vs 形式主语 It",
+        "clause_a_en": "Explaining why the team arrived late:",
+        "clause_a_zh": "向同事解释团队为什么晚到了：",
+        "switches": [
+          {
+            "word": "inanimate subject",
+            "zh_word": "无灵主语（Traffic delayed us）",
+            "tag": "事物当主语",
+            "clause_b_en": "A stalled train delayed our entire commute by forty minutes.",
+            "clause_b_zh": "一班抛锚的列车把我们整趟通勤耽误了四十分钟。",
+            "insight_zh": "直接让「抛锚的列车」当主语，比 We were late because a train stalled 简洁有力得多。",
+            "insight_en": "Letting 'A stalled train' act as subject sounds crisp and natural."
+          },
+          {
+            "word": "dummy It (It takes / It seems)",
+            "zh_word": "形式主语 It（It took us...）",
+            "tag": "头轻脚重",
+            "clause_b_en": "It took us nearly an hour just to cross the bridge.",
+            "clause_b_zh": "光过那座桥就花了我们将近一个小时。",
+            "insight_zh": "说耗时优先用 It took + 人 + 时间 + to do，别说 I took an hour。",
+            "insight_en": "'It took us...' keeps the sentence balanced and idiomatic."
+          }
+        ]
+      },
+      {
+        "ru": "引入问题与讨论习惯",
+        "ru_zh": "存在句 There is vs 动名词主语",
+        "clause_a_en": "Sharing a design observation:",
+        "clause_a_zh": "分享一条设计观察：",
+        "switches": [
+          {
+            "word": "There is / There's",
+            "zh_word": "There's（指出存在的问题）",
+            "tag": "引入新对象",
+            "clause_b_en": "There's a subtle contrast issue on dark screens.",
+            "clause_b_zh": "深色屏幕上存在一个细微的对比度问题。",
+            "insight_zh": "指出“存在某问题”用 There's，绝不用 It has 或 Here has。",
+            "insight_en": "'There's' introduces a new issue cleanly without misusing 'have'."
+          },
+          {
+            "word": "gerund subject (-ing)",
+            "zh_word": "动名词主语（Testing early...）",
+            "tag": "动作打包",
+            "clause_b_en": "Testing on a real phone catches bugs twice as fast.",
+            "clause_b_zh": "在真机上测试抓出 bug 的速度快一倍。",
+            "insight_zh": "用 Testing 把一整件事打包做主语，谓语动词 catches 用单数。",
+            "insight_en": "A gerund subject packs an entire habit into a clean singular subject."
+          }
+        ]
+      }
+    ]
+  }
+}

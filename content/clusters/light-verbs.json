@@ -1,0 +1,181 @@
+{
+  "id": "light-verbs",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "language",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "take / have / give (light verbs)",
+    "phonetic": "/teɪk/ /hæv/ /ɡɪv/",
+    "zh": "轻动词谓语（大词 · 老外口语最爱打包动作）",
+    "en_gloss": "Pairs everyday light verbs (have, take, give, make) with nouns ('have a chat', 'take a look', 'give it a shot') for relaxed, natural predicates.",
+    "zh_gloss": "老外日常说话的超级秘诀：不爱生硬地说 Let's converse / Please inspect it，而是用轻动词打包成「have a chat / take a look / give it a try」，语气立刻松弛地道十倍。",
+    "example": {
+      "en": "Let's take a quick break, grab a coffee, and give the draft another look.",
+      "zh": "咱们稍微歇会儿，买杯咖啡，再把初稿看一遍。"
+    }
+  },
+  "micros": [
+    {
+      "word": "take a + noun",
+      "phonetic": "/teɪk ə/",
+      "level": 1,
+      "zh": "顺手做一下（看一眼/歇会儿/拍张照）",
+      "tag": "干脆利落 · 主动动作",
+      "en_gloss": "Frames a bounded, deliberate action lightly: take a look, take a break, take a seat, take a walk.",
+      "zh_gloss": "把一个完整但轻松的小动作打包：take a look（看一眼）、take a break（歇会儿）、take a deep breath（深吸一口气）。",
+      "collocations": [
+        "take a look",
+        "take a break",
+        "take a seat"
+      ],
+      "when_to_use": "邀请别人看一眼文档、坐下、喘口气或顺手记笔记（take notes）。",
+      "when_awkward": "把“洗澡/聊天”错搭成 take a chat（聊天多用 have a chat；洗澡美式常用 take a shower，英式常用 have a shower）。",
+      "example": {
+        "en": "Could you take a quick look at these numbers before I send them?",
+        "zh": "我发出去之前，你能帮我扫一眼这些数字吗？"
+      }
+    },
+    {
+      "word": "have a + noun",
+      "phonetic": "/hæv ə/",
+      "level": 1,
+      "zh": "享受/经历一下（聊聊/喝一杯/想想）",
+      "tag": "体验感 · 轻松互动",
+      "en_gloss": "Highlights enjoying an experience or casual social interaction: have a chat, have a bite, have a feeling.",
+      "zh_gloss": "自带轻松享受或社交体验感：have a chat（聊两句）、have a bite（吃点东西）、have a good time（玩开心）。",
+      "collocations": [
+        "have a chat",
+        "have a bite",
+        "have a feeling"
+      ],
+      "when_to_use": "约人简单聊两句、吃口简餐，或表达隐约感觉（I have a feeling that...）。",
+      "when_awkward": "在正式书面通知里堆砌过多口语 have a...。",
+      "example": {
+        "en": "Let's have a quick chat after lunch about next week's demo.",
+        "zh": "午饭后咱们简单聊两句下周演示的事。"
+      }
+    },
+    {
+      "word": "give + obj + a try",
+      "phonetic": "/ɡɪv ... ə traɪ/",
+      "level": 2,
+      "zh": "试一把 / 给个机会 / 打个电话",
+      "tag": "鼓励尝试 · 极具口语温度",
+      "en_gloss": "Sounds much warmer and more encouraging than bare verbs: give it a shot, give me a call, give him a hand.",
+      "zh_gloss": "比单用动词温柔又有鼓励感：give it a try / shot（试一把）、give me a ring（给我打个电话）、give someone a hand（搭把手）。",
+      "collocations": [
+        "give it a shot",
+        "give me a hand",
+        "give you a call"
+      ],
+      "when_to_use": "鼓励朋友试试新工具、请人帮忙或说回头打电话。",
+      "when_awkward": "错说成 give a look to it（地道说法是 give it a look 或 take a look at it）。",
+      "example": {
+        "en": "I've never baked sourdough before, but I'm ready to give it a shot.",
+        "zh": "我以前没烤过酸面包，不过打算试一把。"
+      }
+    },
+    {
+      "word": "make sense / make sure",
+      "phonetic": "/meɪk sens/",
+      "level": 1,
+      "zh": "讲得通 / 务必确认（高频谓语块）",
+      "tag": "职场日常双核 · 不可替换",
+      "en_gloss": "Two of the highest-frequency native predicates: 'make sense' (be logical) and 'make sure' (verify/ensure).",
+      "zh_gloss": "老外每天必说十遍的两个黄金谓语：make sense（有道理/讲得通）、make sure（确认/确保）——比 be logical / ensure 自然太多。",
+      "collocations": [
+        "makes total sense",
+        "make sure to",
+        "make a difference"
+      ],
+      "when_to_use": "赞同对方逻辑（That makes sense!）或提醒别人锁门/存盘（Make sure you save it）。",
+      "when_awkward": "把“这很有道理”生硬直译成 This has very reason。",
+      "example": {
+        "en": "That makes total sense — I'll make sure the link is updated tonight.",
+        "zh": "完全讲得通——我今晚一定确认把链接更新好。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "word",
+      "meeting"
+    ],
+    "SD": [
+      "look"
+    ],
+    "FW": [
+      "make-do",
+      "predicate-patterns",
+      "linking-predicates"
+    ],
+    "Others": [
+      "small-talk"
+    ],
+    "notes_zh": "轻动词（take / have / give / make）+ 名词，是把生硬书面动词变成地道母语谓语的最快捷径。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「轻动词谓语开关」，感受老外如何用 take / have / give / make 把普通动作说得松弛又自然。",
+    "prompt_en": "Flip between native light-verb predicates to hear how 'take', 'have', 'give', and 'make' soften everyday English.",
+    "scenarios": [
+      {
+        "ru": "办公室协作与邀请",
+        "ru_zh": "take a look vs have a chat",
+        "clause_a_en": "Catching a teammate in the hallway:",
+        "clause_a_zh": "在走廊遇到同事：",
+        "switches": [
+          {
+            "word": "take a + noun",
+            "zh_word": "take a quick look（扫一眼）",
+            "tag": "干脆动作",
+            "clause_b_en": "Hey, do you have a minute to take a quick look at this chart?",
+            "clause_b_zh": "嘿，你有一分钟帮我扫一眼这张图吗？",
+            "insight_zh": "take a quick look 比 inspect / examine 亲切自然得多。",
+            "insight_en": "'take a quick look' feels light and low-pressure."
+          },
+          {
+            "word": "have a + noun",
+            "zh_word": "have a quick chat（简单聊两句）",
+            "tag": "轻松交流",
+            "clause_b_en": "Let's grab tea and have a quick chat about the timeline.",
+            "clause_b_zh": "咱们端杯茶，轻松聊两句时间线吧。",
+            "insight_zh": "have a chat 自带松弛感，不会让人觉得要开正式严肃会议。",
+            "insight_en": "'have a chat' keeps the conversation casual and warm."
+          }
+        ]
+      },
+      {
+        "ru": "尝试新方案与收尾确认",
+        "ru_zh": "give it a shot vs make sense / make sure",
+        "clause_a_en": "Wrapping up a product brainstorm:",
+        "clause_a_zh": "结束一场产品头脑风暴：",
+        "switches": [
+          {
+            "word": "give + obj + a try",
+            "zh_word": "give it a shot（试一把）",
+            "tag": "鼓励尝试",
+            "clause_b_en": "The dark theme idea is fun — let's give it a shot this sprint.",
+            "clause_b_zh": "暗黑模式这个点子挺有意思——这轮迭代咱们试一把吧。",
+            "insight_zh": "give it a shot 比 try it 更有热情和行动力。",
+            "insight_en": "'give it a shot' adds upbeat encouragement."
+          },
+          {
+            "word": "make sense / make sure",
+            "zh_word": "makes sense + make sure（讲得通+务必确认）",
+            "tag": "高频双核",
+            "clause_b_en": "That makes sense — I'll make sure the contrast passes accessibility.",
+            "clause_b_zh": "很有道理——我会确保对比度通过无障碍检查。",
+            "insight_zh": "make sense 接住对方逻辑，make sure 给出靠谱承诺。",
+            "insight_en": "'makes sense' + 'make sure' is a classic native work combo."
+          }
+        ]
+      }
+    ]
+  }
+}

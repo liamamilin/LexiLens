@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 300,
+  "total_clusters": 306,
   "total_rus": 25,
   "total_series": 11,
   "total_irregular_verbs": 120,
@@ -1932,6 +1932,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "english-subjects",
+      "file": "english-subjects.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "Subject (who/what acts)",
+      "toy": "logic-switch"
+    },
+    {
       "id": "env-prep",
       "file": "env-prep.json",
       "category": "FW",
@@ -2094,6 +2103,24 @@
       "toy": "logic-switch"
     },
     {
+      "id": "light-verbs",
+      "file": "light-verbs.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "take / have / give (light verbs)",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "linking-predicates",
+      "file": "linking-predicates.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "sound / turn / end up (linking)",
+      "toy": "logic-switch"
+    },
+    {
       "id": "med-time",
       "file": "med-time.json",
       "category": "FW",
@@ -2163,6 +2190,15 @@
       "ru": "cross-ru",
       "status": "evergreen",
       "macro": "on time / in time",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "predicate-patterns",
+      "file": "predicate-patterns.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "Predicate (SVO / SVOC)",
       "toy": "logic-switch"
     },
     {
@@ -2544,6 +2580,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "native-fillers",
+      "file": "native-fillers.json",
+      "category": "Others",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "I mean / kind of (fillers)",
+      "toy": "context-mixer"
+    },
+    {
       "id": "no-worries",
       "file": "no-worries.json",
       "category": "Others",
@@ -2667,6 +2712,15 @@
       "ru": "climate",
       "status": "evergreen",
       "macro": "bad weather",
+      "toy": "context-mixer"
+    },
+    {
+      "id": "vague-stuff",
+      "file": "vague-stuff.json",
+      "category": "Others",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "stuff / a bunch of (vague)",
       "toy": "context-mixer"
     },
     {
