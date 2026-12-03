@@ -1,3 +1,5 @@
+import { speakEnglish } from '../utils.js';
+
 export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
   const toy = cluster.toy;
   const scenarios = toy.scenarios || [];
@@ -34,6 +36,7 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
     const angle = Math.max(-16, Math.min(16, (rawTilt / 100) * 18));
     const isStandalone = sc.clause_a_en.trim().endsWith(':');
     const joiner = sc.join !== undefined ? sc.join : cluster.id === 'but' ? ', ' : ' ';
+    const fullSentenceEn = isStandalone ? sw.clause_b_en : `${sc.clause_a_en}${joiner}${sw.word} ${sw.clause_b_en}`;
 
     const highlightHinge = (sentence, word) => {
       const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -53,9 +56,13 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
            </p>`
       : isStandalone
       ? `<p class="zoom-sentence-zh" style="margin:0 0 8px;">${isEnOnly ? sc.clause_a_en : sc.clause_a_zh}</p>
-         <p class="scale-sentence">${highlightHinge(sw.clause_b_en, sw.word)}</p>`
+         <p class="scale-sentence">
+           ${highlightHinge(sw.clause_b_en, sw.word)}
+           <button class="speak-btn" data-logic-speak="${fullSentenceEn.replace(/"/g, '&quot;')}" title="${isEnOnly ? 'Speak sentence' : '朗读整句'}" style="margin-left:6px;">🔊</button>
+         </p>`
       : `<p class="scale-sentence">
            <span>${sc.clause_a_en}${joiner}</span><span class="scale-hinge">${sw.word}</span> <span>${sw.clause_b_en}</span>
+           <button class="speak-btn" data-logic-speak="${fullSentenceEn.replace(/"/g, '&quot;')}" title="${isEnOnly ? 'Speak sentence' : '朗读整句'}" style="margin-left:6px;">🔊</button>
          </p>`;
 
     container.innerHTML = `
@@ -87,7 +94,7 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
           testMode
             ? `<div class="blind-banner" style="background:var(--fw-bg); border-color:var(--fw); margin-bottom:14px;">
                  <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
-                   <strong>${isEnOnly ? 'Predict which switch completes this logic:' : '🎯 先根据逻辑关系盲选一个开关，再看天平校准：'}</strong>
+                   <strong>${isEnOnly ? `Predict (${targetPos + 1}/${sc.switches.length}) — pick the matching switch:` : `🎯 15 秒盲选（${targetPos + 1}/${sc.switches.length}）：先判断逻辑关系，再看天平校准`}</strong>
                    <div style="display:flex; gap:6px; flex-wrap:wrap;">
                      ${testMissCount > 0 && !showFull ? `<button class="btn-ghost" id="reveal-logic-btn">${isEnOnly ? 'Reveal' : '揭晓答案'}</button>` : ''}
                      <button class="btn-ghost" id="next-logic-test-btn">${isEnOnly ? 'Next prompt' : '换一题'}</button>
@@ -157,6 +164,10 @@ export function renderLogicSwitch(container, cluster, langMode, opts = {}) {
         }
       </div>
     `;
+
+    container.querySelectorAll('[data-logic-speak]').forEach((btn) => {
+      btn.addEventListener('click', () => speakEnglish(btn.dataset.logicSpeak, btn));
+    });
 
     container.querySelector('#toggle-logic-test-btn')?.addEventListener('click', () => {
       testMode = !testMode;

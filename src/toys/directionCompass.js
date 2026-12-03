@@ -1,3 +1,5 @@
+import { speakEnglish } from '../utils.js';
+
 export function renderDirectionCompass(container, cluster, langMode, opts = {}) {
   const toy = cluster.toy;
   const points = toy.points || [];
@@ -56,7 +58,6 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
 
     if (blindMode) {
       const target = points[getTargetIdx()];
-      const current = points[activeIdx];
       const blankSentence = toy.template_en.replace('{verb}', '<mark>____</mark>');
       const targetZh = toy.template_zh.replace('{zh_verb}', `<strong>${target.zh_verb}</strong>`);
 
@@ -88,11 +89,15 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
           blindFeedback
             ? `<div class="challenge-feedback ${blindFeedback.ok ? 'ok' : 'miss'}" style="margin-top:12px;">
                  ${blindFeedback.text}
-                 ${blindRevealed ? `<div style="margin-top:6px; color:var(--ink); font-weight:500;">${toy.template_en.replace('{verb}', `<mark>${target.past || target.word}</mark>`)}</div>` : ''}
+                 ${blindRevealed ? `<div style="margin-top:6px; color:var(--ink); font-weight:500;">${toy.template_en.replace('{verb}', `<mark>${target.past || target.word}</mark>`)} <button class="speak-btn" data-compass-speak="${toy.template_en.replace('{verb}', target.past || target.word).replace(/"/g, '&quot;')}" style="margin-left:4px;">🔊</button></div>` : ''}
                </div>`
             : `<div class="section-sub" style="margin-top:12px;">${isEnOnly ? 'Drag the puck to the ? dot matching the prompt, then click Lock In.' : '把圆点拖到符合该语气的「?」位置上，点击锁定检验直觉。'}</div>`
         }
       `;
+
+      readout.querySelectorAll('[data-compass-speak]').forEach((btn) => {
+        btn.addEventListener('click', () => speakEnglish(btn.dataset.compassSpeak, btn));
+      });
 
       readout.querySelector('#lock-blind-btn')?.addEventListener('click', () => {
         const targetIdx = getTargetIdx();
@@ -166,24 +171,34 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
 
     const p = points[activeIdx];
     const sentenceEn = toy.template_en.replace('{verb}', `<mark>${p.past || p.word}</mark>`);
+    const rawSentenceEn = toy.template_en.replace('{verb}', p.past || p.word);
     const sentenceZh = toy.template_zh.replace('{zh_verb}', `<strong>${p.zh_verb}</strong>`);
 
     readout.innerHTML = `
       <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px;">
-        <span class="zoom-word" style="margin:0;">${p.word}</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span class="zoom-word" style="margin:0;">${p.word}</span>
+          <button class="speak-btn" data-compass-speak="${p.word.replace(/"/g, '&quot;')}" title="${isEnOnly ? 'Speak word' : '朗读单词'}">🔊</button>
+        </div>
         <span class="badge ${p.tier === 'macro' ? 'badge-macro' : 'badge-SD'}">
           ${p.tier === 'macro' ? (isEnOnly ? 'Macro Origin' : '原点大词') : (isEnOnly ? 'Micro Direction' : '精准小词')}
         </span>
       </div>
-      <p class="zoom-sentence-en" style="margin-top:12px;">${sentenceEn}</p>
+      <p class="zoom-sentence-en" style="margin-top:12px;">
+        ${sentenceEn}
+        <button class="speak-btn" data-compass-speak="${rawSentenceEn.replace(/"/g, '&quot;')}" title="${isEnOnly ? 'Speak sentence' : '朗读例句'}" style="margin-left:6px;">🔊</button>
+      </p>
       ${isEnOnly ? '' : `<p class="zoom-sentence-zh">${sentenceZh}</p>`}
       <div class="zoom-insight" style="border-left-color: var(--sd);">
         ${isEnOnly ? p.note_en : p.note_zh}
       </div>
       <div class="section-sub" style="margin-top:12px;">
-        ${isEnOnly ? 'Tip: Drag anywhere on the pad or click any word dot.' : '提示：在左侧平面任意拖动，或直接点击词点，感受位置与语气的对应关系。'}
+        ${isEnOnly ? 'Tip: Drag anywhere on the pad, click dots, or press ←/→.' : '提示：在左侧平面任意拖动、点击词点，或按 ←/→ 方向键切换。'}
       </div>
     `;
+    readout.querySelectorAll('[data-compass-speak]').forEach((btn) => {
+      btn.addEventListener('click', () => speakEnglish(btn.dataset.compassSpeak, btn));
+    });
   }
 
   function updateVisuals(triggerSpeak = false) {

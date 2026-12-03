@@ -1,3 +1,5 @@
+import { speakEnglish } from '../utils.js';
+
 export function renderContextMixer(container, cluster, langMode, opts = {}) {
   const toy = cluster.toy;
   const channels = toy.channels || [];
@@ -69,7 +71,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
     return reply.replace(re, '<mark>$1</mark>');
   }
 
-  function render() {
+  function updateConsole() {
     const targetPos = testTargetIdx % Math.max(1, channels.length);
     const targetCh = channels[targetPos] || channels[0];
     const isCorrect = testMode && testPickedIdx !== null && testPickedIdx === targetPos;
@@ -105,6 +107,72 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
       missDiagEn = hintsEn.length ? ` (${hintsEn.join(', ')})` : '';
     }
 
+    container.querySelectorAll('.channel-btn').forEach((btn) => {
+      const idx = Number(btn.dataset.ch);
+      btn.classList.toggle('active', testMode ? testPickedIdx === idx : idx === activeIdx);
+    });
+
+    const valAEl = container.querySelector('#mixer-val-a');
+    const valBEl = container.querySelector('#mixer-val-b');
+    if (valAEl) valAEl.textContent = `${valA}%`;
+    if (valBEl) valBEl.textContent = `${valB}%`;
+
+    const sA = container.querySelector('#mixer-slider-a');
+    const sB = container.querySelector('#mixer-slider-b');
+    if (sA && Number(sA.value) !== valA) sA.value = String(valA);
+    if (sB && Number(sB.value) !== valB) sB.value = String(valB);
+
+    const outEl = container.querySelector('#mixer-output-slot');
+    if (!outEl) return;
+    const shownCh = testMode ? targetCh : ch;
+    outEl.innerHTML = `
+      <div class="dialogue-box">
+        ${shownCh.prompt_q_en ? `<p class="dialogue-q">${shownCh.prompt_q_en}</p>` : ''}
+        <p class="dialogue-a">
+          ${highlightReply(shownCh.reply_en, shownCh.word, showMasked)}
+          ${!showMasked ? `<button class="speak-btn" data-mixer-speak="${shownCh.reply_en.replace(/"/g, '&quot;')}" title="${isEnOnly ? 'Speak reply' : '朗读表达'}" style="margin-left:6px;">🔊</button>` : ''}
+        </p>
+        ${isEnOnly || showMasked ? '' : `<p class="zoom-sentence-zh" style="margin:0;">${shownCh.reply_zh}</p>`}
+      </div>
+
+      ${
+        testMode
+          ? testPickedIdx !== null || testRevealed
+            ? `<div class="challenge-feedback ${isCorrect ? 'ok' : 'miss'}">
+                 ${
+                   isCorrect
+                     ? isEnOnly
+                       ? `Spot on! "${targetCh.word}" (${targetCh.label_en || ''}) — ${targetTipEn}`
+                       : `✓ 拿捏到位！「${targetCh.word}」正是「${targetCh.label_zh || ''}」的理想说法——${targetTipZh}`
+                     : testRevealed
+                     ? isEnOnly
+                       ? `Answer: "${targetCh.word}" (${targetCh.label_en || ''}) — ${targetTipEn}`
+                       : `校准答案：「${targetCh.word}」（${targetCh.label_zh || ''}）——${targetTipZh}`
+                     : isEnOnly
+                     ? `Not quite — "${ch.word}" fits "${ch.label_en || ''}"${missDiagEn}. Try another channel!`
+                     : `再调一格：你选的「${ch.word}」偏「${ch.label_zh || ''}」${missDiagZh}，换一个频道再试！`
+                 }
+               </div>`
+            : `<div class="section-sub">${isEnOnly ? 'Pick a channel above to match the target meters and reply.' : '观察上方双仪表盘和对话语境，点击最匹配的表达频道。'}</div>`
+          : (isEnOnly ? tipEn : tipZh)
+          ? `<div class="zoom-insight" style="border-left-color: var(--others);">${isEnOnly ? tipEn : tipZh}</div>`
+          : ''
+      }
+    `;
+    outEl.querySelectorAll('[data-mixer-speak]').forEach((btn) => {
+      btn.addEventListener('click', () => speakEnglish(btn.dataset.mixerSpeak, btn));
+    });
+  }
+
+  function render() {
+    const targetPos = testTargetIdx % Math.max(1, channels.length);
+    const targetCh = channels[targetPos] || channels[0];
+    const isCorrect = testMode && testPickedIdx !== null && testPickedIdx === targetPos;
+    const showFull = !testMode || isCorrect || testRevealed;
+    const targetMeters = getMeterVals(targetCh);
+    const valA = testMode ? targetMeters.a : dialA;
+    const valB = testMode ? targetMeters.b : dialB;
+
     container.innerHTML = `
       <div class="toy-panel-head">
         <h3 class="toy-panel-title">${isEnOnly ? 'Context Mixer · Tone & Register' : '语境调音台 · 拖动双滑块或切频道听语气换挡'}</h3>
@@ -121,7 +189,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
         testMode
           ? `<div class="blind-banner" style="background:var(--others-bg); border-color:var(--others);">
                <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
-                 <strong>${isEnOnly ? `Match the tone: ${targetCh.label_en || ''}` : `🎯 目标场合：「${targetCh.label_zh || ''}」——观察下方仪表盘，选出最贴合的表达：`}</strong>
+                 <strong>${isEnOnly ? `Tone Check (${targetPos + 1}/${channels.length}) — match: ${targetCh.label_en || ''}` : `🎯 语境盲选（${targetPos + 1}/${channels.length}）· 目标场合：「${targetCh.label_zh || ''}」`}</strong>
                  <div style="display:flex; gap:6px; flex-wrap:wrap;">
                    ${testMissCount > 0 && !showFull ? `<button class="btn-ghost" id="reveal-mixer-btn">${isEnOnly ? 'Reveal' : '揭晓答案'}</button>` : ''}
                    <button class="btn-ghost" id="next-mixer-test-btn">${isEnOnly ? 'Next tone' : '换一题'}</button>
@@ -150,7 +218,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
           <div>
             <div class="meter-label">
               <span>${isEnOnly ? meterPair.a_en : meterPair.a_zh}${!testMode ? (isEnOnly ? ' (drag)' : '（可拖动调音）') : ''}</span>
-              <span>${valA}%</span>
+              <span id="mixer-val-a">${valA}%</span>
             </div>
             ${
               !testMode
@@ -161,7 +229,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
           <div>
             <div class="meter-label">
               <span>${isEnOnly ? meterPair.b_en : meterPair.b_zh}${!testMode ? (isEnOnly ? ' (drag)' : '（可拖动调音）') : ''}</span>
-              <span>${valB}%</span>
+              <span id="mixer-val-b">${valB}%</span>
             </div>
             ${
               !testMode
@@ -171,35 +239,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
           </div>
         </div>
 
-        <div class="dialogue-box">
-          ${(testMode ? targetCh : ch).prompt_q_en ? `<p class="dialogue-q">${(testMode ? targetCh : ch).prompt_q_en}</p>` : ''}
-          <p class="dialogue-a">${highlightReply((testMode ? targetCh : ch).reply_en, (testMode ? targetCh : ch).word, showMasked)}</p>
-          ${isEnOnly || showMasked ? '' : `<p class="zoom-sentence-zh" style="margin:0;">${(testMode ? targetCh : ch).reply_zh}</p>`}
-        </div>
-
-        ${
-          testMode
-            ? testPickedIdx !== null || testRevealed
-              ? `<div class="challenge-feedback ${isCorrect ? 'ok' : 'miss'}">
-                   ${
-                     isCorrect
-                       ? isEnOnly
-                         ? `Spot on! "${targetCh.word}" (${targetCh.label_en || ''}) — ${targetTipEn}`
-                         : `✓ 拿捏到位！「${targetCh.word}」正是「${targetCh.label_zh || ''}」的理想说法——${targetTipZh}`
-                       : testRevealed
-                       ? isEnOnly
-                         ? `Answer: "${targetCh.word}" (${targetCh.label_en || ''}) — ${targetTipEn}`
-                         : `校准答案：「${targetCh.word}」（${targetCh.label_zh || ''}）——${targetTipZh}`
-                       : isEnOnly
-                       ? `Not quite — "${ch.word}" fits "${ch.label_en || ''}"${missDiagEn}. Try another channel!`
-                       : `再调一格：你选的「${ch.word}」偏「${ch.label_zh || ''}」${missDiagZh}，换一个频道再试！`
-                   }
-                 </div>`
-              : `<div class="section-sub">${isEnOnly ? 'Pick a channel above to match the target meters and reply.' : '观察上方双仪表盘和对话语境，点击最匹配的表达频道。'}</div>`
-            : (isEnOnly ? tipEn : tipZh)
-            ? `<div class="zoom-insight" style="border-left-color: var(--others);">${isEnOnly ? tipEn : tipZh}</div>`
-            : ''
-        }
+        <div id="mixer-output-slot"></div>
       </div>
     `;
 
@@ -232,7 +272,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
         onExplore();
         onWord(channels[activeIdx].word);
       }
-      render();
+      updateConsole();
     });
 
     container.querySelector('#mixer-slider-b')?.addEventListener('input', (e) => {
@@ -243,7 +283,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
         onExplore();
         onWord(channels[activeIdx].word);
       }
-      render();
+      updateConsole();
     });
 
     container.querySelectorAll('.channel-btn').forEach((btn) => {
@@ -259,6 +299,7 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
             testMissCount += 1;
             onMiss();
           }
+          render();
         } else {
           activeIdx = idx;
           const mv = getMeterVals(channels[idx]);
@@ -266,10 +307,12 @@ export function renderContextMixer(container, cluster, langMode, opts = {}) {
           dialB = mv.b;
           onExplore();
           onWord(channels[idx].reply_en);
+          updateConsole();
         }
-        render();
       });
     });
+
+    updateConsole();
   }
 
   render();

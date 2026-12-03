@@ -1,3 +1,5 @@
+import { speakEnglish } from '../utils.js';
+
 export function renderZoomLens(container, cluster, langMode, opts = {}) {
   const toy = cluster.toy;
   const steps = toy.steps || [];
@@ -19,7 +21,7 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
     return sentence.replace(re, '<mark>$1</mark>');
   }
 
-  function render() {
+  function renderStageAndChallenge() {
     const step = steps[activeIdx];
     const scale = 0.84 + activeIdx * 0.1;
     const ringColor =
@@ -29,17 +31,9 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
         ? '#059669'
         : '#2563eb';
 
-    const challenge = toy.challenges && toy.challenges[challengeIdx];
-    const targetStep = challenge ? steps.find((s) => s.level === challenge.target_level) : null;
-
-    container.innerHTML = `
-      <div class="toy-panel-head">
-        <h3 class="toy-panel-title">${isEnOnly ? 'Zoom Lens · Macro ↔ Micro' : '语义缩放镜 · 玩懂大词 ↔ 小词'}</h3>
-        <span class="badge badge-RU">${isEnOnly ? '2-min interactive toy' : '2 分钟交互原型'}</span>
-      </div>
-      <p class="toy-prompt">${isEnOnly ? toy.prompt_en : toy.prompt_zh}</p>
-
-      <div class="zoom-stage">
+    const stageEl = container.querySelector('#zoom-stage');
+    if (stageEl) {
+      stageEl.innerHTML = `
         <div class="lens-visual">
           <div class="lens-ring" style="transform: scale(${scale}); border-color: ${ringColor};">
             <span class="lens-zoom-label" style="color: ${ringColor};">${step.zoom}</span>
@@ -47,44 +41,44 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
           </div>
         </div>
         <div>
-          <div class="zoom-word">${step.word}</div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <div class="zoom-word">${step.word}</div>
+            <button class="speak-btn" data-toy-speak="${step.word.replace(/"/g, '&quot;')}" title="${isEnOnly ? 'Speak word' : '朗读单词'}">🔊</button>
+          </div>
           <div class="section-sub">${isEnOnly ? step.scene_en : `${step.zh} · 适用：${step.scene_zh}`}</div>
-          <p class="zoom-sentence-en">${highlightWord(step.sentence_en, step.word)}</p>
+          <p class="zoom-sentence-en">
+            ${highlightWord(step.sentence_en, step.word)}
+            <button class="speak-btn" data-toy-speak="${step.sentence_en.replace(/"/g, '&quot;')}" title="${isEnOnly ? 'Speak sentence' : '朗读例句'}" style="margin-left:6px;">🔊</button>
+          </p>
           ${isEnOnly ? '' : `<p class="zoom-sentence-zh">${step.sentence_zh}</p>`}
           <div class="zoom-insight" style="border-left-color: ${ringColor};">
             ${isEnOnly ? step.insight_en : step.insight_zh}
           </div>
         </div>
-      </div>
+      `;
+      stageEl.querySelectorAll('[data-toy-speak]').forEach((btn) => {
+        btn.addEventListener('click', () => speakEnglish(btn.dataset.toySpeak, btn));
+      });
+    }
 
-      <div class="zoom-controls">
-        <input
-          type="range"
-          min="0"
-          max="${steps.length - 1}"
-          step="1"
-          value="${activeIdx}"
-          class="zoom-slider"
-          id="zoom-slider-input"
-          aria-label="语义缩放焦距"
-        />
-        <div class="zoom-stops">
-          ${steps
-            .map(
-              (s, idx) => `
-            <button class="zoom-stop-btn ${idx === activeIdx ? 'active' : ''}" data-step="${idx}">
-              <span class="zoom-stop-word">${s.word}</span>
-              <span class="zoom-stop-meta">${s.zoom}</span>
-            </button>
-          `
-            )
-            .join('')}
-        </div>
-      </div>
+    container.querySelectorAll('.zoom-stop-btn').forEach((btn) => {
+      btn.classList.toggle('active', Number(btn.dataset.step) === activeIdx);
+    });
 
-      ${
-        challenge
-          ? `
+    const slider = container.querySelector('#zoom-slider-input');
+    if (slider && Number(slider.value) !== activeIdx) {
+      slider.value = String(activeIdx);
+    }
+
+    const challengeMount = container.querySelector('#zoom-challenge-mount');
+    const challenge = toy.challenges && toy.challenges[challengeIdx];
+    const targetStep = challenge ? steps.find((s) => s.level === challenge.target_level) : null;
+    if (challengeMount) {
+      if (!challenge) {
+        challengeMount.innerHTML = '';
+        return;
+      }
+      challengeMount.innerHTML = `
         <div class="challenge-box">
           <div class="challenge-head">
             <span>${isEnOnly ? `Quick Check (${challengeIdx + 1}/${toy.challenges.length})` : `15 秒直觉检验（${challengeIdx + 1}/${toy.challenges.length}）`}</span>
@@ -111,35 +105,9 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
             }
           </div>
         </div>
-      `
-          : ''
-      }
-    `;
+      `;
 
-    const slider = container.querySelector('#zoom-slider-input');
-    if (slider) {
-      slider.addEventListener('input', (e) => {
-        activeIdx = Number(e.target.value);
-        challengeFeedback = null;
-        onExplore();
-        onWord(steps[activeIdx].word);
-        render();
-      });
-    }
-
-    container.querySelectorAll('.zoom-stop-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeIdx = Number(btn.dataset.step);
-        challengeFeedback = null;
-        onExplore();
-        onWord(steps[activeIdx].word);
-        render();
-      });
-    });
-
-    const checkBtn = container.querySelector('#check-zoom-btn');
-    if (checkBtn && challenge) {
-      checkBtn.addEventListener('click', () => {
+      challengeMount.querySelector('#check-zoom-btn')?.addEventListener('click', () => {
         const cur = steps[activeIdx];
         const isCorrect = cur.level === challenge.target_level;
         if (isCorrect) {
@@ -167,35 +135,94 @@ export function renderZoomLens(container, cluster, langMode, opts = {}) {
               : `${dirHintZh}${baseMissZh ? `（提示：${baseMissZh}）` : ''}`,
           };
         }
-        render();
+        renderStageAndChallenge();
       });
-    }
 
-    container.querySelector('#reveal-zoom-btn')?.addEventListener('click', () => {
-      if (!targetStep) return;
-      revealed = true;
-      const tIdx = steps.findIndex((s) => s.level === challenge.target_level);
-      if (tIdx >= 0) activeIdx = tIdx;
-      challengeFeedback = {
-        ok: false,
-        text: isEnOnly
-          ? `Target: "${targetStep.word}" — ${challenge.feedback_ok_en || targetStep.insight_en}`
-          : `校准答案：「${targetStep.word}」——${challenge.feedback_ok_zh || targetStep.insight_zh}`,
-      };
-      render();
-    });
+      challengeMount.querySelector('#reveal-zoom-btn')?.addEventListener('click', () => {
+        if (!targetStep) return;
+        revealed = true;
+        const tIdx = steps.findIndex((s) => s.level === challenge.target_level);
+        if (tIdx >= 0) activeIdx = tIdx;
+        challengeFeedback = {
+          ok: false,
+          text: isEnOnly
+            ? `Target: "${targetStep.word}" — ${challenge.feedback_ok_en || targetStep.insight_en}`
+            : `校准答案：「${targetStep.word}」——${challenge.feedback_ok_zh || targetStep.insight_zh}`,
+        };
+        renderStageAndChallenge();
+      });
 
-    const nextBtn = container.querySelector('#next-challenge-btn');
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
+      challengeMount.querySelector('#next-challenge-btn')?.addEventListener('click', () => {
         challengeIdx = (challengeIdx + 1) % toy.challenges.length;
         challengeFeedback = null;
         missCount = 0;
         revealed = false;
-        render();
+        renderStageAndChallenge();
       });
     }
   }
 
-  render();
+  function renderShell() {
+    container.innerHTML = `
+      <div class="toy-panel-head">
+        <h3 class="toy-panel-title">${isEnOnly ? 'Zoom Lens · Macro ↔ Micro' : '语义缩放镜 · 玩懂大词 ↔ 小词'}</h3>
+        <span class="badge badge-RU">${isEnOnly ? '2-min interactive toy' : '2 分钟交互原型'}</span>
+      </div>
+      <p class="toy-prompt">${isEnOnly ? toy.prompt_en : toy.prompt_zh}</p>
+
+      <div class="zoom-stage" id="zoom-stage"></div>
+
+      <div class="zoom-controls">
+        <input
+          type="range"
+          min="0"
+          max="${steps.length - 1}"
+          step="1"
+          value="${activeIdx}"
+          class="zoom-slider"
+          id="zoom-slider-input"
+          aria-label="语义缩放焦距"
+        />
+        <div class="zoom-stops">
+          ${steps
+            .map(
+              (s, idx) => `
+            <button class="zoom-stop-btn ${idx === activeIdx ? 'active' : ''}" data-step="${idx}">
+              <span class="zoom-stop-word">${s.word}</span>
+              <span class="zoom-stop-meta">${s.zoom}</span>
+            </button>
+          `
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div id="zoom-challenge-mount"></div>
+    `;
+
+    const slider = container.querySelector('#zoom-slider-input');
+    if (slider) {
+      slider.addEventListener('input', (e) => {
+        activeIdx = Number(e.target.value);
+        challengeFeedback = null;
+        onExplore();
+        onWord(steps[activeIdx].word);
+        renderStageAndChallenge();
+      });
+    }
+
+    container.querySelectorAll('.zoom-stop-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeIdx = Number(btn.dataset.step);
+        challengeFeedback = null;
+        onExplore();
+        onWord(steps[activeIdx].word);
+        renderStageAndChallenge();
+      });
+    });
+
+    renderStageAndChallenge();
+  }
+
+  renderShell();
 }

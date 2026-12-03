@@ -1223,13 +1223,110 @@ function renderClusterStudio(root) {
   root.querySelector('#finish-series-btn')?.addEventListener('click', () => {
     if (activeSeries) navigate('series-detail', activeSeries.id);
   });
-  root.querySelector('#toggle-rate-btn')?.addEventListener('click', () => {
-    toggleSpeechRate();
-    renderClusterStudio(root);
+  const syncMasteryUi = () => {
+    const done = state.mastered.has(c.id);
+    const mBtn = root.querySelector('#toggle-mastery-btn');
+    if (mBtn) {
+      mBtn.classList.toggle('done', done);
+      mBtn.textContent = done ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? 'Mark as Mastered' : '标记为已玩懂');
+    }
+    const fBtn = root.querySelector('#footer-done-btn');
+    if (fBtn) {
+      fBtn.textContent = done ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? '✓ Mark as Mastered' : '✓ 标记为已玩懂');
+    }
+  };
+
+  const renderRewriteSandbox = () => {
+    const rwMount = root.querySelector('#rewrite-mount');
+    if (!rwMount || !Array.isArray(c.micros) || c.micros.length === 0) return;
+    const targetM = c.micros[state.rewriteIdx % c.micros.length];
+    const cleanTarget = targetM.word.replace(/\s*\(.*?\)/g, '').trim();
+    const maskedEx = targetM.example?.en
+      ? targetM.example.en.replace(new RegExp(`\\b${cleanTarget.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*`, 'i'), '________')
+      : '________';
+
+    rwMount.innerHTML = `
+      <section class="rewrite-panel">
+        <div class="toy-panel-head">
+          <h3 class="toy-panel-title">✍️ ${isEn ? '30-Second Upgrade Sandbox' : '30 秒一句升级沙盒（主动产出）'}</h3>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <span class="badge badge-stage">${(state.rewriteIdx % c.micros.length) + 1} / ${c.micros.length}</span>
+            <button class="btn-ghost" id="rw-next-btn">${isEn ? 'Switch Prompt' : '换一句'}</button>
+          </div>
+        </div>
+        <p class="section-sub" style="margin:4px 0 8px;">
+          ${isEn ? `Upgrade fallback "${c.macro.word}" for: ${targetM.when_to_use_en || targetM.en_gloss}` : `别只用大词「${c.macro.word}」兜底——针对「${targetM.when_to_use || targetM.zh}」填入更精准的小词：`}
+        </p>
+        <div style="font-size:15.5px; font-weight:600; margin-bottom:4px;">${maskedEx}</div>
+        ${isEn ? '' : `<div class="section-sub">${targetM.example?.zh || ''}</div>`}
+        <div class="rewrite-row">
+          <input type="text" id="rw-input" class="rewrite-input" value="${escAttr(state.rewriteInput)}" placeholder="${isEn ? 'Type the sharper micro word…' : '输入精准小词，回车校验…'}" autocomplete="off" spellcheck="false" />
+          <button class="btn-primary" id="rw-check-btn">${isEn ? 'Check (Enter)' : '校验 (Enter)'}</button>
+          ${state.rewriteMissCount > 0 && !state.rewriteOk ? `<button class="btn-ghost" id="rw-reveal-btn">${isEn ? 'Reveal' : '揭晓答案'}</button>` : ''}
+        </div>
+        ${state.rewriteFeedback ? `<div class="challenge-feedback ${state.rewriteOk ? 'ok' : 'miss'}" style="margin-top:8px;">${state.rewriteFeedback}</div>` : ''}
+      </section>
+    `;
+
+    const checkRewrite = () => {
+      const raw = (rwMount.querySelector('#rw-input')?.value || '').trim();
+      state.rewriteInput = raw;
+      const norm = (s) => s.toLowerCase().replace(/[^a-z0-9'\s-]/g, '').replace(/\s+/g, ' ').trim();
+      const expected = norm(cleanTarget);
+      const got = norm(raw);
+      if (got && (got === expected || expected.split('/').map((x) => x.trim()).includes(got))) {
+        state.rewriteOk = true;
+        state.rewriteFeedback = isEn ? `✓ Sharp upgrade! "${targetM.word}" — ${targetM.example?.en || ''}` : `✓ 升级成功！「${targetM.word}」精准贴合语境。`;
+        state.calib.producePass = true;
+        playSfx('hit', 2);
+        speakEnglish(targetM.example?.en || targetM.word);
+        syncCalibUi(rwMount.querySelector('#rw-check-btn'));
+        renderRewriteSandbox();
+      } else {
+        state.rewriteMissCount += 1;
+        playSfx('miss');
+        const cue = cleanTarget.slice(0, 2);
+        state.rewriteFeedback = isEn
+          ? `Not quite — starts with "${cue}…" (${targetM.en_gloss}). Try again!`
+          : `还没命中——提示：以「${cue}…」开头（${targetM.zh}），再试一次！`;
+        renderRewriteSandbox();
+        const inp = rwMount.querySelector('#rw-input');
+        if (inp) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
+      }
+    };
+
+    rwMount.querySelector('#rw-check-btn')?.addEventListener('click', checkRewrite);
+    rwMount.querySelector('#rw-input')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { e.preventDefault(); checkRewrite(); }
+    });
+    rwMount.querySelector('#rw-reveal-btn')?.addEventListener('click', () => {
+      state.rewriteInput = cleanTarget;
+      state.rewriteOk = false;
+      state.rewriteFeedback = isEn ? `Answer: "${targetM.word}" — ${targetM.en_gloss}` : `参考答案：「${targetM.word}」（${targetM.zh}）`;
+      renderRewriteSandbox();
+    });
+    rwMount.querySelector('#rw-next-btn')?.addEventListener('click', () => {
+      state.rewriteIdx = (state.rewriteIdx + 1) % c.micros.length;
+      state.rewriteInput = '';
+      state.rewriteFeedback = '';
+      state.rewriteOk = false;
+      state.rewriteMissCount = 0;
+      renderRewriteSandbox();
+    });
+  };
+  renderRewriteSandbox();
+
+  root.querySelector('#toggle-rate-btn')?.addEventListener('click', (e) => {
+    const nextRate = toggleSpeechRate();
+    const btn = e.currentTarget;
+    btn.classList.toggle('active', nextRate < 0.85);
+    btn.textContent = nextRate < 0.85 ? (isEn ? '🐢 0.7× Slow' : '🐢 0.7× 慢速') : (isEn ? '🐇 Normal' : '🐇 正常语速');
   });
-  root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', () => {
+  root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', (e) => {
     state.autoSpeak = !state.autoSpeak;
-    renderClusterStudio(root);
+    const btn = e.currentTarget;
+    btn.classList.toggle('active', state.autoSpeak);
+    btn.textContent = state.autoSpeak ? (isEn ? '🔊 Auto-Speak: ON' : '🔊 切换即读：开') : (isEn ? '🔇 Auto-Speak: OFF' : '🔇 切换即读：关');
   });
   root.querySelector('#footer-done-next-btn')?.addEventListener('click', () => {
     markMastered(c.id);
@@ -1243,12 +1340,12 @@ function renderClusterStudio(root) {
     updateTopStats();
     if (activeSeries) navigate('series-detail', activeSeries.id);
   });
-  root.querySelector('#footer-done-btn')?.addEventListener('click', () => {
+  root.querySelector('#footer-done-btn')?.addEventListener('click', (e) => {
     const nowDone = toggleMastered(c.id);
-    if (nowDone) state.mastered.add(c.id);
+    if (nowDone) { state.mastered.add(c.id); burstConfetti(e.currentTarget); }
     else state.mastered.delete(c.id);
     updateTopStats();
-    renderClusterStudio(root);
+    syncMasteryUi();
   });
   root.querySelector('#footer-random-next-btn')?.addEventListener('click', () => {
     markMastered(c.id);
@@ -1259,11 +1356,13 @@ function renderClusterStudio(root) {
     const pick = list[Math.floor(Math.random() * list.length)];
     if (pick) navigate('cluster', pick.id);
   });
-  root.querySelector('#toggle-star-btn')?.addEventListener('click', () => {
+  root.querySelector('#toggle-star-btn')?.addEventListener('click', (e) => {
     const nowStar = toggleStarred(c.id);
     if (nowStar) state.starred.add(c.id);
     else state.starred.delete(c.id);
-    renderClusterStudio(root);
+    const btn = e.currentTarget;
+    btn.classList.toggle('active', nowStar);
+    btn.textContent = nowStar ? (isEn ? '★ Starred' : '★ 已收藏') : (isEn ? '☆ Star' : '☆ 收藏');
   });
   const renderMicrosSection = () => {
     const mMount = root.querySelector('#micros-mount');
@@ -1508,7 +1607,7 @@ function renderClusterStudio(root) {
       state.mastered.delete(c.id);
     }
     updateTopStats();
-    renderClusterStudio(root);
+    syncMasteryUi();
   });
   root.querySelectorAll('[data-compare-idx]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -1846,13 +1945,17 @@ function bindGlobalControls() {
         slider.dispatchEvent(new Event('input', { bubbles: true }));
         return;
       }
-      const btnGroups = ['.switch-btn', '.channel-btn'];
+      const btnGroups = ['.switch-btn', '.channel-btn', '.compass-dot'];
       for (const sel of btnGroups) {
         const btns = [...toyRoot.querySelectorAll(sel)];
         if (btns.length > 1) {
           const cur = btns.findIndex((b) => b.classList.contains('active'));
           const next = (cur + delta + btns.length) % btns.length;
-          btns[next]?.click();
+          if (sel === '.compass-dot') {
+            btns[next]?.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
+          } else {
+            btns[next]?.click();
+          }
           return;
         }
       }
