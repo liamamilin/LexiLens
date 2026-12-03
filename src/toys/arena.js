@@ -97,6 +97,23 @@ function buildToolkitQuestions(toolkit, count, isEn) {
     });
   });
 
+  // 4. Dates & Time Preposition Traps
+  (toolkit.dates_time?.quiz || []).forEach((q) => {
+    const opts = (q.options || []).map((o) => ({ word: o, zh: '' }));
+    bank.push({
+      type: 'toolkit-date',
+      tool: 'dates',
+      badge: '📅 Dates & Time',
+      promptEn: q.prompt_en || q.prompt_zh,
+      promptZh: q.prompt_zh,
+      answer: q.answer,
+      speakText: q.answer,
+      exampleEn: q.explain_en || q.prompt_en || '',
+      explainZh: q.explain_zh || '',
+      options: shuffle(opts),
+    });
+  });
+
   return shuffle(bank).slice(0, Math.min(count, bank.length));
 }
 
@@ -205,10 +222,12 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     const pool = getPool();
     const starCount = state.starred.size;
     const doneCount = state.mastered.size;
+    const irrCount = (state.toolkit?.irregular_verbs?.families || []).reduce((s, f) => s + (f.verbs?.length || 0), 0);
     const tkCount =
       (state.toolkit?.uk_us_pairs?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0) +
-      (state.toolkit?.irregular_verbs?.families || []).reduce((s, f) => s + (f.verbs?.length || 0), 0) +
-      (state.toolkit?.pronunciation_traps?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0);
+      irrCount +
+      (state.toolkit?.pronunciation_traps?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0) +
+      (state.toolkit?.dates_time?.quiz?.length || 0);
     const activeCount = sourceMode === 'toolkit' ? tkCount : pool.length;
 
     if (phase === 'lobby') {
@@ -219,8 +238,8 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
           <p>
             ${
               isEn
-                ? `Mixes live drills straight from all ${state.clusters.length} clusters plus ${tkCount} Language Toolkit traps (UK/US, Pronunciation & Irregular Verbs).`
-                : `直接从全站 ${state.clusters.length} 个词簇与 ${tkCount} 道工具箱排雷题（发音排雷 / 英美对照 / 90 个不规则动词）实时出题，答错即刻弹出解析并直达对应玩具。`
+                ? `Mixes live drills straight from all ${state.clusters.length} clusters plus ${tkCount} Language Toolkit traps (UK/US, Pronunciation, Dates & ${irrCount} Irregular Verbs).`
+                : `直接从全站 ${state.clusters.length} 个词簇与 ${tkCount} 道工具箱排雷题（发音排雷 / 英美对照 / 时间介词 / ${irrCount} 个不规则动词）实时出题，答错即刻弹出解析并直达对应玩具。`
             }
           </p>
         </section>

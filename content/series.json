@@ -367,6 +367,32 @@
             "quantifiers-distributives",
             "wish-regret"
           ]
+        },
+        {
+          "title_zh": "4. 领域场景介词与尺度表达全收",
+          "title_en": "4. Domain Prepositions, Scales & Framing",
+          "desc_zh": "覆盖农业、气候、文化、经济、环保、生命科学、媒介、物质空间、人际、资源与职场状态。",
+          "desc_en": "Domain-specific prepositions and scales across nature, culture, media, science, and work.",
+          "cluster_ids": [
+            "agri-prep",
+            "agri-when",
+            "climate-prep",
+            "culture-prep",
+            "econ-scale",
+            "env-prep",
+            "env-scale",
+            "genre-style",
+            "life-prep",
+            "life-where",
+            "media-prep",
+            "ms-shape",
+            "rel-prep",
+            "res-how",
+            "res-prep",
+            "sci-prep",
+            "soc-who",
+            "work-status"
+          ]
         }
       ]
     },
@@ -546,6 +572,145 @@
             "pass-law",
             "right",
             "ethics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body-mind-relations",
+      "icon": "🫀",
+      "accent": "#e11d48",
+      "badge_zh": "身心与人际 · 28 关",
+      "badge_en": "Body, Mind & Relations · 28 Clusters",
+      "title_zh": "身体、情绪、学习与人际连接",
+      "title_en": "Body, Mind, Learning & Relationships",
+      "desc_zh": "把身体部位与运动康复、情绪压力、记忆学习方法，以及信任、支持与冲突沟通串联成一条贴近个人成长的实战路线。",
+      "desc_en": "Connect body awareness, fitness, emotions, learning habits, and authentic interpersonal communication in one track.",
+      "sections": [
+        {
+          "title_zh": "1. 身体部位、感官与运动康复",
+          "title_en": "1. Body, Senses & Recovery",
+          "desc_zh": "从骨骼、足弓、脉搏、肌肉皮肤到呼吸、听觉、疲惫、运动与伤病恢复。",
+          "desc_en": "Anatomy, sensory verbs, fatigue, fitness, injury, and healing.",
+          "cluster_ids": [
+            "bone",
+            "foot",
+            "heart",
+            "muscle",
+            "skin",
+            "smell",
+            "breathe",
+            "hear",
+            "cry",
+            "tired",
+            "injury",
+            "exercise",
+            "fit",
+            "heal"
+          ]
+        },
+        {
+          "title_zh": "2. 情绪压力、学习方法与人际沟通",
+          "title_en": "2. Emotions, Learning & Relationships",
+          "desc_zh": "恐惧与压力、遗忘与复盘、语气与故事、相遇信任与化解争执。",
+          "desc_en": "Fear, stress, memory, learning craft, tone, trust, support, and conflict.",
+          "cluster_ids": [
+            "fear",
+            "stress",
+            "forget",
+            "method",
+            "mistake",
+            "practice",
+            "understand",
+            "story",
+            "tone",
+            "meet",
+            "trust",
+            "support",
+            "argue",
+            "conflict"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-city-world",
+      "icon": "🌍",
+      "accent": "#4f46e5",
+      "badge_zh": "人文与世界 · 45 关",
+      "badge_en": "Culture, City & World · 45 Clusters",
+      "title_zh": "文化传媒、城市生活与世界运转",
+      "title_en": "Culture, Media, City & Global Systems",
+      "desc_zh": "补齐艺术影视音乐、新闻编辑与历史传承，以及城市邻里、职场会议、自然农耕与物理空间 45 个核心词簇，实现全站 300 关无遗漏。",
+      "desc_en": "Complete your journey across arts, media, heritage, neighborhood life, work, nature, farming, and physical space.",
+      "sections": [
+        {
+          "title_zh": "1. 艺术、影视音乐、历史与传媒表达",
+          "title_en": "1. Arts, Media & Historical Memory",
+          "desc_zh": "艺术品评、演出影评、广告发帖、编辑报道与历史事件传承。",
+          "desc_en": "Arts, film, music, reviews, journalism, and historical heritage.",
+          "cluster_ids": [
+            "art",
+            "movie",
+            "music",
+            "play",
+            "review",
+            "ad",
+            "post",
+            "edit",
+            "report",
+            "share",
+            "event",
+            "heritage",
+            "record-past",
+            "remember-past"
+          ]
+        },
+        {
+          "title_zh": "2. 城市邻里、职场与公共规则",
+          "title_en": "2. City Life, Work & Public Rules",
+          "desc_zh": "生活食材、搬家邻里、职场老板与会议、储蓄、志愿传统与法治判断。",
+          "desc_en": "Daily food, neighborhoods, workplace, saving, civic life, and law.",
+          "cluster_ids": [
+            "fish",
+            "move-in",
+            "neighborhood",
+            "build",
+            "boss",
+            "meeting",
+            "save",
+            "neighbor",
+            "gather",
+            "tradition",
+            "volunteer",
+            "ban",
+            "enforce",
+            "judge",
+            "justify",
+            "meaning"
+          ]
+        },
+        {
+          "title_zh": "3. 自然生命、农耕资源与物理空间",
+          "title_en": "3. Nature, Farming & Matter-Space",
+          "desc_zh": "树木繁衍与适应、农耕收成、资源开采消耗、自动化与空间尺度。",
+          "desc_en": "Trees, adaptation, farming, resources, automation, and physical space.",
+          "cluster_ids": [
+            "tree",
+            "adapt",
+            "breed",
+            "hunt",
+            "farm",
+            "grow-crop",
+            "harvest",
+            "pollute",
+            "consume",
+            "mine",
+            "automate",
+            "material",
+            "space-scale",
+            "shine",
+            "stretch"
           ]
         }
       ]

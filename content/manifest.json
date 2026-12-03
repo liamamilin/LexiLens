@@ -2,7 +2,7 @@
   "version": "1.0",
   "total_clusters": 300,
   "total_rus": 25,
-  "total_series": 9,
+  "total_series": 11,
   "total_irregular_verbs": 120,
   "clusters": [
     {
