@@ -448,7 +448,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
 
         <div class="arena-options">
           ${q.options
-            .map((opt) => {
+            .map((opt, idx) => {
               let cls = 'arena-opt';
               if (answeredWord) {
                 if (opt.word === q.answer) cls += ' correct';
@@ -456,12 +456,18 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
               }
               return `
                 <button class="${cls}" data-ans="${opt.word.replace(/"/g, '&quot;')}" ${answeredWord ? 'disabled' : ''}>
-                  <strong style="font-size:17px;">${opt.word}</strong>
+                  <div style="display:flex; align-items:center;">
+                    <span class="arena-key-hint">${idx + 1}</span>
+                    <strong style="font-size:17px;">${opt.word}</strong>
+                  </div>
                   ${answeredWord && !isEn ? `<span class="section-sub">${opt.zh}</span>` : ''}
                 </button>
               `;
             })
             .join('')}
+        </div>
+        <div class="section-sub" style="margin-top:10px; text-align:right;">
+          ${isEn ? 'Keys: 1–4 pick · Enter next · Space audio' : '快捷键：1–4 选答案 · Enter 下一题 · Space 听发音'}
         </div>
 
         ${
@@ -532,6 +538,27 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       }
     });
   }
+
+  if (window.__lexiArenaKeyHandler) {
+    window.removeEventListener('keydown', window.__lexiArenaKeyHandler);
+  }
+  window.__lexiArenaKeyHandler = (e) => {
+    if (state.view !== 'arena' || phase !== 'playing') return;
+    const tag = (e.target?.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    if (['1', '2', '3', '4'].includes(e.key) && !answeredWord) {
+      const btn = root.querySelectorAll('[data-ans]')[Number(e.key) - 1];
+      if (btn) btn.click();
+    } else if ((e.key === 'Enter' || e.key.toLowerCase() === 'n') && answeredWord) {
+      e.preventDefault();
+      root.querySelector('#arena-next-btn')?.click();
+    } else if (e.code === 'Space') {
+      e.preventDefault();
+      const q = questions[qIdx];
+      if (q) speakEnglish(q.type.startsWith('toolkit-') ? q.speakText : q.target.word);
+    }
+  };
+  window.addEventListener('keydown', window.__lexiArenaKeyHandler);
 
   paint();
 }

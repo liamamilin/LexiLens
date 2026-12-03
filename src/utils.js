@@ -1,6 +1,9 @@
 const STORAGE_KEY = 'vocab_garden_mastered_v1';
 const STAR_KEY = 'vocab_garden_starred_v1';
 const RATE_KEY = 'vocab_garden_speech_rate_v1';
+const ACCENT_KEY = 'vocab_garden_speech_accent_v1';
+const THEME_KEY = 'vocab_garden_theme_v1';
+const LAST_CLUSTER_KEY = 'vocab_garden_last_cluster_v1';
 
 export function getMasteredSet() {
   try {
@@ -81,13 +84,133 @@ export function toggleSpeechRate() {
   return next;
 }
 
-export function speakEnglish(text) {
+export function getSpeechAccent() {
+  try {
+    const v = localStorage.getItem(ACCENT_KEY);
+    if (v === 'en-GB' || v === 'en-US') return v;
+  } catch {
+    // ignore
+  }
+  return 'en-US';
+}
+
+export function toggleSpeechAccent() {
+  const next = getSpeechAccent() === 'en-US' ? 'en-GB' : 'en-US';
+  try {
+    localStorage.setItem(ACCENT_KEY, next);
+  } catch {
+    // ignore
+  }
+  return next;
+}
+
+export function getTheme() {
+  try {
+    const v = localStorage.getItem(THEME_KEY);
+    if (v === 'dark' || v === 'light') return v;
+  } catch {
+    // ignore
+  }
+  if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
+    return 'dark';
+  }
+  return 'light';
+}
+
+export function applyTheme(theme) {
+  if (typeof document === 'undefined') return;
+  document.documentElement.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
+}
+
+export function toggleTheme() {
+  const next = getTheme() === 'dark' ? 'light' : 'dark';
+  try {
+    localStorage.setItem(THEME_KEY, next);
+  } catch {
+    // ignore
+  }
+  applyTheme(next);
+  return next;
+}
+
+export function getLastClusterId() {
+  try {
+    return localStorage.getItem(LAST_CLUSTER_KEY) || null;
+  } catch {
+    return null;
+  }
+}
+
+export function setLastClusterId(clusterId) {
+  if (!clusterId) return;
+  try {
+    localStorage.setItem(LAST_CLUSTER_KEY, clusterId);
+  } catch {
+    // ignore
+  }
+}
+
+export function exportProgressJson() {
+  return JSON.stringify(
+    {
+      app: 'LexiLens',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      mastered: [...getMasteredSet()],
+      starred: [...getStarredSet()],
+      speechRate: getSpeechRate(),
+      speechAccent: getSpeechAccent(),
+      lastClusterId: getLastClusterId(),
+    },
+    null,
+    2
+  );
+}
+
+export function importProgressJson(raw) {
+  const parsed = JSON.parse(raw);
+  if (!parsed || !Array.isArray(parsed.mastered) || !Array.isArray(parsed.starred)) {
+    throw new Error('Invalid LexiLens backup format');
+  }
+  localStorage.setItem(STORAGE_KEY, JSON.stringify([...new Set(parsed.mastered)]));
+  localStorage.setItem(STAR_KEY, JSON.stringify([...new Set(parsed.starred)]));
+  if (parsed.lastClusterId) localStorage.setItem(LAST_CLUSTER_KEY, String(parsed.lastClusterId));
+  return {
+    masteredCount: parsed.mastered.length,
+    starredCount: parsed.starred.length,
+  };
+}
+
+let activeSpeakBtn = null;
+
+export function speakEnglish(text, triggerEl = null) {
   if (!text || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
   try {
+    if (activeSpeakBtn) {
+      activeSpeakBtn.classList.remove('speaking-active');
+      activeSpeakBtn = null;
+    }
     window.speechSynthesis.cancel();
     const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = 'en-US';
+    const accent = getSpeechAccent();
+    utter.lang = accent;
     utter.rate = getSpeechRate();
+    const voices = window.speechSynthesis.getVoices?.() || [];
+    const matchVoice = voices.find((v) => v.lang === accent) || voices.find((v) => v.lang?.startsWith(accent.split('-')[0]));
+    if (matchVoice) utter.voice = matchVoice;
+
+    const btn = triggerEl || (document.activeElement?.matches?.('.speak-btn, .colloc-chip') ? document.activeElement : null);
+    if (btn) {
+      activeSpeakBtn = btn;
+      btn.classList.add('speaking-active');
+      const clear = () => {
+        btn.classList.remove('speaking-active');
+        if (activeSpeakBtn === btn) activeSpeakBtn = null;
+      };
+      utter.onend = clear;
+      utter.onerror = clear;
+      setTimeout(clear, 4500);
+    }
     window.speechSynthesis.speak(utter);
   } catch {
     // ignore speech errors

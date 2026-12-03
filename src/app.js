@@ -4,7 +4,7 @@ import { renderLogicSwitch } from './toys/logicSwitch.js';
 import { renderContextMixer } from './toys/contextMixer.js';
 import { renderToolkit } from './toys/toolkit.js';
 import { renderArena } from './toys/arena.js';
-import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, speakEnglish, getSpeechRate, toggleSpeechRate, burstConfetti } from './utils.js';
+import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, speakEnglish, getSpeechRate, toggleSpeechRate, getSpeechAccent, toggleSpeechAccent, getTheme, applyTheme, toggleTheme, getLastClusterId, setLastClusterId, exportProgressJson, importProgressJson, burstConfetti } from './utils.js';
 
 const state = {
   taxonomy: null,
@@ -309,10 +309,18 @@ function renderClusterCard(c) {
         : `${ruInfo.zh} · ${ruInfo.slug}`
       : c.ru;
 
-  const microPreview = (c.micros || [])
-    .slice(0, 3)
-    .map((m) => m.word)
-    .join(' / ');
+  const q = state.search.trim();
+  const hl = (txt) => {
+    if (!q || !txt) return txt;
+    const esc = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return String(txt).replace(new RegExp(`(${esc})`, 'gi'), '<mark class="search-hit">$1</mark>');
+  };
+  const allMicros = (c.micros || []).map((m) => m.word);
+  const matchedMicro = q ? allMicros.find((w) => w.toLowerCase().includes(q.toLowerCase())) : null;
+  const previewList = matchedMicro && !allMicros.slice(0, 3).includes(matchedMicro)
+    ? [...allMicros.slice(0, 2), matchedMicro]
+    : allMicros.slice(0, 3);
+  const microPreview = previewList.join(' / ');
 
   const isDone = state.mastered.has(c.id);
   const isStar = state.starred.has(c.id);
@@ -328,9 +336,9 @@ function renderClusterCard(c) {
         </div>
       </div>
       <div class="cluster-word-line">
-        <span class="cluster-macro-word">${c.macro.word}</span>
+        <span class="cluster-macro-word">${hl(c.macro.word)}</span>
         <span class="cluster-arrow">→</span>
-        <span class="cluster-micro-preview">${microPreview}</span>
+        <span class="cluster-micro-preview">${hl(microPreview)}</span>
       </div>
       <p class="cluster-gloss">${isEn ? c.macro.en_gloss : c.macro.zh_gloss}</p>
       <div class="cluster-card-foot">
@@ -374,6 +382,33 @@ function renderPlayground(root) {
           )
           .join('')}
       </div>
+
+      ${(() => {
+        const done = state.mastered.size;
+        const total = state.clusters.length || 1;
+        const pct = Math.round((done / total) * 100);
+        const lastId = getLastClusterId();
+        const lastCluster = lastId ? state.clusterMap.get(lastId) : null;
+        return `
+          <div class="progress-backup-bar">
+            <div class="progress-backup-track">
+              <div class="series-progress-meta">
+                <span>${isEn ? `Garden Progress: ${done}/${total} mastered` : `全站进度：已玩懂 ${done} / ${total} 词簇`}</span>
+                <strong>${pct}%</strong>
+              </div>
+              <div class="series-progress-track">
+                <div class="series-progress-fill" style="width:${pct}%; background:var(--sd);"></div>
+              </div>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+              ${lastCluster ? `<button class="btn-primary" id="resume-last-btn">▶ ${isEn ? `Resume: ${lastCluster.macro.word}` : `继续上次：「${lastCluster.macro.word}」`}</button>` : ''}
+              <button class="btn-ghost" id="export-progress-btn">⬇ ${isEn ? 'Backup' : '导出进度'}</button>
+              <button class="btn-ghost" id="import-progress-btn">⬆ ${isEn ? 'Restore' : '导入恢复'}</button>
+              <input type="file" id="import-progress-file" accept=".json,application/json" hidden />
+            </div>
+          </div>
+        `;
+      })()}
     </section>
 
     <div class="section-head">
@@ -393,6 +428,40 @@ function renderPlayground(root) {
     </div>
   `;
 
+  root.querySelector('#resume-last-btn')?.addEventListener('click', () => {
+    const lid = getLastClusterId();
+    if (lid && state.clusterMap.has(lid)) navigate('cluster', lid);
+  });
+  root.querySelector('#export-progress-btn')?.addEventListener('click', () => {
+    const blob = new Blob([exportProgressJson()], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `lexilens-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  root.querySelector('#import-progress-btn')?.addEventListener('click', () => {
+    root.querySelector('#import-progress-file')?.click();
+  });
+  root.querySelector('#import-progress-file')?.addEventListener('change', (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const res = importProgressJson(String(reader.result || ''));
+        state.mastered = getMasteredSet();
+        state.starred = getStarredSet();
+        updateTopStats();
+        render();
+        alert(isEn ? `Restored ${res.masteredCount} mastered & ${res.starredCount} starred clusters.` : `已恢复 ${res.masteredCount} 个已玩懂词簇与 ${res.starredCount} 个收藏！`);
+      } catch {
+        alert(isEn ? 'Invalid backup JSON file.' : '备份文件格式无效，请选择 LexiLens 导出的 JSON。');
+      }
+    };
+    reader.readAsText(file);
+  });
   root.querySelector('#random-play-btn')?.addEventListener('click', () => {
     const pool = state.clusters.filter((c) => !state.mastered.has(c.id));
     const list = pool.length > 0 ? pool : state.clusters;
@@ -877,6 +946,7 @@ function renderClusterStudio(root) {
     return;
   }
 
+  setLastClusterId(c.id);
   const isEn = state.langMode === 'en';
   const stage = STAGE_LABEL[c.status] || STAGE_LABEL.seed;
   const ruInfo = state.ruMap.get(c.ru);
@@ -1235,7 +1305,7 @@ function renderClusterStudio(root) {
   root.querySelectorAll('[data-speak]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      speakEnglish(btn.dataset.speak);
+      speakEnglish(btn.dataset.speak, btn);
     });
   });
   bindClusterOpeners(root);
@@ -1377,7 +1447,7 @@ function updateChromeLanguage() {
   if (tToolkit) tToolkit.textContent = isEn ? 'Toolkit' : '基础工具箱';
   if (tMap) tMap.textContent = isEn ? '5×25 RU Map' : '5×25 RU 地图';
   if (tClusters) tClusters.textContent = isEn ? 'All Clusters' : '全部词簇';
-  if (search) search.placeholder = isEn ? 'Search words or RUs…' : '搜大词、小词或 RU…';
+  if (search) search.placeholder = isEn ? 'Search words or RUs… (/)' : '搜大词、小词或 RU… (/)';
   updateTopStats();
 }
 
@@ -1424,6 +1494,44 @@ function bindGlobalControls() {
       state.view = 'clusters';
     }
     render();
+  });
+
+  const themeBtn = document.getElementById('theme-toggle');
+  const syncThemeBtn = (t) => {
+    if (themeBtn) themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+  };
+  const initTheme = getTheme();
+  applyTheme(initTheme);
+  syncThemeBtn(initTheme);
+  themeBtn?.addEventListener('click', () => {
+    syncThemeBtn(toggleTheme());
+  });
+
+  const accentBtn = document.getElementById('accent-toggle');
+  const syncAccentBtn = (acc) => {
+    if (accentBtn) accentBtn.textContent = acc === 'en-GB' ? '🇬🇧' : '🇺🇸';
+  };
+  syncAccentBtn(getSpeechAccent());
+  accentBtn?.addEventListener('click', () => {
+    syncAccentBtn(toggleSpeechAccent());
+  });
+
+  searchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      state.search = '';
+      searchInput.value = '';
+      searchInput.blur();
+      render();
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    const tag = (e.target?.tagName || '').toLowerCase();
+    if (e.key === '/' && tag !== 'input' && tag !== 'textarea' && tag !== 'select') {
+      e.preventDefault();
+      searchInput.focus();
+      searchInput.select();
+    }
   });
 
   const langBtn = document.getElementById('lang-toggle');

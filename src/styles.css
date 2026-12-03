@@ -1929,3 +1929,109 @@ button, input {
     font-size: 12px;
   }
 }
+
+/* Dark Mode Theme */
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-soft: #334155;
+  --ink: #f1f5f9;
+  --ink-muted: #cbd5e1;
+  --ink-subtle: #94a3b8;
+  --border: #334155;
+  --border-strong: #475569;
+
+  --ru: #60a5fa;
+  --ru-bg: rgba(59, 130, 246, 0.16);
+  --sd: #34d399;
+  --sd-bg: rgba(16, 185, 129, 0.16);
+  --fw: #a78bfa;
+  --fw-bg: rgba(139, 92, 246, 0.18);
+  --others: #fbbf24;
+  --others-bg: rgba(245, 158, 11, 0.16);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] .topbar {
+  background: rgba(15, 23, 42, 0.9);
+}
+
+[data-theme="dark"] .badge-macro {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+[data-theme="dark"] .challenge-box,
+[data-theme="dark"] .compare-macro-box {
+  background: rgba(15, 23, 42, 0.55);
+}
+
+[data-theme="dark"] .arena-opt.wrong {
+  background: rgba(220, 38, 38, 0.18);
+  color: #fca5a5;
+}
+
+/* Speaking Active Pulse, Search Highlight & Progress Bar */
+@keyframes speakPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.35); }
+  50% { box-shadow: 0 0 0 5px rgba(37, 99, 235, 0); }
+}
+
+.speaking-active {
+  border-color: var(--ru) !important;
+  background: var(--ru-bg) !important;
+  color: var(--ru) !important;
+  animation: speakPulse 1s ease infinite;
+}
+
+.search-hit {
+  background: var(--others-bg);
+  color: var(--others);
+  padding: 0 3px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.progress-backup-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.progress-backup-track {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.arena-key-hint {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  background: var(--surface-soft);
+  color: var(--ink-subtle);
+  margin-right: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
