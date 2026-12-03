@@ -4,7 +4,7 @@ import { renderLogicSwitch } from './toys/logicSwitch.js';
 import { renderContextMixer } from './toys/contextMixer.js';
 import { renderToolkit } from './toys/toolkit.js';
 import { renderArena } from './toys/arena.js';
-import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, addMistake, removeMistake, speakEnglish, getSpeechRate, toggleSpeechRate, getSpeechAccent, toggleSpeechAccent, getTheme, applyTheme, toggleTheme, getLastClusterId, setLastClusterId, exportProgressJson, importProgressJson, burstConfetti } from './utils.js';
+import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, getMistakeSet, addMistake, removeMistake, speakEnglish, getSpeechRate, toggleSpeechRate, getSpeechAccent, toggleSpeechAccent, getTheme, applyTheme, toggleTheme, getLastClusterId, setLastClusterId, exportProgressJson, importProgressJson, burstConfetti } from './utils.js';
 
 const state = {
   taxonomy: null,
@@ -13,6 +13,7 @@ const state = {
   seriesMap: new Map(),
   toolkit: null,
   activeTool: 'dates',
+  arenaInitialSource: null,
   clusters: [],
   clusterMap: new Map(),
   ruMap: new Map(),
@@ -398,6 +399,7 @@ function renderPlayground(root) {
         const pct = Math.round((done / total) * 100);
         const lastId = getLastClusterId();
         const lastCluster = lastId ? state.clusterMap.get(lastId) : null;
+        const weakCount = getMistakeSet().size;
         return `
           <div class="progress-backup-bar">
             <div class="progress-backup-track">
@@ -410,6 +412,7 @@ function renderPlayground(root) {
               </div>
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+              ${weakCount > 0 ? `<button class="btn-primary" id="jump-weakspots-btn" style="background:#dc2626;">🔥 ${isEn ? `Clear ${weakCount} Weak Spots` : `清零 ${weakCount} 个弱项 →`}</button>` : ''}
               ${lastCluster ? `<button class="btn-primary" id="resume-last-btn">▶ ${isEn ? `Resume: ${lastCluster.macro.word}` : `继续上次：「${lastCluster.macro.word}」`}</button>` : ''}
               <button class="btn-ghost" id="export-progress-btn">⬇ ${isEn ? 'Backup' : '导出进度'}</button>
               <button class="btn-ghost" id="import-progress-btn">⬆ ${isEn ? 'Restore' : '导入恢复'}</button>
@@ -437,6 +440,10 @@ function renderPlayground(root) {
     </div>
   `;
 
+  root.querySelector('#jump-weakspots-btn')?.addEventListener('click', () => {
+    state.arenaInitialSource = 'mistakes';
+    navigate('arena');
+  });
   root.querySelector('#resume-last-btn')?.addEventListener('click', () => {
     const lid = getLastClusterId();
     if (lid && state.clusterMap.has(lid)) navigate('cluster', lid);
@@ -1056,36 +1063,7 @@ function renderClusterStudio(root) {
     </div>
 
     <section class="toy-panel" id="toy-mount"></section>
-
-    ${(() => {
-      if (!c.micros || c.micros.length === 0) return '';
-      const targetM = c.micros[state.rewriteIdx % c.micros.length];
-      const cleanW = targetM.word.replace(/\s*\(.*?\)/g, '').trim();
-      const escW = cleanW.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const maskedSentence = targetM.example?.en
-        ? targetM.example.en.replace(new RegExp(`\\b${escW}\\w*`, 'i'), '________')
-        : '';
-      const finalMasked = maskedSentence === targetM.example?.en ? `${targetM.example?.en} (____)` : maskedSentence;
-      return `
-        <section class="rewrite-panel">
-          <div class="toy-panel-head" style="margin-bottom:4px;">
-            <h3 class="toy-panel-title" style="font-size:16px;">✍️ ${isEn ? '30-Second Active Upgrade Sandbox' : '30 秒主动产出沙盒 · 亲手填出精准小词'}</h3>
-            <button class="btn-ghost" id="next-rewrite-btn">${isEn ? 'Switch Prompt' : '换一句'}</button>
-          </div>
-          <div class="section-sub" style="margin-bottom:6px;">
-            ${isEn ? `Upgrade beyond "${c.macro.word}" — cue: ${targetM.en_gloss}` : `别用笼统大词「${c.macro.word}」，根据语境亲自拼出更精准的小词（线索：${targetM.zh} · ${targetM.when_to_use || ''}）`}
-          </div>
-          <div style="font-size:16px; font-weight:700; margin-bottom:2px;">${state.rewriteOk ? targetM.example?.en : finalMasked}</div>
-          ${isEn ? '' : `<div class="section-sub">${targetM.example?.zh || ''}</div>`}
-          <div class="rewrite-row">
-            <input type="text" id="rewrite-input" class="rewrite-input" value="${escAttr(state.rewriteInput)}" placeholder="${isEn ? 'Type the exact micro word and press Enter…' : '输入精准小词，按回车校验…'}" autocomplete="off" spellcheck="false" />
-            <button class="btn-primary" id="check-rewrite-btn">${isEn ? 'Check (Enter)' : '校验 (Enter)'}</button>
-            ${state.rewriteMissCount > 0 && !state.rewriteOk ? `<button class="btn-ghost" id="reveal-rewrite-btn">${isEn ? 'Reveal' : '揭晓答案'}</button>` : ''}
-          </div>
-          ${state.rewriteFeedback ? `<div class="challenge-feedback ${state.rewriteOk ? 'ok' : 'miss'}" style="margin-top:8px;">${state.rewriteFeedback}</div>` : ''}
-        </section>
-      `;
-    })()}
+    <div id="rewrite-mount"></div>
 
     <div class="section-head">
       <h2>${isEn ? `Micro Words under "${c.macro.word}"` : `挂靠在「${c.macro.word}」下的精准小词（${c.micros.length}）`}</h2>
@@ -1370,63 +1348,102 @@ function renderClusterStudio(root) {
     state.microsRevealed = true;
     renderClusterStudio(root);
   });
-  const checkRewrite = () => {
-    if (!c.micros || c.micros.length === 0) return;
+  const renderRewriteBox = (keepFocus = false) => {
+    const mount = root.querySelector('#rewrite-mount');
+    if (!mount || !c.micros || c.micros.length === 0) return;
     const targetM = c.micros[state.rewriteIdx % c.micros.length];
-    const rawIn = (root.querySelector('#rewrite-input')?.value || '').trim();
-    state.rewriteInput = rawIn;
-    const norm = (s) => s.toLowerCase().replace(/[^a-z0-9'\s-]/g, '').replace(/\s+/g, ' ').trim();
-    const cleanTarget = norm(targetM.word.replace(/\s*\(.*?\)/g, ''));
-    const userVal = norm(rawIn);
-    const exLower = (targetM.example?.en || '').toLowerCase();
-    const firstWord = cleanTarget.split(/[\s/]+/)[0];
-    const isHit = userVal && (
-      userVal === cleanTarget ||
-      cleanTarget.split('/').map((x) => x.trim()).includes(userVal) ||
-      (userVal.length >= 3 && firstWord.length >= 3 && userVal.startsWith(firstWord.slice(0, Math.min(4, firstWord.length))) && exLower.includes(userVal))
-    );
-    if (isHit) {
+    const cleanW = targetM.word.replace(/\s*\(.*?\)/g, '').trim();
+    const escW = cleanW.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const maskedSentence = targetM.example?.en
+      ? targetM.example.en.replace(new RegExp(`\\b${escW}\\w*`, 'i'), '________')
+      : '';
+    const finalMasked = maskedSentence === targetM.example?.en ? `${targetM.example?.en} (____)` : maskedSentence;
+
+    mount.innerHTML = `
+      <section class="rewrite-panel">
+        <div class="toy-panel-head" style="margin-bottom:4px;">
+          <h3 class="toy-panel-title" style="font-size:16px;">✍️ ${isEn ? '30-Second Active Upgrade Sandbox' : '30 秒主动产出沙盒 · 亲手填出精准小词'}</h3>
+          <button class="btn-ghost" id="next-rewrite-btn">${isEn ? 'Switch Prompt' : '换一句'}</button>
+        </div>
+        <div class="section-sub" style="margin-bottom:6px;">
+          ${isEn ? `Upgrade beyond "${c.macro.word}" — cue: ${targetM.en_gloss}` : `别用笼统大词「${c.macro.word}」，根据语境亲自拼出更精准的小词（线索：${targetM.zh} · ${targetM.when_to_use || ''}）`}
+        </div>
+        <div style="font-size:16px; font-weight:700; margin-bottom:2px;">${state.rewriteOk ? targetM.example?.en : finalMasked}</div>
+        ${isEn ? '' : `<div class="section-sub">${targetM.example?.zh || ''}</div>`}
+        <div class="rewrite-row">
+          <input type="text" id="rewrite-input" class="rewrite-input" value="${escAttr(state.rewriteInput)}" placeholder="${isEn ? 'Type the exact micro word and press Enter…' : '输入精准小词，按回车校验…'}" autocomplete="off" spellcheck="false" />
+          <button class="btn-primary" id="check-rewrite-btn">${isEn ? 'Check (Enter)' : '校验 (Enter)'}</button>
+          ${state.rewriteMissCount > 0 && !state.rewriteOk ? `<button class="btn-ghost" id="reveal-rewrite-btn">${isEn ? 'Reveal' : '揭晓答案'}</button>` : ''}
+        </div>
+        ${state.rewriteFeedback ? `<div class="challenge-feedback ${state.rewriteOk ? 'ok' : 'miss'}" style="margin-top:8px;">${state.rewriteFeedback}</div>` : ''}
+      </section>
+    `;
+
+    const checkRewrite = () => {
+      const rawIn = (mount.querySelector('#rewrite-input')?.value || '').trim();
+      state.rewriteInput = rawIn;
+      const norm = (s) => s.toLowerCase().replace(/[^a-z0-9'\s-]/g, '').replace(/\s+/g, ' ').trim();
+      const cleanTarget = norm(targetM.word.replace(/\s*\(.*?\)/g, ''));
+      const userVal = norm(rawIn);
+      const exLower = (targetM.example?.en || '').toLowerCase();
+      const firstWord = cleanTarget.split(/[\s/]+/)[0];
+      const isHit = userVal && (
+        userVal === cleanTarget ||
+        cleanTarget.split('/').map((x) => x.trim()).includes(userVal) ||
+        (userVal.length >= 3 && firstWord.length >= 3 && userVal.startsWith(firstWord.slice(0, Math.min(4, firstWord.length))) && exLower.includes(userVal))
+      );
+      if (isHit) {
+        state.rewriteOk = true;
+        state.calib.producePass = true;
+        state.rewriteFeedback = isEn
+          ? `✓ Sharp upgrade! "${targetM.word}" fits cleanly here.`
+          : `✓ 升级成功！「${targetM.word}」精准替换了平庸大词「${c.macro.word}」！`;
+        if (targetM.example?.en) speakEnglish(targetM.example.en);
+        syncCalibUi(mount.querySelector('#check-rewrite-btn'));
+        renderRewriteBox(false);
+      } else {
+        state.rewriteMissCount += 1;
+        addMistake(c.id);
+        const hintLetter = cleanTarget.slice(0, 2);
+        state.rewriteFeedback = isEn
+          ? `Not quite — starts with "${hintLetter}…" (${targetM.en_gloss}). Try typing it again!`
+          : `还没命中——提示：以「${hintLetter}…」开头，表示「${targetM.zh}」，再试着拼一次！`;
+        renderRewriteBox(true);
+      }
+    };
+
+    mount.querySelector('#check-rewrite-btn')?.addEventListener('click', checkRewrite);
+    mount.querySelector('#rewrite-input')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        checkRewrite();
+      }
+    });
+    mount.querySelector('#reveal-rewrite-btn')?.addEventListener('click', () => {
       state.rewriteOk = true;
-      state.calib.producePass = true;
+      state.rewriteInput = targetM.word;
       state.rewriteFeedback = isEn
-        ? `✓ Sharp upgrade! "${targetM.word}" fits cleanly here.`
-        : `✓ 升级成功！「${targetM.word}」精准替换了平庸大词「${c.macro.word}」！`;
-      if (targetM.example?.en) speakEnglish(targetM.example.en);
-      syncCalibUi(root.querySelector('#check-rewrite-btn'));
-    } else {
-      state.rewriteMissCount += 1;
-      addMistake(c.id);
-      const hintLetter = cleanTarget.slice(0, 2);
-      state.rewriteFeedback = isEn
-        ? `Not quite — starts with "${hintLetter}…" (${targetM.en_gloss}). Try typing it again!`
-        : `还没命中——提示：以「${hintLetter}…」开头，表示「${targetM.zh}」，再试着拼一次！`;
+        ? `Answer: "${targetM.word}" — ${targetM.en_gloss}`
+        : `参考升级词：「${targetM.word}」（${targetM.zh}）`;
+      renderRewriteBox(false);
+    });
+    mount.querySelector('#next-rewrite-btn')?.addEventListener('click', () => {
+      state.rewriteIdx = (state.rewriteIdx + 1) % Math.max(1, c.micros.length);
+      state.rewriteInput = '';
+      state.rewriteFeedback = '';
+      state.rewriteOk = false;
+      state.rewriteMissCount = 0;
+      renderRewriteBox(true);
+    });
+    if (keepFocus) {
+      const inp = mount.querySelector('#rewrite-input');
+      if (inp) {
+        inp.focus();
+        inp.setSelectionRange(inp.value.length, inp.value.length);
+      }
     }
-    renderClusterStudio(root);
   };
-  root.querySelector('#check-rewrite-btn')?.addEventListener('click', checkRewrite);
-  root.querySelector('#rewrite-input')?.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      e.preventDefault();
-      checkRewrite();
-    }
-  });
-  root.querySelector('#reveal-rewrite-btn')?.addEventListener('click', () => {
-    const targetM = c.micros[state.rewriteIdx % c.micros.length];
-    state.rewriteOk = true;
-    state.rewriteInput = targetM.word;
-    state.rewriteFeedback = isEn
-      ? `Answer: "${targetM.word}" — ${targetM.en_gloss}`
-      : `参考升级词：「${targetM.word}」（${targetM.zh}）`;
-    renderClusterStudio(root);
-  });
-  root.querySelector('#next-rewrite-btn')?.addEventListener('click', () => {
-    state.rewriteIdx = (state.rewriteIdx + 1) % Math.max(1, c.micros.length);
-    state.rewriteInput = '';
-    state.rewriteFeedback = '';
-    state.rewriteOk = false;
-    state.rewriteMissCount = 0;
-    renderClusterStudio(root);
-  });
+  renderRewriteBox(false);
   root.querySelector('#toggle-cloze-btn')?.addEventListener('click', () => {
     state.clozeMode = !state.clozeMode;
     state.clozeSelectedWord = null;
@@ -1657,7 +1674,9 @@ function render() {
   else if (state.view === 'series') renderSeriesList(root);
   else if (state.view === 'series-detail') renderSeriesDetail(root);
   else if (state.view === 'arena') {
-    renderArena(root, state, (cid) => navigate('cluster', cid), (tool) => navigate('toolkit', tool), (sid) => navigate('series-detail', sid));
+    const initSrc = state.arenaInitialSource;
+    state.arenaInitialSource = null;
+    renderArena(root, state, (cid) => navigate('cluster', cid), (tool) => navigate('toolkit', tool), (sid) => navigate('series-detail', sid), initSrc);
   }
   else if (state.view === 'toolkit') {
     renderToolkit(root, state.toolkit, state.langMode, state.activeTool, (nextTool) => {

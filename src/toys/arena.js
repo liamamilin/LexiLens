@@ -219,9 +219,13 @@ const DIAG_META = {
   },
 };
 
-export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}, onOpenSeries = () => {}) {
+export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}, onOpenSeries = () => {}, initialSource = null) {
   const isEn = state.langMode === 'en';
-  let sourceMode = 'all'; // 'all' | 'toolkit' | 'starred' | 'mastered' | seriesId
+  let sourceMode = initialSource || 'all';
+  let answerMode = 'choice'; // 'choice' | 'typing'
+  let typingVal = '';
+  let typingMissCount = 0;
+  let typingHint = ''; // 'all' | 'toolkit' | 'starred' | 'mastered' | seriesId
   let roundSize = 5;
   let phase = 'lobby'; // 'lobby' | 'playing' | 'summary'
   let questions = [];
@@ -264,6 +268,9 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     combo = 0;
     maxCombo = 0;
     answeredWord = null;
+    typingVal = '';
+    typingMissCount = 0;
+    typingHint = '';
     history = [];
     startedAt = Date.now();
     paint();
@@ -348,10 +355,13 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
           </div>
 
           <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:14px; padding-top:14px; border-top:1px dashed var(--border);">
-            <div style="display:flex; gap:8px; align-items:center;">
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
               <span class="section-sub">${isEn ? 'Questions:' : '单局题量：'}</span>
               <button class="switch-btn ${roundSize === 5 ? 'active' : ''}" data-size="5">5 ${isEn ? 'Q (~2m)' : '题快刷'}</button>
               <button class="switch-btn ${roundSize === 10 ? 'active' : ''}" data-size="10">10 ${isEn ? 'Q' : '题加练'}</button>
+              <span class="section-sub" style="margin-left:8px;">${isEn ? 'Mode:' : '作答方式：'}</span>
+              <button class="switch-btn ${answerMode === 'choice' ? 'active' : ''}" data-amode="choice">⚡ ${isEn ? '4-Choice' : '4 选 1'}</button>
+              <button class="switch-btn ${answerMode === 'typing' ? 'active' : ''}" data-amode="typing">✍️ ${isEn ? 'Active Typing' : '主动拼写'}</button>
             </div>
             <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
               <button class="btn-ghost" id="arena-diag-btn" title="${isEn ? '6-question diagnostic across all 5 dimensions' : '横跨五大维度定位当前认知缺口，推荐最适合你的切入路线'}">
@@ -374,6 +384,12 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       root.querySelectorAll('[data-src]').forEach((btn) => {
         btn.addEventListener('click', () => {
           sourceMode = btn.dataset.src;
+          paint();
+        });
+      });
+      root.querySelectorAll('[data-amode]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          answerMode = btn.dataset.amode;
           paint();
         });
       });
@@ -564,29 +580,45 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
 
         ${promptHtml}
 
-        <div class="arena-options">
-          ${q.options
-            .map((opt, idx) => {
-              let cls = 'arena-opt';
-              if (answeredWord) {
-                if (opt.word === q.answer) cls += ' correct';
-                else if (opt.word === answeredWord) cls += ' wrong';
-              }
-              return `
-                <button class="${cls}" data-ans="${opt.word.replace(/"/g, '&quot;')}" ${answeredWord ? 'disabled' : ''}>
-                  <div style="display:flex; align-items:center;">
-                    <span class="arena-key-hint">${idx + 1}</span>
-                    <strong style="font-size:17px;">${opt.word}</strong>
-                  </div>
-                  ${answeredWord && !isEn ? `<span class="section-sub">${opt.zh}</span>` : ''}
-                </button>
-              `;
-            })
-            .join('')}
-        </div>
-        <div class="section-sub" style="margin-top:10px; text-align:right;">
-          ${isEn ? 'Keys: 1–4 pick · Enter next · Space audio' : '快捷键：1–4 选答案 · Enter 下一题 · Space 听发音'}
-        </div>
+        ${
+          answerMode === 'typing' && !isTk && !answeredWord
+            ? `
+          <div class="rewrite-row" style="margin-top:0;">
+            <input type="text" id="arena-type-input" class="rewrite-input" value="${typingVal.replace(/"/g, '&quot;')}" placeholder="${isEn ? 'Type the exact word and press Enter…' : '输入精准小词，按回车提交…'}" autocomplete="off" spellcheck="false" />
+            <button class="btn-primary" id="arena-type-check">${isEn ? 'Check (Enter)' : '校验 (Enter)'}</button>
+            ${typingMissCount > 0 ? `<button class="btn-ghost" id="arena-type-giveup">${isEn ? 'Reveal Answer' : '揭晓答案'}</button>` : ''}
+          </div>
+          ${typingHint ? `<div class="challenge-feedback miss" style="margin-top:8px;">${typingHint}</div>` : ''}
+          <div class="section-sub" style="margin-top:8px;">
+            ${isEn ? 'Active recall mode: type from memory, press Enter to check.' : '主动产出模式：根据语境拼出精准词，回车校验（错一次给首字母线索，不直接剧透）。'}
+          </div>
+        `
+            : `
+          <div class="arena-options">
+            ${q.options
+              .map((opt, idx) => {
+                let cls = 'arena-opt';
+                if (answeredWord) {
+                  if (opt.word === q.answer) cls += ' correct';
+                  else if (opt.word === answeredWord) cls += ' wrong';
+                }
+                return `
+                  <button class="${cls}" data-ans="${opt.word.replace(/"/g, '&quot;')}" ${answeredWord ? 'disabled' : ''}>
+                    <div style="display:flex; align-items:center;">
+                      <span class="arena-key-hint">${idx + 1}</span>
+                      <strong style="font-size:17px;">${opt.word}</strong>
+                    </div>
+                    ${answeredWord && !isEn ? `<span class="section-sub">${opt.zh}</span>` : ''}
+                  </button>
+                `;
+              })
+              .join('')}
+          </div>
+          <div class="section-sub" style="margin-top:10px; text-align:right;">
+            ${isEn ? 'Keys: 1–4 pick · Enter next · Space audio' : '快捷键：1–4 选答案 · Enter 下一题 · Space 听发音'}
+          </div>
+        `
+        }
 
         ${
           answeredWord
@@ -643,10 +675,57 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       });
     });
 
+    const submitTyping = () => {
+      if (answeredWord) return;
+      const rawIn = (root.querySelector('#arena-type-input')?.value || '').trim();
+      typingVal = rawIn;
+      const norm = (s) => s.toLowerCase().replace(/[^a-z0-9'\s-]/g, '').replace(/\s+/g, ' ').trim();
+      const targetClean = norm(q.answer.replace(/\s*\(.*?\)/g, ''));
+      const userClean = norm(rawIn);
+      const isHit = userClean && (userClean === targetClean || targetClean.split('/').map((x) => x.trim()).includes(userClean));
+      if (isHit) {
+        answeredWord = q.answer;
+        score += 1;
+        combo += 1;
+        if (combo > maxCombo) maxCombo = combo;
+        if (q.cluster?.id) removeMistake(q.cluster.id);
+        burstConfetti(root.querySelector('#arena-type-check'));
+        speakEnglish(ansExampleEn || q.answer);
+        history.push({ q, ok: true });
+        paint();
+      } else {
+        typingMissCount += 1;
+        const prefix = targetClean.slice(0, 2);
+        typingHint = isEn
+          ? `Close! Starts with "${prefix}…" (${q.target?.en_gloss || ''}). Try once more!`
+          : `还没命中——提示：以「${prefix}…」开头（${q.target?.zh || ''}），再试一次！`;
+        paint();
+        const inp = root.querySelector('#arena-type-input');
+        if (inp) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
+      }
+    };
+    root.querySelector('#arena-type-check')?.addEventListener('click', submitTyping);
+    root.querySelector('#arena-type-input')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { e.preventDefault(); submitTyping(); }
+    });
+    root.querySelector('#arena-type-giveup')?.addEventListener('click', () => {
+      answeredWord = typingVal || '(skipped)';
+      combo = 0;
+      if (q.cluster?.id) addMistake(q.cluster.id);
+      history.push({ q, ok: false });
+      paint();
+    });
+    if (answerMode === 'typing' && !isTk && !answeredWord && typingMissCount === 0) {
+      setTimeout(() => root.querySelector('#arena-type-input')?.focus(), 50);
+    }
+
     root.querySelector('#arena-next-btn')?.addEventListener('click', () => {
       if (qIdx + 1 < questions.length) {
         qIdx += 1;
         answeredWord = null;
+        typingVal = '';
+        typingMissCount = 0;
+        typingHint = '';
         paint();
         const nextQ = questions[qIdx];
         if (nextQ?.type === 'audio') setTimeout(() => speakEnglish(nextQ.target.word), 200);

@@ -488,6 +488,18 @@ function renderNumbersPanel(container, data, isEn) {
   let activeCatIdx = 0;
   let numQuizIdx = 0;
   let numQuizFb = '';
+  const REV_POOL = [
+    { n: 350000, zh: '35 万', en: 'three hundred fifty thousand' },
+    { n: 2800000, zh: '280 万', en: 'two million, eight hundred thousand' },
+    { n: 15000000, zh: '1,500 万', en: 'fifteen million' },
+    { n: 100000000, zh: '1 亿', en: 'one hundred million' },
+    { n: 450000000, zh: '4.5 亿', en: 'four hundred fifty million' },
+    { n: 2000000000, zh: '20 亿', en: 'two billion' },
+  ];
+  let revIdx = 0;
+  let revInput = '';
+  let revFb = '';
+  let revOk = false;
 
   const NUM_QUIZ = [
     {
@@ -567,6 +579,21 @@ function renderNumbersPanel(container, data, isEn) {
             </div>
           </div>
         </div>
+
+        <div class="challenge-box">
+          <div class="challenge-head">
+            <span>🎯 ${isEn ? `Reverse Production Drill (${revIdx + 1}/${REV_POOL.length})` : `反向产出训练：把中文大数写出英文或阿拉伯数字 (${revIdx + 1}/${REV_POOL.length})`}</span>
+            <button class="btn-ghost" id="next-rev-num">${isEn ? 'Next Number →' : '换一个数 →'}</button>
+          </div>
+          <div style="font-size:16px; font-weight:700; margin-bottom:6px;">
+            ${isEn ? `Write "${REV_POOL[revIdx].zh}" (${REV_POOL[revIdx].n.toLocaleString('en-US')}) in English words:` : `请把「${REV_POOL[revIdx].zh}」写成英文读法或带 0 数字（如 350000 / one hundred million）：`}
+          </div>
+          <div class="rewrite-row" style="margin-top:4px;">
+            <input type="text" id="rev-num-input" class="rewrite-input" value="${escAttr(revInput)}" placeholder="${isEn ? 'e.g. one hundred million' : '输入英文读法或纯数字，回车校验…'}" autocomplete="off" spellcheck="false" />
+            <button class="btn-primary" id="check-rev-num">${isEn ? 'Check (Enter)' : '校验 (Enter)'}</button>
+          </div>
+          ${revFb ? `<div class="challenge-feedback ${revOk ? 'ok' : 'miss'}" style="margin-top:8px;">${revFb}</div>` : ''}
+        </div>
       </section>
 
       <section class="toy-panel">
@@ -640,6 +667,45 @@ function renderNumbersPanel(container, data, isEn) {
     container.querySelector('#next-num-quiz')?.addEventListener('click', () => {
       numQuizIdx = (numQuizIdx + 1) % NUM_QUIZ.length;
       numQuizFb = '';
+      paint();
+    });
+    const checkRevNum = () => {
+      const item = REV_POOL[revIdx];
+      const raw = (container.querySelector('#rev-num-input')?.value || '').trim();
+      revInput = raw;
+      const digitsOnly = raw.replace(/[,_\s]/g, '');
+      const normWords = raw.toLowerCase().replace(/[-,]/g, ' ').replace(/\band\b/g, ' ').replace(/\s+/g, ' ').trim();
+      const targetWords = item.en.toLowerCase().replace(/[-,]/g, ' ').replace(/\s+/g, ' ').trim();
+      const hitDigits = /^\d+$/.test(digitsOnly) && Number(digitsOnly) === item.n;
+      const hitWords = normWords === targetWords;
+      if (hitDigits || hitWords) {
+        revOk = true;
+        revFb = isEn
+          ? `✓ Spot on! ${item.n.toLocaleString('en-US')} = "${item.en}".`
+          : `✓ 精准换算！「${item.zh}」= ${item.n.toLocaleString('en-US')} = ${item.en}！`;
+        speakEnglish(item.en);
+      } else {
+        revOk = false;
+        const zeros = String(item.n).length - 1;
+        revFb = isEn
+          ? `Not quite — hint: ${item.n.toLocaleString('en-US')} has ${zeros} digits after the lead figure. Check 3-digit grouping!`
+          : `再对齐一下位数：「${item.zh}」共有 ${String(item.n).length} 位数，按英文 3 位一撇拆成 ${item.n.toLocaleString('en-US').split(',').length} 节（thousand / million / billion），再试一次！`;
+      }
+      paint();
+      if (!revOk) {
+        const el = container.querySelector('#rev-num-input');
+        if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+      }
+    };
+    container.querySelector('#check-rev-num')?.addEventListener('click', checkRevNum);
+    container.querySelector('#rev-num-input')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { e.preventDefault(); checkRevNum(); }
+    });
+    container.querySelector('#next-rev-num')?.addEventListener('click', () => {
+      revIdx = (revIdx + 1) % REV_POOL.length;
+      revInput = '';
+      revFb = '';
+      revOk = false;
       paint();
     });
     container.querySelector('#tk-bignum')?.addEventListener('change', (e) => {
@@ -1010,6 +1076,11 @@ function renderIrregularPanel(container, data, isEn) {
           : `${missed}还没拼对——参考所属音变家族「${drillVerb.familyPattern}」（${drillVerb.familyDesc}），再试一次！`;
       }
       paint();
+      if (!pOk || !ppOk) {
+        const focusSel = !pOk ? '#drill-past-input' : '#drill-pp-input';
+        const el = container.querySelector(focusSel);
+        if (el) { el.focus(); el.select(); }
+      }
     };
     container.querySelector('#check-drill-btn')?.addEventListener('click', checkIrrDrill);
     ['#drill-past-input', '#drill-pp-input'].forEach((sel) => {
