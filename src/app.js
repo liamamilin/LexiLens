@@ -23,7 +23,7 @@ const state = {
   clozeSelectedWord: null,
   clozeSolved: new Set(),
   autoSpeak: false,
-  modelFirst: localStorage.getItem('vocab_garden_model_first_v1') === '1',
+  modelFirst: (() => { try { return localStorage.getItem('vocab_garden_model_first_v1') === '1'; } catch { return false; } })(),
   microsRevealed: false,
   view: 'playground', // 'playground' | 'series' | 'series-detail' | 'map' | 'clusters' | 'cluster'
   activeClusterId: null,
@@ -1080,9 +1080,9 @@ function renderClusterStudio(root) {
         .map((m, idx) => {
           const isHidden = state.clozeMode && !state.clozeSolved.has(m.word);
           const cleanW = m.word.replace(/\s*\(.*?\)/g, '').trim();
-          const escW = cleanW.replace(/[.*+?^${}()|[\]\]/g, '\$&');
+          const escW = cleanW.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
           const masked = isHidden
-            ? m.example.en.replace(new RegExp(`\b${escW}\w*`, 'i'), '________')
+            ? m.example.en.replace(new RegExp(`\\b${escW}\\w*`, 'i'), '________')
             : m.example.en;
           const displayEx = isHidden && masked === m.example.en ? `${m.example.en.replace(/\S+/, '________')}` : masked;
           return `
