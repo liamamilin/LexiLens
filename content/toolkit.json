@@ -2498,7 +2498,9 @@
         "trap_zh": "只要大脑把它看成“有边界的容器”（房间、城市、月份、情绪状态），就用 in。",
         "quiz_en": "We got caught ____ a sudden downpour on the way home.",
         "quiz_zh": "回家路上我们被一场突如其来的暴雨困住了。",
-        "quiz_cue_zh": "被雨幕四面八方“包裹在里面”"
+        "quiz_cue_zh": "被雨幕四面八方“包裹在里面”",
+        "puzzle_zh": "为什么房间、七月、雨里和“热恋中（in love）”，在英语里全用同一个 in？",
+        "puzzle_en": "Why do a room, July, heavy rain, and \"in love\" all share \"in\"?"
       },
       {
         "word": "on",
@@ -2516,7 +2518,9 @@
         "trap_zh": "不管水平还是竖直（墙上的画 on the wall、屏幕 on the screen），只要“贴着表面”就是 on。",
         "quiz_en": "That photo looks much sharper ____ a matte screen.",
         "quiz_zh": "那张照片在雾面屏幕上看起来清晰得多。",
-        "quiz_cue_zh": "画面直接“贴附在 2D 表面”上"
+        "quiz_cue_zh": "画面直接“贴附在 2D 表面”上",
+        "puzzle_zh": "为什么墙上的画、手机屏幕、周一和“打折中（on sale）”，全用同一个 on？",
+        "puzzle_en": "Why do a wall painting, a screen, Monday, and \"on sale\" all share \"on\"?"
       },
       {
         "word": "at",
@@ -2534,7 +2538,9 @@
         "trap_zh": "in the cafe 强调“在室内”，at the cafe 把咖啡馆当成地图上的一个“集合坐标点”。",
         "quiz_en": "Water boils ____ 100 degrees Celsius at sea level.",
         "quiz_zh": "在海平面气压下，水在 100 摄氏度沸腾。",
-        "quiz_cue_zh": "温度刻度上的“精确落点”"
+        "quiz_cue_zh": "温度刻度上的“精确落点”",
+        "puzzle_zh": "为什么咖啡馆门口、8:30、100°C 和“擅长下棋（good at）”，全用同一个 at？",
+        "puzzle_en": "Why do a doorway, 8:30, 100°C, and \"good at chess\" all share \"at\"?"
       },
       {
         "word": "above",
@@ -2552,7 +2558,9 @@
         "trap_zh": "海拔、气温、平均分这类“基准刻度以上”用 above；正上方遮盖或跨过用 over。",
         "quiz_en": "Her test score was well ____ the class average.",
         "quiz_zh": "她的测验成绩远高于全班平均线。",
-        "quiz_cue_zh": "高出一条抽象“水平基准线”"
+        "quiz_cue_zh": "高出一条抽象“水平基准线”",
+        "puzzle_zh": "为什么海拔、气温高于平均线、无可怀疑（above suspicion）不用 over 而用 above？",
+        "puzzle_en": "Why do altitude, average scores, and \"above suspicion\" use \"above\" instead of \"over\"?"
       },
       {
         "word": "over",
@@ -2570,7 +2578,9 @@
         "trap_zh": "over 自带“正上方覆盖”或“拱桥越过”的画面感，所以“跨过周末”是 over the weekend。",
         "quiz_en": "We stayed in a cozy cabin ____ the long weekend.",
         "quiz_zh": "我们在小长假期间住在一间温馨的小木屋里。",
-        "quiz_cue_zh": "像拱桥一样“横跨整个周末时段”"
+        "quiz_cue_zh": "像拱桥一样“横跨整个周末时段”",
+        "puzzle_zh": "为什么桌上的灯、跨过整个周末（over the weekend）和“感冒痊愈（get over）”全用 over？",
+        "puzzle_en": "Why do a hanging lamp, a whole weekend, and \"get over a cold\" all use \"over\"?"
       },
       {
         "word": "under",
@@ -2588,7 +2598,9 @@
         "trap_zh": "头顶有东西罩着（桥下、树下、压力下、法律下）一律用 under。",
         "quiz_en": "The bridge is closed because it is still ____ repair.",
         "quiz_zh": "这座桥暂时封闭，因为它还在维修中。",
-        "quiz_cue_zh": "正处于某个流程/框架的“笼罩之下”"
+        "quiz_cue_zh": "正处于某个流程/框架的“笼罩之下”",
+        "puzzle_zh": "为什么树下、压力下（under pressure）和“维修中（under repair）”全用同一个 under？",
+        "puzzle_en": "Why do a shade tree, stress, and \"under repair\" all share \"under\"?"
       },
       {
         "word": "below",
@@ -2606,7 +2618,9 @@
         "trap_zh": "零下五度是 five degrees below zero，不说 under zero。",
         "quiz_en": "Temperatures dropped five degrees ____ freezing last night.",
         "quiz_zh": "昨晚气温降到了冰点以下五度。",
-        "quiz_cue_zh": "掉到“冰点刻度线”下方"
+        "quiz_cue_zh": "掉到“冰点刻度线”下方",
+        "puzzle_zh": "为什么“零下五度”是 below zero，而不是 under zero？",
+        "puzzle_en": "Why is sub-zero temperature \"below zero\" rather than \"under zero\"?"
       },
       {
         "word": "between",
@@ -2624,7 +2638,9 @@
         "trap_zh": "只要是清晰列出的独立个体之间（哪怕三个国家签协议），都可以用 between。",
         "quiz_en": "Just ____ you and me, I think the simpler logo works better.",
         "quiz_zh": "私下跟你说，我觉得更简洁的那个标志更好看。",
-        "quiz_cue_zh": "只存在于“你和我两方”之间的私密空间"
+        "quiz_cue_zh": "只存在于“你和我两方”之间的私密空间",
+        "puzzle_zh": "为什么“两点到四点”和“就咱俩知道（between you and me）”都用 between？",
+        "puzzle_en": "Why do \"2 to 4 p.m.\" and \"between you and me\" both use \"between\"?"
       },
       {
         "word": "among",
@@ -2642,7 +2658,9 @@
         "trap_zh": "不强调左右两个边界，而是“融入一片群体/树林/人群”，用 among。",
         "quiz_en": "Podcasts have become hugely popular ____ daily commuters.",
         "quiz_zh": "播客在日常通勤族中间变得非常受欢迎。",
-        "quiz_cue_zh": "身处一个“复数人群集合”内部"
+        "quiz_cue_zh": "身处一个“复数人群集合”内部",
+        "puzzle_zh": "为什么“在松林里”和“在通勤族中很火（popular among）”都用 among？",
+        "puzzle_en": "Why do \"pine trees\" and \"popular among commuters\" both share \"among\"?"
       },
       {
         "word": "into",
@@ -2660,7 +2678,9 @@
         "trap_zh": "in 是“已经在里面”（静态），into 是“正在走进去”（跨过边界的动作）。",
         "quiz_en": "A quick coffee chat turned ____ a two-hour brainstorm.",
         "quiz_zh": "一次简短的咖啡闲聊变成了一场两小时的头脑风暴。",
-        "quiz_cue_zh": "从一种形态“动态转入”另一种形态"
+        "quiz_cue_zh": "从一种形态“动态转入”另一种形态",
+        "puzzle_zh": "为什么“投币进机器”和“闲聊变成头脑风暴（turn into）”都用 into？",
+        "puzzle_en": "Why do dropping a coin and \"turning into a brainstorm\" both use \"into\"?"
       },
       {
         "word": "out of",
@@ -2678,7 +2698,9 @@
         "trap_zh": "容器空了就是“用光/断货”（run out of time / out of stock），全是空间原型的直接投影！",
         "quiz_en": "Sorry, that jacket is completely ____ stock in medium.",
         "quiz_zh": "抱歉，那件夹克中码已经彻底断货了。",
-        "quiz_cue_zh": "库存容器“已经清空出来”了"
+        "quiz_cue_zh": "库存容器“已经清空出来”了",
+        "puzzle_zh": "为什么“从包里掏东西”和“彻底断货（out of stock）”用的是同一个 out of？",
+        "puzzle_en": "Why do pulling from a bag and \"out of stock\" share \"out of\"?"
       },
       {
         "word": "onto",
@@ -2696,7 +2718,9 @@
         "trap_zh": "jump on the bed 是在床上原地蹦，jump onto the bed 是从地板跳上床！",
         "quiz_en": "He stepped ____ the stage as the spotlight turned on.",
         "quiz_zh": "聚光灯亮起时，他迈步走上了舞台。",
-        "quiz_cue_zh": "从台下“动态踏上”2D 舞台表面"
+        "quiz_cue_zh": "从台下“动态踏上”2D 舞台表面",
+        "puzzle_zh": "为什么 jump on the bed 和 jump onto the bed 画面完全不同？",
+        "puzzle_en": "Why do \"jump on the bed\" and \"jump onto the bed\" paint two different scenes?"
       },
       {
         "word": "off",
@@ -2714,7 +2738,9 @@
         "trap_zh": "on 是“贴上接通”，off 就是它的精准反面“脱离断开”（take off / turn off / 20% off）。",
         "quiz_en": "I am taking Friday ____ to visit my family.",
         "quiz_zh": "我周五请一天假回家看家人。",
-        "quiz_cue_zh": "从日常工作轨道上“脱离休假”"
+        "quiz_cue_zh": "从日常工作轨道上“脱离休假”",
+        "puzzle_zh": "为什么“树叶飘落”、“减价 20%（20% off）”和“周五休假（take Friday off）”全用 off？",
+        "puzzle_en": "Why do a falling leaf, \"20% off\", and \"a day off\" all share \"off\"?"
       },
       {
         "word": "through",
@@ -2732,7 +2758,9 @@
         "trap_zh": "穿过森林、隧道、人群、玻璃（立体内部）用 through；横过马路、桥梁（平面）用 across。",
         "quiz_en": "She improved her fluency ____ daily five-minute shadowing.",
         "quiz_zh": "她通过每天五分钟的跟读提升了流利度。",
-        "quiz_cue_zh": "“穿过”一整段持续过程/渠道达成结果"
+        "quiz_cue_zh": "“穿过”一整段持续过程/渠道达成结果",
+        "puzzle_zh": "为什么“穿过隧道”、“周一到周五”和“通过练习学会”全都能用 through？",
+        "puzzle_en": "Why do a tunnel, \"Monday through Friday\", and \"learn through practice\" all use \"through\"?"
       },
       {
         "word": "across",
@@ -2750,7 +2778,9 @@
         "trap_zh": "across 强调贴着平面“横穿到对岸”，所以“让对方听懂”叫 get the idea across。",
         "quiz_en": "A clear diagram helps get a complex idea ____ in seconds.",
         "quiz_zh": "一张清晰的图示能在几秒内把复杂想法传达清楚。",
-        "quiz_cue_zh": "像过桥一样把想法“横传到对方那边”"
+        "quiz_cue_zh": "像过桥一样把想法“横传到对方那边”",
+        "puzzle_zh": "为什么“过桥”和“把想法传达清楚（get an idea across）”用的是同一个 across？",
+        "puzzle_en": "Why do crossing a bridge and \"getting an idea across\" share \"across\"?"
       },
       {
         "word": "along",
@@ -2768,7 +2798,171 @@
         "trap_zh": "顺着河岸、走廊、马路边一直走，用 along；横穿马路才用 across。",
         "quiz_en": "Old stone lanterns line the walkway ____ the canal.",
         "quiz_zh": "古老的石灯笼沿着运河步道一字排开。",
-        "quiz_cue_zh": "顺着一条“1D 线状边缘”延伸"
+        "quiz_cue_zh": "顺着一条“1D 线状边缘”延伸",
+        "puzzle_zh": "为什么“沿着河岸骑车”和“相处融洽（get along）”用的是同一个 along？",
+        "puzzle_en": "Why do biking by a river and \"getting along with someone\" share \"along\"?"
+      }
+    ],
+    "transfer_drills": [
+      {
+        "prep": "under",
+        "phrase": "under the radar",
+        "sentence_en": "The indie studio stayed under the radar until its tiny app went viral.",
+        "sentence_zh": "这家独立工作室在它的小应用爆火之前，一直保持着 under the radar。",
+        "options_zh": [
+          "悄悄行事、不被外界察觉",
+          "站在风口浪尖、备受瞩目",
+          "彻底破产退出市场"
+        ],
+        "options_en": [
+          "Quietly unnoticed by the public",
+          "In the spotlight with huge attention",
+          "Shut down completely"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（雷达扫描波束正下方）→ 雷达扫不到 → 引申为“低调潜行、不被察觉”。",
+        "chain_en": "Spatial core (directly beneath a radar beam) → undetected → quietly unnoticed.",
+        "cue_zh": "回到 under 的空间原型：处于上方扫描线的「正下方遮蔽处」，不会被扫到。"
+      },
+      {
+        "prep": "on",
+        "phrase": "on thin ice",
+        "sentence_en": "After missing two deadlines, he knew he was skating on thin ice.",
+        "sentence_zh": "连续错过两个截止日期后，他知道自己正处在 on thin ice 的境地。",
+        "options_zh": [
+          "处境危险、随时可能出事",
+          "冷静克制、头脑非常清醒",
+          "进度飞快、滑行毫无阻力"
+        ],
+        "options_en": [
+          "In a risky spot where one slip causes trouble",
+          "Calm and cool-headed under stress",
+          "Moving forward effortlessly"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（踩在极薄的冰面 2D 表面上）→ 稍一用力表面就裂 → 引申为“如履薄冰、处境危险”。",
+        "chain_en": "Spatial core (resting on a fragile thin surface) → ready to crack → in a risky situation.",
+        "cue_zh": "回到 on 的空间原型：整个人的重量正「贴着踩在」一层随时会裂的薄冰表面上。"
+      },
+      {
+        "prep": "through",
+        "phrase": "see through someone",
+        "sentence_en": "She saw right through his polite excuse in two seconds.",
+        "sentence_zh": "她两秒钟就对他客套的借口 see right through 了。",
+        "options_zh": [
+          "一眼看穿伪装背后的真实意图",
+          "完全忽略没听见对方的话",
+          "仔细照着对方的方案执行"
+        ],
+        "options_en": [
+          "Spot the true motive behind a disguise",
+          "Ignore what the person said",
+          "Follow someone else's plan closely"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（视线像穿过透明立体一样从一端穿到另一端）→ 穿透表面伪装 → 引申为“一眼看穿”。",
+        "chain_en": "Spatial core (vision passing straight through a 3D layer) → past the disguise → detect the real motive.",
+        "cue_zh": "回到 through 的空间原型：视线「从正面直接穿透立体内部」看到了背面藏着的东西。"
+      },
+      {
+        "prep": "above",
+        "phrase": "above board",
+        "sentence_en": "Every fee is listed clearly so the whole deal stays above board.",
+        "sentence_zh": "每笔费用都写得清清楚楚，好让整笔交易保持 above board。",
+        "options_zh": [
+          "光明正大、公开透明（不搞桌下交易）",
+          "价格高得离谱、超出预算",
+          "由董事会高层直接拍板"
+        ],
+        "options_en": [
+          "Open, honest, and completely transparent",
+          "Way too expensive for the budget",
+          "Decided only by top executives"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（牌手的双手放在桌面水平线以上）→ 人人都能看见，没藏牌 → 引申为“公开透明、光明正大”。",
+        "chain_en": "Spatial core (hands kept above the table level) → visible to everyone → open and honest.",
+        "cue_zh": "回到 above 的空间原型：处在「牌桌水平线之上」（反面是桌面下搞小动作）。"
+      },
+      {
+        "prep": "in",
+        "phrase": "in the dark",
+        "sentence_en": "Don't keep the engineering team in the dark about the launch delay.",
+        "sentence_zh": "关于上线延期的事，别让工程团队一直处于 in the dark。",
+        "options_zh": [
+          "蒙在鼓里、完全不知情",
+          "熬夜加班到天黑",
+          "故意把界面调成暗黑模式"
+        ],
+        "options_en": [
+          "Uninformed and left guessing",
+          "Working late into the night",
+          "Switching an app to dark mode"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（人被黑暗这个 3D 容器四面包裹）→ 什么都看不见 → 引申为“被蒙在鼓里、不知情”。",
+        "chain_en": "Spatial core (wrapped inside a dark 3D space) → unable to see → kept uninformed.",
+        "cue_zh": "回到 in 的空间原型：整个人被「黑暗环境」包裹在里面，看不清外面发生了什么。"
+      },
+      {
+        "prep": "over",
+        "phrase": "over the moon",
+        "sentence_en": "When her fellowship offer arrived, she was over the moon.",
+        "sentence_zh": "收到奖学金录取通知时，她简直 over the moon。",
+        "options_zh": [
+          "欣喜若狂、高兴得飞上天",
+          "遗憾错过了最佳时机",
+          "开始对未来感到迷茫"
+        ],
+        "options_en": [
+          "Thrilled and ecstatic with joy",
+          "Regretful about a missed chance",
+          "Uncertain about the future"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（呈大弧线跃过月亮正上方）→ 情绪高涨到飞越月球 → 引申为“欣喜若狂”。",
+        "chain_en": "Spatial core (leaping in an arc right over the moon) → sky-high emotion → ecstatic.",
+        "cue_zh": "回到 over 的空间原型：像童谣里那样「呈弧线跃过月亮上方」，形容情绪高涨到顶点。"
+      },
+      {
+        "prep": "out of",
+        "phrase": "out of the blue",
+        "sentence_en": "My college roommate texted me out of the blue after five years.",
+        "sentence_zh": "五年没联系的大学室友突然 out of the blue 给我发了条消息。",
+        "options_zh": [
+          "毫无征兆、冷不丁突然发生",
+          "心情低落、刚从郁闷里走出来",
+          "在晴朗的海边度假时"
+        ],
+        "options_en": [
+          "Completely unexpectedly, without warning",
+          "Recovering from a sad mood",
+          "While vacationing by the ocean"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（从晴朗蓝天这个容器里突然冒出来）→ 晴天霹雳 → 引申为“冷不丁、出乎意料”。",
+        "chain_en": "Spatial core (appearing suddenly out of a clear blue sky) → bolt from the blue → completely unexpected.",
+        "cue_zh": "回到 out of 的空间原型：从「一片万里无云的蓝天里突然钻出来」（类似晴天霹雳）。"
+      },
+      {
+        "prep": "off",
+        "phrase": "off the beaten track",
+        "sentence_en": "We skipped the tourist square and found a quiet cafe off the beaten track.",
+        "sentence_zh": "我们避开了游客广场，找了家 off the beaten track 的安静咖啡馆。",
+        "options_zh": [
+          "偏离热门路线、小众清静的地方",
+          "交通彻底瘫痪、根本进不去",
+          "紧挨着主干道、非常显眼"
+        ],
+        "options_en": [
+          "Away from crowded tourist routes; hidden gem",
+          "Blocked by heavy traffic",
+          "Right on the busiest main road"
+        ],
+        "answer_idx": 0,
+        "chain_zh": "空间原型（脱离大家都踩熟的那条主路径）→ 离开人流主线 → 引申为“小众、人迹罕至”。",
+        "chain_en": "Spatial core (stepping off the well-worn main path) → away from crowds → lesser-known hidden spot.",
+        "cue_zh": "回到 off 的空间原型：「脱离/离开」大家常走的那条大路（beaten track）。"
       }
     ]
   }

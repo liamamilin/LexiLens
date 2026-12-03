@@ -1753,14 +1753,19 @@ function renderUkUsPanel(container, data, isEn) {
 
 function renderPrepositionsLab(container, data, isEn) {
   const allItems = data?.items || [];
+  const transferDrills = data?.transfer_drills || [];
   let activeGroup = 'static'; // 'static' | 'motion'
   let activeWord = 'in';
   let activeLayer = 'space'; // 'space' | 'time' | 'metaphor'
-  let blindMode = false;
+  let labMode = 'explore'; // 'explore' | 'blind' | 'transfer'
   let blindIdx = 0;
   let blindMissCount = 0;
   let blindRevealed = false;
   let blindFeedback = null;
+  let trIdx = 0;
+  let trMissCount = 0;
+  let trSolved = false;
+  let trFeedback = null;
 
   function getGroupItems() {
     return allItems.filter((it) => it.group === activeGroup);
@@ -1775,21 +1780,15 @@ function renderPrepositionsLab(container, data, isEn) {
               <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed" />
             </marker>
           </defs>
-          <!-- Reference horizon line -->
           <line x1="20" y1="90" x2="380" y2="90" stroke="var(--border-strong)" stroke-dasharray="5 5" stroke-width="1.5" />
-          <!-- Over arch -->
           <path d="M 140 72 Q 200 22 260 72" fill="none" stroke="var(--fw)" stroke-width="2" stroke-dasharray="4 4" opacity="0.55" />
-          <!-- 3D Box container (in / on / under) -->
           <rect x="138" y="114" width="124" height="106" rx="12" fill="var(--ru-bg)" stroke="var(--ru)" stroke-width="2.5" />
           <line x1="138" y1="114" x2="262" y2="114" stroke="var(--sd)" stroke-width="4" />
           <text x="200" y="210" text-anchor="middle" font-size="11" fill="var(--ink-subtle)">3D Container Box</text>
-          <!-- 0D coordinate pin (at) -->
           <circle cx="80" cy="198" r="7" fill="var(--others)" opacity="0.3" />
           <circle cx="80" cy="198" r="3" fill="var(--others)" />
-          <!-- Two walls for between -->
           <rect x="292" y="106" width="10" height="44" rx="3" fill="var(--border-strong)" />
           <rect x="338" y="106" width="10" height="44" rx="3" fill="var(--border-strong)" />
-          <!-- Cluster dots for among -->
           <circle cx="305" cy="182" r="5" fill="var(--border-strong)" />
           <circle cx="336" cy="180" r="5" fill="var(--border-strong)" />
           <circle cx="308" cy="206" r="5" fill="var(--border-strong)" />
@@ -1804,17 +1803,14 @@ function renderPrepositionsLab(container, data, isEn) {
             <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed" />
           </marker>
         </defs>
-        <!-- Surface plane for onto / off / across -->
         <rect x="132" y="106" width="136" height="24" rx="6" fill="var(--sd-bg)" stroke="var(--sd)" stroke-width="2" />
         <path d="M 110 72 Q 145 72 162 104" fill="none" stroke="var(--fw)" stroke-width="2" marker-end="url(#arr-m)" opacity="0.7" />
         <path d="M 244 104 Q 262 72 292 72" fill="none" stroke="var(--others)" stroke-width="2" marker-end="url(#arr-m)" opacity="0.7" />
         <line x1="142" y1="118" x2="258" y2="118" stroke="var(--sd)" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-m)" />
-        <!-- 3D Tunnel / Box for into / through / out of -->
         <rect x="132" y="148" width="136" height="68" rx="14" fill="var(--ru-bg)" stroke="var(--ru)" stroke-width="2.5" />
         <line x1="68" y1="158" x2="146" y2="158" stroke="var(--fw)" stroke-width="2" marker-end="url(#arr-m)" />
         <line x1="254" y1="158" x2="332" y2="158" stroke="var(--fw)" stroke-width="2" marker-end="url(#arr-m)" />
         <line x1="112" y1="192" x2="288" y2="192" stroke="var(--ru)" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#arr-m)" />
-        <!-- 1D Path line for along -->
         <line x1="56" y1="254" x2="344" y2="254" stroke="var(--border-strong)" stroke-width="5" stroke-linecap="round" />
         <line x1="120" y1="254" x2="280" y2="254" stroke="var(--sd)" stroke-width="2.5" marker-end="url(#arr-m)" />
       </svg>
@@ -1828,114 +1824,175 @@ function renderPrepositionsLab(container, data, isEn) {
     }
     const cur = items.find((it) => it.word === activeWord) || items[0];
     const target = items[blindIdx % Math.max(1, items.length)] || items[0];
+    const tr = transferDrills[trIdx % Math.max(1, transferDrills.length)];
+
+    // Deterministic rotation of transfer options so correct answer isn't always first
+    const trOpts = tr
+      ? (isEn ? tr.options_en : tr.options_zh)
+          .map((txt, origIdx) => ({ txt, origIdx }))
+          .map((_, i, arr) => arr[(i + trIdx) % arr.length])
+      : [];
 
     container.innerHTML = `
       <section class="toy-panel">
         <div class="toy-panel-head">
           <h2 class="toy-panel-title">📦 ${isEn ? 'Spatial & Metaphor Preposition Lab' : '空间原型 → 时间与隐喻介词实验室'} <span class="badge badge-SD">🧠 ${isEn ? 'Derivable Spatial Model' : '空间原型可推'}</span></h2>
-          <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-            <button class="btn-ghost" id="toggle-prep-blind">
-              ${blindMode ? (isEn ? '🧭 Explore Lab' : '🧭 返回自由探索') : (isEn ? '🎯 15s Spatial Blind Test' : '🎯 15 秒空间盲测')}
-            </button>
+          <div class="switch-buttons">
+            <button class="switch-btn ${labMode === 'explore' ? 'active' : ''}" data-pmode="explore">🧭 ${isEn ? 'Explore' : '1. 冲突与模型'}</button>
+            <button class="switch-btn ${labMode === 'blind' ? 'active' : ''}" data-pmode="blind">🎯 ${isEn ? 'Spatial Blind' : '2. 空间盲测'}</button>
+            <button class="switch-btn ${labMode === 'transfer' ? 'active' : ''}" data-pmode="transfer">🚀 ${isEn ? 'Unseen Transfer' : '3. 陌生短语推演'}</button>
           </div>
         </div>
         <p class="toy-prompt">
-          ${isEn ? 'Click any spatial pin on the diagram to see its physical prototype, then switch layers to watch how Space generates Time and Abstract metaphors.' : '先点图里的空间位置建立物理直觉（容器/表面/坐标点/穿行），再一键切换「空间 → 时间 → 抽象隐喻」，一眼看懂为什么英文这样用介词。'}
+          ${isEn ? 'Start from a concrete puzzle, build the physical spatial prototype, and test whether you can deduce brand-new unseen idioms.' : '沿着「原始问题张力 → 物理空间原型 → 推演陌生短语」三步走：先懂为什么，再迁移到没背过的新表达。'}
         </p>
 
-        <div class="scenario-tabs" style="margin-bottom:16px;">
-          <button class="scenario-tab ${activeGroup === 'static' ? 'active' : ''}" data-pgroup="static">
-            📍 ${isEn ? 'Static Position (9: in/on/at/over/above/under/below/between/among)' : '静态位置 (9 个：in / on / at / over / above / under / below / between / among)'}
-          </button>
-          <button class="scenario-tab ${activeGroup === 'motion' ? 'active' : ''}" data-pgroup="motion">
-            🏃 ${isEn ? 'Dynamic Motion (7: into/out of/onto/off/through/across/along)' : '动态路径 (7 个：into / out of / onto / off / through / across / along)'}
-          </button>
-        </div>
-
-        <div class="prep-lab-layout">
-          <div class="prep-svg-stage">
-            ${renderSvgBackdrop()}
-            ${items
-              .map((it) => {
-                const isAct = blindMode ? (blindRevealed && it.word === target.word) : it.word === cur.word;
-                const hideLabel = blindMode && !blindRevealed;
-                return `
-                  <button
-                    class="prep-pin ${isAct ? 'active' : ''} ${hideLabel ? 'blind' : ''}"
-                    data-pword="${escAttr(it.word)}"
-                    style="left:${it.x}%; top:${it.y}%;"
-                    title="${hideLabel ? '点击对应空间位置' : it.word}"
-                  >${hideLabel ? '?' : it.word}</button>
-                `;
-              })
-              .join('')}
-          </div>
-
+        ${
+          labMode === 'transfer' && tr
+            ? `
           <div class="prep-layer-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+              <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <span class="badge badge-FW">🚀 ${isEn ? `Unseen Metaphor Transfer (${trIdx + 1}/${transferDrills.length})` : `陌生迁移推演 (${trIdx + 1}/${transferDrills.length})`}</span>
+                <span class="badge badge-SD">${isEn ? `Core prep: ${tr.prep}` : `核心介词：${tr.prep}`}</span>
+              </div>
+              <div style="display:flex; gap:6px;">
+                ${trMissCount > 0 && !trSolved ? `<button class="btn-ghost" id="reveal-tr-btn">${isEn ? 'Reveal Chain' : '看生成链'}</button>` : ''}
+                <button class="btn-ghost" id="next-tr-btn">${isEn ? 'Next Phrase →' : '下一条陌生短语 →'}</button>
+              </div>
+            </div>
+            <p class="section-sub" style="margin:0 0 8px;">${isEn ? 'You have not memorized this phrase here — deduce its meaning purely from the spatial geometry of the preposition:' : '这条短语前面没有教过：请纯粹根据介词「' + tr.prep + '」的物理空间原型，推演它在句子里的意思：'}</p>
+            <div class="dialogue-box" style="margin-bottom:12px;">
+              <div class="tk-readout-row" style="font-size:17px;">
+                <strong>${tr.sentence_en.replace(tr.phrase, `<mark>${tr.phrase}</mark>`)}</strong>
+                <button class="speak-btn" data-speak="${escAttr(tr.sentence_en)}">🔊</button>
+              </div>
+              ${isEn ? '' : `<div class="section-sub" style="margin-top:4px;">${tr.sentence_zh}</div>`}
+            </div>
+            <div style="display:grid; gap:8px; margin-bottom:12px;">
+              ${trOpts
+                .map(
+                  (o) => `
+                <button class="arena-opt ${trSolved && o.origIdx === tr.answer_idx ? 'correct' : ''}" data-trpick="${o.origIdx}" ${trSolved ? 'disabled' : ''}>
+                  <strong style="font-size:15px;">${o.txt}</strong>
+                </button>
+              `
+                )
+                .join('')}
+            </div>
             ${
-              blindMode && target
-                ? `
-              <div class="blind-banner" style="background:var(--fw-bg); border-color:var(--fw);">
-                <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
-                  <strong>🎯 ${isEn ? `Spatial Blind Check (${(blindIdx % items.length) + 1}/${items.length})` : `空间盲测 (${(blindIdx % items.length) + 1}/${items.length})`}</strong>
-                  <div style="display:flex; gap:6px;">
-                    ${blindMissCount > 0 && !blindRevealed ? `<button class="btn-ghost" id="reveal-prep-blind">${isEn ? 'Reveal' : '揭晓答案'}</button>` : ''}
-                    <button class="btn-ghost" id="next-prep-blind">${isEn ? 'Next →' : '换一题 →'}</button>
-                  </div>
-                </div>
-                <div style="font-size:16.5px; font-weight:700; margin-bottom:4px;">${blindRevealed ? target.quiz_en.replace('____', `<mark>${target.word}</mark>`) : target.quiz_en}</div>
-                ${isEn ? '' : `<div class="section-sub">${target.quiz_zh}（空间提示：${target.quiz_cue_zh}）</div>`}
-              </div>
-              ${
-                blindFeedback
-                  ? `<div class="challenge-feedback ${blindFeedback.ok ? 'ok' : 'miss'}" style="margin-bottom:10px;">${blindFeedback.text}</div>`
-                  : `<p class="section-sub" style="margin:0;">${isEn ? 'Click the matching ? pin on the spatial diagram on the left!' : '根据空间意象，直接在左侧示意图里点选对应的「?」位置！'}</p>`
-              }
-            `
-                : cur
-                ? `
-              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px;">
-                <div style="display:flex; align-items:center; gap:8px;">
-                  <span class="zoom-word" style="margin:0;">${cur.word}</span>
-                  <button class="speak-btn" data-speak="${escAttr(cur.word)}">🔊</button>
-                </div>
-                <span class="badge badge-FW">${isEn ? 'Spatial Core' : '空间原型'}</span>
-              </div>
-              <div style="font-weight:700; color:var(--ink); margin-bottom:12px;">${isEn ? cur.core_en : cur.core_zh}</div>
-
-              <div class="switch-buttons" style="justify-content:flex-start; margin-bottom:12px;">
-                <button class="switch-btn ${activeLayer === 'space' ? 'active' : ''}" data-player="space">📦 ${isEn ? 'Space' : '物理空间'}</button>
-                <button class="switch-btn ${activeLayer === 'time' ? 'active' : ''}" data-player="time">⏳ ${isEn ? 'Time' : '时间投影'}</button>
-                <button class="switch-btn ${activeLayer === 'metaphor' ? 'active' : ''}" data-player="metaphor">💡 ${isEn ? 'Metaphor' : '抽象隐喻'}</button>
-              </div>
-
-              <div class="dialogue-box" style="margin-bottom:10px;">
-                ${
-                  activeLayer === 'space'
-                    ? `<div class="tk-readout-row"><strong>${cur.space_en}</strong> <button class="speak-btn" data-speak="${escAttr(cur.space_en)}">🔊</button></div>
-                       ${isEn ? '' : `<div class="section-sub" style="margin-top:4px;">${cur.space_zh}</div>`}`
-                    : activeLayer === 'time'
-                    ? `<div class="tk-readout-row"><strong>${cur.time_en}</strong> ${cur.time_en.startsWith('—') ? '' : `<button class="speak-btn" data-speak="${escAttr(cur.time_en.split('(')[0].trim())}">🔊</button>`}</div>
-                       ${isEn ? '' : `<div class="section-sub" style="margin-top:4px;">${cur.time_zh}</div>`}`
-                    : `<div class="tk-readout-row"><strong>${cur.metaphor_en}</strong> <button class="speak-btn" data-speak="${escAttr(cur.metaphor_en.split('(')[0].trim())}">🔊</button></div>
-                       ${isEn ? '' : `<div class="section-sub" style="margin-top:4px;">${cur.metaphor_zh}</div>`}`
-                }
-              </div>
-              ${!isEn && cur.trap_zh ? `<div class="zoom-insight" style="border-left-color:var(--fw);">${cur.trap_zh}</div>` : ''}
-            `
+              trFeedback
+                ? `<div class="challenge-feedback ${trFeedback.ok ? 'ok' : 'miss'}">${trFeedback.text}</div>`
                 : ''
             }
           </div>
-        </div>
+        `
+            : `
+          <div class="scenario-tabs" style="margin-bottom:16px;">
+            <button class="scenario-tab ${activeGroup === 'static' ? 'active' : ''}" data-pgroup="static">
+              📍 ${isEn ? 'Static Position (9: in/on/at/over/above/under/below/between/among)' : '静态位置 (9 个：in / on / at / over / above / under / below / between / among)'}
+            </button>
+            <button class="scenario-tab ${activeGroup === 'motion' ? 'active' : ''}" data-pgroup="motion">
+              🏃 ${isEn ? 'Dynamic Motion (7: into/out of/onto/off/through/across/along)' : '动态路径 (7 个：into / out of / onto / off / through / across / along)'}
+            </button>
+          </div>
+
+          <div class="prep-lab-layout">
+            <div class="prep-svg-stage">
+              ${renderSvgBackdrop()}
+              ${items
+                .map((it) => {
+                  const isAct = labMode === 'blind' ? (blindRevealed && it.word === target.word) : it.word === cur.word;
+                  const hideLabel = labMode === 'blind' && !blindRevealed;
+                  return `
+                    <button
+                      class="prep-pin ${isAct ? 'active' : ''} ${hideLabel ? 'blind' : ''}"
+                      data-pword="${escAttr(it.word)}"
+                      style="left:${it.x}%; top:${it.y}%;"
+                      title="${hideLabel ? '点击对应空间位置' : it.word}"
+                    >${hideLabel ? '?' : it.word}</button>
+                  `;
+                })
+                .join('')}
+            </div>
+
+            <div class="prep-layer-card">
+              ${
+                labMode === 'blind' && target
+                  ? `
+                <div class="blind-banner" style="background:var(--fw-bg); border-color:var(--fw);">
+                  <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
+                    <strong>🎯 ${isEn ? `Spatial Blind Check (${(blindIdx % items.length) + 1}/${items.length})` : `空间盲测 (${(blindIdx % items.length) + 1}/${items.length})`}</strong>
+                    <div style="display:flex; gap:6px;">
+                      ${blindMissCount > 0 && !blindRevealed ? `<button class="btn-ghost" id="reveal-prep-blind">${isEn ? 'Reveal' : '揭晓答案'}</button>` : ''}
+                      <button class="btn-ghost" id="next-prep-blind">${isEn ? 'Next →' : '换一题 →'}</button>
+                    </div>
+                  </div>
+                  <div style="font-size:16.5px; font-weight:700; margin-bottom:4px;">${blindRevealed ? target.quiz_en.replace('____', `<mark>${target.word}</mark>`) : target.quiz_en}</div>
+                  ${isEn ? '' : `<div class="section-sub">${target.quiz_zh}（空间提示：${target.quiz_cue_zh}）</div>`}
+                </div>
+                ${
+                  blindFeedback
+                    ? `<div class="challenge-feedback ${blindFeedback.ok ? 'ok' : 'miss'}" style="margin-bottom:10px;">${blindFeedback.text}</div>`
+                    : `<p class="section-sub" style="margin:0;">${isEn ? 'Click the matching ? pin on the spatial diagram on the left!' : '根据空间意象，直接在左侧示意图里点选对应的「?」位置！'}</p>`
+                }
+              `
+                  : cur
+                  ? `
+                ${
+                  cur.puzzle_zh
+                    ? `<div class="blind-banner" style="background:var(--others-bg); border-color:var(--others); margin-bottom:12px;">
+                         <strong>❓ ${isEn ? 'Start from the puzzle:' : '先想这个认知冲突：'}</strong>
+                         <div style="margin-top:4px; font-weight:600;">${isEn ? cur.puzzle_en : cur.puzzle_zh}</div>
+                       </div>`
+                    : ''
+                }
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px;">
+                  <div style="display:flex; align-items:center; gap:8px;">
+                    <span class="zoom-word" style="margin:0;">${cur.word}</span>
+                    <button class="speak-btn" data-speak="${escAttr(cur.word)}">🔊</button>
+                  </div>
+                  <span class="badge badge-FW">${isEn ? 'Spatial Core' : '空间原型'}</span>
+                </div>
+                <div style="font-weight:700; color:var(--ink); margin-bottom:12px;">${isEn ? cur.core_en : cur.core_zh}</div>
+
+                <div class="switch-buttons" style="justify-content:flex-start; margin-bottom:12px;">
+                  <button class="switch-btn ${activeLayer === 'space' ? 'active' : ''}" data-player="space">📦 ${isEn ? 'Space' : '物理空间'}</button>
+                  <button class="switch-btn ${activeLayer === 'time' ? 'active' : ''}" data-player="time">⏳ ${isEn ? 'Time' : '时间投影'}</button>
+                  <button class="switch-btn ${activeLayer === 'metaphor' ? 'active' : ''}" data-player="metaphor">💡 ${isEn ? 'Metaphor' : '抽象隐喻'}</button>
+                </div>
+
+                <div class="dialogue-box" style="margin-bottom:10px;">
+                  ${
+                    activeLayer === 'space'
+                      ? `<div class="tk-readout-row"><strong>${cur.space_en}</strong> <button class="speak-btn" data-speak="${escAttr(cur.space_en)}">🔊</button></div>
+                         ${isEn ? '' : `<div class="section-sub" style="margin-top:4px;">${cur.space_zh}</div>`}`
+                      : activeLayer === 'time'
+                      ? `<div class="tk-readout-row"><strong>${cur.time_en}</strong> ${cur.time_en.startsWith('—') ? '' : `<button class="speak-btn" data-speak="${escAttr(cur.time_en.split('(')[0].trim())}">🔊</button>`}</div>
+                         ${isEn ? '' : `<div class="section-sub" style="margin-top:4px;">${cur.time_zh}</div>`}`
+                      : `<div class="tk-readout-row"><strong>${cur.metaphor_en}</strong> <button class="speak-btn" data-speak="${escAttr(cur.metaphor_en.split('(')[0].trim())}">🔊</button></div>
+                         ${isEn ? '' : `<div class="section-sub" style="margin-top:4px;">${cur.metaphor_zh}</div>`}`
+                  }
+                </div>
+                ${!isEn && cur.trap_zh ? `<div class="zoom-insight" style="border-left-color:var(--fw);">${cur.trap_zh}</div>` : ''}
+              `
+                  : ''
+              }
+            </div>
+          </div>
+        `
+        }
       </section>
     `;
 
-    container.querySelector('#toggle-prep-blind')?.addEventListener('click', () => {
-      blindMode = !blindMode;
-      blindMissCount = 0;
-      blindRevealed = false;
-      blindFeedback = null;
-      paint();
+    container.querySelectorAll('[data-pmode]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        labMode = btn.dataset.pmode;
+        blindMissCount = 0;
+        blindRevealed = false;
+        blindFeedback = null;
+        paint();
+      });
     });
     container.querySelectorAll('[data-pgroup]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -1956,7 +2013,7 @@ function renderPrepositionsLab(container, data, isEn) {
     container.querySelectorAll('[data-pword]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const picked = btn.dataset.pword;
-        if (!blindMode) {
+        if (labMode !== 'blind') {
           activeWord = picked;
           speakEnglish(picked);
           paint();
@@ -2005,6 +2062,53 @@ function renderPrepositionsLab(container, data, isEn) {
       blindFeedback = null;
       paint();
     });
+
+    // Transfer drill events
+    container.querySelectorAll('[data-trpick]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (!tr || trSolved) return;
+        const pickedIdx = Number(btn.dataset.trpick);
+        if (pickedIdx === tr.answer_idx) {
+          trSolved = true;
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          speakEnglish(tr.sentence_en);
+          trFeedback = {
+            ok: true,
+            text: isEn
+              ? `✓ Exact deduction! ${tr.chain_en}`
+              : `✓ 推演成功！生成链：${tr.chain_zh}`,
+          };
+        } else {
+          trMissCount += 1;
+          playSfx('miss');
+          trFeedback = {
+            ok: false,
+            text: isEn
+              ? `Not quite — go back to the spatial core of "${tr.prep}" and deduce again!`
+              : `再推演一次：${tr.cue_zh}`,
+          };
+        }
+        paint();
+      });
+    });
+    container.querySelector('#reveal-tr-btn')?.addEventListener('click', () => {
+      if (!tr) return;
+      trSolved = true;
+      trFeedback = {
+        ok: false,
+        text: isEn ? `Generation chain: ${tr.chain_en}` : `生成链解析：${tr.chain_zh}`,
+      };
+      paint();
+    });
+    container.querySelector('#next-tr-btn')?.addEventListener('click', () => {
+      trIdx = (trIdx + 1) % Math.max(1, transferDrills.length);
+      trMissCount = 0;
+      trSolved = false;
+      trFeedback = null;
+      paint();
+    });
+
     bindSpeakButtons(container);
   }
 
