@@ -158,6 +158,15 @@
         "feedback_ok_zh": "精准！强调万物相互依存的互动网络就是 ecosystem。",
         "feedback_ok_en": "Spot on! 'Ecosystem' highlights the interconnected living web.",
         "feedback_miss_zh": "再调一格：habitat 偏指单一物种的栖息家园。"
+      },
+      {
+        "scenario_zh": "场景 2：从深海热泉到高山森林，地球上所有生命共同构成的整个“生物圈”叫什么？",
+        "scenario_en": "Scenario 2: The sum of all living zones across Earth's land, oceans, and atmosphere.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！biosphere 是宏观地球生命圈层的最高词。",
+        "feedback_ok_en": "Exact! 'Biosphere' covers all life zones on Earth.",
+        "feedback_miss_zh": "拉到最宏观的 3 档，找“生物圈”。",
+        "feedback_miss_en": "Zoom to level 3 for Earth's entire life zone."
       }
     ]
   }

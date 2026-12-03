@@ -1,0 +1,180 @@
+{
+  "id": "myself-each-other",
+  "category": "FW",
+  "ru": "relationships",
+  "related_rus": [
+    "work",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "myself / each other",
+    "phonetic": "/maɪˈself / iːtʃ ˈʌðər/",
+    "zh": "我自己 vs 互相（大词 · 反身与相互锚点）",
+    "en_gloss": "Separates doing something to yourself ('myself'), doing it solo ('by myself / on my own'), and mutual actions between people ('each other').",
+    "zh_gloss": "中国学习者常把“我们互相鼓励”错说成 encourage ourselves（自己鼓励自己！），其实“互相”是 each other；而“我自己一个人做”则是 by myself 或 on my own。",
+    "example": {
+      "en": "We built the prototype by ourselves, and we backed each other up the whole way.",
+      "zh": "我们独自做出了原型，一路上也一直互相支持。"
+    }
+  },
+  "micros": [
+    {
+      "word": "myself / yourself",
+      "phonetic": "/maɪˈself / jɔːrˈself/",
+      "level": 1,
+      "zh": "我自己 / 你自己（动作回到本人）",
+      "tag": "反身或强调“亲自”",
+      "en_gloss": "Used when the subject and object are the same person, or to emphasize 'I did it personally'.",
+      "zh_gloss": "既可以做反身宾语（I cut myself 我切到手了 / enjoy yourself 玩得开心），也可以放句尾强调“我自己亲自”（I baked it myself!）。",
+      "collocations": [
+        "enjoy yourself",
+        "help yourself",
+        "did it myself"
+      ],
+      "when_to_use": "招待客人（Help yourself）、祝人玩得开心、自豪地说“这是我亲手做的”。",
+      "when_awkward": "把“我和朋友去”说成 Myself and my friend went（主语只能用 My friend and I）。",
+      "example": {
+        "en": "I fixed the leaky faucet myself in twenty minutes!",
+        "zh": "我二十分钟就自己亲手把漏水的水龙头修好了！"
+      }
+    },
+    {
+      "word": "by myself",
+      "phonetic": "/baɪ maɪˈself/",
+      "level": 1,
+      "zh": "独自一人 / 靠自己（不靠别人）",
+      "tag": "加 by = 单独/无协助",
+      "en_gloss": "Alone without company, or independently without help from others.",
+      "zh_gloss": "前面加了 by，意思立刻变成“一个人孤零零地”或“全靠自己独立完成”（travel by myself / lift it by myself）。",
+      "collocations": [
+        "all by myself",
+        "travel by myself",
+        "live by oneself"
+      ],
+      "when_to_use": "独自旅行、一个人看电影、不求人独立搞定任务。",
+      "when_awkward": "表达“我本人去”时错加成 I went by myself（如果其实有别人陪、只是你亲自去，用 myself 不加 by）。",
+      "example": {
+        "en": "Sometimes I love going to a quiet museum by myself on Sundays.",
+        "zh": "有时候我挺喜欢周日一个人去安静的博物馆逛逛。"
+      }
+    },
+    {
+      "word": "on my own",
+      "phonetic": "/ɒn maɪ oʊn/",
+      "level": 2,
+      "zh": "独立地 / 靠自己本事（正向自主）",
+      "tag": "比 by myself 更显独立自主",
+      "en_gloss": "Independently, with a positive tone of self-reliance ('do it on your own').",
+      "zh_gloss": "by myself 有时带“孤单一个人”的味道；on my own 更偏向自信独立的“独当一面、靠自己摸索”。",
+      "collocations": [
+        "on your own",
+        "figure it out on my own",
+        "live on my own"
+      ],
+      "when_to_use": "搬出来独立居住、不看教程自己琢磨通、独立带项目。",
+      "when_awkward": "把 on my own 错写成 by my own（正确是 by myself 或 on my own）。",
+      "example": {
+        "en": "She learned how to roast coffee completely on her own.",
+        "zh": "她完全是靠自己自学学会烘咖啡豆的。"
+      }
+    },
+    {
+      "word": "each other",
+      "phonetic": "/iːtʃ ˈʌðər/",
+      "level": 1,
+      "zh": "彼此 / 互相（A 对 B 且 B 对 A）",
+      "tag": "≠ ourselves（各自对自己）",
+      "en_gloss": "Reciprocal action between two or more people — A helps B and B helps A (cousin: 'one another').",
+      "zh_gloss": "千万别再把“我们互相帮助”说成 help ourselves（help ourselves 是“自便吃喝”！）；互相支持一定是 support each other / look out for each other。",
+      "collocations": [
+        "help each other",
+        "know each other",
+        "text each other"
+      ],
+      "when_to_use": "情侣、朋友、同事之间的互相理解、扶持与联络。",
+      "when_awkward": "说成 We haven't seen ourselves for years（久未谋面是 seen each other）。",
+      "example": {
+        "en": "Even in different cities, we still send voice notes to each other every week.",
+        "zh": "就算在不同城市，我们每周还是会互相发语音消息。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "friend",
+      "neighbor"
+    ],
+    "SD": [
+      "support",
+      "cooperate"
+    ],
+    "FW": [
+      "soc-who"
+    ],
+    "Others": [
+      "pitch-in-soc",
+      "small-talk"
+    ],
+    "notes_zh": "三秒区分：自己亲手用 myself，孤身一人用 by myself，独立自主用 on my own，彼此互相用 each other。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「反身与相互开关」，避免把“互相帮忙”说成“自便”的大乌龙。",
+    "prompt_en": "Flip between reflexive ('ourselves'), solo ('on our own'), and reciprocal ('each other').",
+    "scenarios": [
+      {
+        "ru": "团队协作与彼此照应",
+        "ru_zh": "“自力更生” vs “互相打气”",
+        "clause_a_en": "During launch week,",
+        "clause_a_zh": "在上线那一周，",
+        "switches": [
+          {
+            "word": "each other",
+            "zh_word": "each other（互相顶上）",
+            "tag": "双向互助",
+            "clause_b_en": "we constantly checked in on each other so nobody burned out.",
+            "clause_b_zh": "我们不断互相照应，确保没人累垮。",
+            "insight_zh": "A 帮 B、B 帮 A，必须用 each other。",
+            "insight_en": "Mutual care between teammates -> 'each other'."
+          },
+          {
+            "word": "on my own",
+            "zh_word": "on our own（独立搞定）",
+            "tag": "不靠外援",
+            "clause_b_en": "we solved every server bug completely on our own.",
+            "clause_b_zh": "我们完全靠自己独立修掉了所有服务器问题。",
+            "insight_zh": "强调不靠外部外包或他人，用 on our own。",
+            "insight_en": "'on our own' emphasizes self-reliance."
+          }
+        ]
+      },
+      {
+        "ru": "周末独处时光",
+        "ru_zh": "独自出门散心 vs 亲手下厨",
+        "clause_a_en": "On a quiet Sunday afternoon,",
+        "clause_a_zh": "在一个安静的周日下午，",
+        "switches": [
+          {
+            "word": "by myself",
+            "zh_word": "by myself（一个人散步）",
+            "tag": "独处清静",
+            "clause_b_en": "I walked through the botanical garden all by myself.",
+            "clause_b_zh": "我一个人独自在植物园里逛了逛。",
+            "insight_zh": "by myself 突出没有同伴的独处状态。",
+            "insight_en": "'by myself' means solo, with no one else around."
+          },
+          {
+            "word": "myself / yourself",
+            "zh_word": "myself（亲自下厨）",
+            "tag": "强调本人",
+            "clause_b_en": "and then I baked the sourdough loaf myself!",
+            "clause_b_zh": "然后我还自己亲手烤了一只酸面包！",
+            "insight_zh": "放句尾的 myself 重点在“是我亲手做的”。",
+            "insight_en": "Emphatic 'myself' highlights personal accomplishment."
+          }
+        ]
+      }
+    ]
+  }
+}

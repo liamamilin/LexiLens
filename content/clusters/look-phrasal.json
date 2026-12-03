@@ -1,0 +1,181 @@
+{
+  "id": "look-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "relationships"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "look (phrasal)",
+    "phonetic": "/lʊk/",
+    "zh": "look 短语全家桶（大词 · 高频动词短语锚点）",
+    "en_gloss": "Tiny particles transform 'look' from simple seeing into anticipating, investigating, caring, and admiring.",
+    "zh_gloss": "一个基础动词 look 加上不同小尾巴，立刻解锁写邮件、做调研、照顾人和夸偶像最常用的四个地道动词短语。",
+    "example": {
+      "en": "I'm looking forward to meeting you — let me look into the venue details first.",
+      "zh": "我很期待和你们见面——我先去查一下场地细节。"
+    }
+  },
+  "micros": [
+    {
+      "word": "look forward to",
+      "phonetic": "/lʊk ˈfɔːrwərd tuː/",
+      "level": 1,
+      "zh": "热切期待（后接名词或 -ing！）",
+      "tag": "邮件结尾第一高频 · to 是介词",
+      "en_gloss": "To feel excited about something coming up — remember 'to' is a preposition, so follow it with a noun or '-ing'.",
+      "zh_gloss": "全英文邮件出镜率最高的一句收尾！记住这里的 to 是介词，后面接名词或动名词（looking forward to seeing you，绝不能写 to see you！）。",
+      "collocations": [
+        "look forward to seeing you",
+        "looking forward to it",
+        "look forward to hearing from you"
+      ],
+      "when_to_use": "邮件结尾、期待周末旅行、期待新同事加入。",
+      "when_awkward": "写成 I look forward to see you（必须改为 seeing you）。",
+      "example": {
+        "en": "I'm really looking forward to catching up in person next Friday.",
+        "zh": "我真的很期待下周五和大家线下聚一聚。"
+      }
+    },
+    {
+      "word": "look into",
+      "phonetic": "/lʊk ˈɪntuː/",
+      "level": 1,
+      "zh": "调查 / 查明（去看看怎么回事）",
+      "tag": "职场排查 · 比 investigate 更轻巧",
+      "en_gloss": "To examine or investigate a problem, bug, or question to find out what happened.",
+      "zh_gloss": "客户报了个问题或账单有疑问，母语者不说 I will investigate it，而是轻松专业的说 Let me look into that right away（我马上去查一下）。",
+      "collocations": [
+        "look into the issue",
+        "look into it",
+        "looking into options"
+      ],
+      "when_to_use": "排查软件 Bug、核查订单异常、研究新方案可能性。",
+      "when_awkward": "把 look into 理解成“往盒子里看”（那是 look inside）。",
+      "example": {
+        "en": "Thanks for flagging that typo — I'll look into it this afternoon.",
+        "zh": "谢谢指出那个拼写错误——我今天下午就去查一下。"
+      }
+    },
+    {
+      "word": "look after",
+      "phonetic": "/lʊk ˈæftər/",
+      "level": 1,
+      "zh": "照顾 / 照看（人、宠物或植物）",
+      "tag": "日常托付 · 同义 take care of",
+      "en_gloss": "To take care of someone, a pet, or belongings while someone is away.",
+      "zh_gloss": "出差请邻居帮忙照看猫或花盆、在咖啡馆请邻桌帮忙看一眼包，说 Could you look after my plants / bag?。",
+      "collocations": [
+        "look after the cat",
+        "look after yourself",
+        "look after my luggage"
+      ],
+      "when_to_use": "托付宠物、嘱咐朋友保重身体、短暂照看孩子或行李。",
+      "when_awkward": "找丢失的钥匙时用 look after（寻找是 look for！）。",
+      "example": {
+        "en": "Our neighbor kindly offered to look after our plants while we're in Kyoto.",
+        "zh": "我们去京都期间，邻居好心主动提出帮我们照看花草。"
+      }
+    },
+    {
+      "word": "look up to",
+      "phonetic": "/lʊk ʌp tuː/",
+      "level": 2,
+      "zh": "敬仰 / 视……为榜样",
+      "tag": "仰望榜样 · 反义 look down on",
+      "en_gloss": "To deeply admire and respect someone (opposite: 'look down on').",
+      "zh_gloss": "不是真的“抬头往上看”，而是心里佩服一位前辈、导师或姐姐，想向她看齐（someone I've always looked up to）。",
+      "collocations": [
+        "look up to a mentor",
+        "always looked up to",
+        "someone to look up to"
+      ],
+      "when_to_use": "介绍自己职业生涯最敬佩的导师、谈论童年偶像。",
+      "when_awkward": "查字典或查单词用 look up（不加 to），敬佩人才加 to。",
+      "example": {
+        "en": "She's the senior engineer everyone on the team looks up to.",
+        "zh": "她是团队里每个人都十分敬佩的资深工程师。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "boss",
+      "friend"
+    ],
+    "SD": [
+      "look",
+      "work-email",
+      "support"
+    ],
+    "FW": [
+      "doing-vs-to-do"
+    ],
+    "Others": [
+      "thank-compliment"
+    ],
+    "notes_zh": "look 四变身：期待（+ing）用 look forward to，排查问题用 look into，照看宠物行李用 look after，仰慕榜样用 look up to。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「look 短语开关」，看看同一位基础动词换一个介词，如何在“期待、调查、照顾、敬佩”间瞬间切换。",
+    "prompt_en": "Flip particles after 'look' to anticipate, investigate, care for, or admire.",
+    "scenarios": [
+      {
+        "ru": "跨国团队邮件沟通",
+        "ru_zh": "排查线上问题 vs 期待下周碰面",
+        "clause_a_en": "Hi Maya, quick note:",
+        "clause_a_zh": "嗨 Maya，快速同步一下：",
+        "switches": [
+          {
+            "word": "look into",
+            "zh_word": "look into（马上去排查）",
+            "tag": "核查问题",
+            "clause_b_en": "I'll look into why the export took longer and ping you back.",
+            "clause_b_zh": "我去查一下为什么导出变慢了，查完回你消息。",
+            "insight_zh": "look into + 问题，既主动又不失从容。",
+            "insight_en": "'look into' means to investigate quickly."
+          },
+          {
+            "word": "look forward to",
+            "zh_word": "looking forward to（热切期待）",
+            "tag": "接 -ing！",
+            "clause_b_en": "I'm really looking forward to seeing your new deck tomorrow!",
+            "clause_b_zh": "我真的很期待明天看到你的新版演示稿！",
+            "insight_zh": "记住 to 后面接 seeing（-ing），别接 see。",
+            "insight_en": "'to' is a preposition here -> 'seeing', not 'see'."
+          }
+        ]
+      },
+      {
+        "ru": "生活托付与职场榜样",
+        "ru_zh": "照看家里猫猫 vs 敬佩的前辈",
+        "clause_a_en": "Speaking of people I trust:",
+        "clause_a_zh": "说到我信任的人：",
+        "switches": [
+          {
+            "word": "look after",
+            "zh_word": "look after（帮忙照看）",
+            "tag": "贴心托付",
+            "clause_b_en": "My sister always helps look after my dog when I travel.",
+            "clause_b_zh": "我出差时，我姐总是帮我照看狗狗。",
+            "insight_zh": "look after = take care of（照顾）。",
+            "insight_en": "'look after' means to care for someone or something."
+          },
+          {
+            "word": "look up to",
+            "zh_word": "look up to（敬佩仰慕）",
+            "tag": "榜样力量",
+            "clause_b_en": "She's also the calmest leader I've ever looked up to.",
+            "clause_b_zh": "她也是我这辈子最敬佩、最沉稳的榜样。",
+            "insight_zh": "look up to 表达由衷的敬意与向往。",
+            "insight_en": "'look up to' expresses genuine admiration."
+          }
+        ]
+      }
+    ]
+  }
+}

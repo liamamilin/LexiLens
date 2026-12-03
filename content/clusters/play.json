@@ -157,6 +157,15 @@
         "feedback_ok_zh": "地道！演出前的台下排练专指 rehearse。",
         "feedback_ok_en": "Exact! Practicing ahead of a live show is to 'rehearse'.",
         "feedback_miss_zh": "往左一格：perform 是面向观众的正式登台演出。"
+      },
+      {
+        "scenario_zh": "场景 2：这位女演员在这部新片里不是跑龙套，而是“领衔主演”女主角——用哪个短语？",
+        "scenario_en": "Scenario 2: Playing the leading role in a film or stage show.",
+        "target_level": 3,
+        "feedback_ok_zh": "地道！star in a film 就是“领衔主演”。",
+        "feedback_ok_en": "Exact! 'Star in' means playing the lead role.",
+        "feedback_miss_zh": "拉到 3 档，找“领衔主演”。",
+        "feedback_miss_en": "Zoom to level 3 for playing the lead role."
       }
     ]
   }

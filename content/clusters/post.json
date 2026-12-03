@@ -158,6 +158,15 @@
         "feedback_ok_zh": "太地道了！社交媒体上连续拆解的串推就叫 thread。",
         "feedback_ok_en": "Spot on! A connected series of social posts is a 'thread'.",
         "feedback_miss_zh": "再调一格：caption 只是单张照片下面的简短配文。"
+      },
+      {
+        "scenario_zh": "场景 2：你在社交平台发了一张旅行照片，下面那两行用来配图的小字“图注/配文”叫什么？",
+        "scenario_en": "Scenario 2: The short text written right below a photo on Instagram or in a magazine.",
+        "target_level": 1,
+        "feedback_ok_zh": "地道！caption 专门指图片配文（closed captions 则是视频字幕）。",
+        "feedback_ok_en": "Spot on! 'Caption' names the text under a photo.",
+        "feedback_miss_zh": "调到 1 档，找“图注/配文”。",
+        "feedback_miss_en": "Try level 1 for photo text."
       }
     ]
   }

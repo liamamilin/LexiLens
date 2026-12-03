@@ -166,6 +166,15 @@
         "feedback_ok_zh": "精准命中！短小精悍的真实小故事就叫 anecdote。",
         "feedback_ok_en": "Spot on! A brief, real illustrative story is an 'anecdote'.",
         "feedback_miss_zh": "再调调焦距：比完整宏大 story 更短小真实，专用于举例破冰。"
+      },
+      {
+        "scenario_zh": "场景 2：写产品文案时把“时间就是金钱”或“大海捞针”换成鲜活的“隐喻”打动读者。",
+        "scenario_en": "Scenario 2: Comparing two unlike things vividly in a single compressed image.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！metaphor 是高浓缩画面感的核心修辞。",
+        "feedback_ok_en": "Spot on! 'Metaphor' compresses an idea into a vivid image.",
+        "feedback_miss_zh": "拉到 3 档，找“隐喻”。",
+        "feedback_miss_en": "Zoom to level 3 for a vivid compressed comparison."
       }
     ]
   }

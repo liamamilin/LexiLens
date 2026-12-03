@@ -169,6 +169,15 @@
         "feedback_ok_zh": "太准了！明明懂规则却不小心手滑或嘴瓢，就用 slip。",
         "feedback_ok_en": "Spot on! An accidental glitch when you know better is a 'slip'.",
         "feedback_miss_zh": "往最轻的那一档拉：不是不懂，也不是深层误解，只是手滑。"
+      },
+      {
+        "scenario_zh": "场景 2：很多人一直以为“蝙蝠是瞎子”，其实这是个流传很广的“底层认知误解”。",
+        "scenario_en": "Scenario 2: A widespread false belief that needs to be corrected with facts.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！common misconception 是辟谣与科普最高频的词。",
+        "feedback_ok_en": "Exact! 'Misconception' names a widespread false belief.",
+        "feedback_miss_zh": "拉到 3 档，找“认知误解”。",
+        "feedback_miss_en": "Zoom to level 3 for a widespread false belief."
       }
     ]
   }

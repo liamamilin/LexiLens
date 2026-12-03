@@ -190,6 +190,15 @@
         "feedback_ok_zh": "没错！evaluate 自带“依据明确标准进行客观评估”的专业质感。",
         "feedback_ok_en": "Right! 'Evaluate' signals structured, evidence-based assessment.",
         "feedback_miss_zh": "再看一眼：这里既不是向内自省，也不是道德谴责，而是按标准冷静打分。"
+      },
+      {
+        "scenario_zh": "场景 2：面对严重违背公德的行为，社会各界发出毫不含糊的“严正谴责”——选哪个动词？",
+        "scenario_en": "Scenario 2: Publicly and strongly denouncing an unethical act.",
+        "target_level": 3,
+        "feedback_ok_zh": "有力！condemn 立场鲜明，分量极重。",
+        "feedback_ok_en": "Strong choice! 'Condemn' expresses sharp moral disapproval.",
+        "feedback_miss_zh": "拉到 3 档，找最强烈的“严正谴责”。",
+        "feedback_miss_en": "Zoom to level 3 for strong moral disapproval."
       }
     ]
   }

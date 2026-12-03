@@ -157,6 +157,15 @@
         "feedback_ok_zh": "精准！厨余与落叶发酵成的黑色营养土就是 compost。",
         "feedback_ok_en": "Right! Fermented organic matter for gardens is 'compost'.",
         "feedback_miss_zh": "往右推一格：dirt 是没有生命养分视角的普通泥巴灰土。"
+      },
+      {
+        "scenario_zh": "场景 2：园艺书里常推荐的那种砂土、黏土和腐殖质比例最完美的“黄金壤土”叫什么？",
+        "scenario_en": "Scenario 2: Ideal fertile garden soil balancing sand, silt, and clay.",
+        "target_level": 2,
+        "feedback_ok_zh": "专业！loam 是园艺与农业里公认的优质壤土。",
+        "feedback_ok_en": "Exact! 'Loam' is balanced, fertile garden soil.",
+        "feedback_miss_zh": "调到 2 档，找园艺里的“黄金壤土”。",
+        "feedback_miss_en": "Try level 2 for ideal fertile soil."
       }
     ]
   }

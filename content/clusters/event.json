@@ -177,6 +177,15 @@
         "feedback_ok_zh": "没错！标记正向跨越的重要节点就是 milestone。",
         "feedback_ok_en": "Exact! A major turning point worth marking is a 'milestone'.",
         "feedback_miss_zh": "再选一次：incident 多指意外插曲或小事故。"
+      },
+      {
+        "scenario_zh": "场景 2：工业时代或互联网彻底改写了人类工作与生活规则——这种“彻底革命”用哪个词？",
+        "scenario_en": "Scenario 2: A sweeping transformation that completely rewrites how society works.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！revolution 代表颠覆性的历史大变革。",
+        "feedback_ok_en": "Exact! 'Revolution' signals a rule-rewriting transformation.",
+        "feedback_miss_zh": "拉到 3 档，找“彻底革命”。",
+        "feedback_miss_en": "Zoom to level 3 for a rule-rewriting transformation."
       }
     ]
   }

@@ -177,6 +177,15 @@
         "feedback_ok_zh": "太地道了！硅谷与研发团队的每日快节奏站会就叫 standup。",
         "feedback_ok_en": "Spot on! A brief daily sync is a 'standup'.",
         "feedback_miss_zh": "往左拉：summit 是行业高层峰会，workshop 是动手工作坊。"
+      },
+      {
+        "scenario_zh": "场景 2：几十位行业领袖与政策制定者齐聚日内瓦召开年度“高层峰会”——选哪个词？",
+        "scenario_en": "Scenario 2: A high-level gathering of top leaders and decision-makers.",
+        "target_level": 3,
+        "feedback_ok_zh": "准确！summit 原意是山峰顶，引申为最高规格的峰会。",
+        "feedback_ok_en": "Exact! 'Summit' names a top-level conference.",
+        "feedback_miss_zh": "拉到最高规格的 3 档，找“高层峰会”。",
+        "feedback_miss_en": "Zoom to level 3 for a top-level conference."
       }
     ]
   }

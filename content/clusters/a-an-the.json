@@ -1,0 +1,181 @@
+{
+  "id": "a-an-the",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "city",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "a / an / the",
+    "phonetic": "/ə / æn / ðə/",
+    "zh": "泛指 vs 特指 vs 零冠词（大词 · 冠词直觉锚点）",
+    "en_gloss": "Articles tell your listener whether something is brand-new to the conversation ('a/an'), mutually known ('the'), or general/institutional (no article).",
+    "zh_gloss": "中文没有冠词，所以最容易漏或乱加 the：核心不是死背规则，而是看“听众知不知道你在说哪一个”——首次泛指用 a/an，心照不宣用 the，表示“去干它的本质功能”（上学/住院）反而不加冠词！",
+    "example": {
+      "en": "I grabbed a coffee at the café across the street before going to work.",
+      "zh": "上班前我在马路对面那家咖啡馆买了杯咖啡。"
+    }
+  },
+  "micros": [
+    {
+      "word": "a / an (first mention)",
+      "phonetic": "/ə / æn/",
+      "level": 1,
+      "zh": "一个（初次登场 · 听众还不知道哪一个）",
+      "tag": "看发音不看字母 · an hour",
+      "en_gloss": "Introduces a single countable noun for the first time — choose 'an' before a vowel SOUND ('an hour', 'a university').",
+      "zh_gloss": "口诀：听音不看拼写！hour 虽以 h 开头但读 /ˈaʊər/（元音开头），所以说 an hour；university 读 /juː.../（辅音 /j/ 开头），所以说 a university。",
+      "collocations": [
+        "an hour ago",
+        "a university",
+        "a cup of coffee"
+      ],
+      "when_to_use": "第一次提到某物、泛指某类职业（She's an engineer）。",
+      "when_awkward": "把不可数名词加 a（不要说 an advice 或 a good news，要说 a piece of advice）。",
+      "example": {
+        "en": "We have an hour before the train leaves — want to grab a quick bite?",
+        "zh": "离火车发车还有一小时——要不快速垫口吃的？"
+      }
+    },
+    {
+      "word": "the (shared target)",
+      "phonetic": "/ðə / ðiː/",
+      "level": 1,
+      "zh": "那个 / 这（双方心里都清楚是哪一个）",
+      "tag": "心照不宣 · 独一无二",
+      "en_gloss": "Points to a specific item both speaker and listener can identify — already mentioned, unique, or obvious in context.",
+      "zh_gloss": "哪怕之前没提过，只要当下语境唯一明确（Pass me the salt / Look at the moon / Close the door），全用 the；但不要在泛指复数前乱加 the（I like music，不是 the music）。",
+      "collocations": [
+        "close the door",
+        "the sun",
+        "the best option"
+      ],
+      "when_to_use": "回指前文提过的事物、最高级、序数词、当下房间里唯一的那扇门。",
+      "when_awkward": "泛指喜爱整个类别时加 the（说 I love the dogs 变成特指某几只狗，泛指应说 I love dogs）。",
+      "example": {
+        "en": "Could you close the window? The wind is getting chilly.",
+        "zh": "能把那扇窗户关一下吗？风变凉了。"
+      }
+    },
+    {
+      "word": "∅ (general plural / uncountable)",
+      "phonetic": "/∅/",
+      "level": 2,
+      "zh": "零冠词（泛指整个类别或抽象概念）",
+      "tag": "复数泛指 · 不可数总称",
+      "en_gloss": "Drop 'the' when speaking about a whole category in general ('Coffee keeps me awake', 'Cats love boxes').",
+      "zh_gloss": "表达“普遍真理或个人偏好”时，复数与不可数名词前面一律裸奔不加冠词：Music heals / Dogs are loyal / Time flies。",
+      "collocations": [
+        "love music",
+        "drink coffee",
+        "books are great"
+      ],
+      "when_to_use": "谈论普遍爱好、抽象概念（freedom / love / patience / information）。",
+      "when_awkward": "在不可数抽象词前加 a（不要说 I need an information）。",
+      "example": {
+        "en": "Fresh air and good sleep fix half of life's problems.",
+        "zh": "新鲜空气和好睡眠能治好生活里一半的烦恼。"
+      }
+    },
+    {
+      "word": "∅ vs. the (institution)",
+      "phonetic": "/ɡoʊ tuː skuːl/",
+      "level": 3,
+      "zh": "本质功能（零冠词）vs 建筑地点（加 the）",
+      "tag": "go to hospital vs go to the hospital",
+      "en_gloss": "No article means using the institution's core purpose (studying, treatment); adding 'the' means visiting the physical building.",
+      "zh_gloss": "英语超经典的质感细节：go to school（去上学）/ in hospital（住院看病）不加 the；去学校开家长会或去医院探望朋友（只是去那栋楼）才说 go to the school / go to the hospital！",
+      "collocations": [
+        "go to school",
+        "in hospital (UK)",
+        "at work / at home"
+      ],
+      "when_to_use": "区分“去履行学生/病人角色”还是“单纯前往某栋大楼办事”。",
+      "when_awkward": "说“我每天去上班”时说成 go to the work（固定用 go to work）。",
+      "example": {
+        "en": "He went to the hospital to visit his friend who's in hospital.",
+        "zh": "他去医院看望生病住院的朋友。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "building",
+      "doctor"
+    ],
+    "SD": [
+      "move-in",
+      "order-dining"
+    ],
+    "FW": [
+      "few-little",
+      "city-there"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
+    "notes_zh": "冠词直觉：听众不知哪一个用 a/an（看发音）；双方都锁定用 the；泛指全体或去上学/上班本质功能不加冠词。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「冠词直觉开关」，感受加上或去掉 a / the，一句话的画面如何从泛指切换到特指或本质功能。",
+    "prompt_en": "Flip articles to toggle between general categories, specific targets, and institutional purpose.",
+    "scenarios": [
+      {
+        "ru": "医院与学校（本质功能 vs 建筑本身）",
+        "ru_zh": "加不加 the，身份完全不同",
+        "clause_a_en": "Look at the difference a single 'the' makes:",
+        "clause_a_zh": "看看一个 the 带来的身份切换：",
+        "switches": [
+          {
+            "word": "∅ vs. the (institution)",
+            "zh_word": "go to school（去上学 · 学生身份）",
+            "tag": "本质用途",
+            "clause_b_en": "My niece is seven now, so she goes to school every morning.",
+            "clause_b_zh": "我侄女七岁了，现在每天早上去上学。",
+            "insight_zh": "不加 the 表示作为学生去履行上学功能。",
+            "insight_en": "No article = attending as a student."
+          },
+          {
+            "word": "the (shared target)",
+            "zh_word": "go to the school（去学校大楼 · 访客）",
+            "tag": "具体建筑",
+            "clause_b_en": "Her parents went to the school this afternoon for a teacher chat.",
+            "clause_b_zh": "她爸妈今天下午去学校找老师聊了聊。",
+            "insight_zh": "加了 the 表示去“那栋具体的学校建筑”办事。",
+            "insight_en": "'the school' refers to visiting the specific building."
+          }
+        ]
+      },
+      {
+        "ru": "日常喜爱 vs 眼前那一杯",
+        "ru_zh": "泛指“我爱喝咖啡” vs 特指“桌上的这杯”",
+        "clause_a_en": "Talking about coffee:",
+        "clause_a_zh": "聊到咖啡：",
+        "switches": [
+          {
+            "word": "∅ (general plural / uncountable)",
+            "zh_word": "∅ coffee（泛指咖啡这类饮品）",
+            "tag": "泛指总称",
+            "clause_b_en": "Coffee smells best right after the beans are ground.",
+            "clause_b_zh": "咖啡豆刚磨好时香气最迷人。",
+            "insight_zh": "泛指整个品类的特性时，不加 the。",
+            "insight_en": "Drop 'the' when making a general statement."
+          },
+          {
+            "word": "the (shared target)",
+            "zh_word": "the coffee（特指眼前这壶）",
+            "tag": "双方锁定",
+            "clause_b_en": "The coffee you brewed this morning tasted incredible.",
+            "clause_b_zh": "你今天早上煮的那壶咖啡好喝极了。",
+            "insight_zh": "被限定成“你今早煮的那杯”，必须用 the。",
+            "insight_en": "Specific and shared by both speakers -> 'the'."
+          }
+        ]
+      }
+    ]
+  }
+}

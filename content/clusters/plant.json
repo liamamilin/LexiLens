@@ -171,6 +171,15 @@
         "feedback_ok_zh": "答对了！大规模耕种并用于收获的庄稼必须用 crop。",
         "feedback_ok_en": "Spot on! 'Crop' is the exact agricultural term.",
         "feedback_miss_zh": "再调调焦距：找专门代表“农作物/收成”的农业小词。"
+      },
+      {
+        "scenario_zh": "场景 2：春天花盆里刚刚破土冒出两片嫩叶的“小幼苗”，英文叫什么？",
+        "scenario_en": "Scenario 2: A tiny young plant with its first two leaves just sprouting.",
+        "target_level": 3,
+        "feedback_ok_zh": "可爱又精准！seedling 就是刚刚长出嫩芽的小幼苗。",
+        "feedback_ok_en": "Spot on! 'Seedling' names a newly sprouted young plant.",
+        "feedback_miss_zh": "拉到最精细的 3 档，找“幼苗”。",
+        "feedback_miss_en": "Zoom to level 3 for a newly sprouted plant."
       }
     ]
   }

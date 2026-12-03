@@ -157,6 +157,15 @@
         "feedback_ok_zh": "准确！带公共权利与责任含义的公民/市民是 citizen。",
         "feedback_ok_en": "Exact! 'Citizen' carries civic rights and public responsibility.",
         "feedback_miss_zh": "再调一格：neighbor 只是门对门的邻居。"
+      },
+      {
+        "scenario_zh": "场景 2：同一座城市的“常住居民”（无论住哪条街、不一定认识你），新闻里常怎么称呼？",
+        "scenario_en": "Scenario 2: Anyone who lives in a neighborhood or city, even if you don't know them.",
+        "target_level": 1,
+        "feedback_ok_zh": "精准！local residents 是社区公告和新闻里最标准的称呼。",
+        "feedback_ok_en": "Spot on! 'Resident' names someone living in an area.",
+        "feedback_miss_zh": "调到 1 档，找“常住居民”。",
+        "feedback_miss_en": "Try level 1 for someone living in an area."
       }
     ]
   }

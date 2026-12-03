@@ -1,0 +1,182 @@
+{
+  "id": "come-phrasal",
+  "category": "SD",
+  "ru": "cross-ru",
+  "related_rus": [
+    "mind",
+    "health",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "come (phrasal)",
+    "phonetic": "/kʌm/",
+    "zh": "come 短语全家桶（大词 · 高频动词短语锚点）",
+    "en_gloss": "Everyday phrasal verbs built from 'come' for pitching ideas, chance discoveries, falling ill, and realized dreams.",
+    "zh_gloss": "高频日常短语离不开 come：想出好点子（come up with）、偶遇/偶然翻到（come across）、突然感冒不适（come down with）、梦想成真（come true）。",
+    "example": {
+      "en": "I came across an old sketch and came up with a much cleaner logo idea.",
+      "zh": "我偶然翻到一张旧草图，顺势想出了一个清爽得多的徽标点子。"
+    }
+  },
+  "micros": [
+    {
+      "word": "come up with",
+      "phonetic": "/kʌm ʌp wɪð/",
+      "level": 1,
+      "zh": "想出 / 提出（点子、方案、借口）",
+      "tag": "脑暴第一词 · 替代 think of",
+      "en_gloss": "To invent or produce an idea, plan, name, or solution.",
+      "zh_gloss": "开脑暴会、起产品名字、找折中方案时，不说 think of an idea，母语者几乎全说 come up with an idea / a plan。",
+      "collocations": [
+        "come up with an idea",
+        "come up with a solution",
+        "come up with a name"
+      ],
+      "when_to_use": "团队头脑风暴、灵光一现想出解决办法。",
+      "when_awkward": "把“偶遇老朋友”用成 come up with（偶遇用 come across 或 bump into）。",
+      "example": {
+        "en": "Let's brainstorm for ten minutes and come up with three punchy taglines.",
+        "zh": "咱们头脑风暴十分钟，想出三条有力的口号。"
+      }
+    },
+    {
+      "word": "come across",
+      "phonetic": "/kʌm əˈkrɒs/",
+      "level": 2,
+      "zh": "偶然发现 / 给人留下……印象",
+      "tag": "一词两用 · 偶遇或“显得”",
+      "en_gloss": "1) Find something by chance ('came across a gem'); 2) Leave an impression ('comes across as confident').",
+      "zh_gloss": "两个超地道用法：① 逛旧书店或刷网页“偶然撞见”；② 在别人眼里“显得/给人印象”（He comes across as super thoughtful 他给人的感觉特别体贴）。",
+      "collocations": [
+        "came across an article",
+        "come across as",
+        "come across an old friend"
+      ],
+      "when_to_use": "分享偶然挖到的宝藏咖啡店、评估自己讲话给人留下的印象。",
+      "when_awkward": "在“偶然发现”时不要写成 came across with（直接接宾语 came across it）。",
+      "example": {
+        "en": "I came across this tiny ramen shop while wandering around Kyoto.",
+        "zh": "我在京都瞎逛时偶然撞见了这家小小拉面馆。"
+      }
+    },
+    {
+      "word": "come down with",
+      "phonetic": "/kʌm daʊn wɪð/",
+      "level": 2,
+      "zh": "突然染上（小病 / 感冒 / 流感）",
+      "tag": "请病假地道表达 · 轻症常见",
+      "en_gloss": "To start showing symptoms of a mild illness like a cold or the flu.",
+      "zh_gloss": "感觉喉咙痒好像快感冒了，母语者说 I think I'm coming down with a cold（比 I got sick 更自然地道）。",
+      "collocations": [
+        "come down with a cold",
+        "coming down with something",
+        "come down with the flu"
+      ],
+      "when_to_use": "发消息跟团队请病假、感觉自己快着凉了。",
+      "when_awkward": "通常用于感冒、肠胃炎等非重大突发疾病，不用于摔断腿（fracture）。",
+      "example": {
+        "en": "Sorry, I'm coming down with a sore throat, so I'll join remotely today.",
+        "zh": "不好意思，我感觉好像要感冒嗓子疼了，今天先远程参会。"
+      }
+    },
+    {
+      "word": "come true",
+      "phonetic": "/kʌm truː/",
+      "level": 1,
+      "zh": "成真 / 实现（梦想、预言、愿望）",
+      "tag": "固定搭配 · 不接宾语",
+      "en_gloss": "When a dream, wish, or prediction actually happens in real life.",
+      "zh_gloss": "记住主语一定是“梦想/愿望”本身（My dream came true），不能说 I came true my dream。",
+      "collocations": [
+        "dream come true",
+        "wish came true",
+        "predictions came true"
+      ],
+      "when_to_use": "庆祝长期心愿达成、看到多年愿望落地。",
+      "when_awkward": "把“我实现了梦想”直译成 I came true my dream（要说 I made my dream come true 或 realized my dream）。",
+      "example": {
+        "en": "Opening a neighborhood bakery was a dream come true for both of them.",
+        "zh": "开一家社区面包店对他们俩来说真是梦想成真。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "thought",
+      "illness"
+    ],
+    "SD": [
+      "create",
+      "discover",
+      "sick"
+    ],
+    "FW": [
+      "through"
+    ],
+    "Others": [
+      "out-of-thin-air",
+      "under-the-weather"
+    ],
+    "notes_zh": "come 四连击：想出点子 come up with，偶遇/给人印象 come across，染上感冒 come down with，梦想成真 come true。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「come 短语开关」，看看同一个基础动词 come 加上不同介词如何精准覆盖创意、偶遇、生病与圆梦。",
+    "prompt_en": "Flip particles after 'come' to pitch ideas, stumble on gems, catch a cold, or realize dreams.",
+    "scenarios": [
+      {
+        "ru": "创意灵感与偶然发现",
+        "ru_zh": "偶遇好参考 vs 想出新点子",
+        "clause_a_en": "While preparing the presentation,",
+        "clause_a_zh": "准备演示文稿的时候，",
+        "switches": [
+          {
+            "word": "come across",
+            "zh_word": "came across（偶然翻到）",
+            "tag": "意外收获",
+            "clause_b_en": "I came across a brilliant 1960s poster in the archive.",
+            "clause_b_zh": "我在档案库里偶然翻到一张绝妙的 60 年代海报。",
+            "insight_zh": "come across + 名词 = 偶遇或无意中发现。",
+            "insight_en": "'come across' captures a happy chance discovery."
+          },
+          {
+            "word": "come up with",
+            "zh_word": "came up with（想出方案）",
+            "tag": "主动构思",
+            "clause_b_en": "we came up with a clean three-step visual layout.",
+            "clause_b_zh": "我们想出了一套利落的三步视觉布局。",
+            "insight_zh": "come up with 强调“动脑筋想出点子/方案”。",
+            "insight_en": "'come up with' = invent a concrete idea or solution."
+          }
+        ]
+      },
+      {
+        "ru": "身体微恙与心愿达成",
+        "ru_zh": "感觉快感冒了 vs 终于梦想成真",
+        "clause_a_en": "Two very different life updates:",
+        "clause_a_zh": "两个截然不同的近况：",
+        "switches": [
+          {
+            "word": "come down with",
+            "zh_word": "coming down with（快感冒了）",
+            "tag": "请假必备",
+            "clause_b_en": "I might be coming down with a mild cold after that rainy hike.",
+            "clause_b_zh": "淋雨徒步回来后，我好像有点快感冒了。",
+            "insight_zh": "表达刚刚冒头的小病兆最地道。",
+            "insight_en": "Natural way to say you're starting to get sick."
+          },
+          {
+            "word": "come true",
+            "zh_word": "came true（梦想成真）",
+            "tag": "圆满时刻",
+            "clause_b_en": "Seeing our tiny app reach ten thousand readers was a dream come true.",
+            "clause_b_zh": "看到我们的小应用拥有一万名读者真是梦想成真。",
+            "insight_zh": "主语是 dream / wish，直接接 came true。",
+            "insight_en": "'dream + come true' — never put a person before 'came true'."
+          }
+        ]
+      }
+    ]
+  }
+}

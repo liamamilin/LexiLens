@@ -185,6 +185,15 @@
         "feedback_ok_zh": "精准命中！医生开的取药单和受管制处方药都叫 prescription。",
         "feedback_ok_en": "Spot on! That written authorization is a 'prescription'.",
         "feedback_miss_zh": "再调调焦距：找专门指“医生开具的取药凭证/处方”的词。"
+      },
+      {
+        "scenario_zh": "场景 2：感冒喉咙痛时，妈妈给你泡一杯热蜂蜜柠檬水——这种温和的“居家良方”叫什么？",
+        "scenario_en": "Scenario 2: Warm honey-lemon tea or soup used at home to ease a mild sore throat.",
+        "target_level": 0,
+        "feedback_ok_zh": "地道！home remedy 就是这种温和好用的居家良方。",
+        "feedback_ok_en": "Spot on! 'Remedy' fits gentle, non-prescription relief.",
+        "feedback_miss_zh": "调到最温和的 0 档，找“居家良方”。",
+        "feedback_miss_en": "Slide to level 0 for gentle home relief."
       }
     ]
   }

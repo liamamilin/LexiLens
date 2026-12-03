@@ -157,6 +157,15 @@
         "feedback_ok_zh": "满分！源头减量（reduce）永远排在 reuse 和 recycle 之前。",
         "feedback_ok_en": "Spot on! 'Reduce' is the top priority before reuse or recycle.",
         "feedback_miss_zh": "往左拉到源头：compost 是堆肥，recycle 是垃圾产生后的打碎再造。"
+      },
+      {
+        "scenario_zh": "场景 2：把咖啡渣、果皮和落叶放进后院箱子里发酵成黑土肥料——这种“有机堆肥”叫什么？",
+        "scenario_en": "Scenario 2: Turning food scraps and leaves into nutrient-rich garden soil.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！compost 既是名词“堆肥”，也是动词“把厨余堆肥”。",
+        "feedback_ok_en": "Spot on! 'Compost' turns organic scraps into soil.",
+        "feedback_miss_zh": "调到 2 档，找“有机堆肥”。",
+        "feedback_miss_en": "Try level 2 for turning scraps into soil."
       }
     ]
   }

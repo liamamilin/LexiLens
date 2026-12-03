@@ -179,6 +179,15 @@
         "feedback_ok_zh": "精准！电影里的单场戏、名场面就叫 scene。",
         "feedback_ok_en": "Right! A single memorable sequence in a film is a 'scene'.",
         "feedback_miss_zh": "再看一眼：plot 是整部剧的剧情大纲，cinema 是电影艺术。"
+      },
+      {
+        "scenario_zh": "场景 2：看完一部反转连连的悬疑片，你想夸它的“剧情骨架”编得太精妙了——用哪个词？",
+        "scenario_en": "Scenario 2: Praising how tightly the story events and twists are woven together.",
+        "target_level": 2,
+        "feedback_ok_zh": "地道！plot 专指电影或小说的剧情线（plot twist 就是剧情反转）。",
+        "feedback_ok_en": "Spot on! 'Plot' names the storyline and twists.",
+        "feedback_miss_zh": "调到 2 档，找“剧情骨架”。",
+        "feedback_miss_en": "Try level 2 for the storyline."
       }
     ]
   }

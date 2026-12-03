@@ -157,6 +157,15 @@
         "feedback_ok_zh": "专业！通过渠道或滴灌系统给农田供水叫 irrigate。",
         "feedback_ok_en": "Spot on! Supplying crops through channels or drip lines is to 'irrigate'.",
         "feedback_miss_zh": "再调一格：sprinkle 是轻轻洒水，flood 是大水漫灌淹没。"
+      },
+      {
+        "scenario_zh": "场景 2：连续暴雨导致河水暴涨，“淹没”了大片农田和低洼街道——用哪个动词？",
+        "scenario_en": "Scenario 2: Heavy rain overflowing onto farmland and streets.",
+        "target_level": 3,
+        "feedback_ok_zh": "准确！flood 既指发洪水淹没，也常比喻“邮件/信息如潮水涌来”。",
+        "feedback_ok_en": "Exact! 'Flood' captures overflowing water.",
+        "feedback_miss_zh": "拉到水量极值的 3 档，找“漫灌/淹没”。",
+        "feedback_miss_en": "Zoom to level 3 for overflowing water."
       }
     ]
   }

@@ -177,6 +177,15 @@
         "feedback_ok_zh": "精准！大地或海面视野尽头的天际线就是 horizon。",
         "feedback_ok_en": "Yes! Where earth or sea meets the sky is the 'horizon'.",
         "feedback_miss_zh": "再调调焦距：grain 是一粒沙，universe 是整个宇宙。"
+      },
+      {
+        "scenario_zh": "场景 2：站在海边远眺，太阳缓缓落进水天相接的那条“地平线”——用哪个词？",
+        "scenario_en": "Scenario 2: The distant line where the ocean meets the sky.",
+        "target_level": 2,
+        "feedback_ok_zh": "优美！horizon 既有实指“地平线”，也常比喻“眼界”。",
+        "feedback_ok_en": "Spot on! 'Horizon' names where earth meets sky.",
+        "feedback_miss_zh": "调到 2 档，找“地平线”。",
+        "feedback_miss_en": "Try level 2 for where earth meets sky."
       }
     ]
   }

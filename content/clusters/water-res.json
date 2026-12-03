@@ -177,6 +177,15 @@
         "feedback_ok_zh": "硬核精准！地下深层含水层专指 aquifer。",
         "feedback_ok_en": "Exact! A deep underground water-bearing layer is an 'aquifer'.",
         "feedback_miss_zh": "往最深处推一格：reservoir 是地表人工水库。"
+      },
+      {
+        "scenario_zh": "场景 2：在欧美餐厅坐下，想点免费的普通“自来水”（非瓶装矿泉水），点单直接说什么？",
+        "scenario_en": "Scenario 2: Asking a server for regular, free municipal drinking water instead of bottled.",
+        "target_level": 0,
+        "feedback_ok_zh": "地道！Tap water, please! 餐厅点水第一高频句。",
+        "feedback_ok_en": "Spot on! 'Tap water' is the everyday phrase at restaurants.",
+        "feedback_miss_zh": "调到最日常的 0 档，找“自来水”。",
+        "feedback_miss_en": "Slide to level 0 for everyday faucet water."
       }
     ]
   }

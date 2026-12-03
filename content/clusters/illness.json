@@ -169,6 +169,15 @@
         "feedback_ok_zh": "精准命中！细菌或病毒引起的局部发炎就用 infection。",
         "feedback_ok_en": "Spot on! 'Infection' names the exact bacterial risk.",
         "feedback_miss_zh": "再调调焦距：找专门指“细菌/病毒入侵引起发炎”的小词。"
+      },
+      {
+        "scenario_zh": "场景 2：高血压或糖尿病这类需要长年累月管理控制、不会一夜痊愈的“慢性病”怎么说？",
+        "scenario_en": "Scenario 2: A long-term health condition like asthma or diabetes managed over years.",
+        "target_level": 3,
+        "feedback_ok_zh": "专业！chronic disease 专指慢性病（反义是 acute 急性的）。",
+        "feedback_ok_en": "Exact! 'Chronic disease' names a long-term condition.",
+        "feedback_miss_zh": "拉到 3 档，找“慢性病”。",
+        "feedback_miss_en": "Zoom to level 3 for long-term conditions."
       }
     ]
   }

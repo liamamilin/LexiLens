@@ -177,6 +177,15 @@
         "feedback_ok_zh": "精准！一锤定音的最终裁决就是 verdict。",
         "feedback_ok_en": "Spot on! The final formal decision in a trial is the 'verdict'.",
         "feedback_miss_zh": "往右推到终点：hearing 是前期听证，trial 是审理过程。"
+      },
+      {
+        "scenario_zh": "场景 2：正式开庭前，委员会先开一场“听证会”听取各方陈述——用哪个词？",
+        "scenario_en": "Scenario 2: A preliminary session where a panel listens to statements before a full trial.",
+        "target_level": 1,
+        "feedback_ok_zh": "准确！hearing 是正式庭审前的听证程序。",
+        "feedback_ok_en": "Exact! 'Hearing' refers to a preliminary legal session.",
+        "feedback_miss_zh": "调到 1 档，找前期审查的“听证会”。",
+        "feedback_miss_en": "Try level 1 for the preliminary session."
       }
     ]
   }

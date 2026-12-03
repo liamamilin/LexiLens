@@ -158,6 +158,15 @@
         "feedback_ok_zh": "太地道了！在聚会上松弛地四处寒暄叫 mingle。",
         "feedback_ok_en": "Natural! Moving around casually to chat at a party is 'mingle'.",
         "feedback_miss_zh": "往左拉：assemble 太像列队集合，rally 则是抱团游行集结。"
+      },
+      {
+        "scenario_zh": "场景 2：火警演习或军训时，所有人按班级在操场“整齐集合”——选哪个动词？",
+        "scenario_en": "Scenario 2: Everyone lining up in an organized group at a designated spot.",
+        "target_level": 2,
+        "feedback_ok_zh": "准确！assemble 强调有组织、有秩序地集合。",
+        "feedback_ok_en": "Spot on! 'Assemble' conveys organized gathering.",
+        "feedback_miss_zh": "调到 2 档，找强调秩序感的“集合”。",
+        "feedback_miss_en": "Try level 2 for organized, orderly gathering."
       }
     ]
   }

@@ -190,6 +190,15 @@
         "feedback_ok_zh": "精准！科研诚信、职业操守在英文里最地道的词就是 integrity。",
         "feedback_ok_en": "Spot on! 'Integrity' is the exact term for unbroken scientific honesty.",
         "feedback_miss_zh": "再往深处推一格：这里强调的不只是个人私德，而是整个研究不容破坏的完整操守。"
+      },
+      {
+        "scenario_zh": "场景 2：个人心里对对错错的“私德是非观”（比如拾金不昧），通常用哪个复数词？",
+        "scenario_en": "Scenario 2: A person's inner sense of right and wrong in private life.",
+        "target_level": 0,
+        "feedback_ok_zh": "准确！morals 偏重个人私德与是非底线。",
+        "feedback_ok_en": "Spot on! 'Morals' refers to personal standards of right and wrong.",
+        "feedback_miss_zh": "调回 0 档，找“个人是非观”。",
+        "feedback_miss_en": "Slide to level 0 for personal right-and-wrong."
       }
     ]
   }

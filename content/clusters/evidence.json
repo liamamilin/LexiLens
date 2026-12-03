@@ -157,6 +157,15 @@
         "feedback_ok_zh": "精准！初步指引方向的线索就是 clue。",
         "feedback_ok_en": "Yes! An early lead that points the way is a 'clue'.",
         "feedback_miss_zh": "往左拉一格：proof 是确凿铁证，这里还只是初步线索。"
+      },
+      {
+        "scenario_zh": "场景 2：法官或数学家要求无懈可击、一锤定音的“确凿铁证”，而不是零散线索。",
+        "scenario_en": "Scenario 2: Rock-solid, conclusive verification beyond any reasonable doubt.",
+        "target_level": 3,
+        "feedback_ok_zh": "到位！proof 是不可动摇的终极铁证。",
+        "feedback_ok_en": "Spot on! 'Proof' means conclusive, airtight verification.",
+        "feedback_miss_zh": "拉到最顶档（3 档），找“确凿证明”。",
+        "feedback_miss_en": "Zoom to level 3 for conclusive, airtight verification."
       }
     ]
   }

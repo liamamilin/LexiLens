@@ -69,16 +69,16 @@
       "id": "phrasal-social",
       "icon": "🚀",
       "accent": "#0891b2",
-      "badge_zh": "开口利器 · 13 关高频实战",
-      "badge_en": "Spoken Boost · 13 Clusters",
+      "badge_zh": "开口利器 · 15 关高频实战",
+      "badge_en": "Spoken Boost · 15 Clusters",
       "title_zh": "高频动词短语与社交出行实战",
       "title_en": "Phrasal Verbs & Everyday Social Boost",
-      "desc_zh": "集中攻克母语者口语最高频的 6 大万能动词短语（get / take / put / turn / make / bring），外加道歉、拒绝、出行、点单与尺寸节奏 6 大日常核心词簇。",
-      "desc_en": "Master the 6 busiest phrasal verb families (get, take, put, turn, make, bring) alongside everyday essentials for apologizing, refusing, traveling, dining, size, and pace.",
+      "desc_zh": "集中攻克母语者口语最高频的 8 大万能动词短语（get / take / put / turn / make / bring / look / come），外加道歉、拒绝、出行、点单与尺寸节奏 7 大日常核心词簇。",
+      "desc_en": "Master the 8 busiest phrasal verb families (get, take, put, turn, make, bring, look, come) alongside everyday essentials for apologizing, refusing, travel, dining, size, and pace.",
       "sections": [
         {
-          "title_zh": "1. 六大万能动词短语开关",
-          "title_en": "1. Six Core Phrasal Verb Switches",
+          "title_zh": "1. 八大万能动词短语开关",
+          "title_en": "1. Eight Core Phrasal Verb Switches",
           "desc_zh": "同一个基础动词换一个小介词，意思瞬间大反转：get / take / put / turn / make / bring。",
           "desc_en": "Swap one small particle after get, take, put, turn, make, and bring to unlock 24 native idioms.",
           "cluster_ids": [
@@ -87,7 +87,9 @@
             "put-phrasal",
             "turn-phrasal",
             "make-phrasal",
-            "bring-phrasal"
+            "bring-phrasal",
+            "look-phrasal",
+            "come-phrasal"
           ]
         },
         {
@@ -355,7 +357,11 @@
             "sci-cause",
             "media-source",
             "doing-vs-to-do",
-            "daily-modals"
+            "daily-modals",
+            "used-to",
+            "a-an-the",
+            "myself-each-other",
+            "comparatives"
           ]
         }
       ]
@@ -475,6 +481,67 @@
             "create",
             "decide",
             "choose"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stem-society",
+      "icon": "🔬",
+      "accent": "#0d9488",
+      "badge_zh": "科普与思辨 · 24 关进阶",
+      "badge_en": "STEM, Nature & Society · 24 Clusters",
+      "title_zh": "自然、科学与公共世界（STEM & Society）",
+      "title_en": "Nature, Science & Public World",
+      "desc_zh": "专为看懂英文科普、新闻评论、科技报道与雅思读写话题策展：把自然生态、能源气候、科学验证、经济投资与法律伦理 24 个高阶词簇串成一条完整进阶路线。",
+      "desc_en": "Built for science articles, global news, tech discussions, and academic reading: 24 curated clusters spanning ecosystems, climate, evidence, finance, and law.",
+      "sections": [
+        {
+          "title_zh": "1. 自然生态、农业与能源气候",
+          "title_en": "1. Nature, Ecology & Energy",
+          "desc_zh": "从生物圈、湿地、土壤、水源到新能源发电、生物燃料与生态保护。",
+          "desc_en": "Habitats, water resources, renewable energy, and environmental stewardship.",
+          "cluster_ids": [
+            "habitat",
+            "bird",
+            "plant",
+            "soil",
+            "water-res",
+            "fuel",
+            "generate",
+            "recycle",
+            "protect-env",
+            "pollution"
+          ]
+        },
+        {
+          "title_zh": "2. 科学验证、医学健康与数字工程",
+          "title_en": "2. Science, Medicine & Engineering",
+          "desc_zh": "线索与铁证、假设与规律、观测分析、测量计算、临床医学与系统故障。",
+          "desc_en": "Scientific method, hypothesis testing, measurements, medicine, and software reliability.",
+          "cluster_ids": [
+            "evidence",
+            "theory",
+            "observe-sci",
+            "prove",
+            "measure-ms",
+            "illness",
+            "medicine",
+            "bug"
+          ]
+        },
+        {
+          "title_zh": "3. 经济投资、法律制度与公共伦理",
+          "title_en": "3. Economy, Law & Public Ethics",
+          "desc_zh": "企业与垄断、投资与投机、法庭裁决、立法流程、基本权利与职业操守。",
+          "desc_en": "Corporations, investing, court proceedings, lawmaking, rights, and ethics.",
+          "cluster_ids": [
+            "company",
+            "invest",
+            "court",
+            "pass-law",
+            "right",
+            "ethics"
           ]
         }
       ]

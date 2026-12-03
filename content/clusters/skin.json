@@ -184,6 +184,15 @@
         "feedback_ok_zh": "精准命中！说 blister pads，药店店员一秒就拿对产品。",
         "feedback_ok_en": "Spot on! Asking for 'blister pads' gets you the exact fix.",
         "feedback_miss_zh": "再调调焦距：找专门指“磨起的水泡”的那个小词。"
+      },
+      {
+        "scenario_zh": "场景 2：穿了新皮鞋走两万步，脚后跟磨出一个鼓鼓的“水泡”——英文叫什么？",
+        "scenario_en": "Scenario 2: A fluid-filled bubble on your heel from new shoes rubbing.",
+        "target_level": 2,
+        "feedback_ok_zh": "精准！blister 专指磨出来或烫出来的水泡。",
+        "feedback_ok_en": "Spot on! 'Blister' names a friction or burn bubble.",
+        "feedback_miss_zh": "调到 2 档，找“水泡”。",
+        "feedback_miss_en": "Try level 2 for a friction bubble on the skin."
       }
     ]
   }

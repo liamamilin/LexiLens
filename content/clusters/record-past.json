@@ -157,6 +157,15 @@
         "feedback_ok_zh": "精准！庄重地纪念并集体铭记历史用 commemorate。",
         "feedback_ok_en": "Exact! Honoring a historic event with a ceremony is to 'commemorate'.",
         "feedback_miss_zh": "再放大一格：record 和 document 偏客观存档，缺少庄重纪念感。"
+      },
+      {
+        "scenario_zh": "场景 2：记者用相机、录音和采访笔记“详实留证”，把整个修桥过程完整存下来。",
+        "scenario_en": "Scenario 2: Creating a thorough, evidence-backed record of how something happened.",
+        "target_level": 1,
+        "feedback_ok_zh": "精准！document 作动词表示“用文件/影像详实记录”。",
+        "feedback_ok_en": "Exact! 'Document' means recording with solid evidence.",
+        "feedback_miss_zh": "调到 1 档，找“详实留证”。",
+        "feedback_miss_en": "Try level 1 for evidence-backed recording."
       }
     ]
   }

@@ -177,6 +177,15 @@
         "feedback_ok_zh": "没错！不靠工具做粗略目测估算用 estimate。",
         "feedback_ok_en": "Yes! A rough mental guess without tools is an 'estimate'.",
         "feedback_miss_zh": "往左拉一格：calculate 是精确公式推演，measure 需要尺表。"
+      },
+      {
+        "scenario_zh": "场景 2：根据已知的利率、本金和年限用公式精确“计算”最终收益——选哪个词？",
+        "scenario_en": "Scenario 2: Using a formula to compute exact figures from known inputs.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！calculate 专指数学与公式层面的精确运算。",
+        "feedback_ok_en": "Exact! 'Calculate' means computing with a formula.",
+        "feedback_miss_zh": "拉到 3 档，找“精确计算”。",
+        "feedback_miss_en": "Zoom to level 3 for formula-based computation."
       }
     ]
   }

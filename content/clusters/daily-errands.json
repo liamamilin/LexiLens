@@ -2,7 +2,11 @@
   "id": "daily-errands",
   "category": "RU",
   "ru": "economy",
-  "related_rus": ["daily-life", "city", "work"],
+  "related_rus": [
+    "daily-life",
+    "city",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "service",
@@ -24,7 +28,11 @@
       "tag": "退换必备 · 读 /rɪˈsiːt/",
       "en_gloss": "A printed or digital proof of purchase showing what you paid.",
       "zh_gloss": "最容易读错的词之一：字母 **p 彻底静音**！买单后店员常问 Would you like your receipt?（要小票吗？）。",
-      "collocations": ["keep the receipt", "digital receipt", "proof of purchase"],
+      "collocations": [
+        "keep the receipt",
+        "digital receipt",
+        "proof of purchase"
+      ],
       "when_to_use": "超市结账要小票、公司差旅报销凭证、门店退换货。",
       "when_awkward": "把“做菜食谱”说成 receipt（食谱是 recipe /ˈresəpi/！）。",
       "example": {
@@ -40,7 +48,11 @@
       "tag": "名动同形 · full refund 全额退款",
       "en_gloss": "Money returned to a buyer when an item is defective, returned, or a service is canceled.",
       "zh_gloss": "航班取消、包裹破损、扣错订阅费时最核心的维权词：ask for a full refund（申请全额退款）。",
-      "collocations": ["full refund", "issue a refund", "eligible for a refund"],
+      "collocations": [
+        "full refund",
+        "issue a refund",
+        "eligible for a refund"
+      ],
       "when_to_use": "网购退货退款、酒店免费取消退款、误扣费申诉。",
       "when_awkward": "只想换一个更大尺码（不退钱），那叫 exchange 而不是 refund。",
       "example": {
@@ -56,7 +68,11 @@
       "tag": "电子与家电必备 · under warranty",
       "en_gloss": "A written guarantee that a maker will repair or replace a faulty product within a set period.",
       "zh_gloss": "电脑、耳机、家电出故障时先问一句 Is it still under warranty?（还在保修期内吗？）。",
-      "collocations": ["under warranty", "two-year warranty", "extended warranty"],
+      "collocations": [
+        "under warranty",
+        "two-year warranty",
+        "extended warranty"
+      ],
       "when_to_use": "电子产品免费维修、买相机/家电核对保修年限。",
       "when_awkward": "说水果买回家坏了问有没有 warranty（生鲜食品用 refund，不用 warranty）。",
       "example": {
@@ -72,7 +88,11 @@
       "tag": "高频办事动词 · 礼貌改约",
       "en_gloss": "To move a planned appointment, delivery, or flight to a different date or time.",
       "zh_gloss": "看牙医、装宽带、快递派送、改会议时间时最专业礼貌的词（Could we reschedule to Thursday?）。",
-      "collocations": ["reschedule an appointment", "reschedule a delivery", "free to reschedule"],
+      "collocations": [
+        "reschedule an appointment",
+        "reschedule a delivery",
+        "free to reschedule"
+      ],
       "when_to_use": "牙医/体检改时间、快递改派送日、商务会议改期。",
       "when_awkward": "彻底取消且不再另约时间，用 cancel 而不是 reschedule。",
       "example": {
@@ -82,10 +102,22 @@
     }
   ],
   "links": {
-    "RU": ["price", "money", "company"],
-    "SD": ["buy", "borrow-lend", "work-email"],
-    "FW": ["econ-prep"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "price",
+      "money",
+      "company"
+    ],
+    "SD": [
+      "buy",
+      "borrow-lend",
+      "work-email"
+    ],
+    "FW": [
+      "econ-prep"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "日常消费办事四步：留凭证（receipt）→ 改预约（reschedule）→ 查保修（warranty）→ 退全款（refund）。"
   },
   "toy": {
@@ -158,6 +190,15 @@
         "feedback_ok_zh": "精准！询问电子产品是否在保修期内，直接说 Is it still under warranty?",
         "feedback_ok_en": "Spot on! Ask: 'Are they still under warranty?'",
         "feedback_miss_zh": "再调调焦距：receipt 是购买小票，refund 是直接退钱。"
+      },
+      {
+        "scenario_zh": "场景 2：刚买的耳机左耳没声音，你拿回店里要求“全额退款”退回原卡——选哪个词？",
+        "scenario_en": "Scenario 2: Returning defective earbuds to get your money sent back to your card.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！refund 专指退货退款。",
+        "feedback_ok_en": "Spot on! 'Refund' means getting your money back.",
+        "feedback_miss_zh": "拉到 3 档，找“全额退款”。",
+        "feedback_miss_en": "Zoom to level 3 for getting your money back."
       }
     ]
   }

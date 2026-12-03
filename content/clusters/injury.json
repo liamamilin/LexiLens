@@ -187,6 +187,15 @@
         "feedback_ok_zh": "完全正确！骨头没事、韧带扭伤就是 sprain。",
         "feedback_ok_en": "Spot on! Stretched joint ligaments without a break is a 'sprain'.",
         "feedback_miss_zh": "再调调焦距：比擦伤深、比骨折轻一档，专指关节扭伤。"
+      },
+      {
+        "scenario_zh": "场景 2：滑雪摔了一跤，拍完 X 光发现小腿骨头裂了一道缝——“骨折/骨裂”怎么说？",
+        "scenario_en": "Scenario 2: An X-ray shows a crack in the bone after a hard ski fall.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！fracture 在医学与日常里专指骨折或骨裂。",
+        "feedback_ok_en": "Spot on! 'Fracture' means a cracked or broken bone.",
+        "feedback_miss_zh": "拉到 3 档，找伤到硬骨头的“骨折”。",
+        "feedback_miss_en": "Zoom to level 3 for a bone break or crack."
       }
     ]
   }

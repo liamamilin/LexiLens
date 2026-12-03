@@ -171,6 +171,15 @@
         "feedback_ok_zh": "精准！用 hawk 一眼就能把猛禽的气场传达出来。",
         "feedback_ok_en": "Spot on! 'Hawk' captures the raptor immediately.",
         "feedback_miss_zh": "再调调焦距：bird 太宽泛，大蓝鹭又是站在水里的水鸟。"
+      },
+      {
+        "scenario_zh": "场景 2：在湿地公园举起望远镜观鸟，你想叫出那种腿细长、站在浅水里捕鱼的“大蓝鹭”。",
+        "scenario_en": "Scenario 2: Spotting a tall, long-legged wading bird standing motionless in a wetland marsh.",
+        "target_level": 3,
+        "feedback_ok_zh": "专业！great blue heron 是观鸟图鉴级的精准物种名。",
+        "feedback_ok_en": "Spot on! 'Great blue heron' is field-guide precise.",
+        "feedback_miss_zh": "拉到最特化的 3 档，找观鸟图鉴级的“大蓝鹭”。",
+        "feedback_miss_en": "Zoom to level 3 for the exact bird species."
       }
     ]
   }

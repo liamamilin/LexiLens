@@ -165,6 +165,15 @@
         "feedback_ok_zh": "太准了！记住口诀：骨连骨稳关节 = ligament（韧带），肌连骨传力 = tendon（肌腱）。",
         "feedback_ok_en": "Spot on! Bone-to-bone joint stabilizer is 'ligament'.",
         "feedback_miss_zh": "再拉近一点：找专门连接“骨头与骨头”的那个组织。"
+      },
+      {
+        "scenario_zh": "场景 2：运动时小腿肌肉拉伤，其实拉伤的是把肌肉和骨头连在一起的那根“肌腱”（比如跟腱）。",
+        "scenario_en": "Scenario 2: The tough cord connecting muscle to bone, like the Achilles.",
+        "target_level": 2,
+        "feedback_ok_zh": "专业！tendon 连肌肉与骨头，ligament 连骨头与骨头。",
+        "feedback_ok_en": "Exact! 'Tendon' connects muscle to bone.",
+        "feedback_miss_zh": "调到 2 档，找连接肌肉与骨头的“肌腱”。",
+        "feedback_miss_en": "Try level 2 for the cord linking muscle to bone."
       }
     ]
   }

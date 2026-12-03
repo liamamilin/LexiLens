@@ -177,6 +177,15 @@
         "feedback_ok_zh": "太有画面感了！蛋壳裂开、幼鸟破壳而出的瞬间专指 hatch。",
         "feedback_ok_en": "Exact! 'Hatch' captures the exact moment a chick emerges from its egg.",
         "feedback_miss_zh": "再往微距推一格：nest 是搭窝，这里拍的是破壳瞬间。"
+      },
+      {
+        "scenario_zh": "场景 2：春天蜜蜂在苹果树花朵间飞来飞去“授粉”，英文里该用哪个动词？",
+        "scenario_en": "Scenario 2: Bees carrying pollen from blossom to blossom in an apple orchard.",
+        "target_level": 1,
+        "feedback_ok_zh": "精准！pollinate 专指蜂蝶为植物传粉。",
+        "feedback_ok_en": "Spot on! 'Pollinate' captures bees transferring pollen.",
+        "feedback_miss_zh": "调到 1 档，找植物繁衍起点的“传粉”。",
+        "feedback_miss_en": "Slide to level 1 for the plant-reproduction verb."
       }
     ]
   }

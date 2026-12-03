@@ -170,6 +170,15 @@
         "feedback_ok_zh": "精准命中！多件事同时涌来让人动弹不得的感觉就是 overwhelm。",
         "feedback_ok_en": "Spot on! That flooding, overloaded feeling is 'overwhelm'.",
         "feedback_miss_zh": "再拉近到最过载那一档：找像洪水漫过头顶的那个词。"
+      },
+      {
+        "scenario_zh": "场景 2：还没上台就一直担心“万一忘词怎么办”——这种悬心未来的“焦虑”怎么说？",
+        "scenario_en": "Scenario 2: Worry and unease about what might go wrong in the future.",
+        "target_level": 2,
+        "feedback_ok_zh": "准确！anxiety 专指面向未来的担忧与焦虑。",
+        "feedback_ok_en": "Exact! 'Anxiety' focuses on future-oriented worry.",
+        "feedback_miss_zh": "调到 2 档，找“焦虑”。",
+        "feedback_miss_en": "Try level 2 for future-oriented worry."
       }
     ]
   }

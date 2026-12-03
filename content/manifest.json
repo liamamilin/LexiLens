@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "total_clusters": 290,
+  "total_clusters": 296,
   "total_rus": 25,
-  "total_series": 8,
+  "total_series": 9,
   "total_irregular_verbs": 120,
   "clusters": [
     {
@@ -951,6 +951,15 @@
       "toy": "direction-compass"
     },
     {
+      "id": "come-phrasal",
+      "file": "come-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "come (phrasal)",
+      "toy": "logic-switch"
+    },
+    {
       "id": "commute",
       "file": "commute.json",
       "category": "SD",
@@ -1300,6 +1309,15 @@
       "status": "evergreen",
       "macro": "look",
       "toy": "direction-compass"
+    },
+    {
+      "id": "look-phrasal",
+      "file": "look-phrasal.json",
+      "category": "SD",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "look (phrasal)",
+      "toy": "logic-switch"
     },
     {
       "id": "make-do",
@@ -1734,6 +1752,15 @@
       "toy": "context-mixer"
     },
     {
+      "id": "a-an-the",
+      "file": "a-an-the.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "a / an / the",
+      "toy": "logic-switch"
+    },
+    {
       "id": "affect-effect",
       "file": "affect-effect.json",
       "category": "FW",
@@ -1821,6 +1848,15 @@
       "ru": "climate",
       "status": "evergreen",
       "macro": "cold / hot",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "comparatives",
+      "file": "comparatives.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "better / as ... as",
       "toy": "logic-switch"
     },
     {
@@ -2103,6 +2139,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "myself-each-other",
+      "file": "myself-each-other.json",
+      "category": "FW",
+      "ru": "relationships",
+      "status": "evergreen",
+      "macro": "myself / each other",
+      "toy": "logic-switch"
+    },
+    {
       "id": "on-time-in-time",
       "file": "on-time-in-time.json",
       "category": "FW",
@@ -2262,6 +2307,15 @@
       "ru": "learning",
       "status": "evergreen",
       "macro": "before / until / once",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "used-to",
+      "file": "used-to.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "used to",
       "toy": "logic-switch"
     },
     {

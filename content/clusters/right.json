@@ -157,6 +157,15 @@
         "feedback_ok_zh": "太透彻了！有条件授予、违规可收回的资格在法律英语里叫 privilege。",
         "feedback_ok_en": "Sharp! Driving is a 'privilege' that can be revoked, not an unconditional right.",
         "feedback_miss_zh": "往左拉一格：right 是不可随意剥夺的基本权利。"
+      },
+      {
+        "scenario_zh": "场景 2：免受无端监听或自由表达观点这类“免于不当干涉的宏观自由”怎么说？",
+        "scenario_en": "Scenario 2: Broad liberty to speak, move, or choose without interference.",
+        "target_level": 3,
+        "feedback_ok_zh": "准确！freedom 指向宏观层面的自由空间。",
+        "feedback_ok_en": "Exact! 'Freedom' captures broad personal liberty.",
+        "feedback_miss_zh": "拉到 3 档，找宏观的“自由”。",
+        "feedback_miss_en": "Zoom to level 3 for broad liberty."
       }
     ]
   }

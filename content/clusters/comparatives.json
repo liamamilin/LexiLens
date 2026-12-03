@@ -1,0 +1,181 @@
+{
+  "id": "comparatives",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "economy",
+    "daily-life",
+    "work"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "better / as ... as",
+    "phonetic": "/ˈbetər / æz ... æz/",
+    "zh": "比较级句型（大词 · 程度对比锚点）",
+    "en_gloss": "Natural structures for comparing things sharply: 'far better' (never 'very better'), 'as good as', and 'the more..., the better'.",
+    "zh_gloss": "中文常说“好得多”“差不多一样”“越快越好”，英语直接套进 4 个核心句型开关：far / much + 比较级（绝不能用 very！）、as ... as（同等比较）、not nearly as（远不如）、the more ..., the more ...（越……越……）。",
+    "example": {
+      "en": "The new layout is far cleaner, and the simpler it stays, the faster people learn it.",
+      "zh": "新布局清爽得多，而且保持得越简洁，大家上手就越快。"
+    }
+  },
+  "micros": [
+    {
+      "word": "far / much + comparative",
+      "phonetic": "/fɑːr / mʌtʃ/",
+      "level": 1,
+      "zh": "……得多（强力修饰比较级）",
+      "tag": "绝不能用 very + 比较级！",
+      "en_gloss": "Intensifies a comparative adjective ('far better', 'much faster', 'way easier') — NEVER use 'very' before a comparative.",
+      "zh_gloss": "中国学习者最容易脱口出错的坑：千万别说 very better / very faster！想说“好得多、快得多”，用 much / far / a lot / way（口语最常用 way better）。",
+      "collocations": [
+        "far better",
+        "much faster",
+        "way easier"
+      ],
+      "when_to_use": "对比新旧版本、夸新方案比旧方案快得多或清晰得多。",
+      "when_awkward": "在比较级前面加 very（very cheaper / very more convenient 都是错的）。",
+      "example": {
+        "en": "Taking the high-speed train is way more comfortable than flying short-haul.",
+        "zh": "坐高铁比飞短途航班舒服得多。"
+      }
+    },
+    {
+      "word": "as ... as",
+      "phonetic": "/æz ... æz/",
+      "level": 1,
+      "zh": "和……一样（中间用原级）",
+      "tag": "同等比较 · 口语高频 as soon as possible",
+      "en_gloss": "Compares two things at the same level using the base adjective/adverb ('as crisp as', 'not as heavy as').",
+      "zh_gloss": "记住中间必须放形容词/副词“原形”（不要放比较级！）：as fast as I can（越快越好）、not as pricey as I expected（没我想象中贵）。",
+      "collocations": [
+        "as soon as possible",
+        "just as good",
+        "not as hard as"
+      ],
+      "when_to_use": "表示两者不相上下，或打消顾虑说“其实没那么难”。",
+      "when_awkward": "在 as ... as 中间塞比较级（不要说 as better as）。",
+      "example": {
+        "en": "Pronouncing 'subtle' isn't as tricky as it looks once you drop the 'b'.",
+        "zh": "只要把 b 省掉不读，subtle 的发音其实没看起来那么难。"
+      }
+    },
+    {
+      "word": "the more ..., the more ...",
+      "phonetic": "/ðə mɔːr ... ðə mɔːr/",
+      "level": 2,
+      "zh": "越……，就越……（双联动态联动）",
+      "tag": "越早越好 · the sooner, the better",
+      "en_gloss": "Links two changing quantities: 'The more you practice, the more natural it sounds.'",
+      "zh_gloss": "英文最凝练好用的金句结构：前后各带一个 the + 比较级，比如 The sooner, the better（越早越好）、The less clutter, the clearer the message。",
+      "collocations": [
+        "the sooner, the better",
+        "the more, the merrier",
+        "the less, the better"
+      ],
+      "when_to_use": "讲方法论规律、热情邀约（人越多越热闹 The more, the merrier!）。",
+      "when_awkward": "漏掉第二个 the 或忘了把词变成比较级。",
+      "example": {
+        "en": "The earlier we book the ferry, the cheaper the tickets are.",
+        "zh": "我们越早订渡轮票，票价就越便宜。"
+      }
+    },
+    {
+      "word": "second to none",
+      "phonetic": "/ˈsekənd tuː nʌn/",
+      "level": 3,
+      "zh": "首屈一指 / 不输任何人",
+      "tag": "高级夸赞 · 替代 the best",
+      "en_gloss": "An idiomatic way to say something is unmatched or at the very top.",
+      "zh_gloss": "比干说 It's the best 更有高级感，常用来夸服务、手艺或团队可靠性“稳居第一梯队”。",
+      "collocations": [
+        "second to none",
+        "quality second to none",
+        "service second to none"
+      ],
+      "when_to_use": "推荐宝藏餐厅、肯定团队专业度、写推荐信。",
+      "when_awkward": "用来夸很普通的小物件（比如一支普通圆珠笔）会显得过度夸张。",
+      "example": {
+        "en": "The hospitality at that tiny family inn was second to none.",
+        "zh": "那家小小家庭旅馆的热情周到真是首屈一指。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "price",
+      "money"
+    ],
+    "SD": [
+      "size-scale",
+      "speed-pace"
+    ],
+    "FW": [
+      "few-little",
+      "econ-scale"
+    ],
+    "Others": [
+      "encore"
+    ],
+    "notes_zh": "比较级四大绝招：比得更狠用 far/way（不用 very）；打平手用 as...as；联动变化用 the more..., the more...；夸到天花板用 second to none。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「比较级开关」，在同一个对比场景里切换“远远更优”“没那么难”与“越……越……”。",
+    "prompt_en": "Flip comparative frames to express sharp gaps, equality, and linked trends.",
+    "scenarios": [
+      {
+        "ru": "方案与工具对比",
+        "ru_zh": "远超旧版 vs 其实没那么复杂",
+        "clause_a_en": "Comparing the updated app with last year's version:",
+        "clause_a_zh": "把新版应用和去年的版本比一比：",
+        "switches": [
+          {
+            "word": "far / much + comparative",
+            "zh_word": "way faster（快得多 · 绝不用 very）",
+            "tag": "差距明显",
+            "clause_b_en": "Search is way faster now that everything loads in one bundle.",
+            "clause_b_zh": "现在全部数据打包一次加载，搜索快得多。",
+            "insight_zh": "修饰比较级用 way / far / much，绝不加 very。",
+            "insight_en": "Use 'way', 'far', or 'much' before comparatives — never 'very'."
+          },
+          {
+            "word": "as ... as",
+            "zh_word": "not as complex as（没想得那么复杂）",
+            "tag": "同等消虑",
+            "clause_b_en": "Setting it up is not nearly as complex as it first looked.",
+            "clause_b_zh": "配置起来其实远没有一开始看起来那么复杂。",
+            "insight_zh": "not (nearly) as + 原级 + as，温和打消难度顾虑。",
+            "insight_en": "'not as + base + as' softens perceived difficulty."
+          }
+        ]
+      },
+      {
+        "ru": "学习与极简设计",
+        "ru_zh": "越练越顺 vs 首屈一指",
+        "clause_a_en": "On building daily language fluency:",
+        "clause_a_zh": "关于打磨日常语言流利度：",
+        "switches": [
+          {
+            "word": "the more ..., the more ...",
+            "zh_word": "The more..., the more...（越练越自然）",
+            "tag": "正向飞轮",
+            "clause_b_en": "The more collocations you say aloud, the more natural your rhythm gets.",
+            "clause_b_zh": "黄金搭配大声读得越多，你的语感节奏就越自然。",
+            "insight_zh": "前后各跟 the + 比较级，结构工整有力。",
+            "insight_en": "Parallel 'the + comparative' links cause and growth."
+          },
+          {
+            "word": "second to none",
+            "zh_word": "second to none（首屈一指）",
+            "tag": "顶级评价",
+            "clause_b_en": "For building intuition, interactive toys are second to none.",
+            "clause_b_zh": "在培养语感这件事上，交互小玩具的效果首屈一指。",
+            "insight_zh": "比直接说 the best 更有说服力和文采。",
+            "insight_en": "Polished idiom for 'unmatched / top tier'."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "used-to",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "history"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "used to",
+    "phonetic": "/juːst tuː/",
+    "zh": "过去常常 vs 习惯于（大词 · 习惯变迁锚点）",
+    "en_gloss": "Separates past habits that ended ('used to do') from being comfortable with something now ('be/get used to doing').",
+    "zh_gloss": "英语里最容易一不留神就写反的三兄弟：以前经常但现在不了（used to do）、已经习以为常（be used to doing）、正在慢慢适应（get used to doing）。",
+    "example": {
+      "en": "I used to hate early mornings, though I'm used to waking up at six now.",
+      "zh": "我以前很讨厌早起，不过现在已经习惯六点醒了。"
+    }
+  },
+  "micros": [
+    {
+      "word": "used to do",
+      "phonetic": "/juːst tuː duː/",
+      "level": 1,
+      "zh": "过去常常（现在已经不了）",
+      "tag": "接动词原形 · 往昔对比",
+      "en_gloss": "Describes a past habit or state that is no longer true today.",
+      "zh_gloss": "专门对比“以前那样，现在变了”：后面接动词原形，注意否定/疑问去掉 d（Did you use to...? / didn't use to）。",
+      "collocations": [
+        "used to live",
+        "used to play",
+        "didn't use to"
+      ],
+      "when_to_use": "回忆搬家前的生活、戒掉的旧习惯、街角曾经开过的一家老店。",
+      "when_awkward": "把“我现在每天习惯喝黑咖啡”说成 I used to drink black coffee every day（那听起来像你现在不喝了！）。",
+      "example": {
+        "en": "There used to be an independent bookstore right on this corner.",
+        "zh": "这个街角以前曾经有一家独立书店。"
+      }
+    },
+    {
+      "word": "be used to",
+      "phonetic": "/biː juːst tuː/",
+      "level": 2,
+      "zh": "已经习惯于……（见怪不怪）",
+      "tag": "to 是介词 · 接名词或 -ing",
+      "en_gloss": "Means something feels normal and familiar to you — 'to' here is a preposition, so follow it with a noun or '-ing'.",
+      "zh_gloss": "这里的 to 是介词！后面必须跟名词或动名词（I'm used to driving on the left / I'm used to the noise），绝不能接动词原形。",
+      "collocations": [
+        "used to the weather",
+        "used to working late",
+        "not used to it yet"
+      ],
+      "when_to_use": "表达对新城市气候、时差、快节奏工作已经习以为常。",
+      "when_awkward": "在 I'm used to 后面接动词原形（不要说 I'm used to wake up early）。",
+      "example": {
+        "en": "After two winters in Boston, she is completely used to the snow.",
+        "zh": "在波士顿过了两个冬天后，她已经完全习惯下雪了。"
+      }
+    },
+    {
+      "word": "get used to",
+      "phonetic": "/ɡet juːst tuː/",
+      "level": 2,
+      "zh": "逐渐适应 / 慢慢习惯",
+      "tag": "动态过程 · 接名词或 -ing",
+      "en_gloss": "Focuses on the transition process of becoming comfortable with something new.",
+      "zh_gloss": "be used to 是“已经习惯”的结果，get used to 是“从不习惯到习惯”的动态过程（takes time to get used to）。",
+      "collocations": [
+        "get used to it",
+        "takes time to get used to",
+        "getting used to"
+      ],
+      "when_to_use": "换了新键盘、刚搬到新国家、适应远程办公节奏。",
+      "when_awkward": "后面接动词原形（应改为 get used to + doing）。",
+      "example": {
+        "en": "It took me a week to get used to the new time zone.",
+        "zh": "我花了一周才慢慢适应这个新时区。"
+      }
+    },
+    {
+      "word": "would (past habit)",
+      "phonetic": "/wʊd/",
+      "level": 3,
+      "zh": "以前每逢……总会（怀旧画面）",
+      "tag": "只接动作动词 · 带回忆温度",
+      "en_gloss": "Recalls repeated past actions fondly — unlike 'used to', it cannot describe past states like 'live' or 'have'.",
+      "zh_gloss": "讲童年回忆或温馨往事时特别有画面感：Every summer, we would bike to the lake；但不能说 I would live in Beijing（静态状态只能用 used to）。",
+      "collocations": [
+        "would always",
+        "every Sunday we would",
+        "would sit by"
+      ],
+      "when_to_use": "充满画面感地回忆过去反复发生的小习惯。",
+      "when_awkward": "用于静态存在（“我以前有一只猫”只能说 I used to have a cat，不能说 I would have）。",
+      "example": {
+        "en": "Every Friday evening, my dad would bring home fresh dumplings.",
+        "zh": "以前每周五晚上，我爸总会拎回一盒新鲜饺子。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "memory",
+      "period"
+    ],
+    "SD": [
+      "move-in",
+      "adapt"
+    ],
+    "FW": [
+      "doing-vs-to-do",
+      "still-yet-already"
+    ],
+    "Others": [
+      "stand-the-test-of-time"
+    ],
+    "notes_zh": "三秒分清：过去常做（现在不了）用 used to + 原形；已经习惯用 be used to + 名词/doing；正在适应过程用 get used to + 名词/doing。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「习惯开关」，亲眼看 used to / be used to / get used to 一字之差如何区分“往昔”“已习惯”与“正在适应”。",
+    "prompt_en": "Flip between 'used to', 'be used to', and 'get used to' to separate past habits from adaptation.",
+    "scenarios": [
+      {
+        "ru": "跨国搬家与生活节奏",
+        "ru_zh": "区分“曾经习惯”与“已经适应”",
+        "clause_a_en": "Living in a rainy coastal city:",
+        "clause_a_zh": "在多雨的海滨城市生活：",
+        "switches": [
+          {
+            "word": "used to do",
+            "zh_word": "used to（以前曾经）",
+            "tag": "过去常常",
+            "clause_b_en": "I used to carry an umbrella only in July, back when I lived inland.",
+            "clause_b_zh": "以前住内陆的时候，我常常只在七月才带伞。",
+            "insight_zh": "used to + 动词原形，交代“以前那样、现在不再”。",
+            "insight_en": "'used to + verb' marks a past habit that stopped."
+          },
+          {
+            "word": "be used to",
+            "zh_word": "am used to（现在早已习惯）",
+            "tag": "已经习以为常",
+            "clause_b_en": "Now I'm used to checking the radar before stepping out.",
+            "clause_b_zh": "现在我已经习惯出门前先看一眼天气雷达了。",
+            "insight_zh": "be used to + doing 表示“早已习以为常”。",
+            "insight_en": "'be used to + -ing' shows something now feels normal."
+          }
+        ]
+      },
+      {
+        "ru": "新工具与怀旧记忆",
+        "ru_zh": "正在适应的过程 vs 温馨回忆画面",
+        "clause_a_en": "Thinking about how habits change over time:",
+        "clause_a_zh": "说起习惯的改变与记忆：",
+        "switches": [
+          {
+            "word": "get used to",
+            "zh_word": "getting used to（正在慢慢适应）",
+            "tag": "动态适应",
+            "clause_b_en": "I'm still getting used to typing on a split ergonomic keyboard.",
+            "clause_b_zh": "我还在慢慢适应这种分体式人体工学键盘。",
+            "insight_zh": "get used to 强调从陌生到顺手的过渡过程。",
+            "insight_en": "'get used to' highlights the ongoing adjustment."
+          },
+          {
+            "word": "would (past habit)",
+            "zh_word": "would（怀旧重复动作）",
+            "tag": "回忆滤镜",
+            "clause_b_en": "Back in college, we would stay up debating design until midnight.",
+            "clause_b_zh": "大学那会儿，我们总会聊设计一直聊到半夜。",
+            "insight_zh": "would + 动作动词，自带温暖的回忆滤镜。",
+            "insight_en": "'would' paints nostalgic repeated actions."
+          }
+        ]
+      }
+    ]
+  }
+}

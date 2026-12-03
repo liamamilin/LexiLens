@@ -177,6 +177,15 @@
         "feedback_ok_zh": "精准！分散配置以降低单点风险的专业动词就是 diversify。",
         "feedback_ok_en": "Exact! Spreading risk across asset types is to 'diversify'.",
         "feedback_miss_zh": "别选成 speculate：那是高风险短线投机！"
+      },
+      {
+        "scenario_zh": "场景 2：有人不看基本面，只盯着短线波动赌一把快进快出——这种高风险“投机”叫什么？",
+        "scenario_en": "Scenario 2: Betting on short-term price swings rather than long-term value.",
+        "target_level": 3,
+        "feedback_ok_zh": "精准！speculate 明确区分开理性投资与短线投机。",
+        "feedback_ok_en": "Exact! 'Speculate' captures high-risk short-term betting.",
+        "feedback_miss_zh": "拉到 3 档，找“短线投机”。",
+        "feedback_miss_en": "Zoom to level 3 for risky short-term betting."
       }
     ]
   }

@@ -133,8 +133,8 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
       <p>
         ${
           isEn
-            ? 'Everyday building blocks outside Macro→Micro clusters: live date & clock speaker, big-number converter, US/metric unit converter, color palette & street directions, and 90 irregular verbs by sound family.'
-            : '专门收纳日常高频封闭基础系统：日期时刻实时播报、专治“万/亿”的数字换算、英美度量衡实时换算、真实色板与指路方位，以及按音变家族分组的 90 个不规则动词。'
+            ? 'Everyday building blocks outside Macro→Micro clusters: live date & clock speaker, big-number converter, US/metric unit converter, color palette & street directions, and 120 irregular verbs + Past Participle mastery.'
+            : '专门收纳日常高频封闭基础系统：日期时刻实时播报、专治“万/亿”的数字换算、英美度量衡实时换算、真实色板与指路方位，以及按 8 大音变家族梳理的 120 个不规则动词与过去分词用法。'
         }
       </p>
       <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-top:18px;">
@@ -152,7 +152,7 @@ export function renderToolkit(root, toolkitData, langMode, activeTool, onChangeT
           🎨 ${isEn ? 'Colors & Directions' : '颜色与指路'}
         </button>
         <button class="toolkit-tab ${tool === 'irregular' ? 'active' : ''}" data-tool="irregular">
-          ⚡ ${isEn ? '90 Irregular Verbs' : '90 个不规则动词'}
+          ⚡ ${isEn ? '120 Irregular Verbs & PP' : '120 不规则动词 & PP'}
         </button>
         <button class="toolkit-tab ${tool === 'pronunciation' ? 'active' : ''}" data-tool="pronunciation">
           🔊 ${isEn ? 'Pronunciation Traps' : '发音排雷 (24)'}
@@ -350,6 +350,51 @@ function renderDatesPanel(container, data, isEn) {
         }
       </section>
 
+      ${
+        (data?.relative_expressions || []).length
+          ? `
+        <section class="toy-panel">
+          <div class="toy-panel-head">
+            <h2 class="toy-panel-title">⏳ ${isEn ? 'Relative Time, Punctuality & Decades' : '相对时间、准点赶上与年代读法速查'}</h2>
+          </div>
+          ${(data.relative_expressions || [])
+            .map(
+              (grp) => `
+            <section class="domain-group-section">
+              <div class="domain-group-head">
+                <h3 class="domain-group-title"><span>${isEn ? grp.title_en : grp.title_zh}</span></h3>
+              </div>
+              <div class="micro-grid">
+                ${(grp.items || [])
+                  .map(
+                    (it) => `
+                  <div class="micro-card">
+                    <div class="micro-head">
+                      <span class="micro-word" style="font-size:17px;">${it.phrase}</span>
+                      <button class="speak-btn" data-speak="${escAttr(it.phrase.split('/')[0].split('vs.')[0].trim())}">🔊</button>
+                    </div>
+                    ${isEn ? '' : `<div class="micro-meta"><strong>${it.zh}</strong></div>`}
+                    ${isEn ? '' : `<div class="micro-rule">${it.note_zh}</div>`}
+                    <div class="micro-example">
+                      <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                        <span>${it.example_en}</span>
+                        <button class="speak-btn" data-speak="${escAttr(it.example_en)}">🔊</button>
+                      </div>
+                    </div>
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            </section>
+          `
+            )
+            .join('')}
+        </section>
+      `
+          : ''
+      }
+
       <section class="toy-panel">
         <div class="toy-panel-head">
           <h2 class="toy-panel-title">🗓️ ${isEn ? 'Tap to Hear: Weekdays & Months' : '星期与月份速查（点击即读）'}</h2>
@@ -441,6 +486,32 @@ function renderDatesPanel(container, data, isEn) {
 function renderNumbersPanel(container, data, isEn) {
   let rawNum = 1000000;
   let activeCatIdx = 0;
+  let numQuizIdx = 0;
+  let numQuizFb = '';
+
+  const NUM_QUIZ = [
+    {
+      q_zh: '中文说“100 万”，英文对应哪一个数量级？',
+      q_en: 'Which English number equals 1,000,000 (100 万)?',
+      opts: ['one hundred thousand', 'one million', 'ten million'],
+      ans: 'one million',
+      tip_zh: '1,000,000 有 6 个零，英文是 one million（10 万才是 one hundred thousand）。',
+    },
+    {
+      q_zh: '中文说“1 亿”，英文对应哪一个说法？',
+      q_en: 'How is 100,000,000 (1 亿) spoken in English?',
+      opts: ['one billion', 'ten million', 'one hundred million'],
+      ans: 'one hundred million',
+      tip_zh: '1 亿 = 100,000,000 = one hundred million（one billion 是 10 亿）。',
+    },
+    {
+      q_zh: '口头报邮箱 alex_lin@studio.com 时，下划线 _ 和 @ 怎么读？',
+      q_en: 'When reading "alex_lin@studio.com" aloud, how are "_" and "@" spoken?',
+      opts: ['dash / at', 'underscore / at', 'slash / dot'],
+      ans: 'underscore / at',
+      tip_zh: '下划线读 underscore，@ 读 at，小数/网址里的点读 dot。',
+    },
+  ];
 
   function paint() {
     const enWords = intToEnglishWords(rawNum);
@@ -542,9 +613,35 @@ function renderNumbersPanel(container, data, isEn) {
         `
             : ''
         }
+
+        <div class="challenge-box">
+          <div class="challenge-head">
+            <span>⚡ ${isEn ? `Quick Check (${numQuizIdx + 1}/${NUM_QUIZ.length})` : `数字与符号快测 (${numQuizIdx + 1}/${NUM_QUIZ.length})`}</span>
+            <button class="btn-ghost" id="next-num-quiz">${isEn ? 'Next →' : '换一题 →'}</button>
+          </div>
+          <div style="font-size:15.5px; font-weight:700; margin-bottom:8px;">${isEn ? NUM_QUIZ[numQuizIdx].q_en : NUM_QUIZ[numQuizIdx].q_zh}</div>
+          <div class="challenge-actions">
+            ${NUM_QUIZ[numQuizIdx].opts.map((o) => `<button class="btn-ghost" data-nquiz="${escAttr(o)}">${o}</button>`).join('')}
+            ${numQuizFb ? `<span class="challenge-feedback ${numQuizFb.startsWith('✓') ? 'ok' : 'miss'}">${numQuizFb}</span>` : ''}
+          </div>
+        </div>
       </section>
     `;
 
+    container.querySelectorAll('[data-nquiz]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const q = NUM_QUIZ[numQuizIdx];
+        numQuizFb = btn.dataset.nquiz === q.ans
+          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
+          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        paint();
+      });
+    });
+    container.querySelector('#next-num-quiz')?.addEventListener('click', () => {
+      numQuizIdx = (numQuizIdx + 1) % NUM_QUIZ.length;
+      numQuizFb = '';
+      paint();
+    });
     container.querySelector('#tk-bignum')?.addEventListener('change', (e) => {
       rawNum = Math.max(0, Math.min(999999999999, Math.floor(Number(e.target.value) || 0)));
       paint();
@@ -570,7 +667,42 @@ function renderNumbersPanel(container, data, isEn) {
 function renderIrregularPanel(container, data, isEn) {
   const families = data?.families || [];
   const allVerbs = families.flatMap((f) => f.verbs.map((v) => ({ ...v, familyId: f.id, familyTitle: isEn ? f.title_en : f.title_zh })));
+  const ppUses = data?.pp_uses || [];
+  const twins = data?.tricky_twins || [];
 
+  let activePpUse = 0;
+  let ppQuizIdx = 0;
+  let ppQuizFb = '';
+  const PP_QUIZ = [
+    {
+      q_zh: '想说“我以前从未吃过这么脆的披萨”（I have never ___），空格填哪个形式？',
+      q_en: 'Complete: "I have never ___ such crispy pizza."',
+      opts: ['eat', 'ate', 'eaten'],
+      ans: 'eaten',
+      tip_zh: '完成时 have + 过去分词（第 3 列），所以要用 eaten，不能用过去式 ate。',
+    },
+    {
+      q_zh: '想说“他昨天在沙发上躺了一下午”（过去式），lie 的正确变形是？',
+      q_en: 'Past simple of "lie" (recline): "He ___ on the sofa all afternoon."',
+      opts: ['lied', 'lay', 'laid'],
+      ans: 'lay',
+      tip_zh: '躺下是 lie → lay → lain（只有“撒谎”才变成 lied；“放置”才变成 laid）。',
+    },
+    {
+      q_zh: '“她留了一张手写便条”（a ___ note），这里用过去分词做形容词该选？',
+      q_en: 'Pick the Past Participle used as an adjective: "a ___ note".',
+      opts: ['handwrote', 'handwritten', 'handwriting'],
+      ans: 'handwritten',
+      tip_zh: '被手写完成的便条用过去分词 handwritten 做前置定语。',
+    },
+    {
+      q_zh: '“墙上挂了一幅新画”（过去式），hang 应该用哪个词？',
+      q_en: 'Past simple of "hang" (a picture): "We ___ a new print on the wall."',
+      opts: ['hung', 'hanged', 'hang'],
+      ans: 'hung',
+      tip_zh: '挂画、挂衣服、闲逛一律用 hung（只有处以绞刑才用 hanged）。',
+    },
+  ];
   let activeFamily = 'ALL';
   let activeTense = 'past'; // 'base' | 'past' | 'pp'
   let searchQ = '';
@@ -590,11 +722,83 @@ function renderIrregularPanel(container, data, isEn) {
   function paint() {
     const filtered = getFiltered();
     const drillVerb = filtered[drillIdx % Math.max(1, filtered.length)];
+    const curPpUse = ppUses[activePpUse] || ppUses[0];
+    const ppQ = PP_QUIZ[ppQuizIdx];
 
     container.innerHTML = `
+      ${
+        ppUses.length
+          ? `
+        <section class="toy-panel">
+          <div class="toy-panel-head">
+            <h2 class="toy-panel-title">🧩 ${isEn ? 'Past Participle (Column 3): 3 Core Uses' : 'Past Participle（过去分词 · 第 3 列）三大核心用法'}</h2>
+            <div class="switch-buttons">
+              ${ppUses.map((u, idx) => `<button class="switch-btn ${idx === activePpUse ? 'active' : ''}" data-pp-use="${idx}">${isEn ? u.title_en.split('(')[0].trim() : u.title_zh.split('（')[0]}</button>`).join('')}
+            </div>
+          </div>
+          ${
+            curPpUse
+              ? `
+            <div class="toolkit-box" style="margin-top:12px;">
+              <h3 style="margin:0 0 6px; font-size:16.5px;">${isEn ? curPpUse.title_en : curPpUse.title_zh}</h3>
+              <p style="margin:0 0 10px; color:var(--ink-muted); font-size:14px;">${isEn ? curPpUse.rule_en : curPpUse.rule_zh}</p>
+              <div style="display:grid; gap:8px;">
+                ${curPpUse.examples
+                  .map(
+                    (ex) => `
+                  <div class="tk-readout-row">
+                    <strong>${ex.en}</strong>
+                    <button class="speak-btn" data-speak="${escAttr(ex.en.split('(')[0].trim())}">🔊</button>
+                    ${isEn ? '' : `<span class="section-sub">${ex.zh}</span>`}
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            </div>
+          `
+              : ''
+          }
+          <div class="challenge-box">
+            <div class="challenge-head">
+              <span>⚡ ${isEn ? `Past Participle Check (${ppQuizIdx + 1}/${PP_QUIZ.length})` : `过去分词与双胞胎快测 (${ppQuizIdx + 1}/${PP_QUIZ.length})`}</span>
+              <button class="btn-ghost" id="next-pp-quiz">${isEn ? 'Next →' : '换一题 →'}</button>
+            </div>
+            <div style="font-size:15.5px; font-weight:700; margin-bottom:8px;">${isEn ? ppQ.q_en : ppQ.q_zh}</div>
+            <div class="challenge-actions">
+              ${ppQ.opts.map((o) => `<button class="btn-ghost" data-ppquiz="${escAttr(o)}">${o}</button>`).join('')}
+              ${ppQuizFb ? `<span class="challenge-feedback ${ppQuizFb.startsWith('✓') ? 'ok' : 'miss'}">${ppQuizFb}</span>` : ''}
+            </div>
+          </div>
+          ${
+            !isEn && twins.length
+              ? `
+            <div class="micro-grid" style="margin-top:14px;">
+              ${twins
+                .map(
+                  (tw) => `
+                <div class="micro-card">
+                  <div class="micro-head">
+                    <span class="micro-word" style="font-size:15.5px;">${tw.pair}</span>
+                  </div>
+                  <div class="micro-meta"><strong>${tw.zh}</strong></div>
+                  <div class="micro-rule">${tw.trap_zh}</div>
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+          `
+              : ''
+          }
+        </section>
+      `
+          : ''
+      }
+
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">⚡ ${isEn ? `90 Irregular Verbs by Sound Pattern` : `90 个高频不规则动词（按 8 大音变家族记忆）`}</h2>
+          <h2 class="toy-panel-title">⚡ ${isEn ? `${allVerbs.length} Irregular Verbs by Sound Pattern` : `${allVerbs.length} 个高频不规则动词（按 8 大音变家族记忆）`}</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
             <button class="btn-primary" id="toggle-drill-btn">
               ${drillMode ? (isEn ? '📋 Back to Full Grid' : '📋 返回家族词卡') : (isEn ? '🎯 Quick Blind Drill' : '🎯 开启盲测抽查')}
@@ -716,6 +920,26 @@ function renderIrregularPanel(container, data, isEn) {
       </section>
     `;
 
+    container.querySelectorAll('[data-pp-use]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activePpUse = Number(btn.dataset.ppUse);
+        paint();
+      });
+    });
+    container.querySelectorAll('[data-ppquiz]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const q = PP_QUIZ[ppQuizIdx];
+        ppQuizFb = btn.dataset.ppquiz === q.ans
+          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
+          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        paint();
+      });
+    });
+    container.querySelector('#next-pp-quiz')?.addEventListener('click', () => {
+      ppQuizIdx = (ppQuizIdx + 1) % PP_QUIZ.length;
+      ppQuizFb = '';
+      paint();
+    });
     container.querySelector('#toggle-drill-btn')?.addEventListener('click', () => {
       drillMode = !drillMode;
       drillRevealed = false;

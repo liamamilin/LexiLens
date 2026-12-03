@@ -157,6 +157,15 @@
         "feedback_ok_zh": "精准！定稿前专抓错别字和标点的扫雷叫 proofread。",
         "feedback_ok_en": "Spot on! Checking a finished draft for typos is 'proofread'.",
         "feedback_miss_zh": "再调调焦距：trim 是大段精简字数，censor 是审查删改。"
+      },
+      {
+        "scenario_zh": "场景 2：初稿写完了，但句子太啰嗦，你想大刀阔斧“删减冗词、瘦身精简”——用哪个词？",
+        "scenario_en": "Scenario 2: Cutting wordy sentences and extra fluff to tighten a draft.",
+        "target_level": 2,
+        "feedback_ok_zh": "地道！trim 就像修剪树枝一样把多余文字修掉。",
+        "feedback_ok_en": "Nice! 'Trim' means cutting excess clutter cleanly.",
+        "feedback_miss_zh": "调到 2 档，找“修剪精简”。",
+        "feedback_miss_en": "Try level 2 for cutting excess clutter."
       }
     ]
   }

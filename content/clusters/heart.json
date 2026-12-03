@@ -165,6 +165,15 @@
         "feedback_ok_zh": "精准命中！手腕和颈侧摸到的跳动节律就是 pulse。",
         "feedback_ok_en": "Spot on! What you feel at the wrist is your 'pulse'.",
         "feedback_miss_zh": "再调调焦距：找专门指“手腕上能摸到的跳动节律”的小词。"
+      },
+      {
+        "scenario_zh": "场景 2：医生把指尖搭在手腕上给你号“脉搏”，英文用哪个词？",
+        "scenario_en": "Scenario 2: The rhythmic beat you feel by pressing two fingers gently against your wrist.",
+        "target_level": 2,
+        "feedback_ok_zh": "准确！check your pulse（摸脉搏）是体检高频搭配。",
+        "feedback_ok_en": "Spot on! 'Pulse' is the beat felt at the wrist.",
+        "feedback_miss_zh": "调到 2 档，找手腕能摸到的“脉搏”。",
+        "feedback_miss_en": "Try level 2 for the wrist heartbeat."
       }
     ]
   }

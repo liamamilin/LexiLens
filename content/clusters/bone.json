@@ -163,6 +163,15 @@
         "feedback_ok_zh": "漂亮！skeleton 不仅指人体骨架，也是工程和写作里“框架结构”的地道大词。",
         "feedback_ok_en": "Spot on! 'Skeleton' is the classic metaphor for a structural framework.",
         "feedback_miss_zh": "往最广角拉一拉，找代表“整副支架结构”的词。"
+      },
+      {
+        "scenario_zh": "场景 2：做瑜伽或看脊柱科医生时，想指整条从脖子延伸到腰部的“脊柱”，用哪个词？",
+        "scenario_en": "Scenario 2: Referring to the central column of bones running down your back.",
+        "target_level": 2,
+        "feedback_ok_zh": "准确！spine 专指整条脊柱（也常比喻“勇气/骨气”）。",
+        "feedback_ok_en": "Exact! 'Spine' names the entire central backbone.",
+        "feedback_miss_zh": "调到 2 档，找中轴结构的“脊柱”。",
+        "feedback_miss_en": "Try level 2 for the central backbone."
       }
     ]
   }
