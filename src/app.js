@@ -23,6 +23,8 @@ const state = {
   clozeSelectedWord: null,
   clozeSolved: new Set(),
   autoSpeak: false,
+  modelFirst: localStorage.getItem('vocab_garden_model_first_v1') === '1',
+  microsRevealed: false,
   view: 'playground', // 'playground' | 'series' | 'series-detail' | 'map' | 'clusters' | 'cluster'
   activeClusterId: null,
   activeSeriesId: null,
@@ -1036,6 +1038,9 @@ function renderClusterStudio(root) {
       <h2>${isEn ? `Micro Words under "${c.macro.word}"` : `挂靠在「${c.macro.word}」下的精准小词（${c.micros.length}）`}</h2>
       <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
         <span class="section-sub">${isEn ? 'Keys: ←/→ toy · Space speak · M done · S star' : '快捷键：←/→ 切玩具 · Space 朗读 · M 打卡 · S 收藏'}</span>
+        <button class="btn-ghost ${state.modelFirst ? 'auto-speak-btn active' : ''}" id="toggle-modelfirst-btn" title="${isEn ? 'Hide micro answers until you finish playing the toy' : '默认先隐藏下方微词结论，玩完上方玩具再点开校准'}">
+          ${state.modelFirst ? (isEn ? '🔒 Model-First: ON' : '🔒 先玩后看：开') : (isEn ? '👁️ Model-First: OFF' : '👁️ 先玩后看：关')}
+        </button>
         <button class="btn-ghost ${state.clozeMode ? 'auto-speak-btn active' : ''}" id="toggle-cloze-btn">
           ${state.clozeMode ? (isEn ? '🧠 Exit Cloze Drill' : '🧠 退出挖空自测') : (isEn ? '🧠 Cloze Active Recall' : '🧠 开启挖空自测')}
         </button>
@@ -1062,7 +1067,15 @@ function renderClusterStudio(root) {
         : ''
     }
 
-    <div class="micro-grid">
+    ${
+      state.modelFirst && !state.microsRevealed && !state.clozeMode
+        ? `<div class="blind-banner" style="text-align:center; padding:22px; background:var(--surface); border-color:var(--border-strong); margin-bottom:18px;">
+             <p style="margin:0 0 12px; font-weight:600;">${isEn ? 'Play with the interactive model above first, then reveal the formal micro cards to calibrate.' : '先玩透上方的交互模型自己归纳边界，再展开下方正式微词表征进行校准：'}</p>
+             <button class="btn-primary" id="reveal-micros-btn">👁️ ${isEn ? `Reveal ${c.micros.length} Micro Cards to Calibrate` : `我已玩完玩具 · 展开 ${c.micros.length} 张微词校准`}</button>
+           </div>`
+        : ''
+    }
+    <div class="micro-grid" ${state.modelFirst && !state.microsRevealed && !state.clozeMode ? 'hidden' : ''}>
       ${c.micros
         .map((m, idx) => {
           const isHidden = state.clozeMode && !state.clozeSolved.has(m.word);
@@ -1096,14 +1109,19 @@ function renderClusterStudio(root) {
               : ''
           }
           ${
-            !isEn && (m.when_to_use || m.when_awkward)
-              ? `
-            <div class="micro-rule">
-              ${m.when_to_use ? `<div><strong>适用：</strong>${m.when_to_use}</div>` : ''}
-              ${m.when_awkward ? `<div style="margin-top:4px;"><strong>避坑：</strong>${m.when_awkward}</div>` : ''}
-            </div>
-          `
-              : ''
+            isEn
+              ? (m.when_to_use_en || m.when_awkward_en
+                  ? `<div class="micro-rule">
+                       ${m.when_to_use_en ? `<div><strong>Use when:</strong> ${m.when_to_use_en}</div>` : ''}
+                       ${m.when_awkward_en ? `<div style="margin-top:4px;"><strong>Avoid:</strong> ${m.when_awkward_en}</div>` : ''}
+                     </div>`
+                  : '')
+              : (m.when_to_use || m.when_awkward
+                  ? `<div class="micro-rule">
+                       ${m.when_to_use ? `<div><strong>适用：</strong>${m.when_to_use}</div>` : ''}
+                       ${m.when_awkward ? `<div style="margin-top:4px;"><strong>避坑：</strong>${m.when_awkward}</div>` : ''}
+                     </div>`
+                  : '')
           }
           <div class="micro-example">
             ${
@@ -1250,6 +1268,16 @@ function renderClusterStudio(root) {
     else state.starred.delete(c.id);
     renderClusterStudio(root);
   });
+  root.querySelector('#toggle-modelfirst-btn')?.addEventListener('click', () => {
+    state.modelFirst = !state.modelFirst;
+    state.microsRevealed = false;
+    try { localStorage.setItem('vocab_garden_model_first_v1', state.modelFirst ? '1' : '0'); } catch (_) {}
+    renderClusterStudio(root);
+  });
+  root.querySelector('#reveal-micros-btn')?.addEventListener('click', () => {
+    state.microsRevealed = true;
+    renderClusterStudio(root);
+  });
   root.querySelector('#toggle-cloze-btn')?.addEventListener('click', () => {
     state.clozeMode = !state.clozeMode;
     state.clozeSelectedWord = null;
@@ -1328,6 +1356,7 @@ function bindClusterOpeners(root, seriesContextId = null) {
       state.clozeMode = false;
       state.clozeSelectedWord = null;
       state.clozeSolved = new Set();
+      state.microsRevealed = false;
       state.activeClusterId = el.dataset.openCluster;
       navigate('cluster', state.activeClusterId);
     });

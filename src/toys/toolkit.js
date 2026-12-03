@@ -292,7 +292,7 @@ function renderDatesPanel(container, data, isEn) {
 
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">🧭 ${isEn ? 'in / on / at Time Preposition Switch' : '时间介词 in / on / at 防错开关'}</h2>
+          <h2 class="toy-panel-title">🧭 ${isEn ? 'in / on / at Time Preposition Switch' : '时间介词 in / on / at 防错开关'} <span class="badge badge-SD">🧠 ${isEn ? 'Derivable Rule' : '规律可推'}</span></h2>
           <div class="switch-buttons">
             ${preps
               .map(
@@ -355,7 +355,7 @@ function renderDatesPanel(container, data, isEn) {
           ? `
         <section class="toy-panel">
           <div class="toy-panel-head">
-            <h2 class="toy-panel-title">⏳ ${isEn ? 'Relative Time, Punctuality & Decades' : '相对时间、准点赶上与年代读法速查'}</h2>
+            <h2 class="toy-panel-title">⏳ ${isEn ? 'Relative Time, Punctuality & Decades' : '相对时间、准点赶上与年代读法速查'} <span class="badge badge-Others">📌 ${isEn ? 'Convention · Memorize' : '习惯约定 · 直接记'}</span></h2>
           </div>
           ${(data.relative_expressions || [])
             .map(
@@ -533,7 +533,7 @@ function renderNumbersPanel(container, data, isEn) {
     container.innerHTML = `
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">🔢 ${isEn ? 'Big Number Converter (3-Digit vs 4-Digit Grouping)' : '中英大数进位转换器（专治“万 / 亿”算不过来）'}</h2>
+          <h2 class="toy-panel-title">🔢 ${isEn ? 'Big Number Converter (3-Digit vs 4-Digit Grouping)' : '中英大数进位转换器（专治“万 / 亿”算不过来）'} <span class="badge badge-SD">🧠 ${isEn ? 'Derivable Rule' : '规律可推'}</span></h2>
         </div>
         <p class="toy-prompt">
           ${isEn ? 'Type any number or tap a preset to compare English 3-digit (thousand/million/billion) vs Chinese 4-digit (万/亿) grouping.' : '英文按 3 位一撇（thousand / million / billion），中文按 4 位一节（万 / 亿）——输一个数，立刻看透对应关系。'}
@@ -798,7 +798,7 @@ function renderIrregularPanel(container, data, isEn) {
 
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">⚡ ${isEn ? `${allVerbs.length} Irregular Verbs by Sound Pattern` : `${allVerbs.length} 个高频不规则动词（按 8 大音变家族记忆）`}</h2>
+          <h2 class="toy-panel-title">⚡ ${isEn ? `${allVerbs.length} Irregular Verbs by Sound Pattern` : `${allVerbs.length} 个高频不规则动词（按 8 大音变家族记忆）`} <span class="badge badge-SD">🧠 ${isEn ? 'Sound Patterns' : '音变可推'}</span> <span class="badge badge-Others">📌 ${isEn ? 'Mixed Suppletion' : '异干直接记'}</span></h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
             <button class="btn-primary" id="toggle-drill-btn">
               ${drillMode ? (isEn ? '📋 Back to Full Grid' : '📋 返回家族词卡') : (isEn ? '🎯 Quick Blind Drill' : '🎯 开启盲测抽查')}
@@ -1377,7 +1377,7 @@ function renderPronunciationPanel(container, data, isEn) {
     container.innerHTML = `
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">🔊 ${isEn ? '24 High-Frequency Pronunciation Traps' : '24 个最容易开口露怯的高频发音排雷'}</h2>
+          <h2 class="toy-panel-title">🔊 ${isEn ? '24 High-Frequency Pronunciation Traps' : '24 个最容易开口露怯的高频发音排雷'} <span class="badge badge-Others">📌 ${isEn ? 'Spelling Conventions' : '拼读约定 · 直接记'}</span></h2>
         </div>
         <p class="toy-prompt">
           ${isEn ? 'Tap any word or sentence to hear crisp pronunciation (use 🐢 0.7× Slow above to catch every silent letter).' : '点一下任意单词听正音（建议打开上方 🐢 0.7× 慢速听清静音字母与重音移位）。'}
@@ -1497,7 +1497,7 @@ function renderUkUsPanel(container, data, isEn) {
     container.innerHTML = `
       <section class="toy-panel">
         <div class="toy-panel-head">
-          <h2 class="toy-panel-title">🇬🇧🇺🇸 ${isEn ? '32 Everyday UK vs US Vocabulary Traps' : '32 组最高频英美生活词汇对照（防尴尬速查）'}</h2>
+          <h2 class="toy-panel-title">🇬🇧🇺🇸 ${isEn ? '32 Everyday UK vs US Vocabulary Traps' : '32 组最高频英美生活词汇对照（防尴尬速查）'} <span class="badge badge-Others">📌 ${isEn ? 'Regional Convention' : '地域习惯 · 直接记'}</span></h2>
         </div>
         <p class="toy-prompt">
           ${isEn ? 'Compare British and American everyday words side by side — tap either badge to hear it spoken.' : '同一件日常东西，英美两地换词甚至意思反转（如 pants / chips / first floor）。点任意词签即可发音。'}
@@ -1617,7 +1617,7 @@ function bindSpeakButtons(root) {
   root.querySelectorAll('[data-speak]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      speakEnglish(btn.dataset.speak);
+      speakEnglish(btn.dataset.speak, btn);
     });
   });
 }
