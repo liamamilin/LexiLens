@@ -1,4 +1,4 @@
-import { speakEnglish, getSpeechRate, toggleSpeechRate, getMistakeSet, addMistake, removeMistake, burstConfetti } from '../utils.js';
+import { speakEnglish, getSpeechRate, toggleSpeechRate, getMistakeSet, addMistake, removeMistake, getDueReviewIds, recordReview, playSfx, burstConfetti } from '../utils.js';
 
 function shuffle(arr) {
   const copy = [...arr];
@@ -219,7 +219,7 @@ const DIAG_META = {
   },
 };
 
-export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}, onOpenSeries = () => {}, initialSource = null) {
+export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}, onOpenSeries = () => {}, initialSource = null, customPoolIds = null) {
   const isEn = state.langMode === 'en';
   let sourceMode = initialSource || 'all';
   let answerMode = 'choice'; // 'choice' | 'typing'
@@ -238,8 +238,17 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
   let startedAt = 0;
   let elapsedSec = 0;
   let isDiagnostic = false;
+  let isBlitz = false;
+  let blitzLeft = 60;
+  let qStartAt = 0;
+  let isTransferDuel = false;
+  const clearBlitzTimer = () => { if (window.__lexiBlitzTimer) { clearInterval(window.__lexiBlitzTimer); window.__lexiBlitzTimer = null; } };
 
   function getPool() {
+    if (sourceMode === 'due') {
+      const dueSet = new Set(getDueReviewIds(new Set(state.clusters.map((c) => c.id))));
+      return state.clusters.filter((c) => dueSet.has(c.id));
+    }
     if (sourceMode === 'mistakes') {
       const mSet = getMistakeSet();
       return state.clusters.filter((c) => mSet.has(c.id));
@@ -258,9 +267,13 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     return state.clusters;
   }
 
-  function launchWithQuestions(qList, diag = false) {
+  function launchWithQuestions(qList, diag = false, blitz = false, transfer = false) {
     if (!qList || qList.length === 0) return;
+    clearBlitzTimer();
     isDiagnostic = diag;
+    isBlitz = blitz;
+    isTransferDuel = transfer;
+    blitzLeft = 60;
     questions = qList;
     phase = 'playing';
     qIdx = 0;
@@ -273,6 +286,25 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     typingHint = '';
     history = [];
     startedAt = Date.now();
+    qStartAt = Date.now();
+    if (isBlitz) {
+      window.__lexiBlitzTimer = setInterval(() => {
+        if (state.view !== 'arena' || phase !== 'playing') {
+          clearBlitzTimer();
+          return;
+        }
+        blitzLeft -= 1;
+        const badge = root.querySelector('#blitz-timer-badge');
+        if (badge) badge.textContent = `⏱️ ${blitzLeft}s`;
+        if (blitzLeft <= 0) {
+          clearBlitzTimer();
+          elapsedSec = 60;
+          phase = 'summary';
+          playSfx('fanfare');
+          paint();
+        }
+      }, 1000);
+    }
     paint();
     const q0 = questions[0];
     if (q0?.type === 'audio') setTimeout(() => speakEnglish(q0.target.word), 200);
@@ -289,7 +321,15 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
   }
 
   function startDiagnostic() {
-    launchWithQuestions(buildDiagnosticQuestions(state, isEn), true);
+    launchWithQuestions(buildDiagnosticQuestions(state, isEn), true, false, false);
+  }
+
+  function startBlitz() {
+    const pool = sourceMode === 'toolkit' ? null : getPool();
+    const qList = sourceMode === 'toolkit'
+      ? buildToolkitQuestions(state.toolkit, 25, isEn)
+      : buildClusterQuestions(pool.length >= 5 ? pool : state.clusters, 25);
+    launchWithQuestions(qList, false, true, false);
   }
 
   function paint() {
@@ -297,6 +337,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     const starCount = state.starred.size;
     const doneCount = state.mastered.size;
     const mistakeCount = getMistakeSet().size;
+    const dueCount = getDueReviewIds(new Set(state.clusters.map((c) => c.id))).length;
     const irrCount = (state.toolkit?.irregular_verbs?.families || []).reduce((s, f) => s + (f.verbs?.length || 0), 0);
     const tkCount =
       (state.toolkit?.uk_us_pairs?.groups || []).reduce((s, g) => s + (g.items?.length || 0), 0) +
@@ -334,6 +375,9 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
             <button class="filter-chip ${sourceMode === 'toolkit' ? 'active' : ''}" data-src="toolkit">
               🧰 ${isEn ? `Toolkit Traps (${tkCount})` : `工具箱排雷 (${tkCount})`}
             </button>
+            <button class="filter-chip ${sourceMode === 'due' ? 'active' : ''}" data-src="due">
+              ⏰ ${isEn ? `Due Review (${dueCount})` : `到期复习 (${dueCount})`}
+            </button>
             <button class="filter-chip ${sourceMode === 'mistakes' ? 'active' : ''}" data-src="mistakes">
               🔥 ${isEn ? `Weak Spots (${mistakeCount})` : `弱项清零 (${mistakeCount})`}
             </button>
@@ -365,7 +409,10 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
             </div>
             <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
               <button class="btn-ghost" id="arena-diag-btn" title="${isEn ? '6-question diagnostic across all 5 dimensions' : '横跨五大维度定位当前认知缺口，推荐最适合你的切入路线'}">
-                🧭 ${isEn ? '2-Min Diagnostic (6 Q)' : '2 分钟认知起点诊断 (6 题)'}
+                🧭 ${isEn ? '2-Min Diagnostic (6 Q)' : '2 分钟起点诊断'}
+              </button>
+              <button class="btn-ghost" id="arena-blitz-btn" title="${isEn ? 'Answer as many as you can in 60 seconds!' : '60 秒限时冲刺：测出真实条件反射速度！'}">
+                ⏱️ ${isEn ? '60s Blitz' : '60 秒限时冲刺'}
               </button>
               ${
                 activeCount > 0
@@ -401,6 +448,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
       });
       root.querySelector('#arena-start-btn')?.addEventListener('click', startRound);
       root.querySelector('#arena-diag-btn')?.addEventListener('click', startDiagnostic);
+      root.querySelector('#arena-blitz-btn')?.addEventListener('click', startBlitz);
       return;
     }
 
@@ -433,9 +481,15 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
         <section class="toy-panel" style="text-align:center;">
           <div class="hero-eyebrow">${isDiagnostic ? (isEn ? '🧭 Diagnostic Complete' : '🧭 认知起点诊断完成') : (isEn ? '🏁 Sprint Complete' : '🏁 本局挑战完成')}</div>
           <h1 style="margin:8px 0 6px; font-size:32px;">${score} / ${questions.length} (${acc}%)</h1>
-          <p class="section-sub" style="margin:0 0 18px;">
+          <p class="section-sub" style="margin:0 0 12px;">
             ${isEn ? `Best Combo: ${maxCombo}× · Time: ${elapsedSec}s` : `最高连击：${maxCombo} 连击 · 用时：${elapsedSec} 秒`}
           </p>
+          ${(() => {
+            const slow = [...history].filter((h) => h.ms).sort((a, b) => b.ms - a.ms).slice(0, 2);
+            if (slow.length === 0) return '';
+            const items = slow.map((h) => `<strong>${h.q.answer}</strong> (${(h.ms / 1000).toFixed(1)}s)`).join(' · ');
+            return `<div class="section-sub" style="margin:0 0 16px;">${isEn ? 'Slowest hesitation:' : '本局犹豫最久：'} ${items}</div>`;
+          })()}
           ${diagBoxHtml}
           <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:22px;">
             ${wrongItems.length > 0 ? `<button class="btn-primary" id="arena-retry-wrong-btn">🎯 ${isEn ? `Retry ${wrongItems.length} Missed` : `只重刷这 ${wrongItems.length} 道错题`}</button>` : ''}
@@ -569,6 +623,8 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
           <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
             <span class="badge ${typeMeta.badge}">${typeMeta.label}</span>
             <span class="badge badge-stage">${qIdx + 1} / ${questions.length}</span>
+            ${isBlitz ? `<span class="blitz-timer" id="blitz-timer-badge">⏱️ ${blitzLeft}s</span>` : ''}
+            ${isTransferDuel ? `<span class="badge badge-FW">⚔️ ${isEn ? 'Transfer Duel' : '跨簇迁移混考'}</span>` : ''}
             ${combo >= 2 ? `<span class="combo-pill">🔥 ${combo}× Combo</span>` : ''}
           </div>
           <button class="btn-ghost" id="arena-quit-btn">✕ ${isEn ? 'Exit' : '退出'}</button>
@@ -647,6 +703,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     `;
 
     root.querySelector('#arena-quit-btn')?.addEventListener('click', () => {
+      clearBlitzTimer();
       phase = 'lobby';
       paint();
     });
@@ -659,18 +716,21 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
         if (answeredWord) return;
         answeredWord = btn.dataset.ans;
         const ok = answeredWord === q.answer;
+        const ms = Math.max(200, Date.now() - qStartAt);
         if (ok) {
           score += 1;
           combo += 1;
           if (combo > maxCombo) maxCombo = combo;
-          if (!isTk && q.cluster?.id) removeMistake(q.cluster.id);
+          if (!isTk && q.cluster?.id) { removeMistake(q.cluster.id); recordReview(q.cluster.id, true); }
+          playSfx('hit', combo);
           burstConfetti(btn);
           speakEnglish(ansExampleEn || q.answer);
         } else {
           combo = 0;
-          if (!isTk && q.cluster?.id) addMistake(q.cluster.id);
+          if (!isTk && q.cluster?.id) { addMistake(q.cluster.id); recordReview(q.cluster.id, false); }
+          playSfx('miss');
         }
-        history.push({ q, ok });
+        history.push({ q, ok, ms });
         paint();
       });
     });
@@ -688,10 +748,12 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
         score += 1;
         combo += 1;
         if (combo > maxCombo) maxCombo = combo;
-        if (q.cluster?.id) removeMistake(q.cluster.id);
+        const ms = Math.max(200, Date.now() - qStartAt);
+        if (q.cluster?.id) { removeMistake(q.cluster.id); recordReview(q.cluster.id, true); }
+        playSfx('hit', combo);
         burstConfetti(root.querySelector('#arena-type-check'));
         speakEnglish(ansExampleEn || q.answer);
-        history.push({ q, ok: true });
+        history.push({ q, ok: true, ms });
         paint();
       } else {
         typingMissCount += 1;
@@ -711,8 +773,10 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     root.querySelector('#arena-type-giveup')?.addEventListener('click', () => {
       answeredWord = typingVal || '(skipped)';
       combo = 0;
-      if (q.cluster?.id) addMistake(q.cluster.id);
-      history.push({ q, ok: false });
+      const ms = Math.max(200, Date.now() - qStartAt);
+      if (q.cluster?.id) { addMistake(q.cluster.id); recordReview(q.cluster.id, false); }
+      playSfx('miss');
+      history.push({ q, ok: false, ms });
       paint();
     });
     if (answerMode === 'typing' && !isTk && !answeredWord && typingMissCount === 0) {
@@ -726,15 +790,17 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
         typingVal = '';
         typingMissCount = 0;
         typingHint = '';
+        qStartAt = Date.now();
         paint();
         const nextQ = questions[qIdx];
         if (nextQ?.type === 'audio') setTimeout(() => speakEnglish(nextQ.target.word), 200);
         else if (nextQ?.type === 'toolkit-pron') setTimeout(() => speakEnglish(nextQ.speakText), 200);
       } else {
+        clearBlitzTimer();
         elapsedSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
         phase = 'summary';
+        if (score === questions.length) { playSfx('fanfare'); burstConfetti(root); }
         paint();
-        if (score === questions.length) burstConfetti(root);
       }
     });
   }
@@ -760,5 +826,13 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
   };
   window.addEventListener('keydown', window.__lexiArenaKeyHandler);
 
+  if (Array.isArray(customPoolIds) && customPoolIds.length > 0) {
+    const idSet = new Set(customPoolIds);
+    const sub = state.clusters.filter((c) => idSet.has(c.id));
+    if (sub.length > 0) {
+      launchWithQuestions(buildClusterQuestions(sub, Math.min(6, Math.max(4, sub.length * 2))), false, false, true);
+      return;
+    }
+  }
   paint();
 }

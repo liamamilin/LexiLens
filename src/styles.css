@@ -2151,3 +2151,78 @@ button, input {
   border-color: #dc2626;
   background: rgba(220, 38, 38, 0.08);
 }
+
+/* Voice Shadowing, Streak Pill & 60s Blitz Timer */
+.mic-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--ink-muted);
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.14s ease;
+}
+
+.mic-btn:hover {
+  border-color: var(--sd);
+  color: var(--sd);
+  background: var(--sd-bg);
+}
+
+.mic-btn.listening {
+  border-color: #dc2626;
+  background: rgba(220, 38, 38, 0.12);
+  color: #dc2626;
+  animation: speakPulse 1s ease infinite;
+}
+
+.shadow-result {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 13px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.shadow-w-ok {
+  color: var(--sd);
+  font-weight: 700;
+}
+
+.shadow-w-miss {
+  color: #dc2626;
+  text-decoration: underline wavy #dc2626;
+  font-weight: 700;
+}
+
+.streak-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--others-bg);
+  color: var(--others);
+}
+
+.blitz-timer {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(220, 38, 38, 0.12);
+  color: #dc2626;
+}

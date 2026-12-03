@@ -1,4 +1,4 @@
-import { speakEnglish, getSpeechRate, toggleSpeechRate } from '../utils.js';
+import { speakEnglish, getSpeechRate, toggleSpeechRate, playSfx, startVoiceShadowing, isSpeechRecSupported, burstConfetti } from '../utils.js';
 
 const MONTHS_EN = [
   'January', 'February', 'March', 'April', 'May', 'June',
@@ -683,9 +683,11 @@ function renderNumbersPanel(container, data, isEn) {
         revFb = isEn
           ? `✓ Spot on! ${item.n.toLocaleString('en-US')} = "${item.en}".`
           : `✓ 精准换算！「${item.zh}」= ${item.n.toLocaleString('en-US')} = ${item.en}！`;
+        playSfx('hit', 2);
         speakEnglish(item.en);
       } else {
         revOk = false;
+        playSfx('miss');
         const zeros = String(item.n).length - 1;
         revFb = isEn
           ? `Not quite — hint: ${item.n.toLocaleString('en-US')} has ${zeros} digits after the lead figure. Check 3-digit grouping!`
@@ -1067,9 +1069,11 @@ function renderIrregularPanel(container, data, isEn) {
       if (pOk && ppOk) {
         drillRevealed = true;
         drillFeedback = '';
+        playSfx('hit', 2);
         speakEnglish(`${drillVerb.base}, ${drillVerb.past}, ${drillVerb.pp}`);
       } else {
         drillMissCount += 1;
+        playSfx('miss');
         const missed = !pOk && !ppOk ? (isEn ? 'Both Past and PP' : '过去式与过去分词') : !pOk ? (isEn ? 'Past Simple' : '过去式') : (isEn ? 'Past Participle' : '过去分词');
         drillFeedback = isEn
           ? `${missed} need adjustment — pattern cue: ${drillVerb.familyPattern} (${drillVerb.familyDesc}). Try again!`
@@ -1536,7 +1540,10 @@ function renderPronunciationPanel(container, data, isEn) {
                     <div class="micro-card">
                       <div class="micro-head">
                         <span class="micro-word">${it.word}</span>
-                        <button class="speak-btn" data-speak="${escAttr(speakWord)}">🔊 ${isEn ? 'Word' : '正音'}</button>
+                        <div style="display:flex; gap:5px; align-items:center;">
+                          <button class="speak-btn" data-speak="${escAttr(speakWord)}">🔊 ${isEn ? 'Word' : '正音'}</button>
+                          <button class="mic-btn" data-shadow="${escAttr(speakWord)}" title="${isEn ? 'Speak aloud to verify pronunciation' : '开口跟读检验发音'}">🎙️ ${isEn ? 'Say' : '跟读'}</button>
+                        </div>
                       </div>
                       <div class="micro-meta">${it.phonetic}${isEn ? '' : ` · ${it.zh}`}</div>
                       ${isEn ? '' : `<div class="micro-rule"><strong>排雷：</strong>${it.trap_zh}</div>`}
@@ -1545,6 +1552,7 @@ function renderPronunciationPanel(container, data, isEn) {
                           <span>${it.example_en}</span>
                           <button class="speak-btn" data-speak="${escAttr(it.example_en)}">🔊</button>
                         </div>
+                        <div class="shadow-slot"></div>
                       </div>
                     </div>
                   `;
@@ -1743,6 +1751,36 @@ function bindSpeakButtons(root) {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
       speakEnglish(btn.dataset.speak, btn);
+    });
+  });
+  root.querySelectorAll('[data-shadow]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const target = btn.dataset.shadow;
+      const card = btn.closest('.micro-card');
+      const slot = card?.querySelector('.shadow-slot');
+      if (!isSpeechRecSupported()) {
+        if (slot) slot.innerHTML = `<div class="shadow-result">⚠️ 当前浏览器暂不支持语音识别（建议使用 Chrome / Safari / Edge）。</div>`;
+        return;
+      }
+      startVoiceShadowing(
+        target,
+        (res) => {
+          btn.classList.remove('listening');
+          if (res.ok) burstConfetti(btn);
+          if (slot) {
+            const wordsHtml = res.wordResults
+              .map((w) => `<span class="${w.ok ? 'shadow-w-ok' : 'shadow-w-miss'}">${w.word}</span>`)
+              .join(' ');
+            slot.innerHTML = `<div class="shadow-result"><span>${res.ok ? '✓ 读准了！' : '再试一次：'}</span> ${wordsHtml} <span class="section-sub">(听到: "${res.heard}")</span></div>`;
+          }
+        },
+        (st) => {
+          btn.classList.toggle('listening', st === 'listening');
+          if (st === 'listening' && slot) slot.innerHTML = `<div class="shadow-result">🎙️ 正在聆听，请清晰读出「${target}」…</div>`;
+          else if (st === 'error' && slot) slot.innerHTML = `<div class="shadow-result">⚠️ 未识别到清晰语音，请靠近麦克风重试。</div>`;
+        }
+      );
     });
   });
 }

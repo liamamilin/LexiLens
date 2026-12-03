@@ -4,7 +4,7 @@ import { renderLogicSwitch } from './toys/logicSwitch.js';
 import { renderContextMixer } from './toys/contextMixer.js';
 import { renderToolkit } from './toys/toolkit.js';
 import { renderArena } from './toys/arena.js';
-import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, getMistakeSet, addMistake, removeMistake, speakEnglish, getSpeechRate, toggleSpeechRate, getSpeechAccent, toggleSpeechAccent, getTheme, applyTheme, toggleTheme, getLastClusterId, setLastClusterId, exportProgressJson, importProgressJson, burstConfetti } from './utils.js';
+import { getMasteredSet, toggleMastered, markMastered, getStarredSet, toggleStarred, getMistakeSet, addMistake, removeMistake, getDueReviewIds, getStreakInfo, getSoundEnabled, toggleSoundEnabled, playSfx, startVoiceShadowing, isSpeechRecSupported, speakEnglish, getSpeechRate, toggleSpeechRate, getSpeechAccent, toggleSpeechAccent, getTheme, applyTheme, toggleTheme, getLastClusterId, setLastClusterId, exportProgressJson, importProgressJson, burstConfetti } from './utils.js';
 
 const state = {
   taxonomy: null,
@@ -14,6 +14,7 @@ const state = {
   toolkit: null,
   activeTool: 'dates',
   arenaInitialSource: null,
+  arenaCustomPool: null,
   clusters: [],
   clusterMap: new Map(),
   ruMap: new Map(),
@@ -400,11 +401,16 @@ function renderPlayground(root) {
         const lastId = getLastClusterId();
         const lastCluster = lastId ? state.clusterMap.get(lastId) : null;
         const weakCount = getMistakeSet().size;
+        const dueCount = getDueReviewIds(new Set(state.clusters.map((c) => c.id))).length;
+        const streak = getStreakInfo();
         return `
           <div class="progress-backup-bar">
             <div class="progress-backup-track">
               <div class="series-progress-meta">
-                <span>${isEn ? `Garden Progress: ${done}/${total} mastered` : `全站进度：已玩懂 ${done} / ${total} 词簇`}</span>
+                <span style="display:inline-flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                  <span>${isEn ? `Garden Progress: ${done}/${total} mastered` : `全站进度：已玩懂 ${done} / ${total} 词簇`}</span>
+                  ${streak.count > 0 ? `<span class="streak-pill">🔥 ${isEn ? `${streak.count}-Day Streak` : `连续 ${streak.count} 天`}</span>` : ''}
+                </span>
                 <strong>${pct}%</strong>
               </div>
               <div class="series-progress-track">
@@ -412,6 +418,7 @@ function renderPlayground(root) {
               </div>
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+              ${dueCount > 0 ? `<button class="btn-primary" id="jump-due-btn" style="background:var(--fw);">⏰ ${isEn ? `Due Review (${dueCount})` : `今日到期复习 (${dueCount}) →`}</button>` : ''}
               ${weakCount > 0 ? `<button class="btn-primary" id="jump-weakspots-btn" style="background:#dc2626;">🔥 ${isEn ? `Clear ${weakCount} Weak Spots` : `清零 ${weakCount} 个弱项 →`}</button>` : ''}
               ${lastCluster ? `<button class="btn-primary" id="resume-last-btn">▶ ${isEn ? `Resume: ${lastCluster.macro.word}` : `继续上次：「${lastCluster.macro.word}」`}</button>` : ''}
               <button class="btn-ghost" id="export-progress-btn">⬇ ${isEn ? 'Backup' : '导出进度'}</button>
@@ -440,6 +447,10 @@ function renderPlayground(root) {
     </div>
   `;
 
+  root.querySelector('#jump-due-btn')?.addEventListener('click', () => {
+    state.arenaInitialSource = 'due';
+    navigate('arena');
+  });
   root.querySelector('#jump-weakspots-btn')?.addEventListener('click', () => {
     state.arenaInitialSource = 'mistakes';
     navigate('arena');
@@ -1051,8 +1062,10 @@ function renderClusterStudio(root) {
       <div style="font-size:14px; display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
         <strong>${c.macro.example.en}</strong>
         <button class="speak-btn" data-speak="${escAttr(c.macro.example.en)}" title="${isEn ? 'Speak example' : '朗读例句'}">🔊 ${isEn ? 'Example' : '例句'}</button>
+        <button class="mic-btn" id="macro-shadow-btn" title="${isEn ? 'Read this sentence aloud to check pronunciation' : '点击开口跟读整句，实时逐词比对'}">🎙️ ${isEn ? 'Shadow' : '开口跟读'}</button>
         ${isEn ? '' : `<span style="color:var(--ink-subtle);">${c.macro.example.zh}</span>`}
       </div>
+      <div id="macro-shadow-slot"></div>
     </section>
 
     <div class="calib-bar" id="calib-bar">
@@ -1065,6 +1078,172 @@ function renderClusterStudio(root) {
     <section class="toy-panel" id="toy-mount"></section>
     <div id="rewrite-mount"></div>
 
+    <div id="micros-mount"></div>
+
+    ${
+      linkedIds.length > 0
+        ? `
+      <section class="links-panel">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:6px;">
+          <h3 style="margin:0; font-size:16px;">${isEn ? 'Explore Linked Categories Around This RU' : '围绕同一语义网络的四类联动'}</h3>
+          <button class="btn-primary" id="start-transfer-duel-btn">⚔️ ${isEn ? 'Cross-Cluster Transfer Duel' : '跨簇迁移混考（本簇 + 关联簇）'}</button>
+        </div>
+        ${!isEn && c.links?.notes_zh ? `<p class="section-sub" style="margin:0;">${c.links.notes_zh}</p>` : ''}
+        <div class="link-chips">
+          ${linkedIds
+            .map(
+              ({ cat, cluster }) => `
+            <button class="link-chip" data-open-cluster="${cluster.id}">
+              <span class="badge badge-${cat}">${cat}</span>
+              <span>${cluster.macro.word}</span>
+            </button>
+          `
+            )
+            .join('')}
+        </div>
+      </section>
+    `
+        : ''
+    }
+
+    <section class="studio-footer-bar">
+      <div class="section-sub">
+        ${
+          isMastered
+            ? isEn
+              ? '✓ You have mastered this cluster.'
+              : '✓ 本关已标记为玩懂，随时可重温。'
+            : isEn
+            ? 'Finished playing this toy? Mark it done and keep going.'
+            : '玩透这一关了？直接打卡并继续下一关，不用滚回顶部。'
+        }
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        ${
+          nextInSeriesId
+            ? `<button class="btn-primary" id="footer-done-next-btn">${isEn ? `✓ Mark Done & Next (${idxInSeries + 2}/${seriesIds.length}) →` : `✓ 玩懂了 · 下一关 (${idxInSeries + 2}/${seriesIds.length}) →`}</button>`
+            : activeSeries && idxInSeries === seriesIds.length - 1
+            ? `<button class="btn-primary" id="footer-done-finish-btn">${isEn ? '🎉 Mark Done & Finish Track' : '🎉 打卡通关 · 查看系列进度'}</button>`
+            : `<button class="btn-ghost" id="footer-done-btn">${isMastered ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? '✓ Mark as Mastered' : '✓ 标记为已玩懂')}</button>
+               <button class="btn-primary" id="footer-random-next-btn">${isEn ? '🎲 Next Random Cluster →' : '🎲 随机下一关 →'}</button>`
+        }
+      </div>
+    </section>
+  `;
+
+  const syncCalibUi = (triggerEl = null) => {
+    const s1 = root.querySelector('#calib-step-1');
+    const s2 = root.querySelector('#calib-step-2');
+    const s3 = root.querySelector('#calib-step-3');
+    if (s1 && state.calib.explore) { s1.classList.add('done'); s1.textContent = isEn ? '✓ Explore Model' : '✓ 探索交互模型'; }
+    if (s2 && state.calib.blindPass) { s2.classList.add('done'); s2.textContent = isEn ? '✓ Pass 15s Check' : '✓ 通过 15 秒盲测'; }
+    if (s3 && state.calib.producePass) { s3.classList.add('done'); s3.textContent = isEn ? '✓ Cloze or Rewrite' : '✓ 完成挖空/一句升级'; }
+    if (state.calib.blindPass && state.calib.producePass && !state.mastered.has(c.id)) {
+      markMastered(c.id);
+      removeMistake(c.id);
+      state.mastered.add(c.id);
+      updateTopStats();
+      playSfx('fanfare');
+      burstConfetti(triggerEl || root.querySelector('#calib-bar'));
+      const mBtn = root.querySelector('#toggle-mastery-btn');
+      if (mBtn) {
+        mBtn.classList.add('done');
+        mBtn.textContent = isEn ? '✓ Mastered' : '✓ 已玩懂';
+      }
+    }
+  };
+
+  const toyOpts = {
+    onSelectWord: (text) => {
+      if (state.autoSpeak) speakEnglish(text);
+    },
+    onExplore: () => {
+      if (!state.calib.explore) {
+        state.calib.explore = true;
+        syncCalibUi();
+      }
+    },
+    onPassChallenge: () => {
+      state.calib.explore = true;
+      state.calib.blindPass = true;
+      removeMistake(c.id);
+      playSfx('hit', 2);
+      syncCalibUi();
+    },
+    onMissChallenge: () => {
+      state.calib.explore = true;
+      addMistake(c.id);
+      playSfx('miss');
+      syncCalibUi();
+    },
+  };
+
+  const toyMount = root.querySelector('#toy-mount');
+  if (c.toy && toyMount) {
+    if (c.toy.type === 'zoom-lens') renderZoomLens(toyMount, c, state.langMode, toyOpts);
+    else if (c.toy.type === 'direction-compass') renderDirectionCompass(toyMount, c, state.langMode, toyOpts);
+    else if (c.toy.type === 'logic-switch') renderLogicSwitch(toyMount, c, state.langMode, toyOpts);
+    else if (c.toy.type === 'context-mixer') renderContextMixer(toyMount, c, state.langMode, toyOpts);
+  } else if (toyMount) {
+    toyMount.innerHTML = `<p class="section-sub">该词簇仍处于种子阶段（seed），尚未挂载交互玩具。</p>`;
+  }
+
+  root.querySelector('#back-to-prev').addEventListener('click', () => {
+    if (activeSeries) navigate('series-detail', activeSeries.id);
+    else navigate('playground');
+  });
+  root.querySelector('#next-in-series-btn')?.addEventListener('click', () => {
+    if (nextInSeriesId) navigate('cluster', nextInSeriesId);
+  });
+  root.querySelector('#finish-series-btn')?.addEventListener('click', () => {
+    if (activeSeries) navigate('series-detail', activeSeries.id);
+  });
+  root.querySelector('#toggle-rate-btn')?.addEventListener('click', () => {
+    toggleSpeechRate();
+    renderClusterStudio(root);
+  });
+  root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', () => {
+    state.autoSpeak = !state.autoSpeak;
+    renderClusterStudio(root);
+  });
+  root.querySelector('#footer-done-next-btn')?.addEventListener('click', () => {
+    markMastered(c.id);
+    state.mastered.add(c.id);
+    updateTopStats();
+    if (nextInSeriesId) navigate('cluster', nextInSeriesId);
+  });
+  root.querySelector('#footer-done-finish-btn')?.addEventListener('click', () => {
+    markMastered(c.id);
+    state.mastered.add(c.id);
+    updateTopStats();
+    if (activeSeries) navigate('series-detail', activeSeries.id);
+  });
+  root.querySelector('#footer-done-btn')?.addEventListener('click', () => {
+    const nowDone = toggleMastered(c.id);
+    if (nowDone) state.mastered.add(c.id);
+    else state.mastered.delete(c.id);
+    updateTopStats();
+    renderClusterStudio(root);
+  });
+  root.querySelector('#footer-random-next-btn')?.addEventListener('click', () => {
+    markMastered(c.id);
+    state.mastered.add(c.id);
+    updateTopStats();
+    const pool = state.clusters.filter((item) => !state.mastered.has(item.id));
+    const list = pool.length > 0 ? pool : state.clusters;
+    const pick = list[Math.floor(Math.random() * list.length)];
+    if (pick) navigate('cluster', pick.id);
+  });
+  root.querySelector('#toggle-star-btn')?.addEventListener('click', () => {
+    const nowStar = toggleStarred(c.id);
+    if (nowStar) state.starred.add(c.id);
+    else state.starred.delete(c.id);
+    renderClusterStudio(root);
+  });
+  const renderMicrosSection = () => {
+    const mMount = root.querySelector('#micros-mount');
+    if (!mMount) return;
+    mMount.innerHTML = `
     <div class="section-head">
       <h2>${isEn ? `Micro Words under "${c.macro.word}"` : `挂靠在「${c.macro.word}」下的精准小词（${c.micros.length}）`}</h2>
       <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
@@ -1184,313 +1363,117 @@ function renderClusterStudio(root) {
         .join('')}
     </div>
 
-    ${
-      linkedIds.length > 0
-        ? `
-      <section class="links-panel">
-        <h3 style="margin:0 0 6px; font-size:16px;">${isEn ? 'Explore Linked Categories Around This RU' : '围绕同一语义网络的四类联动'}</h3>
-        ${!isEn && c.links?.notes_zh ? `<p class="section-sub" style="margin:0;">${c.links.notes_zh}</p>` : ''}
-        <div class="link-chips">
-          ${linkedIds
-            .map(
-              ({ cat, cluster }) => `
-            <button class="link-chip" data-open-cluster="${cluster.id}">
-              <span class="badge badge-${cat}">${cat}</span>
-              <span>${cluster.macro.word}</span>
-            </button>
-          `
-            )
-            .join('')}
-        </div>
-      </section>
-    `
-        : ''
-    }
-
-    <section class="studio-footer-bar">
-      <div class="section-sub">
-        ${
-          isMastered
-            ? isEn
-              ? '✓ You have mastered this cluster.'
-              : '✓ 本关已标记为玩懂，随时可重温。'
-            : isEn
-            ? 'Finished playing this toy? Mark it done and keep going.'
-            : '玩透这一关了？直接打卡并继续下一关，不用滚回顶部。'
-        }
-      </div>
-      <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        ${
-          nextInSeriesId
-            ? `<button class="btn-primary" id="footer-done-next-btn">${isEn ? `✓ Mark Done & Next (${idxInSeries + 2}/${seriesIds.length}) →` : `✓ 玩懂了 · 下一关 (${idxInSeries + 2}/${seriesIds.length}) →`}</button>`
-            : activeSeries && idxInSeries === seriesIds.length - 1
-            ? `<button class="btn-primary" id="footer-done-finish-btn">${isEn ? '🎉 Mark Done & Finish Track' : '🎉 打卡通关 · 查看系列进度'}</button>`
-            : `<button class="btn-ghost" id="footer-done-btn">${isMastered ? (isEn ? '✓ Mastered' : '✓ 已玩懂') : (isEn ? '✓ Mark as Mastered' : '✓ 标记为已玩懂')}</button>
-               <button class="btn-primary" id="footer-random-next-btn">${isEn ? '🎲 Next Random Cluster →' : '🎲 随机下一关 →'}</button>`
-        }
-      </div>
-    </section>
-  `;
-
-  const syncCalibUi = (triggerEl = null) => {
-    const s1 = root.querySelector('#calib-step-1');
-    const s2 = root.querySelector('#calib-step-2');
-    const s3 = root.querySelector('#calib-step-3');
-    if (s1 && state.calib.explore) { s1.classList.add('done'); s1.textContent = isEn ? '✓ Explore Model' : '✓ 探索交互模型'; }
-    if (s2 && state.calib.blindPass) { s2.classList.add('done'); s2.textContent = isEn ? '✓ Pass 15s Check' : '✓ 通过 15 秒盲测'; }
-    if (s3 && state.calib.producePass) { s3.classList.add('done'); s3.textContent = isEn ? '✓ Cloze or Rewrite' : '✓ 完成挖空/一句升级'; }
-    if (state.calib.blindPass && state.calib.producePass && !state.mastered.has(c.id)) {
-      markMastered(c.id);
-      removeMistake(c.id);
-      state.mastered.add(c.id);
-      updateTopStats();
-      burstConfetti(triggerEl || root.querySelector('#calib-bar'));
-      const mBtn = root.querySelector('#toggle-mastery-btn');
-      if (mBtn) {
-        mBtn.classList.add('done');
-        mBtn.textContent = isEn ? '✓ Mastered' : '✓ 已玩懂';
-      }
-    }
-  };
-
-  const toyOpts = {
-    onSelectWord: (text) => {
-      if (state.autoSpeak) speakEnglish(text);
-    },
-    onExplore: () => {
-      if (!state.calib.explore) {
-        state.calib.explore = true;
-        syncCalibUi();
-      }
-    },
-    onPassChallenge: () => {
-      state.calib.explore = true;
-      state.calib.blindPass = true;
-      removeMistake(c.id);
-      syncCalibUi();
-    },
-    onMissChallenge: () => {
-      state.calib.explore = true;
-      addMistake(c.id);
-      syncCalibUi();
-    },
-  };
-
-  const toyMount = root.querySelector('#toy-mount');
-  if (c.toy && toyMount) {
-    if (c.toy.type === 'zoom-lens') renderZoomLens(toyMount, c, state.langMode, toyOpts);
-    else if (c.toy.type === 'direction-compass') renderDirectionCompass(toyMount, c, state.langMode, toyOpts);
-    else if (c.toy.type === 'logic-switch') renderLogicSwitch(toyMount, c, state.langMode, toyOpts);
-    else if (c.toy.type === 'context-mixer') renderContextMixer(toyMount, c, state.langMode, toyOpts);
-  } else if (toyMount) {
-    toyMount.innerHTML = `<p class="section-sub">该词簇仍处于种子阶段（seed），尚未挂载交互玩具。</p>`;
-  }
-
-  root.querySelector('#back-to-prev').addEventListener('click', () => {
-    if (activeSeries) navigate('series-detail', activeSeries.id);
-    else navigate('playground');
-  });
-  root.querySelector('#next-in-series-btn')?.addEventListener('click', () => {
-    if (nextInSeriesId) navigate('cluster', nextInSeriesId);
-  });
-  root.querySelector('#finish-series-btn')?.addEventListener('click', () => {
-    if (activeSeries) navigate('series-detail', activeSeries.id);
-  });
-  root.querySelector('#toggle-rate-btn')?.addEventListener('click', () => {
-    toggleSpeechRate();
-    renderClusterStudio(root);
-  });
-  root.querySelector('#toggle-autospeak-btn')?.addEventListener('click', () => {
-    state.autoSpeak = !state.autoSpeak;
-    renderClusterStudio(root);
-  });
-  root.querySelector('#footer-done-next-btn')?.addEventListener('click', () => {
-    markMastered(c.id);
-    state.mastered.add(c.id);
-    updateTopStats();
-    if (nextInSeriesId) navigate('cluster', nextInSeriesId);
-  });
-  root.querySelector('#footer-done-finish-btn')?.addEventListener('click', () => {
-    markMastered(c.id);
-    state.mastered.add(c.id);
-    updateTopStats();
-    if (activeSeries) navigate('series-detail', activeSeries.id);
-  });
-  root.querySelector('#footer-done-btn')?.addEventListener('click', () => {
-    const nowDone = toggleMastered(c.id);
-    if (nowDone) state.mastered.add(c.id);
-    else state.mastered.delete(c.id);
-    updateTopStats();
-    renderClusterStudio(root);
-  });
-  root.querySelector('#footer-random-next-btn')?.addEventListener('click', () => {
-    markMastered(c.id);
-    state.mastered.add(c.id);
-    updateTopStats();
-    const pool = state.clusters.filter((item) => !state.mastered.has(item.id));
-    const list = pool.length > 0 ? pool : state.clusters;
-    const pick = list[Math.floor(Math.random() * list.length)];
-    if (pick) navigate('cluster', pick.id);
-  });
-  root.querySelector('#toggle-star-btn')?.addEventListener('click', () => {
-    const nowStar = toggleStarred(c.id);
-    if (nowStar) state.starred.add(c.id);
-    else state.starred.delete(c.id);
-    renderClusterStudio(root);
-  });
-  root.querySelector('#toggle-modelfirst-btn')?.addEventListener('click', () => {
-    state.modelFirst = !state.modelFirst;
-    state.microsRevealed = false;
-    try { localStorage.setItem('vocab_garden_model_first_v1', state.modelFirst ? '1' : '0'); } catch (_) {}
-    renderClusterStudio(root);
-  });
-  root.querySelector('#reveal-micros-btn')?.addEventListener('click', () => {
-    state.microsRevealed = true;
-    renderClusterStudio(root);
-  });
-  const renderRewriteBox = (keepFocus = false) => {
-    const mount = root.querySelector('#rewrite-mount');
-    if (!mount || !c.micros || c.micros.length === 0) return;
-    const targetM = c.micros[state.rewriteIdx % c.micros.length];
-    const cleanW = targetM.word.replace(/\s*\(.*?\)/g, '').trim();
-    const escW = cleanW.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const maskedSentence = targetM.example?.en
-      ? targetM.example.en.replace(new RegExp(`\\b${escW}\\w*`, 'i'), '________')
-      : '';
-    const finalMasked = maskedSentence === targetM.example?.en ? `${targetM.example?.en} (____)` : maskedSentence;
-
-    mount.innerHTML = `
-      <section class="rewrite-panel">
-        <div class="toy-panel-head" style="margin-bottom:4px;">
-          <h3 class="toy-panel-title" style="font-size:16px;">✍️ ${isEn ? '30-Second Active Upgrade Sandbox' : '30 秒主动产出沙盒 · 亲手填出精准小词'}</h3>
-          <button class="btn-ghost" id="next-rewrite-btn">${isEn ? 'Switch Prompt' : '换一句'}</button>
-        </div>
-        <div class="section-sub" style="margin-bottom:6px;">
-          ${isEn ? `Upgrade beyond "${c.macro.word}" — cue: ${targetM.en_gloss}` : `别用笼统大词「${c.macro.word}」，根据语境亲自拼出更精准的小词（线索：${targetM.zh} · ${targetM.when_to_use || ''}）`}
-        </div>
-        <div style="font-size:16px; font-weight:700; margin-bottom:2px;">${state.rewriteOk ? targetM.example?.en : finalMasked}</div>
-        ${isEn ? '' : `<div class="section-sub">${targetM.example?.zh || ''}</div>`}
-        <div class="rewrite-row">
-          <input type="text" id="rewrite-input" class="rewrite-input" value="${escAttr(state.rewriteInput)}" placeholder="${isEn ? 'Type the exact micro word and press Enter…' : '输入精准小词，按回车校验…'}" autocomplete="off" spellcheck="false" />
-          <button class="btn-primary" id="check-rewrite-btn">${isEn ? 'Check (Enter)' : '校验 (Enter)'}</button>
-          ${state.rewriteMissCount > 0 && !state.rewriteOk ? `<button class="btn-ghost" id="reveal-rewrite-btn">${isEn ? 'Reveal' : '揭晓答案'}</button>` : ''}
-        </div>
-        ${state.rewriteFeedback ? `<div class="challenge-feedback ${state.rewriteOk ? 'ok' : 'miss'}" style="margin-top:8px;">${state.rewriteFeedback}</div>` : ''}
-      </section>
     `;
 
-    const checkRewrite = () => {
-      const rawIn = (mount.querySelector('#rewrite-input')?.value || '').trim();
-      state.rewriteInput = rawIn;
-      const norm = (s) => s.toLowerCase().replace(/[^a-z0-9'\s-]/g, '').replace(/\s+/g, ' ').trim();
-      const cleanTarget = norm(targetM.word.replace(/\s*\(.*?\)/g, ''));
-      const userVal = norm(rawIn);
-      const exLower = (targetM.example?.en || '').toLowerCase();
-      const firstWord = cleanTarget.split(/[\s/]+/)[0];
-      const isHit = userVal && (
-        userVal === cleanTarget ||
-        cleanTarget.split('/').map((x) => x.trim()).includes(userVal) ||
-        (userVal.length >= 3 && firstWord.length >= 3 && userVal.startsWith(firstWord.slice(0, Math.min(4, firstWord.length))) && exLower.includes(userVal))
-      );
-      if (isHit) {
-        state.rewriteOk = true;
-        state.calib.producePass = true;
-        state.rewriteFeedback = isEn
-          ? `✓ Sharp upgrade! "${targetM.word}" fits cleanly here.`
-          : `✓ 升级成功！「${targetM.word}」精准替换了平庸大词「${c.macro.word}」！`;
-        if (targetM.example?.en) speakEnglish(targetM.example.en);
-        syncCalibUi(mount.querySelector('#check-rewrite-btn'));
-        renderRewriteBox(false);
-      } else {
-        state.rewriteMissCount += 1;
-        addMistake(c.id);
-        const hintLetter = cleanTarget.slice(0, 2);
-        state.rewriteFeedback = isEn
-          ? `Not quite — starts with "${hintLetter}…" (${targetM.en_gloss}). Try typing it again!`
-          : `还没命中——提示：以「${hintLetter}…」开头，表示「${targetM.zh}」，再试着拼一次！`;
-        renderRewriteBox(true);
-      }
-    };
-
-    mount.querySelector('#check-rewrite-btn')?.addEventListener('click', checkRewrite);
-    mount.querySelector('#rewrite-input')?.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') {
-        e.preventDefault();
-        checkRewrite();
-      }
+    mMount.querySelector('#toggle-modelfirst-btn')?.addEventListener('click', () => {
+      state.modelFirst = !state.modelFirst;
+      state.microsRevealed = false;
+      try { localStorage.setItem('vocab_garden_model_first_v1', state.modelFirst ? '1' : '0'); } catch (_) {}
+      renderMicrosSection();
     });
-    mount.querySelector('#reveal-rewrite-btn')?.addEventListener('click', () => {
-      state.rewriteOk = true;
-      state.rewriteInput = targetM.word;
-      state.rewriteFeedback = isEn
-        ? `Answer: "${targetM.word}" — ${targetM.en_gloss}`
-        : `参考升级词：「${targetM.word}」（${targetM.zh}）`;
-      renderRewriteBox(false);
+    mMount.querySelector('#reveal-micros-btn')?.addEventListener('click', () => {
+      state.microsRevealed = true;
+      playSfx('pop');
+      renderMicrosSection();
     });
-    mount.querySelector('#next-rewrite-btn')?.addEventListener('click', () => {
-      state.rewriteIdx = (state.rewriteIdx + 1) % Math.max(1, c.micros.length);
-      state.rewriteInput = '';
-      state.rewriteFeedback = '';
-      state.rewriteOk = false;
-      state.rewriteMissCount = 0;
-      renderRewriteBox(true);
+    mMount.querySelector('#toggle-cloze-btn')?.addEventListener('click', () => {
+      state.clozeMode = !state.clozeMode;
+      state.clozeSelectedWord = null;
+      state.clozeSolved = new Set();
+      state.clozeDiag = '';
+      renderMicrosSection();
     });
-    if (keepFocus) {
-      const inp = mount.querySelector('#rewrite-input');
-      if (inp) {
-        inp.focus();
-        inp.setSelectionRange(inp.value.length, inp.value.length);
-      }
-    }
-  };
-  renderRewriteBox(false);
-  root.querySelector('#toggle-cloze-btn')?.addEventListener('click', () => {
-    state.clozeMode = !state.clozeMode;
-    state.clozeSelectedWord = null;
-    state.clozeSolved = new Set();
-    state.clozeDiag = '';
-    renderClusterStudio(root);
-  });
-  root.querySelectorAll('[data-cloze-pick]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      state.clozeSelectedWord = btn.dataset.clozePick;
-      renderClusterStudio(root);
+    mMount.querySelectorAll('[data-cloze-pick]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.clozeSelectedWord = btn.dataset.clozePick;
+        renderMicrosSection();
+      });
     });
-  });
-  root.querySelectorAll('[data-cloze-slot]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      if (!state.clozeSelectedWord) {
-        btn.classList.add('shake');
-        setTimeout(() => btn.classList.remove('shake'), 350);
-        return;
-      }
-      const targetWord = btn.dataset.clozeSlot;
-      if (state.clozeSelectedWord === targetWord) {
-        state.clozeSolved.add(targetWord);
-        state.clozeSelectedWord = null;
-        state.clozeDiag = '';
-        const mObj = c.micros.find((x) => x.word === targetWord);
-        if (mObj?.example?.en) speakEnglish(mObj.example.en);
-        if (state.clozeSolved.size >= c.micros.length) {
-          state.calib.producePass = true;
-          syncCalibUi(btn);
+    mMount.querySelectorAll('[data-cloze-slot]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (!state.clozeSelectedWord) {
+          btn.classList.add('shake');
+          setTimeout(() => btn.classList.remove('shake'), 350);
+          return;
         }
-        burstConfetti(btn);
-        renderClusterStudio(root);
-      } else {
-        const pickedM = c.micros.find((x) => x.word === state.clozeSelectedWord);
-        const targetM = c.micros.find((x) => x.word === targetWord);
-        state.clozeDiag = isEn
-          ? `Why not "${pickedM?.word}" here? "${pickedM?.word}" means: ${pickedM?.en_gloss || ''}. Look for a word fitting: ${targetM?.en_gloss || ''}`
-          : `为什么不填「${pickedM?.word}」？它指「${pickedM?.zh}」（适用：${pickedM?.when_to_use || pickedM?.zh_gloss}），而这句语境需要的是「${targetM?.when_to_use || targetM?.zh}」。再换一个空格试试！`;
-        btn.classList.add('shake');
-        setTimeout(() => {
-          btn.classList.remove('shake');
-          renderClusterStudio(root);
-        }, 320);
-      }
+        const targetWord = btn.dataset.clozeSlot;
+        if (state.clozeSelectedWord === targetWord) {
+          state.clozeSolved.add(targetWord);
+          state.clozeSelectedWord = null;
+          state.clozeDiag = '';
+          playSfx('hit', state.clozeSolved.size);
+          const mObj = c.micros.find((x) => x.word === targetWord);
+          if (mObj?.example?.en) speakEnglish(mObj.example.en);
+          if (state.clozeSolved.size >= c.micros.length) {
+            state.calib.producePass = true;
+            syncCalibUi(btn);
+          }
+          burstConfetti(btn);
+          renderMicrosSection();
+        } else {
+          playSfx('miss');
+          const pickedM = c.micros.find((x) => x.word === state.clozeSelectedWord);
+          const targetM = c.micros.find((x) => x.word === targetWord);
+          state.clozeDiag = isEn
+            ? `Why not "${pickedM?.word}" here? "${pickedM?.word}" means: ${pickedM?.en_gloss || ''}. Look for a word fitting: ${targetM?.en_gloss || ''}`
+            : `为什么不填「${pickedM?.word}」？它指「${pickedM?.zh}」（适用：${pickedM?.when_to_use || pickedM?.zh_gloss}），而这句语境需要的是「${targetM?.when_to_use || targetM?.zh}」。再换一个空格试试！`;
+          btn.classList.add('shake');
+          setTimeout(() => {
+            btn.classList.remove('shake');
+            renderMicrosSection();
+          }, 320);
+        }
+      });
     });
+    mMount.querySelectorAll('[data-compare-idx]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const box = mMount.querySelector(`#compare-box-${btn.dataset.compareIdx}`);
+        if (!box) return;
+        box.hidden = !box.hidden;
+        btn.classList.toggle('active', !box.hidden);
+      });
+    });
+    mMount.querySelectorAll('[data-speak]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        speakEnglish(btn.dataset.speak, btn);
+      });
+    });
+  };
+  renderMicrosSection();
+
+  root.querySelector('#macro-shadow-btn')?.addEventListener('click', (e) => {
+    const btn = e.currentTarget;
+    const slot = root.querySelector('#macro-shadow-slot');
+    if (!isSpeechRecSupported()) {
+      if (slot) slot.innerHTML = `<div class="shadow-result">⚠️ ${isEn ? 'Voice recognition requires Chrome, Safari, or Edge.' : '当前浏览器暂不支持语音识别（建议使用 Chrome / Safari / Edge）。'}</div>`;
+      return;
+    }
+    startVoiceShadowing(
+      c.macro.example.en,
+      (res) => {
+        btn.classList.remove('listening');
+        if (res.ok) burstConfetti(btn);
+        if (slot) {
+          const wordsHtml = res.wordResults
+            .map((w) => `<span class="${w.ok ? 'shadow-w-ok' : 'shadow-w-miss'}">${w.word}</span>`)
+            .join(' ');
+          slot.innerHTML = `<div class="shadow-result"><span>${res.ok ? (isEn ? '✓ Crisp!' : '✓ 读得很准！') : (isEn ? 'Try again:' : '再跟读一次：')}</span> ${wordsHtml} <span class="section-sub">("${res.heard}")</span></div>`;
+        }
+      },
+      (st) => {
+        btn.classList.toggle('listening', st === 'listening');
+        if (st === 'listening' && slot) slot.innerHTML = `<div class="shadow-result">🎙️ ${isEn ? 'Listening… read the sentence aloud.' : '正在聆听，请读出上方英文例句…'}</div>`;
+        else if (st === 'error' && slot) slot.innerHTML = `<div class="shadow-result">⚠️ ${isEn ? 'Could not catch speech — please try again.' : '未识别到清晰语音，请靠近麦克风重试。'}</div>`;
+      }
+    );
   });
+
+  root.querySelector('#start-transfer-duel-btn')?.addEventListener('click', () => {
+    state.arenaCustomPool = [c.id, ...linkedIds.map((x) => x.cluster.id)];
+    navigate('arena');
+  });
+
   root.querySelector('#toggle-mastery-btn')?.addEventListener('click', (e) => {
     const nowDone = toggleMastered(c.id);
     if (nowDone) {
@@ -1675,8 +1658,10 @@ function render() {
   else if (state.view === 'series-detail') renderSeriesDetail(root);
   else if (state.view === 'arena') {
     const initSrc = state.arenaInitialSource;
+    const customPool = state.arenaCustomPool;
     state.arenaInitialSource = null;
-    renderArena(root, state, (cid) => navigate('cluster', cid), (tool) => navigate('toolkit', tool), (sid) => navigate('series-detail', sid), initSrc);
+    state.arenaCustomPool = null;
+    renderArena(root, state, (cid) => navigate('cluster', cid), (tool) => navigate('toolkit', tool), (sid) => navigate('series-detail', sid), initSrc, customPool);
   }
   else if (state.view === 'toolkit') {
     renderToolkit(root, state.toolkit, state.langMode, state.activeTool, (nextTool) => {
@@ -1725,6 +1710,15 @@ function bindGlobalControls() {
   syncAccentBtn(getSpeechAccent());
   accentBtn?.addEventListener('click', () => {
     syncAccentBtn(toggleSpeechAccent());
+  });
+
+  const sfxBtn = document.getElementById('sfx-toggle');
+  const syncSfxBtn = (on) => {
+    if (sfxBtn) sfxBtn.textContent = on ? '🔔' : '🔇';
+  };
+  syncSfxBtn(getSoundEnabled());
+  sfxBtn?.addEventListener('click', () => {
+    syncSfxBtn(toggleSoundEnabled());
   });
 
   searchInput.addEventListener('keydown', (e) => {
