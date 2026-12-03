@@ -166,7 +166,60 @@ function buildClusterQuestions(poolClusters, count) {
   return questions;
 }
 
-export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}) {
+function buildDiagnosticQuestions(state, isEn) {
+  const pickCat = (cat, n) => {
+    const sub = state.clusters.filter((c) => c.category === cat);
+    return buildClusterQuestions(sub, n).map((q) => ({ ...q, diagDim: cat }));
+  };
+  const tk = buildToolkitQuestions(state.toolkit, 1, isEn).map((q) => ({ ...q, diagDim: 'Toolkit' }));
+  return [
+    ...pickCat('RU', 1),
+    ...pickCat('SD', 1),
+    ...pickCat('FW', 2),
+    ...pickCat('Others', 1),
+    ...tk,
+  ];
+}
+
+const DIAG_META = {
+  RU: {
+    zh: 'RU 语义颗粒度',
+    en: 'RU Precision',
+    seriesId: 'core-essentials',
+    seriesZh: '必会底座：30 关核心骨架',
+    seriesEn: 'Core Essentials',
+  },
+  SD: {
+    zh: 'SD 动作与情绪微差',
+    en: 'SD Nuance & Upgrades',
+    seriesId: 'high-freq-upgrades',
+    seriesZh: '高频升级：告别平庸大词',
+    seriesEn: 'High-Frequency Upgrades',
+  },
+  FW: {
+    zh: 'FW 介词与语法骨架',
+    en: 'FW Grammar Spine',
+    seriesId: 'prepositions-logic',
+    seriesZh: '介词与逻辑骨架专训',
+    seriesEn: 'Prepositions & Logic Gym',
+  },
+  Others: {
+    zh: 'Others 社交语用分寸',
+    en: 'Others Pragmatics',
+    seriesId: 'pragmatics-idioms',
+    seriesZh: '地道口语与社交语用全集',
+    seriesEn: 'Pragmatics & Idioms',
+  },
+  Toolkit: {
+    zh: 'Toolkit 习惯约定与排雷',
+    en: 'Toolkit Conventions',
+    tool: 'dates',
+    seriesZh: '基础工具箱（时间 / 不规则动词 / 英美对照）',
+    seriesEn: 'Language Toolkit',
+  },
+};
+
+export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}, onOpenSeries = () => {}) {
   const isEn = state.langMode === 'en';
   let sourceMode = 'all'; // 'all' | 'toolkit' | 'starred' | 'mastered' | seriesId
   let roundSize = 5;
@@ -180,6 +233,7 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
   let history = [];
   let startedAt = 0;
   let elapsedSec = 0;
+  let isDiagnostic = false;
 
   function getPool() {
     if (sourceMode === 'starred') {
@@ -196,14 +250,10 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     return state.clusters;
   }
 
-  function startRound() {
-    if (sourceMode === 'toolkit') {
-      questions = buildToolkitQuestions(state.toolkit, roundSize, isEn);
-    } else {
-      const pool = getPool();
-      questions = buildClusterQuestions(pool, roundSize);
-    }
-    if (questions.length === 0) return;
+  function launchWithQuestions(qList, diag = false) {
+    if (!qList || qList.length === 0) return;
+    isDiagnostic = diag;
+    questions = qList;
     phase = 'playing';
     qIdx = 0;
     score = 0;
@@ -216,6 +266,19 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
     const q0 = questions[0];
     if (q0?.type === 'audio') setTimeout(() => speakEnglish(q0.target.word), 200);
     else if (q0?.type === 'toolkit-pron') setTimeout(() => speakEnglish(q0.speakText), 200);
+  }
+
+  function startRound() {
+    if (sourceMode === 'toolkit') {
+      launchWithQuestions(buildToolkitQuestions(state.toolkit, roundSize, isEn), false);
+    } else {
+      const pool = getPool();
+      launchWithQuestions(buildClusterQuestions(pool, roundSize), false);
+    }
+  }
+
+  function startDiagnostic() {
+    launchWithQuestions(buildDiagnosticQuestions(state, isEn), true);
   }
 
   function paint() {
@@ -282,11 +345,16 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
               <button class="switch-btn ${roundSize === 5 ? 'active' : ''}" data-size="5">5 ${isEn ? 'Q (~2m)' : '题快刷'}</button>
               <button class="switch-btn ${roundSize === 10 ? 'active' : ''}" data-size="10">10 ${isEn ? 'Q' : '题加练'}</button>
             </div>
-            ${
-              activeCount > 0
-                ? `<button class="btn-primary" id="arena-start-btn" style="padding:10px 22px; font-size:15px;">▶ ${isEn ? `Start Sprint (${Math.min(roundSize, activeCount)} Q)` : `立即开刷（${Math.min(roundSize, activeCount)} 题）`}</button>`
-                : `<span class="section-sub" style="color:var(--others);">${isEn ? 'This deck is empty — star or master a few clusters first!' : '当前词库为空——先去点亮几颗 ☆ 收藏或玩懂几关再来刷吧！'}</span>`
-            }
+            <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+              <button class="btn-ghost" id="arena-diag-btn" title="${isEn ? '6-question diagnostic across all 5 dimensions' : '横跨五大维度定位当前认知缺口，推荐最适合你的切入路线'}">
+                🧭 ${isEn ? '2-Min Diagnostic (6 Q)' : '2 分钟认知起点诊断 (6 题)'}
+              </button>
+              ${
+                activeCount > 0
+                  ? `<button class="btn-primary" id="arena-start-btn" style="padding:10px 22px; font-size:15px;">▶ ${isEn ? `Start Sprint (${Math.min(roundSize, activeCount)} Q)` : `立即开刷（${Math.min(roundSize, activeCount)} 题）`}</button>`
+                  : `<span class="section-sub" style="color:var(--others);">${isEn ? 'This deck is empty — star or master a few clusters first!' : '当前词库为空——先去点亮几颗 ☆ 收藏或玩懂几关再来刷吧！'}</span>`
+              }
+            </div>
           </div>
         </section>
       `;
@@ -308,20 +376,46 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
         });
       });
       root.querySelector('#arena-start-btn')?.addEventListener('click', startRound);
+      root.querySelector('#arena-diag-btn')?.addEventListener('click', startDiagnostic);
       return;
     }
 
     if (phase === 'summary') {
       const acc = questions.length ? Math.round((score / questions.length) * 100) : 0;
+      const wrongItems = history.filter((h) => !h.ok);
+      const missedDims = isDiagnostic ? [...new Set(wrongItems.map((h) => h.q.diagDim).filter(Boolean))] : [];
+      const diagBoxHtml = isDiagnostic
+        ? `<div class="blind-banner" style="text-align:left; margin:0 auto 18px; max-width:680px; background:var(--ru-bg); border-color:var(--ru);">
+             <strong>🧭 ${isEn ? 'Cognitive Starting Point Diagnosis' : '认知缺口定位与推荐切入路线'}</strong>
+             ${
+               missedDims.length === 0
+                 ? `<div class="section-sub" style="margin-top:6px;">${isEn ? 'All 5 dimensions passed! Jump straight into "STEM & Society" or "Polysemy Bridges" for high-level nuance.' : '五大维度全过关！你的基础词感与骨架很稳，建议直接挑战「科普与思辨」或「一词多义与跨界隐喻网」。'}</div>`
+                 : `<div class="section-sub" style="margin-top:6px;">${isEn ? 'Detected gaps in:' : '本轮暴露出的关键缺口：'} ${missedDims.map((d) => isEn ? DIAG_META[d]?.en : DIAG_META[d]?.zh).join('、')}</div>
+                    <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
+                      ${missedDims
+                        .map((d) => {
+                          const m = DIAG_META[d];
+                          if (!m) return '';
+                          if (m.tool) return `<button class="btn-primary" data-jump-tool="${m.tool}">🧰 ${isEn ? m.seriesEn : `补强：${m.seriesZh}`}</button>`;
+                          return `<button class="btn-primary" data-jump-series="${m.seriesId}">📚 ${isEn ? m.seriesEn : `直达：${m.seriesZh}`}</button>`;
+                        })
+                        .join('')}
+                    </div>`
+             }
+           </div>`
+        : '';
+
       root.innerHTML = `
         <section class="toy-panel" style="text-align:center;">
-          <div class="hero-eyebrow">🏁 ${isEn ? 'Sprint Complete' : '本局挑战完成'}</div>
+          <div class="hero-eyebrow">${isDiagnostic ? (isEn ? '🧭 Diagnostic Complete' : '🧭 认知起点诊断完成') : (isEn ? '🏁 Sprint Complete' : '🏁 本局挑战完成')}</div>
           <h1 style="margin:8px 0 6px; font-size:32px;">${score} / ${questions.length} (${acc}%)</h1>
           <p class="section-sub" style="margin:0 0 18px;">
             ${isEn ? `Best Combo: ${maxCombo}× · Time: ${elapsedSec}s` : `最高连击：${maxCombo} 连击 · 用时：${elapsedSec} 秒`}
           </p>
+          ${diagBoxHtml}
           <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:22px;">
-            <button class="btn-primary" id="arena-replay-btn">🔁 ${isEn ? 'Play Another Round' : '再来一局'}</button>
+            ${wrongItems.length > 0 ? `<button class="btn-primary" id="arena-retry-wrong-btn">🎯 ${isEn ? `Retry ${wrongItems.length} Missed` : `只重刷这 ${wrongItems.length} 道错题`}</button>` : ''}
+            <button class="${wrongItems.length > 0 ? 'btn-ghost' : 'btn-primary'}" id="arena-replay-btn">🔁 ${isDiagnostic ? (isEn ? 'Re-run Diagnostic' : '重测诊断') : (isEn ? 'Play Another Round' : '再来一局')}</button>
             <button class="btn-ghost" id="arena-lobby-btn">⚙️ ${isEn ? 'Change Deck' : '切换题库'}</button>
           </div>
 
@@ -352,7 +446,14 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
         </section>
       `;
 
-      root.querySelector('#arena-replay-btn')?.addEventListener('click', startRound);
+      root.querySelector('#arena-replay-btn')?.addEventListener('click', () => (isDiagnostic ? startDiagnostic() : startRound()));
+      root.querySelector('#arena-retry-wrong-btn')?.addEventListener('click', () => {
+        const wrongQs = history.filter((h) => !h.ok).map((h) => h.q);
+        if (wrongQs.length > 0) launchWithQuestions(wrongQs, false);
+      });
+      root.querySelectorAll('[data-jump-series]').forEach((btn) => {
+        btn.addEventListener('click', () => onOpenSeries(btn.dataset.jumpSeries));
+      });
       root.querySelector('#arena-lobby-btn')?.addEventListener('click', () => {
         phase = 'lobby';
         paint();

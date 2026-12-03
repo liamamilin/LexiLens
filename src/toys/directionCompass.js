@@ -91,6 +91,22 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
         const c = points[activeIdx];
         const ok = activeIdx === targetIdx;
         blindRevealed = true;
+        const dx = t.x - c.x;
+        const dy = t.y - c.y;
+        const axisHintsZh = [];
+        const axisHintsEn = [];
+        if (Math.abs(dx) >= 12) {
+          const dirZh = dx > 0 ? axisLabel(toy.axes.x_high_zh) : axisLabel(toy.axes.x_low_zh);
+          axisHintsZh.push(`横轴往「${dirZh}」方向收一收`);
+          axisHintsEn.push(`shift horizontally toward "${dirZh}"`);
+        }
+        if (Math.abs(dy) >= 12) {
+          const dirZh = dy > 0 ? axisLabel(toy.axes.y_high_zh) : axisLabel(toy.axes.y_low_zh);
+          axisHintsZh.push(`纵轴往「${dirZh}」方向调一调`);
+          axisHintsEn.push(`shift vertically toward "${dirZh}"`);
+        }
+        const diagZh = axisHintsZh.length ? `（${axisHintsZh.join('，')}）` : '';
+        const diagEn = axisHintsEn.length ? ` (${axisHintsEn.join(' and ')})` : '';
         blindFeedback = {
           ok,
           text: ok
@@ -98,8 +114,8 @@ export function renderDirectionCompass(container, cluster, langMode, opts = {}) 
               ? `Spot on! "${t.word}" fits that exact spot.`
               : `精准命中！就是「${t.word}」——位置和语气完全吻合！`
             : isEnOnly
-            ? `That spot is "${c.word}". Try aiming closer to "${t.word}" (${t.note_en}).`
-            : `这个点是「${c.word}」，再对照坐标轴找找「${t.word}」的位置。`,
+            ? `That spot is "${c.word}". To reach "${t.word}"${diagEn}: ${t.note_en}`
+            : `你点到了「${c.word}」${diagZh}；目标「${t.word}」在那里：${t.note_zh}`,
         };
         if (ok) onWord(t.word);
         renderFull();

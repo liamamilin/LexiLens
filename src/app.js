@@ -1465,7 +1465,7 @@ function render() {
   else if (state.view === 'series') renderSeriesList(root);
   else if (state.view === 'series-detail') renderSeriesDetail(root);
   else if (state.view === 'arena') {
-    renderArena(root, state, (cid) => navigate('cluster', cid), (tool) => navigate('toolkit', tool));
+    renderArena(root, state, (cid) => navigate('cluster', cid), (tool) => navigate('toolkit', tool), (sid) => navigate('series-detail', sid));
   }
   else if (state.view === 'toolkit') {
     renderToolkit(root, state.toolkit, state.langMode, state.activeTool, (nextTool) => {
