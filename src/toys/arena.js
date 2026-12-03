@@ -867,6 +867,10 @@ export function renderArena(root, state, onOpenCluster, onOpenToolkit = () => {}
   };
   window.addEventListener('keydown', window.__lexiArenaKeyHandler);
 
+  if (initialSource === 'diagnostic') {
+    startDiagnostic();
+    return;
+  }
   if (Array.isArray(customPoolIds) && customPoolIds.length > 0) {
     const idSet = new Set(customPoolIds);
     const sub = state.clusters.filter((c) => idSet.has(c.id));

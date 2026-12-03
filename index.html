@@ -17,12 +17,12 @@
       </a>
 
       <nav class="nav-tabs" aria-label="主导航">
-        <button class="nav-tab active" data-view="playground" id="tab-playground">交互玩具</button>
-        <button class="nav-tab" data-view="series" id="tab-series">精选系列</button>
+        <button class="nav-tab active" data-view="playground" id="tab-playground">玩具</button>
+        <button class="nav-tab" data-view="series" id="tab-series">系列</button>
         <button class="nav-tab" data-view="arena" id="tab-arena">⚡ 竞技场</button>
-        <button class="nav-tab" data-view="toolkit" id="tab-toolkit">基础工具箱</button>
-        <button class="nav-tab" data-view="map" id="tab-map">5×25 RU 地图</button>
-        <button class="nav-tab" data-view="clusters" id="tab-clusters">全部词簇</button>
+        <button class="nav-tab" data-view="toolkit" id="tab-toolkit">工具箱</button>
+        <button class="nav-tab" data-view="map" id="tab-map">RU 地图</button>
+        <button class="nav-tab" data-view="clusters" id="tab-clusters">词库</button>
       </nav>
 
       <div class="topbar-actions">
@@ -33,10 +33,12 @@
           placeholder="搜大词、小词或 RU… (/)"
           aria-label="搜索词汇"
         />
-        <button class="lang-toggle" id="accent-toggle" title="切换美音 / 英音朗读">🇺🇸</button>
-        <button class="lang-toggle" id="sfx-toggle" title="开启 / 关闭交互音效">🔔</button>
-        <button class="lang-toggle" id="theme-toggle" title="切换深色 / 浅色模式">🌙</button>
-        <button class="lang-toggle" id="lang-toggle" title="切换中英双语 / 纯英文模式">中 / EN</button>
+        <div class="topbar-controls">
+          <button class="ctrl-btn" id="accent-toggle" title="切换美音 / 英音朗读">🇺🇸</button>
+          <button class="ctrl-btn" id="sfx-toggle" title="开启 / 关闭交互音效">🔔</button>
+          <button class="ctrl-btn" id="theme-toggle" title="切换深色 / 浅色模式">🌙</button>
+          <button class="ctrl-btn ctrl-lang" id="lang-toggle" title="切换中英双语 / 纯英文模式">中/EN</button>
+        </div>
       </div>
     </div>
   </header>
@@ -47,8 +49,12 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>LexiLens · 内容持续生长 · 开源静态部署于 GitHub Pages</span>
-      <span class="footer-hint">新增词簇只需在 <code>content/clusters/</code> 添加一个 JSON 文件</span>
+      <span id="footer-copy">LexiLens · 认知优先的英语交互词库 · 按 <code>/</code> 全局搜索 · 进度本地自动保存</span>
+      <div class="footer-actions">
+        <button class="footer-btn" id="export-progress-btn">⬇ 导出进度</button>
+        <button class="footer-btn" id="import-progress-btn">⬆ 导入恢复</button>
+        <input type="file" id="import-progress-file" accept=".json,application/json" hidden />
+      </div>
     </div>
   </footer>
 

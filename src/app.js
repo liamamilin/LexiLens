@@ -372,20 +372,64 @@ function renderClusterCard(c) {
 
 function renderPlayground(root) {
   const isEn = state.langMode === 'en';
-  const featuredIds = ['fish', 'walk', 'get-phrasal', 'apologize', 'but', 'yes', 'thought', 'increase'];
+  const featuredIds = ['fish', 'english-subjects', 'light-verbs', 'walk', 'causative-passive', 'but', 'apologize', 'yes'];
   const featured = featuredIds.map((id) => state.clusterMap.get(id)).filter(Boolean);
+  const done = state.mastered.size;
+  const total = state.clusters.length || 1;
+  const pct = Math.round((done / total) * 100);
+  const lastId = getLastClusterId();
+  const lastCluster = lastId ? state.clusterMap.get(lastId) : null;
+  const weakCount = getMistakeSet().size;
+  const dueCount = getDueReviewIds(new Set(state.clusters.map((c) => c.id))).length;
+  const streak = getStreakInfo();
+  const isNewUser = done === 0 && !lastCluster && weakCount === 0 && dueCount === 0;
+
+  const actionBarHtml = isNewUser
+    ? `
+      <div class="progress-backup-bar">
+        <div class="progress-backup-track">
+          <strong style="font-size:14.5px;">${isEn ? 'Not sure where to start?' : '第一次来？2 分钟定位你的认知起点'}</strong>
+          <span class="section-sub">${isEn ? 'Take a 6-question diagnostic across all 5 dimensions, or jump straight into your first interactive toy.' : '6 道跨维度诊断题自动推荐最适合你的切入系列，或者直接点开第 1 个玩具体验。'}</span>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+          <button class="btn-primary" id="hero-diag-btn">🧭 ${isEn ? '2-Min Diagnostic' : '先做 2 分钟认知诊断'}</button>
+          <button class="btn-ghost" id="hero-first-toy-btn">▶ ${isEn ? 'Try 1st Toy (fish)' : '立刻体验第 1 关 (fish)'}</button>
+        </div>
+      </div>
+    `
+    : `
+      <div class="progress-backup-bar">
+        <div class="progress-backup-track">
+          <div class="series-progress-meta">
+            <span style="display:inline-flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <span>${isEn ? `Garden Progress: ${done}/${total} mastered` : `全站进度：已玩懂 ${done} / ${total} 词簇`}</span>
+              ${streak.count > 0 ? `<span class="streak-pill">🔥 ${isEn ? `${streak.count}-Day Streak` : `连续 ${streak.count} 天`}</span>` : ''}
+            </span>
+            <strong>${pct}%</strong>
+          </div>
+          <div class="series-progress-track">
+            <div class="series-progress-fill" style="width:${pct}%; background:var(--sd);"></div>
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+          ${dueCount > 0 ? `<button class="btn-primary" id="jump-due-btn" style="background:var(--fw);">⏰ ${isEn ? `Due Review (${dueCount})` : `今日到期复习 (${dueCount}) →`}</button>` : ''}
+          ${weakCount > 0 ? `<button class="btn-primary" id="jump-weakspots-btn" style="background:#dc2626;">🔥 ${isEn ? `Clear ${weakCount} Weak Spots` : `清零 ${weakCount} 个弱项 →`}</button>` : ''}
+          ${lastCluster ? `<button class="btn-primary" id="resume-last-btn">▶ ${isEn ? `Resume: ${lastCluster.macro.word}` : `继续上次：「${lastCluster.macro.word}」`}</button>` : ''}
+        </div>
+      </div>
+    `;
 
   root.innerHTML = `
     <section class="hero">
       <div class="hero-eyebrow">
-        ${isEn ? 'Living Lexicon · 5×25 RU Map · 4 Interactive Toys' : '内容持续生长 · 5×25 RU 全覆盖 · 4 套 2 分钟交互玩具'}
+        ${isEn ? `${state.clusters.length} Clusters · 8 Interactive Labs · Cognitive-First` : `${state.clusters.length} 词簇 · 8 大工具箱实验室 · 认知优先模型`}
       </div>
-      <h1>${isEn ? 'Learn English words by playing with their exact boundaries.' : '别再死背词表：玩 2 分钟交互玩具，直觉悟懂大词与小词'}</h1>
+      <h1>${isEn ? 'Learn English words by playing with their exact boundaries.' : '别再死背词表：先玩模型建直觉，再用小词精准校准'}</h1>
       <p>
         ${
           isEn
-            ? 'Every cluster pairs one fallback Macro word with precise Micro words across 4 functional categories (RU, SD, FW, Others), anchored to a complete 5×25 Referable Unit map.'
-            : '这里按 5 大认知圈层 × 25 个「可讨论对象 RU」锚定世界，把每个词簇拆成兜底的「大词」和精准的「小词」（例如 fish → bass），再配一个 2 分钟可交互网页玩具，直接玩明白语义边界。'
+            ? 'Anchored to 5×25 Referable Units (Subjects), every cluster pairs a fallback Macro word with sharp Micro words across RU, SD, FW, and Others — built around 2-minute interactive toys.'
+            : '按 5 大认知圈层 × 25 个「可讨论对象 RU」组织真实世界，把每个词簇拆成兜底大词与精准小词，搭配 4 套 2 分钟交互玩具与 8 大基础实验室，直接玩懂语义边界与母语骨架。'
         }
       </p>
 
@@ -404,59 +448,43 @@ function renderPlayground(root) {
           .join('')}
       </div>
 
-      ${(() => {
-        const done = state.mastered.size;
-        const total = state.clusters.length || 1;
-        const pct = Math.round((done / total) * 100);
-        const lastId = getLastClusterId();
-        const lastCluster = lastId ? state.clusterMap.get(lastId) : null;
-        const weakCount = getMistakeSet().size;
-        const dueCount = getDueReviewIds(new Set(state.clusters.map((c) => c.id))).length;
-        const streak = getStreakInfo();
-        return `
-          <div class="progress-backup-bar">
-            <div class="progress-backup-track">
-              <div class="series-progress-meta">
-                <span style="display:inline-flex; align-items:center; gap:8px; flex-wrap:wrap;">
-                  <span>${isEn ? `Garden Progress: ${done}/${total} mastered` : `全站进度：已玩懂 ${done} / ${total} 词簇`}</span>
-                  ${streak.count > 0 ? `<span class="streak-pill">🔥 ${isEn ? `${streak.count}-Day Streak` : `连续 ${streak.count} 天`}</span>` : ''}
-                </span>
-                <strong>${pct}%</strong>
-              </div>
-              <div class="series-progress-track">
-                <div class="series-progress-fill" style="width:${pct}%; background:var(--sd);"></div>
-              </div>
-            </div>
-            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-              ${dueCount > 0 ? `<button class="btn-primary" id="jump-due-btn" style="background:var(--fw);">⏰ ${isEn ? `Due Review (${dueCount})` : `今日到期复习 (${dueCount}) →`}</button>` : ''}
-              ${weakCount > 0 ? `<button class="btn-primary" id="jump-weakspots-btn" style="background:#dc2626;">🔥 ${isEn ? `Clear ${weakCount} Weak Spots` : `清零 ${weakCount} 个弱项 →`}</button>` : ''}
-              ${lastCluster ? `<button class="btn-primary" id="resume-last-btn">▶ ${isEn ? `Resume: ${lastCluster.macro.word}` : `继续上次：「${lastCluster.macro.word}」`}</button>` : ''}
-              <button class="btn-ghost" id="export-progress-btn">⬇ ${isEn ? 'Backup' : '导出进度'}</button>
-              <button class="btn-ghost" id="import-progress-btn">⬆ ${isEn ? 'Restore' : '导入恢复'}</button>
-              <input type="file" id="import-progress-file" accept=".json,application/json" hidden />
-            </div>
-          </div>
-        `;
-      })()}
+      ${actionBarHtml}
     </section>
 
     <div class="section-head">
-      <h2>${isEn ? 'Featured 2-Minute Playgrounds' : '精选 2 分钟交互入口（四大类代表）'}</h2>
+      <h2>${isEn ? 'Featured 2-Minute Playgrounds' : '精选 2 分钟交互入口（覆盖四大类与母语骨架）'}</h2>
       <div style="display:flex; gap:8px; flex-wrap:wrap;">
-        <button class="btn-primary" id="jump-arena-btn">${isEn ? '⚡ 2-Min Quiz Arena' : '⚡ 2 分钟快刷竞技场'}</button>
-        <button class="btn-ghost" id="random-play-btn">${isEn ? '🎲 Play 1 Random' : '🎲 随机玩 1 个'}</button>
-        <button class="btn-ghost" id="jump-series-btn">${isEn ? '📚 Curated Series →' : '📚 按精选系列刷 →'}</button>
-        <button class="btn-ghost" id="jump-toolkit-btn">${isEn ? '🧰 Language Toolkit →' : '🧰 基础工具箱 →'}</button>
-        <button class="btn-ghost" id="jump-map-btn">${isEn ? 'Explore 5×25 RU Map →' : '探索 5×25 RU 地图 →'}</button>
-        <button class="btn-primary" id="jump-all-btn">${isEn ? `All ${state.clusters.length} Clusters` : `查看全部 ${state.clusters.length} 个词簇`}</button>
+        <button class="btn-primary" id="jump-diag-btn">🧭 ${isEn ? '2-Min Diagnostic' : '2 分钟起点诊断'}</button>
+        <button class="btn-ghost" id="random-play-btn">🎲 ${isEn ? 'Play 1 Random' : '随机玩 1 个'}</button>
       </div>
     </div>
 
     <div class="cluster-grid">
       ${featured.map(renderClusterCard).join('')}
     </div>
+
+    <section class="prep-spotlight-card" id="open-prep-lab-card">
+      <div>
+        <div style="display:flex; align-items:center; gap:8px; margin-bottom:4px; flex-wrap:wrap;">
+          <span class="badge badge-FW">📦 ${isEn ? 'Interactive Lab' : '核心工具箱实验室'}</span>
+          <strong style="font-size:16px;">${isEn ? 'Spatial & Metaphor Preposition Lab' : '空间介词与隐喻推演实验室'}</strong>
+        </div>
+        <p class="section-sub" style="margin:0;">
+          ${isEn ? '16 core prepositions on a live SVG spatial map: derive Space → Time → Metaphor + test 8 unseen idioms.' : '用一张可点击的 SVG 空间模型打通 16 个核心介词（in/on/at/over/under/through…），从空间原型一路推演到时间与陌生隐喻。'}
+        </p>
+      </div>
+      <button class="btn-primary" type="button">${isEn ? 'Open Lab →' : '进入实验室 →'}</button>
+    </section>
   `;
 
+  const launchDiagnostic = () => {
+    state.arenaInitialSource = 'diagnostic';
+    navigate('arena');
+  };
+  root.querySelector('#hero-diag-btn')?.addEventListener('click', launchDiagnostic);
+  root.querySelector('#jump-diag-btn')?.addEventListener('click', launchDiagnostic);
+  root.querySelector('#hero-first-toy-btn')?.addEventListener('click', () => navigate('cluster', 'fish'));
+  root.querySelector('#open-prep-lab-card')?.addEventListener('click', () => navigate('toolkit', 'prepositions'));
   root.querySelector('#jump-due-btn')?.addEventListener('click', () => {
     state.arenaInitialSource = 'due';
     navigate('arena');
@@ -469,36 +497,6 @@ function renderPlayground(root) {
     const lid = getLastClusterId();
     if (lid && state.clusterMap.has(lid)) navigate('cluster', lid);
   });
-  root.querySelector('#export-progress-btn')?.addEventListener('click', () => {
-    const blob = new Blob([exportProgressJson()], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `lexilens-progress-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  });
-  root.querySelector('#import-progress-btn')?.addEventListener('click', () => {
-    root.querySelector('#import-progress-file')?.click();
-  });
-  root.querySelector('#import-progress-file')?.addEventListener('change', (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      try {
-        const res = importProgressJson(String(reader.result || ''));
-        state.mastered = getMasteredSet();
-        state.starred = getStarredSet();
-        updateTopStats();
-        render();
-        alert(isEn ? `Restored ${res.masteredCount} mastered & ${res.starredCount} starred clusters.` : `已恢复 ${res.masteredCount} 个已玩懂词簇与 ${res.starredCount} 个收藏！`);
-      } catch {
-        alert(isEn ? 'Invalid backup JSON file.' : '备份文件格式无效，请选择 LexiLens 导出的 JSON。');
-      }
-    };
-    reader.readAsText(file);
-  });
   root.querySelector('#random-play-btn')?.addEventListener('click', () => {
     const pool = state.clusters.filter((c) => !state.mastered.has(c.id));
     const list = pool.length > 0 ? pool : state.clusters;
@@ -507,15 +505,6 @@ function renderPlayground(root) {
       state.activeSeriesId = null;
       navigate('cluster', pick.id);
     }
-  });
-  root.querySelector('#jump-arena-btn')?.addEventListener('click', () => navigate('arena'));
-  root.querySelector('#jump-series-btn')?.addEventListener('click', () => navigate('series'));
-  root.querySelector('#jump-toolkit-btn')?.addEventListener('click', () => navigate('toolkit', 'dates'));
-  root.querySelector('#jump-map-btn')?.addEventListener('click', () => navigate('map'));
-  root.querySelector('#jump-all-btn')?.addEventListener('click', () => {
-    state.filterRu = 'ALL';
-    state.filterCategory = 'ALL';
-    navigate('clusters');
   });
 
   root.querySelectorAll('[data-jump-cat]').forEach((btn) => {
@@ -1669,13 +1658,23 @@ function updateChromeLanguage() {
   const tMap = document.getElementById('tab-map');
   const tClusters = document.getElementById('tab-clusters');
   const search = document.getElementById('search-input');
-  if (tPlay) tPlay.textContent = isEn ? 'Playground' : '交互玩具';
-  if (tSeries) tSeries.textContent = isEn ? 'Series' : '精选系列';
+  const footerCopy = document.getElementById('footer-copy');
+  const expBtn = document.getElementById('export-progress-btn');
+  const impBtn = document.getElementById('import-progress-btn');
+  if (tPlay) tPlay.textContent = isEn ? 'Play' : '玩具';
+  if (tSeries) tSeries.textContent = isEn ? 'Series' : '系列';
   if (tArena) tArena.textContent = isEn ? '⚡ Arena' : '⚡ 竞技场';
-  if (tToolkit) tToolkit.textContent = isEn ? 'Toolkit' : '基础工具箱';
-  if (tMap) tMap.textContent = isEn ? '5×25 RU Map' : '5×25 RU 地图';
-  if (tClusters) tClusters.textContent = isEn ? 'All Clusters' : '全部词簇';
+  if (tToolkit) tToolkit.textContent = isEn ? 'Toolkit' : '工具箱';
+  if (tMap) tMap.textContent = isEn ? 'RU Map' : 'RU 地图';
+  if (tClusters) tClusters.textContent = isEn ? 'All' : '词库';
   if (search) search.placeholder = isEn ? 'Search words or RUs… (/)' : '搜大词、小词或 RU… (/)';
+  if (footerCopy) {
+    footerCopy.innerHTML = isEn
+      ? 'LexiLens · Cognitive-first English lexicon · Press <code>/</code> to search · Progress saved locally'
+      : 'LexiLens · 认知优先的英语交互词库 · 按 <code>/</code> 全局搜索 · 进度本地自动保存';
+  }
+  if (expBtn) expBtn.textContent = isEn ? '⬇ Backup' : '⬇ 导出进度';
+  if (impBtn) impBtn.textContent = isEn ? '⬆ Restore' : '⬆ 导入恢复';
   updateTopStats();
 }
 
@@ -1778,8 +1777,40 @@ function bindGlobalControls() {
   const langBtn = document.getElementById('lang-toggle');
   langBtn.addEventListener('click', () => {
     state.langMode = state.langMode === 'bilingual' ? 'en' : 'bilingual';
-    langBtn.textContent = state.langMode === 'bilingual' ? '中 / EN' : 'EN Only';
+    langBtn.textContent = state.langMode === 'bilingual' ? '中/EN' : 'EN';
     render();
+  });
+
+  document.getElementById('export-progress-btn')?.addEventListener('click', () => {
+    const blob = new Blob([exportProgressJson()], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `lexilens-progress-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  document.getElementById('import-progress-btn')?.addEventListener('click', () => {
+    document.getElementById('import-progress-file')?.click();
+  });
+  document.getElementById('import-progress-file')?.addEventListener('change', (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const isEn = state.langMode === 'en';
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const res = importProgressJson(String(reader.result || ''));
+        state.mastered = getMasteredSet();
+        state.starred = getStarredSet();
+        updateTopStats();
+        render();
+        alert(isEn ? `Restored ${res.masteredCount} mastered & ${res.starredCount} starred clusters.` : `已恢复 ${res.masteredCount} 个已玩懂词簇与 ${res.starredCount} 个收藏！`);
+      } catch {
+        alert(isEn ? 'Invalid backup JSON file.' : '备份文件格式无效，请选择 LexiLens 导出的 JSON。');
+      }
+    };
+    reader.readAsText(file);
   });
 
   window.addEventListener('hashchange', () => {
