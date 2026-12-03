@@ -256,6 +256,16 @@ function getToolkitMatches(query) {
       });
     }
   }
+  for (const p of state.toolkit.prepositions_lab?.items || []) {
+    if (`${p.word} ${p.core_zh} ${p.core_en} ${p.metaphor_en} ${p.trap_zh} 介词 空间`.toLowerCase().includes(q)) {
+      hits.push({
+        tool: 'prepositions',
+        badge: '📦 Preposition Lab',
+        title: p.word,
+        sub: p.core_zh,
+      });
+    }
+  }
   const dateHints = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday', 'january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december', '日期', '时间', '星期', '月份'];
   if (dateHints.some((k) => k.includes(q) || q.includes(k))) {
     hits.push({
@@ -1542,7 +1552,7 @@ function navigate(view, param = null) {
     window.location.hash = '#/arena';
   } else if (view === 'toolkit') {
     setActiveSeries(null);
-    if (param && ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation', 'ukus'].includes(param)) {
+    if (param && ['dates', 'prepositions', 'numbers', 'units', 'colors', 'irregular', 'pronunciation', 'ukus'].includes(param)) {
       state.activeTool = param;
     }
     window.location.hash = `#/toolkit/${state.activeTool}`;
@@ -1602,7 +1612,7 @@ function syncFromHash() {
     const sub = hash.replace('#/toolkit', '').replace(/^\//, '').trim();
     state.view = 'toolkit';
     state.activeSeriesId = null;
-    state.activeTool = ['dates', 'numbers', 'units', 'colors', 'irregular', 'pronunciation', 'ukus'].includes(sub) ? sub : 'dates';
+    state.activeTool = ['dates', 'prepositions', 'numbers', 'units', 'colors', 'irregular', 'pronunciation', 'ukus'].includes(sub) ? sub : 'dates';
     return;
   }
   if (hash.startsWith('#/ru/')) {
