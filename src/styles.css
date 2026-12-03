@@ -2401,3 +2401,48 @@ button, input {
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 14px;
+  }
+  .hero,
+  .toy-panel,
+  .studio-header,
+  .domain-hero,
+  .ring-section,
+  .rewrite-panel {
+    padding: 18px 16px;
+    border-radius: var(--radius-md);
+  }
+  .hero h1,
+  .domain-hero h2 {
+    font-size: 22px;
+  }
+  .studio-word {
+    font-size: 26px;
+  }
+  .zoom-word {
+    font-size: 23px;
+  }
+  .compass-pad-wrap {
+    padding: 24px 10px;
+  }
+  .compass-axis-label {
+    font-size: 11px;
+  }
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 440px) {
+  .search-input {
+    width: 112px;
+  }
+  .search-input:focus {
+    width: 138px;
+  }
+}

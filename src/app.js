@@ -21,6 +21,7 @@ const state = {
   mastered: getMasteredSet(),
   starred: getStarredSet(),
   onlyStarred: false,
+  onlyUnmastered: false,
   clozeMode: false,
   clozeSelectedWord: null,
   clozeSolved: new Set(),
@@ -291,6 +292,7 @@ function getFilteredClusters() {
   const q = state.search.trim().toLowerCase();
   return state.clusters.filter((c) => {
     if (state.onlyStarred && !state.starred.has(c.id)) return false;
+    if (state.onlyUnmastered && state.mastered.has(c.id)) return false;
     if (state.filterCategory !== 'ALL' && c.category !== state.filterCategory) return false;
     if (state.filterRu !== 'ALL') {
       const inRu = c.ru === state.filterRu || (c.related_rus || []).includes(state.filterRu);
@@ -628,6 +630,8 @@ function renderSeriesDetail(root) {
             <div class="series-progress-fill" style="width:${pct}%;"></div>
           </div>
         </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+          <button class="btn-ghost" id="series-arena-btn">⚡ ${isEn ? 'Quiz This Track' : '竞技场专刷本系列'}</button>
         ${
           nextUnplayedId
             ? `<button class="btn-primary" id="continue-series-btn">${
@@ -645,6 +649,7 @@ function renderSeriesDetail(root) {
               }</button>`
             : ''
         }
+        </div>
       </div>
     </section>
 
@@ -670,6 +675,10 @@ function renderSeriesDetail(root) {
   `;
 
   root.querySelector('#back-to-series-btn')?.addEventListener('click', () => navigate('series'));
+  root.querySelector('#series-arena-btn')?.addEventListener('click', () => {
+    state.arenaInitialSource = s.id;
+    navigate('arena');
+  });
   root.querySelector('#continue-series-btn')?.addEventListener('click', () => {
     if (nextUnplayedId) navigate('cluster', nextUnplayedId);
   });
@@ -699,6 +708,7 @@ function renderRuMap(root) {
           ${domain.rus
             .map((ru) => {
               const linked = getRuClusters(ru.slug);
+              const subjCount = linked.filter((c) => c.category === 'RU').length;
               const doneCount = linked.filter((c) => state.mastered.has(c.id)).length;
               return `
               <button class="ru-tile ${linked.length > 0 ? 'has-content' : ''}" data-open-ru="${ru.slug}">
@@ -708,7 +718,7 @@ function renderRuMap(root) {
                     ${linked.length > 0 ? (doneCount > 0 ? `✓ ${doneCount}/${linked.length}` : isEn ? `${linked.length} clusters` : `${linked.length} 词簇`) : isEn ? 'Upcoming' : '待生长'}
                   </span>
                 </div>
-                <span class="ru-tile-en">${ru.slug}</span>
+                <span class="ru-tile-en">${ru.slug}${subjCount > 0 ? ` · ${subjCount} ${isEn ? 'Subjects' : '实体锚点'}` : ''}</span>
                 <span class="ru-tile-hint">${ru.hint}</span>
                 <div class="ru-mini-bar"><div class="ru-mini-bar-fill" style="width:${linked.length ? Math.round((doneCount / linked.length) * 100) : 0}%; background:${domain.accent};"></div></div>
               </button>
@@ -746,6 +756,7 @@ function renderRuMap(root) {
               </div>
               <span class="ru-tile-en">${c.id}</span>
               <span class="ru-tile-hint">${(c.micros || []).slice(0, 3).map((m) => m.word).join(' / ')}</span>
+              <div class="ru-mini-bar"><div class="ru-mini-bar-fill" style="width:${done ? 100 : 0}%; background:var(--sd);"></div></div>
             </button>
           `;
           })
@@ -929,6 +940,9 @@ function renderClustersList(root) {
       <button class="filter-chip ${state.onlyStarred ? 'active' : ''}" id="toggle-starred-filter">
         ★ ${isEn ? `Starred (${state.starred.size})` : `仅看收藏 (${state.starred.size})`}
       </button>
+      <button class="filter-chip ${state.onlyUnmastered ? 'active' : ''}" id="toggle-unmastered-filter">
+        🌱 ${isEn ? `Todo (${Math.max(0, state.clusters.length - state.mastered.size)})` : `仅看未玩懂 (${Math.max(0, state.clusters.length - state.mastered.size)})`}
+      </button>
       ${
         state.filterRu !== 'ALL'
           ? `<button class="filter-chip" id="clear-ru-filter">✕ ${isEn ? 'Show all RUs' : `查看全站词簇`}</button>`
@@ -955,6 +969,10 @@ function renderClustersList(root) {
     state.onlyStarred = !state.onlyStarred;
     render();
   });
+  root.querySelector('#toggle-unmastered-filter')?.addEventListener('click', () => {
+    state.onlyUnmastered = !state.onlyUnmastered;
+    render();
+  });
 
   const clearRuBtn = root.querySelector('#clear-ru-filter');
   if (clearRuBtn) {
@@ -970,6 +988,7 @@ function renderClustersList(root) {
       state.filterRu = 'ALL';
       state.filterCategory = 'ALL';
       state.onlyStarred = false;
+      state.onlyUnmastered = false;
       state.search = '';
       document.getElementById('search-input').value = '';
       navigate('clusters');
