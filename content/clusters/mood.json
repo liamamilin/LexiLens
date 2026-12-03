@@ -168,7 +168,8 @@
         "target_level": 3,
         "feedback_ok_zh": "精准命中！长期高压透支导致的“燃尽”就是 burnout。",
         "feedback_ok_en": "Spot on! Chronic overwork exhaustion is 'burnout'.",
-        "feedback_miss_zh": "再拉近到最深层那一档：普通 mood 已经形容不了这种长期耗竭了。"
+        "feedback_miss_zh": "再拉近到最深层那一档：普通 mood 已经形容不了这种长期耗竭了。",
+        "feedback_miss_en": "Zoom to the deepest notch: plain 'mood' can't capture chronic exhaustion."
       },
       {
         "scenario_zh": "场景 2：秋雨绵绵的黄昏听一首老歌，心头泛起一丝说不清的“淡淡惆怅”——该选哪个词？",
@@ -176,7 +177,8 @@
         "target_level": 2,
         "feedback_ok_zh": "很有画面感！melancholy 正是那种安静、带点诗意的淡淡惆怅。",
         "feedback_ok_en": "Lovely! 'Melancholy' captures quiet, bittersweet sadness.",
-        "feedback_miss_zh": "调回中档焦距，找带点诗意、温柔微酸的“惆怅”小词。"
+        "feedback_miss_zh": "调回中档焦距，找带点诗意、温柔微酸的“惆怅”小词。",
+        "feedback_miss_en": "Dial back to the middle notch for a poetic, bittersweet melancholy."
       }
     ]
   }

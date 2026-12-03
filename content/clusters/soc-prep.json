@@ -168,7 +168,8 @@
             "tag": "双边关系",
             "clause_b_en": "between tenants and building managers.",
             "clause_b_zh": "在租户与物业经理两方之间。",
-            "insight_zh": "明确指代两方一对一关系，用 between。"
+            "insight_zh": "明确指代两方一对一关系，用 between。",
+            "insight_en": "A one-to-one relationship between two sides uses 'between'."
           },
           {
             "word": "within",
@@ -176,7 +177,8 @@
             "tag": "内部凝聚",
             "clause_b_en": "within the neighborhood volunteer group.",
             "clause_b_zh": "在社区志愿者小组内部。",
-            "insight_zh": "强调边界之内的内部运转，用 within。"
+            "insight_zh": "强调边界之内的内部运转，用 within。",
+            "insight_en": "Operations inside a group's boundaries take 'within'."
           },
           {
             "word": "across",
@@ -184,7 +186,8 @@
             "tag": "破圈连接",
             "clause_b_en": "across different generations in the town.",
             "clause_b_zh": "跨越镇上不同年龄层的居民。",
-            "insight_zh": "表达打破隔阂、跨越代际或文化，用 across。"
+            "insight_zh": "表达打破隔阂、跨越代际或文化，用 across。",
+            "insight_en": "Bridging gaps across generations or cultures takes 'across'."
           }
         ]
       }

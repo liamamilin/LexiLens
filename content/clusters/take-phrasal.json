@@ -136,7 +136,8 @@
             "tag": "势头飙升",
             "clause_b_en": "took off faster than anyone expected.",
             "clause_b_zh": "比所有人预想的更快一飞冲天。",
-            "insight_zh": "take off 生动描绘出像飞机离地一样势头猛涨。"
+            "insight_zh": "take off 生动描绘出像飞机离地一样势头猛涨。",
+            "insight_en": "'take off' vividly pictures sudden upward momentum like a plane."
           },
           {
             "word": "take on",
@@ -144,7 +145,8 @@
             "tag": "扩容承接",
             "clause_b_en": "had to take on two volunteer editors to keep up.",
             "clause_b_zh": "不得不吸纳两位志愿编辑才跟得上节奏。",
-            "insight_zh": "承接额外工作量或招募人手，用 take on。"
+            "insight_zh": "承接额外工作量或招募人手，用 take on。",
+            "insight_en": "Accepting extra workload or hiring people uses 'take on'."
           },
           {
             "word": "take over",
@@ -152,7 +154,8 @@
             "tag": "喧宾夺主",
             "clause_b_en": "started to take over our entire weekend schedule.",
             "clause_b_zh": "开始全面接管我们整个周末的时间表。",
-            "insight_zh": "take over 表示掌控全局或彻底接管。"
+            "insight_zh": "take over 表示掌控全局或彻底接管。",
+            "insight_en": "'take over' means gaining control or occupying everything."
           }
         ]
       },
@@ -168,7 +171,8 @@
             "tag": "信息沉淀",
             "clause_b_en": "take in all the user feedback before deciding.",
             "clause_b_zh": "在做决定前先好好消化所有用户反馈。",
-            "insight_zh": "信息量过大需要时间吸收，用 take in 最地道。"
+            "insight_zh": "信息量过大需要时间吸收，用 take in 最地道。",
+            "insight_en": "Absorbing heavy information takes 'take in'."
           },
           {
             "word": "take over",
@@ -176,7 +180,8 @@
             "tag": "接力交棒",
             "clause_b_en": "let Maya take over facilitating the afternoon session.",
             "clause_b_zh": "让 Maya 接手主持下午的环节。",
-            "insight_zh": "交接主持棒或方向盘，直接用 take over。"
+            "insight_zh": "交接主持棒或方向盘，直接用 take over。",
+            "insight_en": "Handing over leadership or the wheel uses 'take over'."
           }
         ]
       }

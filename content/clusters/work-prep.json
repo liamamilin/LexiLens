@@ -168,7 +168,8 @@
             "tag": "雇主关系",
             "clause_b_en": "for an independent publishing studio.",
             "clause_b_zh": "就职于一家独立出版工作室。",
-            "insight_zh": "强调受雇于哪家公司或老板，用 work for。"
+            "insight_zh": "强调受雇于哪家公司或老板，用 work for。",
+            "insight_en": "Naming your employer or company takes 'work for'."
           },
           {
             "word": "on",
@@ -176,7 +177,8 @@
             "tag": "具体任务",
             "clause_b_en": "on interactive language learning tools.",
             "clause_b_zh": "负责交互式语言学习工具项目。",
-            "insight_zh": "聊手头正在打磨的具体项目，必须用 work on。"
+            "insight_zh": "聊手头正在打磨的具体项目，必须用 work on。",
+            "insight_en": "Naming the specific project you're building takes 'work on'."
           },
           {
             "word": "in",
@@ -184,7 +186,8 @@
             "tag": "行业领域",
             "clause_b_en": "in educational product design.",
             "clause_b_zh": "身处教育产品设计领域。",
-            "insight_zh": "泛指所处行业或大部门，用 work in。"
+            "insight_zh": "泛指所处行业或大部门，用 work in。",
+            "insight_en": "Naming your broader industry or field takes 'work in'."
           }
         ]
       }

@@ -151,7 +151,8 @@
         },
         "reply_en": "Hi Sam — just wanted to follow up on the invoice before Friday's cutoff.",
         "reply_zh": "Hi Sam——周五截止前跟进一下那张发票的进度。",
-        "note_zh": "礼貌推动进度，毫无催债压迫感。"
+        "note_zh": "礼貌推动进度，毫无催债压迫感。",
+        "tip_en": "Nudges progress politely without sounding like a nag."
       },
       {
         "id": "cc",
@@ -166,7 +167,8 @@
         },
         "reply_en": "Let's loop in Dana from support so she sees the rollout timeline too.",
         "reply_zh": "我们把客服组的 Dana 也拉进来，让她同步看到上线时间表。",
-        "note_zh": "抄送同事时写一句 Looping in... 既清晰又显尊重。"
+        "note_zh": "抄送同事时写一句 Looping in... 既清晰又显尊重。",
+        "tip_en": "Writing 'Looping in...' keeps CC'd teammates clear and respected."
       },
       {
         "id": "sync",
@@ -181,7 +183,8 @@
         },
         "reply_en": "Hope your week is going well! Wanted to touch base on next month's workshop.",
         "reply_zh": "祝这周顺利！想和你简短碰一下下个月工作坊的安排。",
-        "note_zh": "轻巧自然的职场开场，不制造开会压力。"
+        "note_zh": "轻巧自然的职场开场，不制造开会压力。",
+        "tip_en": "A light, low-pressure opener that avoids heavy meeting vibes."
       },
       {
         "id": "align",
@@ -196,7 +199,8 @@
         },
         "reply_en": "Quick note to clarify: does this deadline cover both web and mobile?",
         "reply_zh": "简短澄清确认一下：这个截止日期是同时包含网页端和移动端吗？",
-        "note_zh": "用 Just to clarify 提问，专业且不显得在质疑对方。"
+        "note_zh": "用 Just to clarify 提问，专业且不显得在质疑对方。",
+        "tip_en": "'Just to clarify...' sounds professional rather than accusatory."
       }
     ],
     "base_intent_zh": "核心意图：用母语者日常异步沟通短语替代生硬的“发邮件”",

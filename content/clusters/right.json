@@ -156,7 +156,8 @@
         "target_level": 0,
         "feedback_ok_zh": "太透彻了！有条件授予、违规可收回的资格在法律英语里叫 privilege。",
         "feedback_ok_en": "Sharp! Driving is a 'privilege' that can be revoked, not an unconditional right.",
-        "feedback_miss_zh": "往左拉一格：right 是不可随意剥夺的基本权利。"
+        "feedback_miss_zh": "往左拉一格：right 是不可随意剥夺的基本权利。",
+        "feedback_miss_en": "Slide left one notch: 'right' is a fundamental protection that shouldn't be revoked."
       },
       {
         "scenario_zh": "场景 2：免受无端监听或自由表达观点这类“免于不当干涉的宏观自由”怎么说？",

@@ -168,7 +168,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准命中！细菌或病毒引起的局部发炎就用 infection。",
         "feedback_ok_en": "Spot on! 'Infection' names the exact bacterial risk.",
-        "feedback_miss_zh": "再调调焦距：找专门指“细菌/病毒入侵引起发炎”的小词。"
+        "feedback_miss_zh": "再调调焦距：找专门指“细菌/病毒入侵引起发炎”的小词。",
+        "feedback_miss_en": "Adjust the zoom for an illness caused by bacteria or a virus."
       },
       {
         "scenario_zh": "场景 2：高血压或糖尿病这类需要长年累月管理控制、不会一夜痊愈的“慢性病”怎么说？",

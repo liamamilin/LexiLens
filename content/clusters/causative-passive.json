@@ -1,0 +1,181 @@
+{
+  "id": "causative-passive",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "daily-life",
+    "work",
+    "city"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "have something done",
+    "phonetic": "/hæv ˈsʌmθɪŋ dʌn/",
+    "zh": "请人代办 / 使役被动（大词 · 动作外包锚点）",
+    "en_gloss": "Expresses arranging for someone else (a barber, mechanic, designer) to do something for you, rather than doing it yourself.",
+    "zh_gloss": "中文常说“我去剪头发”“我去修车”，但英语如果直译成 I cut my hair / I repaired my car，听起来就像你亲自拿起剪刀或扳手干活！请专业人士代劳必须用 have/get + 宾语 + 过去分词。",
+    "example": {
+      "en": "I'm going to have my hair cut and my bike checked this Saturday.",
+      "zh": "这周六我要去理个发，再找车行把自行车检修一下。"
+    }
+  },
+  "micros": [
+    {
+      "word": "have + obj + done",
+      "phonetic": "/hæv ... dʌn/",
+      "level": 1,
+      "zh": "请人做某事（标准中性）",
+      "tag": "专业服务 · 安排代劳",
+      "en_gloss": "Standard, natural structure for arranging a service such as a haircut, repair, delivery, or medical check.",
+      "zh_gloss": "最稳妥的“请人代办”骨架：把受影响的东西放在中间，动词变成过去分词（have my eyes tested / have the report translated）。",
+      "collocations": [
+        "have my hair cut",
+        "have the car serviced",
+        "have it delivered"
+      ],
+      "when_to_use": "理发、修车、验光、洗牙、请人翻译或送货上门。",
+      "when_awkward": "自己动手做却用 have it done，或把“我去剪头发”错说成 I cut my hair。",
+      "example": {
+        "en": "We had the whole apartment painted before moving in.",
+        "zh": "搬进去之前，我们请人把整套公寓重新刷了一遍漆。"
+      }
+    },
+    {
+      "word": "get + obj + done",
+      "phonetic": "/ɡet ... dʌn/",
+      "level": 2,
+      "zh": "找人搞定 / 设法完成（口语感更强）",
+      "tag": "口语推进 · 强调搞定",
+      "en_gloss": "More conversational than 'have', often carrying a subtle sense of effort, urgency, or finally getting something sorted.",
+      "zh_gloss": "口语里更常用 get 代替 have，带一点“终于找人搞定了 / 赶紧弄好”的推进感：get my phone screen fixed / get the contract signed。",
+      "collocations": [
+        "get my phone fixed",
+        "get it done",
+        "get the tire replaced"
+      ],
+      "when_to_use": "日常口语里修手机、换轮胎、催着把某事敲定。",
+      "when_awkward": "极其正式的法律或学术公文里，have + obj + done 通常更稳重。",
+      "example": {
+        "en": "I really need to get this cracked screen replaced today.",
+        "zh": "我今天真的得找店把这个摔裂的屏幕换了。"
+      }
+    },
+    {
+      "word": "have someone do",
+      "phonetic": "/hæv ˈsʌmwʌn duː/",
+      "level": 2,
+      "zh": "安排某人去做（点出执行者）",
+      "tag": "主动原形 · 指派具体人",
+      "en_gloss": "Names the person performing the action — notice the verb stays in the bare infinitive (do), not 'to do' or 'done'.",
+      "zh_gloss": "如果想点明“找谁来做”，就把人放中间、后面接动词原形（不加 to！）：I'll have my assistant send you the link。",
+      "collocations": [
+        "have him call you",
+        "have someone check",
+        "have the team review"
+      ],
+      "when_to_use": "职场派活、客服转接、安排同事或师傅处理某事。",
+      "when_awkward": "受中式习惯影响加上 to（不能说 have him to call you，用 get 才加 to：get him to call you）。",
+      "example": {
+        "en": "I'll have our engineer take a look at the server logs right away.",
+        "zh": "我马上安排我们的工程师看一眼服务器日志。"
+      }
+    },
+    {
+      "word": "had something stolen",
+      "phonetic": "/hæd ... ˈstəʊlən/",
+      "level": 3,
+      "zh": "遭遇不幸（非自愿的“被……”）",
+      "tag": "意外遭遇 · 同样用 PP",
+      "en_gloss": "The same 'have + object + PP' frame can describe an unwelcome event that happened to you, such as theft or damage.",
+      "zh_gloss": "同一个骨架还能表示“倒霉遭遇了某事”：I had my bike stolen（不是我请人偷的，而是“我的车被偷了”），语气比 My bike was stolen 更贴近当事人的痛感。",
+      "collocations": [
+        "had my wallet stolen",
+        "had her flight canceled",
+        "had his account hacked"
+      ],
+      "when_to_use": "讲述钱包被偷、航班被取消、账号被盗等意外遭遇。",
+      "when_awkward": "把遭遇坏事误解成“主动请人做”，忽略了语境里主语的被动受害感。",
+      "example": {
+        "en": "She had her passport stolen on the train to Milan.",
+        "zh": "她在去米兰的火车上护照被偷了。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "daily-errands",
+      "fix-tech"
+    ],
+    "SD": [
+      "clothes",
+      "build"
+    ],
+    "FW": [
+      "doing-vs-to-do",
+      "make-phrasal"
+    ],
+    "Others": [
+      "no-worries"
+    ],
+    "notes_zh": "亲自干用主动（I fixed it），请人代劳用 have/get it fixed，点名请某人干用 have someone fix it。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「动作归属开关」，一眼看清“自己动手”和“花钱请人代办 / 意外遭遇”在英语骨架上的巨大差别。",
+    "prompt_en": "Flip between doing something yourself, hiring someone to do it, and suffering an unexpected mishap.",
+    "scenarios": [
+      {
+        "ru": "理发与修手机",
+        "ru_zh": "自己动手 vs 请专业人士代劳",
+        "clause_a_en": "Before the conference starts tomorrow:",
+        "clause_a_zh": "明天大会开始前：",
+        "switches": [
+          {
+            "word": "have + obj + done",
+            "zh_word": "have my hair cut（请理发师剪）",
+            "tag": "花钱请人",
+            "clause_b_en": "I'm going to have my hair cut at the shop down the street.",
+            "clause_b_zh": "我要去街那头的理发店剪个头发。",
+            "insight_zh": "have + 宾语 + 过去分词，明确表示是理发师帮你剪。",
+            "insight_en": "'have + object + past participle' clearly means a barber cuts it."
+          },
+          {
+            "word": "get + obj + done",
+            "zh_word": "get my mic tested（找人测好）",
+            "tag": "口语搞定",
+            "clause_b_en": "And I need to get my lapel mic tested by the AV crew.",
+            "clause_b_zh": "我还得找音视频团队把领夹麦测好。",
+            "insight_zh": "get + 宾语 + 过去分词，口语里强调“抓紧找人搞定”。",
+            "insight_en": "'get + object + PP' sounds conversational and action-oriented."
+          }
+        ]
+      },
+      {
+        "ru": "派活与意外",
+        "ru_zh": "点名安排同事 vs 遭遇突发状况",
+        "clause_a_en": "In a busy Monday morning:",
+        "clause_a_zh": "在忙碌的周一早上：",
+        "switches": [
+          {
+            "word": "have someone do",
+            "zh_word": "have Leo send it（安排具体人）",
+            "tag": "点名派活",
+            "clause_b_en": "I'll have Leo send over the updated slide deck before noon.",
+            "clause_b_zh": "我会安排 Leo 在中午前把更新后的 PPT 发过来。",
+            "insight_zh": "点出执行人 Leo 时，后面的 send 用动词原形，不加 to。",
+            "insight_en": "When naming the person ('Leo'), use the bare infinitive 'send'."
+          },
+          {
+            "word": "had something stolen",
+            "zh_word": "had my laptop stolen（遭遇失窃）",
+            "tag": "意外遭遇",
+            "clause_b_en": "Unfortunately, a teammate had his backpack stolen at the station.",
+            "clause_b_zh": "不幸的是，有位同事在车站背包被偷了。",
+            "insight_zh": "同样是 had + 宾语 + 过去分词，放在负面事件里表示“不幸遭遇”。",
+            "insight_en": "With negative events, 'had + object + PP' expresses an unwelcome mishap."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -168,7 +168,8 @@
             "tag": "双向互助",
             "clause_b_en": "one another to make sure nobody lost heat.",
             "clause_b_zh": "互相照应，确保没人断暖。",
-            "insight_zh": "多方彼此互助，用 one another 特别温暖。"
+            "insight_zh": "多方彼此互助，用 one another 特别温暖。",
+            "insight_en": "'one another' gives mutual help a warm, communal feel."
           },
           {
             "word": "everyone",
@@ -176,7 +177,8 @@
             "tag": "全员覆盖",
             "clause_b_en": "everyone on the block before nightfall.",
             "clause_b_zh": "天黑前问候了整条街上的每一个人。",
-            "insight_zh": "everyone 强调整体无一遗漏。"
+            "insight_zh": "everyone 强调整体无一遗漏。",
+            "insight_en": "'everyone' emphasizes complete coverage without exception."
           },
           {
             "word": "the public",
@@ -184,7 +186,8 @@
             "tag": "公共视角",
             "clause_b_en": "and city crews kept the public updated hourly.",
             "clause_b_zh": "市政团队也每小时向公众通报最新进展。",
-            "insight_zh": "面向全体市民或大众，正式表达用 the public。"
+            "insight_zh": "面向全体市民或大众，正式表达用 the public。",
+            "insight_en": "Addressing citizens as a whole formally uses 'the public'."
           }
         ]
       }

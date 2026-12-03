@@ -1,0 +1,181 @@
+{
+  "id": "quantifiers-distributives",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "language",
+    "work",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "each / every",
+    "phonetic": "/iːtʃ/ /ˈevri/",
+    "zh": "分配限定词（大词 · 个体/整体与二者选一）",
+    "en_gloss": "Distinguishes individual focus ('each'), whole-group coverage ('every'), and two-item pairs ('both / either / neither').",
+    "zh_gloss": "处理“每一个”和“两者之间”的五大核心词：each 盯着单个看、every 打包看全部；两个都用 both、二选一用 either、两个都不选用 neither（注意单复数动词配合！）。",
+    "example": {
+      "en": "Every team member got a badge, and each badge has a unique QR code.",
+      "zh": "每位团队成员都领到了一枚胸牌，而且每枚胸牌上都有独立二维码。"
+    }
+  },
+  "micros": [
+    {
+      "word": "each",
+      "phonetic": "/iːtʃ/",
+      "level": 1,
+      "zh": "每一个（聚焦个体 / 可用于2个）",
+      "tag": "逐个点名 · 可接 of",
+      "en_gloss": "Zooms in on items one by one; works for 2 or more items and can stand alone ('each of them').",
+      "zh_gloss": "像放大镜逐个扫描：数量只要 ≥2 就能用（each side of the street），后面接单数名词；也能单独当代词说 each of us has...。",
+      "collocations": [
+        "each of them",
+        "each side",
+        "each time"
+      ],
+      "when_to_use": "强调“逐个单独处理、各有各的不同”，或者一共只有两个（双手/街两边）。",
+      "when_awkward": "把 every of them 当成正确表达（every 不能直接接 of，只有 each of / every one of）。",
+      "example": {
+        "en": "She shook hands with each of the four finalists.",
+        "zh": "她和四位决赛选手逐一握了手。"
+      }
+    },
+    {
+      "word": "every",
+      "phonetic": "/ˈevri/",
+      "level": 1,
+      "zh": "每一个 / 全部（打包整体 ≥3）",
+      "tag": "整体无一例外 · 必接名词",
+      "en_gloss": "Looks at all members of a group (3 or more) together without exception; must be followed by a noun.",
+      "zh_gloss": "更像广角镜头打包“全部无一例外”（数量至少 ≥3，不能说 every side of the coin）。且后面必须跟单数名词，不能单独使用。",
+      "collocations": [
+        "every single day",
+        "every now and then",
+        "almost every"
+      ],
+      "when_to_use": "搭配 almost / nearly（almost every），或表达频率（every two weeks）。",
+      "when_awkward": "用 every 指代只有两个的东西，或说 almost each（almost 只配 every，不配 each）。",
+      "example": {
+        "en": "Almost every cafe on this street roasts its own beans.",
+        "zh": "这条街上几乎每一家咖啡馆都自己烘焙咖啡豆。"
+      }
+    },
+    {
+      "word": "both / either",
+      "phonetic": "/bəʊθ/ /ˈaɪðə(r)/",
+      "level": 2,
+      "zh": "两者都（复数）vs 二选一（单数）",
+      "tag": "双人/双方案 · 动词单复数",
+      "en_gloss": "'both' takes a plural verb for two together; 'either' means one or the other of two and takes a singular noun/verb.",
+      "zh_gloss": "针对“两个”做决定：两个都要用 both（接复数名词+复数动词）；任选其一用 either（接单数名词：either option works）。",
+      "collocations": [
+        "both options",
+        "either way",
+        "either of us"
+      ],
+      "when_to_use": "对比 A/B 两个方案：Both look solid, and either one works for me。",
+      "when_awkward": "把三个以上的选项说成 both 或 either（三者以上用 all / any）。",
+      "example": {
+        "en": "Both flights are direct, so either option works for our schedule.",
+        "zh": "两班都是直飞，所以选哪个方案都符合我们的日程。"
+      }
+    },
+    {
+      "word": "neither",
+      "phonetic": "/ˈnaɪðə(r)/",
+      "level": 2,
+      "zh": "两者都不（单数谓语）",
+      "tag": "双否定 · 不再加 not",
+      "en_gloss": "Means 'not one and not the other' of two; already negative, and takes a singular verb in formal/standard English.",
+      "zh_gloss": "neither 本身已经自带否定“两者都不”，所以绝不再加 not！标准语法里 neither + 单数名词 + 单数动词（Neither answer is right）。",
+      "collocations": [
+        "neither of them",
+        "neither side",
+        "neither good nor bad"
+      ],
+      "when_to_use": "礼貌否决两个都不合适的方案（Neither time slot works for me）。",
+      "when_awkward": "受中文影响写成 Neither of them don't work（双重否定错句）。",
+      "example": {
+        "en": "Neither route avoids the bridge traffic at rush hour.",
+        "zh": "早晚高峰时，这两条路都避不开大桥拥堵。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "group",
+      "choose"
+    ],
+    "SD": [
+      "decide",
+      "price"
+    ],
+    "FW": [
+      "few-little",
+      "so-neither-reply"
+    ],
+    "Others": [
+      "agree-disagree"
+    ],
+    "notes_zh": "逐个看用 each，打包 ≥3 个用 every；两个都用 both（复数），二选一用 either（单数），都不选用 neither（单数）。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「数量与范围开关」，直观感受 each / every / both / either / neither 如何锁定“个体”“整体”与“二选一”。",
+    "prompt_en": "Flip between 'each', 'every', 'both/either', and 'neither' to see how scope and verb agreement shift.",
+    "scenarios": [
+      {
+        "ru": "逐个点名 vs 整体无一例外",
+        "ru_zh": "each 与 every 的镜头焦距",
+        "clause_a_en": "Checking feedback after a workshop:",
+        "clause_a_zh": "工作坊结束后整理反馈：",
+        "switches": [
+          {
+            "word": "each",
+            "zh_word": "each（逐份拆开看）",
+            "tag": "聚焦个体",
+            "clause_b_en": "I read each of the 15 notes carefully and replied one by one.",
+            "clause_b_zh": "我仔细读了这 15 份反馈里的每一份，并逐一回复。",
+            "insight_zh": "each of + 复数名词，把注意力放到一个个独立个体上。",
+            "insight_en": "'each of + plural noun' highlights items individually."
+          },
+          {
+            "word": "every",
+            "zh_word": "every（整体全覆盖）",
+            "tag": "打包整体",
+            "clause_b_en": "Every single participant rated the hands-on demo above four stars.",
+            "clause_b_zh": "每一位参与者都给实操演示打了四星以上。",
+            "insight_zh": "every 把整个群体打包成“无一例外”，后面直接跟单数名词。",
+            "insight_en": "'every' sweeps the whole group together before a singular noun."
+          }
+        ]
+      },
+      {
+        "ru": "两个方案做决策",
+        "ru_zh": "both / either / neither",
+        "clause_a_en": "Comparing two hotel quotes:",
+        "clause_a_zh": "对比两家酒店的报价：",
+        "switches": [
+          {
+            "word": "both / either",
+            "zh_word": "either（任选其一 · 单数）",
+            "tag": "二选一",
+            "clause_b_en": "Both hotels are close to the metro, so either choice saves us a cab.",
+            "clause_b_zh": "两家酒店都离地铁很近，所以选哪家都能省掉打车。",
+            "insight_zh": "both 接复数（are），either 接单数（choice saves）。",
+            "insight_en": "'both' takes plural ('are'); 'either' takes singular ('choice saves')."
+          },
+          {
+            "word": "neither",
+            "zh_word": "neither（两者都不 · 单数）",
+            "tag": "双否定",
+            "clause_b_en": "Neither hotel offers free parking, so we'll take the train instead.",
+            "clause_b_zh": "这两家酒店都不提供免费停车，所以我们改坐火车去。",
+            "insight_zh": "neither 自带否定，后面接单数名词 + 单数动词（offers）。",
+            "insight_en": "'neither' is already negative and pairs with singular 'offers'."
+          }
+        ]
+      }
+    ]
+  }
+}

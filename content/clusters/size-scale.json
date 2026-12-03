@@ -186,7 +186,8 @@
         "target_level": 1,
         "feedback_ok_zh": "太地道了！把小房间夸出温暖包裹感，首选 cozy。",
         "feedback_ok_en": "Spot on! 'Cozy' turns a small room into a warm compliment.",
-        "feedback_miss_zh": "再调一格：compact 偏夸设备精巧，spacious 是宽敞大空间。"
+        "feedback_miss_zh": "再调一格：compact 偏夸设备精巧，spacious 是宽敞大空间。",
+        "feedback_miss_en": "One notch sharper: 'compact' praises neat gadgets, while 'spacious' fits roomy interiors."
       },
       {
         "scenario_zh": "场景 2：看房时走进一间挑高足、落地窗采光极好的“宽敞通透”大客厅，选哪个词夸？",

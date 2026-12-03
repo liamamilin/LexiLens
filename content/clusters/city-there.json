@@ -168,7 +168,8 @@
             "tag": "怀旧过去",
             "clause_b_en": "an old brick warehouse from the 1950s.",
             "clause_b_zh": "过去曾有一座五十年代的老砖仓库。",
-            "insight_zh": "对比今昔变化时，there used to be 最自然。"
+            "insight_zh": "对比今昔变化时，there used to be 最自然。",
+            "insight_en": "Comparing past and present reads most naturally with 'there used to be'."
           },
           {
             "word": "there is",
@@ -176,7 +177,8 @@
             "tag": "当下存在",
             "clause_b_en": "a quiet bike path lined with willows.",
             "clause_b_zh": "现在有一条柳树成荫的安静骑行道。",
-            "insight_zh": "单数或不可数名词配 there is。"
+            "insight_zh": "单数或不可数名词配 there is。",
+            "insight_en": "Singular or uncountable nouns pair with 'there is'."
           },
           {
             "word": "there will be",
@@ -184,7 +186,8 @@
             "tag": "城市规划",
             "clause_b_en": "a pedestrian footbridge opening next spring.",
             "clause_b_zh": "明年春天将开通一座人行天桥。",
-            "insight_zh": "谈城市规划与未来蓝图，用 there will be。"
+            "insight_zh": "谈城市规划与未来蓝图，用 there will be。",
+            "insight_en": "For future city plans and upcoming openings, use 'there will be'."
           }
         ]
       }

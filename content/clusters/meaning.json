@@ -188,7 +188,8 @@
         "target_level": 3,
         "feedback_ok_zh": "很准！fulfillment 专指价值实现带来的深层充实感。",
         "feedback_ok_en": "Yes! 'Fulfillment' captures deep, lasting satisfaction from meaningful work.",
-        "feedback_miss_zh": "再放大一级：这里说的不是“目的”或“价值”，而是活出意义后的那份圆满感。"
+        "feedback_miss_zh": "再放大一级：这里说的不是“目的”或“价值”，而是活出意义后的那份圆满感。",
+        "feedback_miss_en": "Zoom up one level: not 'purpose' or 'value', but the deep fulfillment of living meaningfully."
       },
       {
         "scenario_zh": "场景 2：做一件自己热爱又帮到别人的事，心里油然而生那种踏实丰盈的“深层圆满感”。",

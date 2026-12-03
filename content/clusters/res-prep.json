@@ -168,7 +168,8 @@
             "tag": "离网驱动",
             "clause_b_en": "rooftop solar panels and a wall battery.",
             "clause_b_zh": "靠屋顶太阳能板和墙面电池独立供电。",
-            "insight_zh": "run off / live off the grid 是能源英语超地道搭配。"
+            "insight_zh": "run off / live off the grid 是能源英语超地道搭配。",
+            "insight_en": "'run off / live off the grid' is classic energy phrasing."
           },
           {
             "word": "from",
@@ -176,7 +177,8 @@
             "tag": "资源出处",
             "clause_b_en": "— and collects rainwater directly from the eaves.",
             "clause_b_zh": "——并且直接从屋檐收集雨水。",
-            "insight_zh": "标明资源采集来源，用 from。"
+            "insight_zh": "标明资源采集来源，用 from。",
+            "insight_en": "Marking where a resource is collected from takes 'from'."
           },
           {
             "word": "out of",
@@ -184,7 +186,8 @@
             "tag": "告急预警",
             "clause_b_en": "so it rarely runs out of backup power.",
             "clause_b_zh": "因此很少耗尽备用电力。",
-            "insight_zh": "run out of 是“用完、耗尽”的必备骨架。"
+            "insight_zh": "run out of 是“用完、耗尽”的必备骨架。",
+            "insight_en": "'run out of' is essential for running down to zero."
           }
         ]
       }

@@ -149,7 +149,8 @@
         },
         "reply_en": "Stop trying to rationalize the delay—we simply underestimated the work.",
         "reply_zh": "别再试图把延期合理化了——我们就是低估了工作量。",
-        "note_zh": "戳破“听起来很合理、其实是找借口”的心理防线。"
+        "note_zh": "戳破“听起来很合理、其实是找借口”的心理防线。",
+        "tip_en": "Calls out an excuse that sounds logical on the surface."
       },
       {
         "id": "neutral",
@@ -164,7 +165,8 @@
         },
         "reply_en": "Can you justify the extra cost with clear user benefits?",
         "reply_zh": "你能用明确的用户收益来证明这笔额外开销是合理的吗？",
-        "note_zh": "最通用的“拿理由证明站得住脚”。"
+        "note_zh": "最通用的“拿理由证明站得住脚”。",
+        "tip_en": "The go-to word for backing up a decision with reasons."
       },
       {
         "id": "firm",
@@ -179,7 +181,8 @@
         },
         "reply_en": "We will always defend our users' right to inspect their own data.",
         "reply_zh": "我们将始终捍卫用户查看自己数据的权利。",
-        "note_zh": "面对质疑正面护盘，自带守护感与力量。"
+        "note_zh": "面对质疑正面护盘，自带守护感与力量。",
+        "tip_en": "Stands firm to protect a position under questioning."
       },
       {
         "id": "institutional",
@@ -194,7 +197,8 @@
         },
         "reply_en": "Every reviewer pledges to uphold the committee's fairness standards.",
         "reply_zh": "每位评审员都承诺维护委员会的公正标准。",
-        "note_zh": "极正式的公共承诺，适合宪章、准则与制度场合。"
+        "note_zh": "极正式的公共承诺，适合宪章、准则与制度场合。",
+        "tip_en": "Highly formal public commitment fit for charters and principles."
       }
     ],
     "base_intent_zh": "核心意图：区分“找借口”“讲依据”“正面捍卫”与“原则坚守”",

@@ -188,7 +188,8 @@
             "tag": "零学习成本",
             "clause_b_en": "intuitive even without a single tooltip.",
             "clause_b_zh": "哪怕没有一句弹窗提示也一看就懂。",
-            "insight_zh": "夸交互设计“符合直觉、不用教就会”，首选 intuitive。"
+            "insight_zh": "夸交互设计“符合直觉、不用教就会”，首选 intuitive。",
+            "insight_en": "Easy to use without instructions is 'intuitive'."
           },
           {
             "word": "seamless",
@@ -196,7 +197,8 @@
             "tag": "零卡顿衔接",
             "clause_b_en": "seamless from mobile signup to desktop sync.",
             "clause_b_zh": "从手机注册到电脑同步全程无缝衔接。",
-            "insight_zh": "跨设备或跨步骤衔接顺滑无感，用 seamless。"
+            "insight_zh": "跨设备或跨步骤衔接顺滑无感，用 seamless。",
+            "insight_en": "Smooth handoffs across devices or steps are 'seamless'."
           },
           {
             "word": "scalable",
@@ -204,7 +206,8 @@
             "tag": "架构抗压",
             "clause_b_en": "and engineers confirmed the backend is fully scalable.",
             "clause_b_zh": "工程师也确认后端架构完全可扩展。",
-            "insight_zh": "评估系统能否扛住十倍流量增长，用 scalable。"
+            "insight_zh": "评估系统能否扛住十倍流量增长，用 scalable。",
+            "insight_en": "Able to handle 10x traffic growth is 'scalable'."
           }
         ]
       }

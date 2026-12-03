@@ -176,7 +176,8 @@
         "target_level": 3,
         "feedback_ok_zh": "硬核精准！地下深层含水层专指 aquifer。",
         "feedback_ok_en": "Exact! A deep underground water-bearing layer is an 'aquifer'.",
-        "feedback_miss_zh": "往最深处推一格：reservoir 是地表人工水库。"
+        "feedback_miss_zh": "往最深处推一格：reservoir 是地表人工水库。",
+        "feedback_miss_en": "Push one notch deeper: 'reservoir' is a surface man-made lake."
       },
       {
         "scenario_zh": "场景 2：在欧美餐厅坐下，想点免费的普通“自来水”（非瓶装矿泉水），点单直接说什么？",

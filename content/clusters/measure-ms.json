@@ -176,7 +176,8 @@
         "target_level": 0,
         "feedback_ok_zh": "没错！不靠工具做粗略目测估算用 estimate。",
         "feedback_ok_en": "Yes! A rough mental guess without tools is an 'estimate'.",
-        "feedback_miss_zh": "往左拉一格：calculate 是精确公式推演，measure 需要尺表。"
+        "feedback_miss_zh": "往左拉一格：calculate 是精确公式推演，measure 需要尺表。",
+        "feedback_miss_en": "Slide left one notch: 'calculate' uses formulas, while 'measure' uses physical tools."
       },
       {
         "scenario_zh": "场景 2：根据已知的利率、本金和年限用公式精确“计算”最终收益——选哪个词？",

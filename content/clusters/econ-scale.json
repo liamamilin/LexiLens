@@ -186,7 +186,8 @@
             "tag": "高性价比",
             "clause_b_en": "without cutting corners on ingredients.",
             "clause_b_zh": "价格亲民，而且食材毫不偷工减料。",
-            "insight_zh": "夸东西实惠体面，永远用 affordable 而不是 cheap。"
+            "insight_zh": "夸东西实惠体面，永远用 affordable 而不是 cheap。",
+            "insight_en": "To praise good value without sounding cheap, always choose 'affordable'."
           },
           {
             "word": "overpriced",
@@ -194,7 +195,8 @@
             "tag": "不值这价",
             "clause_b_en": "— wait, it is the hotel coffee that feels overpriced!",
             "clause_b_zh": "——等等，贵得离谱的其实是酒店咖啡！",
-            "insight_zh": "overpriced 精准传达“贵得不值这个价”。"
+            "insight_zh": "overpriced 精准传达“贵得不值这个价”。",
+            "insight_en": "'overpriced' precisely says something costs more than it is worth."
           },
           {
             "word": "priceless",
@@ -202,7 +204,8 @@
             "tag": "情感价值",
             "clause_b_en": "and the chef's handwritten recipes are truly priceless.",
             "clause_b_zh": "而且老板手写的祖传配方真是无价之宝。",
-            "insight_zh": "注意：priceless 不是免费，而是珍贵到无法用钱衡量！"
+            "insight_zh": "注意：priceless 不是免费，而是珍贵到无法用钱衡量！",
+            "insight_en": "Note: 'priceless' doesn't mean free — it means too valuable to price!"
           }
         ]
       }

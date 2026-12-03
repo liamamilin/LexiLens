@@ -170,7 +170,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准命中！统一标尺的横向评测就叫 benchmark。",
         "feedback_ok_en": "Spot on! Standardized head-to-head evaluation is a 'benchmark'.",
-        "feedback_miss_zh": "再调调焦距：找专门强调“统一标准横向打分”的小词。"
+        "feedback_miss_zh": "再调调焦距：找专门强调“统一标准横向打分”的小词。",
+        "feedback_miss_en": "Adjust the zoom for a standardized side-by-side benchmark."
       },
       {
         "scenario_zh": "场景 2：生物实验室要精确测定样本里某种蛋白的浓度，应该用哪个专业“化验”词？",
@@ -178,7 +179,8 @@
         "target_level": 3,
         "feedback_ok_zh": "精准！assay 是生物医药与化学实验室里专用的“定量化验”。",
         "feedback_ok_en": "Spot on! 'Assay' is the precise lab term for quantitative analysis.",
-        "feedback_miss_zh": "把焦距拉到显微镜级（3 档），找实验室里的“定量化验”。"
+        "feedback_miss_zh": "把焦距拉到显微镜级（3 档），找实验室里的“定量化验”。",
+        "feedback_miss_en": "Zoom to microscope level (3) for a quantitative lab assay."
       }
     ]
   }

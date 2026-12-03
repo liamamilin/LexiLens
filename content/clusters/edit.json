@@ -156,7 +156,8 @@
         "target_level": 1,
         "feedback_ok_zh": "精准！定稿前专抓错别字和标点的扫雷叫 proofread。",
         "feedback_ok_en": "Spot on! Checking a finished draft for typos is 'proofread'.",
-        "feedback_miss_zh": "再调调焦距：trim 是大段精简字数，censor 是审查删改。"
+        "feedback_miss_zh": "再调调焦距：trim 是大段精简字数，censor 是审查删改。",
+        "feedback_miss_en": "Adjust the zoom: 'trim' cuts length and 'censor' removes restricted parts."
       },
       {
         "scenario_zh": "场景 2：初稿写完了，但句子太啰嗦，你想大刀阔斧“删减冗词、瘦身精简”——用哪个词？",

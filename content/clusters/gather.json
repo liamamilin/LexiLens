@@ -157,7 +157,8 @@
         "target_level": 0,
         "feedback_ok_zh": "太地道了！在聚会上松弛地四处寒暄叫 mingle。",
         "feedback_ok_en": "Natural! Moving around casually to chat at a party is 'mingle'.",
-        "feedback_miss_zh": "往左拉：assemble 太像列队集合，rally 则是抱团游行集结。"
+        "feedback_miss_zh": "往左拉：assemble 太像列队集合，rally 则是抱团游行集结。",
+        "feedback_miss_en": "Slide left: 'assemble' sounds like lining up; 'rally' is uniting for a cause."
       },
       {
         "scenario_zh": "场景 2：火警演习或军训时，所有人按班级在操场“整齐集合”——选哪个动词？",

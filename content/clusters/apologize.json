@@ -150,7 +150,8 @@
         },
         "reply_en": "Oops, my bad — I muted myself for the first ten seconds!",
         "reply_zh": "哎呀我的锅——前十秒我忘了开麦！",
-        "note_zh": "小疏忽立刻认领，气氛轻松不紧绷。"
+        "note_zh": "小疏忽立刻认领，气氛轻松不紧绷。",
+        "tip_en": "Owns a minor slip immediately while keeping the vibe light."
       },
       {
         "id": "accountable",
@@ -165,7 +166,8 @@
         },
         "reply_en": "I need to own up to skipping that edge-case check before merge.",
         "reply_zh": "我得坦率认责，合并代码前是我跳过了那个边界测试。",
-        "note_zh": "主动扛责、不找借口，最赢得团队信任。"
+        "note_zh": "主动扛责、不找借口，最赢得团队信任。",
+        "tip_en": "Taking full responsibility without excuses builds deep trust."
       },
       {
         "id": "formal",
@@ -180,7 +182,8 @@
         },
         "reply_en": "We sincerely apologize for the billing error and have issued a full refund.",
         "reply_zh": "对于账单错误我们诚挚致歉，并已为您办理全额退款。",
-        "note_zh": "正式书面与对外沟通的黄金致歉动词。"
+        "note_zh": "正式书面与对外沟通的黄金致歉动词。",
+        "tip_en": "The gold-standard verb for formal emails and external apologies."
       },
       {
         "id": "amends",
@@ -195,7 +198,8 @@
         },
         "reply_en": "I'm so sorry I missed your recital — let me make it up to you this weekend.",
         "reply_zh": "真抱歉错过了你的演奏会——这个周末让我好好补偿你吧。",
-        "note_zh": "用具体行动修补遗憾，比重复十遍 sorry 更暖心。"
+        "note_zh": "用具体行动修补遗憾，比重复十遍 sorry 更暖心。",
+        "tip_en": "Offers concrete action to repair things — warmer than ten 'sorrys'."
       }
     ],
     "base_intent_zh": "核心意图：把“对不起”说到恰如其分，既不敷衍也不矫情",

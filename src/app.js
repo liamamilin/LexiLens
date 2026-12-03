@@ -212,6 +212,39 @@ function getToolkitMatches(query) {
       });
     }
   }
+  for (const grp of state.toolkit.dates_time?.relative_expressions || []) {
+    for (const it of grp.items || []) {
+      if (`${it.phrase} ${it.zh} ${it.note_zh} ${it.example_en || ''}`.toLowerCase().includes(q)) {
+        hits.push({
+          tool: 'dates',
+          badge: '📅 Dates & Time',
+          title: it.phrase,
+          sub: it.zh,
+        });
+      }
+    }
+  }
+  for (const u of state.toolkit.irregular_verbs?.pp_uses || []) {
+    const exText = (u.examples || []).map((e) => `${e.en} ${e.zh}`).join(' ');
+    if (`${u.title_zh} ${u.title_en} ${u.rule_zh} ${u.rule_en || ''} ${exText}`.toLowerCase().includes(q)) {
+      hits.push({
+        tool: 'irregular',
+        badge: '⚡ Past Participle',
+        title: u.title_en || u.title_zh,
+        sub: u.title_zh,
+      });
+    }
+  }
+  for (const tw of state.toolkit.irregular_verbs?.tricky_twins || []) {
+    if (`${tw.pair} ${tw.zh} ${tw.trap_zh}`.toLowerCase().includes(q)) {
+      hits.push({
+        tool: 'irregular',
+        badge: '⚡ Verb Trap',
+        title: tw.pair,
+        sub: `${tw.zh} · ${tw.trap_zh}`,
+      });
+    }
+  }
   const dateHints = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday', 'january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december', '日期', '时间', '星期', '月份'];
   if (dateHints.some((k) => k.includes(q) || q.includes(k))) {
     hits.push({
@@ -230,7 +263,7 @@ function getToolkitMatches(query) {
       sub: '中英大数换算、序数词、分数与价格读法',
     });
   }
-  return hits.slice(0, 6);
+  return hits.slice(0, 8);
 }
 
 function getFilteredClusters() {

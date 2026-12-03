@@ -167,7 +167,8 @@
             "tag": "库存状态",
             "clause_b_en": "stock in your size again.",
             "clause_b_zh": "你的尺码重新有现货了。",
-            "insight_zh": "有现货 in stock，断货 out of stock。"
+            "insight_zh": "有现货 in stock，断货 out of stock。",
+            "insight_en": "Available is 'in stock'; sold out is 'out of stock'."
           },
           {
             "word": "on",
@@ -175,7 +176,8 @@
             "tag": "促销活动",
             "clause_b_en": "sale for thirty percent off this weekend.",
             "clause_b_zh": "本周末七折促销。",
-            "insight_zh": "商品打折固定说 on sale。"
+            "insight_zh": "商品打折固定说 on sale。",
+            "insight_en": "Discounted retail items are always 'on sale'."
           },
           {
             "word": "at",
@@ -183,7 +185,8 @@
             "tag": "价格点位",
             "clause_b_en": "a discount if you sign up for membership.",
             "clause_b_zh": "注册会员就能享受折扣价。",
-            "insight_zh": "强调具体价格或折扣幅度，用 at。"
+            "insight_zh": "强调具体价格或折扣幅度，用 at。",
+            "insight_en": "Pointing to a specific price level or discount rate takes 'at'."
           }
         ]
       }

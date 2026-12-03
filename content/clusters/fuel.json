@@ -170,7 +170,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！按桶交易、尚未精炼的石油就是 crude。",
         "feedback_ok_en": "Spot on! Unrefined oil traded per barrel is 'crude'.",
-        "feedback_miss_zh": "再调调焦距：这里指的是炼油厂上游的大宗商品原油。"
+        "feedback_miss_zh": "再调调焦距：这里指的是炼油厂上游的大宗商品原油。",
+        "feedback_miss_en": "Adjust the zoom: this refers to unrefined crude oil traded upstream."
       },
       {
         "scenario_zh": "场景 2：把废弃食用油或玉米转化成绿色“生物燃料”给飞机加注——选哪个专业词？",

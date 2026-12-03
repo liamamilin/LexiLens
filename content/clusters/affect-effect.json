@@ -2,7 +2,11 @@
   "id": "affect-effect",
   "category": "FW",
   "ru": "science",
-  "related_rus": ["mind", "health", "economy"],
+  "related_rus": [
+    "mind",
+    "health",
+    "economy"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "affect / effect",
@@ -24,7 +28,11 @@
       "tag": "A = Action · 99% 当动词",
       "en_gloss": "To act on or change something (verb).",
       "zh_gloss": "站在主语后面当谓语动词：天气影响航班、熬夜影响情绪，几乎一律用 affect。",
-      "collocations": ["directly affect", "deeply affect", "adversely affect"],
+      "collocations": [
+        "directly affect",
+        "deeply affect",
+        "adversely affect"
+      ],
       "when_to_use": "需要动词“影响/作用于”时，如 Sleep affects memory。",
       "when_awkward": "放在 the / an / positive 后面当名词（如 have a big affect 是典型错句！）。",
       "example": {
@@ -40,7 +48,11 @@
       "tag": "E = End result · 99% 当名词",
       "en_gloss": "The resulting change or outcome caused by something (noun).",
       "zh_gloss": "常跟在 have / take / side / positive 后面当名词：side effect（副作用）、take effect（生效）、cause and effect（因果）。",
-      "collocations": ["side effect", "take effect", "ripple effect"],
+      "collocations": [
+        "side effect",
+        "take effect",
+        "ripple effect"
+      ],
       "when_to_use": "需要名词“效果、后果、生效”时。",
       "when_awkward": "把“感冒影响我工作”写成 The cold effected my work（应用 affected）。",
       "example": {
@@ -56,7 +68,11 @@
       "tag": "强力撞击感 · 职场报告高频",
       "en_gloss": "A strong, noticeable influence or force — works as both noun and verb.",
       "zh_gloss": "比普通 affect / effect 分量更重：名词搭配 have a lasting impact on，动词直接 impact。",
-      "collocations": ["lasting impact", "environmental impact", "make an impact"],
+      "collocations": [
+        "lasting impact",
+        "environmental impact",
+        "make an impact"
+      ],
       "when_to_use": "强调显著、深远或结构性的重大影响。",
       "when_awkward": "一件鸡毛蒜皮的小事（如少放一克盐）动辄说 massive impact。",
       "example": {
@@ -72,7 +88,11 @@
       "tag": "润物细无声 · 引导选择",
       "en_gloss": "The subtle power to shape someone's beliefs, tastes, or decisions over time.",
       "zh_gloss": "不像 impact 那么猛烈，而是像水流（词根 flu = flow）一样慢慢浸润、改变人的想法与品味。",
-      "collocations": ["under the influence", "positive influence", "exert influence"],
+      "collocations": [
+        "under the influence",
+        "positive influence",
+        "exert influence"
+      ],
       "when_to_use": "谈导师、环境、音乐、文化对一个人长期的熏陶。",
       "when_awkward": "形容飓风吹断电线杆，用 affect 或 damage，不用 influence。",
       "example": {
@@ -82,10 +102,21 @@
     }
   ],
   "links": {
-    "RU": ["evidence", "theory"],
-    "SD": ["raise-rise", "prove"],
-    "FW": ["sci-cause", "sensible-sensitive"],
-    "Others": ["well"],
+    "RU": [
+      "evidence",
+      "theory"
+    ],
+    "SD": [
+      "raise-rise",
+      "prove"
+    ],
+    "FW": [
+      "sci-cause",
+      "sensible-sensitive"
+    ],
+    "Others": [
+      "well"
+    ],
     "notes_zh": "一秒记死：Affect 是 Action（动词），Effect 是 End result（名词）；想加重分量用 impact，想表达潜移默化用 influence。"
   },
   "toy": {
@@ -105,7 +136,8 @@
             "tag": "A = Action",
             "clause_b_en": "affects deep sleep even if you fall asleep fast.",
             "clause_b_zh": "会直接影响深度睡眠，哪怕你入睡很快。",
-            "insight_zh": "主语后面紧跟动作，必须用动词 affect。"
+            "insight_zh": "主语后面紧跟动作，必须用动词 affect。",
+            "insight_en": "Right after the subject, an action verb is required — use 'affect'."
           },
           {
             "word": "effect",
@@ -113,7 +145,8 @@
             "tag": "E = End result",
             "clause_b_en": "has a measurable effect on next-day memory.",
             "clause_b_zh": "会对次日记忆力产生可测量的负面效果。",
-            "insight_zh": "前面有 a measurable 修饰，这里必须是名词 effect。"
+            "insight_zh": "前面有 a measurable 修饰，这里必须是名词 effect。",
+            "insight_en": "Modified by 'a measurable', this slot requires the noun 'effect'."
           },
           {
             "word": "impact",
@@ -121,7 +154,8 @@
             "tag": "强力影响",
             "clause_b_en": "has a noticeable impact on morning patience.",
             "clause_b_zh": "会对清晨的耐心造成显而易见的冲击。",
-            "insight_zh": "impact 自带更强烈的冲击感与结果分量。"
+            "insight_zh": "impact 自带更强烈的冲击感与结果分量。",
+            "insight_en": "'impact' carries a stronger sense of force and consequence."
           }
         ]
       },
@@ -137,7 +171,8 @@
             "tag": "润物无声",
             "clause_b_en": "quietly influence how kids feel about reading for life.",
             "clause_b_zh": "会潜移默化地影响孩子们一生对阅读的感受。",
-            "insight_zh": "长期、柔和的熏陶引导，用 influence 最准确。"
+            "insight_zh": "长期、柔和的熏陶引导，用 influence 最准确。",
+            "insight_en": "For gradual, gentle shaping over time, 'influence' fits best."
           },
           {
             "word": "effect",
@@ -145,7 +180,8 @@
             "tag": "名词搭配",
             "clause_b_en": "create a ripple effect of curiosity across the whole block.",
             "clause_b_zh": "在整个街区激起好奇心的涟漪效应。",
-            "insight_zh": "ripple effect（涟漪效应）是极高分的名词搭配。"
+            "insight_zh": "ripple effect（涟漪效应）是极高分的名词搭配。",
+            "insight_en": "'ripple effect' is a vivid, high-impact noun collocation."
           }
         ]
       }

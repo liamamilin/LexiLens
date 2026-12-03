@@ -189,7 +189,8 @@
         "target_level": 1,
         "feedback_ok_zh": "精准命中！日常聊饮食结构时，大词 fish 最自然，强行说 bass 反而奇怪。",
         "feedback_ok_en": "Spot on! Macro 'fish' is the most natural choice for general diet talk.",
-        "feedback_miss_zh": "再调调焦距：这里不需要具体到某个品种，也不必扩大到全部海鲜。"
+        "feedback_miss_zh": "再调调焦距：这里不需要具体到某个品种，也不必扩大到全部海鲜。",
+        "feedback_miss_en": "Adjust the zoom: neither a specific species nor all seafood."
       },
       {
         "scenario_zh": "场景 2：服务员递来菜单，你打算点一道清蒸鲈鱼。",
@@ -197,7 +198,8 @@
         "target_level": 2,
         "feedback_ok_zh": "漂亮！点单场景必须拉近到小词 bass，服务员才知道你要哪道菜。",
         "feedback_ok_en": "Nailed it! Ordering requires zooming in to micro 'bass'.",
-        "feedback_miss_zh": "焦距不太对：说 fish 太模糊，说 largemouth bass 又太像钓鱼比赛了。"
+        "feedback_miss_zh": "焦距不太对：说 fish 太模糊，说 largemouth bass 又太像钓鱼比赛了。",
+        "feedback_miss_en": "Wrong zoom: 'fish' is too vague and 'largemouth bass' sounds like a fishing tournament."
       }
     ]
   }

@@ -168,7 +168,8 @@
             "tag": "远古文明",
             "clause_b_en": "bronze vessels from three thousand years ago.",
             "clause_b_zh": "三千年前的古代青铜器。",
-            "insight_zh": "ancient 对应遥远的古代文明。"
+            "insight_zh": "ancient 对应遥远的古代文明。",
+            "insight_en": "'ancient' belongs to distant civilizations thousands of years ago."
           },
           {
             "word": "medieval",
@@ -176,7 +177,8 @@
             "tag": "5–15 世纪",
             "clause_b_en": "illuminated manuscripts and stone arches.",
             "clause_b_zh": "中世纪泥金手抄本与石拱门。",
-            "insight_zh": "专指欧洲约公元 500–1500 年的中世纪。"
+            "insight_zh": "专指欧洲约公元 500–1500 年的中世纪。",
+            "insight_en": "'medieval' specifically refers to Europe's Middle Ages (c. 500–1500)."
           },
           {
             "word": "contemporary",
@@ -184,7 +186,8 @@
             "tag": "此刻前沿",
             "clause_b_en": "interactive installations by living artists.",
             "clause_b_zh": "由在世艺术家创作的当代交互装置。",
-            "insight_zh": "区分 modern（现代派/近现代）与 contemporary（当下在世的当代）。"
+            "insight_zh": "区分 modern（现代派/近现代）与 contemporary（当下在世的当代）。",
+            "insight_en": "Separates 'modern' (style/era) from 'contemporary' (living/current)."
           }
         ]
       }

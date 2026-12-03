@@ -157,7 +157,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！强调万物相互依存的互动网络就是 ecosystem。",
         "feedback_ok_en": "Spot on! 'Ecosystem' highlights the interconnected living web.",
-        "feedback_miss_zh": "再调一格：habitat 偏指单一物种的栖息家园。"
+        "feedback_miss_zh": "再调一格：habitat 偏指单一物种的栖息家园。",
+        "feedback_miss_en": "One notch wider: 'habitat' focuses on one species' home."
       },
       {
         "scenario_zh": "场景 2：从深海热泉到高山森林，地球上所有生命共同构成的整个“生物圈”叫什么？",

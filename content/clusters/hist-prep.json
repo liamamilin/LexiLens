@@ -168,7 +168,8 @@
             "tag": "持续阶段",
             "clause_b_en": "the late nineteenth century.",
             "clause_b_zh": "在十九世纪末的整个时期里。",
-            "insight_zh": "during 强调动作贯穿某个历史阶段。"
+            "insight_zh": "during 强调动作贯穿某个历史阶段。",
+            "insight_en": "'during' shows an action stretching across a historical period."
           },
           {
             "word": "by",
@@ -176,7 +177,8 @@
             "tag": "截止节点",
             "clause_b_en": "— though by 1930 most had been replaced with steel.",
             "clause_b_zh": "——不过到 1930 年时大多数已被钢桥取代。",
-            "insight_zh": "by + 年份常与过去完成时连用，强调“到那时为止”。"
+            "insight_zh": "by + 年份常与过去完成时连用，强调“到那时为止”。",
+            "insight_en": "'by + year' often pairs with past perfect to mark a completed milestone."
           },
           {
             "word": "since",
@@ -184,7 +186,8 @@
             "tag": "延续至今",
             "clause_b_en": "and the last surviving one has been protected since 1982.",
             "clause_b_zh": "而仅存的最后一座自 1982 年起一直受到保护。",
-            "insight_zh": "since 锁定起点并一直延续到今天。"
+            "insight_zh": "since 锁定起点并一直延续到今天。",
+            "insight_en": "'since' anchors a starting year and continues up to today."
           }
         ]
       }

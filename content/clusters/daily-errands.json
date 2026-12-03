@@ -189,7 +189,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！询问电子产品是否在保修期内，直接说 Is it still under warranty?",
         "feedback_ok_en": "Spot on! Ask: 'Are they still under warranty?'",
-        "feedback_miss_zh": "再调调焦距：receipt 是购买小票，refund 是直接退钱。"
+        "feedback_miss_zh": "再调调焦距：receipt 是购买小票，refund 是直接退钱。",
+        "feedback_miss_en": "Adjust the zoom: 'receipt' is the paper slip and 'refund' is getting cash back."
       },
       {
         "scenario_zh": "场景 2：刚买的耳机左耳没声音，你拿回店里要求“全额退款”退回原卡——选哪个词？",

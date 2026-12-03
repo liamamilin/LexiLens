@@ -170,7 +170,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！用 hawk 一眼就能把猛禽的气场传达出来。",
         "feedback_ok_en": "Spot on! 'Hawk' captures the raptor immediately.",
-        "feedback_miss_zh": "再调调焦距：bird 太宽泛，大蓝鹭又是站在水里的水鸟。"
+        "feedback_miss_zh": "再调调焦距：bird 太宽泛，大蓝鹭又是站在水里的水鸟。",
+        "feedback_miss_en": "Adjust the zoom: 'bird' is too broad for a wading heron."
       },
       {
         "scenario_zh": "场景 2：在湿地公园举起望远镜观鸟，你想叫出那种腿细长、站在浅水里捕鱼的“大蓝鹭”。",

@@ -167,7 +167,8 @@
             "tag": "数字平台",
             "clause_b_en": "short-video platforms and podcasts.",
             "clause_b_zh": "在短视频平台和播客上。",
-            "insight_zh": "社交媒体、网站、电视广播前一律用 on。"
+            "insight_zh": "社交媒体、网站、电视广播前一律用 on。",
+            "insight_en": "Social platforms, websites, TV, and radio always take 'on'."
           },
           {
             "word": "in",
@@ -175,7 +176,8 @@
             "tag": "平面正文",
             "clause_b_en": "Sunday's print edition as well.",
             "clause_b_zh": "同时也登上了周日的纸质版报纸。",
-            "insight_zh": "印刷在报纸、杂志或书本里用 in。"
+            "insight_zh": "印刷在报纸、杂志或书本里用 in。",
+            "insight_en": "Printed inside newspapers, magazines, or books takes 'in'."
           },
           {
             "word": "across",
@@ -183,7 +185,8 @@
             "tag": "全域扩散",
             "clause_b_en": "design communities in five languages.",
             "clause_b_zh": "传遍了五种语言的设计师社区。",
-            "insight_zh": "across 极有画面感地表达“跨平台/跨地区全面铺开”。"
+            "insight_zh": "across 极有画面感地表达“跨平台/跨地区全面铺开”。",
+            "insight_en": "'across' vividly conveys spreading widely over platforms or regions."
           }
         ]
       }

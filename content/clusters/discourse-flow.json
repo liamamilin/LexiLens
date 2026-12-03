@@ -2,7 +2,11 @@
   "id": "discourse-flow",
   "category": "Others",
   "ru": "cross-ru",
-  "related_rus": ["language", "relationships", "work"],
+  "related_rus": [
+    "language",
+    "relationships",
+    "work"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "anyway / so",
@@ -24,7 +28,11 @@
       "tag": "丝滑切话题 · 聊天必备",
       "en_gloss": "Used to pivot naturally to a related topic just mentioned.",
       "zh_gloss": "别人刚提到咖啡、旅行或某个同事，你顺势接一句 Speaking of coffee...（说到咖啡……），转场毫无生硬感。",
-      "collocations": ["speaking of which", "speaking of travel", "speaking of the devil"],
+      "collocations": [
+        "speaking of which",
+        "speaking of travel",
+        "speaking of the devil"
+      ],
       "when_to_use": "顺着对方刚说的一个词自然切换到相关话题。",
       "when_awkward": "前文完全没提过相关线索，突然生硬冒出一句 Speaking of...",
       "example": {
@@ -40,7 +48,11 @@
       "tag": "高情商转折 · 比 but 更稳重",
       "en_gloss": "A polished way to introduce a caveat or counter-point after acknowledging something positive.",
       "zh_gloss": "先肯定前半句，再用 That said,... 温和而有力地引出补充或转折，在职场评审和播客里出场率极高。",
-      "collocations": ["that said, ...", "having said that", "with that said"],
+      "collocations": [
+        "that said, ...",
+        "having said that",
+        "with that said"
+      ],
       "when_to_use": "先夸优点再提保留意见、写分析报告或会议发言。",
       "when_awkward": "两个完全没转折关系的顺承句之间，别用 that said。",
       "example": {
@@ -56,7 +68,11 @@
       "tag": "收束铺垫 · 跳过枝节直奔结果",
       "en_gloss": "Used to skip tedious details and jump straight to the outcome.",
       "zh_gloss": "讲一件曲折的事怕听众嫌啰嗦，来一句 Long story short,...（长话短说……）立刻抓住注意力直奔结局。",
-      "collocations": ["long story short", "to make a long story short", "cut a long story short"],
+      "collocations": [
+        "long story short",
+        "to make a long story short",
+        "cut a long story short"
+      ],
       "when_to_use": "聊坎坷的旅行插曲、复盘排查半天的 Bug 最终结果。",
       "when_awkward": "开头第一句什么背景都没讲就直接说 long story short。",
       "example": {
@@ -72,7 +88,11 @@
       "tag": "谦逊缓冲 · 提建议不压人",
       "en_gloss": "A modest preface meaning 'take this opinion if it helps, no pressure.'",
       "zh_gloss": "提建议或给反馈时放在句首（For what it's worth, I think...），显得谦逊、克制、不强加于人。",
-      "collocations": ["for what it's worth", "just for what it's worth", "take it for what it's worth"],
+      "collocations": [
+        "for what it's worth",
+        "just for what it's worth",
+        "take it for what it's worth"
+      ],
       "when_to_use": "给朋友或同事提参考建议、在群聊里温和表达不同视角。",
       "when_awkward": "传达必须严格执行的法律合规或安全禁令时，绝不能用它来软化。",
       "example": {
@@ -82,10 +102,23 @@
     }
   ],
   "links": {
-    "RU": ["story", "word"],
-    "SD": ["explain", "bring-phrasal"],
-    "FW": ["but", "beside-besides"],
-    "Others": ["well", "honest-hedging", "diplomatic-work"],
+    "RU": [
+      "story",
+      "word"
+    ],
+    "SD": [
+      "explain",
+      "bring-phrasal"
+    ],
+    "FW": [
+      "but",
+      "beside-besides"
+    ],
+    "Others": [
+      "well",
+      "honest-hedging",
+      "diplomatic-work"
+    ],
     "notes_zh": "让两句话丝滑衔接的四个转弯件：speaking of（顺势换题）、that said（稳重转折）、long story short（跳过铺垫直奔结果）、for what it's worth（谦逊给建议）。"
   },
   "toy": {
@@ -105,7 +138,8 @@
             "tag": "先扬后抑",
             "clause_b_en": "That said, first-time visitors might miss the search shortcut.",
             "clause_b_zh": "话虽如此，首次来访的用户可能会忽略搜索快捷入口。",
-            "insight_zh": "先认可再转折，比直接说 But 更有分寸感。"
+            "insight_zh": "先认可再转折，比直接说 But 更有分寸感。",
+            "insight_en": "Acknowledge first, then pivot — much smoother than a blunt 'But'."
           },
           {
             "word": "for what it's worth",
@@ -113,7 +147,8 @@
             "tag": "温和无压",
             "clause_b_en": "For what it's worth, I liked the warmer palette even better.",
             "clause_b_zh": "仅供参考，其实我更喜欢刚才那套暖色配色。",
-            "insight_zh": "把个人主观意见包装得轻松无压迫感。"
+            "insight_zh": "把个人主观意见包装得轻松无压迫感。",
+            "insight_en": "Softens a personal opinion so it feels light and non-pushy."
           }
         ]
       },
@@ -129,7 +164,8 @@
             "tag": "收束节奏",
             "clause_b_en": "Long story short, we landed at midnight and still made the wedding.",
             "clause_b_zh": "长话短说，我们半夜落地，但还是赶上了婚礼。",
-            "insight_zh": "一口气跳过中间繁琐过程，直给高潮结局。"
+            "insight_zh": "一口气跳过中间繁琐过程，直给高潮结局。",
+            "insight_en": "Skips tedious middle details to jump straight to the payoff."
           },
           {
             "word": "speaking of",
@@ -137,7 +173,8 @@
             "tag": "话题接力",
             "clause_b_en": "Speaking of Lisbon, have you tried that new pastel de nata bakery?",
             "clause_b_zh": "说到里斯本，你去尝过新开的那家葡式蛋挞店了吗？",
-            "insight_zh": "抓住对方刚提到的关键词顺势切换话题。"
+            "insight_zh": "抓住对方刚提到的关键词顺势切换话题。",
+            "insight_en": "Picks up a keyword just mentioned to bridge smoothly into a new topic."
           }
         ]
       }

@@ -168,7 +168,8 @@
             "tag": "低温预警",
             "clause_b_en": "freezing after sunset.",
             "clause_b_zh": "日落后降到冰点以下。",
-            "insight_zh": "温度刻度低于冰点或零度，固定用 below。"
+            "insight_zh": "温度刻度低于冰点或零度，固定用 below。",
+            "insight_en": "Temperatures under zero or freezing always take 'below'."
           },
           {
             "word": "above",
@@ -176,7 +177,8 @@
             "tag": "升温对照",
             "clause_b_en": "normal — actually, pack sunscreen instead!",
             "clause_b_zh": "高于常年气温——那其实该带防晒霜了！",
-            "insight_zh": "above 与 below 构成温度刻度的清晰上下轴。"
+            "insight_zh": "above 与 below 构成温度刻度的清晰上下轴。",
+            "insight_en": "'above' and 'below' form a clean vertical temperature axis."
           },
           {
             "word": "in",
@@ -184,7 +186,8 @@
             "tag": "置身天气",
             "clause_b_en": "heavy mountain fog and drizzle.",
             "clause_b_zh": "置身浓重山雾与细雨之中。",
-            "insight_zh": "被雨、雾、雪包裹其中，用 in。"
+            "insight_zh": "被雨、雾、雪包裹其中，用 in。",
+            "insight_en": "Being surrounded by rain, fog, or snow uses 'in'."
           }
         ]
       }

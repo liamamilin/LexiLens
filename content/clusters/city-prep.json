@@ -168,7 +168,8 @@
             "tag": "精确坐标",
             "clause_b_en": "the north exit of the subway station.",
             "clause_b_zh": "地铁站北口。",
-            "insight_zh": "精确到某个门牌号、路口或出入口，用 at。"
+            "insight_zh": "精确到某个门牌号、路口或出入口，用 at。",
+            "insight_en": "Exact street numbers, intersections, or station exits take 'at'."
           },
           {
             "word": "on",
@@ -176,7 +177,8 @@
             "tag": "街道轴线",
             "clause_b_en": "Maple Avenue near the bookshop.",
             "clause_b_zh": "书店旁的枫树大道上。",
-            "insight_zh": "表达“在某某大街上”，美式英语固定用 on。"
+            "insight_zh": "表达“在某某大街上”，美式英语固定用 on。",
+            "insight_en": "Being on a named street or avenue uses 'on' in American English."
           },
           {
             "word": "across from",
@@ -184,7 +186,8 @@
             "tag": "隔街相对",
             "clause_b_en": "the central library plaza.",
             "clause_b_zh": "中央图书馆广场的正对面。",
-            "insight_zh": "指路神器：一眼锁定马路对面。"
+            "insight_zh": "指路神器：一眼锁定马路对面。",
+            "insight_en": "A go-to direction phrase: 'across from' locks onto the opposite side."
           }
         ]
       }

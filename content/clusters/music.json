@@ -169,7 +169,8 @@
         "target_level": 2,
         "feedback_ok_zh": "漂亮！用 melody 准确命中了“可哼唱的主调”。",
         "feedback_ok_en": "Spot on! 'Melody' names the exact hummable line.",
-        "feedback_miss_zh": "再调调焦距：music 太笼统，symphony 又变成大型管弦乐了。"
+        "feedback_miss_zh": "再调调焦距：music 太笼统，symphony 又变成大型管弦乐了。",
+        "feedback_miss_en": "Adjust the zoom: 'music' is too broad and 'symphony' is a full orchestra."
       },
       {
         "scenario_zh": "场景 2：维也纳金色大厅里，一百位乐手合奏的宏大“交响曲”——选哪个体裁词？",

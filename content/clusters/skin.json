@@ -183,7 +183,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准命中！说 blister pads，药店店员一秒就拿对产品。",
         "feedback_ok_en": "Spot on! Asking for 'blister pads' gets you the exact fix.",
-        "feedback_miss_zh": "再调调焦距：找专门指“磨起的水泡”的那个小词。"
+        "feedback_miss_zh": "再调调焦距：找专门指“磨起的水泡”的那个小词。",
+        "feedback_miss_en": "Adjust the zoom for a fluid-filled bubble from friction."
       },
       {
         "scenario_zh": "场景 2：穿了新皮鞋走两万步，脚后跟磨出一个鼓鼓的“水泡”——英文叫什么？",

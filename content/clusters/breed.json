@@ -176,7 +176,8 @@
         "target_level": 3,
         "feedback_ok_zh": "太有画面感了！蛋壳裂开、幼鸟破壳而出的瞬间专指 hatch。",
         "feedback_ok_en": "Exact! 'Hatch' captures the exact moment a chick emerges from its egg.",
-        "feedback_miss_zh": "再往微距推一格：nest 是搭窝，这里拍的是破壳瞬间。"
+        "feedback_miss_zh": "再往微距推一格：nest 是搭窝，这里拍的是破壳瞬间。",
+        "feedback_miss_en": "Zoom in one notch: 'nest' is building a home; here the chick is breaking out of the shell."
       },
       {
         "scenario_zh": "场景 2：春天蜜蜂在苹果树花朵间飞来飞去“授粉”，英文里该用哪个动词？",

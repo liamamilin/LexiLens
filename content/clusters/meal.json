@@ -169,7 +169,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准命中！十点半到一点的早午餐社交局就是 brunch。",
         "feedback_ok_en": "Spot on! That late-morning weekend classic is 'brunch'.",
-        "feedback_miss_zh": "再调调焦距：找专门指“早饭+午饭合并的周末聚餐”的小词。"
+        "feedback_miss_zh": "再调调焦距：找专门指“早饭+午饭合并的周末聚餐”的小词。",
+        "feedback_miss_en": "Adjust the zoom for a relaxed weekend blend of breakfast and lunch."
       },
       {
         "scenario_zh": "场景 2：春节除夕夜，一大家子围着摆满十几道硬菜的大圆桌大快朵颐——这顿隆重的大餐用哪个词？",

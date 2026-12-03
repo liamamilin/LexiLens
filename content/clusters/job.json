@@ -170,7 +170,8 @@
         "target_level": 0,
         "feedback_ok_zh": "地道！说 freelance gig 瞬间传达出灵活、按单结算的自由职业状态。",
         "feedback_ok_en": "Spot on! 'Gig' nails the flexible, project-based feel.",
-        "feedback_miss_zh": "再往左拉：这里强调短期灵活，不是长期职位或终身教职。"
+        "feedback_miss_zh": "再往左拉：这里强调短期灵活，不是长期职位或终身教职。",
+        "feedback_miss_en": "Slide left: this emphasizes short-term flexibility, not a permanent post or tenure."
       },
       {
         "scenario_zh": "场景 2：她把乡村教育当成一辈子的“天职与使命”，而不只是一份糊口的活计。",
@@ -178,7 +179,8 @@
         "target_level": 2,
         "feedback_ok_zh": "准确！vocation 自带“志业、使命感”的温度。",
         "feedback_ok_en": "Spot on! 'Vocation' carries the weight of a true calling.",
-        "feedback_miss_zh": "拉近一档，找强调“内心召唤与志业”的那个词。"
+        "feedback_miss_zh": "拉近一档，找强调“内心召唤与志业”的那个词。",
+        "feedback_miss_en": "Zoom in one notch for a word carrying inner calling and purpose."
       }
     ]
   }

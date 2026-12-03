@@ -188,7 +188,8 @@
             "tag": "自然分解",
             "clause_b_en": "and break down naturally in soil.",
             "clause_b_zh": "能在土壤中自然分解的可降解材料。",
-            "insight_zh": "专门形容包装袋、餐具能被微生物分解。"
+            "insight_zh": "专门形容包装袋、餐具能被微生物分解。",
+            "insight_en": "Specifically describes packaging or utensils that break down naturally."
           },
           {
             "word": "sustainable",
@@ -196,7 +197,8 @@
             "tag": "长期循环",
             "clause_b_en": "and sourced from responsibly managed forests.",
             "clause_b_zh": "来自可持续管理林场的环保原料。",
-            "insight_zh": "强调不透支未来资源的长期可持续性。"
+            "insight_zh": "强调不透支未来资源的长期可持续性。",
+            "insight_en": "Highlights long-term balance without depleting future resources."
           },
           {
             "word": "toxic",
@@ -204,7 +206,8 @@
             "tag": "警示避坑",
             "clause_b_en": "— replacing the old coatings that released toxic fumes.",
             "clause_b_zh": "——替代了过去会释放有毒烟雾的旧涂层。",
-            "insight_zh": "点出环境或健康危害的精准反义词。"
+            "insight_zh": "点出环境或健康危害的精准反义词。",
+            "insight_en": "The sharp opposite for harmful fumes or chemical hazards."
           }
         ]
       }

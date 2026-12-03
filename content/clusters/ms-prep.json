@@ -168,7 +168,8 @@
             "tag": "穿透介质",
             "clause_b_en": "the tall glass skylights.",
             "clause_b_zh": "穿过高大的玻璃天窗。",
-            "insight_zh": "从物体内部或孔洞穿过，用 through。"
+            "insight_zh": "从物体内部或孔洞穿过，用 through。",
+            "insight_en": "Passing from one side to the other through an opening uses 'through'."
           },
           {
             "word": "throughout",
@@ -176,7 +177,8 @@
             "tag": "无死角覆盖",
             "clause_b_en": "and warmed every corner throughout the loft.",
             "clause_b_zh": "温暖了整座阁楼的每一个角落。",
-            "insight_zh": "throughout = 从头到尾、遍布每一寸空间。"
+            "insight_zh": "throughout = 从头到尾、遍布每一寸空间。",
+            "insight_en": "'throughout' means reaching every corner from end to end."
           },
           {
             "word": "beyond",
@@ -184,7 +186,8 @@
             "tag": "超出视野",
             "clause_b_en": "all the way to the hills beyond the harbor.",
             "clause_b_zh": "一直照亮了海港之外的远山。",
-            "insight_zh": "beyond 表示越过某条界线进入更远处。"
+            "insight_zh": "beyond 表示越过某条界线进入更远处。",
+            "insight_en": "'beyond' means crossing past a boundary into the distance."
           }
         ]
       }

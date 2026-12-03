@@ -168,7 +168,8 @@
             "tag": "永不过时",
             "clause_b_en": "with clean oak lines that never age.",
             "clause_b_zh": "线条利落的橡木质感，怎么看都不过时。",
-            "insight_zh": "classic 强调经得起时间检验的标杆美感。"
+            "insight_zh": "classic 强调经得起时间检验的标杆美感。",
+            "insight_en": "'classic' highlights timeless design that never feels dated."
           },
           {
             "word": "vintage",
@@ -176,7 +177,8 @@
             "tag": "岁月质感",
             "clause_b_en": "thanks to restored 1960s brass lamps.",
             "clause_b_zh": "全靠那几盏修复的 1960 年代黄铜老台灯。",
-            "insight_zh": "vintage 多指真正留存下来的老物件或老酒。"
+            "insight_zh": "vintage 多指真正留存下来的老物件或老酒。",
+            "insight_en": "'vintage' usually refers to authentic older pieces or wines."
           },
           {
             "word": "retro",
@@ -184,7 +186,8 @@
             "tag": "致敬潮流",
             "clause_b_en": "with brand-new neon signs styled after the eighties.",
             "clause_b_zh": "用全新制作的八十年代风霓虹灯牌营造复古感。",
-            "insight_zh": "retro 是今天新做的、刻意模仿旧时代潮流的风格。"
+            "insight_zh": "retro 是今天新做的、刻意模仿旧时代潮流的风格。",
+            "insight_en": "'retro' is newly made today in deliberate imitation of an earlier era."
           }
         ]
       }

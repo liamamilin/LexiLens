@@ -150,7 +150,8 @@
         },
         "reply_en": "Whoa, the crust on these dumplings is unbelievably crispy!",
         "reply_zh": "哇，这些煎饺的焦脆底简直脆得不可思议！",
-        "note_zh": "表皮焦香一咬咔嚓响，首选 crispy。"
+        "note_zh": "表皮焦香一咬咔嚓响，首选 crispy。",
+        "tip_en": "Top choice for golden, crunchy, crackly crusts."
       },
       {
         "id": "braised",
@@ -165,7 +166,8 @@
         },
         "reply_en": "This braised short rib is so tender you barely need a knife.",
         "reply_zh": "这道炖牛小排太嫩了，几乎都用不着刀切。",
-        "note_zh": "夸肉类不柴不硬、多汁嫩滑的最高赞美。"
+        "note_zh": "夸肉类不柴不硬、多汁嫩滑的最高赞美。",
+        "tip_en": "Highest praise for juicy meat that melts in your mouth."
       },
       {
         "id": "noodles",
@@ -180,7 +182,8 @@
         },
         "reply_en": "The handmade udon is wonderfully chewy and holds the broth so well.",
         "reply_zh": "这碗手工乌冬面特别筋道弹牙，挂汤极了。",
-        "note_zh": "精准形容亚洲面点、年糕和珍珠的弹牙感。"
+        "note_zh": "精准形容亚洲面点、年糕和珍珠的弹牙感。",
+        "tip_en": "Nails the bouncy bite of noodles, mochi, and boba."
       },
       {
         "id": "soup",
@@ -195,7 +198,8 @@
         },
         "reply_en": "This mushroom risotto is rich, creamy, and not heavy at all.",
         "reply_zh": "这道蘑菇烩饭香浓绵密，而且一点都不腻。",
-        "note_zh": "形容丝绒般顺滑醇厚的汤品、酱汁或甜点。"
+        "note_zh": "形容丝绒般顺滑醇厚的汤品、酱汁或甜点。",
+        "tip_en": "Describes velvety, rich soups, sauces, or desserts."
       }
     ],
     "base_intent_zh": "核心意图：用精准的口感词把“好吃”夸出画面感",

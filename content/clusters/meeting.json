@@ -176,7 +176,8 @@
         "target_level": 0,
         "feedback_ok_zh": "太地道了！硅谷与研发团队的每日快节奏站会就叫 standup。",
         "feedback_ok_en": "Spot on! A brief daily sync is a 'standup'.",
-        "feedback_miss_zh": "往左拉：summit 是行业高层峰会，workshop 是动手工作坊。"
+        "feedback_miss_zh": "往左拉：summit 是行业高层峰会，workshop 是动手工作坊。",
+        "feedback_miss_en": "Slide left: 'summit' is for top leaders and 'workshop' is hands-on."
       },
       {
         "scenario_zh": "场景 2：几十位行业领袖与政策制定者齐聚日内瓦召开年度“高层峰会”——选哪个词？",

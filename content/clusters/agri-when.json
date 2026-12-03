@@ -168,7 +168,8 @@
             "tag": "最佳赏味",
             "clause_b_en": "and fragrant right at the stem.",
             "clause_b_zh": "熟透了而且果蒂处飘着香气。",
-            "insight_zh": "判断水果熟没熟，地道用词是 ripe 而不是 fresh。"
+            "insight_zh": "判断水果熟没熟，地道用词是 ripe 而不是 fresh。",
+            "insight_en": "To say fruit is ready to eat, native speakers use 'ripe', not 'fresh'."
           },
           {
             "word": "organic",
@@ -176,7 +177,8 @@
             "tag": "种植方式",
             "clause_b_en": "and certified by local growers.",
             "clause_b_zh": "且经过本地农户有机认证。",
-            "insight_zh": "关注是否使用化学农药时用 organic。"
+            "insight_zh": "关注是否使用化学农药时用 organic。",
+            "insight_en": "Use 'organic' when focusing on pesticide-free growing."
           },
           {
             "word": "stale",
@@ -184,7 +186,8 @@
             "tag": "反面避坑",
             "clause_b_en": "— wait, stale is for old bread, not peaches!",
             "clause_b_zh": "——等等，stale 用来形容放硬的面包，不用来形容烂水果！",
-            "insight_zh": "记住边界：面包饼干放久变干叫 stale，水果坏了叫 bruised 或 rotten。"
+            "insight_zh": "记住边界：面包饼干放久变干叫 stale，水果坏了叫 bruised 或 rotten。",
+            "insight_en": "Watch the boundary: 'stale' fits old bread or crackers; fruit goes 'bruised' or 'rotten'."
           }
         ]
       }

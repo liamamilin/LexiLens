@@ -156,7 +156,8 @@
         "target_level": 3,
         "feedback_ok_zh": "精准！带有避险紧迫感的紧急警报必须用 warn。",
         "feedback_ok_en": "Spot on! 'Warn' carries immediate urgency to stay safe.",
-        "feedback_miss_zh": "再放大一格：forecast 只是常规气象预报，缺少立刻避险的紧迫感。"
+        "feedback_miss_zh": "再放大一格：forecast 只是常规气象预报，缺少立刻避险的紧迫感。",
+        "feedback_miss_en": "Zoom in one notch: 'forecast' is routine weather news and lacks immediate urgency."
       },
       {
         "scenario_zh": "场景 2：气象台基于卫星模型推算出“明天午后局部有雷阵雨”，这个专业“预报”动词选哪个？",

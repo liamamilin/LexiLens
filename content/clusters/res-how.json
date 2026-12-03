@@ -188,7 +188,8 @@
             "tag": "供不应求",
             "clause_b_en": "and must be budgeted drop by drop.",
             "clause_b_zh": "极其稀缺，必须一滴一滴精打细算。",
-            "insight_zh": "比 limited 更有紧迫的短缺感。"
+            "insight_zh": "比 limited 更有紧迫的短缺感。",
+            "insight_en": "Stronger urgency than 'limited' — genuinely hard to come by."
           },
           {
             "word": "abundant",
@@ -196,7 +197,8 @@
             "tag": "反义对照",
             "clause_b_en": "— by contrast, solar energy there is abundant.",
             "clause_b_zh": "——相比之下，那里的太阳能却极为充沛。",
-            "insight_zh": "scarce 的完美反义搭档就是 abundant。"
+            "insight_zh": "scarce 的完美反义搭档就是 abundant。",
+            "insight_en": "'abundant' is the ideal opposite of 'scarce'."
           },
           {
             "word": "finite",
@@ -204,7 +206,8 @@
             "tag": "物理上限",
             "clause_b_en": "because deep aquifers are a finite reserve.",
             "clause_b_zh": "因为深层含水层终究是有限储量。",
-            "insight_zh": "强调总量有天花板、不可无限再生，用 finite。"
+            "insight_zh": "强调总量有天花板、不可无限再生，用 finite。",
+            "insight_en": "Highlights a fixed ceiling that cannot regenerate endlessly ('finite')."
           }
         ]
       }

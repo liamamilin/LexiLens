@@ -136,7 +136,8 @@
             "tag": "乐观从容",
             "clause_b_en": "We still have a little time to grab coffee.",
             "clause_b_zh": "我们还有一点时间去买杯咖啡。",
-            "insight_zh": "带 a 传递从容感：不多，但够用。"
+            "insight_zh": "带 a 传递从容感：不多，但够用。",
+            "insight_en": "Keeping 'a' sounds calm: not much, yet enough."
           },
           {
             "word": "little",
@@ -144,7 +145,8 @@
             "tag": "紧迫预警",
             "clause_b_en": "We have very little time left — let's run to the gate.",
             "clause_b_zh": "我们几乎没剩什么时间了——快跑去登机口吧。",
-            "insight_zh": "去掉 a 立刻拉响警报：几乎耗尽。"
+            "insight_zh": "去掉 a 立刻拉响警报：几乎耗尽。",
+            "insight_en": "Dropping 'a' sounds an alarm: almost none left."
           }
         ]
       },
@@ -160,7 +162,8 @@
             "tag": "暖心肯定",
             "clause_b_en": "I've made a few close friends at the climbing gym.",
             "clause_b_zh": "我在攀岩馆交到了几个要好的朋友。",
-            "insight_zh": "a few 表示虽然不多但很开心。"
+            "insight_zh": "a few 表示虽然不多但很开心。",
+            "insight_en": "'a few' means a small but happy number."
           },
           {
             "word": "few",
@@ -168,7 +171,8 @@
             "tag": "孤单否定",
             "clause_b_en": "I've made very few friends so far, so weekends feel quiet.",
             "clause_b_zh": "我目前几乎没交到什么朋友，所以周末有点冷清。",
-            "insight_zh": "少了 a 就变成了倾诉孤单。"
+            "insight_zh": "少了 a 就变成了倾诉孤单。",
+            "insight_en": "Without 'a', 'very few' highlights loneliness or scarcity."
           }
         ]
       }

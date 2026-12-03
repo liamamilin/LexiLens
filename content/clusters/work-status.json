@@ -167,7 +167,8 @@
             "tag": "不限地点",
             "clause_b_en": "remote with flexible core hours.",
             "clause_b_zh": "全远程办公，核心时间弹性安排。",
-            "insight_zh": "全程在家或异地办公叫 remote。"
+            "insight_zh": "全程在家或异地办公叫 remote。",
+            "insight_en": "Working entirely from home or anywhere is 'remote'."
           },
           {
             "word": "hybrid",
@@ -175,7 +176,8 @@
             "tag": "居家+坐班",
             "clause_b_en": "hybrid, with Tuesdays and Thursdays in the studio.",
             "clause_b_zh": "混合办公，周二和周四到工作室协作。",
-            "insight_zh": "一周去几天办公室、其余居家就是 hybrid。"
+            "insight_zh": "一周去几天办公室、其余居家就是 hybrid。",
+            "insight_en": "Splitting the week between office and home is 'hybrid'."
           },
           {
             "word": "on call",
@@ -183,7 +185,8 @@
             "tag": "应急响应",
             "clause_b_en": "and includes one weekend on call per quarter.",
             "clause_b_zh": "且每季度包含一个周末的值班待命。",
-            "insight_zh": "运维、医生等需要随时响应突发状况的值班状态叫 on call。"
+            "insight_zh": "运维、医生等需要随时响应突发状况的值班状态叫 on call。",
+            "insight_en": "Available for urgent shifts or incidents anytime is 'on call'."
           }
         ]
       }

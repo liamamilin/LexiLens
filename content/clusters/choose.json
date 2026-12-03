@@ -150,7 +150,8 @@
         },
         "reply_en": "When two good options clash, we have to choose what matters most.",
         "reply_zh": "当两个好选项冲突时，我们必须选出最看重的那一个。",
-        "note_zh": "最自然直接的入口词，不刻意拔高。"
+        "note_zh": "最自然直接的入口词，不刻意拔高。",
+        "tip_en": "The most natural, direct entry word without sounding stiff."
       },
       {
         "id": "analytical",
@@ -165,7 +166,8 @@
         },
         "reply_en": "Before voting, let's weigh the privacy risks against the convenience.",
         "reply_zh": "投票前，我们先权衡一下隐私风险和便利性。",
-        "note_zh": "把情绪降温，体现决策前的审慎感。"
+        "note_zh": "把情绪降温，体现决策前的审慎感。",
+        "tip_en": "Cools down emotion to show careful deliberation."
       },
       {
         "id": "negotiation",
@@ -180,7 +182,8 @@
         },
         "reply_en": "Neither side got everything, so we agreed to compromise on the timeline.",
         "reply_zh": "双方都没法全拿，于是我们同意在时间线上各自退让折中。",
-        "note_zh": "在非原则细节上各退一步，体现合作诚意。"
+        "note_zh": "在非原则细节上各退一步，体现合作诚意。",
+        "tip_en": "Shows collaborative goodwill by meeting halfway on details."
       },
       {
         "id": "resolute",
@@ -195,7 +198,8 @@
         },
         "reply_en": "Starting today, we commit to open standards across every release.",
         "reply_zh": "从今天起，我们承诺在每次发布中都坚守开放标准。",
-        "note_zh": "锁死立场、公开担责，力度远强于普通 choose。"
+        "note_zh": "锁死立场、公开担责，力度远强于普通 choose。",
+        "tip_en": "Locks in a public stance — much stronger than plain 'choose'."
       }
     ],
     "base_intent_zh": "核心意图：在多个选项间亮明你的取舍方式与决心程度",

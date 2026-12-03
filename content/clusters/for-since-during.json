@@ -137,7 +137,8 @@
             "tag": "接时间段",
             "clause_b_en": "for nearly four years.",
             "clause_b_zh": "将近四年了。",
-            "insight_zh": "看到 four years 这类长度，直接锁定 for。"
+            "insight_zh": "看到 four years 这类长度，直接锁定 for。",
+            "insight_en": "A duration like 'four years' locks directly onto 'for'."
           },
           {
             "word": "since",
@@ -145,7 +146,8 @@
             "tag": "接起点",
             "clause_b_en": "since the spring of 2022.",
             "clause_b_zh": "从 2022 年春天算起了。",
-            "insight_zh": "看到具体年份或季节起点，必须用 since。"
+            "insight_zh": "看到具体年份或季节起点，必须用 since。",
+            "insight_en": "A specific starting year or season requires 'since'."
           }
         ]
       },
@@ -161,7 +163,8 @@
             "tag": "接事件名词",
             "clause_b_en": "during tomorrow's morning sync.",
             "clause_b_zh": "就在明天早上的例会期间。",
-            "insight_zh": "during 后接名词事件，表示“就在那场会里办完”。"
+            "insight_zh": "during 后接名词事件，表示“就在那场会里办完”。",
+            "insight_en": "'during' takes a noun event to show when something happens."
           },
           {
             "word": "by",
@@ -169,7 +172,8 @@
             "tag": "硬截止线",
             "clause_b_en": "by the end of the day on Thursday.",
             "clause_b_zh": "不晚于周四下班前。",
-            "insight_zh": "by 划定最晚交卷红线，任何提前完成都算数。"
+            "insight_zh": "by 划定最晚交卷红线，任何提前完成都算数。",
+            "insight_en": "'by' sets the latest deadline — finishing earlier counts too."
           }
         ]
       }

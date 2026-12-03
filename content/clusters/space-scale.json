@@ -176,7 +176,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！大地或海面视野尽头的天际线就是 horizon。",
         "feedback_ok_en": "Yes! Where earth or sea meets the sky is the 'horizon'.",
-        "feedback_miss_zh": "再调调焦距：grain 是一粒沙，universe 是整个宇宙。"
+        "feedback_miss_zh": "再调调焦距：grain 是一粒沙，universe 是整个宇宙。",
+        "feedback_miss_en": "Adjust the zoom: a 'grain' is tiny and the 'universe' is everything."
       },
       {
         "scenario_zh": "场景 2：站在海边远眺，太阳缓缓落进水天相接的那条“地平线”——用哪个词？",

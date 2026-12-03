@@ -165,7 +165,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准命中！短小精悍的真实小故事就叫 anecdote。",
         "feedback_ok_en": "Spot on! A brief, real illustrative story is an 'anecdote'.",
-        "feedback_miss_zh": "再调调焦距：比完整宏大 story 更短小真实，专用于举例破冰。"
+        "feedback_miss_zh": "再调调焦距：比完整宏大 story 更短小真实，专用于举例破冰。",
+        "feedback_miss_en": "Adjust the zoom: shorter and real-life, ideal for a quick icebreaker."
       },
       {
         "scenario_zh": "场景 2：写产品文案时把“时间就是金钱”或“大海捞针”换成鲜活的“隐喻”打动读者。",

@@ -151,7 +151,8 @@
         },
         "reply_en": "To be honest, I prefer shorter daily sessions over weekend cramming.",
         "reply_zh": "老实说，比起周末突击猛学，我更喜欢每天短时间刷一点。",
-        "note_zh": "真诚说出个人真实偏好，拉近距离。"
+        "note_zh": "真诚说出个人真实偏好，拉近距离。",
+        "tip_en": "Shares an authentic personal preference and builds closeness."
       },
       {
         "id": "accept",
@@ -166,7 +167,8 @@
         },
         "reply_en": "You'd rather test it locally before pushing? Fair enough, take your time.",
         "reply_zh": "你想推送前先在本地测一遍？有道理，你慢慢来。",
-        "note_zh": "极好用的两词神句：既表达理解，又不显得敷衍。"
+        "note_zh": "极好用的两词神句：既表达理解，又不显得敷衍。",
+        "tip_en": "A versatile two-word reply showing understanding without fake praise."
       },
       {
         "id": "reflect",
@@ -181,7 +183,8 @@
         },
         "reply_en": "In hindsight, adding audio quizzes early would have made learning twice as fun.",
         "reply_zh": "事后回头看，早点加上听音小测会让学习有趣一倍。",
-        "note_zh": "复盘总结时的黄金开场，自带成熟自省感。"
+        "note_zh": "复盘总结时的黄金开场，自带成熟自省感。",
+        "tip_en": "A mature, reflective opener for post-mortems and lessons learned."
       },
       {
         "id": "weigh",
@@ -196,7 +199,8 @@
         },
         "reply_en": "Remote work gives deep focus; on the other hand, hallway chats spark surprises.",
         "reply_zh": "远程办公能让人深度专注；另一方面，走廊闲聊往往能擦出意外火花。",
-        "note_zh": "展示正反双重视角，让发言显得沉稳客观。"
+        "note_zh": "展示正反双重视角，让发言显得沉稳客观。",
+        "tip_en": "Shows balanced, two-sided thinking so your point sounds steady."
       }
     ],
     "base_intent_zh": "核心意图：在亮明真实观点前先铺好坦诚、公平或复盘的垫脚石",

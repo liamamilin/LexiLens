@@ -169,7 +169,8 @@
             "tag": "具名出处",
             "clause_b_en": "according to a public filing released today.",
             "clause_b_zh": "根据今天公开的一份监管文件。",
-            "insight_zh": "有明确可查出处时，用 according to 最稳妥。"
+            "insight_zh": "有明确可查出处时，用 according to 最稳妥。",
+            "insight_en": "When citing a verifiable source, 'according to' is safest."
           },
           {
             "word": "reportedly",
@@ -177,7 +178,8 @@
             "tag": "留有余地",
             "clause_b_en": "and it is reportedly launching before autumn.",
             "clause_b_zh": "据传将在秋季前发布。",
-            "insight_zh": "媒体常用安全词：表示消息来自传闻，尚未获官方证实。"
+            "insight_zh": "媒体常用安全词：表示消息来自传闻，尚未获官方证实。",
+            "insight_en": "'reportedly' signals a claim is unconfirmed by official sources."
           },
           {
             "word": "off the record",
@@ -185,7 +187,8 @@
             "tag": "新闻行规",
             "clause_b_en": "an engineer confirmed off the record.",
             "clause_b_zh": "一位工程师在非公开谈话中证实了这一点。",
-            "insight_zh": "新闻界铁律：off the record 意味着不能把名字写进报道。"
+            "insight_zh": "新闻界铁律：off the record 意味着不能把名字写进报道。",
+            "insight_en": "Journalism rule: 'off the record' means the source cannot be named."
           }
         ]
       }

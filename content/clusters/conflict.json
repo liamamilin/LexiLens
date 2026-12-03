@@ -166,7 +166,8 @@
         "target_level": 0,
         "feedback_ok_zh": "太高明了！用 friction 既点出了卡顿，又完全不带火药味。",
         "feedback_ok_en": "Smart! 'Friction' names workflow bumps without raising heat.",
-        "feedback_miss_zh": "往最轻的那一档拉：找来自物理“摩擦力”的那个词。"
+        "feedback_miss_zh": "往最轻的那一档拉：找来自物理“摩擦力”的那个词。",
+        "feedback_miss_en": "Slide to the lightest notch: look for the word borrowed from physical rubbing."
       },
       {
         "scenario_zh": "场景 2：两位曾经很好的伙伴因为一场严重误会，关系出现了难以弥合的“深层裂痕”。",

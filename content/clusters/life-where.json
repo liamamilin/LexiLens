@@ -168,7 +168,8 @@
             "tag": "自然状态",
             "clause_b_en": "and avoids all human settlements.",
             "clause_b_zh": "完全野生，避开所有人类定居点。",
-            "insight_zh": "wild 是中性词，指未经驯化的自然状态。"
+            "insight_zh": "wild 是中性词，指未经驯化的自然状态。",
+            "insight_en": "'wild' is neutral, describing untamed nature."
           },
           {
             "word": "endangered",
@@ -176,7 +177,8 @@
             "tag": "存亡边缘",
             "clause_b_en": "with fewer than three hundred pairs remaining.",
             "clause_b_zh": "处于濒危状态，仅剩不足三百对。",
-            "insight_zh": "数量锐减、面临灭绝风险用 endangered。"
+            "insight_zh": "数量锐减、面临灭绝风险用 endangered。",
+            "insight_en": "Shrinking populations at risk of disappearing are 'endangered'."
           },
           {
             "word": "extinct",
@@ -184,7 +186,8 @@
             "tag": "彻底消失",
             "clause_b_en": "— without new reserves, it could go extinct within decades.",
             "clause_b_zh": "——如果不建新保护区，几十年内它可能彻底灭绝。",
-            "insight_zh": "extinct 意味着地球上再无一只存活个体。"
+            "insight_zh": "extinct 意味着地球上再无一只存活个体。",
+            "insight_en": "'extinct' means not a single living individual remains on Earth."
           }
         ]
       }

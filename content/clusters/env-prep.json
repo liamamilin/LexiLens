@@ -168,7 +168,8 @@
             "tag": "隔离保护",
             "clause_b_en": "reaching the coral reef.",
             "clause_b_zh": "免于流入珊瑚礁区。",
-            "insight_zh": "keep / protect A from B 是环保句型铁骨架。"
+            "insight_zh": "keep / protect A from B 是环保句型铁骨架。",
+            "insight_en": "'keep / protect A from B' is an essential environmental frame."
           },
           {
             "word": "into",
@@ -176,7 +177,8 @@
             "tag": "流向进入",
             "clause_b_en": "— previously it drained straight into the bay.",
             "clause_b_zh": "——以前它可是直接排进海湾里的。",
-            "insight_zh": "污染物进入水体或土壤，用 into。"
+            "insight_zh": "污染物进入水体或土壤，用 into。",
+            "insight_en": "Runoff or pollutants entering water or soil take 'into'."
           },
           {
             "word": "on",
@@ -184,7 +186,8 @@
             "tag": "作用对象",
             "clause_b_en": "and cut its impact on marine habitats.",
             "clause_b_zh": "并大幅降低对海洋栖息地的影响。",
-            "insight_zh": "impact / effect 后面固定搭配 on。"
+            "insight_zh": "impact / effect 后面固定搭配 on。",
+            "insight_en": "'impact' and 'effect' consistently pair with 'on'."
           }
         ]
       }

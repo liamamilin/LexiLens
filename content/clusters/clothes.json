@@ -184,7 +184,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！夸一整身搭配就说 Love your outfit!，绝不说 Love your clothes（那样像夸布料）。",
         "feedback_ok_en": "Spot on! Complimenting a coordinated look always uses 'outfit'.",
-        "feedback_miss_zh": "再调调焦距：找专门指“上下搭配成一套的造型”的词。"
+        "feedback_miss_zh": "再调调焦距：找专门指“上下搭配成一套的造型”的词。",
+        "feedback_miss_en": "Adjust the zoom: look for the word meaning a coordinated top-and-bottom look."
       },
       {
         "scenario_zh": "场景 2：冬天要去零下二十度的北海道看雪，你需要一件防风带毛领的“极寒派克大衣”。",

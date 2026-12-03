@@ -176,7 +176,8 @@
         "target_level": 1,
         "feedback_ok_zh": "很准！快速搭建可验证模型就是 prototype。",
         "feedback_ok_en": "Right! 'Prototype' means building a fast, testable version.",
-        "feedback_miss_zh": "看准阶段：deploy 是正式部署上线，这里还在验证想法。"
+        "feedback_miss_zh": "看准阶段：deploy 是正式部署上线，这里还在验证想法。",
+        "feedback_miss_en": "Check the stage: 'deploy' is shipping live; here we are still testing an early idea."
       },
       {
         "scenario_zh": "场景 2：代码全部测试通过，今晚八点正式“部署上线”到生产环境给真实用户使用——用哪个词？",

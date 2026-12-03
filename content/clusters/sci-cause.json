@@ -168,7 +168,8 @@
             "tag": "仅相关性",
             "clause_b_en": "correlates with lower stress scores, though other habits matter too.",
             "clause_b_zh": "与更低的压力评分相关，但其他习惯也有影响。",
-            "insight_zh": "还没证明直接因果前，科学家绝不乱说 cause，只说 correlate with。"
+            "insight_zh": "还没证明直接因果前，科学家绝不乱说 cause，只说 correlate with。",
+            "insight_en": "Before proving causation, scientists say 'correlate with', never 'cause'."
           },
           {
             "word": "lead to",
@@ -176,7 +177,8 @@
             "tag": "顺理成章",
             "clause_b_en": "leads to sharper daytime focus in controlled trials.",
             "clause_b_zh": "在对照试验中会带来更敏锐的日间专注力。",
-            "insight_zh": "比 cause 更柔和，强调一步步导向某种结果。"
+            "insight_zh": "比 cause 更柔和，强调一步步导向某种结果。",
+            "insight_en": "Softer than 'cause', tracing a step-by-step path to an outcome."
           },
           {
             "word": "rule out",
@@ -184,7 +186,8 @@
             "tag": "证伪排除",
             "clause_b_en": "helped researchers rule out caffeine as the sole factor.",
             "clause_b_zh": "帮助研究者排除了咖啡因作为唯一因素的可能。",
-            "insight_zh": "科研排除法最核心的短语就是 rule out。"
+            "insight_zh": "科研排除法最核心的短语就是 rule out。",
+            "insight_en": "'rule out' is the core scientific phrase for eliminating a factor."
           }
         ]
       }

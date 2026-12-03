@@ -1,0 +1,181 @@
+{
+  "id": "spelling-homophones",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "language",
+    "work",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "it's vs its",
+    "phonetic": "/ɪts/ vs /ɪts/",
+    "zh": "同音拼写大坑（大词 · 读音相同写错最致命）",
+    "en_gloss": "Separates look-alike and sound-alike pairs (it's/its, lose/loose, weather/whether, your/you're) that spellcheckers often miss.",
+    "zh_gloss": "读音一模一样（或极像）、连拼写检查软件都抓不出来的四大高频笔误：it's/its、lose/loose、weather/whether、your/you're，在英文邮件和考试作文里一出现就特别显眼。",
+    "example": {
+      "en": "It's clear the company has lost its edge because of loose quality control.",
+      "zh": "很明显，这家公司因为品控松散而失去了优势。"
+    }
+  },
+  "micros": [
+    {
+      "word": "it's vs its",
+      "phonetic": "/ɪts/",
+      "level": 1,
+      "zh": "它是（it is）vs 它的（物主代词）",
+      "tag": "有撇号=缩写 · 无撇号=所属",
+      "en_gloss": "'it's' is always short for 'it is' or 'it has'; 'its' (no apostrophe) means belonging to it — just like 'his' and 'hers'.",
+      "zh_gloss": "记住一条铁律：it's 永远只能展开成 it is 或 it has；表示“它的”就像 his / hers 一样，绝对不加撇号！",
+      "collocations": [
+        "it's worth noting",
+        "its own pace",
+        "it's been a while"
+      ],
+      "when_to_use": "写邮件前把 it's 默念替换成 it is，念不通就立刻删掉撇号改 its。",
+      "when_awkward": "写出 The dog wagged it's tail（展开成 it is tail 就荒唐了）。",
+      "example": {
+        "en": "It's amazing how a tiny seed finds its way through concrete.",
+        "zh": "一颗小种子居然能从水泥缝里钻出来，真是神奇。"
+      }
+    },
+    {
+      "word": "lose vs loose",
+      "phonetic": "/luːz/ vs /luːs/",
+      "level": 1,
+      "zh": "丢失/输掉（动词）vs 松散的（形容词）",
+      "tag": "单 o 动词 /z/ · 双 o 松垮 /s/",
+      "en_gloss": "'lose' (one 'o', /z/) is a verb meaning misplace or fail to win; 'loose' (two 'o's, /s/) is an adjective meaning not tight.",
+      "zh_gloss": "单 o 的 lose 是动词“丢了/输了”（发音带浊音 /z/）；双 o 的 loose 像一条松垮的裤腰带，是形容词“松的”（清音 /s/）。",
+      "collocations": [
+        "lose track of",
+        "nothing to lose",
+        "loose translation"
+      ],
+      "when_to_use": "减肥、丢钥匙、输比赛用 lose；衣服太松、螺丝松了、口风不严用 loose。",
+      "when_awkward": "把“我不想丢掉这份工作”写成 I don't want to loose my job（全英文最常见错字之一）。",
+      "example": {
+        "en": "Tie those loose shoelaces before you lose your balance.",
+        "zh": "把那根松掉的鞋带系好，别一会儿失去平衡摔了。"
+      }
+    },
+    {
+      "word": "weather vs whether",
+      "phonetic": "/ˈweðə(r)/",
+      "level": 2,
+      "zh": "天气（ea）vs 是否（wh）",
+      "tag": "wh 引导二选一 · ea 聊阴晴",
+      "en_gloss": "'weather' refers to rain, sun, and temperature; 'whether' introduces an alternative or yes/no choice (often with 'or not').",
+      "zh_gloss": "两词同音，但 wh 开头的 whether 跟 what / where / which 一样负责发问（“是否”）；带 ea 的 weather 才跟 heat / sea 一样聊天气。",
+      "collocations": [
+        "whether or not",
+        "under the weather",
+        "depends on whether"
+      ],
+      "when_to_use": "汇报不确定性（I'm not sure whether...）与天气预报（check the weather）。",
+      "when_awkward": "在正式邮件里写 Let me know weather you can join（拼错成天气）。",
+      "example": {
+        "en": "We'll decide whether to hike tomorrow depending on the weather.",
+        "zh": "明天是否去徒步，要看天气情况再定。"
+      }
+    },
+    {
+      "word": "your vs you're",
+      "phonetic": "/jɔː(r)/",
+      "level": 1,
+      "zh": "你的（所属）vs 你是（you are）",
+      "tag": "默念替换 you are 测试",
+      "en_gloss": "'your' shows possession ('your laptop'); 'you're' is strictly the contraction of 'you are'.",
+      "zh_gloss": "跟 it's/its 完全同款逻辑：能展开成 you are 的才写 you're；后面接名词表示“你的”一律用 your。",
+      "collocations": [
+        "your turn",
+        "you're welcome",
+        "you're right"
+      ],
+      "when_to_use": "日常发 Slack、回复谢谢（You're welcome）或写“你的方案”（your proposal）。",
+      "when_awkward": "把 Your welcome 或 You're idea 发进工作群。",
+      "example": {
+        "en": "You're going to love your new desk by the window.",
+        "zh": "你一定会喜欢你那张靠窗的新办公桌。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "word",
+      "work-email"
+    ],
+    "SD": [
+      "forecast",
+      "clothes"
+    ],
+    "FW": [
+      "affect-effect",
+      "beside-besides"
+    ],
+    "Others": [
+      "under-the-weather"
+    ],
+    "notes_zh": "所有撇号缩写（it's / you're）都能展开成 it is / you are；lose 单 o 是动词，loose 双 o 像松垮的裤腰带。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「同音拼写开关」，用“展开替换法”和“单双字母画面”一次消灭英文写作最扎眼的四大错别字。",
+    "prompt_en": "Flip between sound-alike pairs to catch spelling traps that automatic spellcheckers miss.",
+    "scenarios": [
+      {
+        "ru": "物主 vs 缩写 / 动词 vs 形容词",
+        "ru_zh": "its 与 it's · lose 与 loose",
+        "clause_a_en": "Reviewing a product prototype:",
+        "clause_a_zh": "评审一款产品原型时：",
+        "switches": [
+          {
+            "word": "it's vs its",
+            "zh_word": "it's（它是）+ its（它的）",
+            "tag": "撇号铁律",
+            "clause_b_en": "It's clear the hinge needs work because its grip feels weak.",
+            "clause_b_zh": "很明显铰链还得改，因为它的夹持力感觉偏弱。",
+            "insight_zh": "It's = It is；its grip 里的 its 表示“它的”，绝不加撇号。",
+            "insight_en": "'It's' expands to 'It is'; 'its' shows possession without an apostrophe."
+          },
+          {
+            "word": "lose vs loose",
+            "zh_word": "loose（松散）→ lose（失去）",
+            "tag": "单 o 动 / 双 o 松",
+            "clause_b_en": "If that screw stays loose, we'll lose waterproof sealing.",
+            "clause_b_zh": "如果那颗螺丝一直松着，我们就会失去防水密封性。",
+            "insight_zh": "loose（双 o）是形容词“松的”，lose（单 o）是动词“失去”。",
+            "insight_en": "'loose' (adj.) means not tight; 'lose' (verb) means fail to keep."
+          }
+        ]
+      },
+      {
+        "ru": "邮件与日程确认",
+        "ru_zh": "weather 与 whether · your 与 you're",
+        "clause_a_en": "Writing a quick email to a colleague:",
+        "clause_a_zh": "给同事发一封简短邮件：",
+        "switches": [
+          {
+            "word": "weather vs whether",
+            "zh_word": "whether（是否）+ weather（天气）",
+            "tag": "wh 发问 / ea 天气",
+            "clause_b_en": "Let me know whether the outdoor event works given Friday's weather.",
+            "clause_b_zh": "结合周五的天气情况，告诉我户外活动是否可行。",
+            "insight_zh": "wh 开头的 whether 表示“是否”，带 ea 的 weather 才是天气。",
+            "insight_en": "'whether' introduces a choice; 'weather' refers to climate conditions."
+          },
+          {
+            "word": "your vs you're",
+            "zh_word": "you're（你是）+ your（你的）",
+            "tag": "展开测试",
+            "clause_b_en": "You're free to adjust your slides right up until 2 p.m.",
+            "clause_b_zh": "下午两点之前，你都可以随时调整你的幻灯片。",
+            "insight_zh": "You're = You are；your slides 里的 your 表示“你的”。",
+            "insight_en": "'You're' = 'You are'; 'your' modifies the noun 'slides'."
+          }
+        ]
+      }
+    ]
+  }
+}

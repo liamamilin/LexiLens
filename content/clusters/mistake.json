@@ -168,7 +168,8 @@
         "target_level": 0,
         "feedback_ok_zh": "太准了！明明懂规则却不小心手滑或嘴瓢，就用 slip。",
         "feedback_ok_en": "Spot on! An accidental glitch when you know better is a 'slip'.",
-        "feedback_miss_zh": "往最轻的那一档拉：不是不懂，也不是深层误解，只是手滑。"
+        "feedback_miss_zh": "往最轻的那一档拉：不是不懂，也不是深层误解，只是手滑。",
+        "feedback_miss_en": "Slide to the lightest notch: not ignorance or misunderstanding, just a small slip."
       },
       {
         "scenario_zh": "场景 2：很多人一直以为“蝙蝠是瞎子”，其实这是个流传很广的“底层认知误解”。",

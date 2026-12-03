@@ -156,7 +156,8 @@
         "target_level": 0,
         "feedback_ok_zh": "满分！源头减量（reduce）永远排在 reuse 和 recycle 之前。",
         "feedback_ok_en": "Spot on! 'Reduce' is the top priority before reuse or recycle.",
-        "feedback_miss_zh": "往左拉到源头：compost 是堆肥，recycle 是垃圾产生后的打碎再造。"
+        "feedback_miss_zh": "往左拉到源头：compost 是堆肥，recycle 是垃圾产生后的打碎再造。",
+        "feedback_miss_en": "Slide left to the source: 'compost' breaks down organics; 'recycle' reprocesses waste."
       },
       {
         "scenario_zh": "场景 2：把咖啡渣、果皮和落叶放进后院箱子里发酵成黑土肥料——这种“有机堆肥”叫什么？",

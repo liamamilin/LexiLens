@@ -2,7 +2,11 @@
   "id": "raise-rise",
   "category": "SD",
   "ru": "cross-ru",
-  "related_rus": ["economy", "body", "climate"],
+  "related_rus": [
+    "economy",
+    "body",
+    "climate"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "raise / rise · lay / lie",
@@ -24,7 +28,11 @@
       "tag": "及物动词 · raised / raised",
       "en_gloss": "To lift, increase, collect, or bring up something (requires an object).",
       "zh_gloss": "后面必须接宾语：raise your hand（举手）、raise a question（提问题）、raise funds（筹款）、raise kids（养孩子）。",
-      "collocations": ["raise a question", "raise your hand", "raise funds"],
+      "collocations": [
+        "raise a question",
+        "raise your hand",
+        "raise funds"
+      ],
       "when_to_use": "主语主动把“某个对象”抬高、提起或养大。",
       "when_awkward": "写 The sun raises in the east（太阳自己升起没有宾语，必须用 rises！）。",
       "example": {
@@ -40,7 +48,11 @@
       "tag": "不及物 · rose / risen",
       "en_gloss": "To move upward or increase by itself (no object).",
       "zh_gloss": "后面绝不直接跟名词宾语：太阳升起、潮水上涨、气温攀升、面团发酵蓬起，全用 rise。",
-      "collocations": ["sun rises", "temperatures rise", "rise to the occasion"],
+      "collocations": [
+        "sun rises",
+        "temperatures rise",
+        "rise to the occasion"
+      ],
       "when_to_use": "自然升高、价格上涨、烟雾升腾、早晨起身。",
       "when_awkward": "写 Please rise your hand（不能接 your hand，必须用 raise！）。",
       "example": {
@@ -56,7 +68,11 @@
       "tag": "及物动词 · laid / laid",
       "en_gloss": "To place or set something down carefully (requires an object).",
       "zh_gloss": "记忆锚点：**lay = place（放下某物）**——lay the book on the table、lay the foundation（奠定基础）、hens lay eggs。",
-      "collocations": ["lay the foundation", "lay the table", "lay down rules"],
+      "collocations": [
+        "lay the foundation",
+        "lay the table",
+        "lay down rules"
+      ],
       "when_to_use": "把物件平放下来、铺地砖、为项目打基础。",
       "when_awkward": "说“我累了想躺一会儿”写成 I want to lay down（口语虽常误用，标准英语应是 lie down）。",
       "example": {
@@ -72,7 +88,11 @@
       "tag": "不及物 · lay / lain（撒谎是 lied）",
       "en_gloss": "To recline or rest flat on a surface (no object); past tense is 'lay'.",
       "zh_gloss": "最魔鬼的过去式：`lie`（躺）的过去式正好拼成 `lay`，过去分词是 `lain`；而“撒谎”的过去式是规则的 `lied`。",
-      "collocations": ["lie down", "lie ahead", "lie in ruins"],
+      "collocations": [
+        "lie down",
+        "lie ahead",
+        "lie in ruins"
+      ],
       "when_to_use": "人或猫躺下休息、村庄坐落于山谷、问题在于（the answer lies in）。",
       "when_awkward": "把“把钥匙放桌上”说成 Lie the keys on the table（必须用 Lay）。",
       "example": {
@@ -82,10 +102,20 @@
     }
   ],
   "links": {
-    "RU": ["price", "posture"],
-    "SD": ["increase", "borrow-lend"],
-    "FW": ["affect-effect"],
-    "Others": ["well"],
+    "RU": [
+      "price",
+      "posture"
+    ],
+    "SD": [
+      "increase",
+      "borrow-lend"
+    ],
+    "FW": [
+      "affect-effect"
+    ],
+    "Others": [
+      "well"
+    ],
     "notes_zh": "及物 vs 不及物口诀：手去抬/放带宾语（raise / lay）；自己升/躺不带宾语（rise / lie）。"
   },
   "toy": {
@@ -105,7 +135,8 @@
             "tag": "不及物 · rise",
             "clause_b_en": "wholesale bean prices rise across the board.",
             "clause_b_zh": "批发豆价就会全面上涨。",
-            "insight_zh": "prices 自己上升，后面没有宾语，用 rise。"
+            "insight_zh": "prices 自己上升，后面没有宾语，用 rise。",
+            "insight_en": "Prices go up on their own with no object — use 'rise'."
           },
           {
             "word": "raise",
@@ -113,7 +144,8 @@
             "tag": "及物 · raise + 宾语",
             "clause_b_en": "local cafés reluctantly raise their menu prices.",
             "clause_b_zh": "本地咖啡馆不得不勉强提高菜单价格。",
-            "insight_zh": "后面紧跟宾语 their menu prices，必须用 raise。"
+            "insight_zh": "后面紧跟宾语 their menu prices，必须用 raise。",
+            "insight_en": "Followed by the object 'their menu prices', so you must use 'raise'."
           }
         ]
       },
@@ -129,7 +161,8 @@
             "tag": "及物 · lay + 宾语",
             "clause_b_en": "lay her muddy boots by the doorway.",
             "clause_b_zh": "把沾满泥的登山靴轻轻放在门口。",
-            "insight_zh": "后面接了宾语 her muddy boots，用 lay。"
+            "insight_zh": "后面接了宾语 her muddy boots，用 lay。",
+            "insight_en": "Followed by the object 'her muddy boots', so use 'lay'."
           },
           {
             "word": "lie",
@@ -137,7 +170,8 @@
             "tag": "不及物 · lie down",
             "clause_b_en": "lie down on the cool wooden floor for ten minutes.",
             "clause_b_zh": "自己在凉爽的木地板上躺了十分钟。",
-            "insight_zh": "人自己躺下没有宾语，标准英语用 lie down。"
+            "insight_zh": "人自己躺下没有宾语，标准英语用 lie down。",
+            "insight_en": "A person reclining with no object takes 'lie down'."
           }
         ]
       }

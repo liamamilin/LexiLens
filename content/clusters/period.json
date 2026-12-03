@@ -170,7 +170,8 @@
         "target_level": 0,
         "feedback_ok_zh": "精准！项目推进里的分步环节就该用 phase。",
         "feedback_ok_en": "Spot on! 'Phase' is built for sequential project stages.",
-        "feedback_miss_zh": "尺度太大了，往最左端调到短期有序的“阶段”。"
+        "feedback_miss_zh": "尺度太大了，往最左端调到短期有序的“阶段”。",
+        "feedback_miss_en": "Scale is too wide — slide left to a short, structured phase."
       },
       {
         "scenario_zh": "场景 2：你想谈论“爵士乐盛行的那个黄金时代”或“智能手机开启的新时代”。",
@@ -178,7 +179,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！era 最适合指带鲜明文化或技术气质的“时代”。",
         "feedback_ok_en": "Spot on! 'Era' fits a distinct cultural or technological age.",
-        "feedback_miss_zh": "调到 2 档，找比 period 更有历史气质的“时代”。"
+        "feedback_miss_zh": "调到 2 档，找比 period 更有历史气质的“时代”。",
+        "feedback_miss_en": "Set to stop 2 for a word with a stronger historical feel ('era')."
       }
     ]
   }

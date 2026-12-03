@@ -2,7 +2,11 @@
   "id": "sensible-sensitive",
   "category": "FW",
   "ru": "psychology",
-  "related_rus": ["economy", "mind", "relationships"],
+  "related_rus": [
+    "economy",
+    "mind",
+    "relationships"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "sensible / sensitive",
@@ -24,7 +28,11 @@
       "tag": "有常识判断 · 绝不是“敏感”",
       "en_gloss": "Showing good common sense and practical judgment.",
       "zh_gloss": "夸一个决定稳妥、接地气、穿鞋舒服实用（sensible shoes），和“玻璃心/敏感”毫无关系！",
-      "collocations": ["sensible choice", "sensible shoes", "sensible budget"],
+      "collocations": [
+        "sensible choice",
+        "sensible shoes",
+        "sensible budget"
+      ],
       "when_to_use": "夸赞理性方案、实用建议、靠谱的消费决定。",
       "when_awkward": "想说“他最近对批评很敏感”，千万别说 He is sensible to criticism！",
       "example": {
@@ -40,7 +48,11 @@
       "tag": "对外界反应敏锐 · 一词三景",
       "en_gloss": "Easily affected physically or emotionally, deeply empathetic, or requiring privacy.",
       "zh_gloss": "既指敏感肌（sensitive skin）、情绪易受伤，也指体贴敏锐的洞察，还指需要保密的敏感数据（sensitive data）。",
-      "collocations": ["sensitive skin", "sensitive data", "culturally sensitive"],
+      "collocations": [
+        "sensitive skin",
+        "sensitive data",
+        "culturally sensitive"
+      ],
       "when_to_use": "护肤、情绪共情、隐私数据安全或高灵敏传感器。",
       "when_awkward": "夸一份预算表“很合理务实”，不能用 sensitive。",
       "example": {
@@ -56,7 +68,11 @@
       "tag": "宏观领域 · 不含“省钱”义",
       "en_gloss": "Relating to the economy, trade, finance, or money systems.",
       "zh_gloss": "只表示“和经济有关”：economic growth（经济增长）、economic policy（经济政策）。",
-      "collocations": ["economic growth", "economic policy", "economic crisis"],
+      "collocations": [
+        "economic growth",
+        "economic policy",
+        "economic crisis"
+      ],
       "when_to_use": "新闻、商业分析、讨论宏观经济形势。",
       "when_awkward": "夸一辆混动车“很省油划算”，别用 economic（要用 economical！）。",
       "example": {
@@ -72,7 +88,11 @@
       "tag": "精打细算 · 省油省电省字",
       "en_gloss": "Giving good value by using little money, fuel, time, or words.",
       "zh_gloss": "多了一个 -al，意思变成“省钱不浪费”：省油的小车、简洁不废话的文风（economical prose）都用它。",
-      "collocations": ["economical car", "economical with words", "more economical"],
+      "collocations": [
+        "economical car",
+        "economical with words",
+        "more economical"
+      ],
       "when_to_use": "夸家电省电、汽车省油、大包装更划算或文字精炼。",
       "when_awkward": "写“国家经济政策”时误写成 economical policy。",
       "example": {
@@ -82,10 +102,21 @@
     }
   ],
   "links": {
-    "RU": ["mood", "money"],
-    "SD": ["decide", "save"],
-    "FW": ["affect-effect", "historic-historical"],
-    "Others": ["well"],
+    "RU": [
+      "mood",
+      "money"
+    ],
+    "SD": [
+      "decide",
+      "save"
+    ],
+    "FW": [
+      "affect-effect",
+      "historic-historical"
+    ],
+    "Others": [
+      "well"
+    ],
     "notes_zh": "两对必背假朋友：sensible（务实明智）vs sensitive（敏感体贴）；economic（经济领域的）vs economical（省钱省油的）。"
   },
   "toy": {
@@ -105,7 +136,8 @@
             "tag": "讲道理有分寸",
             "clause_b_en": "sensible about what can actually ship before Friday.",
             "clause_b_zh": "理智务实，考虑周五前到底能上线什么。",
-            "insight_zh": "sensible 夸的是脑子清醒、接地气、有常识。"
+            "insight_zh": "sensible 夸的是脑子清醒、接地气、有常识。",
+            "insight_en": "'sensible' praises practical judgment and common sense."
           },
           {
             "word": "sensitive",
@@ -113,7 +145,8 @@
             "tag": "有同理心",
             "clause_b_en": "sensitive to how much effort the creator poured into it.",
             "clause_b_zh": "体贴敏锐，顾及创作者倾注的心血。",
-            "insight_zh": "sensitive to... 表示对他人感受或细节高度敏锐体察。"
+            "insight_zh": "sensitive to... 表示对他人感受或细节高度敏锐体察。",
+            "insight_en": "'sensitive to...' means attentive to others' feelings or subtle details."
           }
         ]
       },
@@ -129,7 +162,8 @@
             "tag": "精打细算",
             "clause_b_en": "economical hybrid cars that sip half the gas.",
             "clause_b_zh": "油耗减半、省钱划算的混动车。",
-            "insight_zh": "夸省钱、省油、省电，必须带 -al 用 economical！"
+            "insight_zh": "夸省钱、省油、省电，必须带 -al 用 economical！",
+            "insight_en": "Saving money, fuel, or energy requires '-al': 'economical'!"
           },
           {
             "word": "economic",
@@ -137,7 +171,8 @@
             "tag": "宏观领域",
             "clause_b_en": "safer budgets while watching every economic forecast.",
             "clause_b_zh": "更稳健的预算，同时紧盯各项经济预测。",
-            "insight_zh": "修饰新闻、增长、政策、预测等宏观领域用 economic。"
+            "insight_zh": "修饰新闻、增长、政策、预测等宏观领域用 economic。",
+            "insight_en": "News, growth, policy, and forecasts take 'economic'."
           }
         ]
       }

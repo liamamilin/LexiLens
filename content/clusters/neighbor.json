@@ -156,7 +156,8 @@
         "target_level": 2,
         "feedback_ok_zh": "准确！带公共权利与责任含义的公民/市民是 citizen。",
         "feedback_ok_en": "Exact! 'Citizen' carries civic rights and public responsibility.",
-        "feedback_miss_zh": "再调一格：neighbor 只是门对门的邻居。"
+        "feedback_miss_zh": "再调一格：neighbor 只是门对门的邻居。",
+        "feedback_miss_en": "One notch closer: 'neighbor' is just someone living next door."
       },
       {
         "scenario_zh": "场景 2：同一座城市的“常住居民”（无论住哪条街、不一定认识你），新闻里常怎么称呼？",

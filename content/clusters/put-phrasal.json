@@ -136,7 +136,8 @@
             "tag": "主动提案",
             "clause_b_en": "put forward a concrete three-step fix.",
             "clause_b_zh": "正式提出一套具体的三步修复方案。",
-            "insight_zh": "把想法推上议程讨论，用 put forward 专业干练。"
+            "insight_zh": "把想法推上议程讨论，用 put forward 专业干练。",
+            "insight_en": "'put forward' briskly proposes an idea for discussion."
           },
           {
             "word": "put up with",
@@ -144,7 +145,8 @@
             "tag": "拒绝将就",
             "clause_b_en": "stop putting up with the slow manual script.",
             "clause_b_zh": "不再继续忍受那个慢吞吞的手工脚本。",
-            "insight_zh": "put up with 精准表达对烦人事的咬牙忍耐。"
+            "insight_zh": "put up with 精准表达对烦人事的咬牙忍耐。",
+            "insight_en": "'put up with' expresses tolerating something annoying."
           },
           {
             "word": "put off",
@@ -152,7 +154,8 @@
             "tag": "告别拖延",
             "clause_b_en": "stop putting off the overdue security audit.",
             "clause_b_zh": "不再一再推迟那场早就该做的安全审计。",
-            "insight_zh": "推迟不想干的事，口语首选 put off。"
+            "insight_zh": "推迟不想干的事，口语首选 put off。",
+            "insight_en": "Postponing an unpleasant task is most naturally 'put off'."
           }
         ]
       },
@@ -168,7 +171,8 @@
             "tag": "整洁归位",
             "clause_b_en": "put away the groceries and clear the counter.",
             "clause_b_zh": "把买回来的菜收好归位并清空料理台。",
-            "insight_zh": "物归原处用 put away，别和 throw away（扔掉）搞混。"
+            "insight_zh": "物归原处用 put away，别和 throw away（扔掉）搞混。",
+            "insight_en": "Storing things back in their place is 'put away' (don't confuse with 'throw away')."
           },
           {
             "word": "put off",
@@ -176,7 +180,8 @@
             "tag": "暂缓处理",
             "clause_b_en": "put off answering non-urgent emails until Monday.",
             "clause_b_zh": "把不紧急的邮件推迟到周一再回。",
-            "insight_zh": "有时主动把非紧急琐事 put off 反而是好习惯。"
+            "insight_zh": "有时主动把非紧急琐事 put off 反而是好习惯。",
+            "insight_en": "Intentionally deferring low-priority tasks can be smart ('put off')."
           }
         ]
       }

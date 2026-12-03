@@ -113,16 +113,16 @@
       "id": "traps-daily",
       "icon": "⚠️",
       "accent": "#dc2626",
-      "badge_zh": "避坑进阶 · 13 关必刷",
-      "badge_en": "Traps & Daily Fluency · 13 Clusters",
+      "badge_zh": "避坑进阶 · 14 关必刷",
+      "badge_en": "Traps & Daily Fluency · 14 Clusters",
       "title_zh": "易混双胞胎避坑与生活表达进阶",
       "title_en": "Confusable Traps & Everyday Fluency",
-      "desc_zh": "一网打尽中国学习者最容易写反说错的 8 组易混双胞胎（affect/effect、borrow/lend、raise/rise、sensible/sensitive、historic/historical、beside/besides、few/little、make/do），再补齐性格、美食口感、日常售后与职场邮件 4 大刚需场景。",
-      "desc_en": "Fix 8 classic confusable traps (affect/effect, borrow/lend, raise/rise, sensible/sensitive, historic/historical, beside/besides, few/little, make/do) plus personality, food texture, errands, and work email.",
+      "desc_zh": "一网打尽中国学习者最容易写反说错的 10 组易混与同音拼写坑（affect/effect、borrow/lend、raise/rise、sensible/sensitive、historic/historical、beside/besides、few/little、make/do、it's/its & lose/loose），再补齐性格、美食口感、日常售后与职场邮件 4 大刚需场景。",
+      "desc_en": "Fix 10 classic confusable and homophone traps (affect/effect, borrow/lend, raise/rise, sensible/sensitive, historic/historical, beside/besides, few/little, make/do, it's/its & lose/loose) plus personality, food texture, errands, and work email.",
       "sections": [
         {
-          "title_zh": "1. 九大经典易混与假朋友避坑开关",
-          "title_en": "1. Nine Classic Confusable & False-Friend Traps",
+          "title_zh": "1. 十大经典易混与同音拼写避坑开关",
+          "title_en": "1. Ten Classic Confusable, False-Friend & Spelling Traps",
           "desc_zh": "同一句话拨动开关，彻底分清词性、方向与一字之差。",
           "desc_en": "Flip real sentences to separate look-alike pairs once and for all.",
           "cluster_ids": [
@@ -134,7 +134,8 @@
             "beside-besides",
             "few-little",
             "make-do",
-            "false-friends"
+            "false-friends",
+            "spelling-homophones"
           ]
         },
         {
@@ -361,7 +362,10 @@
             "used-to",
             "a-an-the",
             "myself-each-other",
-            "comparatives"
+            "comparatives",
+            "causative-passive",
+            "quantifiers-distributives",
+            "wish-regret"
           ]
         }
       ]

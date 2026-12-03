@@ -2,7 +2,11 @@
   "id": "beside-besides",
   "category": "FW",
   "ru": "cross-ru",
-  "related_rus": ["language", "matter-space", "climate"],
+  "related_rus": [
+    "language",
+    "matter-space",
+    "climate"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "beside / besides · shade / shadow",
@@ -24,7 +28,11 @@
       "tag": "物理挨着 · = next to",
       "en_gloss": "Physically next to or at the side of someone or something.",
       "zh_gloss": "记法：少一个 s，就是空间上“紧挨在身边”（sit beside the window），另有习语 beside the point（离题了）。",
-      "collocations": ["sit beside", "beside the point", "right beside"],
+      "collocations": [
+        "sit beside",
+        "beside the point",
+        "right beside"
+      ],
       "when_to_use": "描述座位、河流、床头柜紧挨在旁边，或指出讨论跑题了。",
       "when_awkward": "在句首说“此外，我还有个建议”时写成 Beside, I have an idea（必须加 s！）。",
       "example": {
@@ -40,7 +48,11 @@
       "tag": "多一个 s = 再加一条理由",
       "en_gloss": "In addition to, apart from, or moreover.",
       "zh_gloss": "多出的那个 s 就像“顺带再加一条”：既可当介词（Besides English, she speaks Japanese），也可放句首补充理由（Besides, it's free）。",
-      "collocations": ["besides that", "besides, it's...", "who besides"],
+      "collocations": [
+        "besides that",
+        "besides, it's...",
+        "who besides"
+      ],
       "when_to_use": "补充额外理由、列举“除了 A 之外还有 B”。",
       "when_awkward": "说“把杯子放书旁边”写成 Put the cup besides the book（空间旁边不能加 s！）。",
       "example": {
@@ -56,7 +68,11 @@
       "tag": "避开烈日 · 带来凉意",
       "en_gloss": "A cool, sheltered area blocked from direct sunlight — or a subtle tint of color.",
       "zh_gloss": "夏天找树荫乘凉叫 sit in the shade（绝不说 sit in the shadow！）；也指颜色深浅（shades of blue）。",
-      "collocations": ["in the shade", "shades of blue", "throw shade"],
+      "collocations": [
+        "in the shade",
+        "shades of blue",
+        "throw shade"
+      ],
       "when_to_use": "夏日避暑乘凉、挑口红或油漆色号、形容微妙层次。",
       "when_awkward": "指路灯下投在墙上的人形黑影，用 shadow 而不是 shade。",
       "example": {
@@ -72,7 +88,11 @@
       "tag": "具体剪影 · 形影不离",
       "en_gloss": "A distinct dark shape cast by an object blocking light — or a lingering gloom.",
       "zh_gloss": "有清晰形状边界的“影子”：傍晚拉长的人影（long shadows）、活在某人的阴影下（in someone's shadow）。",
-      "collocations": ["cast a shadow", "long shadows", "beyond a shadow of a doubt"],
+      "collocations": [
+        "cast a shadow",
+        "long shadows",
+        "beyond a shadow of a doubt"
+      ],
       "when_to_use": "夕阳人影、摄影光影、心理或声誉阴影。",
       "when_awkward": "大热天说“咱们去树影子里乘凉”说成 sit in the shadow（听起来像躲在阴森阴影里，应说 in the shade！）。",
       "example": {
@@ -82,10 +102,21 @@
     }
   ],
   "links": {
-    "RU": ["light", "tree"],
-    "SD": ["shine", "raise-rise"],
-    "FW": ["but", "affect-effect"],
-    "Others": ["well"],
+    "RU": [
+      "light",
+      "tree"
+    ],
+    "SD": [
+      "shine",
+      "raise-rise"
+    ],
+    "FW": [
+      "but",
+      "affect-effect"
+    ],
+    "Others": [
+      "well"
+    ],
     "notes_zh": "一字之差：beside（空间在旁）vs besides（逻辑再加一条）；shade（乘凉树荫）vs shadow（轮廓影子）。"
   },
   "toy": {
@@ -105,7 +136,8 @@
             "tag": "少一个 s",
             "clause_b_en": "my favorite potted fern sits right beside the monitor.",
             "clause_b_zh": "我最爱的盆栽蕨类就摆在显示器旁边。",
-            "insight_zh": "物理位置挨着，一定不加 s 用 beside。"
+            "insight_zh": "物理位置挨着，一定不加 s 用 beside。",
+            "insight_en": "Physical next-to position takes 'beside' (no 's')."
           },
           {
             "word": "besides",
@@ -113,7 +145,8 @@
             "tag": "多一个 s",
             "clause_b_en": "besides, the morning light keeps me awake without extra coffee.",
             "clause_b_zh": "再说，早晨的自然光不用多喝咖啡就能让我清醒。",
-            "insight_zh": "顺势补一条加分理由，必须加 s 用 besides。"
+            "insight_zh": "顺势补一条加分理由，必须加 s 用 besides。",
+            "insight_en": "Adding an extra supporting reason requires 'besides' (with 's')."
           }
         ]
       },
@@ -129,7 +162,8 @@
             "tag": "避晒清凉",
             "clause_b_en": "families were still reading peacefully in the shade of the maples.",
             "clause_b_zh": "一家家游人仍在枫树凉爽的树荫下悠闲看书。",
-            "insight_zh": "躲太阳乘凉固定用 in the shade。"
+            "insight_zh": "躲太阳乘凉固定用 in the shade。",
+            "insight_en": "Cooling off out of the sun always uses 'in the shade'."
           },
           {
             "word": "shadow",
@@ -137,7 +171,8 @@
             "tag": "具体剪影",
             "clause_b_en": "the tall pines cast long golden-hour shadows across the lawn.",
             "clause_b_zh": "高大的松树在草坪上投下了长长的金色时刻影子。",
-            "insight_zh": "强调光线投射出的具体轮廓形状，用 shadow。"
+            "insight_zh": "强调光线投射出的具体轮廓形状，用 shadow。",
+            "insight_en": "When highlighting a distinct outline cast by light, use 'shadow'."
           }
         ]
       }

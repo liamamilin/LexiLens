@@ -156,7 +156,8 @@
         "target_level": 2,
         "feedback_ok_zh": "地道！上下班拼车顺风在英文里就是 carpool。",
         "feedback_ok_en": "Spot on! Sharing the daily drive with coworkers is 'carpool'.",
-        "feedback_miss_zh": "再调一格：commute 泛指通勤，没体现“多人拼车”。"
+        "feedback_miss_zh": "再调一格：commute 泛指通勤，没体现“多人拼车”。",
+        "feedback_miss_en": "One step sharper: 'commute' is general and misses sharing a ride."
       },
       {
         "scenario_zh": "场景 2：从郊区进城上班要先坐城铁再换两趟地铁，这个“中途换乘”动作英文怎么说？",

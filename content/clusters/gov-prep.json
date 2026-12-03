@@ -168,7 +168,8 @@
             "tag": "法条管辖",
             "clause_b_en": "the newly revised fair-competition act.",
             "clause_b_zh": "依据新修订的公平竞争法案。",
-            "insight_zh": "under the law / under the policy 是法律英语标配。"
+            "insight_zh": "under the law / under the policy 是法律英语标配。",
+            "insight_en": "'under the law / under the policy' is standard legal phrasing."
           },
           {
             "word": "against",
@@ -176,7 +177,8 @@
             "tag": "抵御对象",
             "clause_b_en": "sudden rent hikes during lease terms.",
             "clause_b_zh": "免于在租期内遭遇突然涨租。",
-            "insight_zh": "protect against 明确指出防范的风险对象。"
+            "insight_zh": "protect against 明确指出防范的风险对象。",
+            "insight_en": "'protect against' pinpoints the specific risk being guarded against."
           },
           {
             "word": "by",
@@ -184,7 +186,8 @@
             "tag": "执行主体",
             "clause_b_en": "an independent municipal review board.",
             "clause_b_zh": "由独立的市政审查委员会负责落实。",
-            "insight_zh": "被动语态中引出执行主体，用 by。"
+            "insight_zh": "被动语态中引出执行主体，用 by。",
+            "insight_en": "Passive voice introduces the responsible actor with 'by'."
           }
         ]
       }

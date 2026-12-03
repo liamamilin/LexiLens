@@ -136,7 +136,8 @@
             "tag": "持续未完",
             "clause_b_en": "We are still tweaking the mobile header.",
             "clause_b_zh": "我们还在微调手机端顶栏。",
-            "insight_zh": "强调动作从之前一直延续到现在。"
+            "insight_zh": "强调动作从之前一直延续到现在。",
+            "insight_en": "Shows an action continuing from earlier into now."
           },
           {
             "word": "already",
@@ -144,7 +145,8 @@
             "tag": "早于预期",
             "clause_b_en": "The design team has already signed off on it.",
             "clause_b_zh": "设计团队已经签字通过了。",
-            "insight_zh": "给对方吃定心丸，表示进度比预期还快。"
+            "insight_zh": "给对方吃定心丸，表示进度比预期还快。",
+            "insight_en": "Reassures the listener that progress is ahead of schedule."
           }
         ]
       },
@@ -160,7 +162,8 @@
             "tag": "预期等待",
             "clause_b_en": "They haven't opened for dinner yet.",
             "clause_b_zh": "他们晚市还没开始营业呢。",
-            "insight_zh": "否定句尾用 yet，暗示一会儿就会开。"
+            "insight_zh": "否定句尾用 yet，暗示一会儿就会开。",
+            "insight_en": "At the end of a negative sentence, 'yet' implies it will happen soon."
           },
           {
             "word": "no longer",
@@ -168,7 +171,8 @@
             "tag": "状态终止",
             "clause_b_en": "They no longer serve the spicy miso broth.",
             "clause_b_zh": "他们现在不再供应辣味味噌汤底了。",
-            "insight_zh": "过去有、现在彻底取消，用 no longer 最利落。"
+            "insight_zh": "过去有、现在彻底取消，用 no longer 最利落。",
+            "insight_en": "Crisply states something used to exist and has completely stopped."
           }
         ]
       }

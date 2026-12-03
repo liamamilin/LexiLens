@@ -176,7 +176,8 @@
         "target_level": 1,
         "feedback_ok_zh": "精准！对既有草案或条文进行修订打补丁叫 amend。",
         "feedback_ok_en": "Right! Revising clauses in a bill or charter is to 'amend'.",
-        "feedback_miss_zh": "看清阶段：draft 是从零起草，enact 是已经正式颁布生效。"
+        "feedback_miss_zh": "看清阶段：draft 是从零起草，enact 是已经正式颁布生效。",
+        "feedback_miss_en": "Check the stage: 'draft' is writing from scratch; 'enact' means already signed into law."
       },
       {
         "scenario_zh": "场景 2：法案已经表决通过，总统签字后于下月一日“正式颁布施行”——用哪个词？",

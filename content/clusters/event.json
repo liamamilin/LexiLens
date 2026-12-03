@@ -176,7 +176,8 @@
         "target_level": 2,
         "feedback_ok_zh": "没错！标记正向跨越的重要节点就是 milestone。",
         "feedback_ok_en": "Exact! A major turning point worth marking is a 'milestone'.",
-        "feedback_miss_zh": "再选一次：incident 多指意外插曲或小事故。"
+        "feedback_miss_zh": "再选一次：incident 多指意外插曲或小事故。",
+        "feedback_miss_en": "Try again: 'incident' usually refers to an unexpected mishap or minor accident."
       },
       {
         "scenario_zh": "场景 2：工业时代或互联网彻底改写了人类工作与生活规则——这种“彻底革命”用哪个词？",

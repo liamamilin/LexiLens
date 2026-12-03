@@ -2,7 +2,10 @@
   "id": "borrow-lend",
   "category": "SD",
   "ru": "economy",
-  "related_rus": ["relationships", "daily-life"],
+  "related_rus": [
+    "relationships",
+    "daily-life"
+  ],
   "status": "evergreen",
   "macro": {
     "word": "borrow / lend",
@@ -24,7 +27,11 @@
       "tag": "方向向内 · borrow from",
       "en_gloss": "To take and use something that belongs to someone else, intending to return it.",
       "zh_gloss": "箭头指向自己：Can I borrow your pen?（千万别说 Can you borrow me your pen!）",
-      "collocations": ["borrow from", "borrow a book", "borrowed time"],
+      "collocations": [
+        "borrow from",
+        "borrow a book",
+        "borrowed time"
+      ],
       "when_to_use": "向朋友借书、借伞、向银行贷款。",
       "when_awkward": "把“你能借给我十块钱吗”说成 Can you borrow me ten dollars（大错，应用 lend me）。",
       "example": {
@@ -40,7 +47,11 @@
       "tag": "方向向外 · lend to（过去式 lent）",
       "en_gloss": "To give someone temporary use of something you own.",
       "zh_gloss": "箭头指向别人：lend someone a hand（搭把手帮忙）、lend me your notes（把笔记借给我）。",
-      "collocations": ["lend a hand", "lend money to", "lend support"],
+      "collocations": [
+        "lend a hand",
+        "lend money to",
+        "lend support"
+      ],
       "when_to_use": "把伞借给同事、请别人借你充电宝（Could you lend me...）。",
       "when_awkward": "说“我从图书馆借了三本书”用 I lent three books（那是你借给图书馆了！）。",
       "example": {
@@ -56,7 +67,11 @@
       "tag": "付钱使用 · 租房租车",
       "en_gloss": "To pay regularly for the temporary use of an apartment, car, or gear.",
       "zh_gloss": "只要涉及付租金（租房、租车、租滑雪板），就用 rent，不用免费人情味的 borrow。",
-      "collocations": ["rent an apartment", "rent a car", "for rent"],
+      "collocations": [
+        "rent an apartment",
+        "rent a car",
+        "for rent"
+      ],
       "when_to_use": "旅行租车、租公寓、租借摄影器材。",
       "when_awkward": "管免费向室友借把剪刀叫 rent scissors。",
       "example": {
@@ -72,7 +87,11 @@
       "tag": "未结清的账 · 人情高频",
       "en_gloss": "To be obligated to pay back money, gratitude, or a favor.",
       "zh_gloss": "不只指欠钱，母语者最常用来表达“我欠你一个人情（I owe you one）”或“归功于（owe it to）”。",
-      "collocations": ["owe you one", "owe an apology", "owe it to"],
+      "collocations": [
+        "owe you one",
+        "owe an apology",
+        "owe it to"
+      ],
       "when_to_use": "朋友救场后致谢、结清账单、欠人一个道歉。",
       "when_awkward": "单纯描述“我刚借了一本书还没开始看”，用 borrowed 而不是 owed。",
       "example": {
@@ -82,10 +101,22 @@
     }
   ],
   "links": {
-    "RU": ["money", "price", "friend"],
-    "SD": ["buy", "save", "apologize"],
-    "FW": ["econ-prep"],
-    "Others": ["on-the-house"],
+    "RU": [
+      "money",
+      "price",
+      "friend"
+    ],
+    "SD": [
+      "buy",
+      "save",
+      "apologize"
+    ],
+    "FW": [
+      "econ-prep"
+    ],
+    "Others": [
+      "on-the-house"
+    ],
     "notes_zh": "方向铁律：borrow 是拿进来（from），lend 是递出去（to）；要付钱叫 rent；还没还清的人情或钱叫 owe。"
   },
   "toy": {
@@ -105,7 +136,8 @@
             "tag": "主语是 I",
             "clause_b_en": "could I borrow your USB-C charger for twenty minutes?",
             "clause_b_zh": "我能借用你的 Type-C 充电器二十分钟吗？",
-            "insight_zh": "主语是“借入方（I）”，果断用 borrow。"
+            "insight_zh": "主语是“借入方（I）”，果断用 borrow。",
+            "insight_en": "When the subject ('I') is receiving, choose 'borrow'."
           },
           {
             "word": "lend",
@@ -113,7 +145,8 @@
             "tag": "主语是 you",
             "clause_b_en": "could you lend me your USB-C charger for twenty minutes?",
             "clause_b_zh": "你能把你的 Type-C 充电器借给我二十分钟吗？",
-            "insight_zh": "主语是“借出方（you）”，必须用 lend me！"
+            "insight_zh": "主语是“借出方（you）”，必须用 lend me！",
+            "insight_en": "When the subject ('you') is giving temporarily, use 'lend me'."
           },
           {
             "word": "owe",
@@ -121,7 +154,8 @@
             "tag": "暖心致谢",
             "clause_b_en": "if you save my demo, I owe you coffee all week!",
             "clause_b_zh": "你要是救了我的演示，这周咖啡我都包了！",
-            "insight_zh": "I owe you... 是英文最地道的人情致谢句型。"
+            "insight_zh": "I owe you... 是英文最地道的人情致谢句型。",
+            "insight_en": "'I owe you...' is the most natural way to express a friendly debt of gratitude."
           }
         ]
       },
@@ -137,7 +171,8 @@
             "tag": "人情互助",
             "clause_b_en": "borrow a two-person tent from my cousin.",
             "clause_b_zh": "向表哥免费借一顶双人帐篷。",
-            "insight_zh": "免费借来用完归还，用 borrow from。"
+            "insight_zh": "免费借来用完归还，用 borrow from。",
+            "insight_en": "Borrowing for free and returning it uses 'borrow from'."
           },
           {
             "word": "rent",
@@ -145,7 +180,8 @@
             "tag": "商业租赁",
             "clause_b_en": "rent lightweight sleeping bags from the outdoor shop.",
             "clause_b_zh": "从户外店付费租轻量化睡袋。",
-            "insight_zh": "只要付租金，就用 rent。"
+            "insight_zh": "只要付租金，就用 rent。",
+            "insight_en": "Whenever money is paid for temporary use, switch to 'rent'."
           }
         ]
       }

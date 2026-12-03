@@ -137,7 +137,8 @@
             "tag": "够用生存",
             "clause_b_en": "get by with just a handful of local phrases.",
             "clause_b_zh": "仅靠几句当地常用语就勉强应付了日常。",
-            "insight_zh": "强调资源或语言有限，但刚好能撑过去。"
+            "insight_zh": "强调资源或语言有限，但刚好能撑过去。",
+            "insight_en": "Highlights managing well enough despite limited resources or vocabulary."
           },
           {
             "word": "get over",
@@ -145,7 +146,8 @@
             "tag": "情绪复原",
             "clause_b_en": "get over her early homesickness and settle in.",
             "clause_b_zh": "走出了最初的思乡低谷，安心扎下根来。",
-            "insight_zh": "跨过心理或身体上的低谷，用 get over。"
+            "insight_zh": "跨过心理或身体上的低谷，用 get over。",
+            "insight_en": "Moving past emotional or physical lows uses 'get over'."
           },
           {
             "word": "get along",
@@ -153,7 +155,8 @@
             "tag": "人际融洽",
             "clause_b_en": "get along effortlessly with everyone on her floor.",
             "clause_b_zh": "和同楼层的每个人毫不费力地打成一片。",
-            "insight_zh": "形容人与人之间相处愉快，固定用 get along。"
+            "insight_zh": "形容人与人之间相处愉快，固定用 get along。",
+            "insight_en": "Getting on well with people always uses 'get along'."
           }
         ]
       },
@@ -169,7 +172,8 @@
             "tag": "有效传达",
             "clause_b_en": "get the core idea across in under two minutes.",
             "clause_b_zh": "在不到两分钟内就把核心观点传达到位。",
-            "insight_zh": "get + 观点 + across 专指让听众真正听懂。"
+            "insight_zh": "get + 观点 + across 专指让听众真正听懂。",
+            "insight_en": "'get [an idea] across' means making listeners truly understand it."
           },
           {
             "word": "get over",
@@ -177,7 +181,8 @@
             "tag": "克服障碍",
             "clause_b_en": "get over his stage fright right after the opening slide.",
             "clause_b_zh": "在翻过开场页后立刻克服了怯场紧张。",
-            "insight_zh": "走出紧张或挫败感，依然用 get over。"
+            "insight_zh": "走出紧张或挫败感，依然用 get over。",
+            "insight_en": "Recovering from nerves or a setback also uses 'get over'."
           }
         ]
       }

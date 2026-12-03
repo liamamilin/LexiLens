@@ -168,7 +168,8 @@
             "tag": "融入群体",
             "clause_b_en": "the pale gray boulders on the ridge.",
             "clause_b_zh": "在山脊的浅灰色乱石堆之间。",
-            "insight_zh": "被三个以上物体环绕藏身其中，用 among。"
+            "insight_zh": "被三个以上物体环绕藏身其中，用 among。",
+            "insight_en": "Surrounded by three or more objects takes 'among'."
           },
           {
             "word": "under",
@@ -176,7 +177,8 @@
             "tag": "顶下藏身",
             "clause_b_en": "an overhanging rock ledge during snowstorms.",
             "clause_b_zh": "在暴风雪时躲在突出的岩壁下方。",
-            "insight_zh": "强调头顶有遮蔽物，用 under。"
+            "insight_zh": "强调头顶有遮蔽物，用 under。",
+            "insight_en": "Having shelter directly overhead uses 'under'."
           },
           {
             "word": "in",
@@ -184,7 +186,8 @@
             "tag": "栖息环境",
             "clause_b_en": "high alpine valleys above four thousand meters.",
             "clause_b_zh": "在海拔四千米以上的高山峡谷里。",
-            "insight_zh": "大范围自然生境固定用 in。"
+            "insight_zh": "大范围自然生境固定用 in。",
+            "insight_en": "Broad natural habitats always take 'in'."
           }
         ]
       }

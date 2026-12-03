@@ -156,7 +156,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！长时间、连续性地追踪动态变化用 monitor。",
         "feedback_ok_en": "Spot on! Continuous tracking over time is to 'monitor'.",
-        "feedback_miss_zh": "再放大一格：notice 只是瞬间偶然察觉。"
+        "feedback_miss_zh": "再放大一格：notice 只是瞬间偶然察觉。",
+        "feedback_miss_en": "Zoom in one notch: 'notice' is just a brief, casual catch."
       },
       {
         "scenario_zh": "场景 2：护士用仪器全天候“持续监测”病人心率曲线，或运维盯着服务器监控面板。",

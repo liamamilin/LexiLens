@@ -170,7 +170,8 @@
         "target_level": 2,
         "feedback_ok_zh": "答对了！大规模耕种并用于收获的庄稼必须用 crop。",
         "feedback_ok_en": "Spot on! 'Crop' is the exact agricultural term.",
-        "feedback_miss_zh": "再调调焦距：找专门代表“农作物/收成”的农业小词。"
+        "feedback_miss_zh": "再调调焦距：找专门代表“农作物/收成”的农业小词。",
+        "feedback_miss_en": "Adjust the zoom for the agricultural term meaning harvested farm produce."
       },
       {
         "scenario_zh": "场景 2：春天花盆里刚刚破土冒出两片嫩叶的“小幼苗”，英文叫什么？",

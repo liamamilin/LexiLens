@@ -189,7 +189,8 @@
         "target_level": 3,
         "feedback_ok_zh": "精准！科研诚信、职业操守在英文里最地道的词就是 integrity。",
         "feedback_ok_en": "Spot on! 'Integrity' is the exact term for unbroken scientific honesty.",
-        "feedback_miss_zh": "再往深处推一格：这里强调的不只是个人私德，而是整个研究不容破坏的完整操守。"
+        "feedback_miss_zh": "再往深处推一格：这里强调的不只是个人私德，而是整个研究不容破坏的完整操守。",
+        "feedback_miss_en": "Zoom one notch deeper: this isn't private morality, but unbroken research integrity."
       },
       {
         "scenario_zh": "场景 2：个人心里对对错错的“私德是非观”（比如拾金不昧），通常用哪个复数词？",

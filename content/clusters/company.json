@@ -177,7 +177,8 @@
         "target_level": 0,
         "feedback_ok_zh": "精准！灵活试错的初创公司就是 startup。",
         "feedback_ok_en": "Yes! An early-stage venture testing new ideas is a 'startup'.",
-        "feedback_miss_zh": "往左拉一格：corporation 指庞大的大型股份企业。"
+        "feedback_miss_zh": "往左拉一格：corporation 指庞大的大型股份企业。",
+        "feedback_miss_en": "Slide left one notch: 'corporation' refers to a large incorporated enterprise."
       },
       {
         "scenario_zh": "场景 2：一家巨头垄断了整个城市的网约车市场、别家根本挤不进去——这种“市场垄断者”叫什么？",

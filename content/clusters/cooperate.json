@@ -156,7 +156,8 @@
         "target_level": 3,
         "feedback_ok_zh": "太准了！深度共创、一起产出新作品用 collaborate 最地道。",
         "feedback_ok_en": "Exact! 'Collaborate' highlights deep, creative co-production.",
-        "feedback_miss_zh": "再放大一格：coordinate 偏排期对齐，pitch in 只是顺手搭把手。"
+        "feedback_miss_zh": "再放大一格：coordinate 偏排期对齐，pitch in 只是顺手搭把手。",
+        "feedback_miss_en": "Zoom in one notch: 'coordinate' is aligning schedules; 'pitch in' is just lending a quick hand."
       },
       {
         "scenario_zh": "场景 2：社区周末办义卖，你热心凑过去问“要不要我搭把手帮忙搬桌子？”——选哪个轻快短语？",

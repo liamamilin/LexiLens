@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_clusters": 296,
+  "total_clusters": 300,
   "total_rus": 25,
   "total_series": 9,
   "total_irregular_verbs": 120,
@@ -1815,6 +1815,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "causative-passive",
+      "file": "causative-passive.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "have something done",
+      "toy": "logic-switch"
+    },
+    {
       "id": "city-prep",
       "file": "city-prep.json",
       "category": "FW",
@@ -2157,6 +2166,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "quantifiers-distributives",
+      "file": "quantifiers-distributives.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "each / every",
+      "toy": "logic-switch"
+    },
+    {
       "id": "rel-prep",
       "file": "rel-prep.json",
       "category": "FW",
@@ -2256,6 +2274,15 @@
       "toy": "logic-switch"
     },
     {
+      "id": "spelling-homophones",
+      "file": "spelling-homophones.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "it's vs its",
+      "toy": "logic-switch"
+    },
+    {
       "id": "still-yet-already",
       "file": "still-yet-already.json",
       "category": "FW",
@@ -2334,6 +2361,15 @@
       "ru": "mind",
       "status": "evergreen",
       "macro": "because / since / therefore",
+      "toy": "logic-switch"
+    },
+    {
+      "id": "wish-regret",
+      "file": "wish-regret.json",
+      "category": "FW",
+      "ru": "cross-ru",
+      "status": "evergreen",
+      "macro": "wish / if only",
       "toy": "logic-switch"
     },
     {

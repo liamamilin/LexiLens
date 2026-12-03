@@ -168,7 +168,8 @@
             "tag": "农场地表",
             "clause_b_en": "a hillside family farm north of town.",
             "clause_b_zh": "城北一座山坡家庭农场。",
-            "insight_zh": "在农场（farm）上劳作或种植，固定搭配用 on。"
+            "insight_zh": "在农场（farm）上劳作或种植，固定搭配用 on。",
+            "insight_en": "Working or growing on a farm always pairs with 'on'."
           },
           {
             "word": "in",
@@ -176,7 +177,8 @@
             "tag": "介质内部",
             "clause_b_en": "rich volcanic soil without synthetic sprays.",
             "clause_b_zh": "未打化学药剂的肥沃火山土里。",
-            "insight_zh": "强调埋在土壤或温室内部空间，用 in。"
+            "insight_zh": "强调埋在土壤或温室内部空间，用 in。",
+            "insight_en": "Being inside soil or a greenhouse calls for 'in'."
           },
           {
             "word": "from",
@@ -184,7 +186,8 @@
             "tag": "来源起点",
             "clause_b_en": "seeds saved over three generations.",
             "clause_b_zh": "代代留存了三代的种子。",
-            "insight_zh": "追溯种子或原料来源，用 from。"
+            "insight_zh": "追溯种子或原料来源，用 from。",
+            "insight_en": "Tracing seeds or ingredients back to their origin uses 'from'."
           }
         ]
       }

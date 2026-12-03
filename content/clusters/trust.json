@@ -167,7 +167,8 @@
         "target_level": 1,
         "feedback_ok_zh": "太地道了！build rapport（建立融洽默契）是欧美职场和访谈里的黄金表达。",
         "feedback_ok_en": "Spot on! 'Build rapport' is the exact idiom for quick chemistry.",
-        "feedback_miss_zh": "再调调焦距：比普通面熟更同频，但还没到患难忠诚。"
+        "feedback_miss_zh": "再调调焦距：比普通面熟更同频，但还没到患难忠诚。",
+        "feedback_miss_en": "Adjust the zoom: warmer than mere familiarity, short of lifelong loyalty."
       },
       {
         "scenario_zh": "场景 2：就算产品偶尔出过一次小故障，老用户依然不离不弃——这种逆境检验出的“忠诚”叫什么？",

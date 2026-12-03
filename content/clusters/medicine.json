@@ -184,7 +184,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准命中！医生开的取药单和受管制处方药都叫 prescription。",
         "feedback_ok_en": "Spot on! That written authorization is a 'prescription'.",
-        "feedback_miss_zh": "再调调焦距：找专门指“医生开具的取药凭证/处方”的词。"
+        "feedback_miss_zh": "再调调焦距：找专门指“医生开具的取药凭证/处方”的词。",
+        "feedback_miss_en": "Adjust the zoom for a doctor's written authorization to pick up medicine."
       },
       {
         "scenario_zh": "场景 2：感冒喉咙痛时，妈妈给你泡一杯热蜂蜜柠檬水——这种温和的“居家良方”叫什么？",

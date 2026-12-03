@@ -186,7 +186,8 @@
         "target_level": 2,
         "feedback_ok_zh": "完全正确！骨头没事、韧带扭伤就是 sprain。",
         "feedback_ok_en": "Spot on! Stretched joint ligaments without a break is a 'sprain'.",
-        "feedback_miss_zh": "再调调焦距：比擦伤深、比骨折轻一档，专指关节扭伤。"
+        "feedback_miss_zh": "再调调焦距：比擦伤深、比骨折轻一档，专指关节扭伤。",
+        "feedback_miss_en": "Adjust the zoom: deeper than a scrape, lighter than a fracture — a twisted joint."
       },
       {
         "scenario_zh": "场景 2：滑雪摔了一跤，拍完 X 光发现小腿骨头裂了一道缝——“骨折/骨裂”怎么说？",

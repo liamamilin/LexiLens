@@ -166,7 +166,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！学习科学里著名的“主动提取”就叫 active recall。",
         "feedback_ok_en": "Spot on! 'Active recall' is the exact term.",
-        "feedback_miss_zh": "再调调焦距：找强调“主动从记忆库提取细节”的小词。"
+        "feedback_miss_zh": "再调调焦距：找强调“主动从记忆库提取细节”的小词。",
+        "feedback_miss_en": "Adjust the zoom for actively pulling specific details from memory."
       },
       {
         "scenario_zh": "场景 2：听到一首二十年前的老歌，心头突然涌起一阵温柔又微酸的“怀旧情愫”。",

@@ -185,7 +185,8 @@
         "target_level": 3,
         "feedback_ok_zh": "行家！说 arch support（足弓支撑），店员马上就知道你要哪类跑鞋。",
         "feedback_ok_en": "Pro move! Asking for 'arch support' gets you the exact fit.",
-        "feedback_miss_zh": "再拉近到最精细那一档：找专门指“脚底弓形结构”的词。"
+        "feedback_miss_zh": "再拉近到最精细那一档：找专门指“脚底弓形结构”的词。",
+        "feedback_miss_en": "Zoom to the finest notch for the curved arch under the foot."
       },
       {
         "scenario_zh": "场景 2：下楼梯踩空把“脚踝”扭了（sprained ___）——精准部位怎么说？",

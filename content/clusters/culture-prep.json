@@ -167,7 +167,8 @@
             "tag": "创作者",
             "clause_b_en": "a young filmmaker from Kyoto.",
             "clause_b_zh": "由一位来自京都的年轻导演执导的。",
-            "insight_zh": "引出作者、导演或作曲家，一律用 by。"
+            "insight_zh": "引出作者、导演或作曲家，一律用 by。",
+            "insight_en": "Naming the author, director, or composer always takes 'by'."
           },
           {
             "word": "in",
@@ -175,7 +176,8 @@
             "tag": "风格媒介",
             "clause_b_en": "black and white with natural street sound.",
             "clause_b_zh": "以黑白影像配自然街头声景拍成的。",
-            "insight_zh": "表达色彩、语言或艺术媒介，用 in。"
+            "insight_zh": "表达色彩、语言或艺术媒介，用 in。",
+            "insight_en": "Color palette, language, or medium takes 'in'."
           },
           {
             "word": "on",
@@ -183,7 +185,8 @@
             "tag": "播出平台",
             "clause_b_en": "location and premiered on public television.",
             "clause_b_zh": "实地取景并在公共电视台首播。",
-            "insight_zh": "在电视、银幕或舞台上呈现，常用 on。"
+            "insight_zh": "在电视、银幕或舞台上呈现，常用 on。",
+            "insight_en": "Appearing on TV, screen, or stage commonly uses 'on'."
           }
         ]
       }

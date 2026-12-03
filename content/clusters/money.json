@@ -169,7 +169,8 @@
         "target_level": 2,
         "feedback_ok_zh": "准确！revenue 专指扣成本前的总营收。",
         "feedback_ok_en": "Nailed it! 'Revenue' is top-line income before expenses.",
-        "feedback_miss_zh": "再调调焦距：商业语境下不用笼统的 money，也不是政府补贴。"
+        "feedback_miss_zh": "再调调焦距：商业语境下不用笼统的 money，也不是政府补贴。",
+        "feedback_miss_en": "Adjust the zoom: in business, neither vague 'money' nor government 'subsidy' fits."
       },
       {
         "scenario_zh": "场景 2：政府为了鼓励居民换购电动车，推出了每辆 5000 元的“财政补贴”。",
@@ -177,7 +178,8 @@
         "target_level": 3,
         "feedback_ok_zh": "精准！subsidy 是新闻与政策讨论里最标准的“政府补贴”。",
         "feedback_ok_en": "Exact! 'Subsidy' is the precise term for public financial support.",
-        "feedback_miss_zh": "拉到最精细档，找公共财政语境里的“政策补贴”。"
+        "feedback_miss_zh": "拉到最精细档，找公共财政语境里的“政策补贴”。",
+        "feedback_miss_en": "Zoom to the sharpest stop for a public-policy subsidy."
       }
     ]
   }

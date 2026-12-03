@@ -136,7 +136,8 @@
             "tag": "合规对齐 · 坚守底线",
             "clause_b_en": "in accordance with every accessibility standard.",
             "clause_b_zh": "并且严格遵循了每一项无障碍标准。",
-            "insight_zh": "说明快并没有牺牲质量，每一步都与准则严丝合缝。"
+            "insight_zh": "说明快并没有牺牲质量，每一步都与准则严丝合缝。",
+            "insight_en": "Shows speed didn't compromise quality — fully aligned with standards."
           },
           {
             "word": "at the expense of",
@@ -144,7 +145,8 @@
             "tag": "价值警示 · 指出代价",
             "clause_b_en": "at the expense of basic user privacy.",
             "clause_b_zh": "却是以牺牲基本的用户隐私为代价。",
-            "insight_zh": "一针见血地指出“成果背后被牺牲掉的底线”。"
+            "insight_zh": "一针见血地指出“成果背后被牺牲掉的底线”。",
+            "insight_en": "Sharp phrasing pointing out what principle was sacrificed."
           },
           {
             "word": "in favor of",
@@ -152,7 +154,8 @@
             "tag": "公开取舍 · 明确倾向",
             "clause_b_en": "after dropping dark patterns in favor of clear consent.",
             "clause_b_zh": "在砍掉诱导设计、转而支持清晰授权之后。",
-            "insight_zh": "清楚交代“放弃了什么、站到了哪一边”。"
+            "insight_zh": "清楚交代“放弃了什么、站到了哪一边”。",
+            "insight_en": "Clearly states what was dropped and what was chosen instead."
           }
         ]
       },
@@ -168,7 +171,8 @@
             "tag": "内在动因 · 初心清晰",
             "clause_b_en": "out of loyalty to her long-time collaborators.",
             "clause_b_zh": "完全是出于对长期合作伙伴的道义忠诚。",
-            "insight_zh": "out of 直接点明驱动决定的道德情感或原则。"
+            "insight_zh": "out of 直接点明驱动决定的道德情感或原则。",
+            "insight_en": "'out of' names the moral feeling or principle driving a choice."
           },
           {
             "word": "for",
@@ -176,7 +180,8 @@
             "tag": "中性大词 · 宽泛原因",
             "clause_b_en": "for personal reasons she chose to keep private.",
             "clause_b_zh": "出于一些她选择保密的个人原因。",
-            "insight_zh": "最省力的兜底介词，不点破具体道德动因。"
+            "insight_zh": "最省力的兜底介词，不点破具体道德动因。",
+            "insight_en": "A neutral fallback preposition that leaves the motive unspoken."
           }
         ]
       }

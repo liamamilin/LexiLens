@@ -151,7 +151,8 @@
         },
         "reply_en": "Want to grab a quick noodle bowl around the corner?",
         "reply_zh": "要不要去拐角那家顺手吃碗面？",
-        "note_zh": "日常约饭约咖啡最高频的松弛动词。"
+        "note_zh": "日常约饭约咖啡最高频的松弛动词。",
+        "tip_en": "The most relaxed everyday verb for getting coffee or a bite."
       },
       {
         "id": "book",
@@ -166,7 +167,8 @@
         },
         "reply_en": "Hi, I'd like to reserve a patio table for three this Saturday at six.",
         "reply_zh": "您好，我想预订本周六晚六点的一张三人露台桌。",
-        "note_zh": "打电话或发消息订座的标准礼貌开场。"
+        "note_zh": "打电话或发消息订座的标准礼貌开场。",
+        "tip_en": "Standard polite opener when booking a table by phone or message."
       },
       {
         "id": "split",
@@ -181,7 +183,8 @@
         },
         "reply_en": "Whenever you have a moment, could we split the bill three ways?",
         "reply_zh": "您方便的时候，可以把账单均分成三份结吗？",
-        "note_zh": "母语者最自然的 AA 结账说法。"
+        "note_zh": "母语者最自然的 AA 结账说法。",
+        "tip_en": "The most natural native phrasing for dividing a check evenly."
       },
       {
         "id": "return",
@@ -196,7 +199,8 @@
         },
         "reply_en": "Excuse me — I hate to send back the pasta, but I asked for no nuts due to an allergy.",
         "reply_zh": "不好意思打扰——真不愿退菜，但我因为过敏点了不要坚果。",
-        "note_zh": "先用 I hate to 缓冲，再清晰说明原因，既礼貌又管用。"
+        "note_zh": "先用 I hate to 缓冲，再清晰说明原因，既礼貌又管用。",
+        "tip_en": "Softens with 'I hate to...' before clearly explaining the issue."
       }
     ],
     "base_intent_zh": "核心意图：在咖啡馆与餐厅自然完成顺手买、订座、退菜与 AA",

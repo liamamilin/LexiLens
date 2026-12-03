@@ -168,7 +168,8 @@
         "target_level": 0,
         "feedback_ok_zh": "精准命中！alley 一词就把“窄、隐蔽、夹在楼间”的画面立住了。",
         "feedback_ok_en": "Spot on! 'Alley' paints the exact tucked-away scene.",
-        "feedback_miss_zh": "再往左拉到最窄的那一档。"
+        "feedback_miss_zh": "再往左拉到最窄的那一档。",
+        "feedback_miss_en": "Slide left to the narrowest notch."
       },
       {
         "scenario_zh": "场景 2：巴黎香榭丽舍那种两旁种满梧桐树、极其宽阔气派的“景观林荫大道”叫什么？",

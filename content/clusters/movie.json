@@ -178,7 +178,8 @@
         "target_level": 1,
         "feedback_ok_zh": "精准！电影里的单场戏、名场面就叫 scene。",
         "feedback_ok_en": "Right! A single memorable sequence in a film is a 'scene'.",
-        "feedback_miss_zh": "再看一眼：plot 是整部剧的剧情大纲，cinema 是电影艺术。"
+        "feedback_miss_zh": "再看一眼：plot 是整部剧的剧情大纲，cinema 是电影艺术。",
+        "feedback_miss_en": "Look closer: 'plot' is the whole storyline and 'cinema' is the art form."
       },
       {
         "scenario_zh": "场景 2：看完一部反转连连的悬疑片，你想夸它的“剧情骨架”编得太精妙了——用哪个词？",

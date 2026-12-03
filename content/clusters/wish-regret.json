@@ -1,0 +1,181 @@
+{
+  "id": "wish-regret",
+  "category": "FW",
+  "ru": "cross-ru",
+  "related_rus": [
+    "psychology",
+    "mind",
+    "daily-life"
+  ],
+  "status": "evergreen",
+  "macro": {
+    "word": "wish / if only",
+    "phonetic": "/wɪʃ/",
+    "zh": "虚拟遗憾与反事实（大词 · 要是……就好了）",
+    "en_gloss": "Uses backshifted tenses ('I wish I had...', 'should have done') to express wishes about now or regrets about the past.",
+    "zh_gloss": "英语表达“要是现在……就好了”或“当初真该……”，靠的不是加个 maybe，而是把时态往后退一格（现在遗憾用过去式，过去遗憾用 had done 或 should have done）。",
+    "example": {
+      "en": "I wish I had backed up my files earlier — I should have listened to you.",
+      "zh": "真希望我早点备份文件——我当初真该听你的。"
+    }
+  },
+  "micros": [
+    {
+      "word": "I wish + past",
+      "phonetic": "/aɪ wɪʃ/",
+      "level": 1,
+      "zh": "但愿现在……（与当前现实相反）",
+      "tag": "退一格用过去式 · 对现在遗憾",
+      "en_gloss": "Expresses a wish that a present situation were different by stepping one tense back into the simple past (e.g., 'I wish I knew').",
+      "zh_gloss": "对“此刻的现实”不满意，时态退一格用一般过去式：I wish I had more time（虽然说的是现在没时间，动词却用 had；be 动词正式场合用 were）。",
+      "collocations": [
+        "I wish I knew",
+        "I wish I could",
+        "wish you were here"
+      ],
+      "when_to_use": "感叹现在时间不够、不会某门语言、离朋友太远。",
+      "when_awkward": "对当前现实愿望使用一般现在时（不要说 I wish I have more time）。",
+      "example": {
+        "en": "I wish I spoke Japanese well enough to order without pointing.",
+        "zh": "真希望我日语够好，不用指着菜单点菜。"
+      }
+    },
+    {
+      "word": "I wish I had + PP",
+      "phonetic": "/aɪ wɪʃ aɪ hæd/",
+      "level": 2,
+      "zh": "要是当初……就好了（对过去后悔）",
+      "tag": "退到过去完成时 · 后悔已发生",
+      "en_gloss": "Looks back at a past decision with regret by stepping back into the past perfect ('had + past participle').",
+      "zh_gloss": "木已成舟，对“过去已经发生的事”后悔，时态再退一格用 had + 过去分词：I wish I hadn't stayed up so late last night。",
+      "collocations": [
+        "wish I had known",
+        "wish I hadn't said",
+        "wish we'd booked earlier"
+      ],
+      "when_to_use": "后悔没早点买票、说错了话、错过了机会。",
+      "when_awkward": "把过去后悔说成 I wish I didn't say that（虽然口语偶有偷懒，但标准表达需要 hadn't said）。",
+      "example": {
+        "en": "I wish I had checked the return policy before tearing off the tag.",
+        "zh": "真后悔剪吊牌前没先看一眼退换货政策。"
+      }
+    },
+    {
+      "word": "should have done",
+      "phonetic": "/ʃʊd hæv dʌn/",
+      "level": 1,
+      "zh": "本来应该做（却没做）",
+      "tag": "事后复盘 · 自责或提醒",
+      "en_gloss": "Points out the smarter past action that didn't happen — one of the most common spoken phrases for hindsight.",
+      "zh_gloss": "口语复盘神器！表示“当初本该……（结果没做）”：We should have left ten minutes earlier；否定 shouldn't have done 表示“真不该……”。",
+      "collocations": [
+        "should have told me",
+        "should've known better",
+        "shouldn't have bought"
+      ],
+      "when_to_use": "错过末班车、忘带伞、项目复盘“早知道当时就……”。",
+      "when_awkward": "用来谈论未来的“应该”（未来的建议直接用 should do，不加 have done）。",
+      "example": {
+        "en": "We should have booked the window seats when they were still open.",
+        "zh": "还有空位的时候，我们当时真该把靠窗座订下来的。"
+      }
+    },
+    {
+      "word": "if only",
+      "phonetic": "/ɪf ˈəʊnli/",
+      "level": 3,
+      "zh": "要是……该多好（情绪更浓的感叹）",
+      "tag": "强烈感叹 · 同款时态退格",
+      "en_gloss": "Carries stronger longing or drama than 'I wish', following the exact same past/past-perfect backshift rule.",
+      "zh_gloss": "时态规则跟 I wish 完全一样，但情绪更浓烈，像一声深叹：If only we had another week here!（要是我们还能在这多待一周该多好！）",
+      "collocations": [
+        "if only I knew",
+        "if only we had",
+        "if only it were"
+      ],
+      "when_to_use": "旅行即将结束、电影感叹或内心强烈的渴望与遗憾。",
+      "when_awkward": "当成普通的“只要”（“只要你来就行”是 as long as，不是 if only）。",
+      "example": {
+        "en": "If only the train hadn't been delayed, we would have made the opening toast.",
+        "zh": "要是火车没晚点就好了，我们本来能赶上开场祝酒的。"
+      }
+    }
+  ],
+  "links": {
+    "RU": [
+      "sad",
+      "memory"
+    ],
+    "SD": [
+      "decide",
+      "choose"
+    ],
+    "FW": [
+      "if",
+      "daily-modals"
+    ],
+    "Others": [
+      "back-to-the-drawing-board"
+    ],
+    "notes_zh": "对现在不满用 I wish + 过去式；对过去后悔用 I wish + had done 或 should have done。"
+  },
+  "toy": {
+    "type": "logic-switch",
+    "prompt_zh": "拨动「后悔时间轴开关」，一眼看清“抱怨现在”“后悔过去”与“事后复盘”时态怎么向后退一格。",
+    "prompt_en": "Flip along the regret timeline to see how tense backshifting separates present wishes from past hindsight.",
+    "scenarios": [
+      {
+        "ru": "对现在不满 vs 对过去后悔",
+        "ru_zh": "I wish + past vs I wish + had done",
+        "clause_a_en": "Standing in front of a sold-out concert venue:",
+        "clause_a_zh": "站在门票售罄的演唱会场馆外：",
+        "switches": [
+          {
+            "word": "I wish + past",
+            "zh_word": "I wish I had（但愿现在有）",
+            "tag": "现在遗憾",
+            "clause_b_en": "I wish I had a spare ticket in my pocket right now.",
+            "clause_b_zh": "真希望我现在兜里就有一张多余的票。",
+            "insight_zh": "遗憾的是“现在没有”，动词从 have 退一格变成 had。",
+            "insight_en": "Wishing about 'right now' steps 'have' back to 'had'."
+          },
+          {
+            "word": "I wish I had + PP",
+            "zh_word": "I wish I had bought（后悔当初没买）",
+            "tag": "过去后悔",
+            "clause_b_en": "I wish I had bought the presale pass back in March.",
+            "clause_b_zh": "真后悔三月预售的时候没把票买下来。",
+            "insight_zh": "后悔“过去没做”，时态再退一格用 had bought。",
+            "insight_en": "Regretting a past miss steps back to past perfect ('had bought')."
+          }
+        ]
+      },
+      {
+        "ru": "口语复盘与强烈感叹",
+        "ru_zh": "should have done vs if only",
+        "clause_a_en": "Looking back at a missed deadline:",
+        "clause_a_zh": "复盘一次错过截止日期的经历：",
+        "switches": [
+          {
+            "word": "should have done",
+            "zh_word": "should have started（当初本该）",
+            "tag": "事后复盘",
+            "clause_b_en": "We should have tested the export script two days earlier.",
+            "clause_b_zh": "我们两天前本该先把导出脚本测一遍的。",
+            "insight_zh": "should have + 过去分词，最地道的口语事后复盘句式。",
+            "insight_en": "'should have + PP' pinpoints the wiser action you skipped."
+          },
+          {
+            "word": "if only",
+            "zh_word": "If only we had（要是……该多好）",
+            "tag": "强烈叹息",
+            "clause_b_en": "If only we had noticed that warning log on Tuesday!",
+            "clause_b_zh": "要是我们周二就注意到那条告警日志该多好！",
+            "insight_zh": "if only 比 I wish 情绪更重，像一声实在的叹息。",
+            "insight_en": "'if only' adds stronger emotional weight to the same backshift."
+          }
+        ]
+      }
+    ]
+  }
+}

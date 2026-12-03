@@ -149,7 +149,8 @@
         },
         "reply_en": "Sounds fun, though I'll pass on karaoke tonight — see you tomorrow!",
         "reply_zh": "听起来挺好玩，不过今晚唱 K 我就先跳过啦——明天见！",
-        "note_zh": "轻松自然，绝不让对方下不来台。"
+        "note_zh": "轻松自然，绝不让对方下不来台。",
+        "tip_en": "Light and casual — never puts the other person on the spot."
       },
       {
         "id": "formal",
@@ -164,7 +165,8 @@
         },
         "reply_en": "I appreciate the invitation, but I must politely decline this quarter.",
         "reply_zh": "非常感谢邀请，但本季度我不得不礼貌谢绝。",
-        "note_zh": "职场书信最稳妥的拒绝动词，体面且清楚。"
+        "note_zh": "职场书信最稳妥的拒绝动词，体面且清楚。",
+        "tip_en": "The safest, most polished refusal verb for work emails."
       },
       {
         "id": "offer",
@@ -179,7 +181,8 @@
         },
         "reply_en": "After reviewing the terms, we decided to turn down the exclusivity deal.",
         "reply_zh": "仔细看过条款后，我们决定回绝这份独家协议。",
-        "note_zh": "不拖泥带水，清晰表达决定。"
+        "note_zh": "不拖泥带水，清晰表达决定。",
+        "tip_en": "Clear and decisive without dragging things out."
       },
       {
         "id": "scope",
@@ -194,7 +197,8 @@
         },
         "reply_en": "I want to push back on adding three new modules right before launch.",
         "reply_zh": "对于上线前临时硬塞三个新模块，我想提出反对意见并往回顶一下。",
-        "note_zh": "守住质量与排期边界的职场高情商表达。"
+        "note_zh": "守住质量与排期边界的职场高情商表达。",
+        "tip_en": "High-EQ workplace phrasing to defend timelines and quality."
       }
     ],
     "base_intent_zh": "核心意图：守住个人边界，按关系亲疏体面说“不”",

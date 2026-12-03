@@ -189,7 +189,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！两段航班之间的机场中转停留就是 layover。",
         "feedback_ok_en": "Spot on! The waiting stop between connecting flights is a 'layover'.",
-        "feedback_miss_zh": "再调调焦距：getaway 是短途度假，expedition 是硬核远征。"
+        "feedback_miss_zh": "再调调焦距：getaway 是短途度假，expedition 是硬核远征。",
+        "feedback_miss_en": "Adjust the zoom: 'getaway' is a short break and 'expedition' is a rugged trek."
       },
       {
         "scenario_zh": "场景 2：买机票时看到价格很香，但要在东京羽田机场“中转停留”两小时——那个词叫什么？",

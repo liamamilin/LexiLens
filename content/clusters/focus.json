@@ -164,7 +164,8 @@
         "target_level": 3,
         "feedback_ok_zh": "太准了！焦距缩过头看不见全局，就是 tunnel vision。",
         "feedback_ok_en": "Spot on! Narrow fixation that misses the big picture is 'tunnel vision'.",
-        "feedback_miss_zh": "往最窄、带警示意味的那一档拉一拉。"
+        "feedback_miss_zh": "往最窄、带警示意味的那一档拉一拉。",
+        "feedback_miss_en": "Slide to the narrowest notch with a warning tone."
       },
       {
         "scenario_zh": "场景 2：做一道高难度算法题时，你要高度凝神、全神贯注（deep ___），不受周围嘈杂打扰。",

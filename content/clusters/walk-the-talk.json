@@ -148,7 +148,8 @@
         },
         "reply_en": "We just want an honest conversation about what we owe our users.",
         "reply_zh": "我们只是想坦诚聊聊，我们对用户究竟负有哪些责任。",
-        "note_zh": "不绕弯子，最温和自然的起步。"
+        "note_zh": "不绕弯子，最温和自然的起步。",
+        "tip_en": "Direct without detours — the gentlest natural starting point."
       },
       {
         "id": "team",
@@ -163,7 +164,8 @@
         },
         "reply_en": "Values on a poster mean nothing unless we walk the talk every week.",
         "reply_zh": "墙上的价值观海报毫无意义，除非我们每周都言行一致地做到。",
-        "note_zh": "职场文化沟通神句：把口号拉回日常行动。"
+        "note_zh": "职场文化沟通神句：把口号拉回日常行动。",
+        "tip_en": "A workplace classic that brings slogans down to daily actions."
       },
       {
         "id": "debate",
@@ -178,7 +180,8 @@
         },
         "reply_en": "Even when the room pushed back, I admired how she chose to stick to her guns.",
         "reply_zh": "哪怕全场都在反对，我依然佩服她选择坚守自己的立场。",
-        "note_zh": "自带画面感与骨气，比坚持原则更生动。"
+        "note_zh": "自带画面感与骨气，比坚持原则更生动。",
+        "tip_en": "Vivid and gritty — stronger than simply 'holding your ground'."
       },
       {
         "id": "blunt",
@@ -193,7 +196,8 @@
         },
         "reply_en": "If we hide those warnings for ad revenue, we basically sell out our core promise.",
         "reply_zh": "如果我们为了广告收入藏起那些警示，本质上就是出卖了核心承诺。",
-        "note_zh": "锋利有力，直指“为了利益背弃初心”。"
+        "note_zh": "锋利有力，直指“为了利益背弃初心”。",
+        "tip_en": "Sharp and pointed for abandoning principles for profit."
       }
     ],
     "base_intent_zh": "核心意图：用母语者习语评价一个人是否言行一致、坚守底线",

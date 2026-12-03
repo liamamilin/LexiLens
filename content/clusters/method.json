@@ -166,7 +166,8 @@
         "target_level": 3,
         "feedback_ok_zh": "精准！跨工具、跨时代始终成立的底层规律就是 principle。",
         "feedback_ok_en": "Spot on! A timeless, foundational truth is a 'principle'.",
-        "feedback_miss_zh": "往最深层那一档拉：找不受具体工具影响的底层规律。"
+        "feedback_miss_zh": "往最深层那一档拉：找不受具体工具影响的底层规律。",
+        "feedback_miss_en": "Zoom to the deepest layer for an underlying rule independent of tools."
       },
       {
         "scenario_zh": "场景 2：分享一个不花哨、但一秒省掉十分钟的“实用小窍门”——口语最爱用哪个词？",

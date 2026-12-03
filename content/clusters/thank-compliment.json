@@ -152,7 +152,8 @@
         },
         "reply_en": "Thanks for covering the afternoon call for me — I really appreciate it.",
         "reply_zh": "谢谢帮我顶了下午那个电话会——真的太感谢了。",
-        "note_zh": "职场与生活通吃，比普通 Thanks 更有温度。"
+        "note_zh": "职场与生活通吃，比普通 Thanks 更有温度。",
+        "tip_en": "Works everywhere — warmer and weightier than plain 'Thanks'."
       },
       {
         "id": "made-my-day",
@@ -167,7 +168,8 @@
         },
         "reply_en": "Reading your handwritten card totally made my day!",
         "reply_zh": "读到你手写的卡片，我今天真是开心极了！",
-        "note_zh": "回馈给对方最好的情绪奖励。"
+        "note_zh": "回馈给对方最好的情绪奖励。",
+        "tip_en": "The best emotional reward you can give back to someone."
       },
       {
         "id": "dont-mention",
@@ -182,7 +184,8 @@
         },
         "reply_en": "Don't mention it — happy to help anytime you need a second pair of eyes.",
         "reply_zh": "别客气——什么时候需要人帮忙多看一眼，随时找我。",
-        "note_zh": "自然化解客套，顺手递出善意。"
+        "note_zh": "自然化解客套，顺手递出善意。",
+        "tip_en": "Brushes off formality naturally while passing goodwill along."
       },
       {
         "id": "too-kind",
@@ -197,7 +200,8 @@
         },
         "reply_en": "You're too kind — it was truly a team effort from start to finish.",
         "reply_zh": "你过奖啦——这从头到尾其实是整个团队的功劳。",
-        "note_zh": "微笑收下夸奖，顺势把功劳分给团队，情商拉满。"
+        "note_zh": "微笑收下夸奖，顺势把功劳分给团队，情商拉满。",
+        "tip_en": "Accepts praise gracefully and shares credit with the team."
       }
     ]
   }

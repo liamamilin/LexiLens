@@ -188,7 +188,8 @@
             "tag": "清晰透视",
             "clause_b_en": "so you can see the warm filament inside.",
             "clause_b_zh": "完全透明，能看清里面温暖的灯丝。",
-            "insight_zh": "既指物理透明，也常引申为“公开透明”。"
+            "insight_zh": "既指物理透明，也常引申为“公开透明”。",
+            "insight_en": "Means see-through physically, and 'open/honest' metaphorically."
           },
           {
             "word": "opaque",
@@ -196,7 +197,8 @@
             "tag": "完全遮挡",
             "clause_b_en": "— matte ceramic blocks all direct glare.",
             "clause_b_zh": "是不透光的哑光陶瓷，挡住了所有直射眩光。",
-            "insight_zh": "transparent 的精准反义词就是 opaque。"
+            "insight_zh": "transparent 的精准反义词就是 opaque。",
+            "insight_en": "'opaque' is the exact opposite of 'transparent'."
           },
           {
             "word": "hollow",
@@ -204,7 +206,8 @@
             "tag": "轻量化结构",
             "clause_b_en": "and light because the aluminum base is hollow.",
             "clause_b_zh": "因为铝制底座是中空的，所以拿起来很轻。",
-            "insight_zh": "描述内部空心结构用 hollow，实心厚重用 dense / solid。"
+            "insight_zh": "描述内部空心结构用 hollow，实心厚重用 dense / solid。",
+            "insight_en": "Empty inside is 'hollow'; heavy and packed is 'dense' or 'solid'."
           }
         ]
       }

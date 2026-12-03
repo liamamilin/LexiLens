@@ -168,7 +168,8 @@
             "tag": "压力/条件",
             "clause_b_en": "extreme pressure and sub-zero temperatures.",
             "clause_b_zh": "在极端压力和零下低温条件下。",
-            "insight_zh": "under pressure / under lab conditions 固定用 under。"
+            "insight_zh": "under pressure / under lab conditions 固定用 under。",
+            "insight_en": "'under pressure / under lab conditions' always takes 'under'."
           },
           {
             "word": "via",
@@ -176,7 +177,8 @@
             "tag": "方法路径",
             "clause_b_en": "as verified via high-speed laser imaging.",
             "clause_b_zh": "通过高速激光成像得以验证。",
-            "insight_zh": "说明采用的技术手段或通道，用 via 简洁专业。"
+            "insight_zh": "说明采用的技术手段或通道，用 via 简洁专业。",
+            "insight_en": "Stating the technical method or channel uses 'via'."
           },
           {
             "word": "based on",
@@ -184,7 +186,8 @@
             "tag": "立论根基",
             "clause_b_en": "based on forty independent stress tests.",
             "clause_b_zh": "基于四十次独立压力测试。",
-            "insight_zh": "论文下结论前交代数据根基的标配短语。"
+            "insight_zh": "论文下结论前交代数据根基的标配短语。",
+            "insight_en": "Standard academic anchor for grounding conclusions in data."
           }
         ]
       }

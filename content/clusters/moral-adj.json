@@ -134,7 +134,8 @@
             "tag": "中性兜底 · 朴素直白",
             "clause_b_en": "right, even when it slowed down the scoop.",
             "clause_b_zh": "是正确的，哪怕这拖慢了抢发独家新闻的速度。",
-            "insight_zh": "简单清楚，但看不出专业维度和精细度。"
+            "insight_zh": "简单清楚，但看不出专业维度和精细度。",
+            "insight_en": "Clear and simple, though it hides professional nuance."
           },
           {
             "word": "ethical",
@@ -142,7 +143,8 @@
             "tag": "专业准则 · 社会担当",
             "clause_b_en": "ethical, protecting vulnerable witnesses from exposure.",
             "clause_b_zh": "是合乎新闻伦理的，保护了脆弱的目击者免于暴露。",
-            "insight_zh": "立刻把话题拉到职业伦理与社会责任维度。"
+            "insight_zh": "立刻把话题拉到职业伦理与社会责任维度。",
+            "insight_en": "Immediately frames the choice around professional ethics and responsibility."
           },
           {
             "word": "scrupulous",
@@ -150,7 +152,8 @@
             "tag": "极致严谨 · 细节零瑕疵",
             "clause_b_en": "scrupulous, checking every quote against primary recordings.",
             "clause_b_zh": "是一丝不苟、绝不含糊的，每句引语都核对了原始录音。",
-            "insight_zh": "最高规格的严谨赞美：连最微小的细节都不越界。"
+            "insight_zh": "最高规格的严谨赞美：连最微小的细节都不越界。",
+            "insight_en": "High praise for rigor: refusing to cut corners on even tiny details."
           }
         ]
       },
@@ -166,7 +169,8 @@
             "tag": "理性稳重 · 就事论事",
             "clause_b_en": "ethical and grounded in shared evidence.",
             "clause_b_zh": "克制而讲伦理，立足于共同认可的证据。",
-            "insight_zh": "让人信服，不让人觉得被说教。"
+            "insight_zh": "让人信服，不让人觉得被说教。",
+            "insight_en": "Persuasive and grounded, without sounding preachy."
           },
           {
             "word": "righteous",
@@ -174,7 +178,8 @@
             "tag": "高调警告 · 易显说教",
             "clause_b_en": "righteous, as if anyone disagreeing were morally blind.",
             "clause_b_zh": "义正词严得仿佛任何持异议的人都是道德盲人。",
-            "insight_zh": "righteous 常暗示“把自己的立场当成唯一正义”。"
+            "insight_zh": "righteous 常暗示“把自己的立场当成唯一正义”。",
+            "insight_en": "'righteous' often implies treating one's own view as the only moral truth."
           }
         ]
       }

@@ -165,7 +165,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！sweaty palms 是英语里最地道、最有画面感的表达。",
         "feedback_ok_en": "Spot on! 'Sweaty palms' is the vivid native phrase.",
-        "feedback_miss_zh": "再调调焦距：找专门指“手掌心”的那个小词。"
+        "feedback_miss_zh": "再调调焦距：找专门指“手掌心”的那个小词。",
+        "feedback_miss_en": "Adjust the zoom for the flat inner surface of the hand."
       },
       {
         "scenario_zh": "场景 2：寒风里手冻僵了，你想精准说“我的指关节冻得发紧，连门都敲不动”。",
@@ -173,7 +174,8 @@
         "target_level": 3,
         "feedback_ok_zh": "漂亮！knuckle 精准锁定“指关节”，敲门或描写骨节发紧都靠它。",
         "feedback_ok_en": "Spot on! 'Knuckle' pinpoints the exact finger joint.",
-        "feedback_miss_zh": "继续放大焦距，找专门指“指关节”的那个精细部位小词。"
+        "feedback_miss_zh": "继续放大焦距，找专门指“指关节”的那个精细部位小词。",
+        "feedback_miss_en": "Zoom in further for the fine finger joints ('knuckle')."
       }
     ]
   }

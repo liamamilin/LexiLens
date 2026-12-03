@@ -137,7 +137,8 @@
             "tag": "执行任务",
             "clause_b_en": "we should do thorough user research first.",
             "clause_b_zh": "我们应该先做扎实的用户调研。",
-            "insight_zh": "调研、功课、业务往来属于任务执行，用 do。"
+            "insight_zh": "调研、功课、业务往来属于任务执行，用 do。",
+            "insight_en": "Research, homework, and tasks take 'do'."
           },
           {
             "word": "make a decision",
@@ -145,7 +146,8 @@
             "tag": "产出结果",
             "clause_b_en": "we can make a clear decision on pricing.",
             "clause_b_zh": "我们就能在定价上做出明确决定。",
-            "insight_zh": "决定、计划、预约属于产出新结果，用 make。"
+            "insight_zh": "决定、计划、预约属于产出新结果，用 make。",
+            "insight_en": "Decisions, plans, and appointments produce an outcome, so use 'make'."
           }
         ]
       },
@@ -161,7 +163,8 @@
             "tag": "善意作为",
             "clause_b_en": "could you do me a favor and proofread this paragraph?",
             "clause_b_zh": "能帮我个忙校对一下这一段吗？",
-            "insight_zh": "“帮个忙”永远是 do someone a favor。"
+            "insight_zh": "“帮个忙”永远是 do someone a favor。",
+            "insight_en": "Asking for help is always 'do someone a favor'."
           },
           {
             "word": "make progress",
@@ -169,7 +172,8 @@
             "tag": "成长产出",
             "clause_b_en": "I finally feel like I'm making real progress.",
             "clause_b_zh": "我终于感觉自己取得了实实在在的进步。",
-            "insight_zh": "进步和努力都用 make，不用 do。"
+            "insight_zh": "进步和努力都用 make，不用 do。",
+            "insight_en": "Progress and effort both pair with 'make', never 'do'."
           }
         ]
       }

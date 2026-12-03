@@ -168,7 +168,8 @@
             "tag": "硬件终端",
             "clause_b_en": "on both laptops and tablets.",
             "clause_b_zh": "在笔记本电脑和平板设备上。",
-            "insight_zh": "手机、电脑、屏幕、网页前一律用 on。"
+            "insight_zh": "手机、电脑、屏幕、网页前一律用 on。",
+            "insight_en": "Phones, laptops, screens, and web pages always take 'on'."
           },
           {
             "word": "in",
@@ -176,7 +177,8 @@
             "tag": "运行容器",
             "clause_b_en": "in any modern browser without plugins.",
             "clause_b_zh": "在任意现代浏览器内，无需插件。",
-            "insight_zh": "指在某个 App、浏览器或代码文件内部，用 in。"
+            "insight_zh": "指在某个 App、浏览器或代码文件内部，用 in。",
+            "insight_en": "Inside an app, browser, or code file takes 'in'."
           },
           {
             "word": "via",
@@ -184,7 +186,8 @@
             "tag": "传输路径",
             "clause_b_en": "via an encrypted local link.",
             "clause_b_zh": "经由加密的本地通道。",
-            "insight_zh": "说明数据或请求走哪条接口/协议通道，用 via。"
+            "insight_zh": "说明数据或请求走哪条接口/协议通道，用 via。",
+            "insight_en": "Naming the protocol or channel uses 'via'."
           }
         ]
       }

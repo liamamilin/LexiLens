@@ -176,7 +176,8 @@
         "target_level": 2,
         "feedback_ok_zh": "精准！水陆双栖的青蛙、蝾螈在生物学里叫 amphibian（两栖动物）。",
         "feedback_ok_en": "Spot on! Frogs and salamanders are 'amphibians'.",
-        "feedback_miss_zh": "再调调焦距：animal 太宽泛，mammal 是恒温哺乳动物。"
+        "feedback_miss_zh": "再调调焦距：animal 太宽泛，mammal 是恒温哺乳动物。",
+        "feedback_miss_en": "Adjust the zoom: 'animal' is too broad, and 'mammal' is warm-blooded."
       },
       {
         "scenario_zh": "场景 2：自然纪录片里提到“这种罕见蝴蝶是岛上独有的物种”，英文里该用哪个分类词？",
@@ -184,7 +185,8 @@
         "target_level": 3,
         "feedback_ok_zh": "专业！species 是生物学和环保报道里最精确的“物种”。",
         "feedback_ok_en": "Exact! 'Species' is the precise biological classification unit.",
-        "feedback_miss_zh": "拉到最精细档，找生物学里的“物种”。"
+        "feedback_miss_zh": "拉到最精细档，找生物学里的“物种”。",
+        "feedback_miss_en": "Zoom all the way in for the biological term 'species'."
       }
     ]
   }

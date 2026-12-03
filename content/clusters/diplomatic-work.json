@@ -152,7 +152,8 @@
         },
         "reply_en": "I love how thorough this is — let's take this offline so the rest of the team can wrap up.",
         "reply_zh": "这块聊得很细——咱们会后单独聊，好让其他同事先按时散会。",
-        "note_zh": "最优雅的会议叫停句，不伤任何人的面子。"
+        "note_zh": "最优雅的会议叫停句，不伤任何人的面子。",
+        "tip_en": "A polite way to pause a tangent without embarrassing anyone."
       },
       {
         "id": "busy",
@@ -167,7 +168,8 @@
         },
         "reply_en": "Thanks for asking — I have limited bandwidth this sprint, so I can't give it proper focus.",
         "reply_zh": "谢谢想到我——这个迭代我实在排期见底了，怕顾不好这块。",
-        "note_zh": "用 bandwidth 替“忙”，既专业又暗示你重视质量。"
+        "note_zh": "用 bandwidth 替“忙”，既专业又暗示你重视质量。",
+        "tip_en": "Uses 'bandwidth' instead of 'busy', signaling you care about quality."
       },
       {
         "id": "timeline",
@@ -182,7 +184,8 @@
         },
         "reply_en": "Launching both apps next Monday feels a bit ambitious — what if we ship web first?",
         "reply_zh": "下周一同时发两端感觉略显激进——要不我们先发网页版？",
-        "note_zh": "委婉泼冷水 + 立刻给替代方案，是顶级职场回应。"
+        "note_zh": "委婉泼冷水 + 立刻给替代方案，是顶级职场回应。",
+        "tip_en": "Softens pushback while immediately offering a realistic alternative."
       },
       {
         "id": "review",
@@ -197,7 +200,8 @@
         },
         "reply_en": "This draft is heading in the right direction, though the pacing is not quite there yet.",
         "reply_zh": "这版草稿方向对了，不过节奏感还差一点火候。",
-        "note_zh": "先肯定方向、再温柔打回，保护对方积极性。"
+        "note_zh": "先肯定方向、再温柔打回，保护对方积极性。",
+        "tip_en": "Affirms direction first, then sends work back for polish gently."
       }
     ],
     "base_intent_zh": "核心意图：在高压职场会议中委婉表达真实阻力或反馈",

@@ -179,7 +179,8 @@
             "tag": "安全铁律",
             "clause_b_en": "fasten their seatbelts and stow tray tables.",
             "clause_b_zh": "必须系好安全带并收起小桌板。",
-            "insight_zh": "安全规定里的硬性义务用 must。"
+            "insight_zh": "安全规定里的硬性义务用 must。",
+            "insight_en": "Strict safety rules use 'must' for non-negotiable obligations."
           },
           {
             "word": "must not",
@@ -187,7 +188,8 @@
             "tag": "绝对红线",
             "clause_b_en": "block the emergency exit aisle.",
             "clause_b_zh": "严禁堵塞紧急出口通道。",
-            "insight_zh": "must not 是“绝对禁止”，语气极重！"
+            "insight_zh": "must not 是“绝对禁止”，语气极重！",
+            "insight_en": "'must not' means strictly prohibited — very strong!"
           },
           {
             "word": "don't have to",
@@ -195,7 +197,8 @@
             "tag": "免除义务",
             "clause_b_en": "turn off phones if airplane mode is enabled.",
             "clause_b_zh": "开启飞行模式后就不必关机了。",
-            "insight_zh": "最高频避坑：must 的“不需要”否定形式是 don't have to！"
+            "insight_zh": "最高频避坑：must 的“不需要”否定形式是 don't have to！",
+            "insight_en": "Key trap: the 'not necessary' opposite of 'must' is 'don't have to'!"
           }
         ]
       }

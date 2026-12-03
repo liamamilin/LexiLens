@@ -169,7 +169,8 @@
         "target_level": 3,
         "feedback_ok_zh": "太准了！藏在字面（text）底下的真实意图就是 subtext。",
         "feedback_ok_en": "Spot on! The unspoken message beneath the words is 'subtext'.",
-        "feedback_miss_zh": "往最深层那一档拉：找字面以下那层没说出口的意思。"
+        "feedback_miss_zh": "往最深层那一档拉：找字面以下那层没说出口的意思。",
+        "feedback_miss_en": "Zoom to the deepest layer for the unspoken meaning beneath the surface."
       },
       {
         "scenario_zh": "场景 2：同样一句“好吧随便你”，表面听不出情绪，但“潜台词”里藏着满满的不高兴。",

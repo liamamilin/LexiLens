@@ -169,7 +169,8 @@
         "target_level": 3,
         "feedback_ok_zh": "精准命中！多件事同时涌来让人动弹不得的感觉就是 overwhelm。",
         "feedback_ok_en": "Spot on! That flooding, overloaded feeling is 'overwhelm'.",
-        "feedback_miss_zh": "再拉近到最过载那一档：找像洪水漫过头顶的那个词。"
+        "feedback_miss_zh": "再拉近到最过载那一档：找像洪水漫过头顶的那个词。",
+        "feedback_miss_en": "Zoom to the overload notch: find the word like floodwaters rising overhead."
       },
       {
         "scenario_zh": "场景 2：还没上台就一直担心“万一忘词怎么办”——这种悬心未来的“焦虑”怎么说？",

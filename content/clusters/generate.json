@@ -156,7 +156,8 @@
         "target_level": 3,
         "feedback_ok_zh": "准确！电力经由电网远距离输送叫 transmit。",
         "feedback_ok_en": "Right! Moving power across long-distance grids is 'transmit'.",
-        "feedback_miss_zh": "往右推到末端：store 是电池储能，harness 是捕获自然风力。"
+        "feedback_miss_zh": "往右推到末端：store 是电池储能，harness 是捕获自然风力。",
+        "feedback_miss_en": "Push to the far right: 'store' holds power in batteries; 'harness' captures natural wind."
       },
       {
         "scenario_zh": "场景 2：把太阳光或山谷里的风力“捕获并利用”起来转化为电能——第一步动作叫什么？",

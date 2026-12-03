@@ -154,7 +154,8 @@
         },
         "reply_en": "Totally! Keeping the landing page focused on one clear action makes all the difference.",
         "reply_zh": "完全没错！把首页聚焦在一个清晰动作上，效果天差地别。",
-        "note_zh": "自然接住对方思路，给足正向情绪价值。"
+        "note_zh": "自然接住对方思路，给足正向情绪价值。",
+        "tip_en": "Catches their idea naturally and adds warm momentum."
       },
       {
         "id": "fair-point",
@@ -169,7 +170,8 @@
         },
         "reply_en": "Fair point — we should definitely test the dark mode contrast before shipping.",
         "reply_zh": "说得有道理——上线前我们确实该测一下深色模式的对比度。",
-        "note_zh": "被指出疏漏时最显专业胸怀的回应。"
+        "note_zh": "被指出疏漏时最显专业胸怀的回应。",
+        "tip_en": "Shows open-minded professionalism when someone spots a gap."
       },
       {
         "id": "coming-from",
@@ -184,7 +186,8 @@
         },
         "reply_en": "I see where you're coming from, though I think keeping the free tier simple matters more right now.",
         "reply_zh": "我理解你的出发点，不过我觉得眼下让免费版保持简洁更重要。",
-        "note_zh": "先认可动机，再讨论分歧，对方更容易听进去。"
+        "note_zh": "先认可动机，再讨论分歧，对方更容易听进去。",
+        "tip_en": "Validates their motive first so disagreement lands softly."
       },
       {
         "id": "disagree",
@@ -199,7 +202,8 @@
         },
         "reply_en": "Haha, we're clearly on opposite teams on that ending — let's agree to disagree!",
         "reply_zh": "哈哈，关于那个结局咱俩显然站对立面了——求同存异吧！",
-        "note_zh": "给无解的小争论按下体面暂停键。"
+        "note_zh": "给无解的小争论按下体面暂停键。",
+        "tip_en": "Politely pauses an unresolvable debate without friction."
       }
     ]
   }
