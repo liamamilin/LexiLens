@@ -469,9 +469,12 @@ function renderDatesPanel(container, data, isEn) {
     container.querySelectorAll('[data-quiz-ans]').forEach((btn) => {
       btn.addEventListener('click', () => {
         if (btn.dataset.quizAns === q.answer) {
-          quizFeedback = `✓ ${isEn ? 'Correct!' : `答对了！${q.explain_zh}`}`;
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          quizFeedback = `✓ ${isEn ? (q.explain_en || 'Correct!') : `答对了！${q.explain_zh}`}`;
         } else {
-          quizFeedback = `✕ ${isEn ? `Try again — answer is ${q.answer}` : `再想想：${q.explain_zh}`}`;
+          playSfx('miss');
+          quizFeedback = `✕ ${isEn ? `Try again (${q.explain_en || `answer is ${q.answer}`})` : `再想想：${q.explain_zh}`}`;
         }
         paint();
       });
@@ -481,7 +484,7 @@ function renderDatesPanel(container, data, isEn) {
       quizFeedback = '';
       paint();
     });
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
@@ -508,17 +511,19 @@ function renderNumbersPanel(container, data, isEn) {
   const NUM_QUIZ = [
     {
       q_zh: '中文说“100 万”，英文对应哪一个数量级？',
-      q_en: 'Which English number equals 1,000,000 (100 万)?',
+      q_en: 'Which English number equals 1,000,000?',
       opts: ['one hundred thousand', 'one million', 'ten million'],
       ans: 'one million',
       tip_zh: '1,000,000 有 6 个零，英文是 one million（10 万才是 one hundred thousand）。',
+      tip_en: '1,000,000 has six zeros: one million (100,000 is one hundred thousand).',
     },
     {
       q_zh: '中文说“1 亿”，英文对应哪一个说法？',
-      q_en: 'How is 100,000,000 (1 亿) spoken in English?',
+      q_en: 'How is 100,000,000 spoken in English?',
       opts: ['one billion', 'ten million', 'one hundred million'],
       ans: 'one hundred million',
       tip_zh: '1 亿 = 100,000,000 = one hundred million（one billion 是 10 亿）。',
+      tip_en: '100,000,000 is one hundred million (one billion is 1,000,000,000).',
     },
     {
       q_zh: '口头报邮箱 alex_lin@studio.com 时，下划线 _ 和 @ 怎么读？',
@@ -526,6 +531,7 @@ function renderNumbersPanel(container, data, isEn) {
       opts: ['dash / at', 'underscore / at', 'slash / dot'],
       ans: 'underscore / at',
       tip_zh: '下划线读 underscore，@ 读 at，小数/网址里的点读 dot。',
+      tip_en: '"_" is underscore, "@" is at, and "." in emails/URLs is dot.',
     },
   ];
 
@@ -590,7 +596,7 @@ function renderNumbersPanel(container, data, isEn) {
             <button class="btn-ghost" id="next-rev-num">${isEn ? 'Next Number →' : '换一个数 →'}</button>
           </div>
           <div style="font-size:16px; font-weight:700; margin-bottom:6px;">
-            ${isEn ? `Write "${REV_POOL[revIdx].zh}" (${REV_POOL[revIdx].n.toLocaleString('en-US')}) in English words:` : `请把「${REV_POOL[revIdx].zh}」写成英文读法或带 0 数字（如 350000 / one hundred million）：`}
+            ${isEn ? `Write ${REV_POOL[revIdx].n.toLocaleString('en-US')} in English words:` : `请把「${REV_POOL[revIdx].zh}」写成英文读法或带 0 数字（如 350000 / one hundred million）：`}
           </div>
           <div class="rewrite-row" style="margin-top:4px;">
             <input type="text" id="rev-num-input" class="rewrite-input" value="${escAttr(revInput)}" placeholder="${isEn ? 'e.g. one hundred million' : '输入英文读法或纯数字，回车校验…'}" autocomplete="off" spellcheck="false" />
@@ -662,9 +668,14 @@ function renderNumbersPanel(container, data, isEn) {
     container.querySelectorAll('[data-nquiz]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const q = NUM_QUIZ[numQuizIdx];
-        numQuizFb = btn.dataset.nquiz === q.ans
-          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
-          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        if (btn.dataset.nquiz === q.ans) {
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          numQuizFb = `✓ ${isEn ? q.tip_en : `答对了！${q.tip_zh}`}`;
+        } else {
+          playSfx('miss');
+          numQuizFb = `✕ ${isEn ? `Answer: ${q.ans} — ${q.tip_en}` : `再想想：${q.tip_zh}`}`;
+        }
         paint();
       });
     });
@@ -730,7 +741,7 @@ function renderNumbersPanel(container, data, isEn) {
         paint();
       });
     });
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
@@ -752,6 +763,7 @@ function renderIrregularPanel(container, data, isEn) {
       opts: ['eat', 'ate', 'eaten'],
       ans: 'eaten',
       tip_zh: '完成时 have + 过去分词（第 3 列），所以要用 eaten，不能用过去式 ate。',
+      tip_en: 'Present perfect requires have + Past Participle (eaten), never the past simple ate.',
     },
     {
       q_zh: '想说“他昨天在沙发上躺了一下午”（过去式），lie 的正确变形是？',
@@ -759,6 +771,7 @@ function renderIrregularPanel(container, data, isEn) {
       opts: ['lied', 'lay', 'laid'],
       ans: 'lay',
       tip_zh: '躺下是 lie → lay → lain（只有“撒谎”才变成 lied；“放置”才变成 laid）。',
+      tip_en: 'Recline is lie → lay → lain ("lied" is for untruths; "laid" is past of lay/place).',
     },
     {
       q_zh: '“她留了一张手写便条”（a ___ note），这里用过去分词做形容词该选？',
@@ -766,6 +779,7 @@ function renderIrregularPanel(container, data, isEn) {
       opts: ['handwrote', 'handwritten', 'handwriting'],
       ans: 'handwritten',
       tip_zh: '被手写完成的便条用过去分词 handwritten 做前置定语。',
+      tip_en: 'A note written by hand takes the Past Participle handwritten as an adjective.',
     },
     {
       q_zh: '“墙上挂了一幅新画”（过去式），hang 应该用哪个词？',
@@ -773,6 +787,7 @@ function renderIrregularPanel(container, data, isEn) {
       opts: ['hung', 'hanged', 'hang'],
       ans: 'hung',
       tip_zh: '挂画、挂衣服、闲逛一律用 hung（只有处以绞刑才用 hanged）。',
+      tip_en: 'Pictures, clothes, and hanging out always use hung (hanged is only for execution).',
     },
   ];
   let activeFamily = 'ALL';
@@ -1014,9 +1029,14 @@ function renderIrregularPanel(container, data, isEn) {
     container.querySelectorAll('[data-ppquiz]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const q = PP_QUIZ[ppQuizIdx];
-        ppQuizFb = btn.dataset.ppquiz === q.ans
-          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
-          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        if (btn.dataset.ppquiz === q.ans) {
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          ppQuizFb = `✓ ${isEn ? q.tip_en : `答对了！${q.tip_zh}`}`;
+        } else {
+          playSfx('miss');
+          ppQuizFb = `✕ ${isEn ? `Answer: ${q.ans} — ${q.tip_en}` : `再想想：${q.tip_zh}`}`;
+        }
         paint();
       });
     });
@@ -1114,7 +1134,7 @@ function renderIrregularPanel(container, data, isEn) {
       drillMissCount = 0;
       paint();
     });
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
@@ -1134,6 +1154,7 @@ function renderUnitsPanel(container, data, isEn) {
       opts: ['0°C 结冰', '22°C 舒适室温', '37°C 酷暑'],
       ans: '22°C 舒适室温',
       tip_zh: '32°F 是冰点 0°C，72°F 约等于 22°C 舒适室温。',
+      tip_en: '32°F is freezing (0°C); 72°F is comfortable room temperature (~22°C).',
     },
     {
       q_zh: '在咖啡馆点了一杯 16 fl oz 的冰拿铁，大概是多少毫升？',
@@ -1141,6 +1162,7 @@ function renderUnitsPanel(container, data, isEn) {
       opts: ['240 ml', '473 ml', '950 ml'],
       ans: '473 ml',
       tip_zh: '1 fl oz ≈ 29.6 ml，16 oz 正好是常见中杯 473 ml。',
+      tip_en: '1 fl oz ≈ 29.6 ml, so 16 fl oz is a standard 473 ml Grande drink.',
     },
     {
       q_zh: '介绍朋友身高 6 feet tall (6\'0")，换算成公制大约多高？',
@@ -1148,6 +1170,7 @@ function renderUnitsPanel(container, data, isEn) {
       opts: ['165 cm', '183 cm', '198 cm'],
       ans: '183 cm',
       tip_zh: '1 foot = 30.48 cm，6 feet ≈ 183 cm。',
+      tip_en: '1 foot = 30.48 cm, so 6 feet is roughly 183 cm.',
     },
   ];
 
@@ -1245,14 +1268,14 @@ function renderUnitsPanel(container, data, isEn) {
           <div class="toolkit-two-col">
             <div class="toolkit-box" style="background:var(--surface);">
               <span class="badge badge-RU">${dir === 'us2m' ? (isEn ? 'US / Imperial Input' : '英美输入值') : (isEn ? 'Metric Input' : '公制输入值')}</span>
-              <div class="tk-big-figure">${val} ${cfg.unitIn}</div>
+              <div class="tk-big-figure" id="unit-in-fig">${val} ${cfg.unitIn}</div>
             </div>
             <div class="toolkit-box" style="background:var(--surface);">
               <span class="badge badge-SD">${dir === 'us2m' ? (isEn ? 'Metric Equivalent' : '公制换算结果') : (isEn ? 'US / Imperial Result' : '英美换算结果')}</span>
-              <div class="tk-big-figure">${outStr}</div>
-              <div class="tk-readout-row" style="margin-top:6px;">
-                <strong>${spoken}</strong>
-                <button class="speak-btn" data-speak="${escAttr(spoken)}">🔊</button>
+              <div class="tk-big-figure" id="unit-out-fig">${outStr}</div>
+              <div class="tk-readout-row" id="unit-spoken-wrap" style="margin-top:6px;">
+                <strong id="unit-spoken-txt">${spoken}</strong>
+                <button class="speak-btn" id="unit-spoken-btn" data-speak="${escAttr(spoken)}">🔊</button>
               </div>
             </div>
           </div>
@@ -1309,21 +1332,45 @@ function renderUnitsPanel(container, data, isEn) {
         paint();
       });
     });
+    const syncUnitReadout = () => {
+      const inEl = container.querySelector('#unit-in-fig');
+      const outEl = container.querySelector('#unit-out-fig');
+      const spTxt = container.querySelector('#unit-spoken-txt');
+      const spBtn = container.querySelector('#unit-spoken-btn');
+      const nextOut = cfg.convert(val);
+      const nextSp = cfg.speak(val);
+      if (inEl) inEl.textContent = `${val} ${cfg.unitIn}`;
+      if (outEl) outEl.textContent = nextOut;
+      if (spTxt) spTxt.textContent = nextSp;
+      if (spBtn) spBtn.dataset.speak = nextSp;
+      container.querySelectorAll('[data-upreset]').forEach((b) => {
+        const active = Number(b.dataset.upreset) === val;
+        b.classList.toggle('auto-speak-btn', active);
+        b.classList.toggle('active', active);
+      });
+    };
     container.querySelector('#tk-unit-range')?.addEventListener('input', (e) => {
       val = Number(e.target.value);
-      paint();
+      syncUnitReadout();
     });
     container.querySelectorAll('[data-upreset]').forEach((btn) => {
       btn.addEventListener('click', () => {
         val = Number(btn.dataset.upreset);
-        paint();
+        const rng = container.querySelector('#tk-unit-range');
+        if (rng) rng.value = String(val);
+        syncUnitReadout();
       });
     });
     container.querySelectorAll('[data-uquiz]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        quizFb = btn.dataset.uquiz === q.ans
-          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
-          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        if (btn.dataset.uquiz === q.ans) {
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          quizFb = `✓ ${isEn ? q.tip_en : `答对了！${q.tip_zh}`}`;
+        } else {
+          playSfx('miss');
+          quizFb = `✕ ${isEn ? `Answer: ${q.ans} — ${q.tip_en}` : `再想想：${q.tip_zh}`}`;
+        }
         paint();
       });
     });
@@ -1332,7 +1379,7 @@ function renderUnitsPanel(container, data, isEn) {
       quizFb = '';
       paint();
     });
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
@@ -1351,6 +1398,7 @@ function renderColorsPanel(container, data, isEn) {
       opts: ['vivid', 'muted', 'crimson'],
       ans: 'muted',
       tip_zh: 'muted 专指低饱和、克制柔和的高级色调。',
+      tip_en: 'Muted describes soft, low-saturation, understated tones.',
     },
     {
       q_zh: '告诉朋友“书店就在邮局马路正对面”，选哪个指路短语？',
@@ -1358,6 +1406,7 @@ function renderColorsPanel(container, data, isEn) {
       opts: ['across from', 'just past', 'two blocks down'],
       ans: 'across from',
       tip_zh: 'across from 精准表示“隔街正对面”。',
+      tip_en: 'Across from means directly facing on the opposite side of the street.',
     },
     {
       q_zh: '你想买一件“比纯黑柔和一点的深石墨灰”毛衣，英文怎么说？',
@@ -1365,6 +1414,7 @@ function renderColorsPanel(container, data, isEn) {
       opts: ['beige', 'charcoal', 'ivory'],
       ans: 'charcoal',
       tip_zh: 'charcoal（炭灰）是穿搭与设计里最常用的柔和深灰。',
+      tip_en: 'Charcoal is a soft, deep dark gray gentler than pure black.',
     },
     {
       q_zh: '给路人指路说“顺着往前走两个街区就在右手边”，用哪个短语？',
@@ -1372,6 +1422,7 @@ function renderColorsPanel(container, data, isEn) {
       opts: ['on the corner of', 'two blocks down', 'turn left'],
       ans: 'two blocks down',
       tip_zh: 'two blocks down 是北美街头指路超高频地道表达。',
+      tip_en: 'Two blocks down is the standard everyday phrase for continuing two city blocks.',
     },
   ];
 
@@ -1453,9 +1504,14 @@ function renderColorsPanel(container, data, isEn) {
 
     container.querySelectorAll('[data-cdquiz]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        quizFb = btn.dataset.cdquiz === q.ans
-          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
-          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        if (btn.dataset.cdquiz === q.ans) {
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          quizFb = `✓ ${isEn ? q.tip_en : `答对了！${q.tip_zh}`}`;
+        } else {
+          playSfx('miss');
+          quizFb = `✕ ${isEn ? `Answer: ${q.ans} — ${q.tip_en}` : `再想想：${q.tip_zh}`}`;
+        }
         paint();
       });
     });
@@ -1464,7 +1520,7 @@ function renderColorsPanel(container, data, isEn) {
       quizFb = '';
       paint();
     });
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
@@ -1481,6 +1537,7 @@ function renderPronunciationPanel(container, data, isEn) {
       opts: ['读同 suit（西装）', '读同 sweet（甜）', '读同 sweat（汗）'],
       ans: '读同 sweet（甜）',
       tip_zh: 'suite 读 /swiːt/（和 sweet 完全同音），千万别读成西装 suit！',
+      tip_en: 'Suite is pronounced /swiːt/ (identical to sweet), never like suit.',
     },
     {
       q_zh: '以下哪个高频词里的字母 b 是「彻底静音」不发音的？',
@@ -1488,6 +1545,7 @@ function renderPronunciationPanel(container, data, isEn) {
       opts: ['subtle / debt', 'habit / cabin', 'public / club'],
       ans: 'subtle / debt',
       tip_zh: 'subtle (/ˈsʌtəl/)、debt (/det/)、plumber (/ˈplʌmər/) 的 b 全部静音！',
+      tip_en: 'The "b" is completely silent in subtle (/ˈsʌtəl/), debt (/det/), and plumber.',
     },
     {
       q_zh: '坐飞机想选“靠过道座位（aisle seat）”，aisle 怎么读？',
@@ -1495,6 +1553,7 @@ function renderPronunciationPanel(container, data, isEn) {
       opts: ['读同 I\'ll (/aɪl/)', '读同 easel', '读同 as-le'],
       ans: '读同 I\'ll (/aɪl/)',
       tip_zh: 'aisle 和 island 里的 s 都不发音，aisle 读起来和 I\'ll 一模一样！',
+      tip_en: 'Like island, the "s" in aisle is silent — it sounds identical to I\'ll (/aɪl/).',
     },
     {
       q_zh: '想表达“我们来录一段音频（动词 record）”，重音应该落在哪个音节？',
@@ -1502,6 +1561,7 @@ function renderPronunciationPanel(container, data, isEn) {
       opts: ['第一音节 REcord', '第二音节 reCORD', '两个音节一样重'],
       ans: '第二音节 reCORD',
       tip_zh: '记住前名后动口诀：名词唱片/记录读 REcord，动词录制读 reCORD。',
+      tip_en: 'Noun = REcord (first syllable); Verb = reCORD (second syllable).',
     },
   ];
 
@@ -1572,9 +1632,14 @@ function renderPronunciationPanel(container, data, isEn) {
 
     container.querySelectorAll('[data-pquiz]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        quizFb = btn.dataset.pquiz === q.ans
-          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
-          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        if (btn.dataset.pquiz === q.ans) {
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          quizFb = `✓ ${isEn ? q.tip_en : `答对了！${q.tip_zh}`}`;
+        } else {
+          playSfx('miss');
+          quizFb = `✕ ${isEn ? `Answer: ${q.ans} — ${q.tip_en}` : `再想想：${q.tip_zh}`}`;
+        }
         paint();
       });
     });
@@ -1583,7 +1648,7 @@ function renderPronunciationPanel(container, data, isEn) {
       quizFb = '';
       paint();
     });
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
@@ -1603,6 +1668,7 @@ function renderUkUsPanel(container, data, isEn) {
       opts: ['英国 pants 指内裤，长裤要说 trousers', '英国 pants 指外套', '英国没有这个词'],
       ans: '英国 pants 指内裤，长裤要说 trousers',
       tip_zh: '在英国 pants = 内裤，长裤要说 trousers；美国则习惯说 pants。',
+      tip_en: 'In the UK, "pants" means underwear — outer pants are called trousers.',
     },
     {
       q_zh: '在伦敦酒店坐电梯，前台说你的房间在 first floor，你实际要去几楼？',
@@ -1610,6 +1676,7 @@ function renderUkUsPanel(container, data, isEn) {
       opts: ['1 楼（地面层）', '2 楼（地面层上一层）', '地下 1 层'],
       ans: '2 楼（地面层上一层）',
       tip_zh: '英国地面层叫 ground floor (G)，first floor 是中国/美国的 2 楼！',
+      tip_en: 'In the UK, street level is the ground floor, so the first floor is one level up.',
     },
     {
       q_zh: '在伦敦街头找地铁站，为什么看到写着 Subway 的牌子别直接往下冲？',
@@ -1617,6 +1684,7 @@ function renderUkUsPanel(container, data, isEn) {
       opts: ['地下人行过街通道', '高铁站', '快餐店专用入口'],
       ans: '地下人行过街通道',
       tip_zh: '英国地铁叫 Underground 或 the Tube，Subway 通常是过街地下通道。',
+      tip_en: 'In the UK, trains are the Underground/Tube; "Subway" usually means a pedestrian underpass.',
     },
     {
       q_zh: '在英国小酒馆点一份 fish and chips，这里的 chips 端上来是什么？',
@@ -1624,6 +1692,7 @@ function renderUkUsPanel(container, data, isEn) {
       opts: ['袋装薄脆薯片', '热腾腾的粗炸薯条', '玉米片'],
       ans: '热腾腾的粗炸薯条',
       tip_zh: '英式 chips = 美式 fries（粗薯条）；袋装薯片在英国叫 crisps。',
+      tip_en: 'UK chips = thick-cut fries; bagged potato chips are called crisps.',
     },
   ];
 
@@ -1715,9 +1784,14 @@ function renderUkUsPanel(container, data, isEn) {
 
     container.querySelectorAll('[data-ukusquiz]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        quizFb = btn.dataset.ukusquiz === q.ans
-          ? `✓ ${isEn ? 'Correct!' : `答对了！${q.tip_zh}`}`
-          : `✕ ${isEn ? `Answer: ${q.ans}` : `再想想：${q.tip_zh}`}`;
+        if (btn.dataset.ukusquiz === q.ans) {
+          playSfx('hit', 2);
+          burstConfetti(btn);
+          quizFb = `✓ ${isEn ? q.tip_en : `答对了！${q.tip_zh}`}`;
+        } else {
+          playSfx('miss');
+          quizFb = `✕ ${isEn ? `Answer: ${q.ans} — ${q.tip_en}` : `再想想：${q.tip_zh}`}`;
+        }
         paint();
       });
     });
@@ -1744,7 +1818,7 @@ function renderUkUsPanel(container, data, isEn) {
         }
       });
     }
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
@@ -1813,6 +1887,9 @@ function renderPrepositionsLab(container, data, isEn) {
         <line x1="112" y1="192" x2="288" y2="192" stroke="var(--ru)" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#arr-m)" />
         <line x1="56" y1="254" x2="344" y2="254" stroke="var(--border-strong)" stroke-width="5" stroke-linecap="round" />
         <line x1="120" y1="254" x2="280" y2="254" stroke="var(--sd)" stroke-width="2.5" marker-end="url(#arr-m)" />
+        <text x="200" y="100" text-anchor="middle" font-size="10" fill="var(--ink-subtle)">Platform / Surface</text>
+        <text x="200" y="176" text-anchor="middle" font-size="10.5" fill="var(--ink-subtle)">3D Tunnel / Box</text>
+        <text x="200" y="272" text-anchor="middle" font-size="10" fill="var(--ink-subtle)">Street / Path</text>
       </svg>
     `;
   }
@@ -2109,13 +2186,13 @@ function renderPrepositionsLab(container, data, isEn) {
       paint();
     });
 
-    bindSpeakButtons(container);
+    bindSpeakButtons(container, isEn);
   }
 
   paint();
 }
 
-function bindSpeakButtons(root) {
+function bindSpeakButtons(root, isEn = false) {
   root.querySelectorAll('[data-speak]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -2129,7 +2206,7 @@ function bindSpeakButtons(root) {
       const card = btn.closest('.micro-card');
       const slot = card?.querySelector('.shadow-slot');
       if (!isSpeechRecSupported()) {
-        if (slot) slot.innerHTML = `<div class="shadow-result">⚠️ 当前浏览器暂不支持语音识别（建议使用 Chrome / Safari / Edge）。</div>`;
+        if (slot) slot.innerHTML = `<div class="shadow-result">⚠️ ${isEn ? 'Speech recognition requires Chrome, Safari, or Edge.' : '当前浏览器暂不支持语音识别（建议使用 Chrome / Safari / Edge）。'}</div>`;
         return;
       }
       startVoiceShadowing(
@@ -2141,13 +2218,13 @@ function bindSpeakButtons(root) {
             const wordsHtml = res.wordResults
               .map((w) => `<span class="${w.ok ? 'shadow-w-ok' : 'shadow-w-miss'}">${w.word}</span>`)
               .join(' ');
-            slot.innerHTML = `<div class="shadow-result"><span>${res.ok ? '✓ 读准了！' : '再试一次：'}</span> ${wordsHtml} <span class="section-sub">(听到: "${res.heard}")</span></div>`;
+            slot.innerHTML = `<div class="shadow-result"><span>${res.ok ? (isEn ? '✓ Crisp!' : '✓ 读准了！') : (isEn ? 'Try again:' : '再试一次：')}</span> ${wordsHtml} <span class="section-sub">(${isEn ? 'heard' : '听到'}: "${res.heard}")</span></div>`;
           }
         },
         (st) => {
           btn.classList.toggle('listening', st === 'listening');
-          if (st === 'listening' && slot) slot.innerHTML = `<div class="shadow-result">🎙️ 正在聆听，请清晰读出「${target}」…</div>`;
-          else if (st === 'error' && slot) slot.innerHTML = `<div class="shadow-result">⚠️ 未识别到清晰语音，请靠近麦克风重试。</div>`;
+          if (st === 'listening' && slot) slot.innerHTML = `<div class="shadow-result">🎙️ ${isEn ? `Listening — say "${target}" aloud…` : `正在聆听，请清晰读出「${target}」…`}</div>`;
+          else if (st === 'error' && slot) slot.innerHTML = `<div class="shadow-result">⚠️ ${isEn ? 'Could not catch speech — please try again.' : '未识别到清晰语音，请靠近麦克风重试。'}</div>`;
         }
       );
     });
