@@ -32,7 +32,7 @@ const state = {
   rewriteOk: false,
   rewriteMissCount: 0,
   autoSpeak: false,
-  modelFirst: (() => { try { return localStorage.getItem('vocab_garden_model_first_v1') === '1'; } catch { return false; } })(),
+  modelFirst: (() => { try { return localStorage.getItem('vocab_garden_model_first_v1') !== '0'; } catch { return true; } })(),
   microsRevealed: false,
   view: 'playground', // 'playground' | 'series' | 'series-detail' | 'map' | 'clusters' | 'cluster'
   activeClusterId: null,
@@ -1061,7 +1061,15 @@ function renderClusterStudio(root) {
     </div>
 
     <section class="studio-header">
-      <div class="badge badge-macro">${isEn ? 'Macro Anchor Word' : '父级大词 · 兜底锚点'}</div>
+      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+        <span class="badge badge-macro">${isEn ? 'Fallback Anchor' : '兜底大词 · 原始起点'}</span>
+        ${(() => {
+          const isConv = c.category === 'Others' || c.id.endsWith('-phrasal') || c.id === 'false-friends' || c.id === 'make-do';
+          return isConv
+            ? `<span class="badge badge-Others">📌 ${isEn ? 'Convention · Learn in Context' : '习惯约定 · 绑定语境直接记'}</span>`
+            : `<span class="badge badge-SD">🧠 ${isEn ? 'Derivable Boundary Model' : '边界规律可推演'}</span>`;
+        })()}
+      </div>
       <div class="studio-title-row">
         <h1 class="studio-word">${c.macro.word}</h1>
         <button class="speak-btn" data-speak="${escAttr(c.macro.word)}" title="朗读单词">🔊</button>
@@ -1178,6 +1186,10 @@ function renderClusterStudio(root) {
       state.calib.blindPass = true;
       removeMistake(c.id);
       playSfx('hit', 2);
+      if (state.modelFirst && !state.microsRevealed) {
+        state.microsRevealed = true;
+        renderMicrosSection();
+      }
       syncCalibUi();
     },
     onMissChallenge: () => {
@@ -1291,7 +1303,7 @@ function renderClusterStudio(root) {
     ${
       state.modelFirst && !state.microsRevealed && !state.clozeMode
         ? `<div class="blind-banner" style="text-align:center; padding:22px; background:var(--surface); border-color:var(--border-strong); margin-bottom:18px;">
-             <p style="margin:0 0 12px; font-weight:600;">${isEn ? 'Play with the interactive model above first, then reveal the formal micro cards to calibrate.' : '先玩透上方的交互模型自己归纳边界，再展开下方正式微词表征进行校准：'}</p>
+             <p style="margin:0 0 12px; font-weight:600;">${isEn ? 'Play with the interactive model above first — passing the 15s check auto-unlocks these formal micro cards for calibration, or reveal anytime:' : '先玩透上方的交互模型建立直觉——通过上方 15 秒盲测后会自动展开微词表征供压缩校准，也可随时手动展开：'}</p>
              <button class="btn-primary" id="reveal-micros-btn">👁️ ${isEn ? `Reveal ${c.micros.length} Micro Cards to Calibrate` : `我已玩完玩具 · 展开 ${c.micros.length} 张微词校准`}</button>
            </div>`
         : ''
